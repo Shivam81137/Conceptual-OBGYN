@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { Bookmark, BookmarkCheck, Check, Copy, Sparkles, Terminal } from 'lucide-react';
 import { ClinicalDiagram } from '@/components/studio/ClinicalDiagram';
+import { useEditor } from '@/components/studio/editor/EditorContext';
+import { NoteSectionEditor } from '@/components/studio/editor/NoteSectionEditor';
 import { useRecallStore } from '@/store/useRecallStore';
 import { cn } from '@/lib/utils';
 import type {
@@ -299,6 +301,11 @@ function NoteSection({
   const pearls = useRecallStore((state) => state.pearls);
   const savePearl = useRecallStore((state) => state.savePearl);
   const removePearl = useRecallStore((state) => state.removePearl);
+  const editor = useEditor();
+
+  if (editor) {
+    return <NoteSectionEditor section={section} index={index} theme={theme} domId={domId} />;
+  }
 
   return (
     <section

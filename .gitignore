@@ -45,6 +45,7 @@ coverage/
 .freebuff/
 .cache/
 .turbo/
+.superpowers/
 
 # Student accounts when MongoDB is not configured (local dev fallback)
 .data/

@@ -17,7 +17,9 @@
     "build": "npm run build --workspace @conceptual-obgyn/client && npm run build --workspace @conceptual-obgyn/server",
     "build:client": "npm run build --workspace @conceptual-obgyn/client",
     "build:server": "npm run build --workspace @conceptual-obgyn/server",
-    "typecheck": "npm run typecheck --workspace @conceptual-obgyn/client && npm run typecheck --workspace @conceptual-obgyn/server",
+    "typecheck": "npm run typecheck --workspace @conceptual-obgyn/client && npm run typecheck --workspace @conceptual-obgyn/server && npm run typecheck:api",
+    "typecheck:api": "tsc -p api/tsconfig.json --noEmit",
+    "test": "vitest run",
     "preview": "npm run preview --workspace @conceptual-obgyn/client",
     "start": "npm run start --workspace @conceptual-obgyn/server",
     "icons": "npm run icons --workspace @conceptual-obgyn/client",
@@ -25,6 +27,11 @@
     "postinstall": "npm run icons --workspace @conceptual-obgyn/client"
   },
   "devDependencies": {
-    "concurrently": "^9.1.2"
+    "@vercel/node": "^40.0.0",
+    "concurrently": "^9.1.2",
+    "vitest": "^2.1.9"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
   }
 }

@@ -5,6 +5,8 @@ import { useAppStore } from '@/store/useAppStore';
 import { useStudioStore } from '@/store/useStudioStore';
 import { cn } from '@/lib/utils';
 import { studioModuleKey } from '@/data/studio';
+import { useEditor } from '@/components/studio/editor/EditorContext';
+import { McqEditorList } from '@/components/studio/editor/McqEditorList';
 import type { StudioMcq, StudioModule, StudioTrackTheme } from '@/data/studio';
 
 interface McqRailProps {
@@ -25,6 +27,11 @@ export function McqRail({ module, theme, variant = 'rail' }: McqRailProps): JSX.
   const answerMcq = useStudioStore((state) => state.answerMcq);
   const resetMcqs = useStudioStore((state) => state.resetMcqs);
   const prefillAiStudio = useAppStore((state) => state.prefillAiStudio);
+  const editor = useEditor();
+
+  if (editor) {
+    return <McqEditorList module={module} theme={theme} />;
+  }
 
   const keys = module.mcqs.map((mcq) => studioModuleKey(module.id, mcq.id));
   const answered = module.mcqs.filter((_, index) => mcqAnswers[keys[index]] !== undefined);

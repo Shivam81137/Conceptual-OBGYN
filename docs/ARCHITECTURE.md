@@ -32,6 +32,22 @@ studio/
 `STUDIO_MODULES`. If the API should know about it, mirror the id in
 `server/src/data/studio-modules.ts`.
 
+### Content overrides (doctor editing)
+
+The curated corpus stays the source of truth and the offline fallback. A doctor's
+edits live beside it as one JSON document per track in a private Vercel Blob store
+(`content/<TRACK>.json`), read and written through the same-origin serverless
+function `api/content.ts`. Under `vite dev`, `client/dev/` serves the same contract
+from `client/.data/` (git-ignored), so no cloud storage is needed locally. The
+client fetches a small index for directory cards and one module override on open,
+then merges bundle → index entry → module override in
+`client/src/lib/contentOverrides.ts`. Unknown section, flashcard or MCQ ids are
+ignored, so removing a module from the bundle never resurrects stale text. Saves
+are per module and carry the version they were based on: a stale writer gets a 409
+and keeps the draft. The write endpoint is intentionally unauthenticated (approved
+product decision); validation, a request-size cap, an Origin check and a
+best-effort rate limit are its guard rails, not access control.
+
 ## Server (`server/src`)
 
 | Folder | What lives here |

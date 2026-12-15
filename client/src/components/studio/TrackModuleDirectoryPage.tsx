@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
+import { useQueryClient } from '@tanstack/react-query';
 import {
   Activity,
   ArrowLeft,
@@ -10,6 +11,7 @@ import {
   Check,
   Clock3,
   GraduationCap,
+  Pencil,
   Search,
   Signal,
   Sparkles,
@@ -22,11 +24,23 @@ import { ConceptNotes } from '@/components/studio/ConceptNotes';
 import { FlashcardDeck } from '@/components/studio/FlashcardDeck';
 import { McqRail } from '@/components/studio/McqRail';
 import { ProgressRing } from '@/components/studio/StudioBits';
+import { EditorProvider } from '@/components/studio/editor/EditorContext';
+import { ModuleDetailsEditor } from '@/components/studio/editor/ModuleDetailsEditor';
+import { ModuleSaveBar } from '@/components/studio/editor/ModuleSaveBar';
+import { ApiError } from '@/api/client';
+import { fetchModuleOverride, revertModuleOverride, saveModuleOverride } from '@/api/content';
+import { contentIndexKey, contentModuleKey, useContentIndex, useContentModule } from '@/api/useContentOverrides';
 import { useStudioModules } from '@/api/useStudioModules';
 import { useAppStore } from '@/store/useAppStore';
+import { overridesEqual, selectIsDirty, useContentEditStore } from '@/store/useContentEditStore';
 import { useRecallStore } from '@/store/useRecallStore';
 import { useStudioStore } from '@/store/useStudioStore';
 import { usePrefersReducedMotion } from '@/hooks/useEnvironment';
+import { useUnsavedChangesGuard } from '@/hooks/useUnsavedChangesGuard';
+import { writeModuleCache } from '@/lib/contentCache';
+import { applyIndexEntry, applyModuleOverride } from '@/lib/contentOverrides';
+import { clearDraft, readDraft, saveDraft } from '@/lib/editDraftCache';
+import { consumeEditParam, isEditUnlocked } from '@/lib/editMode';
 import { navigate } from '@/lib/router';
 import { withFilterTween } from '@/lib/motion';
 import { cn } from '@/lib/utils';
@@ -38,6 +52,8 @@ import {
   type StudioTrackTheme,
 } from '@/data/studio';
 import type { TrackId } from '@/types/tracks';
+import { moduleOverrideSchema } from '@/types/content';
+import type { ZodIssue } from 'zod';
 
 const TABS: readonly { id: StudioTabId; label: string; short: string; emoji: string }[] = [
   { id: 'notes', label: 'Visual Concept Notes', short: 'Notes', emoji: '📖' },
@@ -52,6 +68,51 @@ const PG_TABS: readonly { id: StudioTabId; label: string; short: string; emoji: 
 
 function tabsFor(trackId: TrackId): readonly { id: StudioTabId; label: string; short: string; emoji: string }[] {
   return trackId === 'NEET_PG' ? PG_TABS : TABS;
+}
+
+const FIELD_LABELS: Record<string, string> = {
+  title: 'Title',
+  shortTitle: 'Short title',
+  summary: 'Summary',
+  tagline: 'Tagline',
+  weightage: 'Weightage',
+  sourceTag: 'Source tag',
+  notes: 'Notes',
+  flashcards: 'Flashcards',
+  mcqs: 'MCQs',
+  heading: 'Heading',
+  intro: 'Intro',
+  bullets: 'Bullets',
+  flow: 'Flow',
+  pearls: 'Pearls',
+  trap: 'Trap',
+  traps: 'Traps',
+  table: 'Table',
+  code: 'Code',
+  front: 'Front',
+  back: 'Back',
+  stem: 'Question',
+  options: 'Options',
+  answerIndex: 'Answer',
+  explanation: 'Explanation',
+  label: 'Label',
+  source: 'Source',
+};
+
+/** "Notes › hbv-framework › Heading can't be empty" — a locatable 422. */
+function describeValidationIssue(issue: ZodIssue): string {
+  const where = issue.path
+    .map((segment) =>
+      typeof segment === 'number' ? `#${segment + 1}` : (FIELD_LABELS[segment] ?? segment),
+    )
+    .join(' › ');
+  const problem =
+    issue.code === 'too_small'
+      ? "can't be empty"
+      : issue.code === 'too_big'
+        ? 'is too long'
+        : issue.message;
+  return where ? `${where} ${problem}` : problem;
 }
 
 export interface TrackModuleDirectoryPageProps {
@@ -260,7 +321,95 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
   const restoreScrollRef = useRef(false);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
-  const activeModule = activeModuleId ? (modules.find((module) => module.id === activeModuleId) ?? null) : null;
+  /* Saved edits: the curated bundle is always the base, the override patches it. */
+  const { index: contentIndex } = useContentIndex(trackId);
+  const mergedModules = useMemo(
+    () => modules.map((module) => applyIndexEntry(module, contentIndex?.modules[module.id])),
+    [modules, contentIndex],
+  );
+  const {
+    override: moduleOverride,
+    version: moduleVersion,
+    isFetching: moduleFetching,
+  } = useContentModule(trackId, activeModuleId);
+  const indexedModule = activeModuleId
+    ? (mergedModules.find((module) => module.id === activeModuleId) ?? null)
+    : null;
+
+  const queryClient = useQueryClient();
+  const editModuleId = useContentEditStore((state) => state.moduleId);
+  const draft = useContentEditStore((state) => state.draft);
+  const baseVersion = useContentEditStore((state) => state.baseVersion);
+  const editStatus = useContentEditStore((state) => state.status);
+  const editError = useContentEditStore((state) => state.error);
+  const editConflict = useContentEditStore((state) => state.conflict);
+  const isDirty = useContentEditStore(selectIsDirty);
+  const beginEdit = useContentEditStore((state) => state.begin);
+  const setAt = useContentEditStore((state) => state.setAt);
+  const discardDraft = useContentEditStore((state) => state.discard);
+  const setSaving = useContentEditStore((state) => state.setSaving);
+  const setSaved = useContentEditStore((state) => state.setSaved);
+  const setEditError = useContentEditStore((state) => state.setError);
+  const endEdit = useContentEditStore((state) => state.end);
+
+  const [editUnlocked, setEditUnlocked] = useState<boolean>(() => isEditUnlocked());
+  const savedModule = indexedModule ? applyModuleOverride(indexedModule, moduleOverride) : null;
+  const editing = savedModule !== null && editModuleId === savedModule.id;
+  /* While editing, the page previews the draft — the header included. */
+  const activeModule =
+    indexedModule && editing ? applyModuleOverride(indexedModule, draft) : savedModule;
+
+  /* `?edit=1` unlocks this browser once, `?edit=0` relocks it; both disappear
+     from the URL immediately. */
+  useEffect(() => {
+    const action = consumeEditParam();
+    if (action === 'unlock') setEditUnlocked(true);
+    if (action === 'lock') setEditUnlocked(false);
+  }, []);
+
+  /* Leaving the module ends the session; an unsaved draft is kept on disk. */
+  useEffect(() => {
+    const session = useContentEditStore.getState();
+    if (session.moduleId && session.moduleId !== (activeModule?.id ?? null)) {
+      if (selectIsDirty(session)) saveDraft(session.moduleId, session.draft);
+      session.end();
+    }
+  }, [activeModule?.id]);
+
+  /* Draft autosave — 500 ms keeps typing smooth and the disk copy current.
+     Returning to the published text removes an obsolete disk draft, but only
+     when that draft is exactly this session's (never another tab's). */
+  useEffect(() => {
+    if (!editing || !activeModule) return undefined;
+    const moduleId = activeModule.id;
+    const timer = window.setTimeout(() => {
+      if (isDirty) saveDraft(moduleId, draft);
+      else clearDraft(moduleId, draft);
+    }, 500);
+    return () => window.clearTimeout(timer);
+  }, [editing, activeModule?.id, isDirty, draft]);
+
+  /* The browser prompt for reloads and tab closes; the draft is flushed too. */
+  useUnsavedChangesGuard(editing && isDirty);
+  useEffect(() => {
+    if (!editing || !isDirty) return undefined;
+    const flush = (): void => {
+      const session = useContentEditStore.getState();
+      if (session.moduleId && selectIsDirty(session)) saveDraft(session.moduleId, session.draft);
+    };
+    window.addEventListener('beforeunload', flush);
+    return () => window.removeEventListener('beforeunload', flush);
+  }, [editing, isDirty]);
+
+  /* The in-memory session is page-scoped; the disk draft survives a reload. */
+  useEffect(
+    () => () => {
+      const session = useContentEditStore.getState();
+      if (session.moduleId && selectIsDirty(session)) saveDraft(session.moduleId, session.draft);
+      session.end();
+    },
+    [],
+  );
 
   /* Keep the hub/AI spotlight in sync with the active workspace track. */
   useEffect(() => {
@@ -324,18 +473,18 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
   );
 
   const overallProgress = useMemo(() => {
-    if (modules.length === 0) return 0;
-    return modules.reduce((total, module) => total + progressFor(module), 0) / modules.length;
-  }, [modules, progressFor]);
+    if (mergedModules.length === 0) return 0;
+    return mergedModules.reduce((total, module) => total + progressFor(module), 0) / mergedModules.length;
+  }, [mergedModules, progressFor]);
 
-  const totalCards = modules.reduce((total, module) => total + module.flashcards.length, 0);
-  const totalMcqs = modules.reduce((total, module) => total + module.mcqs.length, 0);
+  const totalCards = mergedModules.reduce((total, module) => total + module.flashcards.length, 0);
+  const totalMcqs = mergedModules.reduce((total, module) => total + module.mcqs.length, 0);
 
   const filtered = useMemo(() => {
     const term = search.trim().toLowerCase();
-    if (!term) return modules;
-    return modules.filter((module) => moduleHaystack(module).includes(term));
-  }, [modules, search]);
+    if (!term) return mergedModules;
+    return mergedModules.filter((module) => moduleHaystack(module).includes(term));
+  }, [mergedModules, search]);
 
   const openStudy = (moduleId: string): void => {
     directoryScrollRef.current = window.scrollY;
@@ -343,12 +492,29 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
     setActiveModuleId(moduleId);
   };
 
+  /* One guard for every in-app way out of an edited module. */
+  const leaveEditing = (): boolean => {
+    const session = useContentEditStore.getState();
+    if (!session.moduleId) return true;
+    if (selectIsDirty(session)) {
+      const proceed = window.confirm(
+        'You have unsaved changes for this module. Leave without saving? Your draft stays on this device.',
+      );
+      if (!proceed) return false;
+      saveDraft(session.moduleId, session.draft);
+    }
+    endEdit();
+    return true;
+  };
+
   const backToModules = (): void => {
+    if (!leaveEditing()) return;
     restoreScrollRef.current = true;
     setActiveModuleId(null);
   };
 
   const goToModule = (moduleId: string): void => {
+    if (!leaveEditing()) return;
     setSearch('');
     setActiveModuleId(moduleId);
   };
@@ -364,6 +530,158 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
     }));
   };
 
+  const startEditing = (): void => {
+    if (!activeModule) return;
+    const saved = moduleOverride;
+    const restored = readDraft(activeModule.id);
+
+    /* A draft from a previous visit is only restored when it differs. */
+    let nextDraft = saved;
+    if (restored && !overridesEqual(restored, saved ?? {})) {
+      if (window.confirm('An unsaved draft for this module exists on this device. Restore it?')) {
+        nextDraft = restored;
+      }
+      /* Declining keeps the draft on disk: the prompt never promised that
+         "No" would delete it, and a shared browser must not lose it. */
+    } else if (restored) {
+      clearDraft(activeModule.id);
+    }
+
+    beginEdit(activeModule.id, moduleVersion, nextDraft, saved);
+  };
+
+  const saveEdits = async (): Promise<void> => {
+    if (!activeModule || !editing) return;
+    const moduleId = activeModule.id;
+    const sentDraft = draft;
+
+    /* Catch an empty or over-long field before the round trip so the message
+       can name where it is. The server validates again. */
+    const validation = moduleOverrideSchema.safeParse(sentDraft);
+    if (!validation.success) {
+      const first = validation.error.issues[0];
+      setEditError(
+        first
+          ? `This can't be saved yet — ${describeValidationIssue(first)}.`
+          : 'This can’t be saved yet — check for empty or over-long fields.',
+      );
+      return;
+    }
+
+    setSaving();
+    try {
+      const result = await saveModuleOverride({
+        track: trackId,
+        moduleId,
+        baseVersion,
+        override: sentDraft,
+      });
+
+      const response = {
+        moduleId,
+        version: result.version,
+        updatedAtISO: result.updatedAtISO,
+        override: sentDraft,
+      };
+      queryClient.setQueryData(contentModuleKey(trackId, moduleId), response);
+      writeModuleCache(trackId, moduleId, response);
+      /* Keep anything typed while the request was in flight. */
+      const keptNewer = setSaved(sentDraft, result.version);
+      if (keptNewer) {
+        saveDraft(moduleId, useContentEditStore.getState().draft);
+      } else {
+        clearDraft(moduleId, sentDraft);
+      }
+      void queryClient.invalidateQueries({ queryKey: contentIndexKey(trackId) });
+    } catch (error) {
+      if (error instanceof ApiError && error.status === 409) {
+        setEditError(
+          'The published content changed on another device. Load the latest text to keep your draft, then save again.',
+          true,
+        );
+      } else if (error instanceof ApiError && error.status === 422) {
+        setEditError('Some text is not allowed — check for empty required fields or over-long entries.');
+      } else if (error instanceof ApiError && (error.status === 413 || error.status === 429)) {
+        setEditError(error.message);
+      } else {
+        setEditError('The save failed. Your edits are still here — try again in a moment.');
+      }
+    }
+  };
+
+  const reloadLatest = async (): Promise<void> => {
+    if (!activeModule) return;
+    const moduleId = activeModule.id;
+    const currentDraft = draft;
+    setSaving();
+    try {
+      const latest = await fetchModuleOverride(trackId, moduleId);
+      const response = latest;
+      queryClient.setQueryData(contentModuleKey(trackId, moduleId), response);
+      writeModuleCache(trackId, moduleId, response);
+      /* Rebase onto the server version without dropping the doctor's text. */
+      beginEdit(moduleId, latest.version, currentDraft, latest.override ?? {});
+      void queryClient.invalidateQueries({ queryKey: contentIndexKey(trackId) });
+    } catch {
+      setEditError('Could not load the latest text. Check your connection and try again.', true);
+    }
+  };
+
+  const discardEdits = (): void => {
+    if (!activeModule) return;
+    clearDraft(activeModule.id);
+    discardDraft();
+  };
+
+  const revertEdits = async (): Promise<void> => {
+    if (!activeModule) return;
+    setSaving();
+    try {
+      const result = await revertModuleOverride(trackId, activeModule.id, baseVersion);
+      const response = {
+        moduleId: activeModule.id,
+        version: result.version,
+        updatedAtISO: result.updatedAtISO,
+        override: null,
+      };
+      queryClient.setQueryData(contentModuleKey(trackId, activeModule.id), response);
+      writeModuleCache(trackId, activeModule.id, response);
+      clearDraft(activeModule.id, draft);
+      void queryClient.invalidateQueries({ queryKey: contentIndexKey(trackId) });
+      endEdit();
+    } catch (error) {
+      if (error instanceof ApiError && error.status === 409) {
+        setEditError(
+          'The published content changed on another device. Nothing was reverted — load the latest text and review your edits.',
+          true,
+        );
+        return;
+      }
+      setEditError(
+        error instanceof ApiError
+          ? error.message
+          : 'The revert failed. Nothing was changed — try again in a moment.',
+      );
+    }
+  };
+
+  const exitEditing = (): void => {
+    if (!activeModule) return;
+    if (isDirty) {
+      const proceed = window.confirm(
+        'You have unsaved changes. Exit edit mode? Your draft stays on this device until you save.',
+      );
+      if (!proceed) return;
+      saveDraft(activeModule.id, draft);
+    }
+    endEdit();
+  };
+
+  /* Editing hides the simulator: its notes-only canvas is what gets saved. */
+  const visibleTabs = editing ? tabs.filter((entry) => entry.id !== 'simulator') : tabs;
+  const currentTab: StudioTabId = activeModule ? (tabsByModule[activeModule.id] ?? 'notes') : 'notes';
+  const activeTab: StudioTabId = editing && currentTab === 'simulator' ? 'notes' : currentTab;
+
   return activeModule ? (
     <motion.div
       key={`study-${activeModule.id}`}
@@ -373,13 +691,18 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
     >
       <ModuleStudyHeader
         module={activeModule}
-        number={moduleNumberOf(modules, activeModule.id)}
+        number={moduleNumberOf(mergedModules, activeModule.id)}
         progress={progressFor(activeModule)}
         theme={theme}
         onBack={backToModules}
       />
 
-      <main className="relative mx-auto max-w-6xl px-4 pb-16 pt-[calc(5rem_+_env(safe-area-inset-top))] sm:pt-[calc(6rem_+_env(safe-area-inset-top))]">
+      <main
+        className={cn(
+          'relative mx-auto max-w-6xl px-4 pb-16 pt-[calc(5rem_+_env(safe-area-inset-top))] sm:pt-[calc(6rem_+_env(safe-area-inset-top))]',
+          editing && 'pb-[calc(var(--module-save-bar-height,7rem)+1rem)]',
+        )}
+      >
         {/* Overview — summary, topic filters, Save Summary to Vault */}
         <section
           className="glass-card overflow-hidden rounded-2xl p-4 sm:p-5 lg:p-6"
@@ -400,6 +723,25 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
                 <span className="text-[9.5px] font-semibold uppercase tracking-[0.16em] text-slate-400 dark:text-slate-500">
                   Module overview
                 </span>
+                {editUnlocked ? (
+                  editing ? (
+                    <span className="ml-auto inline-flex items-center gap-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-2 py-0.5 text-[9px] font-semibold text-indigo-700 dark:border-indigo-400/30 dark:text-indigo-300">
+                      <Pencil className="h-2.5 w-2.5" strokeWidth={2} aria-hidden="true" />
+                      Editing
+                    </span>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={startEditing}
+                      disabled={moduleFetching}
+                      title={moduleFetching ? 'Loading saved edits…' : 'Edit this module'}
+                      className="ml-auto inline-flex items-center gap-1 rounded-full border border-slate-900/[0.08] bg-white/70 px-2.5 py-1 text-[9.5px] font-semibold text-slate-600 transition-colors hover:text-slate-900 disabled:cursor-wait disabled:opacity-50 dark:border-white/[0.1] dark:bg-white/[0.05] dark:text-slate-300 dark:hover:text-white"
+                    >
+                      <Pencil className="h-2.5 w-2.5" strokeWidth={2} aria-hidden="true" />
+                      Edit module
+                    </button>
+                  )
+                ) : null}
               </div>
 
               <p className="mt-2.5 max-w-3xl text-[12.5px] leading-[1.7] text-slate-600 dark:text-slate-300 sm:text-[13.5px]">
@@ -509,17 +851,23 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
           </div>
         </section>
 
+        {editing ? (
+          <EditorProvider value={{ draft, setAt }}>
+            <ModuleDetailsEditor module={activeModule} />
+          </EditorProvider>
+        ) : null}
+
         {/* Segmented mode switcher */}
         <div
           role="tablist"
           aria-label={`${activeModule.title} views`}
           className={cn(
             'relative mt-4 grid gap-0.5 rounded-2xl border border-slate-900/[0.07] bg-white/80 p-1 shadow-sm backdrop-blur-xl dark:border-white/[0.09] dark:bg-slate-950/80 sm:p-1.5',
-            tabs.length === 3 ? 'grid-cols-3' : 'grid-cols-2',
+            visibleTabs.length === 3 ? 'grid-cols-3' : 'grid-cols-2',
           )}
         >
-          {tabs.map((entry) => {
-            const active = (tabsByModule[activeModule.id] ?? 'notes') === entry.id;
+          {visibleTabs.map((entry) => {
+            const active = activeTab === entry.id;
             return (
               <button
                 key={entry.id}
@@ -556,13 +904,14 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
 
         {/* Active tab canvas */}
         <motion.div
-          key={`${activeModule.id}:${tabsByModule[activeModule.id] ?? 'notes'}`}
+          key={`${activeModule.id}:${activeTab}`}
           initial={reduceMotion ? false : { opacity: 0, y: 8, filter: 'blur(4px)' }}
           animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
           transition={withFilterTween({ duration: 0.24, ease: 'easeOut' })}
           className="mt-4"
         >
-          {(tabsByModule[activeModule.id] ?? 'notes') === 'notes' ? (
+          <EditorProvider value={editing ? { draft, setAt } : null}>
+          {activeTab === 'notes' ? (
             <ConceptNotes
               module={activeModule}
               theme={theme}
@@ -571,11 +920,11 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
             />
           ) : null}
 
-          {(tabsByModule[activeModule.id] ?? 'notes') === 'simulator' ? (
+          {activeTab === 'simulator' ? (
             <ModuleSimulator module={activeModule} theme={theme} />
           ) : null}
 
-          {(tabsByModule[activeModule.id] ?? 'notes') === 'flashcards' ? (
+          {activeTab === 'flashcards' ? (
             <div className="space-y-3.5">
               <div className="flex flex-wrap items-center gap-1.5">
                 <span className="inline-flex items-center gap-1 rounded-full border border-emerald-500/25 bg-emerald-500/[0.09] px-2 py-0.5 text-[9px] font-semibold text-emerald-700 dark:text-emerald-300">
@@ -603,6 +952,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
               </div>
             </div>
           ) : null}
+          </EditorProvider>
         </motion.div>
 
         {/* Footer pagination */}
@@ -617,8 +967,8 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
           </button>
 
           {(() => {
-            const index = modules.findIndex((module) => module.id === activeModule.id);
-            const next = index >= 0 ? (modules[index + 1] ?? null) : null;
+            const index = mergedModules.findIndex((module) => module.id === activeModule.id);
+            const next = index >= 0 ? (mergedModules[index + 1] ?? null) : null;
             if (!next) {
               return (
                 <span className="inline-flex items-center gap-1 rounded-full border border-slate-900/[0.06] bg-white/50 px-3 py-1.5 text-[10px] font-medium text-slate-400 dark:border-white/[0.07] dark:bg-white/[0.03] dark:text-slate-500">
@@ -645,6 +995,20 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
           })()}
         </div>
       </main>
+
+      {editing ? (
+        <ModuleSaveBar
+          dirty={isDirty}
+          status={editStatus}
+          error={editError}
+          conflict={editConflict}
+          onSave={() => void saveEdits()}
+          onReloadLatest={() => void reloadLatest()}
+          onDiscard={discardEdits}
+          onRevert={() => void revertEdits()}
+          onExit={exitEditing}
+        />
+      ) : null}
     </motion.div>
   ) : (
     <motion.div
@@ -714,7 +1078,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
               </p>
             </div>
 
-            {modules.length > 0 ? (
+            {mergedModules.length > 0 ? (
               <div className="w-full shrink-0 rounded-2xl border border-slate-900/[0.07] bg-white/60 p-3.5 backdrop-blur-xl dark:border-white/[0.08] dark:bg-white/[0.04] lg:w-[300px]">
               <div className="flex items-center justify-between gap-2">
                 <p className="text-[8.5px] font-semibold uppercase tracking-[0.14em] text-slate-400 dark:text-slate-500">
@@ -735,7 +1099,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
               </div>
               <dl className="mt-3 grid grid-cols-3 gap-2">
                 {[
-                  { label: 'Modules', value: modules.length },
+                  { label: 'Modules', value: mergedModules.length },
                   { label: 'Cards', value: totalCards },
                   { label: 'MCQs', value: totalMcqs },
                 ].map((stat) => (
@@ -807,7 +1171,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
               </div>
             </div>
 
-            {modules.length > 0 ? (
+            {mergedModules.length > 0 ? (
               <div className="relative mt-4">
                 <Search
                   className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400"
@@ -856,7 +1220,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
             </div>
           ) : null}
 
-          {modules.length === 0 ? (
+          {mergedModules.length === 0 ? (
             <DirectoryEmpty trackId={trackId} />
           ) : filtered.length === 0 ? (
             <div className="px-4 py-12 text-center">
@@ -882,7 +1246,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
               {filtered.map((module, index) => {
                 const progress = progressFor(module);
                 const percent = Math.round(progress * 100);
-                const number = moduleNumberOf(modules, module.id);
+                const number = moduleNumberOf(mergedModules, module.id);
                 return (
                   <article
                     key={module.id}

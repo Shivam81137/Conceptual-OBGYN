@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Check, Layers3, RotateCcw, Sparkles, Zap } from 'lucide-react';
 import { useStudioStore } from '@/store/useStudioStore';
+import { useEditor } from '@/components/studio/editor/EditorContext';
+import { FlashcardEditorList } from '@/components/studio/editor/FlashcardEditorList';
 import { cn } from '@/lib/utils';
 import type { FlashcardRating, StudioModule, StudioTrackTheme } from '@/data/studio';
 
@@ -55,6 +57,7 @@ export function FlashcardDeck({ module, theme }: FlashcardDeckProps): JSX.Elemen
   const ratings = useStudioStore((state) => state.cardRatings);
   const rateCard = useStudioStore((state) => state.rateCard);
   const resetCards = useStudioStore((state) => state.resetCards);
+  const editor = useEditor();
 
   const cards = module.flashcards;
   const card = cards[Math.min(index, cards.length - 1)];
@@ -71,6 +74,10 @@ export function FlashcardDeck({ module, theme }: FlashcardDeckProps): JSX.Elemen
     },
     [],
   );
+
+  if (editor) {
+    return <FlashcardEditorList module={module} theme={theme} />;
+  }
 
   if (!card) {
     return <p className="text-[12px] text-slate-500">No flashcards in this module yet.</p>;

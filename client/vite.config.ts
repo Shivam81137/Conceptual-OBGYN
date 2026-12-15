@@ -2,6 +2,7 @@ import { defineConfig, type PluginOption } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import { fileURLToPath, URL } from 'node:url';
+import { contentApiPlugin } from './dev/content-api';
 
 const API_PROXY_TARGET = process.env.VITE_API_PROXY_TARGET ?? 'http://localhost:5000';
 
@@ -116,6 +117,12 @@ export default defineConfig(({ mode }) => {
     }),
   ];
 
+  if (isDev) {
+    /* Serves /api/content from a local file store so edit + save can be tested
+       without Vercel Blob. The production build never includes this plugin. */
+    plugins.push(contentApiPlugin({ directory: fileURLToPath(new URL('./.data', import.meta.url)) }));
+  }
+
   return {
     plugins,
     resolve: {
@@ -134,6 +141,8 @@ export default defineConfig(({ mode }) => {
           target: API_PROXY_TARGET,
           changeOrigin: true,
           secure: false,
+          /* `/api/content` is served by the local content plugin, not Render. */
+          bypass: (req) => (req.url?.startsWith('/api/content') ? req.url : undefined),
         },
       },
     },
