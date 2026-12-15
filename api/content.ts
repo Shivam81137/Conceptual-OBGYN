@@ -289,26 +289,47 @@ const handler = (): ReturnType<typeof createContentHandler> => {
 };
 
 export default async function contentEndpoint(req: VercelRequest, res: VercelResponse): Promise<void> {
-  await handler()(
-    {
-      method: req.method,
-      query: req.query as Record<string, string | string[] | undefined>,
-      headers: req.headers as Record<string, string | string[] | undefined>,
-      body: req.body as unknown,
-    },
-    {
-      get statusCode() {
-        return res.statusCode;
+  try {
+    await handler()(
+      {
+        method: req.method,
+        query: req.query as Record<string, string | string[] | undefined>,
+        headers: req.headers as Record<string, string | string[] | undefined>,
+        body: req.body as unknown,
       },
-      set statusCode(value: number) {
-        res.statusCode = value;
+      {
+        get statusCode() {
+          return res.statusCode;
+        },
+        set statusCode(value: number) {
+          res.statusCode = value;
+        },
+        setHeader: (name, value) => {
+          res.setHeader(name, value);
+        },
+        end: (chunk?: string) => {
+          res.end(chunk);
+        },
       },
-      setHeader: (name, value) => {
-        res.setHeader(name, value);
-      },
-      end: (chunk?: string) => {
-        res.end(chunk);
-      },
-    },
-  );
+    );
+  } catch (error) {
+    /* Storage configuration/import failures must still produce our JSON
+       envelope rather than Vercel's generic FUNCTION_INVOCATION_FAILED. */
+    console.error('[api/content] endpoint failed before handling', error);
+    if (!res.headersSent) {
+      res.statusCode = 500;
+      res.setHeader('content-type', 'application/json; charset=utf-8');
+      res.setHeader('cache-control', 'no-store');
+    }
+    res.end(
+      JSON.stringify({
+        success: false,
+        requestId: 'api-error',
+        error: {
+          code: 'INTERNAL_ERROR',
+          message: 'The content service is temporarily unavailable. Try again in a moment.',
+        },
+      }),
+    );
+  }
 }

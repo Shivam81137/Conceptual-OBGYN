@@ -35,17 +35,6 @@ const isPreconditionFailure = (error: unknown): boolean =>
   error instanceof BlobPreconditionFailedError ||
   (error instanceof BlobError && /precondition|exist|overwrite/i.test(error.message));
 
-function assertConfigured(): void {
-  const hasToken = Boolean(process.env.BLOB_READ_WRITE_TOKEN);
-  const hasStore = Boolean(process.env.BLOB_STORE_ID);
-  // `VERCEL` is always set on a deployment; the SDK resolves OIDC itself there.
-  if (hasToken || hasStore || Boolean(process.env.VERCEL)) return;
-  throw new Error(
-    'Content storage is not configured. Connect a private Vercel Blob store to this project ' +
-      '(BLOB_STORE_ID + OIDC) or set BLOB_READ_WRITE_TOKEN.',
-  );
-}
-
 function defaultClient(): BlobClient {
   return {
     get: async (pathname, options) => {
@@ -63,7 +52,6 @@ async function readText(result: BlobReadResult): Promise<string> {
 }
 
 export function createBlobContentStore(deps?: BlobClient): ContentStore {
-  if (!deps) assertConfigured();
   const client = deps ?? defaultClient();
 
   return {
