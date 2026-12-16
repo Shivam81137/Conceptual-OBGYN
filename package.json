@@ -18,7 +18,7 @@
     "build:client": "npm run build --workspace @conceptual-obgyn/client",
     "build:server": "npm run build --workspace @conceptual-obgyn/server",
     "typecheck": "npm run typecheck --workspace @conceptual-obgyn/client && npm run typecheck --workspace @conceptual-obgyn/server && npm run typecheck:api",
-    "typecheck:api": "tsc -p api/tsconfig.json --noEmit",
+    "typecheck:api": "tsc -p tsconfig.api.json --noEmit",
     "test": "vitest run",
     "preview": "npm run preview --workspace @conceptual-obgyn/client",
     "start": "npm run start --workspace @conceptual-obgyn/server",
