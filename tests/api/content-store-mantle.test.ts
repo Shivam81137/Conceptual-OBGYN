@@ -35,6 +35,20 @@ class MemoryMantleClient implements MantleClient {
 const createStore = (client: MemoryMantleClient) =>
   createMantleContentStore({ client, namespace: 'test-namespace' });
 
+const saveTrack = (
+  store: ReturnType<typeof createStore>,
+  track: 'NEET_PG' | 'NEET_UG',
+  moduleId: string,
+  override: Record<string, unknown>,
+  baseVersion: number,
+) =>
+  writeModuleOverride(store, {
+    track,
+    moduleId,
+    baseVersion,
+    override,
+  });
+
 const save = (
   store: ReturnType<typeof createStore>,
   moduleId: string,
@@ -60,7 +74,25 @@ describe('Mantle content store', () => {
 
     expect(index.version).toBe(1);
     expect(index.modules.m1.title).toBe('Edited TORCH');
-    expect(client.gets).toEqual(['meta']);
+    expect(client.gets).toEqual(['NEET_PG/meta']);
+  });
+
+  it('keeps PG and UG edits, versions and module lookup isolated', async () => {
+    const client = new MemoryMantleClient();
+    const store = createStore(client);
+
+    await saveTrack(store, 'NEET_PG', 'shared-id', { title: 'PG only' }, 0);
+
+    const ugIndex = await getContentIndex(store, 'NEET_UG');
+    const ugModule = await getModuleOverride(store, 'NEET_UG', 'shared-id');
+    const pgModule = await getModuleOverride(store, 'NEET_PG', 'shared-id');
+
+    expect(ugIndex.version).toBe(0);
+    expect(ugIndex.modules).toEqual({});
+    expect(ugModule.override).toBeNull();
+    expect(ugModule.version).toBe(0);
+    expect(pgModule.override).toEqual({ title: 'PG only' });
+    expect(pgModule.version).toBe(1);
   });
 
   it('reads one module with the index version and no unrelated module bodies', async () => {
@@ -75,7 +107,7 @@ describe('Mantle content store', () => {
 
     expect(response.version).toBe(2);
     expect(response.override).toEqual({ title: 'Edited FGR' });
-    expect(client.gets.sort()).toEqual(['m/m2', 'meta']);
+    expect(client.gets.sort()).toEqual(['NEET_PG/m/m2', 'NEET_PG/meta']);
   });
 
   it('keeps earlier module edits when a second module is saved', async () => {
@@ -101,7 +133,7 @@ describe('Mantle content store', () => {
     const index = await getContentIndex(store, 'NEET_PG');
     expect(result.version).toBe(2);
     expect(index.modules).toEqual({});
-    expect(client.entries.has('m/m1')).toBe(false);
+    expect(client.entries.has('NEET_PG/m/m1')).toBe(false);
   });
 
   it('rejects a stale base version without changing the stored document', async () => {

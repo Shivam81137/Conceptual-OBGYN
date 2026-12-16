@@ -67,8 +67,9 @@ const metaSchema = z
   .strict();
 type MantleMeta = z.infer<typeof metaSchema>;
 
-const metaPath = 'meta';
-const modulePath = (moduleId: string): string => `m/${encodeURIComponent(moduleId)}`;
+const metaPath = (track: TrackId): string => `${track}/meta`;
+const modulePath = (track: TrackId, moduleId: string): string =>
+  `${track}/m/${encodeURIComponent(moduleId)}`;
 
 function createHttpClient(namespace: string): MantleClient {
   const root = `${API_ROOT}/${encodeURIComponent(namespace)}`;
@@ -151,8 +152,8 @@ export function createMantleContentStore(options: MantleStoreOptions = {}): Cont
     throw error;
   };
 
-  const readMeta = async (): Promise<MantleMeta | null> => {
-    const entry = await client.get(metaPath);
+  const readMeta = async (track: TrackId): Promise<MantleMeta | null> => {
+    const entry = await client.get(metaPath(track));
     if (!entry) return null;
     const parsed = metaSchema.safeParse(entry.value);
     if (!parsed.success) {
@@ -161,8 +162,11 @@ export function createMantleContentStore(options: MantleStoreOptions = {}): Cont
     return parsed.data;
   };
 
-  const readModuleEntry = async (moduleId: string): Promise<StoredModuleOverride | null> => {
-    const entry = await client.get(modulePath(moduleId));
+  const readModuleEntry = async (
+    track: TrackId,
+    moduleId: string,
+  ): Promise<StoredModuleOverride | null> => {
+    const entry = await client.get(modulePath(track, moduleId));
     if (!entry) return null;
     const parsed = storedModuleOverrideSchema.safeParse(entry.value);
     if (!parsed.success) {
@@ -172,25 +176,26 @@ export function createMantleContentStore(options: MantleStoreOptions = {}): Cont
   };
 
   const putModuleEntry = async (
+    track: TrackId,
     moduleId: string,
     stored: StoredModuleOverride,
   ): Promise<void> => {
     try {
-      await client.set(modulePath(moduleId), stored);
+      await client.set(modulePath(track, moduleId), stored);
     } catch (error) {
       return writeError(error);
     }
   };
 
-  const removeModuleEntry = async (moduleId: string): Promise<void> => {
+  const removeModuleEntry = async (track: TrackId, moduleId: string): Promise<void> => {
     try {
-      await client.remove(modulePath(moduleId));
+      await client.remove(modulePath(track, moduleId));
     } catch (error) {
       return writeError(error);
     }
   };
 
-  const putMeta = async (doc: TrackContentDoc): Promise<void> => {
+  const putMeta = async (track: TrackId, doc: TrackContentDoc): Promise<void> => {
     const modules: Record<string, ContentIndexEntry> = {};
     for (const [moduleId, stored] of Object.entries(doc.modules)) {
       modules[moduleId] = indexEntryFromStored(stored);
@@ -201,41 +206,47 @@ export function createMantleContentStore(options: MantleStoreOptions = {}): Cont
       modules,
     };
     try {
-      await client.set(metaPath, metaSchema.parse(meta));
+      await client.set(metaPath(track), metaSchema.parse(meta));
     } catch (error) {
       return writeError(error);
     }
   };
 
+  const readTrack = async (track: TrackId): Promise<TrackContentDoc | null> => {
+    const meta = await readMeta(track);
+    if (!meta) return null;
+
+    const entries = await Promise.all(
+      Object.keys(meta.modules).map(async (moduleId) => {
+        const stored = await readModuleEntry(track, moduleId);
+        return [moduleId, stored] as const;
+      }),
+    );
+
+    const modules: Record<string, StoredModuleOverride> = {};
+    for (const [moduleId, stored] of entries) {
+      if (stored) modules[moduleId] = { ...stored, updatedAtISO: meta.modules[moduleId].updatedAtISO };
+    }
+
+    const doc: TrackContentDoc = {
+      version: meta.version,
+      updatedAtISO: meta.updatedAtISO,
+      modules,
+    };
+    lastRead.set(track, doc);
+    return doc;
+  };
+
   return {
     async read(track) {
-      const meta = await readMeta();
-      if (!meta) return null;
-
-      const entries = await Promise.all(
-        Object.keys(meta.modules).map(async (moduleId) => {
-          const stored = await readModuleEntry(moduleId);
-          return [moduleId, stored] as const;
-        }),
-      );
-
-      const modules: Record<string, StoredModuleOverride> = {};
-      for (const [moduleId, stored] of entries) {
-        if (stored) modules[moduleId] = { ...stored, updatedAtISO: meta.modules[moduleId].updatedAtISO };
-      }
-
-      const doc: TrackContentDoc = {
-        version: meta.version,
-        updatedAtISO: meta.updatedAtISO,
-        modules,
-      };
-      lastRead.set(track, doc);
-      return { doc, etag: String(meta.version) };
+      const doc = await readTrack(track);
+      if (!doc) return null;
+      return { doc, etag: String(doc.version) };
     },
 
     async write(track, next) {
-      const previous = lastRead.get(track) ?? (await this.read(track))?.doc ?? emptyTrackDoc();
-      const latest = await readMeta();
+      const previous = lastRead.get(track) ?? (await readTrack(track)) ?? emptyTrackDoc();
+      const latest = await readMeta(track);
       if ((latest?.version ?? 0) !== previous.version) {
         throw new ContentStoreConflictError();
       }
@@ -245,18 +256,18 @@ export function createMantleContentStore(options: MantleStoreOptions = {}): Cont
         const before = previous.modules[moduleId];
         const after = next.modules[moduleId];
         if (!after) {
-          if (before) await removeModuleEntry(moduleId);
+          if (before) await removeModuleEntry(track, moduleId);
         } else if (!sameModule(before, after)) {
-          await putModuleEntry(moduleId, after);
+          await putModuleEntry(track, moduleId, after);
         }
       }
 
-      await putMeta(next);
+      await putMeta(track, next);
       lastRead.set(track, structuredClone(next));
     },
 
-    async readIndex(_track): Promise<ContentIndexSnapshot | null> {
-      const meta = await readMeta();
+    async readIndex(track): Promise<ContentIndexSnapshot | null> {
+      const meta = await readMeta(track);
       if (!meta) return null;
       return {
         version: meta.version,
@@ -265,10 +276,10 @@ export function createMantleContentStore(options: MantleStoreOptions = {}): Cont
       };
     },
 
-    async readModule(_track, moduleId): Promise<ContentModuleSnapshot | null> {
-      const meta = await readMeta();
+    async readModule(track, moduleId): Promise<ContentModuleSnapshot | null> {
+      const meta = await readMeta(track);
       if (!meta) return null;
-      const stored = meta.modules[moduleId] ? await readModuleEntry(moduleId) : null;
+      const stored = meta.modules[moduleId] ? await readModuleEntry(track, moduleId) : null;
       return {
         version: meta.version,
         updatedAtISO: meta.updatedAtISO,
