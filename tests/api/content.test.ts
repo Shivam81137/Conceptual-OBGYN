@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import type { TrackContentDoc } from '../../client/src/types/content';
-import { ContentStoreConflictError, emptyTrackDoc, type ContentStore } from '../../api/content-core';
+import { ContentStoreConflictError, emptyTrackDoc, type ContentStore } from '../../content-api/content-core';
 import {
   createContentHandler,
   type ContentRequestLike,
   type ContentResponseLike,
-} from '../../api/content';
+} from '../../content-api/content';
 
 class FakeStore implements ContentStore {
   doc: TrackContentDoc = emptyTrackDoc();

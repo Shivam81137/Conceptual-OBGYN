@@ -15,7 +15,8 @@
     "dev:client": "npm run dev --workspace @conceptual-obgyn/client",
     "dev:server": "npm run dev --workspace @conceptual-obgyn/server",
     "build": "npm run build --workspace @conceptual-obgyn/client && npm run build --workspace @conceptual-obgyn/server",
-    "build:client": "npm run build --workspace @conceptual-obgyn/client",
+    "build:api": "node scripts/build-content-api.mjs",
+    "build:client": "npm run build:api && npm run build --workspace @conceptual-obgyn/client",
     "build:server": "npm run build --workspace @conceptual-obgyn/server",
     "typecheck": "npm run typecheck --workspace @conceptual-obgyn/client && npm run typecheck --workspace @conceptual-obgyn/server && npm run typecheck:api",
     "typecheck:api": "tsc -p tsconfig.api.json --noEmit",
@@ -29,6 +30,7 @@
   "devDependencies": {
     "@vercel/node": "^40.0.0",
     "concurrently": "^9.1.2",
+    "esbuild": "^0.28.2",
     "vitest": "^2.1.9"
   },
   "dependencies": {

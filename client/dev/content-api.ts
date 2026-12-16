@@ -1,6 +1,6 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import type { Plugin } from 'vite';
-import { createContentHandler, MAX_BODY_BYTES, type ContentRequestLike } from '../../api/content';
+import { createContentHandler, MAX_BODY_BYTES, type ContentRequestLike } from '../../content-api/content';
 import { createFileContentStore } from './content-file-store';
 
 /**

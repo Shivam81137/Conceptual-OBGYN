@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { BlobPreconditionFailedError } from '@vercel/blob';
-import { ContentStoreConflictError } from '../../api/content-core';
-import { createBlobContentStore, type BlobClient } from '../../api/content-store-blob';
+import { ContentStoreConflictError } from '../../content-api/content-core';
+import { createBlobContentStore, type BlobClient } from '../../content-api/content-store-blob';
 import type { TrackContentDoc } from '../../client/src/types/content';
 
 const doc: TrackContentDoc = {

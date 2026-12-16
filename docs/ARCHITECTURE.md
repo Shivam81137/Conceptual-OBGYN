@@ -37,7 +37,7 @@ studio/
 The curated corpus stays the source of truth and the offline fallback. A doctor's
 edits live beside it as one JSON document per track in a private Vercel Blob store
 (`content/<TRACK>.json`), read and written through the same-origin serverless
-function `api/content.ts`. Under `vite dev`, `client/dev/` serves the same contract
+function `content-api/content.ts`, bundled to `api/content.js` by `npm run build:api` (part of `build:client`). Under `vite dev`, `client/dev/` serves the same contract
 from `client/.data/` (git-ignored), so no cloud storage is needed locally. The
 client fetches a small index for directory cards and one module override on open,
 then merges bundle → index entry → module override in

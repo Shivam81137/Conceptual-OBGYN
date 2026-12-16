@@ -3,7 +3,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { trackContentDocSchema, type TrackContentDoc } from '../src/types/content';
 import type { TrackId } from '../src/types/tracks';
-import { ContentStoreConflictError, type ContentStore } from '../../api/content-core';
+import { ContentStoreConflictError, type ContentStore } from '../../content-api/content-core';
 
 /**
  * Dev-only file store. Mirrors the Blob adapter's contract so the whole editor

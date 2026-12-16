@@ -11,7 +11,7 @@ import {
   getModuleOverride,
   writeModuleOverride,
   type ContentStore,
-} from '../../api/content-core';
+} from '../../content-api/content-core';
 
 class InMemoryStore implements ContentStore {
   doc: TrackContentDoc | null = null;

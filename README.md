@@ -126,7 +126,8 @@ Edits are stored as one JSON override per track at `content/NEET_PG.json` / `con
 | `npm run dev` | Client + API concurrently (Vite proxying `/api` → `:5000`) |
 | `npm run dev:client` / `dev:server` | Workspace shortcuts |
 | `npm run build` | Type-checked production build of both workspaces |
-| `npm run build:client` / `build:server` | Workspace builds |
+| `npm run build:client` / `build:server` | Workspace builds (`build:client` also regenerates `api/content.js`) |
+| `npm run build:api` | Bundle `content-api/content.ts` into `api/content.js` for Vercel |
 | `npm run typecheck` | Strict TypeScript check for both workspaces |
 | `npm run preview` | Preview the built PWA (`:4173`) |
 | `npm start` | Start the compiled Express API |

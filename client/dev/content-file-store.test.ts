@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import type { TrackContentDoc } from '../src/types/content';
-import { ContentStoreConflictError } from '../../api/content-core';
+import { ContentStoreConflictError } from '../../content-api/content-core';
 import { createFileContentStore } from './content-file-store';
 
 const docAt = (version: number): TrackContentDoc => ({

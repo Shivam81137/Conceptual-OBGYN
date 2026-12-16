@@ -48,7 +48,7 @@ Defence in depth that does **not** act as a gate:
 - Every module can be reverted to its curated text from the UI, and the curated
   text always ships in the bundle, so recovery is one click.
 
-Rotating or adding a key later is a small change confined to `api/content.ts`.
+Rotating or adding a key later is a small change confined to `content-api/content.ts`.
 
 ## 3. Architecture
 
@@ -59,7 +59,7 @@ Browser (Vercel static build)
   ├─ POST /api/content        (x-content-key)     → save one module
   └─ DELETE /api/content?...  (x-content-key)     → revert one module
 
-Vercel Function  api/content.ts  (Node runtime)
+Vercel Function  api/content.js  (bundled from content-api/content.ts)
   └─ @vercel/blob (private store, OIDC credentials)
        └─ content/<track>.json
           { version, updatedAtISO, modules: { [moduleId]: ModuleOverride } }
@@ -78,7 +78,7 @@ the `/api/v1/*` and SPA rewrites, so `/api/content` resolves to the function.
 ## 4. Data contract
 
 Single source of truth: `client/src/types/content.ts` (zod + TS types), imported
-by the client, `api/content.ts` and the Vite dev middleware.
+by the client, `content-api/content.ts` and the Vite dev middleware.
 
 ```ts
 type StringTriple = [string, string, string, string];
@@ -282,8 +282,9 @@ fail with a retryable error.
 ## 11. File map
 
 ```
-api/content.ts                         Vercel function (new)
-api/tsconfig.json                      typecheck for the function (new)
+content-api/content.ts                 Vercel function source (new)
+api/content.js                         bundled function output (built)
+tsconfig.api.json                      typecheck for the function (new)
 client/src/types/content.ts            contract (new)
 client/src/api/content.ts              same-origin fetches (new)
 client/src/api/useContentOverrides.ts  React Query hooks (new)
