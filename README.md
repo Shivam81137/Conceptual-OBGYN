@@ -103,17 +103,17 @@ npm start          # run the compiled API on :5000
 
 **API routing:** The client calls the Render API directly; `vercel.json` rewrites `/api/v1/:path*` to Render so older cached bundles and direct links keep working. Override with `VITE_API_BASE_URL` if the API moves.
 
-### Doctor content editing (one-time setup)
+### Doctor content editing
 
-The deployed site lets a doctor correct module text in place — no code, no local build, no account.
+The deployed site lets a doctor correct module text in place — no code, no local build, no account, no setup.
 
-1. In the Vercel dashboard open **Storage → Create Database → Blob**, choose **Private** access, and connect the store to this project (Production and Preview). New stores authenticate through `BLOB_STORE_ID` plus Vercel OIDC; older stores use `BLOB_READ_WRITE_TOKEN`. Both are read automatically — no other variable is required. Redeploy once after connecting.
+1. By default, edits are stored in a hosted MantleDB namespace (`conceptual-obgyn-content-7f3a9c2e`) so every device opening the same deployment sees the same published text immediately. Each track and each module has its own record; saves advance a shared per-track version and stale saves are rejected with a conflict prompt.
 2. Send the doctor the unlock link for their track:
    - PG: `https://<your-deployment>/track/pg?edit=1`
    - UG: `https://<your-deployment>/track/ug?edit=1`
 3. The link reveals an **Edit module** button. Edits are saved per module with **Save**, **Discard**, or **Revert**. The unlock is remembered in that browser, so the doctor can return to the plain URL afterwards. To relock a shared browser, open the same link with `?edit=0` instead.
 
-Edits are stored as one JSON override per track at `content/NEET_PG.json` / `content/NEET_UG.json` in the private Blob store, then merged over the bundled modules. This version edits existing text (headings, notes, tables, flashcards, MCQs) only; adding, removing or reordering modules still needs a code change.
+Edits are stored as overrides and merged over the bundled modules. This version edits existing text (headings, notes, tables, flashcards, MCQs) only; adding, removing or reordering modules still needs a code change. To switch to a private Vercel Blob store instead, connect the store (**Storage → Create Database → Blob**, private access) so `BLOB_STORE_ID` or `BLOB_READ_WRITE_TOKEN` exists, or set `CONTENT_STORE=blob`; `CONTENT_STORE=mantle` forces the hosted store even when Blob credentials exist. Redeploy after changing the choice.
 
 > **Warning — the save endpoint is open.** `/api/content` accepts writes without a password so the doctor needs no account. It validates shape, caps request size, rejects cross-origin browser writes and rate-limits saves, but none of that is access control. Share the deployment only with people who should edit, and use Vercel **Deployment Protection** (or add auth) if the site must be public.
 
