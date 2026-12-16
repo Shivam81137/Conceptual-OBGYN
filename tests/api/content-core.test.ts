@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import type { TrackId } from '../client/src/types/tracks';
-import type { TrackContentDoc } from '../client/src/types/content';
+import type { TrackId } from '../../client/src/types/tracks';
+import type { TrackContentDoc } from '../../client/src/types/content';
 import {
   ContentConflictError,
   ContentStoreConflictError,
@@ -11,7 +11,7 @@ import {
   getModuleOverride,
   writeModuleOverride,
   type ContentStore,
-} from './content-core';
+} from '../../api/content-core';
 
 class InMemoryStore implements ContentStore {
   doc: TrackContentDoc | null = null;
