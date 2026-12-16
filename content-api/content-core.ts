@@ -56,10 +56,30 @@ export interface ContentStoreSnapshot {
   etag: string | null;
 }
 
+/** Directory projection without loading every module body. */
+export interface ContentIndexSnapshot {
+  version: number;
+  updatedAtISO: string;
+  modules: Record<string, ContentIndexEntry>;
+}
+
+/** One module plus the track version, without loading unrelated modules. */
+export interface ContentModuleSnapshot {
+  version: number;
+  updatedAtISO: string;
+  override: StoredModuleOverride | null;
+}
+
 export interface ContentStore {
   read(track: TrackId): Promise<ContentStoreSnapshot | null>;
   /** Must throw `ContentStoreConflictError` when `etag` is stale. */
   write(track: TrackId, doc: TrackContentDoc, etag: string | null): Promise<void>;
+  /**
+   * Optional fast paths for stores that keep modules in separate records.
+   * The Blob/file stores keep one document per track and omit these.
+   */
+  readIndex?(track: TrackId): Promise<ContentIndexSnapshot | null>;
+  readModule?(track: TrackId, moduleId: string): Promise<ContentModuleSnapshot | null>;
 }
 
 const EPOCH = new Date(0).toISOString();
@@ -94,6 +114,16 @@ function overrideOf(stored: StoredModuleOverride): ModuleOverride {
 }
 
 export async function getContentIndex(store: ContentStore, track: TrackId): Promise<ContentIndex> {
+  if (store.readIndex) {
+    const index = await store.readIndex(track);
+    return {
+      track,
+      version: index?.version ?? 0,
+      updatedAtISO: index?.updatedAtISO ?? EPOCH,
+      modules: index?.modules ?? {},
+    };
+  }
+
   const { doc } = await loadDoc(store, track);
   const modules: Record<string, ContentIndexEntry> = {};
   for (const [moduleId, stored] of Object.entries(doc.modules)) {
@@ -107,6 +137,16 @@ export async function getModuleOverride(
   track: TrackId,
   moduleId: string,
 ): Promise<ModuleOverrideResponse> {
+  if (store.readModule) {
+    const snapshot = await store.readModule(track, moduleId);
+    return {
+      moduleId,
+      version: snapshot?.version ?? 0,
+      updatedAtISO: snapshot?.updatedAtISO ?? EPOCH,
+      override: snapshot?.override ? overrideOf(snapshot.override) : null,
+    };
+  }
+
   const { doc } = await loadDoc(store, track);
   const stored = doc.modules[moduleId];
   return {

@@ -4231,13 +4231,13 @@ var contentIndexSchema = external_exports.object({
   updatedAtISO: external_exports.string().datetime(),
   modules: external_exports.record(entryId, contentIndexEntrySchema)
 }).strict();
+var storedModuleOverrideSchema = moduleOverrideSchema.extend({
+  updatedAtISO: external_exports.string().datetime()
+});
 var trackContentDocSchema = external_exports.object({
   version: external_exports.number().int().nonnegative(),
   updatedAtISO: external_exports.string().datetime(),
-  modules: external_exports.record(
-    entryId,
-    moduleOverrideSchema.extend({ updatedAtISO: external_exports.string().datetime() })
-  )
+  modules: external_exports.record(entryId, storedModuleOverrideSchema)
 }).strict();
 var moduleOverrideResponseSchema = external_exports.object({
   moduleId: entryId,
@@ -4304,6 +4304,15 @@ function overrideOf(stored) {
   return override;
 }
 async function getContentIndex(store, track) {
+  if (store.readIndex) {
+    const index = await store.readIndex(track);
+    return {
+      track,
+      version: index?.version ?? 0,
+      updatedAtISO: index?.updatedAtISO ?? EPOCH,
+      modules: index?.modules ?? {}
+    };
+  }
   const { doc } = await loadDoc(store, track);
   const modules = {};
   for (const [moduleId, stored] of Object.entries(doc.modules)) {
@@ -4312,6 +4321,15 @@ async function getContentIndex(store, track) {
   return { track, version: doc.version, updatedAtISO: doc.updatedAtISO, modules };
 }
 async function getModuleOverride(store, track, moduleId) {
+  if (store.readModule) {
+    const snapshot = await store.readModule(track, moduleId);
+    return {
+      moduleId,
+      version: snapshot?.version ?? 0,
+      updatedAtISO: snapshot?.updatedAtISO ?? EPOCH,
+      override: snapshot?.override ? overrideOf(snapshot.override) : null
+    };
+  }
   const { doc } = await loadDoc(store, track);
   const stored = doc.modules[moduleId];
   return {
@@ -4442,6 +4460,212 @@ function createBlobContentStore(deps) {
       }
     }
   };
+}
+
+// content-api/content-store-mantle.ts
+var DEFAULT_NAMESPACE = "conceptual-obgyn-content-7f3a9c2e";
+var API_ROOT = "https://mantledb.sh/v2";
+var MantleRequestError = class extends Error {
+  status;
+  constructor(status, message) {
+    super(message);
+    this.name = "MantleRequestError";
+    this.status = status;
+  }
+};
+var metaSchema = external_exports.object({
+  version: external_exports.number().int().nonnegative(),
+  updatedAtISO: external_exports.string().datetime(),
+  modules: external_exports.record(external_exports.string(), contentIndexEntrySchema)
+}).strict();
+var metaPath = "meta";
+var modulePath = (moduleId) => `m/${encodeURIComponent(moduleId)}`;
+function createHttpClient(namespace) {
+  const root = `${API_ROOT}/${encodeURIComponent(namespace)}`;
+  const request = async (method, path, body) => {
+    const response = await fetch(`${root}/${path}`, {
+      method,
+      signal: AbortSignal.timeout(8e3),
+      headers: {
+        accept: "application/json",
+        ...body === void 0 ? {} : { "content-type": "application/json" }
+      },
+      ...body === void 0 ? {} : { body: JSON.stringify(body) }
+    });
+    if (response.status === 404) return null;
+    if (!response.ok) {
+      throw new MantleRequestError(
+        response.status,
+        `Hosted content store rejected ${method} ${path} with ${response.status}.`
+      );
+    }
+    return response;
+  };
+  return {
+    async get(path) {
+      const response = await request("GET", path);
+      if (!response) return null;
+      let value;
+      try {
+        value = await response.json();
+      } catch {
+        throw new MantleRequestError(500, "Hosted content store returned invalid JSON.");
+      }
+      return { value, etag: response.headers.get("etag") };
+    },
+    async set(path, value) {
+      await request("POST", path, value);
+    },
+    async remove(path) {
+      await request("DELETE", path);
+    }
+  };
+}
+function indexEntryFromStored(stored) {
+  const { updatedAtISO, ...override } = stored;
+  return contentIndexEntrySchema.parse({
+    ...override.title !== void 0 ? { title: override.title } : {},
+    ...override.shortTitle !== void 0 ? { shortTitle: override.shortTitle } : {},
+    ...override.summary !== void 0 ? { summary: override.summary } : {},
+    ...override.tagline !== void 0 ? { tagline: override.tagline } : {},
+    ...override.weightage !== void 0 ? { weightage: override.weightage } : {},
+    ...override.sourceTag !== void 0 ? { sourceTag: override.sourceTag } : {},
+    updatedAtISO
+  });
+}
+var sameModule = (left, right) => JSON.stringify(left) === JSON.stringify(right);
+function createMantleContentStore(options = {}) {
+  const namespace = options.namespace ?? DEFAULT_NAMESPACE;
+  const client = options.client ?? createHttpClient(namespace);
+  const lastRead = /* @__PURE__ */ new Map();
+  const writeError = (error) => {
+    if (error instanceof MantleRequestError && error.status === 413) {
+      throw new ContentValidationError(
+        "This edit is too large for the hosted content store. Shorten it and try again."
+      );
+    }
+    throw error;
+  };
+  const readMeta = async () => {
+    const entry = await client.get(metaPath);
+    if (!entry) return null;
+    const parsed = metaSchema.safeParse(entry.value);
+    if (!parsed.success) {
+      throw new Error("Stored content index does not match the content contract.");
+    }
+    return parsed.data;
+  };
+  const readModuleEntry = async (moduleId) => {
+    const entry = await client.get(modulePath(moduleId));
+    if (!entry) return null;
+    const parsed = storedModuleOverrideSchema.safeParse(entry.value);
+    if (!parsed.success) {
+      throw new Error(`Stored override for ${moduleId} does not match the content contract.`);
+    }
+    return parsed.data;
+  };
+  const putModuleEntry = async (moduleId, stored) => {
+    try {
+      await client.set(modulePath(moduleId), stored);
+    } catch (error) {
+      return writeError(error);
+    }
+  };
+  const removeModuleEntry = async (moduleId) => {
+    try {
+      await client.remove(modulePath(moduleId));
+    } catch (error) {
+      return writeError(error);
+    }
+  };
+  const putMeta = async (doc) => {
+    const modules = {};
+    for (const [moduleId, stored] of Object.entries(doc.modules)) {
+      modules[moduleId] = indexEntryFromStored(stored);
+    }
+    const meta = {
+      version: doc.version,
+      updatedAtISO: doc.updatedAtISO,
+      modules
+    };
+    try {
+      await client.set(metaPath, metaSchema.parse(meta));
+    } catch (error) {
+      return writeError(error);
+    }
+  };
+  return {
+    async read(track) {
+      const meta = await readMeta();
+      if (!meta) return null;
+      const entries = await Promise.all(
+        Object.keys(meta.modules).map(async (moduleId) => {
+          const stored = await readModuleEntry(moduleId);
+          return [moduleId, stored];
+        })
+      );
+      const modules = {};
+      for (const [moduleId, stored] of entries) {
+        if (stored) modules[moduleId] = { ...stored, updatedAtISO: meta.modules[moduleId].updatedAtISO };
+      }
+      const doc = {
+        version: meta.version,
+        updatedAtISO: meta.updatedAtISO,
+        modules
+      };
+      lastRead.set(track, doc);
+      return { doc, etag: String(meta.version) };
+    },
+    async write(track, next) {
+      const previous = lastRead.get(track) ?? (await this.read(track))?.doc ?? emptyTrackDoc();
+      const latest = await readMeta();
+      if ((latest?.version ?? 0) !== previous.version) {
+        throw new ContentStoreConflictError();
+      }
+      const ids = /* @__PURE__ */ new Set([...Object.keys(previous.modules), ...Object.keys(next.modules)]);
+      for (const moduleId of ids) {
+        const before = previous.modules[moduleId];
+        const after = next.modules[moduleId];
+        if (!after) {
+          if (before) await removeModuleEntry(moduleId);
+        } else if (!sameModule(before, after)) {
+          await putModuleEntry(moduleId, after);
+        }
+      }
+      await putMeta(next);
+      lastRead.set(track, structuredClone(next));
+    },
+    async readIndex(_track) {
+      const meta = await readMeta();
+      if (!meta) return null;
+      return {
+        version: meta.version,
+        updatedAtISO: meta.updatedAtISO,
+        modules: meta.modules
+      };
+    },
+    async readModule(_track, moduleId) {
+      const meta = await readMeta();
+      if (!meta) return null;
+      const stored = meta.modules[moduleId] ? await readModuleEntry(moduleId) : null;
+      return {
+        version: meta.version,
+        updatedAtISO: meta.updatedAtISO,
+        override: stored
+      };
+    }
+  };
+}
+
+// content-api/content-store-select.ts
+function createDefaultContentStore(options = {}) {
+  const env = options.env ?? process.env;
+  if (env.CONTENT_STORE === "blob") return createBlobContentStore();
+  if (env.CONTENT_STORE === "mantle") {
+    return createMantleContentStore({ client: options.mantleClient });
+  }
+  if (env.BLOB_READ_WRITE_TOKEN || env.BLOB_STORE_ID) return createBlobContentStore();
+  return createMantleContentStore({ client: options.mantleClient });
 }
 
 // content-api/content.ts
@@ -4638,7 +4862,7 @@ function createContentHandler(options) {
 }
 var sharedHandler = null;
 var handler = () => {
-  sharedHandler ??= createContentHandler({ store: createBlobContentStore() });
+  sharedHandler ??= createContentHandler({ store: createDefaultContentStore() });
   return sharedHandler;
 };
 async function contentEndpoint(req, res) {

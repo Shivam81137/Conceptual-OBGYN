@@ -182,19 +182,21 @@ export const contentIndexSchema = z
   .strict();
 export type ContentIndex = z.infer<typeof contentIndexSchema>;
 
+/** One module override plus the timestamp the track document records for it. */
+export const storedModuleOverrideSchema = moduleOverrideSchema.extend({
+  updatedAtISO: z.string().datetime(),
+});
+export type StoredModuleOverride = z.infer<typeof storedModuleOverrideSchema>;
+
 /** Stored document shape: one blob per track. */
 export const trackContentDocSchema = z
   .object({
     version: z.number().int().nonnegative(),
     updatedAtISO: z.string().datetime(),
-    modules: z.record(
-      entryId,
-      moduleOverrideSchema.extend({ updatedAtISO: z.string().datetime() }),
-    ),
+    modules: z.record(entryId, storedModuleOverrideSchema),
   })
   .strict();
 export type TrackContentDoc = z.infer<typeof trackContentDocSchema>;
-export type StoredModuleOverride = TrackContentDoc['modules'][string];
 
 export const moduleOverrideResponseSchema = z
   .object({

@@ -12,7 +12,7 @@ import {
   writeModuleOverride,
   type ContentStore,
 } from './content-core';
-import { createBlobContentStore } from './content-store-blob';
+import { createDefaultContentStore } from './content-store-select';
 
 /**
  * `/api/content` — read and save doctor edits.
@@ -284,7 +284,7 @@ export function createContentHandler(
 let sharedHandler: ReturnType<typeof createContentHandler> | null = null;
 
 const handler = (): ReturnType<typeof createContentHandler> => {
-  sharedHandler ??= createContentHandler({ store: createBlobContentStore() });
+  sharedHandler ??= createContentHandler({ store: createDefaultContentStore() });
   return sharedHandler;
 };
 
