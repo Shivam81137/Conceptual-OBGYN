@@ -47,5 +47,8 @@ coverage/
 .turbo/
 .superpowers/
 
+# local rebuild working data
+.work/
+
 # Student accounts when MongoDB is not configured (local dev fallback)
 .data/
