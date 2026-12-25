@@ -80,6 +80,17 @@ export default defineConfig(({ mode }) => {
             },
           },
           {
+            // Finalized 11-point texts: try the network first, fall back to cache.
+            urlPattern: ({ url }) => url.pathname.startsWith('/final-modules/'),
+            handler: 'NetworkFirst',
+            options: {
+              cacheName: 'obgyn-final-modules-v1',
+              networkTimeoutSeconds: 6,
+              expiration: { maxEntries: 48, maxAgeSeconds: 60 * 60 * 24 * 30, purgeOnQuotaError: true },
+              cacheableResponse: { statuses: [0, 200] },
+            },
+          },
+          {
             // Track metadata is cheap and highly cacheable -> instant cold render.
             urlPattern: ({ url }) => url.pathname.startsWith('/api/v1/tracks'),
             handler: 'StaleWhileRevalidate',

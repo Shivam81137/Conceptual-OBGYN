@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import { Navbar } from '@/components/landing/Navbar';
 import { ConceptNotes } from '@/components/studio/ConceptNotes';
+import { FinalModuleClinical } from '@/components/studio/FinalModuleClinical';
 import { FlashcardDeck } from '@/components/studio/FlashcardDeck';
 import { McqRail } from '@/components/studio/McqRail';
 import { ProgressRing } from '@/components/studio/StudioBits';
@@ -56,6 +57,7 @@ import { moduleOverrideSchema } from '@/types/content';
 import type { ZodIssue } from 'zod';
 
 const TABS: readonly { id: StudioTabId; label: string; short: string; emoji: string }[] = [
+  { id: 'clinical', label: '11-Point Clinical Text', short: 'Clinical', emoji: '🩺' },
   { id: 'notes', label: 'Visual Concept Notes', short: 'Notes', emoji: '📖' },
   { id: 'simulator', label: 'Interactive Clinical Simulator', short: 'Simulator', emoji: '📈' },
   { id: 'flashcards', label: 'Flashcards & Rapid MCQs', short: 'Cards & MCQs', emoji: '🃏' },
@@ -679,7 +681,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
 
   /* Editing hides the simulator: its notes-only canvas is what gets saved. */
   const visibleTabs = editing ? tabs.filter((entry) => entry.id !== 'simulator') : tabs;
-  const currentTab: StudioTabId = activeModule ? (tabsByModule[activeModule.id] ?? 'notes') : 'notes';
+  const currentTab: StudioTabId = activeModule ? (tabsByModule[activeModule.id] ?? (visibleTabs.some((e) => e.id === 'clinical') ? 'clinical' : 'notes')) : 'notes';
   const activeTab: StudioTabId = editing && currentTab === 'simulator' ? 'notes' : currentTab;
 
   return activeModule ? (
@@ -863,8 +865,8 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
           aria-label={`${activeModule.title} views`}
           className={cn(
             'relative mt-4 grid gap-0.5 rounded-2xl border border-slate-900/[0.07] bg-white/80 p-1 shadow-sm backdrop-blur-xl dark:border-white/[0.09] dark:bg-slate-950/80 sm:p-1.5',
-            visibleTabs.length === 3 ? 'grid-cols-3' : 'grid-cols-2',
           )}
+          style={{ gridTemplateColumns: `repeat(${visibleTabs.length}, minmax(0, 1fr))` }}
         >
           {visibleTabs.map((entry) => {
             const active = activeTab === entry.id;
@@ -911,6 +913,10 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
           className="mt-4"
         >
           <EditorProvider value={editing ? { draft, setAt } : null}>
+          {activeTab === 'clinical' ? (
+            <FinalModuleClinical module={activeModule} number={moduleNumberOf(mergedModules, activeModule.id)} />
+          ) : null}
+
           {activeTab === 'notes' ? (
             <ConceptNotes
               module={activeModule}
