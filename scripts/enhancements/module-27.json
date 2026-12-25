@@ -1,0 +1,225 @@
+{
+  "module": "27",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] BMI classification and structured booking risk pathway",
+      "lines": [
+        "+--------------------------------------------------------------+",
+        "| Booking: measured height and weight; calculate BMI (kg/m^2)  |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | BMI 30 or more?           |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Obesity confirmed:       |   | Overweight (25.0-29.9)   |",
+        "    | classify by BMI          |   | or normal; risk still    |",
+        "    +-------------+------------+   | continuous; counsel on   |",
+        "                  |                | weight trajectory        |",
+        "                  v                +--------------------------+",
+        "    +--------------------------+",
+        "    | BMI 30.0-34.9 = class I; |",
+        "    | 35.0-39.9 = class II;    |",
+        "    | 40 or more = class III   |",
+        "    +-------------+------------+",
+        "                  |",
+        "                  v",
+        "    +--------------------------+",
+        "    | Risk modifiers present?  |",
+        "    | age, parity, diabetes,   |",
+        "    | hypertension, smoking,   |",
+        "    | previous obstetric       |",
+        "    | history, weight          |",
+        "    | trajectory, access       |",
+        "    +----+----------------+----+",
+        "         | YES            | NO",
+        "         v                v",
+        "+----------------------+  +--------------------------+",
+        "| Individualise care;  |  | Risk still continuous;   |",
+        "| assess comorbidity   |  | document BMI and repeat  |",
+        "+----------+-----------+  | assessment if            |",
+        "           |              | circumstances change     |",
+        "           |              +-------------+------------+",
+        "           +--------------+-------------+",
+        "                          |",
+        "                          v",
+        "    +--------------------------+",
+        "    | Any urgent feature now?  |",
+        "    | reduced FM, suspected    |",
+        "    | VTE, severe PET, PPH,    |",
+        "    | wound breakdown, post-   |",
+        "    | bariatric abdominal pain |",
+        "    +----+----------------+----+",
+        "         | YES            | NO",
+        "         v                v",
+        "+----------------------+  +--------------------------+",
+        "| Urgent assessment    |  | Complete booking risk    |",
+        "| and management       |  | assessment: diabetes     |",
+        "|                      |  | screen, VTE score,       |",
+        "|                      |  | aspirin decision,        |",
+        "|                      |  | imaging plan,            |",
+        "|                      |  | anaesthetic and moving-  |",
+        "|                      |  | and-handling plan        |",
+        "+----------------------+  +--------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Risk-based antenatal, intrapartum and postpartum management pathway",
+      "lines": [
+        "+--------------------------------------------------------------+",
+        "| Woman with obesity in pregnancy: risk-based management plan  |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | Preconception or early    |",
+        "                  | pregnancy?                |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Folic acid 5 mg daily    |   | Continue antenatal care; |",
+        "    | before conception        |   | start aspirin 150 mg     |",
+        "    | through 12 weeks;        |   | daily from 12 weeks      |",
+        "    | vitamin D 10 mcg         |   | (ideally before 16       |",
+        "    | (400 IU) daily; no crash |   | weeks) only if overall   |",
+        "    | diets or weight-loss     |   | risk profile indicates   |",
+        "    | medicines                |   | it                       |",
+        "    +-------------+------------+   +-------------+------------+",
+        "                  |                              |",
+        "                  +--------------+---------------+",
+        "                                 |",
+        "                                 v",
+        "                  +---------------------------+",
+        "                  | VTE risk score indicates  |",
+        "                  | LMWH prophylaxis?         |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Weight-banded LMWH per   |   | Mechanical prophylaxis   |",
+        "    | actual weight, renal     |   | and early mobilisation   |",
+        "    | function and local       |   | where appropriate;       |",
+        "    | policy; observe neuraxial|   | reassess if circumstances|",
+        "    | interval                 |   | change                   |",
+        "    +-------------+------------+   +-------------+------------+",
+        "                  |                              |",
+        "                  +--------------+---------------+",
+        "                                 |",
+        "                                 v",
+        "                  +---------------------------+",
+        "                  | Labour or caesarean birth |",
+        "                  | planned?                  |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Intrapartum: correct BP  |   | Continue tailored growth |",
+        "    | cuff, suitable equipment,|   | assessment and           |",
+        "    | VTE prevention, mobilise;|   | surveillance only for    |",
+        "    | if caesarean: weight-    |   | coexisting risks; repeat |",
+        "    | adjusted antibiotics,    |   | incomplete anomaly views |",
+        "    | adipose depth >2 cm ->   |   +--------------------------+",
+        "    | consider subcutaneous    |",
+        "    | closure; early mobilise  |",
+        "    +-------------+------------+",
+        "                  |",
+        "                  v",
+        "+--------------------------------------------------------------+",
+        "| Postpartum: reassess VTE risk and LMWH (do not stop blindly  |",
+        "| at discharge); monitor BP, glucose, wound; support           |",
+        "| breastfeeding and mobilisation; contraception and            |",
+        "| interpregnancy advice; bariatric nutritional follow-up;     |",
+        "| sensitive weight-management support after recovery           |",
+        "+--------------------------------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Why is obesity in pregnancy described as a continuous risk rather than a single threshold?",
+      "a": "Risk rises across the BMI range and is modified by age, parity, diabetes, hypertension, smoking, previous obstetric history, weight trajectory and access to care. BMI 30 is therefore not a single uniform risk category."
+    },
+    {
+      "q": "A woman has a BMI of 32 and no other pre-eclampsia risk factors. Should she receive aspirin?",
+      "a": "Obesity alone does not automatically mandate aspirin in every guideline system. Aspirin 150 mg daily from 12 weeks (ideally before 16 weeks) is prescribed when the overall pre-eclampsia risk profile indicates it, after checking allergy, bleeding risk and peptic ulcer history."
+    },
+    {
+      "q": "What intrapartum equipment and monitoring issues matter in a woman with obesity?",
+      "a": "Use an appropriately sized blood pressure cuff because an undersized cuff overestimates blood pressure, and ensure a suitable bed, operating table, transfer equipment and fetal monitoring. Anticipate difficult IV access and regional anaesthesia; obesity alone is not an indication for induction or caesarean."
+    },
+    {
+      "q": "What symptoms after bariatric surgery need urgent assessment, and why may standard GDM screening be problematic?",
+      "a": "Abdominal pain suggesting internal hernia, dumping or hypoglycaemia need urgent assessment. After malabsorptive surgery a standard glucose load can provoke dumping or hypoglycaemia, so GDM screening should be adapted with specialist guidance and alternatives."
+    },
+    {
+      "q": "What dietary and weight-management advice is appropriate in pregnancy and the postpartum period?",
+      "a": "Avoid crash diets and weight-loss medicines during pregnancy, and encourage sustainable nutrition and physical activity. After recovery, offer sensitive weight-management support, but not as a substitute for immediate postpartum care."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman with a BMI of 44 attends for antenatal care. Her blood pressure is recorded as 158/94 mmHg using a standard small cuff. What is the most appropriate interpretation and action?",
+      "options": [
+        "A. The reading is accurate; start antihypertensive treatment immediately",
+        "B. A small cuff may overestimate blood pressure; repeat with an appropriately sized cuff and assess for pre-eclampsia",
+        "C. Small cuffs underestimate blood pressure, so no action is needed",
+        "D. Blood pressure should not be measured in women with obesity",
+        "E. The reading indicates white-coat hypertension and can be ignored"
+      ],
+      "answer": "B",
+      "explanation": "An undersized blood pressure cuff overestimates blood pressure. Use an appropriately sized cuff and reassess for hypertensive disorder or pre-eclampsia before acting on the reading."
+    },
+    {
+      "stem": "A woman with obesity is receiving prophylactic low-molecular-weight heparin in labour and requests epidural analgesia. Which action is most important?",
+      "options": [
+        "A. Give the epidural immediately regardless of the last LMWH dose",
+        "B. Observe the required interval between the LMWH dose and neuraxial insertion or catheter removal according to local protocol",
+        "C. Stop all VTE prophylaxis for the rest of pregnancy",
+        "D. Double the LMWH dose before siting the epidural",
+        "E. Use a standard unfractionated heparin infusion instead in all cases"
+      ],
+      "answer": "B",
+      "explanation": "The interval between LMWH administration and neuraxial insertion or catheter removal must be observed to reduce bleeding risk. LMWH dosing is weight-banded using actual booking or current weight, renal function and local protocol."
+    },
+    {
+      "stem": "A woman who had a gastric bypass three years ago presents at 28 weeks with sudden severe abdominal pain and vomiting. What is the most important diagnosis to consider?",
+      "options": [
+        "A. Internal hernia",
+        "B. Isolated heartburn",
+        "C. Physiologic round ligament pain only",
+        "D. Gestational diabetes",
+        "E. Asymptomatic bacteriuria"
+      ],
+      "answer": "A",
+      "explanation": "After bariatric surgery, abdominal pain may indicate an internal hernia and requires urgent assessment. Dumping, hypoglycaemia and micronutrient deficiencies are other bariatric-surgery-related concerns in pregnancy."
+    },
+    {
+      "stem": "A woman with a BMI of 36 has an uncomplicated singleton pregnancy at term with a cephalic fetus and no other complications. What is the most appropriate statement about her mode of birth?",
+      "options": [
+        "A. Obesity alone mandates elective caesarean section",
+        "B. Obesity alone mandates induction of labour at 39 weeks",
+        "C. Obesity alone is not an indication for induction or caesarean; individualise care and plan birth setting by comorbidity and local resources",
+        "D. She must deliver in a midwifery-led unit because BMI is below 40",
+        "E. Caesarean section is required because of the BMI"
+      ],
+      "answer": "C",
+      "explanation": "Obesity alone is not an indication for induction or caesarean in every patient. The BMI 35 consultant-led-unit note is a service-planning threshold rather than a universal stand-alone rule, and care should be individualised."
+    },
+    {
+      "stem": "Which fetal or neonatal complication is most strongly associated with maternal pre-existing diabetes in a woman with obesity?",
+      "options": [
+        "A. Congenital anomaly",
+        "B. Isolated post-term pregnancy only",
+        "C. Neonatal hyperbilirubinaemia without any other risk",
+        "D. Polyhydramnios only",
+        "E. None; obesity affects only the mother"
+      ],
+      "answer": "A",
+      "explanation": "Fetal risks of obesity include congenital anomaly, especially with pre-existing diabetes, as well as LGA/macrosomia, shoulder dystocia, preterm birth and stillbirth. Difficulties with fetal imaging and monitoring may also delay diagnosis."
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "module": "34",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Structured preconception risk diagnosis and classification pathway",
+      "lines": [
+        "+-----------------------------------------------------------+",
+        "| Woman of reproductive age at any health contact           |",
+        "+-----------------------------------------------------------+",
+        "                          |",
+        "                          v",
+        "        +-----------------------------------------+",
+        "        | Ask about pregnancy intention; offer    |",
+        "        | preconception information to all women |",
+        "        | of reproductive age, not only those    |",
+        "        | planning in the next 6 months          |",
+        "        +-----------------------------------------+",
+        "                          |",
+        "                          v",
+        "        +-----------------------------------------+",
+        "        | Screen domains: age/interval, obstetric |",
+        "        | and gynae history, medical, mental     |",
+        "        | health, nutrition, lifestyle,          |",
+        "        | infections, social/environmental       |",
+        "        +-----------------------------------------+",
+        "                          |",
+        "                          v",
+        "              +-----------------------------+",
+        "              | Any risk factor identified? |",
+        "              +-----------------------------+",
+        "                 |                    |",
+        "                NO                   YES",
+        "                 |                    |",
+        "                 v                    v",
+        "   +-----------------------+  +-----------------------------+",
+        "   | Health promotion;     |  | Characterise/confirm:       |",
+        "   | folic acid, diet,     |  | history, exam, targeted     |",
+        "   | immunisation; revisit |  | tests, uterine ultrasound   |",
+        "   +-----------------------+  +-----------------------------+",
+        "                                          |",
+        "                                          v",
+        "                         +--------------------------------+",
+        "                         | Which risk category applies?   |",
+        "                         | obstetric / medical / mental / |",
+        "                         | social / environmental         |",
+        "                         +--------------------------------+",
+        "                                        |",
+        "                                        v",
+        "                        +--------------------------------+",
+        "                        | Modifiable preconceptionally?  |",
+        "                        +--------------------------------+",
+        "                           |                        |",
+        "                          YES                       NO",
+        "                           |                        |",
+        "                           v                        v",
+        "             +-----------------------+  +-----------------------------+",
+        "             | Intervene before      |  | Refer MFM /                 |",
+        "             | conception; document  |  | interdisciplinary team;     |",
+        "             | next-pregnancy plan   |  | plan surveillance            |",
+        "             +-----------------------+  +-----------------------------+",
+        "                           |                        |",
+        "                           +-----------+------------+",
+        "                                       |",
+        "                                       v",
+        "        +------------------------------------------+",
+        "        | Follow up; document risk constellation;  |",
+        "        | arrange early ANC and cervical length    |",
+        "        | surveillance where indicated             |",
+        "        +------------------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Preconception intervention and next-pregnancy surveillance pathway",
+      "lines": [
+        "+-----------------------------------------------------------+",
+        "| Preconception risk assessment completed                   |",
+        "+-----------------------------------------------------------+",
+        "                          |",
+        "                          v",
+        "        +-----------------------------------------+",
+        "        | Chronic medical condition present?      |",
+        "        +-----------------------------------------+",
+        "             |                         |",
+        "            YES                        NO",
+        "             |                         |",
+        "             v                         v",
+        " +---------------------+   +-----------------------------+",
+        " | Optimise disease:   |   | Check immunity and screen   |",
+        " | diabetes, thyroid,  |   | for infections; vaccinate   |",
+        " | BP, iron deficiency |   | and treat before conception |",
+        " +---------------------+   +-----------------------------+",
+        "             |                         |",
+        "             +------------+------------+",
+        "                          |",
+        "                          v",
+        "        +-----------------------------------------+",
+        "        | Teratogenic drug or substance in use?   |",
+        "        +-----------------------------------------+",
+        "             |                         |",
+        "            YES                        NO",
+        "             |                         |",
+        "             v                         v",
+        " +---------------------+   +-----------------------------+",
+        " | Effective           |   | Optimise weight, nutrition, |",
+        " | contraception;      |   | folic acid, exercise and    |",
+        " | specialist switch;  |   | lifestyle; review response  |",
+        " | cessation support   |   +-----------------------------+",
+        " +---------------------+                 |",
+        "             |                          |",
+        "             +------------+-------------+",
+        "                          |",
+        "                          v",
+        "        +-----------------------------------------+",
+        "        | Prior obstetric risk for next pregnancy?|",
+        "        +-----------------------------------------+",
+        "             |                 |                 |",
+        "             v                 v                 v",
+        " +-------------------+ +-------------------+ +-------------------+",
+        " | Prior PTB, PPROM  | | Prior preeclampsia| | Prior GDM         |",
+        " | or cervical       | | or FGR: early     | | trimester glucose |",
+        " | surgery: cervical | | aspirin if        | | HbA1c; OGTT at     |",
+        " | length and        | | indicated; MFM    | | 24-28 weeks        |",
+        " | progesterone or   | | review            | |                    |",
+        " | cerclage          | +-------------------+ +--------------------+",
+        " +-------------------+           |                 |",
+        "             |                   |                 |",
+        "             +-------------------+-----------------+",
+        "                          |",
+        "                          v",
+        "        +-----------------------------------------+",
+        "        | Review adherence and response before    |",
+        "        | conception; confirm plan and next       |",
+        "        | contact; arrange early ANC              |",
+        "        +-----------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "How is preterm birth defined and subclassified by gestational age and cause?",
+      "a": "Preterm birth is birth before 37 completed weeks of gestation. Early preterm birth is before 32 weeks and extremely preterm birth is before 28 weeks. Preterm birth may be spontaneous, following spontaneous labour or PPROM, or iatrogenic, meaning provider-indicated delivery before 37 weeks."
+    },
+    {
+      "q": "What is the pattern of maternal age-related preterm birth risk, and what paternal age threshold matters?",
+      "a": "Maternal age risk is U-shaped, with the lowest risk at 30-34 years; counsel women below 19 and above 35 years, and risk is at least three times higher at age 50 or older. Paternal age over 40 is linked to miscarriage, delayed conception, single-gene mutations and low birth weight."
+    },
+    {
+      "q": "What are the three axes of preconception care and the 'four Cs' framing?",
+      "a": "At every health-system contact, preconception care applies three axes: screening, health promotion, and intervention or referral. The four Cs of conflict, climate change, COVID-19 and cost-of-living deepen vulnerability, and quality-improvement bundles help providers adopt evidence-based practice."
+    },
+    {
+      "q": "Which investigations form the structured preconception assessment in this module?",
+      "a": "Assess BMI and blood pressure, review history and medication, and perform targeted tests such as glucose or HbA1c, TSH and anti-TPO antibodies, full blood count with iron studies or ferritin, hemoglobinopathy screening where indicated, and HIV, syphilis and hepatitis B serology. Confirm abnormal screens with disease-specific tests, and offer ultrasound assessment of uterine anatomy for women planning pregnancy."
+    },
+    {
+      "q": "What specific risks are associated with heavy smoking, substance-related mental disorders and exercise in relation to preterm birth?",
+      "a": "Heavy smoking of at least 10 cigarettes per day has an adjusted odds ratio of 1.39 for preterm birth before 32 weeks, and cessation reduces risk towards baseline. Substance-related mental disorders carry 1.3 times the risk of preterm birth, whereas any exercise during pregnancy has a hazard ratio of 0.82 for preterm birth in a Danish cohort."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A 37-year-old nulliparous woman asks about preconception counselling before trying to conceive. Which statement about maternal age and preterm birth risk is correct in this module?",
+      "options": [
+        "A. Preterm birth risk increases linearly with age and is lowest below 19 years",
+        "B. Risk is U-shaped, lowest at 30-34 years, and women above 35 years should be counselled",
+        "C. Age over 35 years has no effect on preterm birth risk",
+        "D. Risk is highest at 25-29 years",
+        "E. Only paternal age, not maternal age, influences preterm birth risk"
+      ],
+      "answer": "B",
+      "explanation": "Maternal age shows a U-shaped relationship with preterm birth, with the lowest risk at 30-34 years. Women below 19 and above 35 years should be counselled, and women aged 50 or older have at least three times the risk."
+    },
+    {
+      "stem": "A woman had a radical trachelectomy for early cervical cancer and is now planning pregnancy. What preterm birth and live birth figures apply to radical trachelectomy?",
+      "options": [
+        "A. Preterm birth about 10%, live birth about 95%",
+        "B. Preterm birth about 25%, live birth about 80%",
+        "C. Preterm birth about 60%, live birth about 71%",
+        "D. Preterm birth about 60%, live birth about 40%",
+        "E. Preterm birth about 5%, live birth about 90%"
+      ],
+      "answer": "C",
+      "explanation": "Radical trachelectomy carries a preterm birth rate of about 60%, with a live birth rate of 71.4%. Document the procedure and plan early and mid-pregnancy transvaginal cervical length surveillance with consideration of progesterone or cerclage."
+    },
+    {
+      "stem": "Which infection is associated with an odds ratio of 4.71 for preterm birth when seroconversion occurs before 20 weeks?",
+      "options": [
+        "A. Ureaplasma",
+        "B. Trichomonas vaginalis",
+        "C. Toxoplasma",
+        "D. Hepatitis B",
+        "E. Human papillomavirus"
+      ],
+      "answer": "C",
+      "explanation": "Toxoplasma seroconversion before 20 weeks has an odds ratio of 4.71 for preterm birth. Ureaplasma has an odds ratio of 2.76 for preterm birth, whereas hepatitis B is associated with a 16% increased risk."
+    },
+    {
+      "stem": "A woman with subclinical hypothyroidism and positive anti-TPO antibodies plans pregnancy. Which statement reflects the evidence described in this module?",
+      "options": [
+        "A. Universal levothyroxine is recommended for all women with subclinical hypothyroidism",
+        "B. Thyroid dysfunction does not affect preterm birth risk",
+        "C. Treatment may help TPO-positive or antibody-positive women, but universal levothyroxine is not yet supported",
+        "D. Only overt hypothyroidism needs assessment before conception",
+        "E. Anti-TPO antibodies are irrelevant to preterm birth risk"
+      ],
+      "answer": "C",
+      "explanation": "Overt and subclinical thyroid dysfunction, isolated hypothyroxinaemia and anti-TPO positivity all raise preterm birth risk. Treatment may help TPO-positive or antibody-positive women, but universal levothyroxine is not yet supported."
+    },
+    {
+      "stem": "A 30-year-old woman who smokes 12 cigarettes per day plans pregnancy. What is the evidence on smoking and preterm birth described in this module?",
+      "options": [
+        "A. Heavy smoking is associated with a lower risk of preterm birth",
+        "B. Heavy smoking of at least 10 cigarettes per day has an adjusted odds ratio of 1.39 for preterm birth before 32 weeks, and cessation reduces risk towards baseline",
+        "C. Only passive smoking affects preterm birth risk",
+        "D. Smoking affects birth weight but not gestational age at birth",
+        "E. Cessation must be deferred until after the first trimester"
+      ],
+      "answer": "B",
+      "explanation": "Heavy smoking of at least 10 cigarettes per day has an adjusted odds ratio of 1.39 for preterm birth before 32 weeks, and smoking impairs placental function and oxygenation. Stopping smoking reduces risk towards baseline and should be supported before conception."
+    }
+  ]
+}

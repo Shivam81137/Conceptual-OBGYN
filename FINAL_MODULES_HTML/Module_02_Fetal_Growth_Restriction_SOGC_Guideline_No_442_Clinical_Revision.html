@@ -297,6 +297,12 @@ pre.diagram {
 <p>Items not independently verified in this pass (pending):</p>
 <ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
 <p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+<h3>Verified evidence synthesis (retrieved-source level)</h3>
+<p>Access date: original source list retrieved 2026-12-24; abstract/page-level content below retrieved 2026-12-25.</p>
+<p>Quotations below are verbatim excerpts from material actually returned by the sources listed in the Evidence verification record above (source numbers match that list). Punctuation and spacing are normalized to ASCII; [sic] marks a typographical error on the retrieved page; &quot;...&quot; marks an excerpt cut. This is retrieved abstract- or page-level evidence: it adds source-backed context and does not replace full-text line-by-line verification.</p>
+<p>[Evidence source 1: Europe PMC PMID 37730302]</p>
+<ul class="clinical-list"><li>&quot;Implementation of the recommendations in this guideline should increase clinician competency to detect fetal growth restriction and provide appropriate interventions.&quot;</li></ul>
+<p>Pending verification: full guideline texts were not downloaded for systematic line-by-line review; the retrieved statements above and the module flowcharts require clinician sign-off. This module remains not FINALIZED.</p>
 </section>
 <section class="module-section" id="sec-02">
 <h2><span class="section-num">02</span>Definition</h2>
@@ -454,6 +460,50 @@ pre.diagram {
 <ul class="clinical-list"><li>Normal: continuous forward end-diastolic flow, UA-PI &lt; 95th, &lt; 30% villous loss.</li><li>Elevated impedance: UA-PI &gt; 95th with positive end-diastolic flow, 30-50% villous loss.</li><li>AEDF: end-diastolic velocity reaches 0 cm/s, 50-70% villous loss.</li><li>REDF: diastolic flow reverses below baseline, &gt; 70% villous loss, acidemia within days.</li><li>DV progression: elevated DV-PI (&gt; 95th) -&gt; absent a-wave -&gt; reversed a-wave + pulsatile umbilical vein.</li><li>Biophysical profile loss order: FHR reactivity (pH ~7.20) -&gt; breathing (~7.15) -&gt; gross movements (~7.10) -&gt; tone (&lt; 7.05).</li></ul>
 <h3>E. cCTG STV thresholds (TRUFFLE protocol):</h3>
 <ul class="clinical-list"><li>STV &lt; 2.6 ms at 26-28+6 weeks.</li><li>STV &lt; 3.0 ms at 29-31+6 weeks.</li><li>STV &lt; 3.5 ms at 32-33+6 weeks.</li><li>TRUFFLE gold standard for early FGR (&lt; 32 weeks): combining DV Doppler with cCTG STV yields the highest survival without neurodevelopmental impairment at 2 years (85-95% intact survival).</li></ul>
+<h4>[DIAGRAM 1] Suspected small fetus: dating, Delphi diagnostic gate and SGA-FGR classification</h4>
+<pre class="diagram" aria-label="Clinical diagram">        [Suspected small fetus: low SFH or major risk factor]
+                                  |
+                                  v
+        +--------------------------------------------------+
+        | Confirm dating: CRL 10-84 mm (7+0-13+6 weeks);    |
+        | never re-date after CRL; if CRL &gt; 84 mm use HC    |
+        +-------------------------+------------------------+
+                                  |
+                                  v
+        +--------------------------------------------------+
+        | EFW (Hadlock: HC+BPD+AC+FL) or AC &lt; 10th centile;|
+        | serial biometry &gt;= 14 days apart                  |
+        +-------------------------+------------------------+
+                                  |
+                    Congenital anomaly present?
+                        YES |              | NO
+                            v              v
+        +--------------------------+  +-----------------------------+
+        | Genetic/infection work-  |  | Apply Gordijn Delphi gate   |
+        | up: QF-PCR + CMA; target |  | (congenital anomalies       |
+        | CMV/Toxo testing         |  | excluded)                   |
+        +--------------------------+  +--------------+--------------+
+                                  +----------------+----------------+
+                                  |                                 |
+                                  v                                 v
+                 GA &lt; 32+0 weeks?                    GA &gt;= 32+0 weeks?
+                 Solitary: EFW/AC &lt; 3rd OR UA-AEDF    Solitary: EFW/AC &lt; 3rd
+                 Contributory: EFW/AC &lt; 10th PLUS    Contributory (&gt;= 2 of 3):
+                 UtA-PI &gt; 95th OR UA-PI &gt; 95th        EFW/AC &lt; 10th; drop &gt; 2
+                                                      quartiles; CPR &lt; 5th or
+                                                      UA-PI &gt; 95th
+                 |                                    |
+                 +----------------+-------------------+
+                                  |
+                    FGR criteria met? YES |     | NO
+                                         v     v
+        +--------------------------------+  +-----------------------------+
+        | YES: FGR confirmed; assign     |  | NO: constitutional SGA if   |
+        | Stage I-IV and do aetiology    |  | 3rd-10th centile, normal    |
+        | work-up: PlGF/sFlt-1, UtA/UA/  |  | growth velocity, anatomy,   |
+        | DV, preeclampsia labs, genetic |  | Dopplers and PlGF; scan     |
+        | and targeted infection tests   |  | q2 weeks; deliver 38+0-39+0 |
+        +--------------------------------+  +-----------------------------+</pre>
 </section>
 <section class="module-section" id="sec-09">
 <h2><span class="section-num">09</span>Laboratory Investigations</h2>
@@ -688,6 +738,117 @@ pre.diagram {
 <h3>C. Gross movements -&gt; FHR reactivity -&gt; tone -&gt; breathing</h3>
 <h3>D. Fetal breathing -&gt; tone -&gt; gross movements -&gt; FHR reactivity</h3>
 <p>Answer: B. The centre that matures last is most sensitive to hypoxia and disappears first: FHR reactivity (28-32 weeks) lost first at pH ~7.20, then breathing (~7.15), then gross body movements (~7.10), and fetal tone (matures 7.5-8.5 weeks) lost last at pH &lt; 7.05.</p>
+<h4>[DIAGRAM 2] FGR surveillance, delivery timing and preterminal escalation pathway</h4>
+<pre class="diagram" aria-label="Clinical diagram">     [Confirmed FGR: classify stage by UA/DV Doppler, cCTG and BPP]
+                                  |
+        +-------------------------+-------------------------+
+        |                         |                         |
+        v                         v                         v
++-------------------+   +-------------------+   +-------------------+
+| Stage I           |   | Stage II: UA AEDF |   | Stage III: REDF   |
+| &lt;3rd or UA-PI&gt;95th|   | DV a-wave normal  |   | DV a-wave normal  |
+| or MCA/CPR &lt;5th   |   +---------+---------+   +---------+---------+
++---------+---------+             |                       |
+          |                       v                       v
+          v             UA + DV + cCTG/BPP     Admit; steroids + MgSO4
+  Doppler + NST/BPP      2-3x/week (q48-72 h)   readiness; daily DV/cCTG
+  1-2x/week                      |                       |
+          |                      v                       v
+          v             Planned elective CS     Planned elective CS
+  Isolated &lt;3rd:        33+0-34+0 weeks         30+0-32+0 weeks
+  37+0 (36+0-37+6)                |                       |
+  UA-PI/MCA/CPR:                 |                       |
+  36+0-37+0 weeks                 |                       |
+          |                      |                       |
+          +----------------------+-----------------------+
+                                 |
+                                 v
+   +--------------------------------------------------+
+   | Trial of labour with continuous EFM for Stage I;  |
+   | Foley ripening preferred; low threshold for CS    |
+   | (intrapartum CS ~30-40%)                          |
+   +-------------------------+------------------------+
+                                 |
+                                 v
+   +--------------------------------------------------+
+   | Any preterminal sign? Absent/reversed DV a-wave,  |
+   | cCTG STV below cutoff, repetitive decelerations,  |
+   | BPP &lt;= 4/10                                       |
+   +-------------------------+------------------------+
+                             |
+                   YES |              | NO
+                       v              v
+   +--------------------------------+  +-----------------------------+
+   | Immediate tertiary admission;   |  | Continue stage-specific     |
+   | urgent CS at &gt;= 26+0-30+0 wks  |  | surveillance; deliver in    |
+   | after steroids + IV MgSO4       |  | assigned window; send every |
+   | (24+0-25+6 wks: individualise;  |  | FGR placenta for Amsterdam  |
+   | EFW &lt; 500 g: guarded survival)  |  | histopathology; counsel     |
+   +--------------------------------+  | recurrence (MVM vs CHI/MPFD)|
+                                      +-----------------------------+</pre>
+<h3>Additional rapid-recall and clinical MCQ expansion</h3>
+<p>Author-added practice items derived from this module. They are part of the pending verification pass and are not claimed as independently full-text verified.</p>
+<h3>Extended rapid-recall flashcards (additional set)</h3>
+<p>Q16. What proportion of fetal growth restriction is early- versus late-onset, and what are the major aetiological shares?</p>
+<h3>A. Early-onset FGR (&lt; 32+0 weeks) accounts for 20-30% of all FGR, while</h3>
+<p>late-onset FGR (&gt;= 32+0 weeks) accounts for 70-80%. Maternal vascular malperfusion accounts for 70-80% of all FGR, aneuploidy for 15-20% of early-onset FGR, and congenital viral infection for about 5% of FGR.</p>
+<p>Q17. When does a bilateral early-diastolic uterine artery notch become pathological, and what does it reflect?</p>
+<h3>A. A bilateral protodiastolic notch is physiological in the first trimester</h3>
+<p>and becomes pathological only when it persists beyond 22-24 weeks with mean UtA-PI &gt; 95th percentile. It reflects impaired trophoblastic invasion and defective spiral-artery remodelling.</p>
+<p>Q18. What are the antenatal corticosteroid and magnesium sulfate regimens used when FGR delivery is anticipated preterm?</p>
+<h3>A. For anticipated delivery before 34+6 weeks, give betamethasone 12 mg IM</h3>
+<p>every 24 hours for 2 doses, or dexamethasone 6 mg IM every 12 hours for 4 doses; consider treatment up to 36+6 weeks if no prior course was given. For delivery imminent before 32+0 weeks (up to 31+6), give IV magnesium sulfate 4 g over 20-30 minutes with or without 1 g/hour maintenance, which reduces cerebral palsy by about 30%.</p>
+<p>Q19. How often does superimposed preeclampsia occur in early-onset FGR, and what surveillance is required?</p>
+<h3>A. Superimposed preeclampsia develops in 30-50% of early-onset FGR (the</h3>
+<p>early-onset phenotype table gives 50-70%, versus 10-15% in late FGR). Monitor blood pressure, urine protein-to-creatinine ratio, CBC/platelets, liver enzymes, creatinine and PlGF or sFlt-1:PlGF ratio.</p>
+<p>Q20. How does placental histopathology after an FGR pregnancy guide recurrence counselling?</p>
+<h3>A. Every FGR placenta should be examined using Amsterdam Placental Workshop</h3>
+<p>Group Consensus Criteria to distinguish MVM from VUE, CHI or FVM. MVM has a lower recurrence risk and responds to bedtime low-dose aspirin started before 16 weeks in the next pregnancy, whereas CHI or MPFD carries a 40-80% recurrence risk requiring specialist immunomodulatory counselling.</p>
+<h3>Extended clinical MCQs (additional set)</h3>
+<p>MCQ 11. A woman had a first-trimester scan at 12+0 weeks with CRL 55 mm. At 28 weeks, a new ultrasound measures an EFW consistent with 26 weeks. What is the correct approach to gestational age?</p>
+<h3>A. Re-date the pregnancy to 26 weeks because the newest scan is closest to</h3>
+<p>delivery</p>
+<h3>B. Keep the original CRL-based dates, because re-dating later in pregnancy</h3>
+<p>can mask early-onset FGR</p>
+<h3>C. Average the two estimates and induce at 38 weeks by the new dates</h3>
+<h3>D. Use the 28-week HC to re-date only if the EFW is below the 3rd</h3>
+<p>percentile</p>
+<h3>E. Re-date by biparietal diameter and repeat the scan in 2 weeks</h3>
+<p>Answer: B Explanation: First-trimester CRL of 10-84 mm at 7+0-13+6 weeks is the gold standard for dating. Once gestational age is established by CRL it must never be recalculated later, because re-dating can hide early-onset FGR; if CRL &gt; 84 mm, date by HC.</p>
+<p>MCQ 12. A 34-week pregnancy with suspected FGR is undergoing fetal surveillance. Which modality is the only one proven in randomized controlled trials to reduce perinatal mortality in high-risk/FGR pregnancies?</p>
+<h3>A. Symphysis-fundal height measurement</h3>
+<h3>B. Umbilical artery Doppler</h3>
+<h3>C. Maternal perception of fetal movement</h3>
+<h3>D. Non-stress cardiotocography alone</h3>
+<h3>E. Maternal serum PlGF alone</h3>
+<p>Answer: B Explanation: Umbilical artery Doppler is the only antenatal fetal surveillance modality proven in RCTs (Cochrane review) to reduce perinatal mortality in high-risk/FGR pregnancies, by about 29-38% (often quoted as about 30%). It is not a routine screening test in low-risk, uncomplicated pregnancies.</p>
+<p>MCQ 13. At 30 weeks, a fetus with FGR has umbilical artery AEDF; betamethasone was given 48 hours ago. Repeat Doppler now shows positive end-diastolic flow, with a normal ductus venosus a-wave and normal cCTG STV. What is the most appropriate interpretation and plan?</p>
+<h3>A. Recovery is confirmed; stop surveillance and plan delivery at 37 weeks</h3>
+<h3>B. The steroid-induced Doppler honeymoon is a transient pharmacological</h3>
+<p>effect; continue intensive surveillance and deliver at 33+0-34+0 weeks if stable</p>
+<h3>C. Repeat betamethasone immediately and deliver at 32 weeks by induction</h3>
+<h3>D. Discharge home with weekly symphysis-fundal height measurements</h3>
+<h3>E. Start sildenafil to maintain the positive end-diastolic flow</h3>
+<p>Answer: B Explanation: After betamethasone or dexamethasone, about 50-60% of AEDF fetuses show transient return of positive end-diastolic flow for 48-72 hours from steroid-induced placental vasodilation. This is not recovery; continue UA and DV Doppler plus cCTG/BPP 2-3 times per week, with planned elective caesarean at 33+0-34+0 weeks if DV and cCTG remain reassuring.</p>
+<p>MCQ 14. At 30 weeks, a fetus has EFW 8th percentile, AC 7th percentile, UtA-PI above the 95th percentile and normal umbilical artery PI. Maternal PlGF is 45 pg/mL. Which conclusion is best supported?</p>
+<h3>A. Constitutional SGA is confirmed because the fetal biometry is above the</h3>
+<p>3rd percentile</p>
+<h3>B. The low PlGF indicates placental maternal vascular malperfusion and</h3>
+<p>predicts delivery within 14 days plus superimposed preeclampsia</p>
+<h3>C. A normal umbilical artery PI excludes placental dysfunction at any</h3>
+<p>gestation</p>
+<h3>D. Low PlGF is diagnostic of fetal aneuploidy and replaces amniocentesis</h3>
+<h3>E. PlGF should be repeated only after 36 weeks because it is uninformative</h3>
+<p>at 30 weeks Answer: B Explanation: PlGF &lt; 100 pg/mL (or &lt; 5th percentile) reflects placental MVM, separates placental FGR from constitutional SGA, and predicts delivery within 14 days plus superimposed preeclampsia. An sFlt-1/PlGF ratio &gt; 38 (&gt; 85 in severe early disease) provides similar information, whereas normal PlGF has a &gt; 98% NPV but does not exclude FGR.</p>
+<p>MCQ 15. A woman delivered at 31 weeks for FGR; postnatal placental histopathology using Amsterdam criteria shows chronic histiocytic intervillositis (CHI). What is the most appropriate counselling for future pregnancy?</p>
+<h3>A. Recurrence risk is negligible and no surveillance is required</h3>
+<h3>B. Recurrence risk is 40-80% and requires specialist immunomodulatory</h3>
+<p>counselling</p>
+<h3>C. Recurrence risk is 4-8% and low-dose aspirin alone is sufficient</h3>
+<h3>D. CHI is an artefact of paraffin fixation and has no clinical</h3>
+<p>significance</p>
+<h3>E. LMWH is indicated for all future pregnancies regardless of</h3>
+<p>antiphospholipid status Answer: B Explanation: CHI or massive perivillous fibrin deposition (MPFD) on Amsterdam-criteria placental histopathology carries a 40-80% recurrence risk and requires specialist immunomodulatory counselling. MVM, by contrast, has a lower recurrence risk and responds to bedtime low-dose aspirin started before 16+0 weeks in the next pregnancy.</p>
 </section>
 <section class="module-section flow-section" id="sec-11">
 <h2><span class="section-num">11</span>Management Flowchart</h2>

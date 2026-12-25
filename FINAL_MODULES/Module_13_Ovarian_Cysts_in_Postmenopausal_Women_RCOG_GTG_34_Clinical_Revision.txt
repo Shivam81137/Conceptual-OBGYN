@@ -60,6 +60,47 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: rcog.org.uk - Green-top Guideline No. 34 page]
+  - "Update December 2025: This guideline was amended in December 2025 in line
+    with a consensus statement issued on behalf of the Royal College of
+    Obstetricians and Gynaecologists (RCOG) and the Royal College of
+    Radiologists (RCR), and supported by the British Gynaecological Cancer
+    Society (BGCS), and British Society of Urogenital Radiology (BSUR)
+    regarding follow up of simple ovarian cysts in postmenopausal women: For
+    postmenopausal women, unilateral, unilocular simple ovarian cysts
+    measuring 3cm or less detected on imaging do not require routine follow
+    up."
+  - "The first edition of this guideline was published in 2003; reviewed in
+    2012. The second edition was published in 2016. This is the third edition
+    of this guideline, published in 2016; reviewed in 2019 - no update
+    required; reviewed in 2020 - no update required; reviewed in 2021 - no
+    update required; reviewed in 2022 - no update required; reviewed in 2025 -
+    an update is in development that will combine this guideline with
+    Management of Suspected Ovarian Masses in Premenopausal Women (Green-top
+    Guideline No. 62)."
+  - "Ovarian cysts are diagnosed with increasing frequency in postmenopausal
+    women as more patients are undergoing imaging in connection with medical
+    care. An ovarian cyst inevitably raises the question of its relevance to
+    the woman's symptoms and concerns for the possibility of ovarian cancer.
+    The understandable fear of malignancy has driven many patients and their
+    care providers to pursue further testing and surgical investigation."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -336,6 +377,49 @@ D. Hereditary cancer syndromes
 E. Histopathological classification (established context)
 - Primary ovarian neoplasms are broadly epithelial (serous, mucinous, endometrioid, clear cell), germ-cell and sex cord-stromal tumours; metastatic tumours from the gastrointestinal tract, breast or endometrium also occur. In postmenopausal women, epithelial tumours predominate and mucinous tumours may produce normal CA-125 or raised CEA/CA19-9. [CLINICAL EXPLANATION]
 - The source does not provide a FIGO staging table and cautions that RMI I is not a staging system. Staging is established histopathologically and by imaging in specialist gynaecological oncology practice. [CLINICAL EXPLANATION]
+
+[DIAGRAM 1] Postmenopausal ovarian cyst: diagnosis and risk-stratification pathway
+```
++----------------------------------------------------------------------+
+| Postmenopausal woman with an ovarian cyst on imaging                |
++--------------------------------+-------------------------------------+
+                                 |
+                                 v
++----------------------------------------------------------------------+
+| History, examination, TVUS and CA-125: record symptoms, morphology  |
+| (laterality, locularity, wall, contents, solid/papillary, ascites)  |
++--------------------------------+-------------------------------------+
+                                 |
+                                 v
+          +----------------------+----------------------+
+          | Asymptomatic, unilateral, unilocular        |
+          | SIMPLE cyst?                                |
+          +------+-------------------------------+------+
+                 | YES                           | NO
+                 v                               v
++-------------------------------+    +-------------------------------+
+| Normal CA-125 and size <=3 cm?|    | Complex, symptomatic or       |
++------+-----------------+------+    | suspicious: calculate RMI I   |
+       | YES             | NO         | = U x M x CA-125              |
+       v                 v            +---------------+---------------+
++-------------+  +-------------------+                |
+| No routine  |  | Size-based        |                v
+| follow-up   |  | pathway (Diagram 2)|  +-------------+---------------+
++-------------+  +-------------------+  | RMI I >= 200?               |
+                                       +------+----------------+-----+
+                                              | YES            | NO
+                                              v                v
++-------------------------------+    +-------------------------------+
+| CT abdomen and pelvis; refer  |    | Symptomatic or complex mass?  |
+| gynaecological oncology MDT;  |    +------+-----------------+------+
+| avoid unplanned surgery       |           | YES             | NO
++-------------------------------+           v                 v
+                              +-------------------+  +-------------------+
+                              | Surgical or       |  | Size-based        |
+                              | specialist        |  | pathway with      |
+                              | evaluation        |  | reassessment      |
+                              +-------------------+  +-------------------+
+```
 
 09. Laboratory Investigations
 ==============================================================================
@@ -761,6 +845,199 @@ F. Rapid-recall MCQs (from source)
 
 G. One-line summary
 The RCOG GTG 34 pathway combines TVUS morphology, symptoms and CA-125, applies a no-follow-up rule for asymptomatic unilateral unilocular simple cysts 3 cm or less (December 2025), observes simple cysts over 3 cm up to 5 cm with normal CA-125 for 4 to 6 months and up to one year, and escalates complex or symptomatic cysts to surgical/specialist assessment, with RMI I 200 or more triggering CT and gynaecological oncology MDT referral. [SOURCE NOTE]
+
+[DIAGRAM 2] Management and surveillance by symptoms, morphology and size
+```
++----------------------------------------------------------------------+
+| Confirmed postmenopausal ovarian cyst with TVUS and serum CA-125    |
++--------------------------------+-------------------------------------+
+                                 |
+                                 v
+          +----------------------+----------------------+
+          | Symptomatic or complex or suspicious cyst?  |
+          +------+-------------------------------+------+
+                 | YES                           | NO
+                 v                               |
++-------------------------------+                |
+| Calculate RMI I = U x M x     |                |
+| CA-125                        |                |
++---------------+---------------+                |
+                |                                |
+                v                                |
++-------------------------------+                |
+| RMI I >= 200?                 |                |
++------+----------------+-------+                |
+       | YES            | NO                     |
+       v                v                        |
++--------------+  +--------------+                |
+| CT abdomen   |  | Surgical or  |                |
+| and pelvis;  |  | specialist   |                |
+| refer gynae- |  | evaluation;  |                |
+| oncology MDT |  | avoid        |                |
+| avoid        |  | unplanned    |                |
+| unplanned    |  | surgery      |                |
+| surgery      |  +--------------+                |
++--------------+                                  |
+                                                  v
++----------------------------------------------------------------------+
+| NO branch: unilateral, unilocular simple cyst with normal CA-125    |
++--------------------------------+-------------------------------------+
+                                 |
+                                 v
+          +----------------------+----------------------+
+          | Cyst size <= 3 cm?                          |
+          +------+-------------------------------+------+
+                 | YES                           | NO
+                 v                               v
++--------------+      +---------------------------------------------+
+| No routine   |      | Size >3 cm and <=5 cm?                      |
+| follow-up    |      +------+-------------------------------+------+
++--------------+             | YES                           | NO (>5 cm)
+                             v                               v
+      +-------------------------------+    +-------------------------------+
+      | Repeat CA-125 and TVUS in 4   |    | Surgical or specialist        |
+      | to 6 months                   |    | assessment                    |
+      +---------------+---------------+    +-------------------------------+
+                          |
+                          v
+          +-------------------------------+
+          | At 1 year: unchanged/smaller  |
+          | and CA-125 remains normal?    |
+          +------+-----------------+------+
+                 | YES             | NO
+                 v                 v
+   +----------------------+  +----------------------+
+   | Consider discharge   |  | Reassess; surgical   |
+   | from routine care    |  | or specialist eval   |
+   +----------------------+  +----------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. What is the Goff symptom index persistence threshold and which symptoms
+       are included?
+  A. Symptoms occurring more than 12 days per month within the last year are
+     considered persistent and warrant evaluation. They include persistent
+     abdominal or pelvic pain, urinary urgency or frequency, increased
+     abdominal size or bloating, and early satiety or difficulty eating.
+
+  Q17. How does a variant of uncertain significance in BRCA1 or BRCA2 affect
+       decisions about risk-reducing surgery?
+  A. A variant of uncertain significance is not a pathogenic variant and
+     should not by itself drive risk-reducing surgery or reassure relatives
+     that they are unaffected. Refer the woman for genetic counselling to
+     discuss positive, negative and uncertain results.
+
+  Q18. What is the CA-125 to CEA ratio used for in an adnexal mass, and what
+       is its main limitation?
+  A. A CA-125 to CEA ratio greater than 25 to 1 is described as favouring an
+     ovarian primary over a gastrointestinal primary. It does not exclude a
+     gastrointestinal primary and must not be used as a stand-alone diagnostic
+     test or as a substitute for imaging, endoscopy when indicated or
+     histopathology.
+
+  Q19. When ultrasound is inconclusive, what is the second-line
+       problem-solving imaging test, and when is CT abdomen and pelvis used?
+  A. MRI is second-line problem-solving imaging when ultrasound is
+     inconclusive or anatomy is difficult; it is not routine first-line for
+     simple cysts. CT abdomen and pelvis is used when malignancy is suspected
+     for staging and specifically when RMI I is 200 or more, not as a routine
+     first test for every simple cyst.
+
+  Q20. What solid-component size is described as a possible benign IOTA
+       feature, and why does the overall ultrasound pattern still matter?
+  A. A solid component under 7 mm can be a benign IOTA feature, but the
+     overall pattern and vascularity still matter. Any papillary projection is
+     a concerning feature requiring expert ultrasound assessment and usually
+     surgical evaluation.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 62-year-old postmenopausal woman has a 4 cm unilateral, unilocular
+           simple ovarian cyst with normal CA-125. At review one year later
+           the cyst is unchanged in size and CA-125 remains normal. What is
+           the most appropriate next step?
+    A. Continue six-monthly TVUS and CA-125 indefinitely
+    B. Arrange CT abdomen and pelvis immediately
+    C. Consider discharge from routine follow-up, taking patient preference
+       and surgical fitness into account
+    D. Perform immediate bilateral salpingo-oophorectomy
+    E. Aspirate the cyst and discharge on benign cytology
+  Answer: C
+  Explanation: For an asymptomatic simple cyst over 3 cm and up to 5 cm with
+               normal CA-125, repeat CA-125 and TVUS are performed in 4 to 6
+               months. If the cyst is unchanged or smaller and CA-125 remains
+               normal at one year, discharge from routine follow-up may be
+               considered.
+
+  MCQ 12. A postmenopausal woman has a bilateral adnexal lesion with no solid
+           areas, multilocularity, ascites or metastatic deposits. Her serum
+           CA-125 is 50 U/mL. What is her RMI I?
+    A. 50
+    B. 150
+    C. 300
+    D. 450
+    E. 900
+  Answer: B
+  Explanation: Bilateral lesions count as one of the five RMI I ultrasound
+               features, so one feature gives U = 1 rather than U = 3. With
+               postmenopausal M = 3, RMI I = 1 x 3 x 50 = 150.
+
+  MCQ 13. Which statement about serum CA-125 interpretation in postmenopausal
+           ovarian cyst assessment is correct?
+    A. A normal CA-125 reliably excludes ovarian cancer
+    B. A raised CA-125 confirms ovarian cancer
+    C. CA-125 can be raised by cirrhosis, tuberculosis or endometriosis and
+       may be normal in some mucinous or early-stage ovarian cancers
+    D. CA-125 is only useful before the menopause
+    E. HE4 should replace CA-125 as the routine first-line marker
+  Answer: C
+  Explanation: CA-125 is a triage marker rather than a diagnostic test. Benign
+               serosal inflammation and other conditions can raise it, and
+               some early or mucinous ovarian cancers may have a normal
+               result; RCOG recommends CA-125 as the only routine marker for
+               primary evaluation.
+
+  MCQ 14. An asymptomatic 68-year-old woman has a 5.5 cm unilateral,
+           unilocular simple ovarian cyst with normal CA-125. What is the most
+           appropriate management?
+    A. No routine follow-up
+    B. Repeat CA-125 and TVUS in 4 to 6 months
+    C. Surgical or specialist assessment
+    D. Repeat CA-125 alone in one year
+    E. Reassure and discharge without assessment
+  Answer: C
+  Explanation: The size-based conservative pathway for an asymptomatic simple
+               cyst with normal CA-125 applies to cysts over 3 cm and up to 5
+               cm. A simple cyst larger than 5 cm warrants surgical or
+               specialist assessment.
+
+  MCQ 15. A woman with a strong family history of ovarian cancer undergoes
+           genetic testing and is found to have a BRCA1 variant of uncertain
+           significance. What is the most appropriate advice?
+    A. The variant is pathogenic, so risk-reducing salpingo-oophorectomy is
+       indicated now
+    B. The variant is not pathogenic and should not by itself drive
+       risk-reducing surgery; refer for genetic counselling
+    C. Her relatives need no further discussion because the result is
+       uncertain
+    D. The result excludes hereditary breast and ovarian cancer
+    E. She should start chemotherapy immediately
+  Answer: B
+  Explanation: A variant of uncertain significance is not equivalent to a
+               pathogenic variant and should not alone justify risk-reducing
+               surgery or reassure relatives. Genetic counselling is needed to
+               explain positive, negative and uncertain results and their
+               implications.
 
 11. Management Flowchart
 ==============================================================================

@@ -49,6 +49,34 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: Europe PMC PMID 37661122]
+  - "Early identification of potential fetal decompensation allows for
+    interventions that may support fetal adaptation to maintain well-being or
+    expedite delivery."
+  - "Antenatal FHS in pregnant individuals with identified perinatal risk
+    factors may reduce the chance of adverse outcomes."
+  - "Optimization of surveillance protocols based on evidence-informed
+    practice may improve perinatal outcomes and reduce harm."
+  - "Given the high false-positive rate, FHS may increase unnecessary
+    interventions, which may result in harm, including parental anxiety,
+    premature or operative birth, and increased use of health care resources."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -279,6 +307,65 @@ Table 37-6. Key messages (source)
 | 2           | Single time point; poor prediction of ongoing well-being                         |
 | 3           | Regional protocols for testing, consultation, transfer of care and communication |
 +-------------+----------------------------------------------------------------------------------+
+
+[DIAGRAM 1] Risk-based diagnostic and classification pathway in antenatal FHS (SOGC 441)
+```
++----------------------------------------------------------------------+
+| Pregnant individual at initial or routine prenatal visit             |
++----------------------------------------------------------------------+
+                                  |
+                                  v
++----------------------------------------------------------------------+
+| Review prior-pregnancy, fetal, maternal and familial risk factors    |
+| at the first visit; document and update at every visit               |
++----------------------------------------------------------------------+
+                                  |
+                                  v
+               +--------------------------------------+
+               | Any perinatal risk factor for fetal  |
+               | hypoxaemia or decompensation?        |
+               +--------------------------------------+
+                 | YES -->                    | NO
+                 v                            v
++----------------------------------+   +----------------------------------+
+| Advise on local resources        |   | Low-risk pregnancy:              |
+| and transfer if indicated;       |   | continue routine care;           |
+| make an individualised           |   | still advise movement            |
+| plan; basic routine care         |   | monitoring from 26 weeks;        |
+| continues                        |   | reassess each visit              |
++----------------------------------+   +----------------------------------+
+                 |
+                 v
++----------------------------------------------------------------------+
+| Abnormal SFH (>=3 cm behind GA or <10th centile), reduced            |
+| movements, or new risk factor identified?                            |
++----------------------------------------------------------------------+
+        | YES -->                                | NO
+        v                                        v
++----------------------------------+   +----------------------------------+
+| Use non-routine modality         |   | Continue routine                 |
+| ONLY with an indication:         |   | surveillance; document           |
+| NST, BPP/mBPP or Doppler;        |   | the plan of care and             |
+| NST by trained staff;            |   | discussion at each visit         |
+| BPP fluid: SDP >=2 cm            |   +----------------------------------+
+| x 1 cm                           |                                       
++----------------------------------+                                       
+        |
+        v
++----------------------------------------------------------------------+
+| Result abnormal or non-reassuring when read with the whole           |
+| clinical picture?                                                    |
++----------------------------------------------------------------------+
+        | YES -->                                | NO
+        v                                        v
++----------------------------------+   +----------------------------------+
+| Escalate per local               |   | Reassuring at this time;         |
+| protocol; communicate            |   | document and continue            |
+| and document clearly;            |   | risk-based surveillance; a       |
+| shared decision on further       |   | normal test does not             |
+| testing, transfer or delivery    |   | exclude later decompensation     |
++----------------------------------+   +----------------------------------+
+```
 
 09. Laboratory Investigations
 ==============================================================================
@@ -569,6 +656,183 @@ Answer: B. SOGC Key Message 2.
 10. Which guideline did SOGC No. 441 replace?
 A. No. 197a (2007)  B. No. 400 (2019)  C. No. 62 (1997)  D. No. 300 (2014)
 Answer: A. No. 441 supersedes No. 197a, published in September 2007.
+
+[DIAGRAM 2] Management, escalation and monitoring pathway in antenatal FHS (SOGC 441)
+```
++----------------------------------------------------------------------+
+| Confirmed risk factor, abnormal SFH or reduced fetal movements       |
++----------------------------------------------------------------------+
+                                  |
+                                  v
++----------------------------------------------------------------------+
+| Immediate management: advise on local resources and need for         |
+| transfer of care based on risk; agree an individualised plan         |
++----------------------------------------------------------------------+
+                                  |
+                                  v
++----------------------------------------------------------------------+
+| Is the presentation reduced fetal movements?                         |
++----------------------------------------------------------------------+
+        | YES -->                                | NO
+        v                                        v
++----------------------------------+   +----------------------------------+
+| Present immediately to care      |   | Individualise surveillance:      |
+| provider or obstetrical unit     |   | NST, BPP/mBPP, Doppler and/or    |
+| regardless of counting method;   |   | sonography only with a clear     |
+| do not wait until next day       |   | indication or risk of            |
++----------------------------------+   | hypoxaemia                       |
+                                       +----------------------------------+
+        |                                        |
+        +-------------------+--------------------+
+                            |
+                            v
++----------------------------------------------------------------------+
+| Urgent assessment per local protocol: NST and/or sonography,         |
+| interpreted by trained staff with the whole clinical picture         |
++----------------------------------------------------------------------+
+                            |
+                            v
++----------------------------------------------------------------------+
+| Treat reversible maternal factors (for example diabetes or fever);   |
+| reassess rather than relying on a single normal result               |
++----------------------------------------------------------------------+
+                            |
+                            v
++----------------------------------------------------------------------+
+| Assessment abnormal or clinical concern persists?                    |
++----------------------------------------------------------------------+
+        | YES -->                                | NO
+        v                                        v
++----------------------------------+   +----------------------------------+
+| Escalate per local protocol;     |   | Document, give safety-net        |
+| communicate and document         |   | advice and follow up;            |
+| change in fetal status;          |   | continue risk-based              |
+| shared decision on further       |   | surveillance; reassess if        |
+| testing, transfer or delivery    |   | movements change or a new        |
++----------------------------------+   | risk factor appears              |
+                                       +----------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. Which four domains of perinatal risk factors does SOGC 441 require to
+       be reviewed and documented, and when?
+  A. Prior-pregnancy, fetal, maternal and familial factors. They are reviewed
+     and documented at the initial visit and updated throughout pregnancy
+     because risk is dynamic.
+
+  Q17. What is the difference between a biophysical profile (BPP) and a
+       modified biophysical profile (mBPP)?
+  A. The BPP combines an NST with four sonographic components (breathing,
+     movement, tone and amniotic fluid), each scored 2 or 0. The mBPP combines
+     the NST with amniotic fluid assessment.
+
+  Q18. Does SOGC 441 define a numerical staging or grading system for fetal
+       compromise?
+  A. No. It classifies surveillance by risk (basic/routine versus
+     non-routine/advanced) and by modality, and organises process and safety
+     elements such as communication, documentation and escalation.
+
+  Q19. Which elements should regular prenatal visits include under SOGC 441
+       Recommendation 3?
+  A. Fetal heart tones, uterine size, pregnancy concerns and risk factors, the
+     plan of care and discussion. The recommendation is graded strong,
+     moderate.
+
+  Q20. Does SOGC 441 specify a universal gestational age to start NST, BPP or
+       Doppler, or a universal testing frequency?
+  A. No. The source does not give a universal start age or frequency; these
+     follow the individual risk assessment, local protocol and shared
+     decision-making.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 34-year-old G2P1 at 28 weeks has chronic hypertension, and her
+           obstetrician recommends a non-stress test. According to SOGC 441,
+           which recommendation addresses who should administer and interpret
+           the NST?
+    A. Recommendation 4 (conditional, low): advise regular fetal movement
+       monitoring from 26 weeks
+    B. Recommendation 5 (strong, low): present immediately for reduced fetal
+       movements
+    C. Recommendation 6 (strong, high): NST administered and interpreted by
+       appropriately trained health professionals
+    D. Recommendation 7 (strong, moderate): use a single deepest pocket of at
+       least 2 cm x 1 cm for BPP fluid
+    E. Recommendation 9 (strong, moderate): use non-routine modalities only
+       with a clear indication
+  Answer: C
+  Explanation: SOGC 441 Recommendation 6 is graded strong with high-quality
+               evidence and states that NST should be administered and
+               interpreted by appropriately trained health professionals.
+               Interpretation must also incorporate the whole clinical
+               picture.
+
+  MCQ 12. Which set correctly lists the four domains of perinatal risk factors
+           that SOGC 441 requires to be reviewed at the initial visit and
+           updated throughout pregnancy?
+    A. Prior pregnancy, fetal, maternal and familial
+    B. Prior pregnancy, fetal, placental and neonatal
+    C. Maternal, paternal, fetal and genetic
+    D. Maternal, fetal, labour and postpartum
+    E. Fetal, amniotic fluid, placental and umbilical cord
+  Answer: A
+  Explanation: The guideline names prior-pregnancy, fetal, maternal and
+               familial factors. Risk factors may be multiple and must be
+               updated as pregnancy progresses.
+
+  MCQ 13. At a routine prenatal visit at 30 weeks, which combination of
+           assessments best reflects SOGC 441 Recommendation 3?
+    A. NST, BPP and umbilical artery Doppler at every visit
+    B. Fetal heart tones, uterine size, pregnancy concerns and risk factors,
+       plan of care and discussion
+    C. Symphysis-fundal height alone, with no discussion of risk factors
+    D. Maternal glucose tolerance test and platelet count at every visit
+    E. Weekly amniotic fluid index and non-stress test from 26 weeks
+  Answer: B
+  Explanation: Recommendation 3 (strong, moderate) states that regular
+               prenatal visits include fetal heart tones, uterine size,
+               pregnancy concerns and risk factors, the plan of care and
+               discussion. Non-routine modalities such as NST, BPP and Doppler
+               require a clear indication.
+
+  MCQ 14. A modified biophysical profile (mBPP) is best described as which
+           combination?
+    A. CST plus umbilical artery Doppler
+    B. NST plus fetal breathing, movement and tone
+    C. NST plus amniotic fluid assessment
+    D. Sonographic BPP plus middle cerebral artery Doppler
+    E. CST plus amniotic fluid assessment
+  Answer: C
+  Explanation: The mBPP uses the NST plus amniotic fluid assessment, whereas
+               the full BPP adds four sonographic components to the NST. Under
+               SOGC 441 the BPP amniotic fluid criterion is a single deepest
+               pocket of at least 2 cm x 1 cm.
+
+  MCQ 15. During a sonographic biophysical profile at 35 weeks, the
+           sonographer reports a single vertical pocket of 2.2 cm but a width
+           of 0.8 cm. How should this amniotic fluid component be interpreted
+           under SOGC 441?
+    A. Normal, because the vertical pocket exceeds 2 cm
+    B. Normal, because any pocket above 2 cm regardless of width qualifies
+    C. Adequate only if the amniotic fluid index is also at least 5 cm
+    D. Inadequate for the BPP fluid criterion, which requires at least 2 cm x
+       1 cm
+    E. Equivocal; repeat the scan only after 40 weeks
+  Answer: D
+  Explanation: SOGC 441 specifies a single deepest pocket of at least 2 cm x 1
+               cm by transabdominal sonography for the BPP fluid component.
+               Relying on the 2 cm vertical dimension alone without the 1 cm
+               width is a source-identified trap.
 
 11. Management Flowchart
 ==============================================================================

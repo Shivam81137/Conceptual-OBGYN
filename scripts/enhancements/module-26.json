@@ -1,0 +1,217 @@
+{
+  "module": "26",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Ultrasound confirmation and breech classification pathway",
+      "lines": [
+        "+--------------------------------------------------------------+",
+        "| Suspected breech presentation: palpation or ultrasound       |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | Ultrasound confirms fetal |",
+        "                  | lie and presentation?     |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Confirm singleton,       |   | Reassess lie: transverse,|",
+        "    | placental site, liquor,  |   | oblique or cephalic;     |",
+        "    | gross anatomy            |   | repeat ultrasound before |",
+        "    +-------------+------------+   | any ECV or birth plan    |",
+        "                  |                +--------------------------+",
+        "                  v",
+        "    +--------------------------+",
+        "    | Classify breech type:    |",
+        "    | hips flexed, knees       |",
+        "    | extended = FRANK;        |",
+        "    | hips and knees flexed =  |",
+        "    | COMPLETE; feet below     |",
+        "    | buttocks = FOOTLING;     |",
+        "    | knees present = KNEELING |",
+        "    +-------------+------------+",
+        "                  |",
+        "                  v",
+        "    +--------------------------+",
+        "    | Footling or incomplete   |",
+        "    | pattern present?         |",
+        "    +----+----------------+----+",
+        "         | YES            | NO",
+        "         v                v",
+        "+----------------------+  +--------------------------+",
+        "| Higher cord prolapse |  | Assess ECV suitability   |",
+        "| risk; counsel and    |  | predictors and           |",
+        "| plan birth setting   |  | contraindications        |",
+        "+----------------------+  +-------------+------------+",
+        "                                        |",
+        "                                        v",
+        "                          +--------------------------+",
+        "                          | Any contraindication to  |",
+        "                          | ECV? praevia covering os,|",
+        "                          | abnormal FHR, bleeding or|",
+        "                          | abruption, ruptured      |",
+        "                          | membranes, severe PET,   |",
+        "                          | major anomaly, refusal   |",
+        "                          +----+----------------+----+",
+        "                               | YES            | NO",
+        "                               v                v",
+        "             +------------------------+  +------------------------+",
+        "             | Do not attempt ECV;    |  | Offer ECV at correct   |",
+        "             | manage condition and   |  | window: nulliparous    |",
+        "             | plan birth mode        |  | >= 36+0 weeks;         |",
+        "             |                        |  | multiparous >= 37+0    |",
+        "             +------------------------+  +------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] ECV tocolysis, stop rules and post-ECV monitoring pathway",
+      "lines": [
+        "+--------------------------------------------------------------+",
+        "| Breech confirmed; ECV planned; consent and pre-procedure CTG |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "+--------------------------------------------------------------+",
+        "| Setting: ultrasound, fetal monitoring, urgent caesarean      |",
+        "| access; review pulse, BP and contraindications                |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | Beta-agonist tocolysis    |",
+        "                  | per local protocol?       |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | SC terbutaline 0.25 mg   |   | Proceed without          |",
+        "    | (250 micrograms) or IV   |   | tocolysis if clinically  |",
+        "    | salbutamol per protocol  |   | appropriate              |",
+        "    +-------------+------------+   +-------------+------------+",
+        "                  |                              |",
+        "                  +--------------+---------------+",
+        "                                 |",
+        "                                 v",
+        "+--------------------------------------------------------------+",
+        "| US-guided ECV: elevate breech, forward/backward roll;        |",
+        "| monitor FHR; stop for persistent bradycardia, significant    |",
+        "| pain, bleeding, abruption, membrane rupture or concern;      |",
+        "| max 4 attempts/~10 min is a memory rule, not a target        |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | Warning sign or maternal  |",
+        "                  | intolerance during ECV?   |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Stop attempt; urgent     |   | Reassess presentation    |",
+        "    | assessment; possible     |   | by ultrasound            |",
+        "    | emergency delivery       |   +-------------+------------+",
+        "    +--------------------------+                 |",
+        "                                                 v",
+        "                                   +--------------------------+",
+        "                                   | Version successful?      |",
+        "                                   +----+----------------+----+",
+        "                                        | YES            | NO",
+        "                                        v                v",
+        "                      +------------------------+  +------------------------+",
+        "                      | Post-ECV CTG until     |  | Post-ECV CTG; failed   |",
+        "                      | reassuring; anti-D if  |  | ECV may still turn     |",
+        "                      | Rh-negative unsensitised| | spontaneously; discuss |",
+        "                      | per local policy; assess| | planned caesarean vs   |",
+        "                      | FMH where indicated;   |  | selected vaginal       |",
+        "                      | return precautions     |  | breech birth; no       |",
+        "                      |                        |  | improvisation          |",
+        "                      +------------------------+  +------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "How is external cephalic version (ECV) performed?",
+      "a": "The clinician applies gentle pressure through the maternal abdomen to elevate the breech out of the pelvis. Under ultrasound guidance the fetus is guided into a forward or backward roll into a cephalic lie while the fetal heart rate is monitored."
+    },
+    {
+      "q": "Why is footling breech associated with a higher risk of cord prolapse?",
+      "a": "In footling or incomplete breech, one or both feet lie below the buttocks and may present first. This leaves space for the umbilical cord to prolapse past the presenting part, unlike the better-fitting buttocks of frank or complete breech."
+    },
+    {
+      "q": "Why must ECV be performed only where ultrasound, fetal monitoring and urgent caesarean access are available?",
+      "a": "Manipulation can provoke transient or persistent fetal bradycardia, placental abruption, bleeding, membrane rupture or a sustained abnormal CTG. These complications may require urgent assessment and emergency delivery, which is why these resources must be immediately available."
+    },
+    {
+      "q": "What is the difference between a failed ECV and persistent breech?",
+      "a": "A failed ECV is an attempt that does not achieve cephalic version, and it does not exclude later spontaneous cephalic version before birth. Persistent breech is breech presentation remaining after the ECV window or attempt, requiring a birth-mode decision."
+    },
+    {
+      "q": "Which findings are often wrongly treated as absolute contraindications to ECV?",
+      "a": "An engaged breech reduces the chance of success but is not an absolute contraindication, and a previous caesarean is not automatically absolute. Assess uterine scar history, local expertise and the individual risk-benefit balance."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "On ultrasound at 37 weeks, a fetus has flexed hips and extended knees, with the buttocks presenting and the feet lying near the head. Which breech type is described?",
+      "options": [
+        "A. Frank breech",
+        "B. Complete breech",
+        "C. Footling breech",
+        "D. Kneeling breech",
+        "E. Transverse lie"
+      ],
+      "answer": "A",
+      "explanation": "Frank breech has flexed hips and extended knees, with the buttocks presenting and feet near the head. Complete breech has both hips and knees flexed, whereas in footling breech one or both feet lie below the buttocks."
+    },
+    {
+      "stem": "A woman at term is found to have a footling breech presentation in early labour. Which complication is most increased compared with a frank breech?",
+      "options": [
+        "A. Cord prolapse",
+        "B. Uterine rupture",
+        "C. Placenta praevia",
+        "D. Gestational diabetes",
+        "E. Polyhydramnios"
+      ],
+      "answer": "A",
+      "explanation": "Footling breech carries a higher risk of cord prolapse because the feet lie below the buttocks and permit the cord to prolapse past the presenting part. Cord prolapse, head entrapment, birth trauma and difficulty with the after-coming head are the key risks of persistent breech."
+    },
+    {
+      "stem": "Which of the following is NOT an absolute contraindication to attempting external cephalic version?",
+      "options": [
+        "A. Placenta praevia covering the os",
+        "B. Abnormal fetal heart rate or non-reassuring fetal status",
+        "C. Previous caesarean section in an otherwise suitable singleton pregnancy",
+        "D. Significant recent vaginal bleeding or suspected abruption",
+        "E. Maternal refusal or inability to give informed consent"
+      ],
+      "answer": "C",
+      "explanation": "A previous caesarean is not automatically an absolute contraindication to ECV; assess uterine scar history, local expertise and risk-benefit. Placenta praevia covering the os, non-reassuring fetal status, significant bleeding or suspected abruption and maternal refusal are clear reasons not to attempt ECV."
+    },
+    {
+      "stem": "Which maternal adverse effects should be monitored after beta-agonist tocolysis for ECV?",
+      "options": [
+        "A. Bradycardia, hypotension and hypoglycaemia",
+        "B. Tremor, palpitations, tachycardia and hyperglycaemia",
+        "C. Hypothermia and bradycardia only",
+        "D. Hypertension and hypokalaemia only",
+        "E. No maternal side effects are recognised"
+      ],
+      "answer": "B",
+      "explanation": "Beta-agonist tocolysis can cause tremor, palpitations, tachycardia and hyperglycaemia. Rarely pulmonary oedema or significant cardiovascular effects occur, so maternal pulse, blood pressure and contraindications should be checked before tocolysis."
+    },
+    {
+      "stem": "A woman has just had an uncomplicated ECV attempt. Which set of post-procedure measures is most appropriate?",
+      "options": [
+        "A. Immediate discharge with no further monitoring",
+        "B. CTG until reassuring, ultrasound reassessment of presentation, evaluation for bleeding, pain, contractions, membrane rupture or reduced fetal movements, and anti-D for Rh-negative unsensitised women per local protocol",
+        "C. Routine anti-D for all women regardless of Rh status",
+        "D. CTG only if the version was successful",
+        "E. Repeat ECV immediately until cephalic version is achieved"
+      ],
+      "answer": "B",
+      "explanation": "After ECV, monitor the CTG until reassuring per local protocol and reassess presentation by ultrasound. Evaluate for bleeding, abdominal pain, contractions, membrane rupture or reduced fetal movements, and offer anti-D to Rh-negative unsensitised women according to local sensitising-event policy."
+    }
+  ]
+}

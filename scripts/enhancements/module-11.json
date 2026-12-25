@@ -1,0 +1,218 @@
+{
+  "module": "11",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Diagnostic classification of pain mechanism and palliative complexity",
+      "lines": [
+        "       +----------------------------------------------------+",
+        "       | Structured pain and symptom assessment: site,      |",
+        "       | radiation, onset, triggers, intensity, function,   |",
+        "       | prior therapy, emotional, social, cognitive and    |",
+        "       | spiritual context                                  |",
+        "       +-------------------------+--------------------------+",
+        "                                 |",
+        "                                 v",
+        "       +----------------------------------------------------+",
+        "       | RED FLAG present? New back pain with neuro signs,  |",
+        "       | cord compression, fracture, obstruction, infection,|",
+        "       | metabolic crisis                                   |",
+        "       +-------------+--------------------------+------------+",
+        "                     | YES                      | NO",
+        "                     v                          v",
+        "    +---------------------------+  +---------------------------+",
+        "    | Urgent targeted assessment|  | Characterise mechanism    |",
+        "    | and imaging; do not rely  |  | and pattern               |",
+        "    | on tool completion alone  |  +-------------+-------------+",
+        "    +---------------------------+                |",
+        "                              +----------------+----------------+",
+        "                              |                                 |",
+        "                              v                                 v",
+        "              +---------------------------+   +---------------------------+",
+        "              | Nociceptive (somatic or   |   | Neuropathic or mixed:     |",
+        "              | visceral): tissue injury, |   | burning, shooting,        |",
+        "              | bone, muscle, capsular    |   | electric-shock, allodynia,|",
+        "              | stretch, obstruction      |   | dermatomal/plexus deficit |",
+        "              +-------------+-------------+   +-------------+-------------+",
+        "                            |                                 |",
+        "                            +----------------+----------------+",
+        "                                             |",
+        "                                             v",
+        "       +----------------------------------------------------+",
+        "       | Classify complexity with ECS-CP (N-I-P-A-C):        |",
+        "       | when mechanisms coexist, the neuropathic component  |",
+        "       | determines classification; repeat if situation      |",
+        "       | changes. ESAS-r gives 9-item symptom intensity;     |",
+        "       | POS/IPOS add multidimensional outcome               |",
+        "       +-------------+--------------------------+------------+",
+        "                     |                          |",
+        "                     v                          v",
+        "    +---------------------------+  +---------------------------+",
+        "    | Urgent red flag excluded  |  | Opioid adverse effect or  |",
+        "    | and mechanism clear:      |  | toxicity suspected:       |",
+        "    | proceed to stepwise       |  | sedation, confusion,      |",
+        "    | analgesic plan            |  | myoclonus, seizures       |",
+        "    +---------------------------+  +-------------+-------------+",
+        "                                   |",
+        "                                   v",
+        "       +----------------------------------------------------+",
+        "       | Distinguish tolerance (same dose, less effect),    |",
+        "       | OIH (diffuse hyperalgesia), withdrawal (abrupt     |",
+        "       | reduction), and disease progression; reassess with |",
+        "       | the same tools and examine for reversible causes   |",
+        "       +----------------------------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Opioid monitoring, adverse-effect escalation and comfort-focused review",
+      "lines": [
+        "       +----------------------------------------------------+",
+        "       | Start or change opioid: document indication, dose, |",
+        "       | formulation, route, renal and hepatic function;     |",
+        "       | begin bowel prophylaxis with first regular opioid   |",
+        "       +-------------------------+--------------------------+",
+        "                                 |",
+        "                                 v",
+        "       +----------------------------------------------------+",
+        "       | Reassess at defined intervals: analgesia, function, |",
+        "       | sedation, respiration, confusion, bowel function,   |",
+        "       | rescue doses used, adherence and adverse effects    |",
+        "       +-------------+----------------------------+-----------+",
+        "                     |                            |",
+        "                    YES                           NO",
+        "                     |                            |",
+        "                     v                            v",
+        "    +---------------------------+  +---------------------------+",
+        "    | Controlled, no serious    |  | Breakthrough pain or      |",
+        "    | adverse effect: continue, |  | red-flag toxicity:        |",
+        "    | review rescue use and     |  | confirm background first; |",
+        "    | bowel function regularly  |  | give IR rescue per named  |",
+        "    +---------------------------+  | guideline; dose before    |",
+        "                                 | predictable triggers       |",
+        "                                 +-------------+-------------+",
+        "                                               |",
+        "                          +--------------------+--------------------+",
+        "                          | YES                                     | NO",
+        "                          v                                         v",
+        "      +---------------------------+   +---------------------------+",
+        "      | Frequent rescue or rising |   | Red flag adverse effect:  |",
+        "      | pain: reassess baseline,  |   | severe sedation,          |",
+        "      | mechanism, adherence,     |   | respiratory depression,   |",
+        "      | disease status            |   | myoclonus, delirium,      |",
+        "      |                           |   | seizures                  |",
+        "      +---------------+---------------+   +---------------+---------------+",
+        "                          |                                     |",
+        "                          v                                     v",
+        "      +---------------------------+   +---------------------------+",
+        "      | Suspected OIH: cautious   |   | Urgent reassessment;      |",
+        "      | reduction, rotation or    |   | naloxone ONLY for         |",
+        "      | NMDA strategy with        |   | clinically significant    |",
+        "      | specialist; avoid abrupt  |   | respiratory or CNS        |",
+        "      | cessation                 |   | depression; search cause  |",
+        "      +---------------+---------------+   +---------------+---------------+",
+        "                          |                                     |",
+        "                          +------------------+------------------+",
+        "                                             |",
+        "                                             v",
+        "       +----------------------------------------------------+",
+        "       | Persistent constipation? Exclude obstruction first; |",
+        "       | optimise stimulant with or without stool softener   |",
+        "       | and osmotic laxative; if OIC persists, consider a   |",
+        "       | PAMORA (not in mechanical obstruction)               |",
+        "       +-------------------------+--------------------------+",
+        "                                 |",
+        "                                 v",
+        "       +----------------------------------------------------+",
+        "       | Reassess goals, performance status and non-pain     |",
+        "       | problems (bleeding, obstruction, lymphoedema, renal |",
+        "       | failure, fistula, cachexia); choose the least       |",
+        "       | burdensome effective option; shift explicitly to    |",
+        "       | comfort when the terminal phase is recognised       |",
+        "       +----------------------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "What does an ECS-CP profile such as Nc/Ne/P/A/C represent, and how is a mixed pain mechanism classified?",
+      "a": "ECS-CP is a categorical five-domain complexity profile covering mechanism (N), incident pain (I), psychological distress (P), addictive behaviour (A) and cognitive function (C); it is not a pain-intensity scale. When nociceptive and neuropathic mechanisms coexist, the neuropathic component determines classification, and the profile is repeated if the clinical situation changes."
+    },
+    {
+      "q": "When is naloxone indicated in palliative care, and what is an important risk of giving it?",
+      "a": "Naloxone is an emergency reversal agent for clinically significant opioid-induced respiratory or CNS depression, not for routine drowsiness or constipation. Reversal can precipitate acute pain and withdrawal."
+    },
+    {
+      "q": "How is parenteral morphine converted to oral morphine, and which parenteral route is preferred in palliative care?",
+      "a": "Parenteral morphine is broadly one-half to one-third of the oral dose as a rough teaching concept, and exact conversion requires local tables and clinical context. Subcutaneous morphine is generally preferred over painful intramuscular injection when the oral route is unsuitable."
+    },
+    {
+      "q": "What is the role of corticosteroids in cancer pain?",
+      "a": "Corticosteroids may help selected inflammatory, oedematous or psoas-related pain, or tumour-related oedema and nerve compression, under specialist direction. They are not a universal neuropathic analgesic and do not replace neuropathic adjuvants."
+    },
+    {
+      "q": "What quality marker has been suggested for end-of-life care, and what is its limitation?",
+      "a": "A CT scan performed within 30 days of death is a possible marker of burdensome end-of-life care. It is context-dependent and not a stand-alone quality metric."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A 67-year-old woman with advanced ovarian cancer on regular oral morphine develops fluctuating confusion, hallucinations and myoclonus. Which is the most appropriate next step?",
+      "options": [
+        "A. Assume pure opioid toxicity and stop all analgesia abruptly",
+        "B. Give naloxone routinely for drowsiness",
+        "C. Assess for infection, dehydration, hypoxia, renal failure, electrolyte disturbance, drug interactions and disease progression",
+        "D. Give a PAMORA for presumed constipation",
+        "E. Reassure and continue the current regimen unchanged"
+      ],
+      "answer": "C",
+      "explanation": "Delirium in advanced cancer is multifactorial and may reflect opioid toxicity, infection, dehydration, hypoxia, renal failure, electrolyte abnormalities, drug interactions or disease progression. Abrupt opioid discontinuation should be avoided, and naloxone is reserved for clinically significant respiratory or CNS depression."
+    },
+    {
+      "stem": "A 58-year-old woman with advanced cervical cancer has recurrent vaginal bleeding from a necrotic tumour. Which statement best describes appropriate palliative options?",
+      "options": [
+        "A. Only hysterectomy is effective for malignant vaginal bleeding",
+        "B. Palliative radiotherapy, tranexamic acid, vaginal packing and selective arterial embolisation may be used depending on severity and resources, and major haemorrhage requires urgent multidisciplinary goals-consistent care",
+        "C. Tranexamic acid is contraindicated in all cancer-related bleeding",
+        "D. Vaginal packing is appropriate only after arterial embolisation",
+        "E. Bleeding from a necrotic tumour cannot be palliated"
+      ],
+      "answer": "B",
+      "explanation": "Vaginal bleeding from necrotic tumour may be managed with palliative radiotherapy, tranexamic acid, packing or selective arterial embolisation according to severity and local resources. Major haemorrhage is life-threatening and needs urgent multidisciplinary management with comfort-focused measures consistent with goals of care."
+    },
+    {
+      "stem": "A 62-year-old survivor of cervical cancer treated with lymphadenectomy and pelvic radiotherapy has chronic bilateral lower-limb swelling. Which is the most appropriate management approach?",
+      "options": [
+        "A. Reassure her that the swelling will resolve spontaneously over time",
+        "B. Skin care, infection prevention, compression and specialist physiotherapy or manual lymphatic drainage, recognising that it may not fully reverse",
+        "C. Diuretics alone as definitive therapy",
+        "D. Immediate bilateral nephrostomy",
+        "E. Avoid all compression because it worsens lymphoedema"
+      ],
+      "answer": "B",
+      "explanation": "Lymphoedema after lymphadenectomy, nodal irradiation or tumour-related lymphatic obstruction is managed with skin care, infection prevention, compression and specialist physiotherapy or manual lymphatic drainage. It may not be fully reversible, so early recognition and consistent therapy matter."
+    },
+    {
+      "stem": "A 55-year-old woman with advanced cervical cancer has bilateral hydronephrosis, uraemia, pruritus, dyspnoea and delirium. She is bed-bound and states that her goal is comfort at home. What is the most appropriate approach regarding ureteric stenting or nephrostomy?",
+      "options": [
+        "A. Insert bilateral nephrostomies routinely because hydronephrosis is present",
+        "B. Evaluate performance status, prognosis, symptoms, renal function and patient goals, weighing procedural burden and complication risk against anticipated benefit before deciding",
+        "C. Renal decompression is mandatory regardless of her goals",
+        "D. Dialysis should be started before any discussion of goals",
+        "E. Exclude her from palliative care until the obstruction is treated"
+      ],
+      "answer": "B",
+      "explanation": "A feasible stent or nephrostomy still requires goals-of-care assessment, weighing procedural burden and complications against anticipated benefit. Renal decompression is not automatic, and palliative care should be integrated alongside ongoing symptom management."
+    },
+    {
+      "stem": "A patient on extended-release morphine for cancer pain reports needing immediate-release rescue doses four to five times daily, although pain is controlled at rest. What is the best next step?",
+      "options": [
+        "A. Continue the same regimen and advise more frequent rescue doses",
+        "B. Reassess the baseline regimen and pain mechanism, recalculate the 24-hour requirement and look for reversible causes",
+        "C. Stop opioids abruptly",
+        "D. Switch to a fentanyl patch for rapid titration",
+        "E. Add a PAMORA"
+      ],
+      "answer": "B",
+      "explanation": "More than occasional rescue use should trigger reassessment of the baseline regimen, the pain mechanism and reversible causes. Fentanyl patches are not suitable for rapid titration, and opioids should not be stopped abruptly in a physically dependent patient."
+    }
+  ]
+}

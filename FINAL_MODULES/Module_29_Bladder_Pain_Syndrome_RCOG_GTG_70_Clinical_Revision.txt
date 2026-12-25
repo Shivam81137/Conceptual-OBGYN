@@ -87,6 +87,34 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: rcog.org.uk - Green-top Guideline No. 70 page]
+  - "This is the first edition of this guideline, published in 2016; reviewed
+    in 2023 - an update is in development."
+  - "BPS is a chronic condition with unknown aetiology. As the definition of
+    BPS has evolved, it is seen now as a diagnosis of exclusion with no
+    definitive diagnostic test; hence, it is difficult to estimate prevalence,
+    which can be dependent on whether symptoms are clinician assigned or
+    patient reported. A number of expert panels have published symptom-based
+    diagnostic criteria for BPS. All include the symptoms of pain related to
+    the bladder, at least one other urinary symptom, absence of identifiable
+    causes and minimum duration of symptoms of 6 weeks to 6 months."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -537,6 +565,61 @@ Related but distinct categories to avoid confusing with BPS:
   reevaluation.
 - Other pelvic pain sources: endometriosis, vulvodynia, pelvic floor myofascial
   pain, IBS and genitourinary syndrome of menopause [SOURCE NOTE].
+
+[DIAGRAM 1] Diagnostic and Classification Pathway for Suspected BPS
+```
++------------------------------------------------------------+
+| Suspected BPS: bladder pain/pressure + urinary LUTS        |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Duration meets chosen framework? AUA >6 wk OR ESSIC >=6 mo |
++------------------+-----------------------------+-----------+
+                   | YES                         | NO
+                   v                             v
++-----------------------------------+  +---------------------+
+| Urinalysis + urine culture        |  | Reassess/observe;   |
++----------------+------------------+  | document framework  |
+                 |                     +---------------------+
+        +--------+---------+
+        |                  |
+    POSITIVE            NEGATIVE
+        |                  |
+        v                  v
++---------------+  +-----------------------------------------+
+| Treat UTI;    |  | Any red flag? haematuria, fever, weight |
+| reassess      |  | loss, new mass, new neurological signs  |
++---------------+  +--------------------+--------------------+
+                                        |
+                           YES          |          NO
+                     +------------------+------------------+
+                     v                                     v
++-------------------------------+  +---------------------------------+
+| Evaluate haematuria/          |  | STI test, pregnancy test,       |
+| malignancy; REFER             |  | cytology/imaging if indicated   |
++-------------------------------+  +----------------+----------------+
+                                                  |
+                                                  v
+                              +-----------------------------------+
+                              | Alternative cause found?          |
+                              +----------------+------------------+
+                                      YES      |      NO
+                              +----------------+------------------+
+                              v                                   v
+            +---------------------------+  +--------------------------+
+            | Treat cause and reassess  |  | DIAGNOSE BPS (clinical,  |
+            +---------------------------+  | by exclusion); state     |
+                                           | framework used           |
+                                           +-----------+--------------+
+                                                       |
+                                                       v
+                                     +-------------------------------+
+                                     | Selective cystoscopy: Hunner  |
+                                     | lesion vs glomerulations;     |
+                                     | glomerulations are nonspecific|
+                                     | and do NOT diagnose BPS alone |
+                                     +-------------------------------+
+```
 
 09. Laboratory Investigations
 ==============================================================================
@@ -1065,6 +1148,212 @@ doses.
     Answer: B. Management is stepwise and multimodal, including education,
     self-management, pelvic floor physiotherapy, pain strategies, selected oral
     or intravesical therapies and comorbidity-directed care.
+
+[DIAGRAM 2] Stepwise Multimodal Management and Review Pathway
+```
++------------------------------------------------------------+
+| Confirmed BPS: set goals (pain, urinary function, sleep,   |
+| quality of life); shared decision-making                   |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Step 1: Education + bladder/voiding diary + fluid balance  |
+| + trial single trigger reductions + bowel care             |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Step 2: Pelvic floor assessment: hypertonic or tender?     |
++------------------+-----------------------------+-----------+
+                   | YES                         | NO
+                   v                             v
++-----------------------------------+  +---------------------+
+| Physiotherapy: myofascial release |  | Do NOT prescribe    |
+| relaxation, down-training; avoid  |  | automatic Kegels;   |
+| automatic Kegels                  |  | reassess as needed  |
++----------------+------------------+  +---------------------+
+                 |                                 |
+                 +----------------+----------------+
+                                  v
++------------------------------------------------------------+
+| Step 3: Pain/mood/sleep: simple analgesia if safe;         |
+| neuropathic strategy for burning; treat sleep and mood;    |
+| avoid long-term opioid escalation; psychological support   |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Adequate response?                                         |
++------------------+-----------------------------+-----------+
+                   | YES                         | NO
+                   v                             v
++-----------------------------------+  +---------------------+
+| Maintain; review diary, goals and |  | Step 4: oral therapy|
+| medication effects periodically   |  | by profile:         |
++-----------------------------------+  | amitriptyline OR    |
+                                       | hydroxyzine OR      |
+                                       | cimetidine OR       |
+                                       | pentosan polysulfate|
+                                       | (eye safety review) |
+                                       +----------+----------+
+                                                  |
+                                                  v
+                                     +-------------------------------+
+                                     | Symptom control and tolerance |
+                                     | adequate?                     |
+                                     +----------+--------------------+
+                                        YES     |        NO
+                             +------------------+------------------+
+                             v                                    v
+              +-----------------------------+  +-----------------------------+
+              | Continue; review regularly  |  | Step 5: refer urogynae/     |
+              | and monitor adverse effects |  | urology +/- cystoscopy;     |
+              +-----------------------------+  | Hunner lesion treatment;    |
+                                               | intravesical lidocaine,     |
+                                               | heparin or DMSO; refractory:|
+                                               | neuromodulation, botulinum  |
+                                               | toxin; comorbidity-directed |
+                                               | care                        |
+                                               +-------------+---------------+
+                                                             |
+                                                             v
+                                             +-------------------------------+
+                                             | Red flag at ANY stage? STOP   |
+                                             | attributing to BPS; re-       |
+                                             | evaluate and refer            |
+                                             +-------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. Why should recurrent culture-negative dysuria not be labelled bladder
+       pain syndrome automatically?
+  A. Several conditions can mimic BPS, including urethritis or sexually
+     transmitted infection, genitourinary syndrome of menopause, stone,
+     malignancy, overactive bladder, endometriosis and pelvic floor myofascial
+     pain. Urinalysis, culture and targeted tests are required before
+     attributing symptoms to BPS.
+
+  Q17. Which history and examination features make the assessment of suspected
+       BPS trauma-informed?
+  A. Ask about previous pelvic surgery, childbirth, infections,
+     catheterisation and pelvic or abdominal trauma, as well as recurrent UTI
+     and prior antibiotic courses. Obtain consent for a targeted pelvic
+     examination, avoid painful or repeated examinations without clear
+     purpose, and assess pelvic floor tenderness, hypertonicity and trigger
+     points.
+
+  Q18. How should BPS be approached in pregnancy and in older women?
+  A. In pregnancy the same principles of diagnosis of exclusion and
+     trauma-informed care apply, with a pregnancy test when pregnancy is
+     possible, review of drug safety and involvement of obstetric care if
+     needed; there is no BPS-specific fetal test. In older women assess for
+     genitourinary syndrome of menopause and pelvic floor dysfunction, and
+     consider topical vaginal therapy if atrophy is present.
+
+  Q19. What safety counselling is needed when starting amitriptyline or
+       hydroxyzine for BPS?
+  A. Both cause sedation, and amitriptyline also causes dry mouth and
+     constipation, so discuss driving and falls risk and review
+     anticholinergic co-medications. Do not invent doses; use the current
+     formulary and specialist advice, and review cimetidine for drug
+     interactions when relevant.
+
+  Q20. How is a symptom and food diary used in managing BPS triggers?
+  A. It records pain, fluid intake, food triggers and flares so that
+     individual patterns can be identified. Trial one reduction at a time
+     rather than imposing a highly restrictive diet on every patient, maintain
+     balanced fluid intake, and include bowel care for constipation or IBS.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 34-year-old woman has an 8-week history of suprapubic pain that
+           worsens with bladder filling, together with frequency and urgency;
+           urine culture is negative and there are no red flags. After
+           confirming the diagnosis and setting goals, which is the most
+           appropriate first step in management?
+    A. Immediate cystoscopy with bladder biopsy
+    B. Education, bladder/voiding diary, fluid balance, trial single trigger
+       reductions and bowel care
+    C. Intensive Kegel strengthening and prolonged bladder holding
+    D. Long-term opioid therapy
+    E. Repeat courses of antibiotics for culture-negative symptoms
+  Answer: B
+  Explanation: Management is stepwise and multimodal; education, self-care,
+               trigger modification, fluid balance and bowel care come first.
+               Cystoscopy is selective, Kegels may worsen a hypertonic floor,
+               prolonged holding can worsen pain, and antibiotics are not
+               indicated for culture-negative symptoms.
+
+  MCQ 12. A 60-year-old woman with a 10-year history of BPS presents with 3
+           months of recurrent culture-positive Escherichia coli urinary tract
+           infections. What is the most appropriate action?
+    A. Attribute the infections to a BPS flare and continue current care
+    B. Repeat the urine culture and ignore the result
+    C. Evaluate for other pathology such as stones, obstruction or structural
+       disease and reconsider the diagnosis
+    D. Start pentosan polysulfate and stop all cultures
+    E. Arrange cystoscopy only if haematuria develops
+  Answer: C
+  Explanation: Recurrent culture-positive infection is a red flag and should
+               prompt evaluation for other pathology rather than being
+               attributed to BPS. A negative culture does not exclude stone,
+               malignancy or structural disease, so targeted imaging and
+               referral are appropriate.
+
+  MCQ 13. A 38-year-old woman with BPS is started on pentosan polysulfate.
+           Which counselling is most appropriate?
+    A. No monitoring is needed because the drug has no serious adverse effects
+    B. Discuss uncertain benefit, cumulative exposure and eye monitoring, and
+       report visual symptoms for ophthalmic assessment
+    C. Stop the drug immediately if dry mouth occurs
+    D. Check serum potassium weekly for the first month
+    E. Avoid all follow-up unless urinary symptoms worsen
+  Answer: B
+  Explanation: Pentosan polysulfate is associated with pigmentary maculopathy,
+               so benefit, cumulative exposure and eye monitoring should be
+               discussed before use. Visual symptoms should prompt ophthalmic
+               assessment rather than being ignored.
+
+  MCQ 14. A 72-year-old woman with BPS is to start amitriptyline. Which
+           precaution is most appropriate?
+    A. Reassess anticholinergic co-medications and counsel about sedation,
+       driving, falls, dry mouth and constipation
+    B. No review is needed because amitriptyline has no sedative effect
+    C. Stop all analgesia and start long-term opioids instead
+    D. Prescribe a high-dose anticholinergic co-medication for dry mouth
+    E. Avoid reviewing medication effects at follow-up
+  Answer: A
+  Explanation: Amitriptyline causes sedation, dry mouth and constipation, and
+               older women are vulnerable to anticholinergic burden, driving
+               impairment and falls. Review co-medications and monitor adverse
+               effects at follow-up.
+
+  MCQ 15. A 30-year-old woman who is 12 weeks pregnant has typical BPS
+           symptoms, negative urine culture and no red flags. Which statement
+           is correct?
+    A. BPS-specific fetal testing is required in the second trimester
+    B. Cystoscopy is mandatory at first assessment in every pregnant patient
+    C. BPS is a pregnancy-specific condition and resolves after delivery
+    D. The same diagnostic principles apply, with a pregnancy test if
+       pregnancy is possible, review of drug safety and obstetric involvement
+       if needed
+    E. Amitriptyline and hydroxyzine are absolutely safe at any dose in
+       pregnancy
+  Answer: D
+  Explanation: BPS is not a pregnancy-specific disease; the same principles of
+               diagnosis of exclusion and trauma-informed care apply,
+               including a pregnancy test when pregnancy is possible and
+               avoidance of unsafe drugs. There is no BPS-specific fetal
+               investigation, and specific pregnancy drug advice should come
+               from the current formulary and specialists.
 
 11. Management Flowchart
 ==============================================================================

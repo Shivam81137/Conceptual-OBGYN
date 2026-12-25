@@ -1,0 +1,191 @@
+{
+  "module": "17",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Maternal GBS status, colonisation versus infection, and neonatal disease classification",
+      "lines": [
+        "+----------------------------------------------------------------------+",
+        "| Pregnant woman: establish GBS status and clinical context           |",
+        "+----------------------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "          +-----------------------------------------------------+",
+        "          | Any feature of maternal sepsis or intra-amniotic    |",
+        "          | infection? (fever >=38 C, fetal tachycardia,        |",
+        "          | uterine tenderness, abnormal liquor, leucocytosis)  |",
+        "          +-----------------------------------------------------+",
+        "               YES |                               | NO",
+        "                   v                               v",
+        "     Clinical diagnosis; start broad-      Which specimen or result?",
+        "     spectrum IV antibiotics with GBS      - lower vagina + anorectum",
+        "     cover; do not wait for cultures       - urine culture",
+        "                   |                        - previous affected infant",
+        "                   |                               |",
+        "                   |                               v",
+        "                   |              +----------------------------------+",
+        "                   |              | Positive swab = colonisation     |",
+        "                   |              | only, not maternal sepsis        |",
+        "                   |              +----------------------------------+",
+        "                   |                               |",
+        "                   |                               v",
+        "                   |                 GBS bacteriuria any concentration?",
+        "                   |                    YES |              | NO",
+        "                   |                        v              v",
+        "                   |              IAP in labour;    Significant UTI",
+        "                   |              >10^5 CFU/mL      (>10^5 CFU/mL)?",
+        "                   |              treat at diagnosis  YES -> treat now",
+        "                   |                                   + IAP in labour",
+        "                   |                                   NO  -> IAP only",
+        "                   +----------------------+---------------+",
+        "                                          |",
+        "                                          v",
+        "          +-----------------------------------------------------+",
+        "          | Newborn: any warning sign before 7 completed days?  |",
+        "          | poor feeding, abnormal tone, temp instability,      |",
+        "          | respiratory distress, pallor, seizures              |",
+        "          +-----------------------------------------------------+",
+        "               YES |                               | NO",
+        "                   v                               v",
+        "     Urgent neonatal assessment and        Well-appearing at risk:",
+        "     treatment; do not rely on            structured observation per",
+        "     maternal IAP                         local pathway; no routine",
+        "                                          antibiotics for carriage alone"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Intrapartum GBS prophylaxis: indication, regimen selection and neonatal handover",
+      "lines": [
+        "+----------------------------------------------------------------------+",
+        "| Woman in labour, with ruptured membranes, or planned birth          |",
+        "+----------------------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "            +-------------------------------------------------+",
+        "            | Pre-labour caesarean with intact membranes?     |",
+        "            +-------------------------------------------------+",
+        "               YES |                               | NO",
+        "                   v                               v",
+        "     No GBS-specific IAP; give        Confirm any IAP indication:",
+        "     routine surgical prophylaxis     previous affected infant, positive",
+        "                   |                  culture, bacteriuria any count,",
+        "                   |                  preterm labour <37 wk, fever >=38 C,",
+        "                   |                  suspected infection, prolonged ROM",
+        "                   |                               |",
+        "                   |                               v",
+        "                   |                    +----------------------+",
+        "                   |                    | Any indication?      |",
+        "                   |                    +----------------------+",
+        "                   |                      NO |            | YES",
+        "                   |                         v            v",
+        "                   |         No GBS-specific IAP   Select regimen by",
+        "                   |         Continue observation  local protocol:",
+        "                   |                               - RCOG: benzylpenicillin",
+        "                   |                               - ACOG: penicillin G",
+        "                   |                                       |",
+        "                   |                                       v",
+        "                   |                     +--------------------------------+",
+        "                   |                     | Beta-lactam allergy or issue?  |",
+        "                   |                     +--------------------------------+",
+        "                   |                        NO |                    | YES",
+        "                   |                           v                    v",
+        "                   |               First-line penicillin   Severe allergy?",
+        "                   |               as soon as possible     NO -> cefuroxime",
+        "                   |                           |           YES -> vancomycin",
+        "                   |                           |                 (per policy)",
+        "                   |                           +---------+-------+",
+        "                   |                                     |",
+        "                   +------------------+------------------+",
+        "                                      |",
+        "                                      v",
+        "     Start promptly; 4 hours desirable, never delay indicated birth.",
+        "     Hand over dose, time, exposure, maternal fever, culture result and",
+        "     gestational age to the neonatal team. Review neonate per local",
+        "     pathway and advise parents on warning signs, including after discharge."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "What are the carriage turnover figures for a GBS swab taken at 35 to 37 weeks?",
+      "a": "Approximately 17 to 25 percent of women with a positive swab are negative at delivery, and 5 to 7 percent with a negative swab become positive at delivery. This is why a late-pregnancy culture is an imperfect predictor of intrapartum colonisation."
+    },
+    {
+      "q": "How are GBS bacteriuria and significant GBS urinary tract infection managed?",
+      "a": "GBS bacteriuria at any concentration in the current pregnancy is an indication for intrapartum antibiotic prophylaxis in labour. Significant UTI, defined as greater than 10^5 CFU/mL, is also treated at diagnosis."
+    },
+    {
+      "q": "What is the ACOG regimen for severe penicillin allergy, and how does it differ from the RCOG regimen?",
+      "a": "ACOG uses vancomycin 20 mg/kg intravenously every 8 hours, with a maximum of 2 g per dose. RCOG uses vancomycin 1 g intravenously every 12 hours, and the two weight-based and fixed-dose regimens must not be mixed."
+    },
+    {
+      "q": "When may clindamycin be used for GBS prophylaxis under ACOG?",
+      "a": "Clindamycin 900 mg intravenously every 8 hours only when the isolate is documented susceptible and inducible resistance has been addressed. It is not a routine UK alternative in RCOG 2017 because of antimicrobial resistance concerns."
+    },
+    {
+      "q": "Does chlorhexidine vaginal cleansing or a shorter than 4-hour antibiotic exposure replace adequate intrapartum prophylaxis?",
+      "a": "Chlorhexidine vaginal cleansing does not replace IAP. Four hours of exposure before birth is desirable, but an indicated birth or obstetric intervention must never be delayed to complete the interval."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman at 26 weeks has asymptomatic GBS bacteriuria of 10^4 CFU/mL. She has no urinary symptoms and no other complications. What is the most appropriate management?",
+      "options": [
+        "A. Treat with oral antibiotics now to eradicate carriage and omit IAP in labour",
+        "B. Plan intrapartum antibiotic prophylaxis in labour; no treatment is required at this count",
+        "C. No IAP is needed because the count is below 10^5 CFU/mL",
+        "D. Repeat the urine culture after delivery and decide on IAP then",
+        "E. Give intravenous benzylpenicillin now and again in labour"
+      ],
+      "answer": "B",
+      "explanation": "Any concentration of GBS bacteriuria in the current pregnancy is an indication for IAP in labour. Significant UTI, defined as greater than 10^5 CFU/mL, is treated at diagnosis in addition to IAP in labour."
+    },
+    {
+      "stem": "A woman at 33 weeks has PPROM and her GBS status is unknown. According to RCOG GTG 36, which management is correct?",
+      "options": [
+        "A. Take a vaginal-rectal swab and give IAP only if it is positive",
+        "B. Withhold IAP until 37 weeks regardless of labour",
+        "C. Follow the PPROM pathway and give IAP once labour is confirmed or induced, irrespective of GBS status",
+        "D. Perform an immediate caesarean to avoid GBS transmission",
+        "E. Give oral antibiotics for 5 days and then reassess GBS status"
+      ],
+      "answer": "C",
+      "explanation": "After PPROM, RCOG advises following the PPROM pathway and giving IAP once labour is confirmed or induced, irrespective of known GBS status. GBS testing is not recommended to decide whether IAP is required after PPROM."
+    },
+    {
+      "stem": "A woman in labour at 39 weeks is a known GBS carrier. She reports a mild maculopapular rash after penicillin as a child, with no angioedema, hypotension or respiratory symptoms. Under RCOG guidance, which regimen is most appropriate?",
+      "options": [
+        "A. Benzylpenicillin 3 g IV then 1.5 g IV every 4 hours",
+        "B. Cefuroxime 1.5 g IV loading dose then 750 mg IV every 8 hours",
+        "C. Cefazolin 2 g IV then 1 g IV every 8 hours",
+        "D. Vancomycin 1 g IV every 12 hours",
+        "E. Clindamycin 900 mg IV every 8 hours routinely"
+      ],
+      "answer": "B",
+      "explanation": "For non-severe beta-lactam allergy, the RCOG intravenous cephalosporin option is cefuroxime 1.5 g loading then 750 mg every 8 hours. Cefazolin is the ACOG option, vancomycin is for severe allergy, and clindamycin is not a routine RCOG alternative."
+    },
+    {
+      "stem": "A woman at 39 weeks with unknown GBS status has spontaneous rupture of membranes and is not in labour. There are no maternal or fetal concerns. What is the recommended management under the term PROM pathway?",
+      "options": [
+        "A. Immediate caesarean section",
+        "B. Immediate IAP and induction only after 24 hours",
+        "C. Induction immediately or expectant management for up to 24 hours, with induction beyond 24 hours",
+        "D. Expectant management for 72 hours with no antibiotics",
+        "E. Take a cervical swab and await the result before any decision"
+      ],
+      "answer": "C",
+      "explanation": "With term PROM and GBS status negative or unknown, RCOG describes induction immediately or expectant management for up to 24 hours, with induction beyond 24 hours. A known GBS carrier would instead receive immediate IAP and induction as soon as reasonably possible."
+    },
+    {
+      "stem": "A woman had GBS carriage in a previous pregnancy and is now 28 weeks pregnant. She is considering testing and asks about the RCOG approach. Which statement is correct?",
+      "options": [
+        "A. Universal culture is recommended at 36 0/7 to 37 6/7 weeks for all women",
+        "B. Selective culture is offered at 35 to 37 weeks, or around 3 to 5 weeks before anticipated delivery, and IAP in labour is an alternative if testing is declined",
+        "C. A repeat swab at 20 weeks is required because carriage recurrence is 5 percent",
+        "D. IAP is unnecessary even if the current culture is positive",
+        "E. Only a cervical swab is needed at 30 weeks"
+      ],
+      "answer": "B",
+      "explanation": "After previous GBS carriage, RCOG offers either IAP in labour or selective culture at 35 to 37 weeks, or around 3 to 5 weeks before anticipated delivery. If testing is declined, discuss offering IAP in labour; the recurrence risk is about 50 percent, not 5 percent."
+    }
+  ]
+}

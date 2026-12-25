@@ -1,0 +1,211 @@
+{
+  "module": "16",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Antenatal corticosteroids: eligibility and decision pathway",
+      "lines": [
+        "+------------------------------------------------------------------------+",
+        "| Woman assessed with possible preterm birth                            |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Confirm gestational age and establish indication: established preterm  |",
+        "| labour, PPROM, or planned medically indicated preterm birth            |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "              +--------------------+---------------------+",
+        "              | Gestation 24+0 to 34+6 weeks?             |",
+        "              +------+-----------------------------+------+",
+        "                     | YES                         | NO",
+        "                     v                             v",
+        "+---------------------------------+  +------------------------------------+",
+        "| Preterm birth anticipated?      |  | At 35+0 to 36+6 weeks (late        |",
+        "| Established labour, PPROM or    |  | preterm)? Individualise: assess    |",
+        "| planned indicated preterm birth |  | likelihood of birth within 7 days, |",
+        "|                                 |  | fetal status and preference; weigh |",
+        "|                                 |  | respiratory benefit vs neonatal    |",
+        "|                                 |  | hypoglycaemia                      |",
+        "+----------------+----------------+  +----------------+-------------------+",
+        "                 |                                  |",
+        "                 v                                  v",
+        "+---------------------------------+  +------------------------------------+",
+        "| Birth likely within 7 days?     |  | Planned caesarean at 37+0 to       |",
+        "| Remember 7 days is probability- |  | 38+6 weeks: informed discussion of |",
+        "| based, not a guarantee          |  | risks and benefits; not routine    |",
+        "+------+---------------------+----+  | ACS                                |",
+        "       | YES                 | NO     +----------------+-------------------+",
+        "       v                     v                        |",
+        "+--------------+   +------------------+              v",
+        "| Check        |   | Withhold ACS;    |  +-------------------------------+",
+        "| maternal and |   | reassess if      |  | Clinical indication for       |",
+        "| fetal status,|   | situation changes|  | earlier birth? YES -> plan per |",
+        "| glucose,     |   +------------------+  | indication and use ACS per     |",
+        "| infection,   |                         | this pathway; NO -> plan CS at |",
+        "| contraindica-|                         | 39+0 weeks or later            |",
+        "| tions;       |                         +-------------------------------+",
+        "| discuss      |",
+        "| benefit, risk|",
+        "| and partial  |",
+        "| course       |",
+        "+------+-------+",
+        "       |",
+        "       v",
+        "+------------------------------------------------------------------------+",
+        "| Offer ACS and prescribe first dose; never delay clinically indicated    |",
+        "| birth to complete the course                                           |",
+        "+------------------------------------------------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Antenatal corticosteroids: administration, monitoring and repeat-course pathway",
+      "lines": [
+        "+------------------------------------------------------------------------+",
+        "| ACS prescribed: betamethasone 12 mg IM twice 24 h apart OR              |",
+        "| dexamethasone 6 mg IM every 12 h for four doses (RCOG also describes   |",
+        "| dexamethasone 12 mg IM repeated after 24 h); total 24 mg; IM only       |",
+        "| Do not double the dose for twins                                       |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "              +--------------------+---------------------+",
+        "              | Clinically indicated birth imminent,      |",
+        "              | or maternal/fetal deterioration?          |",
+        "              +------+-----------------------------+------+",
+        "                     | YES                         | NO",
+        "                     v                             v",
+        "+---------------------------------+  +------------------------------------+",
+        "| Give first dose if appropriate; |  | Give scheduled doses; reassess if  |",
+        "| proceed with indicated birth;   |  | labour stops or plan changes;      |",
+        "| do not delay birth to complete  |  | document drug, dose, site, time    |",
+        "| course; document partial course |  | and remaining doses                |",
+        "| and inform neonatal team        |  +----------------+-------------------+",
+        "+----------------+----------------+                   |",
+        "                 |                                    v",
+        "                 |                 +------------------------------------+",
+        "                 |                 | Birth before completion? Stop and  |",
+        "                 |                 | document partial course; inform    |",
+        "                 |                 | neonatal team                      |",
+        "                 |                 +----------------+-------------------+",
+        "                 |                                    |",
+        "                 +------------------+-----------------+",
+        "                                    |",
+        "                                    v",
+        "+------------------------------------------------------------------------+",
+        "| During and after course: monitor maternal glucose, especially in       |",
+        "| diabetes, and adjust insulin; watch ketosis in type 1 diabetes;        |",
+        "| monitor BP, fluid balance and oedema in pre-eclampsia; continue        |",
+        "| antibiotics for chorioamnionitis; steroids do not treat infection      |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| After birth: neonatal team aware of ACS exposure; monitor neonatal     |",
+        "| glucose and respiratory status; document indication, drug, dose,       |",
+        "| times and completeness                                                 |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "              +--------------------+---------------------+",
+        "              | New imminent-birth indication after      |",
+        "              | previous ACS course?                     |",
+        "              +------+-----------------------------+------+",
+        "                     | YES                         | NO",
+        "                     v                             v",
+        "+---------------------------------+  +------------------------------------+",
+        "| Initial course before 26+0 wks? |  | No repeat; routine serial or       |",
+        "| YES -> senior obstetric review; |  | weekly courses are not recommended |",
+        "| if approved, consider a single  |  +------------------------------------+",
+        "| rescue course; do not use       |",
+        "| tocolysis solely to buy time    |",
+        "| NO -> no rescue course          |",
+        "+---------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "What are the three classic obstetric indications for antenatal corticosteroids?",
+      "a": "The three indications are established preterm labour, preterm prelabour rupture of membranes with anticipated birth within 7 days, and planned medically indicated preterm birth such as for severe pre-eclampsia, fetal growth restriction or placental insufficiency."
+    },
+    {
+      "q": "Why are routine repeat or serial antenatal corticosteroid courses not recommended?",
+      "a": "Cumulative steroid exposure may reduce fetal growth and has uncertain long-term effects without clear additional benefit. A single rescue course is considered only when the initial course was given before 26+0 weeks and a new indication for imminent preterm birth arises, after senior obstetric review."
+    },
+    {
+      "q": "How should pre-eclampsia and suspected chorioamnionitis be managed when ACS is considered?",
+      "a": "In pre-eclampsia, monitor blood pressure, fluid balance and oedema because corticosteroids can cause fluid retention and worsen hypertension or oedema, with maternal safety taking priority. In chorioamnionitis, continue appropriate antibiotics and do not delay birth, because corticosteroids do not treat infection."
+    },
+    {
+      "q": "What route must be used for ACS, and what dexamethasone alternative regimen does RCOG also describe?",
+      "a": "ACS must be given intramuscularly because oral or topical routes are not equivalent. RCOG also describes dexamethasone 12 mg intramuscularly repeated after 24 hours as an alternative standard regimen, again totaling 24 mg."
+    },
+    {
+      "q": "What non-metabolic maternal effects may occur after antenatal corticosteroids?",
+      "a": "Corticosteroids can cause fluid retention that may worsen oedema or hypertension, particularly in pre-eclampsia. Transient insomnia, mood change and dyspepsia may also occur."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman at 30 weeks with a twin pregnancy has established preterm labour and birth is anticipated within 24 hours. What is the correct antenatal corticosteroid regimen?",
+      "options": [
+        "A. Betamethasone 12 mg IM twice 24 hours apart, the same as for a singleton pregnancy",
+        "B. Double the betamethasone dose to 24 mg per injection for twins",
+        "C. Dexamethasone 6 mg IM every 12 hours for eight doses",
+        "D. Delay ACS until 32 weeks",
+        "E. Withhold ACS because multiple pregnancy is a contraindication"
+      ],
+      "answer": "A",
+      "explanation": "Multiple pregnancy uses the same standard ACS regimen as a singleton pregnancy; there is no routine dose doubling for twins. Give ACS and do not delay clinically indicated birth to complete the course."
+    },
+    {
+      "stem": "A woman at 33 weeks with PPROM develops fever, uterine tenderness and fetal tachycardia, and chorioamnionitis is suspected. What is the most appropriate management?",
+      "options": [
+        "A. Give corticosteroids and observe for 48 hours before considering delivery",
+        "B. Give appropriate antibiotics and proceed with indicated delivery without delaying for ACS completion",
+        "C. Use corticosteroids instead of antibiotics",
+        "D. Delay antibiotics until after delivery",
+        "E. Give tocolysis to allow a full ACS course"
+      ],
+      "answer": "B",
+      "explanation": "Corticosteroids do not treat infection. In suspected chorioamnionitis, continue appropriate antibiotics and do not delay birth, because untreated infection requires antibiotics and delivery rather than steroids as treatment."
+    },
+    {
+      "stem": "A woman at 37+4 weeks requests an elective caesarean for convenience without a clinical indication. What does RCOG guidance recommend regarding timing and ACS?",
+      "options": [
+        "A. Perform caesarean now and give routine dexamethasone",
+        "B. Defer caesarean to 39+0 weeks or later unless a clinical indication exists, and have an informed discussion rather than giving ACS routinely",
+        "C. Perform caesarean now without discussion because 37 weeks is term",
+        "D. Give weekly betamethasone until 39 weeks",
+        "E. Give routine ACS because all early-term caesareans benefit"
+      ],
+      "answer": "B",
+      "explanation": "Planned caesarean should not routinely be performed before 39+0 weeks without a clinical indication because earlier elective delivery increases respiratory morbidity and neonatal unit admission. For planned caesarean at 37+0 to 38+6 weeks, RCOG recommends informed discussion of risks and benefits rather than routine ACS."
+    },
+    {
+      "stem": "A woman at 23+5 weeks presents with threatened preterm birth. Which statement about antenatal corticosteroids is most accurate?",
+      "options": [
+        "A. She is within the standard RCOG window, so give routine betamethasone 12 mg IM twice",
+        "B. She is outside the standard 24+0 to 34+6 week window; management is not routine and requires individualised discussion per local protocol",
+        "C. She should receive routine dexamethasone because any gestation under 34 weeks qualifies",
+        "D. She should be given weekly ACS until 24+0 weeks",
+        "E. ACS is absolutely contraindicated at any gestation below 24+0 weeks"
+      ],
+      "answer": "B",
+      "explanation": "The RCOG standard treatment window is 24+0 to 34+6 weeks, so 23+5 weeks lies outside it. This periviable period requires individualised discussion rather than automatic standard ACS prescribing."
+    },
+    {
+      "stem": "A woman at 32 weeks with severe pre-eclampsia is given antenatal corticosteroids because preterm birth is anticipated. Which maternal monitoring is most important during and after the course?",
+      "options": [
+        "A. Monitor blood pressure, fluid balance and oedema because corticosteroids can cause fluid retention",
+        "B. Stop all antihypertensive therapy during the course",
+        "C. Restrict all oral fluids to 500 mL per day",
+        "D. Give routine diuretics with every dose",
+        "E. No additional maternal monitoring is required because ACS only affects the fetus"
+      ],
+      "answer": "A",
+      "explanation": "Corticosteroids can cause fluid retention and may worsen oedema or hypertension in women with pre-eclampsia. Monitor blood pressure, fluid balance and oedema closely, with maternal safety taking priority."
+    }
+  ]
+}

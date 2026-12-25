@@ -1,0 +1,204 @@
+{
+  "module": "08",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Diagnostic Triage and Classification of HPV Infection and Associated Lesions",
+      "lines": [
+        "+--------------------------------------------------------------------+",
+        "| HPV test positive or HPV-associated lesion suspected               |",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Carcinogenic HPV or high-risk lesion suspected?                   |",
+        "+----------------+-----------------------------------+--------------+",
+        "                 | YES                               | NO",
+        "                 v                                   v",
+        "+----------------------------------+  +-----------------------------+",
+        "| CARCINOGENIC: assign species/risk|  | LOW-RISK HPV6/11 pattern:   |",
+        "| Alpha-9: 16, 31, 33, 35, 52, 58  |  | anogenital warts or RRP;    |",
+        "| Alpha-7: 18, 39, 45, 59, 68      |  | much weaker transforming    |",
+        "+----------------+-----------------+  +--------------+--------------+",
+        "                 |                                   |",
+        "                 v                                   v",
+        "+----------------------------------+  +-----------------------------+",
+        "| Triage by genotype, cytology     |  | Warts: clinical diagnosis;  |",
+        "| (Bethesda) and p16/Ki-67 dual    |  | biopsy if atypical,         |",
+        "| stain; HPV positivity alone is   |  | pigmented, ulcerated, fixed,|",
+        "| not a diagnosis                  |  | treatment-resistant or      |",
+        "+----------------+-----------------+  | immunosuppressed            |",
+        "                 |                    +--------------+--------------+",
+        "                 v                                   |",
+        "+----------------------------------+                 v",
+        "| Colposcopy + directed biopsy     |  +-----------------------------+",
+        "| when indicated; histology        |  | RRP: laryngoscopy + biopsy  |",
+        "| confirms LSIL/HSIL, AIS or       |  | by ENT; secure airway if    |",
+        "| invasion                         |  | stridor/respiratory distress|",
+        "+----------------+-----------------+  +--------------+--------------+",
+        "                 |                                   |",
+        "                 +------------------+----------------+",
+        "                                    |",
+        "                                    v",
+        "+--------------------------------------------------------------------+",
+        "| Report histology (LAST 2012); interpret p16 IHC in context; block  |",
+        "| p16 = pRb pathway disruption, not proof of CIN3 or viral load      |",
+        "| Integrate pregnancy, immune status, prior treatment, fertility     |",
+        "+--------------------------------------------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Vaccination, Counselling and Follow-Up After Positive HPV Screening",
+      "lines": [
+        "+--------------------------------------------------------------------+",
+        "| Person asks about HPV vaccination or follow-up after vaccination   |",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Previous severe allergic reaction to vaccine dose/component?       |",
+        "+----------------+-----------------------------------+--------------+",
+        "                 | YES                               | NO",
+        "                 v                                   v",
+        "+----------------------------------+  +-----------------------------+",
+        "| Do NOT vaccinate; document       |  | Establish 3 facts:          |",
+        "| allergy and refer per protocol   |  | guideline/date, age at first|",
+        "+----------------+-----------------+  | dose/current age, immune    |",
+        "                 |                    | status                      |",
+        "                 |                    +--------------+--------------+",
+        "                 |                                   |",
+        "                 |                                   v",
+        "                 |                 +----------------------------------+",
+        "                 |                 | Immunocompromised or HIV?        |",
+        "                 |                 +------+---------------------+-----+",
+        "                 |                        | YES                 | NO",
+        "                 |                        v                     v",
+        "                 |              +-------------------+  +-------------------+",
+        "                 |              | Minimum 2 doses;  |  | Age 9-14 or up to |",
+        "                 |              | give 3 where      |  | 30? Single dose   |",
+        "                 |              | feasible; never   |  | per Oct 2026 SAGE |",
+        "                 |              | automatic 1 dose  |  | if immunocompetent|",
+        "                 |              +---------+---------+  +---------+---------+",
+        "                 |                        |                      |",
+        "                 +------------------------+----------------------+",
+        "                                          |",
+        "                                          v",
+        "+--------------------------------------------------------------------+",
+        "| Counsel: prophylactic only; does not clear HPV/CIN/warts/cancer;   |",
+        "| pregnancy is a precaution, not grounds for termination; no evidence|",
+        "| for infertility/POI; screening MUST continue after vaccination     |",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Follow-up: document product/dose/date/age; give next dose per      |",
+        "| national policy; vaccinated women continue cervical screening      |",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Screening abnormal or HPV-positive?                                |",
+        "+----------------+-----------------------------------+--------------+",
+        "                 | NO                                | YES",
+        "                 v                                   v",
+        "+----------------------------------+  +-----------------------------+",
+        "| Return to routine screening      |  | Triage by genotype, cytology|",
+        "| interval per programme           |  | and programme capacity; if  |",
+        "+----------------------------------+  | indicated colposcopy/biopsy |",
+        "                                      +--------------+--------------+",
+        "                                                     |",
+        "                                                     v",
+        "                                      +-----------------------------+",
+        "                                      | Manage histology: CIN3      |",
+        "                                      | generally treated (defer in |",
+        "                                      | pregnancy); CIN2 per risk;  |",
+        "                                      | warts/RRP/cancer by pathway;|",
+        "                                      | vaccine is never therapy    |",
+        "                                      +-----------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "How do HPV E5, E6 and E7 contribute to immune escape and persistence?",
+      "a": "E5, E6 and E7 interfere with antigen presentation and interferon signalling, favouring persistence of virus in the basal epithelial reservoir. The viral proteins do not act alone; tobacco smoking further impairs local mucosal immunity and Langerhans cell antigen presentation."
+    },
+    {
+      "q": "What should a woman be told if she receives an HPV vaccine dose during pregnancy?",
+      "a": "Pregnancy is a precaution for HPV vaccination rather than an indication for termination, and inadvertent administration is not grounds to end the pregnancy. She should receive routine obstetric care and any remaining doses can be offered postpartum or according to national policy; reviewed evidence does not support infertility or premature ovarian insufficiency."
+    },
+    {
+      "q": "What are the 16-year CIN3+ risk estimates according to baseline HPV status, and how should they be interpreted?",
+      "a": "Historical handwritten cohort estimates are about 6% with baseline HPV16, 2.0% with another carcinogenic HPV type and 0.8% when no HPV is detected. These are 16-year cohort risks, not lifetime risks or annual incidence rates, and they illustrate the higher per-infection risk associated with HPV16."
+    },
+    {
+      "q": "Which genital wart features require biopsy rather than clinical diagnosis alone?",
+      "a": "Biopsy is required when warts are atypical, pigmented, ulcerated, fixed or treatment-resistant, and in immunosuppressed patients. These features may indicate vulvar intraepithelial neoplasia, squamous carcinoma or another mimic rather than benign HPV6/11 condylomata."
+    },
+    {
+      "q": "How does persistent HPV infection differ from a single positive HPV test?",
+      "a": "A single positive test is a snapshot that may reflect transient infection, and about 90% of incident infections clear within 2 years. Persistence means repeated detection of the same carcinogenic HPV type over time, typically over 6-12 months, and this same-type persistence is the major risk state for high-grade precancer and cancer."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A 31-year-old woman has biopsy-confirmed CIN 3 and reads that only about 30% of untreated CIN 3 progresses to invasion. She asks to defer treatment and be observed. What is the most appropriate response?",
+      "options": [
+        "A. Agree to long-term observation because most CIN 3 regresses spontaneously",
+        "B. Explain that the 30% figure comes from historical untreated cohorts followed over roughly 30 years and does not justify observing CIN 3, which is generally treated except in specific situations such as pregnancy",
+        "C. Offer only HPV vaccination and repeat cytology in 5 years",
+        "D. Reassure her that CIN 3 never progresses to cancer",
+        "E. Start antiviral therapy to eradicate HPV before considering treatment"
+      ],
+      "answer": "B",
+      "explanation": "The roughly 30% progression estimate comes from historical untreated CIN 3 cohorts followed over about 30 years. It does not mean CIN 3 can be observed routinely; CIN 3 is a direct cancer precursor and is generally treated, with deferral in specific situations such as pregnancy."
+    },
+    {
+      "stem": "A 10-month-old infant presents with worsening hoarseness and inspiratory stridor. The mother has a history of genital warts. What is the most likely diagnosis and appropriate initial priority?",
+      "options": [
+        "A. Recurrent respiratory papillomatosis from HPV 6/11; urgent ENT assessment and airway protection",
+        "B. Cervical cancer metastasis from HPV 16; immediate pelvic radiotherapy",
+        "C. Laryngeal diphtheria; antitoxin and antibiotics only",
+        "D. Physiological stridor; reassure and discharge without assessment",
+        "E. HPV 18-associated adenocarcinoma of the airway; await routine clinic appointment"
+      ],
+      "answer": "A",
+      "explanation": "Recurrent respiratory papillomatosis is a rare HPV 6/11-associated airway disease that can follow perinatal transmission and present in infancy with hoarseness, stridor or respiratory distress. It is diagnosed by laryngoscopy with biopsy and managed by ENT, and airway obstruction is an emergency."
+    },
+    {
+      "stem": "A 38-year-old woman who smokes asks how tobacco use affects her risk of cervical cancer and whether stopping helps. Which statement is most accurate?",
+      "options": [
+        "A. Smoking is associated more strongly with cervical adenocarcinoma than squamous carcinoma",
+        "B. Smoking causes CIN 3 directly and stopping smoking immediately reverses existing lesions",
+        "C. Smoking is associated more strongly with squamous cervical carcinoma, likely through impaired local immunity and Langerhans cell antigen presentation; cessation reduces risk but does not erase prior exposure or existing lesions",
+        "D. Smoking has no relationship to cervical cancer once HPV status is known",
+        "E. Smoking only matters in women living with HIV"
+      ],
+      "answer": "C",
+      "explanation": "Tobacco smoking is associated with squamous cervical and vulvar carcinoma, with proposed mechanisms including altered local epithelial immunity and reduced Langerhans cell antigen presentation. Stopping smoking reduces risk but does not reverse prior HPV exposure or an existing lesion, so screening and lesion management continue."
+    },
+    {
+      "stem": "A 55-year-old woman is found to have an HPV 18-positive endocervical adenocarcinoma. Which statement best explains the type-specific association?",
+      "options": [
+        "A. HPV 18 belongs to Alpha-9 and is the main cause of squamous carcinoma",
+        "B. HPV 18 belongs to Alpha-7 and is disproportionately associated with cervical adenocarcinoma",
+        "C. HPV 18 is a low-risk wart type with much weaker transforming activity",
+        "D. HPV 18 only occurs in immunosuppressed women",
+        "E. HPV 18 causes adenocarcinoma only when E2 integration is absent"
+      ],
+      "answer": "B",
+      "explanation": "HPV 18 is the key Alpha-7 species type and is disproportionately associated with cervical adenocarcinoma, while HPV 16 is Alpha-9 and dominates squamous carcinoma. Integration is common in cancers but is not obligatory, so the adenocarcinoma association is not explained by a requirement for integration."
+    },
+    {
+      "stem": "A 62-year-old woman who has been widowed for 12 years has a newly positive high-risk HPV test. She is distressed and asks whether this proves her husband was unfaithful. What is the most appropriate explanation?",
+      "options": [
+        "A. A new positive test in an older woman always proves recent sexual acquisition",
+        "B. HPV cannot reactivate after latency, so the result must be a laboratory error",
+        "C. A second HPV prevalence peak in older women may reflect reactivation of latent infection with immunosenescence rather than new acquisition; manage her by the screening programme with sensitive counselling",
+        "D. She should be told she has cervical cancer until biopsy proves otherwise",
+        "E. She no longer needs screening because she is over 60"
+      ],
+      "answer": "C",
+      "explanation": "Older women can show a second HPV prevalence peak, which may reflect reactivation of latent infection with immunosenescence rather than new acquisition. A positive test is not a diagnosis of cancer or infidelity, so it should be handled by risk-based programme triage with non-judgemental counselling."
+    }
+  ]
+}

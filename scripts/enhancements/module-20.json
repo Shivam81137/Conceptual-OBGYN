@@ -1,0 +1,208 @@
+{
+  "module": "20",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Maternal HBV serology interpretation and treatment versus prophylaxis classification",
+      "lines": [
+        "+----------------------------------------------------------------------+",
+        "| Antenatal visit: determine HBV status and classify serology         |",
+        "+----------------------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "        +-------------------------------------------------------+",
+        "        | Previous adult triple panel documented and negative?  |",
+        "        +-------------------------------------------------------+",
+        "             YES |                               | NO",
+        "                 v                               v",
+        "        Check HBsAg alone in every         Check HBsAg, anti-HBs and",
+        "        pregnancy at initial visit         total anti-HBc at initial visit",
+        "                 |                               |",
+        "                 +---------------+---------------+",
+        "                                 |",
+        "                                 v",
+        "        +-------------------------------------------------------+",
+        "        | Is HBsAg positive?                                    |",
+        "        +-------------------------------------------------------+",
+        "             YES |                               | NO",
+        "                 v                               v",
+        "   Confirm per lab policy;             Interpret anti-HBs/anti-HBc:",
+        "   baseline LFTs, HBV DNA, HBeAg,      anti-HBs+ / anti-HBc+ = resolved",
+        "   HIV/HCV/HDV, hepatitis A immunity;   natural infection immunity;",
+        "   refer hepatology                     anti-HBs+ / anti-HBc- = vaccine",
+        "                 |                      immunity; both negative =",
+        "                 |                      susceptible (offer vaccine);",
+        "                 |                      anti-HBc alone = indeterminate",
+        "                 |                               |",
+        "                 v                               |",
+        "        +-------------------------------------------------------+",
+        "        | HBV DNA above 200,000 IU/mL (above 5.3 log10 IU/mL)?  |",
+        "        +-------------------------------------------------------+",
+        "             YES |                               | NO",
+        "                 v                               v",
+        "   Perinatal prophylaxis:             No tenofovir solely for perinatal",
+        "   tenofovir at 28-32 weeks:          prophylaxis; assess maternal-health",
+        "   TDF 300 mg or TAF 25 mg daily      indication separately and repeat",
+        "   (shared decision, specialist)      LFTs and HBV DNA at 28-32 weeks",
+        "                 |                               |",
+        "                 v                               v",
+        "        +-------------------------------------------------------+",
+        "        | Maternal-health treatment indication?                 |",
+        "        | HBeAg neg: DNA >2,000 + ALT >2x ULN; HBeAg pos:      |",
+        "        | DNA >20,000 + ALT >2x ULN; or cirrhosis/significant   |",
+        "        | liver disease                                         |",
+        "        +-------------------------------------------------------+",
+        "             YES -> treat per hepatology       NO -> observe/monitor",
+        "                 |                               |",
+        "                 +---------------+---------------+",
+        "                                 |",
+        "                                 v",
+        "        Every newborn of HBsAg-positive or unknown-status mother:",
+        "        hepatitis B vaccine + HBIG within 12 hours, separate sites"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Neonatal immunoprophylaxis, post-vaccination serology and postpartum maternal monitoring",
+      "lines": [
+        "+----------------------------------------------------------------------+",
+        "| Birth of infant to HBsAg-positive or unknown-status mother          |",
+        "+----------------------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "        +-------------------------------------------------------+",
+        "        | Give hepatitis B vaccine + HBIG within 12 hours of    |",
+        "        | birth at separate sites; record time, product, dose,  |",
+        "        | batch and site; do not wait for maternal result       |",
+        "        +-------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "        +-------------------------------------------------------+",
+        "        | Maternal tenofovir given in pregnancy?                |",
+        "        +-------------------------------------------------------+",
+        "             YES |                               | NO",
+        "                 v                               v",
+        "        Still requires vaccine + HBIG       Vaccine + HBIG as above",
+        "                 |                               |",
+        "                 +---------------+---------------+",
+        "                                 |",
+        "                                 v",
+        "        +-------------------------------------------------------+",
+        "        | Complete infant vaccine series; actively recall       |",
+        "        | missed or delayed doses                               |",
+        "        +-------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "        +-------------------------------------------------------+",
+        "        | PVST at 9-12 months (or 1-2 months after final dose   |",
+        "        | if delayed): HBsAg and anti-HBs only; never anti-HBc  |",
+        "        | routinely (maternal antibody may persist 24 months)   |",
+        "        +-------------------------------------------------------+",
+        "                                  |",
+        "                  +---------------+---------------+",
+        "                  |                               |",
+        "                  v                               v",
+        "        Positive HBsAg: specialist       Protective anti-HBs:",
+        "        assessment and care              success; confirm series",
+        "                  |                               |",
+        "                  +---------------+---------------+",
+        "                                  |",
+        "                                  v",
+        "        +-------------------------------------------------------+",
+        "        | Postpartum mother: why was tenofovir taken?           |",
+        "        +-------------------------------------------------------+",
+        "             MATERNAL INDICATION |        | PREVENTION ONLY",
+        "                                  v        v",
+        "        Continue under hepatology  May stop with specialist plan;",
+        "        advice; do not stop        monitor HBV DNA and ALT every",
+        "        automatically              1-3 months for up to 6 months",
+        "                                  |",
+        "                                  v",
+        "        Breastfeeding allowed after immunoprophylaxis; bleeding nipples:",
+        "        discard milk from affected breast until healed, continue other side"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "How is a maternal triple panel with HBsAg negative, anti-HBs positive and total anti-HBc positive interpreted?",
+      "a": "This pattern indicates immunity after previous natural HBV infection. By contrast, anti-HBs positive with total anti-HBc negative indicates vaccine-induced immunity, and all three negative indicates susceptibility."
+    },
+    {
+      "q": "What should be done when a woman's HBsAg status is unknown at delivery?",
+      "a": "Give the newborn hepatitis B vaccine plus HBIG within 12 hours of birth while urgently clarifying the maternal status. Do not delay prophylaxis while waiting for a result; also test the mother on admission if there is clinical hepatitis or a risk factor for acute HBV."
+    },
+    {
+      "q": "How should invasive procedures and prenatal diagnostic tests be approached in a woman with chronic HBV?",
+      "a": "Fetal scalp electrodes, episiotomy and operative vaginal birth may theoretically increase fetal exposure, but indicated obstetric care should not be denied solely because of HBV. For amniocentesis or CVS, discuss transmission risk and the value of the procedure with informed shared decision-making rather than an absolute prohibition."
+    },
+    {
+      "q": "How is tenofovir chosen for perinatal prophylaxis and what precautions apply?",
+      "a": "TDF 300 mg daily or TAF 25 mg daily may be used from 28 to 32 weeks when HBV DNA exceeds 200,000 IU/mL, chosen by shared decision-making with specialist input and considering renal and bone risk. TDF has more extensive historical pregnancy safety experience; if already on TAF before pregnancy, continue TAF, and check renal function when tenofovir is prescribed."
+    },
+    {
+      "q": "Which co-infections and immunity should be assessed after a positive HBsAg?",
+      "a": "Test for HIV, HCV and HDV co-infection, assess hepatitis A immunity and vaccinate if susceptible, and review alcohol, medicines and hepatotoxic exposures. Refer to hepatology or infectious diseases and assess for cirrhosis, portal hypertension or advanced liver disease."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman attending her first prenatal visit has a triple panel showing HBsAg negative, anti-HBs positive and total anti-HBc positive. What is the correct interpretation?",
+      "options": [
+        "A. Susceptible to HBV; offer vaccination",
+        "B. Immunity from previous natural HBV infection",
+        "C. Immunity from vaccination only",
+        "D. Current chronic HBV infection",
+        "E. Isolated anti-HBc with indeterminate status"
+      ],
+      "answer": "B",
+      "explanation": "Anti-HBs positive with total anti-HBc positive indicates immunity after previous natural infection, because total anti-HBc reflects natural exposure and is not produced by vaccination. Vaccine-induced immunity shows anti-HBs positive with total anti-HBc negative."
+    },
+    {
+      "stem": "A woman with chronic HBV is HBeAg positive, with HBV DNA of 25,000 IU/mL and ALT of 3 times the upper limit of normal. She is HBsAg positive and has no cirrhosis. What is the most appropriate interpretation?",
+      "options": [
+        "A. No treatment is indicated because the viral load is below 200,000 IU/mL",
+        "B. She has a maternal-health treatment indication and should be treated per hepatology",
+        "C. She requires caesarean section to prevent transmission",
+        "D. She should receive HBIG immediately",
+        "E. Her infant does not need vaccine plus HBIG because the viral load is below 200,000 IU/mL"
+      ],
+      "answer": "B",
+      "explanation": "In HBeAg-positive chronic HBV without cirrhosis, maternal treatment is indicated when HBV DNA is above 20,000 IU/mL with ALT above 2 times the upper limit of normal. The 200,000 IU/mL threshold applies separately to third-trimester prophylaxis, and neonatal vaccine plus HBIG is still required."
+    },
+    {
+      "stem": "A woman arrives in labour at 39 weeks and her HBsAg status is unknown because no result is available. Her baby is born before tests can be completed. What is the most appropriate neonatal management?",
+      "options": [
+        "A. Wait for the maternal HBsAg result before giving any prophylaxis",
+        "B. Give hepatitis B vaccine only, and HBIG if the result is positive",
+        "C. Give hepatitis B vaccine plus HBIG within 12 hours of birth while urgently clarifying maternal status",
+        "D. Give HBIG only because vaccine is contraindicated if status is unknown",
+        "E. Test the infant for anti-HBc at birth and give prophylaxis only if positive"
+      ],
+      "answer": "C",
+      "explanation": "Every newborn of a mother whose HBsAg status is unknown or undocumented should receive hepatitis B vaccine plus HBIG within 12 hours of birth while status is clarified. Prophylaxis must not be delayed for a maternal result, and anti-HBc is not used for routine infant testing."
+    },
+    {
+      "stem": "A pregnant woman has HIV and HBV co-infection and is starting antiretroviral therapy. Which regimen principle is correct?",
+      "options": [
+        "A. Use lamivudine as the only HBV-active agent to avoid tenofovir in pregnancy",
+        "B. Use tenofovir plus lamivudine or emtricitabine with an appropriate third agent, and give the infant vaccine plus HBIG at birth",
+        "C. Stop all HBV-active drugs at delivery to avoid neonatal exposure",
+        "D. Maternal tenofovir replaces the infant's hepatitis B vaccine and HBIG",
+        "E. Delay HBV-active therapy until after delivery"
+      ],
+      "answer": "B",
+      "explanation": "In HIV/HBV co-infection the ART backbone must contain tenofovir plus lamivudine or emtricitabine so two drugs are active against HBV; never leave lamivudine or emtricitabine as the only HBV-active agent. HBV-active ART is continued postpartum without abrupt interruption, and maternal tenofovir does not replace infant vaccine and HBIG."
+    },
+    {
+      "stem": "A pregnant woman is HBsAg negative, anti-HBs negative and total anti-HBc positive on antenatal screening. How should this pattern be managed?",
+      "options": [
+        "A. Reassure her that she is immune from vaccination",
+        "B. Treat as susceptible and give hepatitis B vaccine without further assessment",
+        "C. Recognise isolated anti-HBc as indeterminate and refer for specialist interpretation",
+        "D. Diagnose current chronic HBV and start tenofovir immediately",
+        "E. Give HBIG to the mother and plan caesarean delivery"
+      ],
+      "answer": "C",
+      "explanation": "Isolated total anti-HBc with negative HBsAg and anti-HBs is an indeterminate pattern, not automatically immunity or susceptibility. It may reflect resolved infection with waning anti-HBs, a false positive, occult infection or an HBsAg mutant, so specialist interpretation is needed."
+    }
+  ]
+}

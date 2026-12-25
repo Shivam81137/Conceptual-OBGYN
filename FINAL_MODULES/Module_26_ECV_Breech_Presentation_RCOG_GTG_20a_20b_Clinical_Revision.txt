@@ -59,6 +59,62 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: rcog.org.uk - Green-top Guideline No. 20a page]
+  - "The first edition of this guideline was published in 2006; reviewed in
+    2010 - update required. This is the second edition of this guideline,
+    published in 2017; reviewed 2020 - no update required; reviewed 2024 - no
+    update required; reviewed 2025 - no update required. Next review due:
+    2027."
+  - "Summary: This guideline presents the best evidence concerning methods to
+    prevent noncephalic presentation at delivery and therefore caesarean
+    section and its sequalae. The mode and technique of delivering a breech
+    presentation is summarised in the Royal College of Obstetricians and
+    Gynaecologists Green-top Guideline No. 20b Management of Breech
+    Presentation."
+  - "Breech presentation, which complicates 3-4% of term deliveries, occurs
+    most frequently in nulliparous women. Breech presentation is also more
+    common in preterm deliveries. The publication of the Term Breech Trial led
+    to the significant decrease in the number of women undergoing vaginal
+    breech birth. Planned vaginal breech birth remains rare in the UK as in
+    many countries and thus attempts to prevent breech presentation are
+    important."
+
+[Evidence source 2: rcog.org.uk - Green-top Guideline No. 20b page]
+  - "The first edition of this guideline was published in 1999; the second
+    edition was published in 2001; the third edition was published in 2006.
+    This is the fourth edition of this guideline, published in 2017; reviewed
+    in 2020 - no update required; reviewed in 2024 - an update is in
+    development."
+  - "Breech presentation occurs in 3-4% of term deliveries and is more common
+    in preterm deliveries and nulliparous women. Breech presentation is
+    associated with uterine and congenital abnormalities, and has a
+    significant recurrence risk. Term babies presenting by the breech have
+    worse outcomes than cephalic presenting babies, irrespective of the mode
+    of delivery."
+  - "Summary: The aim of this guideline is to aid decision making regarding
+    the route of delivery and choice of various techniques used during
+    delivery. It does not include antenatal or postnatal care. Information
+    regarding external cephalic version is the topic of the separate Royal
+    College of Obstetricians and Gynaecologists Green-top Guideline No. 20a,
+    External Cephalic Version and Reducing the Incidence of Term Breech
+    Presentation."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -278,6 +334,68 @@ Table: Birth options if breech persists
 | Intrapartum caesarean       | When labour or fetal/maternal status makes vaginal birth         |
 |                             | unsuitable                                                        |
 +-----------------------------+------------------------------------------------------------------+
+
+[DIAGRAM 1] Ultrasound confirmation and breech classification pathway
+```
++--------------------------------------------------------------+
+| Suspected breech presentation: palpation or ultrasound       |
++-------------------------------+------------------------------+
+                                |
+                                v
+                  +---------------------------+
+                  | Ultrasound confirms fetal |
+                  | lie and presentation?     |
+                  +----+-----------------+----+
+                       | YES             | NO
+                       v                 v
+    +--------------------------+   +--------------------------+
+    | Confirm singleton,       |   | Reassess lie: transverse,|
+    | placental site, liquor,  |   | oblique or cephalic;     |
+    | gross anatomy            |   | repeat ultrasound before |
+    +-------------+------------+   | any ECV or birth plan    |
+                  |                +--------------------------+
+                  v
+    +--------------------------+
+    | Classify breech type:    |
+    | hips flexed, knees       |
+    | extended = FRANK;        |
+    | hips and knees flexed =  |
+    | COMPLETE; feet below     |
+    | buttocks = FOOTLING;     |
+    | knees present = KNEELING |
+    +-------------+------------+
+                  |
+                  v
+    +--------------------------+
+    | Footling or incomplete   |
+    | pattern present?         |
+    +----+----------------+----+
+         | YES            | NO
+         v                v
++----------------------+  +--------------------------+
+| Higher cord prolapse |  | Assess ECV suitability   |
+| risk; counsel and    |  | predictors and           |
+| plan birth setting   |  | contraindications        |
++----------------------+  +-------------+------------+
+                                        |
+                                        v
+                          +--------------------------+
+                          | Any contraindication to  |
+                          | ECV? praevia covering os,|
+                          | abnormal FHR, bleeding or|
+                          | abruption, ruptured      |
+                          | membranes, severe PET,   |
+                          | major anomaly, refusal   |
+                          +----+----------------+----+
+                               | YES            | NO
+                               v                v
+             +------------------------+  +------------------------+
+             | Do not attempt ECV;    |  | Offer ECV at correct   |
+             | manage condition and   |  | window: nulliparous    |
+             | plan birth mode        |  | >= 36+0 weeks;         |
+             |                        |  | multiparous >= 37+0    |
+             +------------------------+  +------------------------+
+```
 
 09. Laboratory Investigations
 ==============================================================================
@@ -570,6 +688,190 @@ A. Reduces some short-term perinatal risks compared with planned vaginal breech 
 10. First step before attempting ECV? B. Confirm singleton pregnancy and breech presentation by ultrasound and assess fetal/maternal status.
 
 End of Module 26.
+
+[DIAGRAM 2] ECV tocolysis, stop rules and post-ECV monitoring pathway
+```
++--------------------------------------------------------------+
+| Breech confirmed; ECV planned; consent and pre-procedure CTG |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| Setting: ultrasound, fetal monitoring, urgent caesarean      |
+| access; review pulse, BP and contraindications                |
++-------------------------------+------------------------------+
+                                |
+                                v
+                  +---------------------------+
+                  | Beta-agonist tocolysis    |
+                  | per local protocol?       |
+                  +----+-----------------+----+
+                       | YES             | NO
+                       v                 v
+    +--------------------------+   +--------------------------+
+    | SC terbutaline 0.25 mg   |   | Proceed without          |
+    | (250 micrograms) or IV   |   | tocolysis if clinically  |
+    | salbutamol per protocol  |   | appropriate              |
+    +-------------+------------+   +-------------+------------+
+                  |                              |
+                  +--------------+---------------+
+                                 |
+                                 v
++--------------------------------------------------------------+
+| US-guided ECV: elevate breech, forward/backward roll;        |
+| monitor FHR; stop for persistent bradycardia, significant    |
+| pain, bleeding, abruption, membrane rupture or concern;      |
+| max 4 attempts/~10 min is a memory rule, not a target        |
++-------------------------------+------------------------------+
+                                |
+                                v
+                  +---------------------------+
+                  | Warning sign or maternal  |
+                  | intolerance during ECV?   |
+                  +----+-----------------+----+
+                       | YES             | NO
+                       v                 v
+    +--------------------------+   +--------------------------+
+    | Stop attempt; urgent     |   | Reassess presentation    |
+    | assessment; possible     |   | by ultrasound            |
+    | emergency delivery       |   +-------------+------------+
+    +--------------------------+                 |
+                                                 v
+                                   +--------------------------+
+                                   | Version successful?      |
+                                   +----+----------------+----+
+                                        | YES            | NO
+                                        v                v
+                      +------------------------+  +------------------------+
+                      | Post-ECV CTG until     |  | Post-ECV CTG; failed   |
+                      | reassuring; anti-D if  |  | ECV may still turn     |
+                      | Rh-negative unsensitised| | spontaneously; discuss |
+                      | per local policy; assess| | planned caesarean vs   |
+                      | FMH where indicated;   |  | selected vaginal       |
+                      | return precautions     |  | breech birth; no       |
+                      |                        |  | improvisation          |
+                      +------------------------+  +------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. How is external cephalic version (ECV) performed?
+  A. The clinician applies gentle pressure through the maternal abdomen to
+     elevate the breech out of the pelvis. Under ultrasound guidance the fetus
+     is guided into a forward or backward roll into a cephalic lie while the
+     fetal heart rate is monitored.
+
+  Q17. Why is footling breech associated with a higher risk of cord prolapse?
+  A. In footling or incomplete breech, one or both feet lie below the buttocks
+     and may present first. This leaves space for the umbilical cord to
+     prolapse past the presenting part, unlike the better-fitting buttocks of
+     frank or complete breech.
+
+  Q18. Why must ECV be performed only where ultrasound, fetal monitoring and
+       urgent caesarean access are available?
+  A. Manipulation can provoke transient or persistent fetal bradycardia,
+     placental abruption, bleeding, membrane rupture or a sustained abnormal
+     CTG. These complications may require urgent assessment and emergency
+     delivery, which is why these resources must be immediately available.
+
+  Q19. What is the difference between a failed ECV and persistent breech?
+  A. A failed ECV is an attempt that does not achieve cephalic version, and it
+     does not exclude later spontaneous cephalic version before birth.
+     Persistent breech is breech presentation remaining after the ECV window
+     or attempt, requiring a birth-mode decision.
+
+  Q20. Which findings are often wrongly treated as absolute contraindications
+       to ECV?
+  A. An engaged breech reduces the chance of success but is not an absolute
+     contraindication, and a previous caesarean is not automatically absolute.
+     Assess uterine scar history, local expertise and the individual
+     risk-benefit balance.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. On ultrasound at 37 weeks, a fetus has flexed hips and extended
+           knees, with the buttocks presenting and the feet lying near the
+           head. Which breech type is described?
+    A. Frank breech
+    B. Complete breech
+    C. Footling breech
+    D. Kneeling breech
+    E. Transverse lie
+  Answer: A
+  Explanation: Frank breech has flexed hips and extended knees, with the
+               buttocks presenting and feet near the head. Complete breech has
+               both hips and knees flexed, whereas in footling breech one or
+               both feet lie below the buttocks.
+
+  MCQ 12. A woman at term is found to have a footling breech presentation in
+           early labour. Which complication is most increased compared with a
+           frank breech?
+    A. Cord prolapse
+    B. Uterine rupture
+    C. Placenta praevia
+    D. Gestational diabetes
+    E. Polyhydramnios
+  Answer: A
+  Explanation: Footling breech carries a higher risk of cord prolapse because
+               the feet lie below the buttocks and permit the cord to prolapse
+               past the presenting part. Cord prolapse, head entrapment, birth
+               trauma and difficulty with the after-coming head are the key
+               risks of persistent breech.
+
+  MCQ 13. Which of the following is NOT an absolute contraindication to
+           attempting external cephalic version?
+    A. Placenta praevia covering the os
+    B. Abnormal fetal heart rate or non-reassuring fetal status
+    C. Previous caesarean section in an otherwise suitable singleton pregnancy
+    D. Significant recent vaginal bleeding or suspected abruption
+    E. Maternal refusal or inability to give informed consent
+  Answer: C
+  Explanation: A previous caesarean is not automatically an absolute
+               contraindication to ECV; assess uterine scar history, local
+               expertise and risk-benefit. Placenta praevia covering the os,
+               non-reassuring fetal status, significant bleeding or suspected
+               abruption and maternal refusal are clear reasons not to attempt
+               ECV.
+
+  MCQ 14. Which maternal adverse effects should be monitored after
+           beta-agonist tocolysis for ECV?
+    A. Bradycardia, hypotension and hypoglycaemia
+    B. Tremor, palpitations, tachycardia and hyperglycaemia
+    C. Hypothermia and bradycardia only
+    D. Hypertension and hypokalaemia only
+    E. No maternal side effects are recognised
+  Answer: B
+  Explanation: Beta-agonist tocolysis can cause tremor, palpitations,
+               tachycardia and hyperglycaemia. Rarely pulmonary oedema or
+               significant cardiovascular effects occur, so maternal pulse,
+               blood pressure and contraindications should be checked before
+               tocolysis.
+
+  MCQ 15. A woman has just had an uncomplicated ECV attempt. Which set of
+           post-procedure measures is most appropriate?
+    A. Immediate discharge with no further monitoring
+    B. CTG until reassuring, ultrasound reassessment of presentation,
+       evaluation for bleeding, pain, contractions, membrane rupture or
+       reduced fetal movements, and anti-D for Rh-negative unsensitised women
+       per local protocol
+    C. Routine anti-D for all women regardless of Rh status
+    D. CTG only if the version was successful
+    E. Repeat ECV immediately until cephalic version is achieved
+  Answer: B
+  Explanation: After ECV, monitor the CTG until reassuring per local protocol
+               and reassess presentation by ultrasound. Evaluate for bleeding,
+               abdominal pain, contractions, membrane rupture or reduced fetal
+               movements, and offer anti-D to Rh-negative unsensitised women
+               according to local sensitising-event policy.
 
 11. Management Flowchart
 ==============================================================================

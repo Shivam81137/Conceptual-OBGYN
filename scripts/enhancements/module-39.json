@@ -1,0 +1,209 @@
+{
+  "module": "39",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Distinguishing benign pubertal variants from central precocious puberty (Endotext)",
+      "lines": [
+        "+----------------------------------------------------------------------+",
+        "| Girl or boy with early secondary sexual characteristics              |",
+        "+----------------------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+----------------------------------------------------------------------+",
+        "| Isolated breast bud in a healthy girl 12-24 months, normal growth,   |",
+        "| no pubic or axillary hair, prepubertal bone age?                     |",
+        "+----------------------------------------------------------------------+",
+        "       | YES -->                                | NO",
+        "       v                                        v",
+        "+----------------------------------+   +----------------------------------+",
+        "| Premature thelarche: clinical    |   | Isolated pubic or axillary hair, |",
+        "| diagnosis; observe and follow    |   | odour or acne before 8 y in      |",
+        "| for rare progression to CPP;     |   | girls, or before 9 y in boys,    |",
+        "| no GnRHa needed                  |   | without breast or testicular     |",
+        "+----------------------------------+   | enlargement?                     |",
+        "                                       +----------------------------------+",
+        "                                      | YES -->           | NO",
+        "                                      v                   |",
+        "                     +------------------------------------+",
+        "                     | Premature adrenarche: exclude CAH  |",
+        "                     | with ACTH stimulation; early       |",
+        "                     | 17-OHP >200 ng/dL (6 nmol/L)       |",
+        "                     | prompts confirmation; manage as a  |",
+        "                     | benign variant                     |",
+        "                     +------------------------------------+",
+        "                                                          |",
+        "                                                          v",
+        "+----------------------------------------------------------------------+",
+        "| Progressive or sequenced puberty with growth acceleration and        |",
+        "| advanced bone age?                                                   |",
+        "+----------------------------------------------------------------------+",
+        "       | YES -->                       | NO --> observe; reassess growth",
+        "       v                                        and bone age without GnRHa",
+        "+----------------------------------------------------------------------+",
+        "| Basal ultrasensitive LH >0.3-0.5 mIU/mL or GnRH agonist              |",
+        "| peak LH >3.3-5 mIU/mL at 0.5-4 h?                                    |",
+        "+----------------------------------------------------------------------+",
+        "       | YES (central)                          | NO (peripheral)",
+        "       v                                        v",
+        "+----------------------------------+   +----------------------------------+",
+        "| Central precocious puberty:      |   | Peripheral precocious puberty:   |",
+        "| MRI for all boys and girls <6;   |   | suppressed LH/FSH; evaluate      |",
+        "| check 17-OHP, TSH, hCG and       |   | pelvic/testicular ultrasound,    |",
+        "| genetics as indicated            |   | 17-OHP/ACTH, TSH, hCG, GNAS1     |",
+        "+----------------------------------+   | or LHCGR; treat the cause        |",
+        "                                       +----------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Treatment selection and monitoring in precocious puberty (Endotext)",
+      "lines": [
+        "+----------------------------------------------------------------------+",
+        "| Confirmed precocious puberty: select treatment by subtype            |",
+        "+----------------------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+----------------------------------------------------------------------+",
+        "| Central precocious puberty (pubertal LH/FSH, advanced bone age)?     |",
+        "+----------------------------------------------------------------------+",
+        "            | YES -->                          | NO (peripheral)",
+        "            v                                  v",
+        "+----------------------------------+   +----------------------------------+",
+        "| Gonadotropin-dependent and       |   | Treat the specific peripheral    |",
+        "| progressive?                     |   | cause rather than giving         |",
+        "+----------------------------------+   | GnRHa empirically: MAS           |",
+        "                                       | (letrozole, fulvestrant,         |",
+        "                                       | tamoxifen; avoid cystectomy      |",
+        "                                       | or oophorectomy), testotoxicosis |",
+        "                                       | (antiandrogen plus aromatase     |",
+        "                                       | inhibitor), Van Wyk              |",
+        "                                       | (levothyroxine), CAH             |",
+        "                                       | (endocrine care)                 |",
+        "                                       +----------------------------------+",
+        "            |",
+        "            v",
+        "+----------------------------------------------------------------------+",
+        "| Clearly beneficial before 7 years; unclear at 7-9 years; use         |",
+        "| shared decision-making                                               |",
+        "+----------------------------------------------------------------------+",
+        "            |",
+        "            v",
+        "+----------------------------------------------------------------------+",
+        "| Start GnRH analogue: leuprolide, triptorelin, goserelin, nafarelin   |",
+        "| or histrelin implant; downregulate pituitary GnRH receptors          |",
+        "+----------------------------------------------------------------------+",
+        "            |",
+        "            v",
+        "+----------------------------------------------------------------------+",
+        "| Counsel: withdrawal bleeding 2-3 weeks after first dose; menarche    |",
+        "| about 16 months after stopping; injection-site reaction or sterile   |",
+        "| abscess, headache, hot flushes, QT prolongation with leuprolide,     |",
+        "| rarely slipped capital femoral epiphysis or raised ICP               |",
+        "+----------------------------------------------------------------------+",
+        "            |",
+        "            v",
+        "+----------------------------------------------------------------------+",
+        "| Monitor growth, Tanner stage, bone age/chronological age, predicted  |",
+        "| adult height and LH after GnRHa; random LH is unreliable             |",
+        "+----------------------------------------------------------------------+",
+        "            |",
+        "            v",
+        "+----------------------------------------------------------------------+",
+        "| Secondary CPP or adverse effect?                                     |",
+        "+----------------------------------------------------------------------+",
+        "        | YES -->                               | NO",
+        "        v                                       v",
+        "+----------------------------------+   +----------------------------------+",
+        "| Treat underlying cause: MAS,     |   | Continue GnRHa and monitoring;   |",
+        "| CAH or adrenal tumour; add       |   | GH or oxandrolone are not        |",
+        "| GnRHa if secondary CPP;          |   | recommended as adjuncts          |",
+        "| manage adverse effects and       |   +----------------------------------+",
+        "| bone/vision concerns             |                                       ",
+        "+----------------------------------+                                       "
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Which testicular volume and inhibin B findings suggest congenital hypogonadotropic hypogonadism (CHH) in a boy with delayed puberty?",
+      "a": "A testicular volume of 1.1 mL or less has 100% sensitivity and 91% specificity for CHH-like hypogonadism. FSH-stimulated inhibin B below 116 pmol/L also suggests CHH."
+    },
+    {
+      "q": "What is non-progressive central precocious puberty and how is it managed?",
+      "a": "It shows prepubertal basal gonadotropins with a minimal GnRH response and lacks clear progression. Observation is appropriate rather than immediate GnRH analogue therapy."
+    },
+    {
+      "q": "Which adverse effects should be monitored during GnRH analogue therapy for central precocious puberty?",
+      "a": "Monitor for injection-site reactions or sterile abscess, headache, hot flushes and QT prolongation with leuprolide. Rarely, slipped capital femoral epiphysis or intracranial hypertension can occur."
+    },
+    {
+      "q": "How should typical premature thelarche be investigated and managed?",
+      "a": "Typical premature thelarche occurs in healthy girls 12-24 months of age as isolated breast development with normal growth velocity and no pubic or axillary hair. No bloods or bone age are needed if the picture is typical; observe and follow for rare progression to CPP, without GnRHa."
+    },
+    {
+      "q": "What metabolic associations should be monitored in premature adrenarche?",
+      "a": "Premature adrenarche is associated with insulin resistance, central adiposity, dyslipidaemia and lower SHBG. Longitudinal data are inconsistent, but some patients later show PCOS-like features."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "An 18-month-old girl has isolated bilateral breast budding, normal growth velocity, no pubic or axillary hair and prepubertal areolae. What is the most appropriate management?",
+      "options": [
+        "A. GnRH analogue therapy to prevent progression",
+        "B. Pelvic ultrasound and bone age before any diagnosis",
+        "C. Reassurance and follow-up for rare progression, with no bloods or bone age needed",
+        "D. Cranial MRI and karyotype",
+        "E. Letrozole to suppress breast development"
+      ],
+      "answer": "C",
+      "explanation": "This is typical premature thelarche, which is self-limited and clinically diagnosed. No bloods or bone age are needed for a typical picture; observe and follow for rare progression to CPP, without starting GnRHa."
+    },
+    {
+      "stem": "A 4-year-old girl has precocious puberty and cafe-au-lait macules with irregular borders. Blood GNAS1 polymerase chain reaction is negative. What is the best interpretation?",
+      "options": [
+        "A. McCune-Albright syndrome is excluded",
+        "B. Blood PCR detects only 20-30% of lymphocytes; tissue testing detects the mosaic variant in more than 80%, so a negative blood test does not exclude it",
+        "C. The negative result confirms a germline mutation",
+        "D. Blood PCR has 100% sensitivity and no further testing is needed",
+        "E. The result excludes fibrous dysplasia only"
+      ],
+      "answer": "B",
+      "explanation": "In McCune-Albright syndrome, blood PCR may miss the mosaic GNAS1 variant because only 20-30% of lymphocytes carry it, whereas tissue testing is positive in more than 80%. A negative blood test therefore does not exclude the diagnosis."
+    },
+    {
+      "stem": "A 4-year-old boy has high testosterone, suppressed gonadotropins and symmetric testicular enlargement smaller than expected for his testosterone level. Which treatment approach is correct for testotoxicosis?",
+      "options": [
+        "A. GnRH analogue alone",
+        "B. Antiandrogen plus aromatase inhibitor, adding a GnRH analogue if secondary CPP develops",
+        "C. Levothyroxine alone",
+        "D. Cystectomy or oophorectomy",
+        "E. No treatment; spontaneous resolution is expected"
+      ],
+      "answer": "B",
+      "explanation": "Testotoxicosis is caused by an activating LHCGR variant and is treated with an antiandrogen plus an aromatase inhibitor. A GnRH analogue is added if secondary CPP develops, and girls are unaffected."
+    },
+    {
+      "stem": "A 7-year-old girl has early breast development with prepubertal basal gonadotropins and a minimal GnRH response; serial examinations show no progression. What is the best next step?",
+      "options": [
+        "A. Start a GnRH analogue urgently",
+        "B. Observe and continue clinical monitoring",
+        "C. Start GH and oxandrolone",
+        "D. Perform an oophorectomy",
+        "E. Administer levothyroxine"
+      ],
+      "answer": "B",
+      "explanation": "Prepubertal basal gonadotropins with a minimal GnRH response and no progression are consistent with non-progressive CPP, for which observation is appropriate. GH and oxandrolone are not recommended as adjuncts in CPP."
+    },
+    {
+      "stem": "A 15-year-old boy has no testicular enlargement, low LH and FSH, and a testicular volume of 1 mL. Which finding best supports congenital hypogonadotropic hypogonadism over constitutional delay?",
+      "options": [
+        "A. Testicular volume of 1.1 mL or less and FSH-stimulated inhibin B below 116 pmol/L",
+        "B. Delayed bone age with a family history of late puberty",
+        "C. Normal growth velocity and spontaneous progression",
+        "D. Elevated inhibin B with pubertal gonadotropins",
+        "E. Downward centile crossing on the growth chart"
+      ],
+      "answer": "A",
+      "explanation": "A testicular volume of 1.1 mL or less has 100% sensitivity and 91% specificity for CHH-like hypogonadism, and FSH-stimulated inhibin B below 116 pmol/L suggests CHH. Constitutional delay instead shows delayed bone age and spontaneous progression."
+    }
+  ]
+}

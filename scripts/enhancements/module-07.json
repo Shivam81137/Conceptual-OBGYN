@@ -1,0 +1,213 @@
+{
+  "module": "07",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] IFCPC Colposcopic Classification and Biopsy Decision Pathway",
+      "lines": [
+        "+--------------------------------------------------------------------+",
+        "| Colposcopy referral: abnormal screening, symptoms or visible lesion|",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Prepare: review HPV/cytology/history; inspect cervix, fornices,    |",
+        "| lower genital tract; clear mucus with saline                      |",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Adequate examination? (record adequacy and reason)                 |",
+        "+----------------+-----------------------------------+--------------+",
+        "                 | YES                               | NO",
+        "                 v                                   v",
+        "+----------------------------------+  +-----------------------------+",
+        "| Record SCJ visibility separately |  | Document inadequacy; if SCJ |",
+        "| complete / partial / not visible |  | not visualised, use ECC or  |",
+        "| and IFCPC TZ type:               |  | referral per risk; do not   |",
+        "| Type 1 ectocervical and seen     |  | assume normal               |",
+        "| Type 2 endocervical but seen     |  +--------------+--------------+",
+        "| Type 3 upper limit not seen      |                 |",
+        "+----------------+-----------------+                 |",
+        "                 |                                   |",
+        "                 v                                   |",
+        "+--------------------------------------------------------------------+",
+        "| Apply acetic acid 3-5%; assess after ~1 minute; green filter       |",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Suspicious for invasion?                                           |",
+        "| Atypical/fragile vessels, irregular/exophytic surface, ulceration,|",
+        "| necrosis, gross tumour or contact bleeding                         |",
+        "+----------------+-----------------------------------+--------------+",
+        "                 | YES                               | NO",
+        "                 v                                   v",
+        "+----------------------------------+  +-----------------------------+",
+        "| Directed biopsy + urgent         |  | Grade minor vs major:       |",
+        "| gynaecologic oncology referral;  |  | Grade 1: thin, fine mosaic/ |",
+        "| NEVER ablate                     |  | punctation, geographic edge |",
+        "+----------------------------------+  | Grade 2: dense, coarse,     |",
+        "                                      | sharp edge, inner border/   |",
+        "                                      | ridge, cuffed glands        |",
+        "                                      +--------------+--------------+",
+        "                                                     |",
+        "                                                     v",
+        "+--------------------------------------------------------------------+",
+        "| Map lesion and take >=2 up to 4 targeted biopsies from acetowhite  |",
+        "| areas unless lowest-risk; ECC if indicated (high-grade cytology,   |",
+        "| HPV16/18, positive dual stain, prior treatment, CIN2 observation,  |",
+        "| unvisualised SCJ; preferred age >=40; NEVER in pregnancy)          |",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Integrate ASCCP risk and document plan: immediate CIN3+ risk <4%   |",
+        "| no colposcopy (use 5-year bands); 4-<25% colposcopy/biopsy;        |",
+        "| 25-<60% expedited OR biopsy; >=60% expedited preferred after      |",
+        "| counselling (non-pregnant, age >=25); NEVER expedited in pregnancy |",
+        "+--------------------------------------------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] WHO 2026 Genotyping, Capacity-Based Treatment and Colposcopy Follow-Up",
+      "lines": [
+        "+--------------------------------------------------------------------+",
+        "| HPV DNA screening positive                                         |",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Woman living with HIV?                                             |",
+        "+----------------+-----------------------------------+--------------+",
+        "                 | YES                               | NO",
+        "                 v                                   v",
+        "+----------------------------------+  +-----------------------------+",
+        "| Primary HPV DNA screening from   |  | Assess programme follow-up  |",
+        "| age 25 every 3-5 years; extended |  | capacity: >=60% completion  |",
+        "| genotyping not specifically      |  | at EVERY step (screening    |",
+        "| recommended                      |  | follow-up, triage, post-    |",
+        "+----------------+-----------------+  | treatment follow-up)?       |",
+        "                 |                    +--------------+--------------+",
+        "                 |                                   |",
+        "                 |                    +--------------+--------------+",
+        "                 |                    | YES                         | NO",
+        "                 |                    v                             v",
+        "                 |      +----------------------------+  +--------------------+",
+        "                 |      | HIGH capacity + adequate   |  | LOW capacity:      |",
+        "                 |      | ablation: extended/limited |  | treat all          |",
+        "                 |      | genotyping: treat 1a/1b/1c |  | carcinogenic HPV+  |",
+        "                 |      | triage 1d (colposcopy or   |  | or treat 1a/1b     |",
+        "                 |      | programme follow-up)       |  | directly           |",
+        "                 |      +-------------+--------------+  +----------+---------+",
+        "                 |                     |                            |",
+        "                 +---------------------+----------------------------+",
+        "                                       |",
+        "                                       v",
+        "+--------------------------------------------------------------------+",
+        "| Colposcopy + directed biopsy; ECC when indicated (high-grade       |",
+        "| cytology, HPV16/18, positive dual stain, prior treatment, CIN2     |",
+        "| observation, unvisualised SCJ; preferred age >=40; NEVER pregnant) |",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Exclude invasion; if HSIL treat by eligibility: ablation ONLY if   |",
+        "| Type 1/2 TZ, lesion <75% ectocervix, no vaginal extension, fully   |",
+        "| visible upper margin and no invasion suspicion; otherwise LLETZ/   |",
+        "| cone or referral. Pregnancy: defer treatment, ECC unacceptable.    |",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Document adequacy, SCJ visibility, TZ type, lesion site/extent,    |",
+        "| grade, biopsies/ECC, plan; post-treatment follow-up per programme; |",
+        "| continue age-appropriate screening                                |",
+        "+--------------------------------------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "What is cervical ectropion, when is it typically seen, and why is it not a precancerous lesion?",
+      "a": "Ectropion is oestrogen-driven eversion of endocervical columnar epithelium onto the ectocervix, commonly at puberty, in pregnancy and with combined oral contraceptive use. The exposed columnar epithelium is friable and may cause discharge or contact bleeding, but it is not dysplasia and should not be treated as CIN on visual appearance alone."
+    },
+    {
+      "q": "What is the purpose of the green filter during colposcopy, and which vascular patterns should be assessed?",
+      "a": "The green filter is used before acetic acid application to improve visualisation of the cervical vascular pattern. Colposcopy assesses fine punctation and mosaic in Grade 1/minor lesions versus coarse punctation or mosaic in Grade 2/major lesions, while atypical or fragile vessels raise concern for invasion and require biopsy and referral."
+    },
+    {
+      "q": "Which elements must be included in a structured IFCPC colposcopic report?",
+      "a": "The report should state examination adequacy and any reason for inadequacy, SCJ visibility as complete, partial or not visible, and TZ type as 1, 2 or 3. It should also describe whether findings are normal or abnormal, the grade (minor/Grade 1, major/Grade 2, suspicious invasion or miscellaneous), lesion site and extent, biopsies or ECC performed, and the plan."
+    },
+    {
+      "q": "When immediate CIN3+ risk is below the 4% colposcopy threshold, which 5-year CIN3+ risk bands guide ASCCP surveillance?",
+      "a": "A 5-year CIN3+ risk of at least 0.55% leads to 1-year surveillance, a risk from 0.15% to less than 0.55% leads to 3-year surveillance, and a risk below 0.15% returns to routine 5-year screening. These bands apply only when the immediate CIN3+ risk is below 4% and are calculated from current plus prior results."
+    },
+    {
+      "q": "Do high Reid or Swede scores establish a histological diagnosis, and can a low score override a high-risk history?",
+      "a": "No. High Reid or Swede scores support suspicion of high-grade disease but cannot establish CIN2 or CIN3 without directed biopsy, and a low score cannot override a high-risk HPV or cytology history or an unvisualised SCJ. Scoring is an adjunct to systematic colposcopic assessment, not a substitute for histology."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A 24-year-old woman at 16 weeks' gestation has a soft, red, everted area around the external os on speculum examination. She has no abnormal bleeding and her recent screening was normal. What is the most likely explanation?",
+      "options": [
+        "A. Invasive cervical carcinoma requiring urgent biopsy",
+        "B. Cervical ectropion, an oestrogen-driven eversion of columnar epithelium",
+        "C. High-grade squamous intraepithelial lesion (HSIL)",
+        "D. Endocervical AIS requiring conization",
+        "E. Genital wart caused by HPV 6 or 11"
+      ],
+      "answer": "B",
+      "explanation": "Ectropion is oestrogen-driven eversion of columnar epithelium and is commonly seen at puberty, in pregnancy and with combined oral contraceptives. It is friable and may bleed on contact but is not a precancerous lesion, and visual appearance alone does not diagnose CIN."
+    },
+    {
+      "stem": "A 35-year-old non-pregnant woman has an immediate CIN3+ risk of 2% and a 5-year CIN3+ risk of 0.3% based on current and prior screening results. Under the 2019 ASCCP framework, which management is recommended?",
+      "options": [
+        "A. Routine 5-year screening",
+        "B. 3-year surveillance",
+        "C. 1-year surveillance",
+        "D. Colposcopy with directed biopsy",
+        "E. Expedited treatment"
+      ],
+      "answer": "B",
+      "explanation": "Because the immediate CIN3+ risk is below 4%, colposcopy is not triggered and surveillance is guided by the 5-year risk. A 5-year risk of 0.3% falls within the 0.15% to less than 0.55% band, which corresponds to 3-year surveillance."
+    },
+    {
+      "stem": "A 41-year-old non-pregnant woman has an immediate CIN3+ risk of 30% after review of her current and prior screening history. Which statement best reflects the 2019 ASCCP threshold?",
+      "options": [
+        "A. Expedited treatment and colposcopy with biopsy are both acceptable options",
+        "B. Colposcopy is contraindicated above 25% risk",
+        "C. Routine 5-year screening is sufficient",
+        "D. Expedited treatment is preferred only if the risk is at least 60%",
+        "E. Hysterectomy is the preferred initial management"
+      ],
+      "answer": "A",
+      "explanation": "At an immediate CIN3+ risk of 25% to less than 60%, expedited treatment or colposcopy with biopsy are both acceptable in selected non-pregnant women aged 25 or older. Expedited treatment is preferred rather than merely acceptable at a risk of 60% or more, and it is never used in pregnancy."
+    },
+    {
+      "stem": "A cervical screening programme has 80% screening follow-up, 75% colposcopy attendance for women needing assessment, and 45% treatment completion for HSIL. Under the WHO 2026 framework, how should the programme be classified and what strategy is appropriate?",
+      "options": [
+        "A. High capacity, because follow-up exceeds 60% at all steps; use extended genotyping to treat 1a/1b/1c and triage 1d",
+        "B. High capacity, because screening follow-up is 80%; use genotyping and triage all groups",
+        "C. Low capacity, because treatment completion is below 60%; use simpler screen-and-treat such as treating all carcinogenic HPV-positive women or treating 1a/1b directly",
+        "D. Low capacity, because any programme without colposcopy is automatically low capacity regardless of completion",
+        "E. Capacity cannot be classified unless HPV16/18 prevalence is known"
+      ],
+      "answer": "C",
+      "explanation": "High capacity requires at least 60% completion at every step of the care continuum: screening follow-up, triage or treatment, and post-treatment follow-up. Treatment completion of 45% means capacity is low even though other steps exceed 60%, so simpler screen-and-treat strategies are appropriate."
+    },
+    {
+      "stem": "A 36-year-old non-pregnant woman has acetowhite epithelium with coarse mosaic, sharp borders and cuffed gland openings, with a Swede score of 7 but no atypical vessels or ulceration. What is the most appropriate next step?",
+      "options": [
+        "A. Immediate thermal ablation without biopsy because the score indicates CIN3",
+        "B. Reassure and repeat HPV testing in 5 years",
+        "C. Obtain directed biopsy to establish histology; a high score supports suspicion but does not replace biopsy",
+        "D. Hysterectomy because a score of 7 is diagnostic of invasive cancer",
+        "E. ECC alone and avoid ectocervical biopsy"
+      ],
+      "answer": "C",
+      "explanation": "A Swede score of 7 falls in the 7-10 band that suggests CIN3 or suspected cancer, and the coarse mosaic, sharp border and cuffed gland openings are major Grade 2 features. Scoring supports suspicion but cannot establish a histological diagnosis without directed biopsy, and ablation is inappropriate without excluding invasion."
+    }
+  ]
+}

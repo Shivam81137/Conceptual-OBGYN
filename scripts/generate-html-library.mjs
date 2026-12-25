@@ -88,7 +88,7 @@ const isSubheading = (line) => {
   const trimmed = line.trim();
   if (!trimmed || trimmed.length > 160) return false;
   if (/^\d{2}\.\d+\s+/.test(trimmed)) return true;
-  if (/^(Evidence verification record|Visual and clinical label key|Verified sources|Unverified or pending items)$/i.test(trimmed)) return true;
+  if (/^(Evidence verification record|Visual and clinical label key|Verified sources|Unverified or pending items|Verified evidence synthesis \(retrieved-source level\)|Additional rapid-recall and clinical MCQ expansion|Extended rapid-recall flashcards \(additional set\)|Extended clinical MCQs \(additional set\))$/i.test(trimmed)) return true;
   if (/^\[?(?:PATHWAY|DIAGRAM|FLOWCHART|ALGORITHM|FIGURE|CHART|CASCADE|TIMELINE|MATRIX|LADDER)(?:\s+\d|\s+[A-Z]\b|\s*[:\-])/i.test(trimmed)) return true;
   if (/^[A-J]\.\s+\S/.test(trimmed)) return true;
   if (/^Table\s+[0-9A-Z]+[:.]/i.test(trimmed)) return true;

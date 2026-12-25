@@ -1,0 +1,206 @@
+{
+  "module": "19",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Maternal HIV viral-load classification and neonatal risk category",
+      "lines": [
+        "+----------------------------------------------------------------------+",
+        "| Confirmed maternal HIV: classify status and latest viral-load band  |",
+        "+----------------------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "        +-------------------------------------------------------+",
+        "        | First assessment: newly diagnosed or known before     |",
+        "        | conception? Record ART, adherence, resistance,        |",
+        "        | baseline HIV RNA, CD4, renal/hepatic and HBV/HCV/STI  |",
+        "        +-------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "        +-------------------------------------------------------+",
+        "        | Viral load monitoring: about 2 weeks after starting   |",
+        "        | or switching ART, then monthly until undetectable;    |",
+        "        | once suppressed, every 2 months, 36 weeks, delivery   |",
+        "        +-------------------------------------------------------+",
+        "                                  |",
+        "                  +---------------+---------------+",
+        "                  |                               |",
+        "                  v                               v",
+        "        Poor response: fall < 1 log      Suppressed: classify latest",
+        "        at 4 weeks or failure to         viral load near 36 weeks",
+        "        suppress < 200 copies/mL                  |",
+        "                  |                               v",
+        "                  v                  +--------------------------------------+",
+        "        Review adherence,            | Latest viral load near 36 weeks:     |",
+        "        absorption, interactions,    | classify band                        |",
+        "        resistance with HIV team     +--------------------------------------+",
+        "                  |                        |        |        |        |",
+        "                  |                        v        v        v        v",
+        "                  |                      <50     50-399    >=400   Unknown or",
+        "                  |                    copies   copies    copies  untreated",
+        "                  |                      |        |         |        |",
+        "                  |                      v        v         v        v",
+        "                  |                   Planned  Planned  Caesarean Urgent MDT",
+        "                  |                   vaginal  caesarean recom-   assessment;",
+        "                  |                   birth if after  mended    optimise ART;",
+        "                  |                   no obst. individual (1C);  manage labour",
+        "                  |                   contra-  discussion timing   or PPROM by",
+        "                  |                   indication (1C)    from 38 latest result",
+        "                  |                                     weeks for",
+        "                  |                                     transmission",
+        "                  |                                     prevention",
+        "                  |                      |        |         |        |",
+        "                  +----------------------+--------+---------+--------+",
+        "                                         |",
+        "                                         v",
+        "        +-------------------------------------------------------+",
+        "        | Neonatal risk by four low-risk criteria: ART >=10     |",
+        "        | weeks; good engagement; VL in last 6 weeks; every VL  |",
+        "        | in last 10 weeks <50 copies/mL                        |",
+        "        +-------------------------------------------------------+",
+        "                  ALL MET |                      | ANY UNMET",
+        "                          v                      v",
+        "              Low risk: zidovudine     High risk: zidovudine plus",
+        "              monotherapy 2 weeks     lamivudine 4 weeks plus",
+        "              (start <=4 hours)       nevirapine 2 weeks (start <=4 h)"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Postpartum maternal ART, infant feeding monitoring and infant follow-up",
+      "lines": [
+        "+----------------------------------------------------------------------+",
+        "| After birth: maternal ART, infant feeding and follow-up             |",
+        "+----------------------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "        +-------------------------------------------------------+",
+        "        | Continue maternal ART lifelong (Grade 1A); do not     |",
+        "        | stop because pregnancy ended or birth was caesarean;  |",
+        "        | give supply and named HIV review in 4-6 weeks         |",
+        "        +-------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "        +-------------------------------------------------------+",
+        "        | Feeding decision documented before birth?             |",
+        "        +-------------------------------------------------------+",
+        "                  FORMULA |                      | BREAST FEEDING",
+        "                          v                      v",
+        "        Formula removes postnatal      Confirm HIV RNA <50, adherence,",
+        "        transmission risk; provide     exclusive BF, no solids before",
+        "        practical, financial and       6 months, lifelong ART",
+        "        psychosocial support                     |",
+        "                          |            Monitor parent and infant HIV RNA",
+        "                          |            monthly during BF and for 2 months",
+        "                          |            after stopping",
+        "                          |                      |",
+        "                          |            +---------+---------+",
+        "                          |            |                   |",
+        "                          |            v                   v",
+        "                          |    HIV RNA >=50 during    HIV RNA <50:",
+        "                          |    BF? YES                continue; stop BF",
+        "                          |            |              before or soon after",
+        "                          |            v              6 months",
+        "                          |    Stop immediately, switch to formula,",
+        "                          |    repeat parent and infant testing,",
+        "                          |    start infant PEP as advised",
+        "                          |            |",
+        "                          +------------+------------+",
+        "                                       |",
+        "                                       v",
+        "        +-------------------------------------------------------+",
+        "        | Infant testing: low risk at birth/24 h, 4-6 weeks     |",
+        "        | and 10-12 weeks; high risk at birth/24 h, 2, 6 and    |",
+        "        | 12 weeks; serology at 24 months, adapted for BF       |",
+        "        +-------------------------------------------------------+",
+        "                                       |",
+        "                                       v",
+        "        Positive infant PCR -> urgent specialist paediatric HIV referral;",
+        "        prophylaxis is not treatment. Postpartum review: adherence, mental",
+        "        health, feeding, infant testing and contraception."
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "How is term prelabour rupture of membranes managed at different HIV viral-load levels?",
+      "a": "Below 50 copies/mL, prompt induction or augmentation is recommended with the aim of delivery within 24 hours. At 50 to 399 copies/mL, BHIVA recommends caesarean after individualised assessment, and at 400 copies/mL or above an urgent category 2 caesarean is recommended."
+    },
+    {
+      "q": "How should preterm labour and PPROM be managed in a person with HIV?",
+      "a": "Assess the viral load urgently on admission and optimise ART if HIV RNA exceeds 50 copies/mL. Give antenatal corticosteroids, magnesium sulphate for neuroprotection and GBS prophylaxis according to national guidance, and in PPROM decide with the MDT using the latest result, trend, ART duration, adherence and gestation."
+    },
+    {
+      "q": "What escalation and de-escalation of neonatal prophylaxis should be considered after the delivery viral load returns?",
+      "a": "If a low-risk infant's delivery-day maternal viral load is above 50 copies/mL, arrange urgent review and consider escalating to three-drug prophylaxis. If combination prophylaxis was started but the delivery viral load is below 50 copies/mL, consider simplifying to zidovudine to complete 2 weeks in total after expert discussion."
+    },
+    {
+      "q": "What is the infant HIV PCR testing schedule after birth?",
+      "a": "All infants are tested at birth or within 24 hours; low-risk infants are retested at 4 to 6 weeks and 10 to 12 weeks, while high-risk infants are tested at 2, 6 and 12 weeks. Antibody testing later documents seroreversion, with testing at 24 months and timing adapted for ongoing breast-feeding exposure."
+    },
+    {
+      "q": "How should a borderline delivery viral load of 50 to 200 copies/mL be handled?",
+      "a": "A delivery viral load between 50 and 200 copies/mL may be considered individually, particularly if the next measurement is below 50 copies/mL. This requires expert risk assessment rather than an automatic rule."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman with HIV on adherent ART has HIV RNA of 30 copies/mL at 38 weeks and presents with term prelabour rupture of membranes. There is no obstetric contraindication to vaginal birth. What is the recommended management?",
+      "options": [
+        "A. Urgent category 2 caesarean section",
+        "B. Prompt induction or augmentation, aiming for delivery within 24 hours",
+        "C. Expectant management for 72 hours unless labour begins",
+        "D. Withhold ART until after delivery",
+        "E. Repeat viral load after 2 weeks and decide then"
+      ],
+      "answer": "B",
+      "explanation": "With term rupture and HIV RNA below 50 copies/mL, prompt induction or augmentation is recommended with the aim of delivery within 24 hours. Caesarean is reserved for obstetric indications or higher viral-load bands."
+    },
+    {
+      "stem": "A woman with HIV on ART has a viral load of 650 copies/mL at 36 weeks. She has no obstetric contraindication to vaginal birth and is asymptomatic. What is the recommended mode and timing of birth?",
+      "options": [
+        "A. Planned vaginal birth with intrapartum IV zidovudine only",
+        "B. Immediate category 1 caesarean at 36 weeks",
+        "C. Planned caesarean after individualised discussion, with timing from 38 weeks",
+        "D. Repeat viral load at 40 weeks before deciding mode of birth",
+        "E. Induction of labour at 37 weeks with neonatal prophylaxis alone"
+      ],
+      "answer": "C",
+      "explanation": "At 400 copies/mL or above, caesarean section is recommended (Grade 1C). When caesarean is performed to reduce transmission at a viral load above 50 copies/mL, delivery from 38 weeks is considered. IV zidovudine is not triggered by the 400 copies/mL band alone; the intrapartum threshold is above 1,000 copies/mL."
+    },
+    {
+      "stem": "A woman with HIV on ART presents at 32 weeks in confirmed preterm labour with HIV RNA of 600 copies/mL measured 1 week earlier. Which management is most appropriate?",
+      "options": [
+        "A. Stop ART until after delivery to reduce fetal drug exposure",
+        "B. Assess viral load urgently, optimise ART, and give antenatal corticosteroids, magnesium sulphate and GBS prophylaxis per national guidance",
+        "C. Give antenatal corticosteroids only after caesarean section is performed",
+        "D. Withhold magnesium sulphate because of HIV",
+        "E. Delay all care until the 36-week viral load is available"
+      ],
+      "answer": "B",
+      "explanation": "In preterm labour with HIV RNA above 50 copies/mL, assess viral load urgently and optimise ART. Corticosteroids, magnesium sulphate and GBS prophylaxis are given according to national guidance and gestational age, and birth should occur in a facility with neonatal care."
+    },
+    {
+      "stem": "A mother with HIV started ART 8 weeks before delivery, engaged well with services, had a viral load measured 2 weeks before delivery, and every viral load in the last 10 weeks was below 50 copies/mL. What neonatal prophylaxis is recommended?",
+      "options": [
+        "A. Zidovudine monotherapy for 2 weeks",
+        "B. Zidovudine plus lamivudine for 4 weeks with nevirapine for 2 weeks",
+        "C. Nevirapine alone for 6 weeks",
+        "D. No prophylaxis is needed because all recent viral loads were below 50 copies/mL",
+        "E. Zidovudine monotherapy for 6 weeks"
+      ],
+      "answer": "B",
+      "explanation": "All four low-risk criteria must be met for zidovudine monotherapy; ART started only 8 weeks before delivery fails the at least 10 weeks criterion. The infant therefore receives high-risk combination prophylaxis: zidovudine plus lamivudine for 4 weeks and nevirapine for 2 weeks."
+    },
+    {
+      "stem": "A low-risk infant starts zidovudine monotherapy after birth. The delivery-day maternal viral load later returns at 150 copies/mL. What is the most appropriate next step?",
+      "options": [
+        "A. Stop all prophylaxis because the infant is already born",
+        "B. Continue zidovudine alone and ignore the result",
+        "C. Arrange urgent paediatric review and consider escalating to three-drug prophylaxis",
+        "D. Switch to formula feeding only and give no further prophylaxis",
+        "E. Wait for the 4-6 week infant PCR before any change"
+      ],
+      "answer": "C",
+      "explanation": "A delivery-day maternal viral load above 50 copies/mL in an infant initially classified low risk requires urgent review and consideration of escalating to three-drug prophylaxis. Do not delay prophylaxis changes for laboratory results."
+    }
+  ]
+}

@@ -124,6 +124,49 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: rcog.org.uk - Green-top Guideline No. 30 page]
+  - "This guideline has been archived. Please see the joint RCOG and British
+    Association for Sexual Health and HIV (BASHH) guideline Management of
+    Genital Herpes in Pregnancy."
+
+[Evidence source 2: rcog.org.uk - Green-top Guideline No. 13 page]
+  - "Web copy update: The first edition of this guideline was published in
+    1997; the second edition was published in 2001; and the third edition was
+    published in 2007. This is the fourth edition of this guideline, published
+    in 2015; reviewed 2018 - no update required; reviewed 2021 - no update
+    required; reviewed 2022 - no update required; 2024 - minor update to
+    incorporate the UK Health Security Agency's 2023 recommendations on post
+    exposure prophylaxis (PEP) for varicella or shingles, ensuring alignment
+    with emerging national public health guidance."
+
+[Evidence source 3: cdc.gov page]
+  - "All women should be screened serologically for syphilis at the first
+    prenatal care visit (174), which is mandated by the majority of states
+    (142). Among populations for whom receipt of prenatal care is not optimal,
+    serologic screening and treatment (if serologic test is reactive) should
+    be performed at the time of pregnancy testing (632)."
+  - "Penicillin G is the only known effective antimicrobial for treating fetal
+    infection and preventing congenital syphilis (639)."
+  - "For women who have primary, secondary, or early latent syphilis, a second
+    dose of benzathine penicillin G 2.4 million units IM can be administered 1
+    week after the initial dose (641 - 643)."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -1023,6 +1066,74 @@ K. CMV gestational severity/transmission classification:
     third trimester.
   - Severity by gestation: severe neurological and hearing damage is almost
     exclusively first-trimester infection.
+
+[DIAGRAM 1] TORCH serology, avidity and amniotic-fluid PCR diagnostic pathway
+```
+        [Suspected TORCH: exposure, symptoms or fetal USG red flag]
+                                  |
+                                  v
+        +--------------------------------------------------+
+        | Paired maternal virus-specific IgM + IgG (ELISA) |
+        +-------------------------+------------------------+
+                                  |
+                            IgM positive?
+                +-----------------+-----------------+
+                | YES                               | NO
+                v                                   v
+        +---------------+                   +---------------+
+        | IgG positive? |                   | IgG positive? |
+        +--+----------+--+                  +--+----------+--+
+           | YES     | NO                       | YES     | NO
+           v         v                          v         v
+ +------------+ +------------+           +------------+ +------------+
+ | IgM+/IgG+  | | IgM+/IgG-  |           | IgG+/IgM-  | | IgM-/IgG-  |
+ | recent >10d| | recent <10d|           | past /     | | susceptible|
+ | run IgG    | | confirm and|           | immunity;  | | prevention |
+ | avidity    | | date       |           | reassure   | | counselling|
+ +-----+------+ +-----+------+           +------------+ +------------+
+       |              |
+       v              |
+ +----------------+   |
+ | Avidity result |   |
+ +----+------+----+   |
+      |      |        |
+      v      v        |
+ +---------+ +---------+
+ | LOW<30% | | HIGH>60%|
+ | recent  | | past    |
+ | <3 mo;  | | >3 mo or|
+ | confirm | | vaccin- |
+ | 2nd     | | ation;  |
+ | sample  | | reassure|
+ +----+----+ +---------+
+      |                  |
+      +---------+--------+
+                |
+                v
+  +--------------------------------------------------+
+  | Recent/relevant infection: detailed fetal USG   |
+  | (test toxoplasma only for abnormal findings)     |
+  +-------------------------+------------------------+
+                            |
+             +--------------+--------------+
+             |                             |
+             v                             v
+ +----------------------------+  +----------------------------+
+ | Mother HIV-positive or     |  | Amniotic-fluid PCR window  |
+ | HBsAg-positive? YES -> no  |  | open? YES -> proceed;      |
+ | amniocentesis; specialist  |  | NO -> wait until window    |
+ | pathway                    |  | opens                      |
+ +----------------------------+  +-------------+--------------+
+                                               |
+                                               v
+ +--------------------------------------------------+
+ | Toxo: >= 18-20 weeks (6-8 weeks after infection) |
+ | CMV: > 20 weeks and >= 8 weeks after infection   |
+ | Rubella: 12-20 weeks infection, wait >= 6 weeks   |
+ | Positive PCR = fetal infection, not severity;     |
+ | negative PCR does NOT exclude infection          |
+ +--------------------------------------------------+
+```
 
 09. Laboratory Investigations
 ==============================================================================
@@ -2121,6 +2232,195 @@ General counselling:
   confirms fetal infection, fetal ultrasound defines severity, and each
   organism has its own maternal/fetal/neonatal regimen with strict
   contraindications and time windows.
+
+[DIAGRAM 2] Genital herpes treatment, suppression and delivery pathway
+```
+       [Pregnant woman with genital herpes: first or recurrent episode]
+                                  |
+                 +----------------+----------------+
+                 |                                 |
+                 v                                 v
+       +---------------------+         +---------------------+
+       | Severe/disseminated |         | Uncomplicated genital|
+       | maternal disease?   |         | herpes              |
+       +----------+----------+         +----------+----------+
+                  | YES                           | NO
+                  v                               v
+       +-----------------------------+   +-----------------------------+
+       | IV acyclovir 5-10 mg/kg q8h |   | Primary: 7-10 days oral     |
+       | x 2-7 days, then oral       |   | acyclovir 400 mg q8h OR     |
+       | therapy for 10 days         |   | valaciclovir 500 mg-1 g q12h|
+       +-----------------------------+   | Recurrent: same drugs, 3-5  |
+                  |                      | days                        |
+                  |                      +--------------+--------------+
+                  |                                     |
+                  |                                     v
+                  |                      +-----------------------------+
+                  |                      | Suppression from > 36 weeks |
+                  |                      | until delivery: acyclovir   |
+                  |                      | 400 mg q8h or valaciclovir  |
+                  |                      | 500 mg q12h                 |
+                  |                      +--------------+--------------+
+                  |                                     |
+                  |                                     v
+                  |                      Active lesions in labour?
+                  |                      YES |              | NO
+                  |                          v              v
+                  |                +----------------+ +----------------+
+                  |                | Caesarean      | | Vaginal birth; |
+                  |                | section        | | suppression is |
+                  |                +----------------+ | not treatment  |
+                  |                                   +----------------+
+                  v
+       +--------------------------------------------------+
+       | Assess neonate; type-specific serology only for   |
+       | a first episode in the final weeks to guide mode  |
+       | of delivery; do not delay caesarean for active    |
+       | genital lesions; highest risk is primary infection|
+       | in the third trimester, especially within 6 weeks |
+       | of delivery                                       |
+       +--------------------------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. A pregnant woman at 30 weeks has late latent syphilis. What is the
+       antenatal regimen, and what changes if she has neurosyphilis?
+  A. Late latent, cardiovascular or gummatous syphilis is treated with
+     benzathine penicillin G 2.4 MU IM weekly on days 1, 8 and 15 (three
+     doses). Neurosyphilis needs procaine penicillin G 1.8-2.4 MU IM daily
+     plus probenecid 500 mg PO QID for 14 days, or benzyl penicillin 10.8-14.4
+     g/day IV for 14 days, with prednisolone 40-60 mg OD for 3 days starting
+     24 hours before antibiotics.
+
+  Q17. How is an acute episode of genital herpes treated in pregnancy, and how
+       does severe disseminated disease differ?
+  A. A primary episode is treated for 7-10 days with oral acyclovir 400 mg
+     every 8 hours or valaciclovir 500 mg-1 g every 12 hours; a recurrent
+     episode uses the same regimens for 3-5 days. Severe or disseminated
+     maternal herpes requires IV acyclovir 5-10 mg/kg every 8 hours for 2-7
+     days, followed by oral therapy for 10 days.
+
+  Q18. What are the rules for MMR vaccination in a non-immune pregnant woman
+       or postpartum woman?
+  A. MMR is a live-attenuated vaccine and is contraindicated during pregnancy;
+     conception should be avoided for 1 month after vaccination. It is safe
+     during breastfeeding and should be offered postpartum to a non-immune
+     woman before discharge.
+
+  Q19. In toxoplasmosis, which hosts are definitive and intermediate, and what
+       primary prevention advice follows?
+  A. Cats and other felines are the definitive host, shedding oocysts in
+     faeces, whereas humans, pigs and lambs are intermediate hosts that form
+     dormant tissue cysts. Prevention includes cooking meat to 63-74 C,
+     refrigerating meat for at least 72 hours, avoiding unpasteurized goat
+     milk, bare-hand meat handling, skinning animals without gloves and
+     contact with cat faeces or contaminated soil and water.
+
+  Q20. Once fetal CMV infection is confirmed, how is management stratified by
+       fetal symptom status?
+  A. Confirmed fetal CMV requires ultrasound every 2-4 weeks; fetal brain MRI
+     and fetal blood sampling are not compulsory. An asymptomatic fetus is
+     managed conservatively with neonatal evaluation and long-term follow-up,
+     a mild-to-moderate fetus may be offered in-utero valaciclovir, and a
+     severely symptomatic fetus may prompt termination with fetal autopsy and
+     placental examination.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A woman at 12 weeks starts spiramycin 1 g TDS after recent
+           toxoplasma infection. At 20 weeks, detailed fetal ultrasound is
+           normal and amniotic-fluid PCR is negative. What is the most
+           appropriate next step?
+    A. Continue spiramycin
+    B. Switch to pyrimethamine plus sulfadiazine plus folinic acid
+    C. Switch to pyrimethamine plus sulfadiazine without folinic acid
+    D. Stop treatment; toxoplasmosis does not require therapy
+    E. Change to spiramycin plus pyrimethamine for dual cover
+  Answer: A
+  Explanation: When toxoplasmosis therapy was started before 18 weeks, a
+               negative amniotic-fluid PCR and normal ultrasound at or after
+               18 weeks support continuing spiramycin. The pyrimethamine,
+               sulfadiazine and folinic acid combination is reserved for
+               positive PCR and/or positive ultrasound, or when treatment
+               begins at or after 18 weeks.
+
+  MCQ 12. A 24-year-old woman at 23 weeks has documented primary CMV infection
+           from 2 weeks ago. She requests amniocentesis for fetal CMV PCR.
+           What is the most appropriate advice?
+    A. Perform amniocentesis now, because the fetus is already excreting virus
+       by 23 weeks
+    B. Defer amniocentesis until at least 8 weeks after maternal infection and
+       after 20 weeks, because earlier PCR can be falsely negative
+    C. Amniocentesis is contraindicated in all viral infections and should
+       never be offered
+    D. Perform fetal blood sampling instead, since it is compulsory in CMV
+    E. Reassure her that CMV cannot cross the placenta after 20 weeks
+  Answer: B
+  Explanation: Amniotic-fluid PCR for CMV is ideally performed after 20 weeks
+               and at least 8 weeks after maternal infection; testing too
+               early risks a false-negative result. A positive PCR confirms
+               fetal infection but not severity, and a negative result does
+               not exclude infection.
+
+  MCQ 13. A 38-week primigravida has taken oral valaciclovir 500 mg twice
+           daily since 36 weeks for recurrent genital herpes. She presents in
+           active labour with a visible genital vesicle. What is the most
+           appropriate management?
+    A. Proceed with vaginal delivery because suppressive therapy has been
+       taken since 36 weeks
+    B. Rupture membranes and give half-dose valaciclovir
+    C. Perform caesarean section because active genital lesions are present at
+       delivery
+    D. Delay delivery until the lesion has resolved
+    E. Take a lesion swab and await culture before deciding mode of delivery
+  Answer: C
+  Explanation: Suppressive acyclovir or valaciclovir from > 36 weeks reduces
+               recurrences and the need for caesarean section, but it does not
+               replace caesarean section when active genital lesions are
+               present at labour. A lesion swab is the diagnostic gold
+               standard but should not delay the delivery decision.
+
+  MCQ 14. A 28-week fetus has hydrops and MCA-PSV 1.8 MoM. Maternal indirect
+           Coombs is negative and the atypical antibody screen is negative.
+           Which management is most appropriate?
+    A. Immediate delivery at 28 weeks regardless of fetal status
+    B. Expectant management; hydrops is always immune in origin
+    C. Maternal IgM for parvovirus B19 alone, with no further fetal monitoring
+    D. Intrauterine transfusion for parvovirus B19-related severe fetal anemia
+       or hydrops
+    E. Start maternal oral acyclovir and repeat MCA-PSV in 4 weeks
+  Answer: D
+  Explanation: Hydrops with fetal anemia (MCA-PSV > 1.5 MoM) and no maternal
+               atypical antibodies should prompt parvovirus B19 testing, which
+               carries a 25-32% vertical transmission risk. Intrauterine
+               transfusion is the treatment for MCA-PSV > 1.5 MoM or hydrops;
+               maternal IgM alone has a 20-40% false-negative rate.
+
+  MCQ 15. A 32-year-old woman at 30 weeks has neurosyphilis. Which regimen and
+           adjunct are correct?
+    A. Benzathine penicillin G 2.4 MU IM as a single dose only
+    B. Procaine penicillin G 1.8-2.4 MU IM daily plus probenecid 500 mg PO QID
+       for 14 days, with prednisolone 40-60 mg OD for 3 days starting 24 hours
+       before antibiotics
+    C. Erythromycin 500 mg PO QID for 14 days without neonatal cover
+    D. Azithromycin 2 g PO once with no further treatment
+    E. Ceftriaxone 1 g IM daily for 10-14 days is the preferred fetal therapy
+  Answer: B
+  Explanation: Neurosyphilis is treated with procaine penicillin G 1.8-2.4 MU
+               IM daily plus probenecid 500 mg PO QID for 14 days, or benzyl
+               penicillin 10.8-14.4 g/day IV for 14 days. Neurosyphilis and
+               cardiovascular syphilis also require prednisolone 40-60 mg OD
+               for 3 days, starting 24 hours before antibiotics.
 
 11. Management Flowchart
 ==============================================================================

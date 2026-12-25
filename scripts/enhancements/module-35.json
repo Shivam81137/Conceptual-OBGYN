@@ -1,0 +1,230 @@
+{
+  "module": "35",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Preconception diagnostic work-up and risk-stratification pathway",
+      "lines": [
+        "+-----------------------------------------------------------+",
+        "| Woman of reproductive age: ask 'Would you like to get     |",
+        "| pregnant in the coming year?'                             |",
+        "+-----------------------------------------------------------+",
+        "                          |",
+        "                          v",
+        "        +-----------------------------------------+",
+        "        | History, examination (BMI, BP), and     |",
+        "        | targeted screening: glucose, thyroid,   |",
+        "        | CBC/ferritin, infections, drugs, social |",
+        "        +-----------------------------------------+",
+        "                          |",
+        "                          v",
+        "              +-------------------------------+",
+        "              | Abnormal finding or risk       |",
+        "              | constellation identified?      |",
+        "              +-------------------------------+",
+        "                 |                      |",
+        "                NO                     YES",
+        "                 |                      |",
+        "                 v                      v",
+        "   +-----------------------+  +-------------------------------+",
+        "   | Routine preventive    |  | Confirm with targeted test:   |",
+        "   | advice; revisit at    |  | OGTT/HbA1c, TSH/TPO, ferritin,|",
+        "   | every contact         |  | karyotype, APS panel, imaging |",
+        "   +-----------------------+  +-------------------------------+",
+        "                                          |",
+        "                                          v",
+        "            +-------------------------------------------+",
+        "            | Classify risk category:                   |",
+        "            | age/fertility, BMI (<18.5 or >30),        |",
+        "            | prior obstetric outcome, RPL (WHO >=3     |",
+        "            | consecutive losses vs later 2 losses),    |",
+        "            | genetic risk or consanguinity             |",
+        "            +-------------------------------------------+",
+        "                       |                |                |",
+        "                       v                v                v",
+        "        +--------------------+ +--------------------+ +--------------------+",
+        "        | Age/fertility:     | | Prior obstetric:   | | RPL: karyotype,    |",
+        "        | work-up at 12 mo   | | recurrence risk    | | anatomy, thyroid,  |",
+        "        | (<35 y) or 6 mo    | | and next-pregnancy | | PCO; APS two lab   |",
+        "        | (>35 y)            | | prophylaxis        | | tests 12 wk apart  |",
+        "        +--------------------+ +--------------------+ +--------------------+",
+        "                       |                |                |",
+        "                       +----------------+----------------+",
+        "                                        |",
+        "                                        v",
+        "            +-------------------------------------------+",
+        "            | Red flag or complex risk?                 |",
+        "            | severe hypertension, decompensated        |",
+        "            | glucose, active teratogen, psychiatric    |",
+        "            | crisis, severe eating disorder            |",
+        "            +-------------------------------------------+",
+        "                       |                             |",
+        "                      YES                            NO",
+        "                       |                             |",
+        "                       v                             v",
+        "        +-----------------------------+  +-----------------------------+",
+        "        | Urgent specialist or        |  | Counselling, intervention,  |",
+        "        | interdisciplinary referral  |  | and planned follow-up       |",
+        "        +-----------------------------+  +-----------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Medication safety and preconception optimisation pathway",
+      "lines": [
+        "+-----------------------------------------------------------+",
+        "| Preconception visit: review all medicines, including      |",
+        "| over-the-counter, cosmetic and online products            |",
+        "+-----------------------------------------------------------+",
+        "                          |",
+        "                          v",
+        "        +-----------------------------------------+",
+        "        | Teratogen or contraindicated drug       |",
+        "        | in use? (retinoids, valproate,          |",
+        "        | anticoagulants, GLP-1 agonists,         |",
+        "        | ACE inhibitors/ARBs, methotrexate)      |",
+        "        +-----------------------------------------+",
+        "             |                         |",
+        "            YES                        NO",
+        "             |                         |",
+        "             v                         v",
+        " +---------------------+   +-----------------------------+",
+        " | Confirm pregnancy   |   | Continue essential          |",
+        " | test; start         |   | medicine if safe; optimise  |",
+        " | effective           |   | chronic disease control and |",
+        " | contraception; do   |   | review at follow-up         |",
+        " | not stop essential  |   +-----------------------------+",
+        " | drugs abruptly      |                  |",
+        " +---------------------+                  |",
+        "             |                            |",
+        "             v                            |",
+        " +---------------------+                  |",
+        " | Refer to specialist |                  |",
+        " | to switch or stop   |                  |",
+        " | with washout before |                  |",
+        " | conception          |                  |",
+        " +---------------------+                  |",
+        "             |                            |",
+        "             +--------------+-------------+",
+        "                            |",
+        "                            v",
+        "        +-----------------------------------------+",
+        "        | Substance use or alcohol/nicotine?      |",
+        "        +-----------------------------------------+",
+        "             |                         |",
+        "            YES                        NO",
+        "             |                         |",
+        "             v                         v",
+        " +---------------------+   +-----------------------------+",
+        " | 5A counselling;     |   | Reinforce folic acid, diet, |",
+        " | abstinence from     |   | activity, dental care,      |",
+        " | alcohol; cessation  |   | immunisation and regular    |",
+        " | support; do NOT     |   | follow-up                   |",
+        " | stop opioids        |   +-----------------------------+",
+        " | abruptly; agonist   |                  |",
+        " | therapy if indicated|                  |",
+        " +---------------------+                  |",
+        "             |                            |",
+        "             +--------------+-------------+",
+        "                            |",
+        "                            v",
+        "        +-----------------------------------------+",
+        "        | Confirm effective contraception until   |",
+        "        | risks optimised; pregnancy test before  |",
+        "        | any teratogen or radiology; document    |",
+        "        | the plan                                |",
+        "        +-----------------------------------------+",
+        "                            |",
+        "                            v",
+        "        +-----------------------------------------+",
+        "        | At conception or early pregnancy:       |",
+        "        | transition to antenatal care; recheck   |",
+        "        | medicines, folic acid and prior-risk    |",
+        "        | prophylaxis (aspirin, cerclage, glucose)|",
+        "        +-----------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "What are the risks associated with paternal age over 40?",
+      "a": "Paternal age over 40 is linked to miscarriage, delayed conception, single-gene mutations and low birth weight. It should be asked about during preconception assessment alongside maternal age."
+    },
+    {
+      "q": "What weight-related advice and targets apply to obesity and underweight before conception in this guideline?",
+      "a": "For obesity (BMI above 30), a 10% BMI reduction lowers GDM, pre-eclampsia, macrosomia and fetal demise by 10%, and HbA1c should be screened with a normal threshold below 5.7%. GLP-1 receptor agonists are contraindicated in pregnancy and require contraception. For underweight (BMI below 18.5), evaluate for eating disorders and target a BMI above 18.5."
+    },
+    {
+      "q": "What does the guideline recommend regarding physical activity and dental health before conception?",
+      "a": "WHO recommends at least 150 minutes per week of moderate physical activity, and highest activity reduces GDM risk by 55% preconceptionally. Untreated periodontitis raises preterm birth and fetal growth restriction risk, so dental health should be checked and treated before pregnancy."
+    },
+    {
+      "q": "What are the preconception recommendations for calcium, omega-3, vitamin D and iodine?",
+      "a": "Aim for calcium 1000 mg/day by diet and supplement only if intake is clearly insufficient. Target omega-3 at least 250 mg/day EPA plus DHA from fish, vitamin D 600 IU (15 micrograms) standard with 800 IU possibly indicated preconceptionally, and iodine 150-250 micrograms/day depending on the guideline used."
+    },
+    {
+      "q": "How is preterm birth prevented in a woman with a previous preterm birth according to this guideline?",
+      "a": "History-indicated cerclage using the McDonald or Shirodkar technique reduces preterm birth (Grade A). Vaginal progesterone is used only with a short cervix, and pessaries are not supported for preterm birth prevention."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman with three consecutive first-trimester pregnancy losses has a single positive anticardiolipin antibody test. What is the most appropriate next step before diagnosing antiphospholipid syndrome?",
+      "options": [
+        "A. Start aspirin and heparin immediately on the basis of the single test",
+        "B. Repeat antiphospholipid antibody testing at least 12 weeks apart together with clinical criteria",
+        "C. Order routine thrombophilia screening for all inherited thrombophilias",
+        "D. Reassure and perform no further testing",
+        "E. Give low-molecular-weight heparin only during pregnancy without confirming the diagnosis"
+      ],
+      "answer": "B",
+      "explanation": "APS requires clinical criteria plus two laboratory tests 12 weeks apart showing persistent antiphospholipid antibodies. If confirmed, aspirin plus low-molecular-weight heparin is indicated, whereas routine thrombophilia testing is not recommended in recurrent pregnancy loss."
+    },
+    {
+      "stem": "A 41-year-old woman asks about the risk of miscarriage at her age. Which risk figure applies to women aged 40-44 years?",
+      "options": [
+        "A. About 12%",
+        "B. About 15%",
+        "C. About 25%",
+        "D. About 51%",
+        "E. About 80%"
+      ],
+      "answer": "D",
+      "explanation": "Miscarriage risk is lowest at 25-29 years (about 12%), rises to about 15% up to age 35 and 25% up to 39, and reaches about 51% at ages 40-44. Aneuploidy risk also rises with age, from 2.6 per 1000 live births at age 30 to 53.7 at age 45."
+    },
+    {
+      "stem": "A woman with a previous spontaneous preterm birth at 30 weeks is planning another pregnancy. Which preconception plan is supported by Grade A evidence in this guideline?",
+      "options": [
+        "A. History-indicated cerclage with the McDonald or Shirodkar technique",
+        "B. Prophylactic cervical pessary",
+        "C. Routine elective caesarean section at 37 weeks",
+        "D. Vaginal progesterone regardless of cervical length",
+        "E. No intervention because recurrence risk is negligible"
+      ],
+      "answer": "A",
+      "explanation": "History-indicated cerclage using the McDonald or Shirodkar technique reduces preterm birth and is Grade A. Vaginal progesterone is only used with a short cervix, and pessaries are not supported for preterm birth prevention."
+    },
+    {
+      "stem": "A woman with a normal full blood count and no symptoms asks for iron supplements to prevent low birth weight before conception. What is the best response?",
+      "options": [
+        "A. Start high-dose iron routinely because all women of reproductive age are deficient",
+        "B. Exclude iron deficiency and anaemia first and avoid undirected supplementation, because high Hb has been linked to low birth weight",
+        "C. Give parenteral iron because it is more effective prenatally",
+        "D. Check ferritin only after pregnancy is confirmed",
+        "E. Advise iron with calcium to improve absorption"
+      ],
+      "answer": "B",
+      "explanation": "The guideline advises excluding iron deficiency and anaemia before pregnancy and avoiding undirected supplementation, as high Hb has been linked to low birth weight. Treat documented deficiency rather than giving iron blindly."
+    },
+    {
+      "stem": "A woman with obesity (BMI 34) is taking a GLP-1 receptor agonist and plans pregnancy. What is the most appropriate preconception advice?",
+      "options": [
+        "A. Continue the GLP-1 agonist throughout pregnancy",
+        "B. Stop the GLP-1 agonist only after a positive pregnancy test",
+        "C. GLP-1 agonists are contraindicated in pregnancy and require effective contraception until stopped",
+        "D. Continue the GLP-1 agonist until 28 weeks of gestation",
+        "E. Add a second GLP-1 agonist for weight loss"
+      ],
+      "answer": "C",
+      "explanation": "GLP-1 receptor agonists are contraindicated in pregnancy and effective contraception is required while they are used. Weight loss before pregnancy is advised because a 10% BMI reduction lowers GDM, pre-eclampsia, macrosomia and fetal demise by 10%."
+    }
+  ]
+}

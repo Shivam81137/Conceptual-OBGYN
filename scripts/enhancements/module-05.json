@@ -1,0 +1,199 @@
+{
+  "module": "05",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Diagnostic Work-Up and Molecular Classification of Endometrial Pathology",
+      "lines": [
+        "+--------------------------------------------------------------------+",
+        "| Abnormal uterine bleeding or postmenopausal bleeding               |",
+        "| Exclude pregnancy; obtain endometrial tissue (Pipelle/hysteroscopy)|",
+        "+---------------------------------+----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+--------------------------------------------------------------------+",
+        "| Is histology endometrial carcinoma?                                |",
+        "+----------------+-----------------------------------+--------------+",
+        "                 | YES                               | NO",
+        "                 v                                   v",
+        "+----------------------------------+  +-----------------------------+",
+        "| CARCINOMA                        |  | HYPERPLASIA                 |",
+        "| Run universal MMR IHC: MLH1,     |  | Apply WHO 2014: atypia      |",
+        "| PMS2, MSH2, MSH6                 |  | present?                    |",
+        "+----------------+-----------------+  +--------------+--------------+",
+        "                 |                                   |",
+        "                 v                        +----------+----------+",
+        "+----------------------------------+      | YES                 | NO",
+        "| MLH1/PMS2 loss?                  |      v                     v",
+        "+------+---------------------+-----+  +-------------+  +----------------+",
+        "       | YES                 | NO     | Atypical    |  | Without        |",
+        "       v                     v        | hyperplasia |  | atypia         |",
+        "+-------------+  +------------------+  | / EIN       |  +----------------+",
+        "| MLH1        |  | Hereditary /     |  +-------------+  |",
+        "| promoter    |  | Lynch pathway;   |                   |",
+        "| methylation |  | MSH2/MSH6 or     |                   |",
+        "| testing     |  | isolated loss,   |                   |",
+        "+------+------+  | or intact        |                   |",
+        "       |         +--------+---------+                   |",
+        "       |                  |                             |",
+        "       +--------+---------+                             |",
+        "                |                                       |",
+        "                v                                       v",
+        "+--------------------------------------------------------------------+",
+        "| CARCINOMA CLASSIFICATION                                           |",
+        "| Add POLE testing and p53 IHC; assign molecular class by hierarchy: |",
+        "| POLEmut > MMRd > p53abn; no classifier present = NSMP             |",
+        "| Integrate FIGO 2023 stage, histology, grade, LVSI, nodes and ER    |",
+        "|                                                                     |",
+        "| HYPERPLASIA CLASSIFICATION                                         |",
+        "| WHO 2014: without atypia vs atypical hyperplasia/EIN; both need   |",
+        "| management by atypia, fertility wishes and progression risk        |",
+        "+--------------------------------------------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Management and Surveillance of Endometrial Hyperplasia by WHO 2014 Category",
+      "lines": [
+        "+------------------------------------------------------------------+",
+        "| Endometrial hyperplasia confirmed on histology (WHO 2014)        |",
+        "+--------------------------------+---------------------------------+",
+        "                                 |",
+        "              +------------------+------------------+",
+        "              |                                     |",
+        "              v                                     v",
+        "+-----------------------------+      +------------------------------+",
+        "| Hyperplasia WITHOUT atypia  |      | Atypical hyperplasia / EIN   |",
+        "| Address obesity, unopposed  |      | Occult carcinoma up to 43%   |",
+        "| oestrogen, HRT, anovulation |      | in hysterectomy series;      |",
+        "+--------------+--------------+      | exclude invasion first       |",
+        "               |                     +--------------+---------------+",
+        "               v                                    |",
+        "+-----------------------------+                     |",
+        "| LNG-IUS first-line; if      |        +------------+------------+",
+        "| declined: continuous MPA    |        |                         |",
+        "| 10-20 mg/day OR norethister-|        v                         v",
+        "| one 10-15 mg/day; NOT       |  +------------------+  +-------------------+",
+        "| cyclical; minimum 6 months  |  | Fertility NOT    |  | Fertility desired |",
+        "+--------------+--------------+  | required         |  | or non-surgical   |",
+        "               |                 +--------+---------+  +---------+---------+",
+        "               v                          |                      |",
+        "+-----------------------------+           v                      v",
+        "| Biopsy every >=6 months;    |  +------------------+  +-------------------+",
+        "| TWO consecutive negatives   |  | Total            |  | MDT plan; confirm |",
+        "| before discharge. BMI >=35  |  | hysterectomy;    |  | histology; exclude|",
+        "| or oral progestogen: keep   |  | avoid supra-     |  | EC/ovarian cancer;|",
+        "| 6-monthly then consider     |  | cervical and     |  | LNG-IUS first-line|",
+        "| long-term annual biopsies   |  | morcellation; no |  | oral progestogen  |",
+        "+--------------+--------------+  | lymphadenectomy  |  | second-best       |",
+        "               |                 | or frozen section|  +---------+---------+",
+        "               v                 | BSO if post-     |            |",
+        "+-----------------------------+  | menopausal       |            v",
+        "| No regression at 12 months, |  +------------------+  +-------------------+",
+        "| progression, relapse,       |                        | Biopsy every 3    |",
+        "| persistent bleeding or      |                        | months until two  |",
+        "| non-compliance: hysterectomy|                        | consecutive       |",
+        "| if fertility not desired    |                        | negatives; then   |",
+        "| (not first-line for EH      |                        | 6-12 monthly until|",
+        "| without atypia)             |                        | hysterectomy;     |",
+        "+-----------------------------+                        | conceive after   |",
+        "                                                       | regression on >=1 |",
+        "                                                       | sample            |",
+        "                                                       +---------+---------+",
+        "                                                                 |",
+        "                                                                 v",
+        "                                                       +-------------------+",
+        "                                                       | Progression, no   |",
+        "                                                       | regression in the |",
+        "                                                       | agreed period, or |",
+        "                                                       | relapse: reassess |",
+        "                                                       | for hysterectomy; |",
+        "                                                       | offer once        |",
+        "                                                       | fertility complete|",
+        "                                                       +-------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "When more than one molecular classifier is present in an endometrial carcinoma, how is the molecular group assigned?",
+      "a": "Apply the hierarchy stepwise: POLEmut dominates both MMRd and p53abn, and MMRd dominates p53abn. A tumour with all three abnormalities is therefore classified POLEmut, and molecular class never replaces anatomical stage."
+    },
+    {
+      "q": "Which MMR IHC loss patterns should NOT trigger MLH1 promoter methylation testing, and what pathway do they follow?",
+      "a": "MSH2/MSH6 loss, isolated MSH6 loss and isolated PMS2 loss do not call for MLH1 methylation testing. They should proceed along the hereditary/Lynch evaluation pathway with genetic counselling as appropriate."
+    },
+    {
+      "q": "What are the approximate frequencies of the four molecular subgroups of endometrial carcinoma?",
+      "a": "POLEmut accounts for about 7%, MMRd about 28%, NSMP about 39% and p53abn about 26% of endometrial carcinomas. These are distributions among diagnosed cancers, not population incidence rates."
+    },
+    {
+      "q": "What is the recommended surveillance and expected outcome for fertility-sparing management of atypical endometrial hyperplasia?",
+      "a": "Perform endometrial biopsy every 3 months until two consecutive negative samples, then every 6-12 months until hysterectomy. Reported outcomes from small non-comparative studies are about 85.6% regression, 26% relapse and 26.3% live birth, and conception should occur only after histological regression on at least one sample."
+    },
+    {
+      "q": "Which women with hyperplasia without atypia are considered at higher relapse risk and how does this alter follow-up?",
+      "a": "Women with BMI >=35 or those treated with oral progestogens have higher relapse risk. After two consecutive negative 6-monthly biopsies, they may continue 6-monthly biopsies and then be considered for long-term annual biopsies rather than discharge."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A 66-year-old woman has a stage I endometrial carcinoma with a pathogenic POLE exonuclease-domain mutation, loss of MLH1 and PMS2, and an abnormal p53 IHC pattern. How should the molecular group be classified under the 2025 ESGO-ESTRO-ESP hierarchy?",
+      "options": [
+        "A. MMRd because MMR protein loss is present",
+        "B. p53abn because p53 is abnormal",
+        "C. POLEmut because POLEmut dominates both MMRd and p53abn",
+        "D. NSMP because more than one classifier is present",
+        "E. Unclassified until a second biopsy is taken"
+      ],
+      "answer": "C",
+      "explanation": "The molecular hierarchy is POLEmut over MMRd and p53abn, and MMRd over p53abn, so a tumour with all three abnormalities is classified POLEmut. Molecular class is then integrated with FIGO 2023 stage, histology, grade, myometrial invasion, LVSI, nodes and ER, and does not replace anatomical staging."
+    },
+    {
+      "stem": "A 59-year-old woman undergoes hysterectomy for endometrial carcinoma. MMR IHC shows loss of MSH2 and MSH6 with retained MLH1 and PMS2. What is the most appropriate next step?",
+      "options": [
+        "A. Test MLH1 promoter hypermethylation",
+        "B. Refer for hereditary/Lynch evaluation; MLH1 methylation is not the relevant reflex test",
+        "C. Repeat MMR IHC after three months",
+        "D. Start adjuvant immune checkpoint inhibitor monotherapy",
+        "E. Test only ER IHC"
+      ],
+      "answer": "B",
+      "explanation": "MSH2 and MSH6 function as a heterodimer, and MLH1 promoter methylation is the relevant reflex test only when MLH1 is lost. MSH2/MSH6 loss should proceed along the hereditary pathway with genetic counselling and germline evaluation as appropriate."
+    },
+    {
+      "stem": "A 46-year-old woman with BMI 38 has hyperplasia without atypia treated with an LNG-IUS. Six-monthly biopsies show regression and she has now had two consecutive negative biopsies. Which follow-up approach is most consistent with RCOG guidance?",
+      "options": [
+        "A. Discharge immediately with no further follow-up",
+        "B. Continue 6-monthly biopsies and consider long-term annual biopsies after two negatives because BMI >=35 is a higher relapse risk factor",
+        "C. Proceed to total hysterectomy now",
+        "D. Repeat biopsy only if symptoms recur",
+        "E. Switch to cyclical progestogen and stop surveillance"
+      ],
+      "answer": "B",
+      "explanation": "BMI >=35 is a higher relapse-risk marker, so after two consecutive negative 6-monthly biopsies the woman may continue 6-monthly surveillance and then be considered for long-term annual biopsies. Hysterectomy is not first-line for hyperplasia without atypia, and cyclical progestogen is less effective for regression."
+    },
+    {
+      "stem": "A 33-year-old nulliparous woman has biopsy-confirmed atypical endometrial hyperplasia and strongly desires pregnancy. Which is the most appropriate initial step before a fertility-sparing plan?",
+      "options": [
+        "A. Immediate total hysterectomy with bilateral salpingo-oophorectomy",
+        "B. Hysteroscopy with adequate sampling to confirm histology and exclude invasive carcinoma and coexisting ovarian cancer",
+        "C. Endometrial ablation",
+        "D. Start cyclical progestogen and attempt conception immediately",
+        "E. Routine lymphadenectomy"
+      ],
+      "answer": "B",
+      "explanation": "Fertility-sparing management of atypical hyperplasia is a selected MDT option requiring exclusion of invasive endometrial carcinoma and coexisting ovarian cancer and confirmation of histology, ideally by formal hysteroscopy with adequate sampling. LNG-IUS is first-line treatment after this work-up, and conception should occur only after histological regression on at least one sample."
+    },
+    {
+      "stem": "A 68-year-old woman has recurrent high-grade serous endometrial carcinoma, and HER2 immunohistochemistry on the tumour is reported as 2+. What is the most appropriate next investigation?",
+      "options": [
+        "A. No further HER2 testing; treat as HER2-negative",
+        "B. In-situ hybridisation (ISH) to assess HER2 gene status",
+        "C. Repeat HER2 IHC after three months",
+        "D. MLH1 promoter methylation testing",
+        "E. Serum CA-125 alone"
+      ],
+      "answer": "B",
+      "explanation": "HER2 assessment should be considered in advanced or recurrent p53abn disease and in serous carcinoma or carcinosarcoma. An IHC result of 2+ or equivocal requires in-situ hybridisation to determine HER2 status."
+    }
+  ]
+}

@@ -1,14 +1,17 @@
 SOURCE VERIFICATION LOG — 11-SECTION OB-GYN CLINICAL LIBRARY
 ==================================================================
-Access date for all retrievals below: 2026-12-24
+Primary rebuild-pass retrievals: 2026-12-24; enhanced excerpt-pass retrievals: 2026-12-25
 
 Method
 ------
 Only official or authoritative sources actually retrieved during this pass are listed. RCOG Green-top guideline landing pages, WHO publication pages and CDC clinical pages were fetched directly; bibliographic details for journal guidelines were retrieved through the Europe PMC REST API. No URL, DOI, citation, dose or statistic was fabricated. Titles, journal names, years, PMIDs and DOIs are recorded as returned by the retrieved page or API record.
 
-Limitations: official landing pages confirm title/update information but the complete guideline PDFs were not systematically downloaded; for Europe PMC entries only the bibliographic record was retrieved, not the full text. Line-by-line verification of every dose, threshold, classification and epidemiological figure, clinical review of management flowcharts, and clinician sign-off remain pending. No module is marked FINALIZED.
+Enhanced excerpt pass (2026-12-25): Europe PMC records cited in the primary list were re-queried for abstract text, and the official/authoritative pages in the primary list were re-fetched as text snapshots. Only abstract- or page-level excerpts actually returned were used for the verified evidence synthesis subsections in the modules; no full guideline text was downloaded.
+
+Limitations: official landing pages confirm title/update information and page-level excerpts, but the complete guideline PDFs were not systematically downloaded; for Europe PMC entries only indexed abstracts (where available) or bibliographic records were retrieved, not the full text. Line-by-line verification of every dose, threshold, classification and epidemiological figure, clinical review of management flowcharts, and clinician sign-off remain pending. No module is marked FINALIZED.
 
 Summary: 40 modules; 64 retrieved source records; modules with at least one retrieved source: 40/40.
+Enhanced excerpt pass (2026-12-25): 33 unique Europe PMC records re-queried (26 with abstract text, 7 without an indexed abstract); 24 page snapshots captured.
 
 Module | Retrieved records | Pending items
 -------|------------------|--------------
@@ -71,6 +74,11 @@ Retrieved sources (3):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
 
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+    2. page snapshot captured
+    3. page snapshot captured
+
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -84,6 +92,9 @@ Retrieved sources (1):
      URL: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37730302&format=json&resultType=core&pageSize=1
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
 
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
@@ -107,6 +118,11 @@ Retrieved sources (3):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+    2. no abstract indexed in Europe PMC record
+    3. no abstract indexed in Europe PMC record
+
 Pending / not independently verified (3):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
@@ -126,6 +142,10 @@ Retrieved sources (2):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+    2. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -143,6 +163,10 @@ Retrieved sources (2):
      URL: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A40744042&format=json&resultType=core&pageSize=1
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+    2. abstract text retrieved via Europe PMC
 
 Pending / not independently verified (3):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
@@ -167,6 +191,11 @@ Retrieved sources (3):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+    2. no abstract indexed in Europe PMC record
+    3. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -189,6 +218,11 @@ Retrieved sources (3):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. no abstract indexed in Europe PMC record
+    2. abstract text retrieved via Europe PMC
+    3. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -206,6 +240,10 @@ Retrieved sources (2):
      URL: https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/human-papillomavirus-vaccines-(HPV)
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+    2. page snapshot captured
 
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
@@ -229,6 +267,11 @@ Retrieved sources (3):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+    2. abstract text retrieved via Europe PMC
+    3. no abstract indexed in Europe PMC record
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -246,6 +289,10 @@ Retrieved sources (2):
      URL: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34314129&format=json&resultType=core&pageSize=1
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+    2. abstract text retrieved via Europe PMC
 
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
@@ -265,6 +312,10 @@ Retrieved sources (2):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+    2. no abstract indexed in Europe PMC record
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -283,6 +334,10 @@ Retrieved sources (2):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC record retrieved and confirmed; this ESGO guideline includes follow-up recommendations, but it is not a standalone "ESGO 2025 follow-up" document.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+    2. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (3):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - A standalone publication titled "ESGO 2025 follow-up" was not located during this pass; the follow-up content should be verified against the current ESGO recommendations for each tumour site.
@@ -298,6 +353,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
 
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -311,6 +369,9 @@ Retrieved sources (1):
      URL: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-management-of-ovarian-hyperstimulation-syndrome-green-top-guideline-no-5/
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
 
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
@@ -326,6 +387,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
 
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -340,6 +404,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
 
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -353,6 +420,9 @@ Retrieved sources (1):
      URL: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/prevention-of-early-onset-group-b-streptococcal-disease-green-top-guideline-no-36/
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
 
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
@@ -372,6 +442,10 @@ Retrieved sources (2):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
 
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+    2. page snapshot captured
+
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -389,6 +463,10 @@ Retrieved sources (2):
      URL: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41201115&format=json&resultType=core&pageSize=1
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+    2. no abstract indexed in Europe PMC record
 
 Pending / not independently verified (3):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
@@ -409,6 +487,10 @@ Retrieved sources (2):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+    2. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (3):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
@@ -428,6 +510,10 @@ Retrieved sources (2):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+    2. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -442,6 +528,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -455,6 +544,9 @@ Retrieved sources (1):
      URL: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-initial-management-of-chronic-pelvic-pain-green-top-guideline-no-41/
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
 
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
@@ -478,6 +570,11 @@ Retrieved sources (3):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+    2. abstract text retrieved via Europe PMC
+    3. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (3):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
@@ -496,6 +593,10 @@ Retrieved sources (2):
      URL: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42660544&format=json&resultType=core&pageSize=1
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+    2. no abstract indexed in Europe PMC record
 
 Pending / not independently verified (3):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
@@ -516,6 +617,10 @@ Retrieved sources (2):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
 
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+    2. page snapshot captured
+
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -529,6 +634,9 @@ Retrieved sources (1):
      URL: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/care-of-women-with-obesity-in-pregnancy-green-top-guideline-no-72/
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
 
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
@@ -544,6 +652,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
 
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
+
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -557,6 +668,9 @@ Retrieved sources (1):
      URL: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-bladder-pain-syndrome-green-top-guideline-no-70/
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+  Excerpt retrieval (2026-12-25):
+    1. page snapshot captured
 
 Pending / not independently verified (2):
   - Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
@@ -572,6 +686,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. no abstract indexed in Europe PMC record
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -585,6 +702,9 @@ Retrieved sources (1):
      URL: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42597057&format=json&resultType=core&pageSize=1
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
 
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
@@ -600,6 +720,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -613,6 +736,9 @@ Retrieved sources (1):
      URL: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41031541&format=json&resultType=core&pageSize=1
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
 
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
@@ -628,6 +754,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -641,6 +770,9 @@ Retrieved sources (1):
      URL: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42115436&format=json&resultType=core&pageSize=1
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
 
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
@@ -656,6 +788,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -669,6 +804,9 @@ Retrieved sources (1):
      URL: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37661122&format=json&resultType=core&pageSize=1
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
 
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
@@ -684,6 +822,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -698,6 +839,9 @@ Retrieved sources (1):
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
 
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
+
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
   - Independent clinical review of management flowcharts and clinician sign-off remain pending.
@@ -711,6 +855,9 @@ Retrieved sources (1):
      URL: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30521248&format=json&resultType=core&pageSize=1
      Retrieved: 2026-12-24 (HTTP 200)
      Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+  Excerpt retrieval (2026-12-25):
+    1. abstract text retrieved via Europe PMC
 
 Pending / not independently verified (2):
   - Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.

@@ -54,6 +54,30 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: Europe PMC PMID 30725808]
+  - "The primary objective of antenatal fetal surveillance is to mitigate the
+    risk of stillbirth."
+  - "Stillbirth affects 1 in 175 pregnancies in the United States."
+  - "Antenatal fetal surveillance is indicated for conditions with a
+    stillbirth incidence more than 0.8 per 1,000 and a relative risk or odds
+    ratio for stillbirth more than 2.0 compared with unaffected pregnancies."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -273,6 +297,68 @@ Each component scores 2 or 0, giving a maximum of 10. [SOURCE NOTE]
 [SOURCE NOTE] Umbilical artery Doppler indices are the systolic/diastolic (S/D) ratio, resistance index (RI) and pulsatility index (PI). Abnormal waveforms progress from rising resistance to AEDF and REDF. MCA Doppler low pulsatility index indicates brain-sparing. [SOURCE NOTE]
 
 [CLINICAL EXPLANATION] Different guideline families use slightly different amniotic fluid criteria. This StatPearls source specifies a deepest vertical pocket greater than 2 cm for the BPP and mBPP. SOGC 441 uses a single deepest pocket of at least 2 cm x 1 cm for the BPP fluid component. Keep the criterion linked to the guideline being applied and do not mix thresholds within one assessment. [CLINICAL EXPLANATION]
+
+[DIAGRAM 1] Diagnostic classification of surveillance indication and abnormal results (StatPearls/ACOG)
+```
++----------------------------------------------------------------------+
+| Pregnant individual with a maternal, fetal or obstetric condition    |
++----------------------------------------------------------------------+
+                                  |
+                                  v
++----------------------------------------------------------------------+
+| Cumulative stillbirth risk above the ACOG threshold?                 |
+| Stillbirth incidence >0.8 per 1000 and RR or OR >2.0                 |
++----------------------------------------------------------------------+
+            | YES -->                           | NO
+            v                                   v
++----------------------------------+   +----------------------------------+
+| Surveillance indicated; choose   |   | No routine surveillance;         |
+| modality, start and frequency    |   | reassess if a new indication     |
+| by shared decision-making        |   | appears                          |
++----------------------------------+   +----------------------------------+
+            |
+            v
++----------------------------------------------------------------------+
+| Gestational age at least 32 0/7 weeks?                               |
+| If no GA-adjusted data, consider 32, 36 or 39 weeks                  |
++----------------------------------------------------------------------+
+      | YES -->                                  | NO
+      v                                          v
++----------------------------------+   +----------------------------------+
+| Start surveillance: weekly for   |   | High nonreactive NST rate        |
+| chronic high-risk conditions;    |   | before 32 weeks due to           |
+| twice weekly or more if rapid    |   | immaturity; weigh benefit,       |
+| deterioration or abnormal        |   | individualise                    |
+| findings                         |   +----------------------------------+
++----------------------------------+                                       
+            |
+            v
++----------------------------------------------------------------------+
+| NST nonreactive or BPP/mBPP abnormal?                                |
++----------------------------------------------------------------------+
+      | YES (nonreassuring)                    | NO (reassuring)
+      v                                        v
++----------------------------------+   +----------------------------------+
+| Extend NST to 40 min and/or      |   | Reassuring at this time;         |
+| vibroacoustic stimulation;       |   | repeat per schedule; normal      |
+| CST or BPP to confirm;           |   | result does not exclude          |
+| correct diabetes or fever        |   | abruption or cord accident       |
+| and repeat                       |   +----------------------------------+
++----------------------------------+                                       
+            |
+            v
++----------------------------------------------------------------------+
+| Confirmed abnormal (positive CST or BPP <=4)?                        |
++----------------------------------------------------------------------+
+        | YES -->                               | NO
+        v                                       v
++----------------------------------+   +----------------------------------+
+| Classify severity and act by     |   | Equivocal BPP 6: repeat in       |
+| GA and score: BPP 8-10           |   | 24 h if <37 weeks; consider      |
+| normal; 6 equivocal; 4 or        |   | delivery if >=37 0/7 weeks       |
+| less abnormal; 2 or 0 severe     |   +----------------------------------+
++----------------------------------+                                       
+```
 
 09. Laboratory Investigations
 ==============================================================================
@@ -612,6 +698,163 @@ Answer: B. CNS depressants including narcotics, phenobarbital, magnesium sulfate
 10. Umbilical artery Doppler is most appropriately used in:
 A. Normally grown fetus at 28 weeks  B. Suspected fetal growth restriction  C. All low-risk pregnancies  D. Acute abruption
 Answer: B. It assesses placental resistance in suspected growth impairment; AEDF and REDF indicate higher perinatal mortality. It is not valuable in normal growth or acute events.
+
+[DIAGRAM 2] Escalation and delivery timing by CST, BPP or Doppler result (StatPearls/ACOG)
+```
++----------------------------------------------------------------------+
+| Confirmed abnormal antenatal surveillance result                     |
++----------------------------------------------------------------------+
+                                  |
+                                  v
++----------------------------------------------------------------------+
+| Which result defines the abnormality?                                |
++----------------------------------------------------------------------+
+        | Positive CST (YES) -->            | Low BPP or Doppler (NO)
+        v                                   v
++----------------------------------+   +----------------------------------+
+| Late decelerations after >=50%   |   | BPP 8-10: normal, routine        |
+| of adequate contractions;        |   | follow-up; BPP 6: equivocal      |
+| escalate and individualise       |   | BPP 4 or less: abnormal          |
+| delivery in clinical context     |   | BPP 0: severe, mean cord         |
++----------------------------------+   | pH ~7.07                         |
+                                       +----------------------------------+
+        |                                     |
+        +-----------------+-------------------+
+                          |
+                          v
++----------------------------------------------------------------------+
+| Apply score- and gestation-specific actions from the source          |
++----------------------------------------------------------------------+
+      | BPP score pathway                      | Fluid or Doppler finding
+      v                                        v
++----------------------------------+   +----------------------------------+
+| BPP 6: consider delivery >=37    |   | Isolated oligohydramnios without |
+| 0/7; repeat in 24 h if <37       |   | rupture: deliver >=36 0/7 if     |
+| BPP 4: deliver >=32; extend      |   | persistent; before 36 weigh      |
+| monitoring if <32                |   | risk vs prematurity with serial  |
+| BPP 2: deliver in most; do not   |   | AFV, NST and growth              |
+| repeat if delivery not planned   |   | Umbilical Doppler: AEDF/REDF     |
+| BPP 0: urgent delivery           |   | abnormal in suspected FGR;       |
++----------------------------------+   | not useful in normally grown     |
+                                       | fetuses                          |
+                                       +----------------------------------+
+                                  |
+                                  v
++----------------------------------------------------------------------+
+| After decision: document the plan; if not delivered, repeat per      |
+| schedule; treat diabetes or fever and repeat; use ALARA for scans    |
++----------------------------------------------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. In what order are fetal behaviours lost as compromise progresses on the
+       BPP, and why does that matter?
+  A. Fetal breathing is lost first, then body movement, then tone. This
+     hierarchy makes the individual BPP components differentially informative
+     as acid-base status worsens.
+
+  Q17. How is a late deceleration defined on cardiotocography or CST?
+  A. A decrease in FHR after a contraction that lasts at least 30 seconds,
+     with delayed onset and a nadir after the peak of the contraction. Late
+     decelerations suggest compromised oxygenation.
+
+  Q18. Which maternal position is preferred for the NST, and which position
+       should be avoided?
+  A. Left lateral or semi-Fowler position is preferred, with patient
+     preference taken into account. Supine position should be avoided because
+     of aortocaval compression.
+
+  Q19. How should variable decelerations on an NST be interpreted and managed?
+  A. Variable decelerations lasting less than 30 seconds that are
+     non-recurring generally need no intervention. Repetitive decelerations
+     (three within 20 minutes) or prolonged decelerations of at least 1 minute
+     need further testing such as a BPP.
+
+  Q20. What did the randomised trials of kick counts show about perinatal
+       outcome?
+  A. Five randomised controlled trials including more than 450,000 fetuses
+     showed no difference in perinatal outcome with kick counts. There were
+     slight increases in preterm birth, induction and caesarean birth.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 32-year-old G2P1 at 30 weeks is undergoing a non-stress test.
+           Which sequence describes the order in which fetal behaviours are
+           lost as compromise progresses?
+    A. Fetal tone, then body movement, then fetal breathing
+    B. Body movement, then fetal tone, then fetal breathing
+    C. Fetal breathing, then body movement, then fetal tone
+    D. Body movement, then fetal breathing, then fetal tone
+    E. Fetal tone and breathing simultaneously, then movement
+  Answer: C
+  Explanation: The BPP is based on the observation that fetal breathing is
+               lost first, then body movement, then tone. The amniotic fluid
+               component correlates with lower pH than short-term markers such
+               as the NST or breathing.
+
+  MCQ 12. During a contraction stress test, a decrease in FHR begins after the
+           contraction peak and reaches its nadir after the peak, lasting 40
+           seconds. Which term and criterion best describe this finding?
+    A. Early deceleration; onset and nadir mirror the contraction
+    B. Late deceleration; a decrease after a contraction lasting at least 30
+       seconds with delayed onset and nadir
+    C. Variable deceleration; abrupt onset lasting at least 60 seconds
+    D. Acceleration; rise of at least 15 bpm for 15 seconds
+    E. Suspicious CST; decelerations every 2 minutes
+  Answer: B
+  Explanation: A late deceleration is a decrease after a contraction lasting
+               at least 30 seconds, with delayed onset and a nadir after the
+               contraction peak. Late decelerations suggest compromised
+               oxygenation.
+
+  MCQ 13. A 29-week fetus shows variable decelerations on an NST. Three
+           variable decelerations occur within 20 minutes. What is the most
+           appropriate next step?
+    A. Reassure and repeat the NST in 1 week
+    B. Perform further testing such as a BPP
+    C. Immediate caesarean delivery without further assessment
+    D. Start a contraction stress test with oxytocin
+    E. No action; variable decelerations are always benign
+  Answer: B
+  Explanation: Variable decelerations lasting less than 30 seconds and
+               non-recurring generally need no intervention. Repetitive
+               decelerations (three within 20 minutes) or prolonged
+               decelerations (at least 1 minute) need further testing such as
+               a BPP.
+
+  MCQ 14. A 30-year-old G1P0 at 33 weeks is positioned for a non-stress test.
+           Which position is recommended to avoid aortocaval compression?
+    A. Supine with a pillow under the head
+    B. Left lateral or semi-Fowler position
+    C. Right lateral with Trendelenburg tilt
+    D. Prone with the abdomen supported
+    E. Standing for the duration of the tracing
+  Answer: B
+  Explanation: The left lateral or semi-Fowler position is preferred, and
+               patient preference should be considered. The supine position
+               should be avoided because of aortocaval compression.
+
+  MCQ 15. A 31-week fetus has a biophysical profile score of 0/10. What is the
+           recommended management?
+    A. Routine follow-up in 1 week
+    B. Repeat the BPP within 24 hours
+    C. Delivery only after 37 weeks
+    D. Urgent delivery
+    E. Observation with kick counts only
+  Answer: D
+  Explanation: A BPP score of 0 is severe and corresponds to a mean cord pH of
+               about 7.07; urgent delivery is recommended. Scores of 8-10 are
+               normal, 6 is equivocal, and 4 or less is abnormal.
 
 11. Management Flowchart
 ==============================================================================

@@ -1,0 +1,214 @@
+{
+  "module": "31",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Diagnostic and Classification Pathway for Suspected HF in Pregnancy",
+      "lines": [
+        "+------------------------------------------------------------+",
+        "| Pregnant or postpartum woman: dyspnoea, fatigue, oedema,   |",
+        "| orthopnoea, palpitations, syncope or poor exercise         |",
+        "+-----------------------------+------------------------------+",
+        "                              v",
+        "+------------------------------------------------------------+",
+        "| High index of suspicion: symptoms overlap with normal      |",
+        "| pregnancy; known HF, severe PAH, EF <30% or prior PPCM?    |",
+        "+------------------+-----------------------------+-----------+",
+        "                   | YES                         | NO",
+        "                   v                             v",
+        "+-----------------------------------+  +---------------------+",
+        "| Prompt evaluation; do not         |  | Continue to reassess|",
+        "| attribute all dyspnoea to normal  |  | if symptoms persist;|",
+        "| pregnancy                         |  | low threshold to    |",
+        "+------------------+----------------+  | investigate         |",
+        "                   |                   +----------+----------+",
+        "                   +----------------+----------------+",
+        "                                    v",
+        "+------------------------------------------------------------+",
+        "| ECG + echocardiography (key test): ventricular function,   |",
+        "| which ventricle, valve disease, pulmonary pressures;       |",
+        "| BNP/NT-proBNP as adjunct (no numeric cut-off in source)    |",
+        "+------------------+-----------------------------+-----------+",
+        "                   | YES                         | NO",
+        "                   v                             v",
+        "+-----------------------------------+  +---------------------+",
+        "| HF confirmed: identify ventricle  |  | Consider mimics:    |",
+        "| (left/right/biventricular),       |  | pre-eclampsia, PE,  |",
+        "| acuity and EF; HFrEF focus        |  | arrhythmia, valve,  |",
+        "+------------------+----------------+  | PPCM, sepsis,       |",
+        "                   |                   | anaemia             |",
+        "                   |                   +---------------------+",
+        "                   v",
+        "+------------------------------------------------------------+",
+        "| Severity / counselling axis:                               |",
+        "| severe PAH OR LVEF <30% OR prior PPCM?                     |",
+        "+------------------+-----------------------------+-----------+",
+        "                   | YES                         | NO",
+        "                   v                             v",
+        "+-----------------------------------+  +---------------------+",
+        "| Offer abortion care; if continuing|  | Preconception/early |",
+        "| specialised centre with Pregnancy |  | pregnancy consult;  |",
+        "| Heart Team; prior PPCM: counsel   |  | HFrEF care and      |",
+        "| recurrence rates and severity     |  | team follow-up      |",
+        "+------------------+----------------+  +----------+----------+",
+        "                   |                                |",
+        "                   +----------------+----------------+",
+        "                                    v",
+        "+------------------------------------------------------------+",
+        "| Document HFrEF plan: stop unsafe drugs, continue beta-     |",
+        "| blocker, hydralazine alternative, surveillance, delivery,  |",
+        "| postpartum and lactation plan                              |",
+        "+------------------------------------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] HF Drug Reconciliation, Delivery and Postpartum Monitoring Pathway",
+      "lines": [
+        "+------------------------------------------------------------+",
+        "| Confirmed HF in pregnancy or postpartum (HFrEF focus)      |",
+        "+-----------------------------+------------------------------+",
+        "                              v",
+        "+------------------------------------------------------------+",
+        "| Medication review: which HF drugs is she taking?           |",
+        "+------------------+-----------------------------+-----------+",
+        "                   |                             |",
+        "     ACEi / ARB / ARNI /                  Beta-blocker:      ",
+        "     MRA / SGLT2 inhibitor                metoprolol,        ",
+        "                   |                      carvedilol,        ",
+        "                   v                      bisoprolol         ",
+        "+-----------------------------------+  +---------------------+",
+        "| STOP in pregnancy; discuss every  |  | CONTINUE; monitor   |",
+        "| change with care provider; use    |  | fetal growth and    |",
+        "| alternative such as hydralazine   |  | neonatal bradycardia|",
+        "| under specialist advice           |  | and hypoglycaemia   |",
+        "+------------------+----------------+  +----------+----------+",
+        "                   |                                |",
+        "                   +----------------+----------------+",
+        "                                    v",
+        "+------------------------------------------------------------+",
+        "| Breastfeeding postpartum?                                  |",
+        "+------------------+-----------------------------+-----------+",
+        "                   | YES                         | NO",
+        "                   v                             v",
+        "+-----------------------------------+  +---------------------+",
+        "| ACEi, ARB, aldosterone antagonists|  | Continue treatment  |",
+        "| and SGLT2i: use with CAUTION      |  | per cardiology plan |",
+        "| (potential newborn risk); review  |  |                     |",
+        "| ALL medications for compatibility |  |                     |",
+        "+------------------+----------------+  +----------+----------+",
+        "                   |                                |",
+        "                   +----------------+----------------+",
+        "                                    v",
+        "+------------------------------------------------------------+",
+        "| Delivery planning: assemble team (obstetrics, MFM,         |",
+        "| cardiology, anaesthesiology, nursing); term delivery with  |",
+        "| vaginal preferred unless caesarean for obstetric indication|",
+        "+-----------------------------+------------------------------+",
+        "                              v",
+        "+------------------------------------------------------------+",
+        "| Acute decompensation, arrhythmia or shock?                 |",
+        "+------------------+-----------------------------+-----------+",
+        "                   | YES                         | NO",
+        "                   v                             v",
+        "+-----------------------------------+  +---------------------+",
+        "| Escalate early to cardiology,     |  | Postpartum close    |",
+        "| MFM, anaesthesiology and critical |  | monitoring: rapid   |",
+        "| care; cardiothoracic centre if    |  | cardiovascular      |",
+        "| needed; do NOT stop beta-blocker  |  | changes after birth |",
+        "+------------------+----------------+  +----------+----------+",
+        "                   |                                |",
+        "                   +----------------+----------------+",
+        "                                    v",
+        "+------------------------------------------------------------+",
+        "| Many deaths and severe illness occur AFTER DISCHARGE:      |",
+        "| arrange reliable early postpartum contact; review          |",
+        "| medications for breastfeeding; prior PPCM -> counsel on    |",
+        "| future pregnancy recurrence even if HF fully resolved      |",
+        "+------------------------------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Which classification axes are used for heart failure in pregnancy, and which phenotype is the SMFM guidance focused on?",
+      "a": "Heart failure is classified by the ventricle involved (left, right or biventricular), by acuity (acute versus chronic) and by ejection fraction phenotype. The SMFM guidance focuses on heart failure with reduced ejection fraction (HFrEF), and its only explicit ejection fraction cut-off is EF <30% for severe left ventricular dysfunction prompting abortion care counselling."
+    },
+    {
+      "q": "Why does a woman with heart failure decompensate around delivery and in the immediate postpartum period?",
+      "a": "Pregnancy increases plasma volume, heart rate and cardiac output, and delivery adds abrupt preload shifts from relief of uteroplacental shunting and autotransfusion of blood from the contracting uterus. A ventricle with reduced systolic function cannot generate the required stroke volume, so acute decompensation is most likely in the peripartum and immediate postpartum period."
+    },
+    {
+      "q": "How do the clinical features of left and right heart failure differ in pregnancy?",
+      "a": "Left heart failure produces pulmonary congestion and reduced forward output, with dyspnoea, orthopnoea and fatigue. Right heart failure produces systemic venous congestion with raised jugular venous pressure, hepatomegaly and oedema, and biventricular failure combines both patterns."
+    },
+    {
+      "q": "Which investigations are used to diagnose and monitor heart failure in pregnancy?",
+      "a": "ECG and echocardiography are the main initial tests, with echocardiography being the key test to confirm cardiac dysfunction, quantify ejection fraction and identify the ventricle involved, valve disease and pulmonary pressures. BNP or NT-proBNP is a useful adjunct, but the SMFM source gives no numeric cut-off, and fetal growth surveillance is added."
+    },
+    {
+      "q": "Which red flags in a pregnant or postpartum woman with heart failure require urgent evaluation?",
+      "a": "Severe or worsening breathlessness at rest, orthopnoea, haemoptysis, syncope, chest pain, cyanosis, shock or arrhythmia require urgent assessment. In the postpartum period, any new dyspnoea or oedema after hospital discharge should not be dismissed."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman at 30 weeks of gestation presents with abdominal distension, nausea, raised jugular venous pressure, hepatomegaly and peripheral oedema. Echocardiography shows right ventricular dysfunction. Which statement best describes her heart failure?",
+      "options": [
+        "A. Isolated left heart failure with pulmonary congestion",
+        "B. Right heart failure with systemic venous congestion; consider pulmonary hypertension and specialist care",
+        "C. Heart failure with preserved ejection fraction only, requiring no specialist input",
+        "D. Physiological oedema of pregnancy with no cardiac cause",
+        "E. Biventricular failure is excluded by the presence of oedema"
+      ],
+      "answer": "B",
+      "explanation": "Right heart failure produces systemic venous congestion with raised JVP, hepatomegaly and oedema. The guidance notes right heart involvement should prompt consideration of pulmonary hypertension and specialist care, and treatment depends on which ventricle is affected and whether presentation is acute or chronic."
+    },
+    {
+      "stem": "Which investigation is the key confirmatory test for suspected heart failure with reduced ejection fraction or peripartum cardiomyopathy in pregnancy?",
+      "options": [
+        "A. Electrocardiogram alone",
+        "B. Chest radiograph alone",
+        "C. Echocardiography, assessing ventricular function, ejection fraction, valve disease and pulmonary pressures",
+        "D. D-dimer",
+        "E. Endomyocardial biopsy"
+      ],
+      "answer": "C",
+      "explanation": "Echocardiography is central to identifying systolic dysfunction, quantifying ejection fraction, determining which ventricle is involved and assessing valves and pulmonary pressures. ECG, BNP/NT-proBNP and other tests are adjuncts; no numeric BNP cut-off is given in the SMFM source."
+    },
+    {
+      "stem": "A woman at 34 weeks of gestation with known heart failure presents with severe breathlessness at rest, orthopnoea and frothy sputum. What is the most appropriate immediate approach?",
+      "options": [
+        "A. Reassure that breathlessness is normal in late pregnancy and review in 2 weeks",
+        "B. Start an ACE inhibitor immediately and arrange routine follow-up",
+        "C. Urgent specialist assessment and escalation to cardiology, maternal-fetal medicine, anaesthesiology and critical care while stabilising",
+        "D. Plan elective delivery at 39 weeks without further assessment",
+        "E. Give a diuretic and discharge home"
+      ],
+      "answer": "C",
+      "explanation": "Severe breathlessness at rest, orthopnoea and pulmonary oedema are red flags for acute decompensation. Women with acute HF or cardiogenic shock need specialist management in an appropriate unit with early multidisciplinary involvement, and ACE inhibitors are among the drugs that must be stopped in pregnancy."
+    },
+    {
+      "stem": "A pregnant woman with heart failure asks about the risks to her baby. Which set of fetal and neonatal outcomes is associated with maternal heart disease including heart failure?",
+      "options": [
+        "A. Low birthweight, lower Apgar scores, preterm birth and fetal or neonatal death",
+        "B. Post-term pregnancy with macrosomia only",
+        "C. No increased risk if the mother is asymptomatic at rest",
+        "D. Isolated neonatal hyperthyroidism",
+        "E. Only maternal risks occur; fetal outcomes are unaffected"
+      ],
+      "answer": "A",
+      "explanation": "Maternal heart disease including heart failure increases the risk of low birthweight, lower Apgar scores, preterm birth and death. Serial fetal growth assessment is therefore recommended."
+    },
+    {
+      "stem": "A pregnant woman with heart failure with reduced ejection fraction is taking an ACE inhibitor, an ARB and spironolactone. After these drugs are stopped, which agent is recommended as an alternative?",
+      "options": [
+        "A. Spironolactone at a lower dose",
+        "B. Sacubitril-valsartan (ARNI)",
+        "C. Dapagliflozin (SGLT2 inhibitor)",
+        "D. Hydralazine",
+        "E. Another ARB"
+      ],
+      "answer": "D",
+      "explanation": "SGLT2 inhibitors, spironolactone, ACE inhibitors, ARBs and ARNI should be stopped in pregnancy and replaced with alternatives such as hydralazine. Beta-blockers such as metoprolol, carvedilol and bisoprolol are continued, and every medication change should be discussed with the care provider."
+    }
+  ]
+}

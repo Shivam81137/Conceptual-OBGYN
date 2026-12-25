@@ -67,6 +67,47 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: Europe PMC PMID 31846528]
+  - "The upcoming revision of the World Health Organisation (WHO)
+    classification of tumours of the female genital tract is scheduled for
+    release in the second quarter of 2020."
+  - "It will feature significant changes compared to earlier editions."
+  - "In this review, we outline the process of revising this important
+    reference source for those diagnosing tumours or engaged in cancer
+    research and describe the significant changes."
+  - "The WHO classification of tumours is increasingly evidence-based, with a
+    clear update cycle, improved quality of illustrations and content, led by
+    an editorial board comprised mainly of pathologists, but increasingly
+    incorporating input from other disciplines."
+
+[Evidence source 2: Europe PMC PMID 34996131]
+  - "An updated World Health Organization (WHO) classification of female
+    genital tumours was published in autumn 2020."
+  - "We discuss the major new additions to and changes from the prior 2014
+    classification with a discussion of the reasons underlying these."
+  - "A feature of the new classification is the greater emphasis on key
+    molecular events with integration of morphological and molecular
+    features."
+  - "Most of the major changes from the prior classification pertain to
+    uterine (corpus and cervix) and vulval tumours, but changes in all organs
+    are covered."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -543,6 +584,43 @@ G. MIXED EPITHELIAL-MESENCHYMAL LESIONS: ADENOMYOMA TO CARCINOSARCOMA
 H. STAGING
 [SOURCE NOTE] The source material does not reproduce an endometrial carcinoma, leiomyosarcoma or uterine sarcoma staging table. It states that modern endometrial carcinoma risk integrates histotype, grade, stage, LVSI and molecular group, and that carcinosarcoma is managed as a metaplastic carcinoma. [CLINICAL EXPLANATION] Formal FIGO/AJCC stage tables and sarcoma staging systems are not provided in the source; use current official staging manuals for stage definitions rather than inferring them from this module. Do not confuse histopathological grade (for example FIGO endometrioid grade 1-3) with stage.
 
+[DIAGRAM 1] Endometrial stromal tumour: nodule vs LG-ESS vs HG-ESS
+```
++------------------------------------------------------------------+
+| Uterine mesenchymal tumour with endometrial stromal morphology    |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Confirm stromal lineage and adequate sampling; CD10 is variable  |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| High-grade round-cell morphology or aggressive features?         |
++------------------+-------------------------------+---------------+
+                   | YES                           | NO
+                   v                               v
++---------------------------------+   +------------------------------+
+| YES: suspect HG-ESS             |   | NO: low-grade stromal        |
+| Test YWHAE::NUTM2 and BCOR      |   | pattern; uniform small cells |
+| (ZC3H7B::BCOR or BCOR ITD);     |   | with delicate arterioles;    |
+| cyclin D1/BCOR may be strong    |   | assess margins/vascular inv. |
++---------------------------------+   +------------------------------+
+                 |                               |
+                 v                               v
++---------------------------------+   +------------------------------+
+| HG-ESS confirmed by molecular   |   | Infiltrative margins and/or  |
+| or morphology -> refer MDT;     |   | vascular invasion? -> LG-ESS |
+| group YWHAE vs BCOR; do not     |   | (JAZF1 fusion supports);     |
+| assign JAZF1 to classic HG-ESS  |   | no invasion -> stromal nodule|
++---------------------------------+   +------------------------------+
++------------------------------------------------------------------+
+| Equivocal after adequate sampling and specialist review: document|
+| uncertainty and discuss in MDT; do not rely on CD10 alone.       |
++------------------------------------------------------------------+
+```
+
 09. Laboratory Investigations
 ==============================================================================
 
@@ -876,6 +954,193 @@ Table 15D: Biphasic lesions
 - Source content is a handwritten histopathology revision with no live guideline re-verification in this pass.
 
 END OF MODULE 21
+
+[DIAGRAM 2] Management of suspected LMS, STUMP and morcellation
+```
++------------------------------------------------------------------+
+| Presumed leiomyoma with suspicious feature or unexpected sarcoma |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Suspect LMS or STUMP BEFORE surgery?                             |
++------------------+-------------------------------+---------------+
+                   | YES                           | NO (unexpected)
+                   v                               v
++---------------------------------+   +------------------------------+
+| YES: avoid uncontained          |   | NO: unexpected after surgery |
+| morcellation; plan intact       |   | or morcellation; review      |
+| hysterectomy by gynaecological- |   | specimen and operative       |
+| oncology when feasible          |   | details; escalate to MDT     |
++---------------------------------+   +------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Adequate sampling plus specialist gynaecological pathology review:|
+| conventional spindle-cell LMS = >=2 of 3 (moderate-severe atypia,|
+| coagulative tumour-cell necrosis, mitoses ~>=10/10 HPF);         |
+| epithelioid/myxoid variants assessed separately; equivocal=STUMP |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Confirmed LMS?                                                   |
++------------------+-------------------------------+---------------+
+                   | YES                           | NO (STUMP/benign)
+                   v                               v
++---------------------------------+   +------------------------------+
+| YES: MDT management;            |   | STUMP: individualised        |
+| hysterectomy with tumour intact |   | follow-up; recurrence is     |
+| when feasible; lymphadenectomy  |   | uncommon but can occur after |
+| not automatic; adjuvant therapy |   | a prolonged interval; avoid  |
+| by stage, histology, resect-    |   | uncontained morcellation;    |
+| ability and patient factors     |   | MDT if unexpected after      |
+|                                 |   | surgery                      |
++---------------------------------+   +------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| FH-deficient features? Eosinophilic globules, prominent nucleoli |
+| with perinucleolar halos, branching vessels; FH loss or 2SC       |
+| positive -> genetic counselling and renal risk assessment for    |
+| HLRCC; document surveillance plan and MDT outcome.               |
++------------------------------------------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. What histological clues suggest FH-deficient leiomyoma, and what
+       confirmatory tests and syndrome should be considered?
+  A. FH-deficient leiomyoma may show eosinophilic cytoplasmic globules or
+     inclusions, prominent eosinophilic nucleoli with perinucleolar halos and
+     branching vessels. Loss of FH immunostaining and/or positive 2SC staining
+     supports FH deficiency. Consider HLRCC, an autosomal dominant syndrome
+     with cutaneous and uterine leiomyomas and aggressive renal cancer risk,
+     and refer for genetic counselling.
+
+  Q17. Which immunohistochemical markers support smooth-muscle
+       differentiation, and what is the limitation of CD10?
+  A. Desmin, smooth-muscle actin (SMA) and h-caldesmon support smooth-muscle
+     differentiation. CD10 may be expressed in stromal tumours and some
+     smooth-muscle tumours, so it is not specific and must not be used as a
+     stand-alone diagnostic marker.
+
+  Q18. How does coagulative tumour-cell necrosis differ from infarct-type or
+       hyaline necrosis?
+  A. Coagulative tumour-cell necrosis shows an abrupt transition from viable
+     to necrotic tumour, often with a preserved outline of tumour cells and a
+     border of viable tumour. Infarct-type or hyaline necrosis shows a more
+     gradual transition and may occur in benign leiomyoma after degeneration
+     or treatment.
+
+  Q19. What is atypical polypoid adenomyoma (APA) and why does it require
+       careful follow-up?
+  A. APA is an uncommon polypoid lesion with atypical endometrioid glands and
+     smooth-muscle or myofibromatous stroma. It may coexist with or be
+     associated with endometrial hyperplasia or carcinoma, so adequate
+     sampling and follow-up are required, especially when fertility
+     preservation is considered.
+
+  Q20. What are the four molecular groups integrated into modern endometrial
+       carcinoma risk stratification?
+  A. The groups are POLE-mutated, MMR-deficient, NSMP (no specific molecular
+     profile) and p53-abnormal. Modern risk integrates these with histotype,
+     grade, stage and LVSI where testing is available, and they should not be
+     confused with the historical Type I/II shorthand.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 34-year-old woman has multiple uterine leiomyomas, cutaneous
+           leiomyomas and a family history of renal cancer. A leiomyoma shows
+           eosinophilic cytoplasmic globules and prominent nucleoli with
+           perinucleolar halos. Which immunostaining result best supports the
+           underlying diagnosis?
+    A. Loss of FH with positive 2SC staining
+    B. Abnormal p53 with diffuse p16
+    C. Strong CD10 with JAZF1 rearrangement
+    D. Loss of desmin with negative SMA
+    E. ER/PR negativity with cyclin D1 positivity
+  Answer: A
+  Explanation: Loss of FH immunostaining and/or positive 2SC staining supports
+               FH-deficient leiomyoma, which should prompt consideration of
+               HLRCC. HLRCC is autosomal dominant with uterine and cutaneous
+               leiomyomas and aggressive renal cancer risk, so genetic
+               counselling and renal risk assessment are needed.
+
+  MCQ 12. A 62-year-old woman has postmenopausal bleeding. Endometrial biopsy
+           shows glands with abundant mucin. Which is the most appropriate
+           next step?
+    A. Diagnose primary endometrial mucinous carcinoma without further work-up
+    B. Confirm a true primary endometrial mucinous carcinoma and exclude
+       cervical or gastrointestinal primary
+    C. Grade the tumour as FIGO grade 1 because glands are present
+    D. Treat as serous carcinoma because mucin is high risk
+    E. Repeat biopsy after 6 months and await symptoms
+  Answer: B
+  Explanation: A diagnosis of primary endometrial mucinous carcinoma requires
+               excluding a cervical or gastrointestinal primary. This avoids
+               misdiagnosis and inappropriate management.
+
+  MCQ 13. A 45-year-old woman has abnormal uterine bleeding. Hysterectomy for
+           a presumed fibroid reveals a polypoid lesion with atypical
+           endometrioid glands and myofibromatous stroma. What is the
+           diagnosis and key management consideration?
+    A. Adenomyoma; no specific follow-up needed
+    B. Adenofibroma; benign and requires no sampling
+    C. Atypical polypoid adenomyoma; ensure adequate sampling to exclude
+       coexistent hyperplasia or carcinoma and follow up, especially if
+       fertility preservation is planned
+    D. Adenosarcoma with sarcomatous overgrowth
+    E. Carcinosarcoma treated as metaplastic carcinoma
+  Answer: C
+  Explanation: APA shows atypical endometrioid glands with smooth-muscle or
+               myofibromatous stroma. It may coexist with endometrial
+               hyperplasia or carcinoma, so adequate sampling and follow-up
+               are required, especially when fertility preservation is
+               considered.
+
+  MCQ 14. A 40-year-old woman undergoes hysterectomy for a uterine mass.
+           Histology shows a smooth-muscle tumour with abundant myxoid matrix,
+           infiltrative growth and cytological atypia, but only a few mitoses
+           per 10 high-power fields. What is the best interpretation?
+    A. Benign myxoid leiomyoma because the mitotic count is low
+    B. Myxoid leiomyosarcoma; variant-specific assessment applies and low
+       mitotic activity does not exclude malignancy
+    C. Bizarre leiomyoma because atypia alone defines this variant
+    D. Cellular leiomyoma because myxoid stroma is benign
+    E. Endometrial stromal nodule
+  Answer: B
+  Explanation: The conventional spindle-cell 2-of-3 rule should not be applied
+               mechanically to myxoid or epithelioid variants. Myxoid LMS may
+               have deceptively low mitotic activity, and infiltrative growth
+               with cytology can establish malignancy.
+
+  MCQ 15. A 60-year-old woman has postmenopausal bleeding. Endometrial biopsy
+           shows a tumour with tubulocystic and papillary architecture and
+           cells with clear cytoplasm. Which statement is most correct?
+    A. Clear cytoplasm alone is diagnostic of clear-cell carcinoma
+    B. The tumour must be serous carcinoma because of the papillary pattern
+    C. Clear-cell change in Arias-Stella reaction, secretory change or
+       metastatic clear-cell tumour must be considered before diagnosing
+       clear-cell carcinoma
+    D. Endometrioid grade 1 is the correct classification
+    E. Squamous differentiation excludes clear-cell carcinoma
+  Answer: C
+  Explanation: Clear-cell carcinoma characteristically shows tubulocystic,
+               papillary or solid patterns with hobnail cells and hyalinised
+               papillary cores, but clear cytoplasm alone is not diagnostic.
+               Mimics include Arias-Stella reaction, secretory or hormonal
+               change, clear-cell change in other carcinomas and metastatic
+               clear-cell tumour.
 
 11. Management Flowchart
 ==============================================================================

@@ -1,0 +1,200 @@
+{
+  "module": "38",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Diagnostic classification of surveillance indication and abnormal results (StatPearls/ACOG)",
+      "lines": [
+        "+----------------------------------------------------------------------+",
+        "| Pregnant individual with a maternal, fetal or obstetric condition    |",
+        "+----------------------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+----------------------------------------------------------------------+",
+        "| Cumulative stillbirth risk above the ACOG threshold?                 |",
+        "| Stillbirth incidence >0.8 per 1000 and RR or OR >2.0                 |",
+        "+----------------------------------------------------------------------+",
+        "            | YES -->                           | NO",
+        "            v                                   v",
+        "+----------------------------------+   +----------------------------------+",
+        "| Surveillance indicated; choose   |   | No routine surveillance;         |",
+        "| modality, start and frequency    |   | reassess if a new indication     |",
+        "| by shared decision-making        |   | appears                          |",
+        "+----------------------------------+   +----------------------------------+",
+        "            |",
+        "            v",
+        "+----------------------------------------------------------------------+",
+        "| Gestational age at least 32 0/7 weeks?                               |",
+        "| If no GA-adjusted data, consider 32, 36 or 39 weeks                  |",
+        "+----------------------------------------------------------------------+",
+        "      | YES -->                                  | NO",
+        "      v                                          v",
+        "+----------------------------------+   +----------------------------------+",
+        "| Start surveillance: weekly for   |   | High nonreactive NST rate        |",
+        "| chronic high-risk conditions;    |   | before 32 weeks due to           |",
+        "| twice weekly or more if rapid    |   | immaturity; weigh benefit,       |",
+        "| deterioration or abnormal        |   | individualise                    |",
+        "| findings                         |   +----------------------------------+",
+        "+----------------------------------+                                       ",
+        "            |",
+        "            v",
+        "+----------------------------------------------------------------------+",
+        "| NST nonreactive or BPP/mBPP abnormal?                                |",
+        "+----------------------------------------------------------------------+",
+        "      | YES (nonreassuring)                    | NO (reassuring)",
+        "      v                                        v",
+        "+----------------------------------+   +----------------------------------+",
+        "| Extend NST to 40 min and/or      |   | Reassuring at this time;         |",
+        "| vibroacoustic stimulation;       |   | repeat per schedule; normal      |",
+        "| CST or BPP to confirm;           |   | result does not exclude          |",
+        "| correct diabetes or fever        |   | abruption or cord accident       |",
+        "| and repeat                       |   +----------------------------------+",
+        "+----------------------------------+                                       ",
+        "            |",
+        "            v",
+        "+----------------------------------------------------------------------+",
+        "| Confirmed abnormal (positive CST or BPP <=4)?                        |",
+        "+----------------------------------------------------------------------+",
+        "        | YES -->                               | NO",
+        "        v                                       v",
+        "+----------------------------------+   +----------------------------------+",
+        "| Classify severity and act by     |   | Equivocal BPP 6: repeat in       |",
+        "| GA and score: BPP 8-10           |   | 24 h if <37 weeks; consider      |",
+        "| normal; 6 equivocal; 4 or        |   | delivery if >=37 0/7 weeks       |",
+        "| less abnormal; 2 or 0 severe     |   +----------------------------------+",
+        "+----------------------------------+                                       "
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Escalation and delivery timing by CST, BPP or Doppler result (StatPearls/ACOG)",
+      "lines": [
+        "+----------------------------------------------------------------------+",
+        "| Confirmed abnormal antenatal surveillance result                     |",
+        "+----------------------------------------------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+----------------------------------------------------------------------+",
+        "| Which result defines the abnormality?                                |",
+        "+----------------------------------------------------------------------+",
+        "        | Positive CST (YES) -->            | Low BPP or Doppler (NO)",
+        "        v                                   v",
+        "+----------------------------------+   +----------------------------------+",
+        "| Late decelerations after >=50%   |   | BPP 8-10: normal, routine        |",
+        "| of adequate contractions;        |   | follow-up; BPP 6: equivocal      |",
+        "| escalate and individualise       |   | BPP 4 or less: abnormal          |",
+        "| delivery in clinical context     |   | BPP 0: severe, mean cord         |",
+        "+----------------------------------+   | pH ~7.07                         |",
+        "                                       +----------------------------------+",
+        "        |                                     |",
+        "        +-----------------+-------------------+",
+        "                          |",
+        "                          v",
+        "+----------------------------------------------------------------------+",
+        "| Apply score- and gestation-specific actions from the source          |",
+        "+----------------------------------------------------------------------+",
+        "      | BPP score pathway                      | Fluid or Doppler finding",
+        "      v                                        v",
+        "+----------------------------------+   +----------------------------------+",
+        "| BPP 6: consider delivery >=37    |   | Isolated oligohydramnios without |",
+        "| 0/7; repeat in 24 h if <37       |   | rupture: deliver >=36 0/7 if     |",
+        "| BPP 4: deliver >=32; extend      |   | persistent; before 36 weigh      |",
+        "| monitoring if <32                |   | risk vs prematurity with serial  |",
+        "| BPP 2: deliver in most; do not   |   | AFV, NST and growth              |",
+        "| repeat if delivery not planned   |   | Umbilical Doppler: AEDF/REDF     |",
+        "| BPP 0: urgent delivery           |   | abnormal in suspected FGR;       |",
+        "+----------------------------------+   | not useful in normally grown     |",
+        "                                       | fetuses                          |",
+        "                                       +----------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+----------------------------------------------------------------------+",
+        "| After decision: document the plan; if not delivered, repeat per      |",
+        "| schedule; treat diabetes or fever and repeat; use ALARA for scans    |",
+        "+----------------------------------------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "In what order are fetal behaviours lost as compromise progresses on the BPP, and why does that matter?",
+      "a": "Fetal breathing is lost first, then body movement, then tone. This hierarchy makes the individual BPP components differentially informative as acid-base status worsens."
+    },
+    {
+      "q": "How is a late deceleration defined on cardiotocography or CST?",
+      "a": "A decrease in FHR after a contraction that lasts at least 30 seconds, with delayed onset and a nadir after the peak of the contraction. Late decelerations suggest compromised oxygenation."
+    },
+    {
+      "q": "Which maternal position is preferred for the NST, and which position should be avoided?",
+      "a": "Left lateral or semi-Fowler position is preferred, with patient preference taken into account. Supine position should be avoided because of aortocaval compression."
+    },
+    {
+      "q": "How should variable decelerations on an NST be interpreted and managed?",
+      "a": "Variable decelerations lasting less than 30 seconds that are non-recurring generally need no intervention. Repetitive decelerations (three within 20 minutes) or prolonged decelerations of at least 1 minute need further testing such as a BPP."
+    },
+    {
+      "q": "What did the randomised trials of kick counts show about perinatal outcome?",
+      "a": "Five randomised controlled trials including more than 450,000 fetuses showed no difference in perinatal outcome with kick counts. There were slight increases in preterm birth, induction and caesarean birth."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A 32-year-old G2P1 at 30 weeks is undergoing a non-stress test. Which sequence describes the order in which fetal behaviours are lost as compromise progresses?",
+      "options": [
+        "A. Fetal tone, then body movement, then fetal breathing",
+        "B. Body movement, then fetal tone, then fetal breathing",
+        "C. Fetal breathing, then body movement, then fetal tone",
+        "D. Body movement, then fetal breathing, then fetal tone",
+        "E. Fetal tone and breathing simultaneously, then movement"
+      ],
+      "answer": "C",
+      "explanation": "The BPP is based on the observation that fetal breathing is lost first, then body movement, then tone. The amniotic fluid component correlates with lower pH than short-term markers such as the NST or breathing."
+    },
+    {
+      "stem": "During a contraction stress test, a decrease in FHR begins after the contraction peak and reaches its nadir after the peak, lasting 40 seconds. Which term and criterion best describe this finding?",
+      "options": [
+        "A. Early deceleration; onset and nadir mirror the contraction",
+        "B. Late deceleration; a decrease after a contraction lasting at least 30 seconds with delayed onset and nadir",
+        "C. Variable deceleration; abrupt onset lasting at least 60 seconds",
+        "D. Acceleration; rise of at least 15 bpm for 15 seconds",
+        "E. Suspicious CST; decelerations every 2 minutes"
+      ],
+      "answer": "B",
+      "explanation": "A late deceleration is a decrease after a contraction lasting at least 30 seconds, with delayed onset and a nadir after the contraction peak. Late decelerations suggest compromised oxygenation."
+    },
+    {
+      "stem": "A 29-week fetus shows variable decelerations on an NST. Three variable decelerations occur within 20 minutes. What is the most appropriate next step?",
+      "options": [
+        "A. Reassure and repeat the NST in 1 week",
+        "B. Perform further testing such as a BPP",
+        "C. Immediate caesarean delivery without further assessment",
+        "D. Start a contraction stress test with oxytocin",
+        "E. No action; variable decelerations are always benign"
+      ],
+      "answer": "B",
+      "explanation": "Variable decelerations lasting less than 30 seconds and non-recurring generally need no intervention. Repetitive decelerations (three within 20 minutes) or prolonged decelerations (at least 1 minute) need further testing such as a BPP."
+    },
+    {
+      "stem": "A 30-year-old G1P0 at 33 weeks is positioned for a non-stress test. Which position is recommended to avoid aortocaval compression?",
+      "options": [
+        "A. Supine with a pillow under the head",
+        "B. Left lateral or semi-Fowler position",
+        "C. Right lateral with Trendelenburg tilt",
+        "D. Prone with the abdomen supported",
+        "E. Standing for the duration of the tracing"
+      ],
+      "answer": "B",
+      "explanation": "The left lateral or semi-Fowler position is preferred, and patient preference should be considered. The supine position should be avoided because of aortocaval compression."
+    },
+    {
+      "stem": "A 31-week fetus has a biophysical profile score of 0/10. What is the recommended management?",
+      "options": [
+        "A. Routine follow-up in 1 week",
+        "B. Repeat the BPP within 24 hours",
+        "C. Delivery only after 37 weeks",
+        "D. Urgent delivery",
+        "E. Observation with kick counts only"
+      ],
+      "answer": "D",
+      "explanation": "A BPP score of 0 is severe and corresponds to a mean cord pH of about 7.07; urgent delivery is recommended. Scores of 8-10 are normal, 6 is equivocal, and 4 or less is abnormal."
+    }
+  ]
+}

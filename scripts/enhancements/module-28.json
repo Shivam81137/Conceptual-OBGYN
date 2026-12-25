@@ -1,0 +1,216 @@
+{
+  "module": "28",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Breast lump assessment, tissue diagnosis and staging pathway",
+      "lines": [
+        "+--------------------------------------------------------------+",
+        "| Pregnant or postpartum woman with breast lump or change      |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | Persistent beyond about   |",
+        "                  | 7 days, or suspicious     |",
+        "                  | features? nipple           |",
+        "                  | retraction, skin change,   |",
+        "                  | bloody discharge, axillary |",
+        "                  | mass, inflammatory change  |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Do not dismiss as        |   | Reassess clinically; if  |",
+        "    | hormonal; arrange prompt |   | persists or changes,     |",
+        "    | assessment               |   | treat as suspicious      |",
+        "    +-------------+------------+   +--------------------------+",
+        "                  |",
+        "                  v",
+        "+--------------------------------------------------------------+",
+        "| Breast ultrasound FIRST-LINE: assess lesion, guide biopsy    |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | Tissue diagnosis needed?  |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Core needle biopsy:      |   | Mammography after        |",
+        "    | histology + ER, PR, HER2;|   | specialist review with   |",
+        "    | FNA alone may be         |   | dose optimisation for    |",
+        "    | insufficient             |   | extent or specific       |",
+        "    +-------------+------------+   | diagnostic question      |",
+        "                  |                +-------------+------------+",
+        "                  v                              |",
+        "    +--------------------------+                 v",
+        "    | Breast cancer confirmed? |   +--------------------------+",
+        "    | receptor status guides   |   | MRI: gadolinium generally|",
+        "    | treatment planning       |   | avoided (crosses placenta)|",
+        "    +----+----------------+----+   | unless compelling        |",
+        "         | YES            | NO     | specialist indication    |",
+        "         v                v        +--------------------------+",
+        "+----------------------+  +--------------------------+",
+        "| Stage tailored to    |  | Manage as benign or other|",
+        "| symptoms and stage;  |  | safety-net and reassess  |",
+        "| MDT referral         |  | if persistent            |",
+        "+----------------------+  +--------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Treatment by gestation, delivery timing and postpartum monitoring pathway",
+      "lines": [
+        "+--------------------------------------------------------------+",
+        "| Confirmed PABC: assess gestation, ER/PR/HER2, stage, choice   |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | Surgery indicated now?    |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Breast surgery in any    |   | Systemic therapy planned?|",
+        "    | trimester: BCS if RT can |   | First trimester:         |",
+        "    | be scheduled; mastectomy |   | cytotoxic chemo          |",
+        "    | if extent, multifocal,   |   | contraindicated; defer   |",
+        "    | genetic or preference;   |   | to second trimester if   |",
+        "    | SLNB with 99mTc, no blue |   | oncologically acceptable |",
+        "    | dye; fetal assessment    |   |                          |",
+        "    | pre and post             |   |                          |",
+        "    +-------------+------------+   +-------------+------------+",
+        "                  |                              |",
+        "                  +--------------+---------------+",
+        "                                 |",
+        "                                 v",
+        "                  +---------------------------+",
+        "                  | Chemotherapy given in     |",
+        "                  | 2nd or 3rd trimester?     |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Selected regimen; actual |   | Plan delivery and        |",
+        "    | body weight dosing;      |   | postpartum therapy:      |",
+        "    | anthracyclines preferred;|   | RT postpartum; endocrine |",
+        "    | stop generally by about  |   | and HER2 therapy after   |",
+        "    | 35 weeks or within 2     |   | delivery                 |",
+        "    | weeks of anticipated     |   +--------------------------+",
+        "    | delivery                 |",
+        "    +-------------+------------+",
+        "                  |",
+        "                  v",
+        "+--------------------------------------------------------------+",
+        "| Avoid birth during expected maternal nadir; vaginal birth     |",
+        "| generally possible unless obstetric or oncological indication |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | Antenatal chemotherapy    |",
+        "                  | exposure?                 |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Neonatal blood counts    |   | Routine neonatal care    |",
+        "    | and wellbeing; paediatric|   |                          |",
+        "    | follow-up as needed      |   |                          |",
+        "    +-------------+------------+   +--------------------------+",
+        "                  |",
+        "                  v",
+        "+--------------------------------------------------------------+",
+        "| Postpartum: resume indicated systemic, endocrine or HER2      |",
+        "| therapy; RT postpartum; contraception; fertility preservation |",
+        "| and future pregnancy counselling (no universal 2-year wait)   |",
+        "+--------------------------------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Which breast symptoms or signs in pregnancy or postpartum require prompt assessment rather than reassurance?",
+      "a": "A lump persisting beyond about 7 days (the source 7-day concern trigger), nipple retraction, skin change, bloody nipple discharge, an axillary mass or inflammatory change of the breast. Physiological enlargement, nodularity and tenderness must not be used to dismiss these features."
+    },
+    {
+      "q": "What fetal risks are associated with cytotoxic chemotherapy given in the second or third trimester?",
+      "a": "Later exposure risks growth restriction, prematurity, transient neonatal myelosuppression, infection and regimen-specific effects. Delivery should be timed to avoid the maternal nadir, and neonatal blood counts should be checked after antenatal chemotherapy."
+    },
+    {
+      "q": "How should staging investigations be approached in a pregnant woman with breast cancer?",
+      "a": "Tailor investigations to symptoms and stage, avoiding ionising radiation when a suitable alternative exists. Do not withhold essential staging when maternal benefit outweighs fetal risk, and coordinate with radiology and maternal-fetal medicine."
+    },
+    {
+      "q": "What are the breast surgical options in pregnancy and how is the choice made?",
+      "a": "Breast-conserving surgery is an option in selected patients when postoperative radiotherapy can be appropriately scheduled. Mastectomy is chosen for tumour extent, multifocal disease, genetic or risk factors, patient preference, or inability to deliver radiotherapy in an appropriate timeframe."
+    },
+    {
+      "q": "What cardiac and fertility follow-up is needed after breast cancer treatment?",
+      "a": "Discuss fertility preservation before gonadotoxic therapy when possible, because treatment may affect ovarian reserve. Assess cardiac function in future pregnancy where prior anthracycline or trastuzumab exposure warrants it."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman at 22 weeks reports a breast lump that has persisted for 10 days. What is the most appropriate next step?",
+      "options": [
+        "A. Reassure her that it is physiological pregnancy nodularity",
+        "B. Arrange prompt assessment with breast ultrasound and specialist review",
+        "C. Repeat examination only after delivery",
+        "D. Start antibiotics for mastitis and review in 6 weeks",
+        "E. Request gadolinium MRI as the first test"
+      ],
+      "answer": "B",
+      "explanation": "A lump persisting beyond about 7 days is the source concern trigger and requires prompt assessment rather than reassurance. Breast ultrasound is first-line imaging for a palpable lesion and guides biopsy."
+    },
+    {
+      "stem": "A pregnant woman has a suspicious breast mass. Why is core needle biopsy preferred over fine-needle aspiration alone?",
+      "options": [
+        "A. FNA cannot be performed in pregnancy",
+        "B. Core biopsy provides histology and ER, PR and HER2 receptor status, whereas FNA alone may be insufficient for diagnosis and biomarker assessment",
+        "C. Core biopsy avoids the need for any imaging",
+        "D. FNA always gives receptor status but misses cytology",
+        "E. Core biopsy is only possible postpartum"
+      ],
+      "answer": "B",
+      "explanation": "Core needle biopsy can be performed during pregnancy and provides tissue for histology and ER, PR and HER2 testing. FNA alone may be insufficient for complete diagnosis and receptor status."
+    },
+    {
+      "stem": "A woman at 26 weeks requires chemotherapy for breast cancer. How should the dose be calculated?",
+      "options": [
+        "A. Empirically reduce the dose by half solely because of pregnancy",
+        "B. Use actual body weight rather than empiric dose reduction solely because of pregnancy, with specialist review",
+        "C. Use prepregnancy weight minus 10 kg in all cases",
+        "D. Delay all chemotherapy until after delivery regardless of stage",
+        "E. Give a single fixed dose for all pregnant women"
+      ],
+      "answer": "B",
+      "explanation": "Chemotherapy dosing generally uses actual body weight rather than empiric reduction solely because of pregnancy, with specialist review. Selected regimens may be given in the second and third trimesters, with anthracyclines having the longest established experience."
+    },
+    {
+      "stem": "A woman at 14 weeks is diagnosed with operable breast cancer. Which statement about surgery is correct?",
+      "options": [
+        "A. Breast surgery is contraindicated in the first trimester and must be delayed until delivery",
+        "B. Breast surgery can be performed in any trimester when clinically required and should not automatically be postponed until delivery",
+        "C. Surgery should be delayed until the postpartum period in all cases to allow breastfeeding",
+        "D. Only mastectomy is permissible during pregnancy",
+        "E. Surgery must always be accompanied by radiotherapy in the same trimester"
+      ],
+      "answer": "B",
+      "explanation": "Breast surgery can be undertaken in any trimester when clinically required. Postponing surgery automatically until delivery may allow tumour progression, so management should be planned by the multidisciplinary team."
+    },
+    {
+      "stem": "A woman at 34 weeks with breast cancer that has been treated with chemotherapy asks about mode of birth. What is the most appropriate advice?",
+      "options": [
+        "A. Caesarean section is mandatory after breast cancer treatment",
+        "B. Vaginal birth is generally possible unless there is an obstetric or oncological indication for caesarean, and unnecessary preterm delivery solely to accelerate postpartum therapy should be avoided",
+        "C. She should be delivered immediately at 34 weeks to start radiotherapy",
+        "D. Breastfeeding is contraindicated in all cases regardless of treatment",
+        "E. She must wait 2 years before any treatment after delivery"
+      ],
+      "answer": "B",
+      "explanation": "Vaginal birth is generally possible unless an obstetric or maternal oncological indication for caesarean exists. Avoid unnecessary preterm delivery solely to accelerate postpartum therapy when safe treatment can continue during pregnancy."
+    }
+  ]
+}

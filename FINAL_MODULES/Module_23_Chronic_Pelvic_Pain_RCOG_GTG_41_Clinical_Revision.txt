@@ -67,6 +67,33 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: rcog.org.uk - Green-top Guideline No. 41 page]
+  - "Version history: This is the second edition of this guideline; the third
+    edition is currently in development."
+  - "Summary: Chronic pelvic pain can be defined as intermittent or constant
+    pain in the lower abdomen or pelvis of a woman of at least 6 months in
+    duration, not occurring exclusively with menstruation or intercourse and
+    not associated with pregnancy. It is a symptom not a diagnosis. Chronic
+    pelvic pain presents in primary care as frequently as migraine or low-back
+    pain and may significantly impact on a woman's ability to function. Living
+    with any chronic pain carries a heavy economic and social burden."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -438,6 +465,50 @@ F. Red-flag categories
 G. Staging/grading
 [SOURCE NOTE] No staging or grading system exists for chronic pelvic pain. Endometriosis and adenomyosis may have imaging classifications elsewhere, but these are not provided in this source material. Rome III/IV are symptom criteria, not severity stages.
 
+[DIAGRAM 1] Post-surgical groin pain: nerve entrapment diagnostic pathway
+```
++------------------------------------------------------------------+
+| Lower abdominal incision, port site or caesarean with groin pain |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Pain burning, shooting or stabbing in groin, labia, suprapubic   |
+| area or upper medial thigh?                                      |
++------------------+-------------------------------+----------------+
+                   | YES                           | NO
+                   v                               v
++---------------------------------+   +------------------------------+
+| YES: think ilioinguinal or      |   | NO: consider hernia, hip or  |
+| iliohypogastric entrapment;     |   | spinal disease, pelvic floor |
+| aggravated by coughing, hip     |   | pain or visceral cause;      |
+| extension, tight clothing or    |   | examine and investigate      |
+| scar pressure                   |   | accordingly                  |
++---------------------------------+   +------------------------------+
+                 |                               |
+                 v                               v
++------------------------------------------------------------------+
+| Examine incision, abdominal wall and scar: focal trigger point or |
+| Tinel-like reproduction, sensory change?                         |
++------------------+-------------------------------+----------------+
+                   | YES                           | NO
+                   v                               v
++---------------------------------+   +------------------------------+
+| YES: supports nerve entrapment; |   | NO: map pain and reassess    |
+| local anaesthetic nerve block   |   | differential; consider       |
+| can support diagnosis when a    |   | imaging or other tests if    |
+| clear distribution is present   |   | red flags or atypical signs  |
++---------------------------------+   +------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| First-line care: avoid scar trauma, physiotherapy and neuropathic|
+| analgesia; image-guided local anaesthetic with or without        |
+| steroid may be considered; neurectomy is not first-line; refer   |
+| refractory cases to specialist pain or peripheral nerve services |
++------------------------------------------------------------------+
+```
+
 09. Laboratory Investigations
 ==============================================================================
 
@@ -763,6 +834,196 @@ Table 15C: Rome III vs Rome IV
 - The source does not give detailed imaging, laboratory or surgical protocols.
 
 END OF MODULE 23
+
+[DIAGRAM 2] Residual vs trapped ovary syndrome management pathway
+```
++------------------------------------------------------------------+
+| Pelvic pain after ovarian surgery or hysterectomy: identify the  |
+| syndrome                                                         |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Was oophorectomy attempted, or was the ovary intentionally       |
+| retained?                                                        |
++------------------+-------------------------------+----------------+
+                   | OOPHORECTOMY ATTEMPTED        | OVARY RETAINED
+                   v                               v
++---------------------------------+   +------------------------------+
+| Residual ovary syndrome:        |   | Trapped ovary syndrome:      |
+| ovarian tissue unintentionally  |   | retained ovary enclosed or   |
+| left behind; may be cystic,     |   | buried in dense adhesions;   |
+| hormonally active or adherent   |   | tethered to sidewall, bowel  |
+|                                 |   | or vaginal cuff              |
++---------------------------------+   +------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Assess symptoms, imaging and hormonal activity; explain that     |
+| further surgery may help selected patients but can worsen        |
+| adhesions and chronic pain                                       |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Clear indication with likely benefit outweighing adhesion risk?  |
++------------------+-------------------------------+----------------+
+                   | YES                           | NO
+                   v                               v
++---------------------------------+   +------------------------------+
+| YES: individualised surgery     |   | NO: multidisciplinary        |
+| with careful counselling;       |   | conservative pain care and   |
+| continue MDT and follow up      |   | pelvic floor physiotherapy;  |
+| for recurrence or new symptoms  |   | avoid repeated surgery       |
++---------------------------------+   +------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Reassess if new mass, hormonal activity, red flags or functional  |
+| decline; document shared decision and follow-up plan.            |
++------------------------------------------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. What symptoms suggest pelvic venous congestion, and what is the key
+       diagnostic caveat?
+  A. It typically causes a dull, heavy pelvic ache worse after prolonged
+     standing, late in the day or after intercourse. Imaging varicosities
+     alone do not prove causation; clinical correlation is essential before
+     attributing pain to venous congestion.
+
+  Q17. Which medications may be considered for neuropathic pelvic pain in
+       chronic pelvic pain?
+  A. Amitriptyline, gabapentin or pregabalin, and duloxetine may be considered
+     in selected patients according to pain phenotype and prescribing
+     guidance. The module gives no doses; use multimodal opioid-sparing
+     analgesia, review efficacy and adverse effects, and avoid long-term
+     opioid escalation.
+
+  Q18. What is first-line care for ilioinguinal or iliohypogastric nerve
+       entrapment after lower abdominal surgery?
+  A. Avoid further scar trauma where possible and consider physiotherapy and
+     neuropathic pain medication. Image-guided or ultrasound-guided local
+     anaesthetic with or without steroid may be considered, refractory cases
+     may need specialist pain or peripheral nerve assessment, and neurectomy
+     is not first-line.
+
+  Q19. Which features should prompt referral in chronic pelvic pain?
+  A. Referral is indicated for suspected malignancy, complex endometriosis,
+     significant bladder or bowel disease, severe neuropathic pain, persistent
+     unexplained pain or major functional impairment. Red flags require urgent
+     or immediate referral, and multidisciplinary input may include
+     gynaecology, pain medicine, pelvic floor physiotherapy, urology,
+     gastroenterology and psychological support.
+
+  Q20. Which alarm features should be evaluated before attributing bowel
+       symptoms to IBS?
+  A. Weight loss, rectal bleeding and other alarm features require evaluation
+     for organic bowel disease rather than a simple label of IBS.
+     Bowel-directed management includes dietary advice, soluble fibre where
+     appropriate, regular meals, exercise, stress management, antispasmodics,
+     laxatives or antidiarrhoeals and psychological therapies, with
+     gastroenterology input for alarm features or refractory symptoms.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 35-year-old woman has recurrent abdominal pain on average 2 days
+           per week for the last 3 months, with improvement after defecation
+           and onset associated with a change in stool frequency. Symptoms
+           began 8 months ago. Which statement is correct?
+    A. She meets Rome III but not Rome IV criteria for IBS
+    B. She meets Rome IV criteria for IBS because pain occurs at least 1 day
+       per week for 3 months with 2 of 3 stool associations and onset at least
+       6 months earlier
+    C. She does not meet criteria because pain must occur daily
+    D. Rome IV requires at least 3 days per month of pain
+    E. IBS cannot be considered if symptoms have been present for 8 months
+  Answer: B
+  Explanation: Rome IV requires recurrent abdominal pain on average at least 1
+               day per week in the last 3 months, with two of three
+               associations (improvement with defecation, onset with change in
+               stool frequency or stool form) and onset at least 6 months
+               earlier. Rome III uses at least 3 days per month in the
+               preceding 3 months; the frameworks should not be mixed.
+
+  MCQ 12. A 44-year-old woman has focal lower abdominal pain that is worse on
+           sitting up and on palpation when the abdominal wall is tensed.
+           Pelvic examination and ultrasound are normal. What is the best
+           interpretation?
+    A. Visceral pelvic pain requiring laparoscopy
+    B. Somatic or musculoskeletal abdominal wall pain; assess and treat with
+       musculoskeletal or pelvic floor physiotherapy and analgesia
+    C. Chronic pelvic inflammatory disease requiring antibiotics
+    D. Neuropathic pain requiring neurectomy
+    E. Pelvic venous congestion requiring venography
+  Answer: B
+  Explanation: Pain reproducible or worsened by abdominal wall contraction is
+               a Carnett-type clue to somatic or musculoskeletal abdominal
+               wall pain rather than visceral pain. Normal pelvic examination
+               and imaging support looking for abdominal wall, pelvic floor or
+               musculoskeletal contributors rather than reflexive laparoscopy.
+
+  MCQ 13. A 40-year-old woman has chronic pelvic pain after pelvic surgery
+           with burning pain, allodynia and a neuropathic phenotype. Which
+           pharmacological option is most appropriate to consider?
+    A. Long-term escalating opioids as first-line therapy
+    B. Amitriptyline, gabapentin or pregabalin, or duloxetine, selected
+       according to pain phenotype and prescribing guidance
+    C. Routine botulinum toxin for all chronic pelvic pain
+    D. Antibiotics for presumed chronic infection
+    E. Immediate neurectomy before conservative care
+  Answer: B
+  Explanation: Neuropathic agents such as amitriptyline, gabapentin or
+               pregabalin and duloxetine may be considered in selected
+               patients according to pain phenotype and prescribing guidance;
+               the module gives no doses. Opioid-sparing multimodal care is
+               preferred, botulinum toxin is reserved for selected refractory
+               pelvic floor disorders, and neurectomy is not first-line.
+
+  MCQ 14. A 48-year-old woman has bloating, altered bowel habit and pelvic
+           discomfort. She also reports 6 kg unintentional weight loss and
+           rectal bleeding. What is the most appropriate next step?
+    A. Diagnose IBS and start antispasmodics alone
+    B. Diagnose pelvic venous congestion and arrange venography
+    C. Evaluate for organic bowel disease and involve gastroenterology rather
+       than labelling symptoms as IBS
+    D. Reassure and repeat the symptom diary in 6 months
+    E. Start a 3-6 month hormonal trial for suspected endometriosis
+  Answer: C
+  Explanation: Weight loss and rectal bleeding are alarm features that require
+               evaluation for organic bowel disease rather than a diagnosis of
+               IBS. Bowel symptoms should not be attributed to IBS until alarm
+               features have been assessed, with gastroenterology input when
+               red flags or refractory symptoms exist.
+
+  MCQ 15. A 36-year-old woman has persistent burning groin pain with a scar
+           trigger point 6 months after caesarean section; she has a clear
+           ilioinguinal distribution. What is the most appropriate initial
+           management approach?
+    A. Immediate ilioinguinal neurectomy as first-line treatment
+    B. Avoid scar trauma, consider physiotherapy and neuropathic analgesia,
+       and a local anaesthetic nerve block with or without steroid; refer if
+       refractory
+    C. Long-term opioids and avoid all physical activity
+    D. Reassurance alone because the pain is not real
+    E. Prolonged broad-spectrum antibiotics
+  Answer: B
+  Explanation: First-line care for suspected nerve entrapment avoids further
+               scar trauma and considers physiotherapy and neuropathic
+               analgesia. Image-guided or ultrasound-guided local anaesthetic
+               with or without steroid may be considered, neurectomy is not
+               first-line, and refractory cases need specialist pain or
+               peripheral nerve assessment.
 
 11. Management Flowchart
 ==============================================================================

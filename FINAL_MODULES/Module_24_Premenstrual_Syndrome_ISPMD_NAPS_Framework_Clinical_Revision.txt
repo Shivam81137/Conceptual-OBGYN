@@ -72,6 +72,70 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: rcog.org.uk - Green-top Guideline No. 48 page]
+  - "The first edition of this guideline was published in 2007. This is the
+    second edition of this guideline, published in 2016; reviewed in 2023 - an
+    update is in development."
+  - "The aim of this guideline is to review the diagnosis, classification and
+    management of PMS. In addition, the evidence for pharmacological and
+    nonpharmacological treatments is examined."
+  - "PMS encompasses a vast array of psychological symptoms such as
+    depression, anxiety, irritability, loss of confidence and mood swings.
+    There are also physical symptoms, typically bloatedness and mastalgia.
+    Four in ten women (40%) experience symptoms of PMS and of these 5-8%
+    suffer from severe PMS."
+
+[Evidence source 2: Europe PMC PMID 27378473]
+  - "Whilst professional bodies such as the Royal College and the American
+    College of Obstetricians and Gynecologists have well-established standards
+    for audit of management for most gynaecology disorders, such standards for
+    premenstrual disorders (PMDs) have yet to be developed."
+  - "The International Society of Premenstrual Disorders (ISPMD) has already
+    published three consensus papers on PMDs covering areas that include
+    definition, classification/quantification, clinical trial design and
+    management (American College Obstetricians and Gynecologists 2011; Brown
+    et al. in Cochrane Database Syst Rev 2:CD001396, 2009; Dickerson et al. in
+    Am Fam Physician 67(8):1743-1752, 2003)."
+  - "Proposed standards related to the diagnosis of PMDs identified the
+    importance of obtaining an accurate history, that a symptom diary should
+    be kept for 2 months prior to diagnosis and that symptom reporting
+    demonstrates symptoms in the premenstrual phase of the menstrual cycle and
+    relieved by menstruation."
+  - "Regarding treatment, the most important standards were the use of
+    selective serotonin reuptake inhibitors (SSRIs) as a first line treatment,
+    an evidence-based approach to treatment and that SSRI side effects are
+    properly explained to patients."
+
+[Evidence source 3: Europe PMC PMID 23624686]
+  - "The second consensus meeting of the International Society for
+    Premenstrual Disorders (ISPMD) took place in London during March 2011."
+  - "The primary goal was to evaluate the published evidence and consider the
+    expert opinions of the ISPMD members to reach a consensus on advice for
+    the management of premenstrual disorders."
+  - "Gynaecologists, psychiatrists, psychologists and pharmacologists each
+    formally presented the evidence within their area of expertise; this was
+    followed by an in-depth discussion leading to consensus recommendations."
+  - "The group discussed and agreed that careful diagnosis based on the
+    recommendations and classification derived from the first ISPMD consensus
+    conference is essential and should underlie the appropriate management
+    strategy."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -345,6 +409,55 @@ E. Severity and treatment categories
 
 F. Staging
 [SOURCE NOTE] No staging classification exists or is provided for PMS/PMDD/PME. DSM-5 and ISPMD provide diagnostic criteria, not stages.
+
+[DIAGRAM 1] Persistent or atypical premenstrual symptoms: differential and PME triage
+```
++------------------------------------------------------------------+
+| Woman reports symptoms attributed to the premenstrual phase     |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Have prospective daily ratings been recorded over at least two   |
+| cycles?                                                          |
++------------------+-------------------------------+----------------+
+                   | YES                           | NO
+                   v                               v
++---------------------------------+   +------------------------------+
+| YES: review diary for luteal    |   | NO: start daily symptom      |
+| timing, resolution with menses, |   | diary (e.g. DRS) over at     |
+| and clear or relative follicular|   | least two cycles; record     |
+| free interval; classify pattern |   | bleeding, severity, function,|
+|                                 |   | medication and life events   |
++---------------------------------+   +------------------------------+
+                 |                               |
+                 v                               v
++------------------------------------------------------------------+
+| Symptoms confined to luteal phase with clear or relative free    |
+| follicular interval?                                             |
++------------------+-------------------------------+----------------+
+                   | YES                           | NO
+                   v                               v
++---------------------------------+   +------------------------------+
+| YES: consider Core PMD or PMS;  |   | NO: consider PME or another  |
+| assess severity, function and   |   | disorder; check thyroid,     |
+| mood/safety; classify PMS vs    |   | anaemia, migraine,           |
+| PMDD by DSM-5 criteria          |   | endometriosis, perimenopause,|
+|                                 |   | sleep, medication, psych     |
++---------------------------------+   +------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Screen mood and safety: depression, anxiety, self-harm,          |
+| suicidality; screen bipolar disorder where clinically appropriate |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Do not order routine hormone levels to diagnose PMS. For PME,    |
+| treat the underlying disorder as well as cyclical worsening.     |
++------------------------------------------------------------------+
+```
 
 09. Laboratory Investigations
 ==============================================================================
@@ -694,6 +807,185 @@ Table 15C: Core PMD vs PME
 - Attribution to ISPMD, DSM-5 and NAPS is reproduced from the module source tag; no live verification was performed in this pass.
 
 END OF MODULE 24
+
+[DIAGRAM 2] Monitoring response and adverse effects of PMS/PMDD treatment
+```
++------------------------------------------------------------------+
+| Start or change treatment; review prospectively with symptom    |
+| diary, mood/safety and function                                  |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Predominantly affective symptoms treated with an SSRI?           |
++------------------+-------------------------------+----------------+
+                   | YES                           | NO
+                   v                               v
++---------------------------------+   +------------------------------+
+| YES: review nausea, sleep       |   | NO: COC or other option; if  |
+| change, sexual dysfunction,     |   | COC, screen oestrogen        |
+| activation and discontinuation |   | contraindications (VTE,      |
+| symptoms; monitor mood and      |   | migraine with aura, smoking, |
+| suicidality                      |   | hypertension); assess response|
++---------------------------------+   +------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Progestogen-only method? Review mood tolerance; can worsen mood  |
+| in some patients -> discuss alternatives if it does.             |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| GnRH analogue? For prolonged use, plan add-back therapy, monitor |
+| bone health and review hypo-oestrogenic symptoms.                |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Persistent severity or functional impairment despite first-line  |
+| care? Re-check diagnosis, adherence, comorbid mood disorder, PME |
+| and medication effects; refer to specialist.                    |
++---------------------------------+--------------------------------+
+                                  |
+                                  v
++------------------------------------------------------------------+
+| Avoid high-dose or prolonged vitamin B6; oophorectomy only       |
+| exceptional (completed fertility, MDT review, convincing prior   |
+| suppression response); hysterectomy alone does not stop cycling. |
++------------------------------------------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. Which alternative diagnoses should be considered if premenstrual
+       symptoms are atypical or persist outside the luteal phase?
+  A. Consider thyroid disease, anaemia, migraine, endometriosis,
+     perimenopause, sleep disorder, medication effects and psychiatric causes
+     such as depression, anxiety or bipolar disorder. Persistent non-cyclical
+     symptoms suggest another condition or premenstrual exacerbation rather
+     than core PMS.
+
+  Q17. What should a prospective daily symptom diary record, and what if only
+       one of two cycles shows the pattern?
+  A. A validated daily scale such as the Daily Record of Severity of Problems
+     should record bleeding days, symptom severity, functional impact,
+     medication use and relevant life events. At least two cycles are usually
+     required; if only one of two shows the pattern, an additional cycle may
+     clarify it.
+
+  Q18. What adverse effects and safety issues should be discussed before
+       starting an SSRI for PMS or PMDD?
+  A. Counsel about nausea, sleep change, sexual dysfunction, activation and
+     discontinuation symptoms, and monitor mood during treatment. Screen for
+     bipolar disorder and suicidality where clinically appropriate before
+     starting an SSRI.
+
+  Q19. What is the role of calcium and other supplements in PMS management?
+  A. Calcium and certain supplements have been studied, but product quality,
+     doses and evidence vary. Supplements are not a proven cure, should not
+     replace assessment of severe mood symptoms or functional impairment, and
+     restrictive diets without evidence should be discouraged.
+
+  Q20. How should severe mood symptoms and suicide risk be managed in a woman
+       with suspected premenstrual disorder?
+  A. Screen for depression, anxiety, self-harm and suicidality when mood
+     symptoms are severe, and screen for bipolar disorder where clinically
+     appropriate. Severe depression or suicidality needs urgent clinical or
+     mental-health assessment and a safety plan; NAPS or other support
+     resources do not replace emergency care.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. Which symptom does NOT count as one of the four core mood symptoms
+           required for the DSM-5 PMDD mood criterion?
+    A. Affective lability
+    B. Irritability or anger
+    C. Depressed mood or hopelessness
+    D. Anxiety or tension
+    E. Breast tenderness or bloating
+  Answer: E
+  Explanation: The four core mood symptoms are affective lability,
+               irritability or anger, depressed mood or hopelessness, and
+               anxiety or tension. At least one core mood symptom is required
+               for PMDD, in addition to at least five symptoms in the final
+               week before menses and functional impairment.
+
+  MCQ 12. A 24-year-old woman with prospectively confirmed premenstrual mood
+           symptoms reports passive suicidal ideation during the luteal phase.
+           What is the most appropriate initial action?
+    A. Recommend NAPS online support only and review in 6 months
+    B. Start a combined oral contraceptive without further assessment
+    C. Reassure her that symptoms are hormonal and will resolve after menses
+    D. Urgent clinical and mental-health assessment with a safety plan; do not
+       rely on support resources alone
+    E. Start high-dose vitamin B6 and repeat the diary in 3 months
+  Answer: D
+  Explanation: Severe premenstrual mood symptoms require screening for
+               depression, anxiety, self-harm and suicidality, with urgent
+               clinical or mental-health assessment and a safety plan when
+               risk is present. NAPS and other support resources do not
+               replace clinical diagnosis or emergency mental-health
+               assessment.
+
+  MCQ 13. A 31-year-old woman with PMDD smokes 10 cigarettes daily and has
+           migraine with aura. She also wants contraception. What is the most
+           appropriate management of combined oral contraceptive options?
+    A. Start a drospirenone-containing 24/4 combined pill without further
+       screening
+    B. Avoid combined oral contraceptives because migraine with aura and
+       smoking are oestrogen contraindications, and consider alternative
+       options
+    C. Start any combined pill and review only after 12 months
+    D. Combine the pill with high-dose vitamin B6 to offset risk
+    E. Refer immediately for bilateral oophorectomy
+  Answer: B
+  Explanation: Before a combined oral contraceptive, screen for oestrogen
+               contraindications and risks including VTE, migraine with aura,
+               smoking and hypertension. Drospirenone-containing 24/4 pills
+               have evidence in selected PMDD, but this patient has
+               contraindications, so alternative management should be
+               discussed.
+
+  MCQ 14. A 28-year-old woman started a progestogen-only method for
+           premenstrual symptoms and reports that her mood symptoms have
+           worsened. What is the most appropriate next step?
+    A. Continue unchanged for 12 months because progestogens never affect mood
+    B. Review mood tolerance and discuss alternative treatments because
+       progestogen-only methods can worsen mood in some patients
+    C. Add high-dose vitamin B6 and continue indefinitely
+    D. Proceed to bilateral oophorectomy
+    E. Start long-term opioids for mood symptoms
+  Answer: B
+  Explanation: A progestogen-only method may help some patients but can worsen
+               mood symptoms in others. Review mood tolerance and discuss
+               alternatives if mood worsens; the source gives no specific drug
+               dose or schedule.
+
+  MCQ 15. Which statement best describes NAPS in the management of
+           premenstrual disorders?
+    A. NAPS is a diagnostic test that confirms PMDD
+    B. NAPS replaces prospective symptom diaries and clinical assessment
+    C. NAPS is an emergency mental-health service for suicidal patients
+    D. NAPS is a patient-support and information organisation that helps
+       tracking and treatment choices but does not replace clinical diagnosis
+       or emergency mental-health assessment
+    E. NAPS is a surgical pathway for bilateral oophorectomy
+  Answer: D
+  Explanation: NAPS (National Association for Premenstrual Syndrome) is a
+               patient-support and information organisation that helps
+               patients track symptoms, understand treatment choices and seek
+               care. It does not replace clinical diagnosis, prospective
+               assessment or emergency mental-health assessment.
 
 11. Management Flowchart
 ==============================================================================

@@ -76,6 +76,55 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: Europe PMC PMID 40744042]
+  - "In 2023, based on advances in the understanding of the pathological and
+    molecular features of endometrial carcinoma, an updated International
+    Federation of Gynaecology and Obstetrics (FIGO) staging system was
+    published, aiming to better define prognostic groups and identify relevant
+    treatment subgroups by including factors reflecting tumour biology
+    (histological subtypes, lymphovascular space invasion, and molecular
+    classification) alongside refinements of anatomical factors (peritoneal
+    carcinomatosis and lymph node metastasis)."
+  - "As part of its mission to improve the quality of care for people with
+    gynaecological cancers, the European Society of Gynaecological Oncology
+    (ESGO), European Society for Radiotherapy and Oncology (ESTRO), and the
+    European Society of Pathology (ESP) updated the ESGO-ESTRO-ESP
+    evidence-based guidelines published in 2021 by incorporating this revised
+    FIGO staging and the large body of new evidence addressing the management
+    of endometrial carcinoma."
+  - "The development process of these guidelines was based on a systematic
+    literature review and critical appraisal process involving an
+    international multidisciplinary development group consisting of 30 experts
+    from relevant disciplines (gynaecological oncology, radiation oncology,
+    medical oncology, and pathology)."
+  - "These guidelines comprehensively cover diagnosis, management, follow-up,
+    and patient education."
+
+[Evidence source 2: Europe PMC PMID 41494219]
+  - "Efforts should always focus on providing optimal available care."
+  - "In the absence of key resources, the primary effort should be directed
+    toward consulting and referring patients to other facilities that provide
+    better conditions."
+  - "These resource-stratified guidelines focus on achieving the best patient
+    outcomes, with alternative management strategies based on expert opinions
+    in areas with limited evidence."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -464,6 +513,72 @@ H. SLN mapping checklist (process classification)
 8. Mapping laterality and node sites documented.
 [SOURCE NOTE]
 
+[DIAGRAM 1] Adnexal mass diagnostic classification from IOTA Simple Rules to ADNEX
+```
+       +----------------------------------------------------+
+       | Adnexal mass detected: is it fully assessed by an   |
+       | expert sonographer using IOTA terminology?          |
+       +-------------+--------------------------+------------+
+                     | NO                       | YES
+                     v                          v
+    +---------------------------+  +---------------------------+
+    | Refer for expert          |  | Define the clinical       |
+    | ultrasound; do not force  |  | question before imaging   |
+    | a category                |  +-------------+-------------+
+    +---------------------------+                |
+                                               v
+       +----------------------------------------------------+
+       | Apply IOTA Simple Rules: count B1-B5 and M1-M5      |
+       +------+-------------------+-------------------+------+
+              |                   |                   |
+              v                   v                   v
+ +----------------------+  +----------------------+  +----------------------+
+ | >=1 B, no M          |  | >=1 M, no B          |  | Both B and M,        |
+ | BENIGN               |  | MALIGNANT            |  | or neither           |
+ | Follow benign        |  | Refer to             |  | INCONCLUSIVE         |
+ | pathway; interpret   |  | gynaecological       |  +----------+-----------+
+ | with clinical        |  | oncology             |             |
+ | findings             |  +----------------------+             v
+ +----------------------+                          +----------------------+
+                                                   | Do NOT force into    |
+                                                   | benign; expert       |
+                                                   | ultrasound, ADNEX    |
+                                                   | or MRI               |
+                                                   +----------+-----------+
+                                                              |
+                                                              v
+                                                   +----------------------+
+                                                   | ADNEX inputs: age,   |
+                                                   | centre type, lesion  |
+                                                   | and solid-component  |
+                                                   | diameter, papillary  |
+                                                   | count, >10 locules,  |
+                                                   | acoustic shadows,    |
+                                                   | ascites, optional    |
+                                                   | CA-125               |
+                                                   +----------+-----------+
+                                                              |
+                                                              v
+                                                   +----------------------+
+                                                   | Probabilities for    |
+                                                   | benign, borderline,  |
+                                                   | stage I, stage II-IV |
+                                                   | and secondary        |
+                                                   | metastatic tumour;   |
+                                                   | NOT histological      |
+                                                   | diagnosis            |
+                                                   +----------+-----------+
+                                                              |
+                                                              v
+                                                   +----------------------+
+                                                   | 10% threshold often  |
+                                                   | used in referral     |
+                                                   | discussions; follow  |
+                                                   | local guidance and   |
+                                                   | correlate clinically |
+                                                   +----------------------+
+```
+
 09. Laboratory Investigations
 ==============================================================================
 
@@ -837,6 +952,211 @@ F. Source references named in the source material (not independently re-verified
 - [No other trial names, numerical performance data, citation years, URLs or DOIs are present in the source material for this module.]
 
 END OF MODULE 12
+
+[DIAGRAM 2] PIFU eligibility, safety-net activation and return to scheduled care
+```
+       +----------------------------------------------------+
+       | Survivor after primary treatment: consider PIFU or  |
+       | supported self-management                            |
+       +-------------------------+--------------------------+
+                                 |
+                                 v
+       +----------------------------------------------------+
+       | All eligibility questions YES?                      |
+       | 1 treatment complete, no maintenance or trial       |
+       |   schedule                                          |
+       | 2 clinically well, no active disease or toxicity    |
+       | 3 can recognise warning symptoms and access service |
+       | 4 shared decision and informed agreement            |
+       +-------------+----------------------------+----------+
+                     | NO                         | YES
+                     v                            v
+    +---------------------------+  +---------------------------+
+    | NOT PIFU now: scheduled   |  | Establish safety net:     |
+    | specialist review; state  |  | named contact, written    |
+    | reason (vulvar cancer is  |  | symptom list, response    |
+    | not suitable; high or     |  | time expectations, rapid  |
+    | uncertain risk, active    |  | re-entry pathway          |
+    | toxicity, trial, barriers,|  +-------------+-------------+
+    | or patient preference)    |                |
+    +---------------------------+                v
+                                  +---------------------------+
+                                  | Patient contacts team with|
+                                  | symptom or concern        |
+                                  +-------------+-------------+
+                                                |
+                                                v
+                                  +---------------------------+
+                                  | Named oncology team       |
+                                  | triages onset and severity|
+                                  | reviews cancer/treatment, |
+                                  | examines if indicated,    |
+                                  | arranges targeted tests   |
+                                  +-------------+-------------+
+                                                |
+                            +-------------------+-------------------+
+                            |                                       |
+                            v                                       v
+               +---------------------------+   +---------------------------+
+               | Recurrence or second      |   | No recurrence suspected:  |
+               | primary suspected?        |   | manage symptom, document  |
+               | Targeted imaging and      |   | contact and plan; reassess|
+               | histological confirmation |   | if symptoms persist       |
+               | when biopsy feasible      |   +---------------------------+
+               +-------------+-------------+
+                             |
+                             v
+               +---------------------------+
+               | Document contact, findings|
+               | and next step; return to  |
+               | scheduled care if risk,   |
+               | toxicity, capability or   |
+               | preference changes        |
+               +---------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. What is the clinical status and main limitations of miR-21, miR-34a and
+       miR-29 as biomarkers?
+  A. All three remain investigational biomarkers, and no single miRNA
+     signature is universally validated for routine screening. Expression
+     varies by specimen type (tissue, blood, exosomes), assay platform and
+     normalisation, and association does not prove causation.
+
+  Q17. What is sentinel lymph-node ultrastaging, and how should isolated
+       tumour cells be interpreted?
+  A. Ultrastaging is enhanced pathological assessment using additional serial
+     sections and immunohistochemistry when appropriate to detect low-volume
+     nodal metastases. Isolated tumour cells are single cells or small
+     clusters up to 0.2 mm or a very low cell count, and their significance
+     varies by tumour type and stage, so they should not automatically be
+     equated with macrometastatic nodal disease.
+
+  Q18. Which endometrial ultrasound findings or clinical factors should prompt
+       endometrial sampling or hysteroscopy?
+  A. Persistent or recurrent postmenopausal bleeding, obesity, unopposed
+     oestrogen, tamoxifen, Lynch syndrome, a focal lesion or inadequate
+     visualisation should prompt sampling or hysteroscopy. A thin, clearly
+     visualised endometrium lowers the probability of cancer but does not
+     replace histology when sampling is indicated.
+
+  Q19. What is the role of indocyanine green (ICG) in sentinel lymph-node
+       mapping?
+  A. ICG is a fluorescent dye visualised with near-infrared imaging and is
+     injected cervically at multiple sites or quadrants with superficial and
+     deep components according to protocol. Bilateral mapping is the goal, and
+     all suspicious or enlarged nodes must be removed regardless of mapping.
+
+  Q20. How is follow-up organised for ovarian cancer survivors, and when might
+       PIFU be considered?
+  A. There is no single evidence-based schedule for every patient; review is
+     commonly more frequent in the first years with intervals widening over
+     time, and routine examination alone may be insufficient to detect
+     recurrence in some contexts. ESGO/ESMO guidance does not support routine
+     PIFU for all ovarian cancer patients, although selected clinically well
+     patients with low-grade early ovarian cancer may be considered with full
+     safety-net support.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 44-year-old woman has an adnexal mass assessed by an expert
+           sonographer as a smooth multilocular tumour smaller than 100 mm
+           with a largest solid component of 5 mm, no papillary projections,
+           no ascites and colour score 1. How should this mass be classified
+           using IOTA Simple Rules?
+    A. Malignant, because any solid component is an M feature
+    B. Inconclusive, because a solid component makes the rules contradictory
+    C. Benign, because B2 and B4 features are present with no M features
+    D. Stage I invasive cancer until ADNEX proves otherwise
+    E. Secondary metastatic tumour
+  Answer: C
+  Explanation: A solid component smaller than 7 mm is the benign feature B2,
+               and a smooth multilocular tumour smaller than 100 mm is B4;
+               colour score 1 is B5. At least one B feature and no M feature
+               classifies the mass as benign under IOTA Simple Rules.
+
+  MCQ 12. A 58-year-old woman has two episodes of postmenopausal bleeding over
+           3 months. Transvaginal ultrasound shows a thin, clearly visualised
+           endometrium. What is the most appropriate next step?
+    A. Discharge her because the endometrium is thin
+    B. Repeat the ultrasound in 5 years
+    C. Arrange endometrial sampling or hysteroscopy according to the clinical
+       pathway
+    D. Start hormone replacement therapy and review in 1 year
+    E. Check CA-125 only
+  Answer: C
+  Explanation: Persistent or recurrent postmenopausal bleeding requires
+               further evaluation even if one thickness measurement is
+               reassuring. A thin, clearly visualised endometrium lowers the
+               probability of cancer but does not replace endometrial sampling
+               or hysteroscopy when indicated.
+
+  MCQ 13. A surgical team is preparing sentinel lymph-node mapping for a woman
+           with early cervical cancer using indocyanine green. Which technique
+           best describes correct tracer use?
+    A. A single intravenous bolus immediately before surgery
+    B. Cervical injection at multiple sites or quadrants with superficial and
+       deep components, with near-infrared visualisation
+    C. Oral administration on the morning of surgery
+    D. Intradermal injection into the vulva only
+    E. Subcutaneous injection into the abdomen away from the tumour
+  Answer: B
+  Explanation: ICG is injected cervically at multiple sites or quadrants with
+               superficial and deep components according to protocol and is
+               visualised using near-infrared imaging. Bilateral mapping is
+               the goal, and all suspicious or enlarged nodes are removed
+               regardless of mapping.
+
+  MCQ 14. A 66-year-old woman with recurrent high-grade serous ovarian cancer
+           is receiving maintenance therapy and has grade 2 peripheral
+           neuropathy that requires ongoing review. She asks whether she can
+           switch to patient-initiated follow-up (PIFU). What is the most
+           appropriate response?
+    A. PIFU is suitable because she has completed primary treatment
+    B. PIFU is suitable provided she has a named contact
+    C. She is not currently suitable for PIFU; continue scheduled specialist
+       review because of maintenance treatment and active toxicity
+    D. She is unsuitable only because she is over 65 years old
+    E. PIFU should replace her maintenance therapy
+  Answer: C
+  Explanation: Factors against PIFU include active or maintenance treatment
+               and unresolved toxicity or late effects needing scheduled
+               assessment. High or uncertain recurrence risk, clinical-trial
+               follow-up, access or cognitive barriers, and patient preference
+               for scheduled review are also relevant; PIFU does not replace
+               ongoing treatment.
+
+  MCQ 15. Sentinel lymph-node ultrastaging in a woman with early cervical
+           cancer shows isolated tumour cells only, measuring 0.1 mm. Which
+           statement is most appropriate?
+    A. This is a macrometastasis requiring the same classification as a
+       deposit greater than 2 mm
+    B. Isolated tumour cells are defined as up to 0.2 mm or a very low cell
+       count, and their clinical significance varies by tumour type and stage
+       so they should not automatically be equated with macrometastatic nodal
+       disease
+    C. This is a micrometastasis because it measures more than 0.2 mm
+    D. Ultrastaging findings should be ignored when planning adjuvant
+       treatment
+    E. A 0.1 mm deposit always mandates completion lymphadenectomy regardless
+       of tumour type
+  Answer: B
+  Explanation: Isolated tumour cells are single cells or small clusters up to
+               0.2 mm or a very low cell count according to pathology
+               criteria. Their significance differs by tumour type and stage
+               and should be integrated with histology, grade, LVSI, stage and
+               molecular class rather than equated automatically with
+               macrometastatic disease.
 
 11. Management Flowchart
 ==============================================================================

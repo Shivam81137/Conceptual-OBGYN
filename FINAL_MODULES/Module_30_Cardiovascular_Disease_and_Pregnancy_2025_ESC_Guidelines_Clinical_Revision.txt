@@ -108,6 +108,27 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: Europe PMC PMID 40878294]
+  - Bibliographic record retrieved (Eur Heart J, 2025; DOI
+    10.1093/eurheartj/ehaf193; PMID 40878294); no abstract is indexed in the
+    retrieved Europe PMC record.
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -643,6 +664,55 @@ C) [SOURCE NOTE].
 Do not mix mWHO 2.0 (2025 ESC, five groups) with older four-class mWHO or with
 other models (for example CARPREG II or ZAHARA) when quoting risk; specify which
 system is being used [SOURCE NOTE / CLINICAL EXPLANATION].
+
+[DIAGRAM 1] 2025 ESC Risk Classification and Class IV Decision Pathway
+```
++------------------------------------------------------------+
+| Woman of childbearing age with known or suspected CVD      |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Preconception/early pregnancy assessment: history, ECG,    |
+| TTE, BNP/NT-proBNP if HF of any aetiology (IIa, B);        |
+| aortic imaging (CT/CMR) if aortopathy; genetic counselling |
+| if inherited CVD (I, C)                                    |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Assign mWHO 2.0 class (I / II / II-III / III / IV)         |
+| and apply CARPREG II-derived modifiers                     |
++------------------+-----------------------------+-----------+
+                   |                             |
+        Class I/II |                             | Class II-III or above
+                   v                             v
++-----------------------------------+  +---------------------+
+| No Pregnancy Heart Team required; |  | Pregnancy Heart Team|
+| local hospital delivery;          |  | (I, C) pre-pregnancy|
+| regular counselling if class II   |  | through postpartum  |
++------------------+----------------+  +----------+----------+
+                   |                                |
+                   +----------------+----------------+
+                                    v
++------------------------------------------------------------+
+| Any class IV feature? EF <30% or NYHA III/IV, PAH,         |
+| Eisenmenger, vascular EDS, severe MS/symptomatic AS       |
++------------------+-----------------------------+-----------+
+                   | YES                         | NO
+                   v                             v
++-----------------------------------+  +---------------------+
+| Team counselling; shared decision |  | Continue risk-based |
+| on continuing vs termination with |  | surveillance by     |
+| psychological support (I, C)      |  | class and lesion    |
++------------------+----------------+  +----------+----------+
+                   |                                |
+                   +----------------+----------------+
+                                    v
++------------------------------------------------------------+
+| Document plan: surveillance schedule, medications,        |
+| delivery location/timing, anticoagulation plan, postpartum|
+| review and lactation plan                                  |
++------------------------------------------------------------+
+```
 
 09. Laboratory Investigations
 ==============================================================================
@@ -1390,6 +1460,197 @@ Additional pearls [SOURCE NOTE]
     A. 34 weeks   B. 36 weeks   C. 39 weeks   D. 41 weeks
     Answer: C. Routine induction prior to 39 weeks is not recommended in
     stable CVD (class III).
+
+[DIAGRAM 2] Cardiovascular Drug Safety and Monitoring Pathway in Pregnancy
+```
++------------------------------------------------------------+
+| Pregnant woman with CVD: review all cardiovascular drugs   |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Heart failure / LV impairment?                             |
++------------------+-----------------------------+-----------+
+                   | YES                         | NO
+                   v                             v
++-----------------------------------+  +---------------------+
+| STOP ACE-I, ARB, ARNI, MRA,       |  | Assess lesion-      |
+| ivabradine and SGLT2 inhibitors   |  | specific therapy    |
+| (class III, C)                    |  | (see below)         |
++------------------+----------------+  +----------+----------+
+                   |                                |
+                   v                                |
++-----------------------------------+               |
+| Continue beta-blocker (not        |               |
+| atenolol) with fetal growth       |               |
+| monitoring (class IIa)            |               |
++------------------+----------------+               |
+                   |                                |
+                   +----------------+----------------+
+                                    v
++------------------------------------------------------------+
+| Mechanical valve / high thrombosis risk on VKA?            |
++------------------+-----------------------------+-----------+
+                   | YES                         | NO
+                   v                             v
++-----------------------------------+  +---------------------+
+| INR weekly or at least every      |  | On therapeutic LMWH?|
+| 2 weeks; switch to LMWH or IV UFH |  | Check peak anti-Xa  |
+| at 36 weeks or 2 weeks before     |  | and review clinical |
+| planned delivery (I, C)           |  | status as needed    |
++------------------+----------------+  +----------+----------+
+                   |                                |
+                   +----------------+----------------+
+                                    v
++------------------------------------------------------------+
+| Aortopathy (Marfan/HTAD/BAV): strict BP control;           |
+| beta-blocker throughout pregnancy and postpartum;          |
+| celiprolol in vascular EDS; echo every 4-12 weeks if       |
+| class III/IV until 6 months postpartum                     |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| PPCM: HF therapy >=12 months after complete LV recovery;   |
+| bromocriptine only with at least prophylactic LMWH;        |
+| counsel recurrence even if LVEF >50%                       |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Lactation: review all drugs; stop breastfeeding 24 h after |
+| IV gadolinium (IIa); continue nadolol/propranolol in       |
+| LQTS/CPVT; avoid ERA, riociguat, selexipag in PAH          |
++------------------------------------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. What changed in the 2025 ESC guideline regarding antibiotic prophylaxis
+       for endocarditis at delivery?
+  A. Prophylaxis was previously not recommended (class III) but may now be
+     considered in women at high risk (class IIb), such as those with a
+     prosthetic valve, prior endocarditis or a transplant with a valve defect.
+
+  Q17. Why are adverse pregnancy outcomes (APOs) important after delivery in
+       the 2025 ESC guideline?
+  A. APOs such as hypertensive disorders, preterm birth, gestational diabetes
+     and fetal growth restriction are markers of future maternal
+     cardiovascular risk rather than a diagnosis of cardiac disease. After an
+     APO, cardiovascular risk assessment, counselling and healthy lifestyle
+     advice are recommended (class I, level B).
+
+  Q18. How long should pregnancy be postponed after heart transplantation, and
+       how are immunosuppressant levels monitored?
+  A. Pregnancy should be postponed for at least 1 year after transplantation.
+     Immunosuppressant levels are checked every 4 weeks to week 32, every 2
+     weeks to week 36, then weekly and for 6-12 months postpartum.
+
+  Q19. What blood pressure targets and drugs are recommended for hypertension
+       in pregnancy with cardiovascular disease?
+  A. The target is systolic BP <140 and diastolic BP <90 mmHg (class I, B).
+     Severe hypertension may be treated with IV labetalol, urapidil or
+     nicardipine, or oral short-acting nifedipine or methyldopa, with IV
+     hydralazine second-line.
+
+  Q20. What are the key resuscitation points for cardiac arrest in a pregnant
+       woman?
+  A. Start continuous manual left uterine displacement from 20 weeks of
+     gestation to relieve aortocaval compression. Establish IV access above
+     the diaphragm and do not withhold any resuscitation drugs for fear of
+     teratogenicity.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 30-year-old woman with a mechanical mitral valve is in labour and
+           plans a vaginal delivery. According to the 2025 ESC guideline, what
+           is the recommendation for antibiotic prophylaxis against
+           endocarditis at delivery?
+    A. It is not recommended for any woman (class III)
+    B. It is mandatory for all women with cardiac disease
+    C. It may be considered in high-risk women such as those with a prosthetic
+       valve, prior endocarditis or a transplant with a valve defect (class
+       IIb)
+    D. It should be given only before caesarean delivery
+    E. It should be given only to women receiving warfarin
+  Answer: C
+  Explanation: The 2025 ESC guideline changed the recommendation from class
+               III to class IIb: antibiotic prophylaxis may be considered at
+               delivery in high-risk women, including those with prosthetic
+               valves, prior endocarditis or transplantation with a valve
+               defect. It is not routine for every woman with cardiac disease.
+
+  MCQ 12. A woman at 24 weeks of gestation suffers a cardiac arrest. Which
+           action is recommended according to the 2025 ESC guideline?
+    A. Withhold resuscitation drugs until after delivery because of
+       teratogenicity
+    B. Start continuous manual left uterine displacement and establish IV
+       access above the diaphragm
+    C. Tilt the whole patient to the left lateral position to relieve
+       aortocaval compression
+    D. Delay standard resuscitation until the Pregnancy Heart Team arrives
+    E. Use only oral drugs to avoid fetal exposure
+  Answer: B
+  Explanation: The guideline recommends continuous manual left uterine
+               displacement from 20 weeks of gestation and IV access above the
+               diaphragm. No resuscitation drugs should be withheld for
+               concerns about teratogenicity.
+
+  MCQ 13. A 32-year-old woman with a mechanical mitral valve becomes pregnant
+           and remains on a vitamin K antagonist. Which feature places her at
+           high thrombosis risk and which monitoring is required for LMWH if
+           used?
+    A. Sinus rhythm and normal LV function; no monitoring required
+    B. Right-sided valve only; INR can be checked every 3 months
+    C. Mitral replacement, atrial fibrillation, poor LV function or prior
+       thrombosis; LMWH only with anti-Xa monitoring
+    D. Older-generation valve; aspirin alone is sufficient
+    E. Smoking; anti-Xa monitoring is unnecessary
+  Answer: C
+  Explanation: High thrombosis risk markers include right-sided valves, mitral
+               replacement, atrial fibrillation, poor LV function, prior
+               thrombosis, valve dysfunction or stenosis, older-generation
+               valves and smoking. LMWH should be used only with anti-Xa
+               monitoring, and INR is checked weekly or at least every 2
+               weeks.
+
+  MCQ 14. A 28-year-old woman with a heart transplant wants to conceive. What
+           is the recommended minimum interval after transplantation, and how
+           should immunosuppressant levels be monitored?
+    A. Conceive immediately; monitor levels once per trimester
+    B. Postpone pregnancy for at least 1 year; check levels every 4 weeks to
+       week 32, every 2 weeks to week 36, then weekly and for 6-12 months
+       postpartum
+    C. Postpone pregnancy for 5 years; levels are not required during
+       pregnancy
+    D. Postpone until 6 months; check levels only postpartum
+    E. No delay is needed if graft function is normal
+  Answer: B
+  Explanation: The 2025 ESC guideline advises postponing pregnancy for at
+               least 1 year after heart transplantation. Immunosuppressant
+               levels are checked every 4 weeks to week 32, every 2 weeks to
+               week 36, then weekly and for 6-12 months postpartum.
+
+  MCQ 15. A woman with known cardiovascular disease is 30 weeks pregnant and
+           has severe hypertension at 170/112 mmHg. Which is an appropriate
+           treatment option?
+    A. IV hydralazine as the first-line agent
+    B. IV labetalol, urapidil or nicardipine, or oral short-acting nifedipine
+       or methyldopa
+    C. ACE inhibitor plus an ARB
+    D. SGLT2 inhibitor
+    E. No treatment unless BP exceeds 180/120 mmHg
+  Answer: B
+  Explanation: Severe hypertension may be treated with IV labetalol, urapidil
+               or nicardipine, or oral short-acting nifedipine or methyldopa;
+               IV hydralazine is second-line. The target BP in pregnancy with
+               cardiovascular disease is systolic <140 and diastolic <90 mmHg.
 
 11. Management Flowchart
 ==============================================================================

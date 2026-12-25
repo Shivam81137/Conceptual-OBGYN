@@ -1,0 +1,175 @@
+{
+  "module": "22",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] ERAS preoperative fasting and aspiration-risk assessment",
+      "lines": [
+        "+------------------------------------------------------------------+",
+        "| Elective gynaecological-oncology surgery: assess before fasting  |",
+        "+---------------------------------+--------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+------------------------------------------------------------------+",
+        "| High aspiration risk or exception present? Delayed gastric       |",
+        "| emptying, bowel obstruction, severe reflux, pregnancy in some    |",
+        "| cases, emergency surgery, gastroparesis or other high-risk state |",
+        "+------------------+-------------------------------+----------------+",
+        "                   | YES                           | NO",
+        "                   v                               v",
+        "+---------------------------------+   +------------------------------+",
+        "| YES: individualise fasting;     |   | NO: suitable elective adult; |",
+        "| involve anaesthesia; follow     |   | clear fluids until 2 h before|",
+        "| local anaesthetic policy;       |   | anaesthesia; light meal or   |",
+        "| aspiration risk overrides       |   | non-human milk at least 6 h; |",
+        "| routine schedule                |   | fatty/fried/meat 8 h or more |",
+        "+---------------------------------+   +------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+------------------------------------------------------------------+",
+        "| Carbohydrate drink planned in a suitable elective adult?         |",
+        "+------------------+-------------------------------+----------------+",
+        "                   | YES                           | NO",
+        "                   v                               v",
+        "+---------------------------------+   +------------------------------+",
+        "| YES: assess diabetes,           |   | NO: continue routine ERAS    |",
+        "| gastroparesis and aspiration    |   | fasting schedule and local   |",
+        "| risk before giving the drink;   |   | anaesthetic policy           |",
+        "| omit if any concern             |   |                              |",
+        "+---------------------------------+   +------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+------------------------------------------------------------------+",
+        "| ERAS is a whole perioperative pathway, not merely short fasting;  |",
+        "| aspiration risk overrides the standard fasting schedule.          |",
+        "+------------------------------------------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Bricker ileal conduit: postoperative monitoring and complications",
+      "lines": [
+        "+------------------------------------------------------------------+",
+        "| Bricker ileal conduit: monitor urine output, renal function,     |",
+        "| electrolytes and stoma viability                                 |",
+        "+---------------------------------+--------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+------------------------------------------------------------------+",
+        "| Red flag: fever, flank pain, reduced conduit output or rising    |",
+        "| creatinine?                                                      |",
+        "+------------------+-------------------------------+----------------+",
+        "                   | YES                           | NO",
+        "                   v                               v",
+        "+---------------------------------+   +------------------------------+",
+        "| YES: evaluate promptly for      |   | NO: continue monitoring and  |",
+        "| obstruction or leak; check      |   | stoma care education; watch  |",
+        "| renal function, electrolytes    |   | for early and late           |",
+        "| and imaging as indicated        |   | complications                |",
+        "+---------------------------------+   +------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+------------------------------------------------------------------+",
+        "| Early complications: urine leak, ileus, bowel anastomotic leak,   |",
+        "| wound infection, stoma ischaemia/retraction, ureteroileal leak   |",
+        "+---------------------------------+--------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+------------------------------------------------------------------+",
+        "| Late complications: ureteroenteric stricture, hydronephrosis,     |",
+        "| recurrent infection, stones, parastomal hernia, stomal stenosis,  |",
+        "| renal function decline and metabolic acidosis                    |",
+        "+---------------------------------+--------------------------------+",
+        "                                  |",
+        "                                  v",
+        "+------------------------------------------------------------------+",
+        "| Life-long follow-up: stoma care and appliance fitting; monitor   |",
+        "| renal function and electrolytes for metabolic acidosis; involve  |",
+        "| renal or urology services if acidosis or renal decline.          |",
+        "+------------------------------------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "What collection-size bands are taught as a memory aid for pelvic abscess, and what is the key caveat?",
+      "a": "Below 2 cm, antibiotics alone may sometimes suffice; about 2-7 cm, antibiotics plus image-guided drainage may be considered; above 7 cm, drainage or operative consideration is often needed. These are memory aids only: any size with sepsis or a leak needs source control, and clinical stability, accessibility and response determine management."
+    },
+    {
+      "q": "Which complications are late rather than early after a Bricker ileal conduit?",
+      "a": "Late complications include ureteroenteric stricture, hydronephrosis, recurrent infection, stones, parastomal hernia, stomal stenosis, renal function decline and metabolic acidosis. Early complications include urine leak, ileus, bowel anastomotic leak, wound infection, stoma ischaemia or retraction and ureteroileal leak."
+    },
+    {
+      "q": "What does a full ERAS pathway include beyond short fasting?",
+      "a": "ERAS includes preoperative counselling, nutrition optimisation, multimodal analgesia, minimally invasive surgery where appropriate, normothermia, early mobilisation, early feeding and avoidance of unnecessary tubes or drains. It is a coordinated perioperative pathway that reduces surgical stress, complications and length of stay, not merely shorter fasting."
+    },
+    {
+      "q": "Which anatomical changes may trigger adaptive radiotherapy, and which organs at risk are relevant in pelvic radiotherapy?",
+      "a": "Adaptive RT may be triggered by tumour regression, bladder or rectal filling changes, weight loss or organ movement, with re-planning online during a session or offline between sessions. Organs at risk include bowel, bladder, rectum, kidneys and bone marrow, and planning and organ-at-risk constraints remain mandatory on every platform."
+    },
+    {
+      "q": "What toxicities should be monitored during carboplatin-based therapy, and how do targeted agents differ?",
+      "a": "Cytotoxic toxicities include myelosuppression, peripheral neuropathy (notably with taxanes and platinum), mucositis, nausea and organ-specific toxicity. Targeted agents may cause immune-mediated, infusion-related, target-related or off-target toxicities, and renal or hepatic dysfunction can alter exposure to either type of therapy. Before each cycle, review renal function, blood counts and toxicity per institutional protocol."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A 58-year-old woman develops a high-output milky drain after para-aortic lymphadenectomy. Fluid triglyceride is elevated and infection, urine and enteric leak have been excluded. She remains high output despite a low-fat medium-chain triglyceride diet, dietetic review and enteral support. Which is the most appropriate next consideration?",
+      "options": [
+        "A. Stop all dietary modification and resume a normal-fat diet",
+        "B. Urgent CT-guided drainage of a presumed lymphocele",
+        "C. Consider octreotide in selected persistent cases and, if refractory, lymphangiography with embolisation or operative ligation of the leaking channel",
+        "D. Start long-term total parenteral nutrition alone without further reassessment",
+        "E. Treat empirically for pelvic abscess with antibiotics alone"
+      ],
+      "answer": "C",
+      "explanation": "After confirmation and exclusion of mimics, a low-fat MCT diet with dietetic support is first-line; high-output or persistent leaks may need enteral nutrition or TPN. Octreotide may be considered in selected persistent cases, and refractory leaks may require lymphangiography with embolisation or operative ligation."
+    },
+    {
+      "stem": "Six months after cystectomy and Bricker ileal conduit, a woman has recurrent urinary infection and hydronephrosis. Which is the most likely late complication?",
+      "options": [
+        "A. Ileus",
+        "B. Stoma ischaemia",
+        "C. Wound infection",
+        "D. Ureteroenteric stricture",
+        "E. Urine leak"
+      ],
+      "answer": "D",
+      "explanation": "Ureteroenteric stricture with hydronephrosis is a late complication of the Bricker conduit, along with stones, recurrent infection, parastomal hernia, stomal stenosis, renal function decline and metabolic acidosis. Ileus, stoma ischaemia, wound infection and urine leak are early complications."
+    },
+    {
+      "stem": "A 70-year-old woman with a bowel obstruction is booked for elective gynaecological-oncology surgery. She has no other aspiration risk factors. What is the most appropriate fasting plan?",
+      "options": [
+        "A. Clear fluids until 2 hours and light meal until 6 hours as for standard ERAS",
+        "B. Clear fluids until 2 hours, light meal until 6 hours and carbohydrate drink routinely",
+        "C. Individualise fasting and involve anaesthesia; aspiration risk and bowel obstruction override the standard ERAS schedule",
+        "D. Fast for 8 hours only because she is elderly",
+        "E. Give a carbohydrate drink without assessing aspiration risk"
+      ],
+      "answer": "C",
+      "explanation": "Bowel obstruction, delayed gastric emptying, significant reflux and other high-risk states require individualised fasting and local anaesthetic guidance. Standard clear-fluid and light-meal intervals apply to appropriately selected elective adults, and aspiration risk overrides the routine schedule."
+    },
+    {
+      "stem": "A 38-year-old woman has burning pain and dysaesthesia over the left groin and suprapubic region 6 months after caesarean section. Coughing and hip extension aggravate the pain, and there is a trigger point near the scar. Which diagnosis and diagnostic support are most appropriate?",
+      "options": [
+        "A. Residual ovary syndrome; hormonal assessment",
+        "B. Ilioinguinal or iliohypogastric nerve entrapment; a local anaesthetic nerve block can support the diagnosis",
+        "C. Pelvic abscess; CT-guided drainage",
+        "D. Ureteric injury; CT urogram",
+        "E. Chylous leak; fluid triglyceride"
+      ],
+      "answer": "B",
+      "explanation": "Burning pain, dysaesthesia and radiating pain in the groin, labia or upper medial thigh after lower abdominal surgery suggest ilioinguinal or iliohypogastric entrapment, often with a scar trigger point or Tinel-like response. A local anaesthetic nerve block can support the diagnosis when a clear nerve distribution is suspected."
+    },
+    {
+      "stem": "A 52-year-old woman has watery vaginal leakage, flank pain and rising creatinine 5 days after radical hysterectomy. What is the most appropriate next step?",
+      "options": [
+        "A. Treat as simple urinary tract infection and repeat urinalysis in 2 weeks",
+        "B. Diagnose lymphocele and observe with ultrasound",
+        "C. Treat as ureteric injury until proved otherwise; obtain CT urogram and cystoscopy or retrograde studies with urology input",
+        "D. Start a low-fat MCT diet and monitor drain output",
+        "E. Reassure and perform pelvic floor physiotherapy"
+      ],
+      "answer": "C",
+      "explanation": "Postoperative watery vaginal leakage, flank pain, fever, urinoma, ileus or rising creatinine suggests ureteric injury until proved otherwise. CT urogram, cystoscopy or retrograde studies and specialist urology input are required; do not dismiss the presentation as simple urinary infection."
+    }
+  ]
+}

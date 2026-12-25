@@ -296,6 +296,16 @@ pre.diagram {
 <p>Items not independently verified in this pass (pending):</p>
 <ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
 <p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+<h3>Verified evidence synthesis (retrieved-source level)</h3>
+<p>Access date: original source list retrieved 2026-12-24; abstract/page-level content below retrieved 2026-12-25.</p>
+<p>Quotations below are verbatim excerpts from material actually returned by the sources listed in the Evidence verification record above (source numbers match that list). Punctuation and spacing are normalized to ASCII; [sic] marks a typographical error on the retrieved page; &quot;...&quot; marks an excerpt cut. This is retrieved abstract- or page-level evidence: it adds source-backed context and does not replace full-text line-by-line verification.</p>
+<p>[Evidence source 1: Europe PMC PMID 34314129]</p>
+<ul class="clinical-list"><li>&quot;This WHO and HRP guideline is designed to help countries make faster progress, more equitably, on the screening and treatment of cervical cancer.&quot;</li><li>&quot;It includes some important shifts in WHO's recommended approaches to cervical screening, and includes a total of 23 recommendations and 7 good practice statements.&quot;</li><li>&quot;Among the 23 recommendations, 6 are identical for both the general population of women and for women living with HIV and 12 are different and specific for each population.&quot;</li></ul>
+<p>[Evidence source 2: Europe PMC PMID 42166609]</p>
+<ul class="clinical-list"><li>&quot;Cervical cancer remains a major public health challenge globally, with a disproportionate burden in low- and middle-income countries, despite the availability of effective prevention strategies and the global commitment to its elimination.&quot;</li><li>&quot;This guideline presents evidence-based recommendations from the World Health Organization on the use of human papillomavirus (HPV) DNA genotyping in screening programmes for the prevention of cervical pre-cancer and cancer.&quot;</li><li>&quot;The document examines different levels of HPV DNA genotyping, including no, limited and extended genotyping, and their role in risk stratification and molecular triage to guide clinical management within screening algorithms.&quot;</li><li>&quot;It outlines recommendations primarily for the general population of women, with consideration of programme capacity, particularly in relation to follow-up and treatment services, and describes preferred screening strategies under varying resource conditions.&quot;</li></ul>
+<p>[Evidence source 3: Europe PMC PMID 32243307]</p>
+<ul class="clinical-list"><li>Bibliographic record retrieved (J Low Genit Tract Dis, 2020; DOI 10.1097/lgt.0000000000000525; PMID 32243307); no abstract is indexed in the retrieved Europe PMC record.</li></ul>
+<p>Pending verification: full guideline texts were not downloaded for systematic line-by-line review; the retrieved statements above and the module flowcharts require clinician sign-off. This module remains not FINALIZED.</p>
 </section>
 <section class="module-section" id="sec-02">
 <h2><span class="section-num">02</span>Definition</h2>
@@ -478,6 +488,82 @@ pre.diagram {
 | Benign hysterectomy without CIN2+  | No routine vaginal screening      | Unless another cervical or vaginal cancer risk history exists |
 +------------------------------------+----------------------------------+------------------------------------------------------+</pre>
 <p><span class="badge badge-slate">[SOURCE NOTE]</span> Do not blend WHO 12-month and ASCCP 6/18/30-month schedules into one hybrid rule.</p>
+<h4>[DIAGRAM 1] Primary HPV screening diagnostic and classification pathway</h4>
+<pre class="diagram" aria-label="Clinical diagram">       +----------------------------------------------------+
+       | Primary HPV DNA screen (validated clinician or     |
+       | self-collected sample); note symptoms and history  |
+       +-------------------------+--------------------------+
+                                 |
+             +-------------------+-------------------+
+             |                                       |
+             v                                       v
+ +---------------------------+           +---------------------------+
+ | HPV NEGATIVE              |           | HPV POSITIVE              |
+ +-------------+-------------+           +-------------+-------------+
+               |                                       |
+               v                                       v
+ Return to routine interval        HPV16/18 (or 45) positive?
+ (symptom override: visible                     |
+  lesion or bleeding -&gt; assess)      +----------+----------+
+                                     |                     |
+                                    YES                    NO
+                                     |                     |
+                                     v                     v
+                  +----------------------+  +----------------------+
+                  | HPV16/18 (or 45)     |  | Other carcinogenic   |
+                  | positive -&gt; COLPOSCOPY|  | HPV positive         |
+                  | even if NILM; do not |  +----------+-----------+
+                  | delay for reflex LBC |             |
+                  +----------+-----------+             v
+                             |              +----------------------+
+                             |              | Reflex LBC or        |
+                             |              | programme triage test|
+                             |              +----------+-----------+
+                             |                         |
+                             |              +----------+----------+
+                             |              |                     |
+                             |              v                     v
+                             |  +-------------------+ +-------------------+
+                             |  | HSIL/ASC-H/AGC    | | NILM or LSIL      |
+                             |  +---------+---------+ +---------+---------+
+                             |            |                     |
+                             |            v                     v
+                             |  COLPOSCOPY + BIOPSY    Repeat HPV at programme
+                             |            |            interval (~12 months);
+                             |            |          persistence or worsening
+                             |            |            cytology -&gt; colposcopy
+                             |            |            and biopsy
+                             |            |
+                             +------------+-----------+
+                                          |
+                                          v
+       +----------------------------------------------------+
+       | COLPOSCOPY + DIRECTED BIOPSY                       |
+       | +/- endocervical sampling (not in pregnancy)       |
+       +-------------------------+--------------------------+
+                                 |
+                                 v
+       +----------------------------------------------------+
+       | Histology and glandular status?                    |
+       +------+----------------------+----------------------+
+              |                      |                      |
+              v                      v                      v
+ +---------------------+ +---------------------+ +---------------------+
+ | CIN1                | | CIN2 / CIN3         | | AGC / AIS / atypical|
+ | observe + HPV-based | | exclude invasion;   | | endometrial cells:  |
+ | surveillance;       | | treat or observe    | | glandular work-up + |
+ | reassess if         | | selected CIN2 only  | | excision as         |
+ | discordant          | +---------------------+ | indicated           |
+ +---------------------+             |           +---------------------+
+              |                      |                      |
+              +----------------------+----------------------+
+                                     |
+                                     v
+       +----------------------------------------------------+
+       | Multiple WHO 2026 genotypes: classify in highest    |
+       | applicable group; never apply extended genotyping   |
+       | to women living with HIV; document the plan         |
+       +----------------------------------------------------+</pre>
 </section>
 <section class="module-section" id="sec-09">
 <h2><span class="section-num">09</span>Laboratory Investigations</h2>
@@ -587,6 +673,124 @@ pre.diagram {
 <h3>G. Exam traps - one-line list</h3>
 <ul class="clinical-list"><li>Using LSIL and CIN1 interchangeably.</li><li>Treating HPV-positive + NILM as automatically routine.</li><li>Quoting 5-10 years as universal interval.</li><li>Applying WHO 2026 extended genotyping to women living with HIV.</li><li>Observing CIN3 outside specific exceptions such as pregnancy.</li><li>Using p16 to upgrade unequivocal CIN1.</li><li>Ignoring persistent HSIL cytology because biopsy showed CIN1.</li><li>Omitting endometrial sampling in AGC at age 35+.</li><li>Performing ECC during pregnancy.</li><li>Discharging after a single negative post-treatment HPV test.</li><li>Assuming hysterectomy ends surveillance.</li><li>Mixing WHO and ASCCP follow-up schedules.</li><li>Deferring suspicious lesion assessment until after delivery.</li><li>Extending the BHIVA UK HIV postpartum rule to all pregnant women.</li></ul>
 <h3>END OF MODULE 09</h3>
+<h4>[DIAGRAM 2] Management and post-treatment surveillance decision pathway</h4>
+<pre class="diagram" aria-label="Clinical diagram">       +----------------------------------------------------+
+       | Confirmed histology or glandular result: plan care  |
+       | Review cytology, HPV genotype, TZ type, history     |
+       +-------------------------+--------------------------+
+                                 |
+           +---------------------+---------------------+
+           |                     |                     |
+           v                     v                     v
+ +-------------------+ +-------------------+ +-------------------+
+ | CIN1              | | CIN2 or CIN3      | | AGC / AIS /       |
+ |                   | |                   | | atypical endo-    |
+ +---------+---------+ +---------+---------+ | metrial cells     |
+           |                     |           +---------+---------+
+           v                     v                     |
+ High-risk feature?     Pregnancy?                   v
+ - persistent HSIL      | YES -&gt; defer treatment   Colposcopy regardless
+   cytology             |   (surveillance 12-24   of HPV; endocervical
+ - Type 3 TZ            |   weeks for HSIL per    sampling if non-pregnant
+ - prior treatment      |   risk); no ECC or       |
+ - unreliable follow-up |   endometrial biopsy;    v
+      | NO -&gt; observe    |   excision only if    Endometrial sampling if
+      | + HPV surveil-   |   cancer suspected    age &gt;=35 or AUB, chronic
+      |   lance          |          |            anovulation, obesity or
+      | YES -&gt; review,   v          |            endometrial risk
+      | ECC and consider Postpartum |                 |
+      | excision         colposcopy |                 v
+           |           &gt;=4 weeks   |     AGC-favour neoplasia or AIS:
+           |           after      |     diagnostic excision with a
+           |           delivery   |     single intact cone; never
+           |           (ASCCP)    |     ablate; assess margins and
+           |                      |     endocervical sampling
+           +----------------------+---------------------+
+                                  |
+                                  v
+       +----------------------------------------------------+
+       | Post-treatment surveillance after CIN2/3 or AIS     |
+       | Choose ONE system and document it                   |
+       +-----------+--------------------------+-------------+
+                   |                          |
+                   v                          v
+ +---------------------------+   +---------------------------+
+ | WHO programme: HPV DNA at |   | ASCCP: HPV-based tests at |
+ | 12 months; if negative,   |   | 6, 18 and 30 months; after|
+ | resume routine interval   |   | 3 negatives, every 3 years|
+ |                           |   | for at least 25 years;    |
+ |                           |   | continues after           |
+ |                           |   | hysterectomy              |
+ +-------------+-------------+   +-------------+-------------+
+               |                               |
+               +---------------+---------------+
+                               |
+                               v
+       +----------------------------------------------------+
+       | Abnormal HPV or cytology, or new symptoms: examine,|
+       | colposcopy and biopsy as indicated. Never stop      |
+       | surveillance after one negative test or due to      |
+       | hysterectomy for CIN2/3 or AIS.                     |
+       +----------------------------------------------------+</pre>
+<h3>Additional rapid-recall and clinical MCQ expansion</h3>
+<p>Author-added practice items derived from this module. They are part of the pending verification pass and are not claimed as independently full-text verified.</p>
+<h3>Extended rapid-recall flashcards (additional set)</h3>
+<p>Q16. In a WHO 2026 high-capacity programme, what genotype-based management options are recommended for risk groups 1a-1d?</p>
+<h3>A. High-capacity options are to treat groups 1a-1c and triage 1d; treat</h3>
+<p>1a-1b and triage 1c-1d; or treat 1a-1b, triage 1c and return 1d to routine screening. Low-capacity programmes should favour broader treat-all-positive or simplified algorithms to reduce loss to follow-up.</p>
+<p>Q17. Which triage test does WHO 2026 suggest in programme algorithms, and what is the strength of that recommendation?</p>
+<h3>A. WHO 2026 suggests VIA or colposcopic impression rather than cytology or</h3>
+<p>dual-stain cytology, regardless of programme capacity. The recommendation is conditional and based on low-certainty evidence.</p>
+<p>Q18. What criteria must be met before fertility-sparing management of AIS can be considered?</p>
+<h3>A. Fertility-sparing management requires negative margins, negative</h3>
+<p>endocervical sampling, specialist counselling and strict long-term HPV-based surveillance. Simple hysterectomy is generally recommended after childbearing once excision has excluded invasion.</p>
+<p>Q19. How should women living with HIV be surveyed after treatment for CIN2/3 or AIS?</p>
+<h3>A. HPV testing is performed at 12 months and repeated after a further 12</h3>
+<p>months if negative, before returning to the routine interval. WHO 2026 extended genotyping is not applied to women living with HIV.</p>
+<p>Q20. How is suspected AIS in pregnancy managed?</p>
+<h3>A. AIS in pregnancy requires gynaecologic oncology review with an</h3>
+<p>individualised plan; endocervical sampling, ECC and endometrial biopsy are avoided in pregnancy. Excision during pregnancy is reserved for suspected cancer that cannot otherwise be excluded.</p>
+<h3>Extended clinical MCQs (additional set)</h3>
+<p>MCQ 11. A 30-year-old woman underwent surveillance colposcopy during pregnancy for histologically confirmed CIN2 without invasion. She delivered at term and asks when her postpartum colposcopy should be arranged. What is the most appropriate timing?</p>
+<h3>A. Before hospital discharge in the immediate postpartum period</h3>
+<h3>B. At 1 week after delivery</h3>
+<h3>C. No earlier than 4 weeks after delivery</h3>
+<h3>D. At 6 months after delivery regardless of symptoms</h3>
+<h3>E. Only if she becomes symptomatic</h3>
+<p>Answer: C Explanation: ASCCP recommends postpartum colposcopy no earlier than 4 weeks after delivery, after which national screening resumes. New symptoms or suspected invasion still require urgent assessment at any time.</p>
+<p>MCQ 12. A 38-year-old asymptomatic woman uses a validated self-collected vaginal sample for primary HPV screening; the result is positive for a high-risk HPV type other than 16 or 18. What is the most appropriate next step?</p>
+<h3>A. Return to routine screening because self-collection completes the</h3>
+<p>pathway</p>
+<h3>B. Refer for immediate hysterectomy</h3>
+<h3>C. Perform triage with reflex cytology or a programme-specified triage</h3>
+<p>test, using a clinician-collected sample if required</p>
+<h3>D. Repeat the self-test in 5 years</h3>
+<h3>E. Ablate the transformation zone without colposcopy</h3>
+<p>Answer: C Explanation: A validated self-collected sample is acceptable for primary HPV DNA testing, but a positive result needs triage and clinician-collected LBC may be required. Colposcopy follows if triage is high-grade or persistent.</p>
+<p>MCQ 13. A 52-year-old woman has atypical endometrial cells reported on cervical cytology, and her HPV test is negative. What is the most appropriate next step?</p>
+<h3>A. Routine recall because the HPV test is negative</h3>
+<h3>B. Repeat cytology in 12 months</h3>
+<h3>C. Endometrial evaluation with sampling and hysteroscopy as indicated,</h3>
+<p>alongside cervical assessment as appropriate</p>
+<h3>D. Colposcopy only, with no endometrial assessment</h3>
+<h3>E. Immediate hysterectomy</h3>
+<p>Answer: C Explanation: Atypical endometrial cells require endometrial evaluation, and the work-up must not be limited to the cervix. Negative HPV does not exclude endometrial hyperplasia or carcinoma.</p>
+<p>MCQ 14. A 34-year-old woman undergoes cold-knife conization for AIS and wishes to preserve fertility. Histology shows a positive endocervical margin. What is the most appropriate next step?</p>
+<h3>A. Routine HPV testing in 12 months only</h3>
+<h3>B. Repeat excision when feasible to exclude invasion and reduce residual</h3>
+<p>disease; otherwise discuss definitive management with gynaecologic oncology</p>
+<h3>C. Thermal ablation of the transformation zone</h3>
+<h3>D. Immediate simple hysterectomy without further assessment in every case</h3>
+<h3>E. Reassurance because she has completed childbearing</h3>
+<p>Answer: B Explanation: Positive margins after excision for AIS carry a higher risk of residual disease and invasion, so repeat excision is preferred when feasible. If repeat excision is not feasible, definitive management should be discussed with gynaecologic oncology; ablation is never appropriate for AIS.</p>
+<p>MCQ 15. A 27-year-old woman has a cervical biopsy reported as morphologically equivocal for CIN2. Which statement best describes the appropriate use of p16 immunohistochemistry?</p>
+<h3>A. It is a stand-alone screening test for cervical precancer</h3>
+<h3>B. Block-positive staining supports HSIL when morphology is equivocal, but</h3>
+<p>p16 is an adjunct and should not be used to upgrade unequivocal CIN1</p>
+<h3>C. It should replace HPV DNA testing in primary screening</h3>
+<h3>D. It is identical to p16/Ki-67 dual-stain cytology used in triage</h3>
+<h3>E. A negative result excludes high-grade disease and ends follow-up</h3>
+<p>Answer: B Explanation: p16 block-positive staining reflects Rb-pathway inactivation and supports HSIL around equivocal CIN2. It is a diagnostic adjunct, not a screening test or a reason to upgrade unequivocal CIN1, and it differs from p16/Ki-67 dual-stain cytology used for triage.</p>
 </section>
 <section class="module-section flow-section" id="sec-11">
 <h2><span class="section-num">11</span>Management Flowchart</h2>

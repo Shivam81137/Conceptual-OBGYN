@@ -1,0 +1,222 @@
+{
+  "module": "25",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Diagnostic and impaction classification pathway at the delivery bed",
+      "lines": [
+        "+--------------------------------------------------------------+",
+        "| Fetal head delivered; gentle axial traction applied          |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | Do shoulders deliver?     |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Normal shoulder birth;   |   | Clinical diagnosis:      |",
+        "    | no manoeuvres required   |   | shoulder dystocia;       |",
+        "    +--------------------------+   | additional manoeuvres    |",
+        "                                   | required; note head time |",
+        "                                   | and call for help now    |",
+        "                                   +-------------+------------+",
+        "                                                 |",
+        "                                                 v",
+        "                                   +--------------------------+",
+        "                                   | Turtle sign or absent    |",
+        "                                   | restitution present?     |",
+        "                                   | (warning only, not proof)|",
+        "                                   +----+----------------+----+",
+        "                                        | YES            | NO",
+        "                                        v                v",
+        "                      +------------------------+  +------------------------+",
+        "                      | Do not wait for turtle;|  | Diagnose on failed     |",
+        "                      | failed delivery is     |  | delivery with gentle   |",
+        "                      | already diagnostic     |  | axial traction alone   |",
+        "                      +-----------+------------+  +-----------+------------+",
+        "                                  |                           |",
+        "                                  +-------------+-------------+",
+        "                                                |",
+        "                                                v",
+        "                                   +--------------------------+",
+        "                                   | Classify impaction site  |",
+        "                                   | if known: anterior       |",
+        "                                   | (symphysis) common vs    |",
+        "                                   | posterior (sacral        |",
+        "                                   | promontory) less common  |",
+        "                                   +-------------+------------+",
+        "                                                 |",
+        "                                                 v",
+        "                                   +--------------------------+",
+        "                                   | Any fetal compromise or  |",
+        "                                   | prolonged head-to-body   |",
+        "                                   | interval?                |",
+        "                                   +----+----------------+----+",
+        "                                        | YES            | NO",
+        "                                        v                v",
+        "                      +------------------------+  +------------------------+",
+        "                      | Escalate immediately;  |  | Proceed without delay  |",
+        "                      | neonatal team and      |  | to stepwise manoeuvre  |",
+        "                      | resuscitation readiness|  | sequence               |",
+        "                      +------------------------+  +------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Stepwise manoeuvre escalation and post-event care pathway",
+      "lines": [
+        "+--------------------------------------------------------------+",
+        "| Shoulder dystocia confirmed; call for help; note head time   |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "+--------------------------------------------------------------+",
+        "| McRoberts manoeuvre + suprapubic pressure                    |",
+        "| First-line external; never use fundal pressure               |",
+        "+-------------------------------+------------------------------+",
+        "                                |",
+        "                                v",
+        "                  +---------------------------+",
+        "                  | Shoulders delivered?      |",
+        "                  +----+-----------------+----+",
+        "                       | YES             | NO",
+        "                       v                 v",
+        "    +--------------------------+   +--------------------------+",
+        "    | Post-event care pathway: |   | Internal rotational      |",
+        "    | neonate, mother, team    |   | manoeuvres: Rubin, Woods |",
+        "    | review and documentation |   | screw, reverse Woods     |",
+        "    +--------------------------+   | screw; episiotomy only   |",
+        "                                   | for access, not to       |",
+        "                                   | release bone             |",
+        "                                   +-------------+------------+",
+        "                                                 |",
+        "                                                 v",
+        "                                   +--------------------------+",
+        "                                   | Shoulders delivered?     |",
+        "                                   +----+----------------+----+",
+        "                                        | YES            | NO",
+        "                                        v                v",
+        "                      +------------------------+  +------------------------+",
+        "                      | Post-event care pathway|  | Posterior arm delivery |",
+        "                      |                        |  | avoid humeral traction |",
+        "                      +------------------------+  +-----------+------------+",
+        "                                                              |",
+        "                                                              v",
+        "                                   +--------------------------+",
+        "                                   | Shoulders delivered?     |",
+        "                                   +----+----------------+----+",
+        "                                        | YES            | NO",
+        "                                        v                v",
+        "                      +------------------------+  +------------------------+",
+        "                      | Post-event care pathway|  | All-fours if mobile    |",
+        "                      |                        |  | and safe; do not delay |",
+        "                      +------------------------+  | definitive manoeuvres  |",
+        "                                                +-----------+------------+",
+        "                                                            |",
+        "                                                            v",
+        "                                   +--------------------------+",
+        "                                   | Standard manoeuvres      |",
+        "                                   | failed: senior obstetric,|",
+        "                                   | anaesthetic and theatre  |",
+        "                                   | teams; last-resort       |",
+        "                                   | options per anatomy,     |",
+        "                                   | skill and sequence       |",
+        "                                   +-------------+------------+",
+        "                                                 |",
+        "                                                 v",
+        "                                   +--------------------------+",
+        "                                   | Deliver; neonatal        |",
+        "                                   | resuscitation and        |",
+        "                                   | maternal trauma          |",
+        "                                   | assessment; document     |",
+        "                                   | interval and sequence;   |",
+        "                                   | debrief and follow-up    |",
+        "                                   +--------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Which shoulder is affected in posterior impaction of shoulder dystocia, and against what structure does it impact?",
+      "a": "In posterior impaction the posterior shoulder impacts against the sacral promontory. It is less common than anterior impaction, in which the anterior shoulder is held behind the maternal symphysis pubis."
+    },
+    {
+      "q": "What is the head-to-body interval and why does prolongation matter?",
+      "a": "It is the time from delivery of the fetal head to delivery of the body. Prolongation permits fetal chest and umbilical cord compression, impairing ventilation and oxygenation and risking hypoxic-ischaemic injury, seizures or death in severe cases."
+    },
+    {
+      "q": "What is the mechanism of the McRoberts manoeuvre?",
+      "a": "Hyperflexing the maternal hips straightens the lumbosacral angle and rotates the symphysis pubis cephalad. This can release the anterior shoulder and is used first-line with suprapubic pressure."
+    },
+    {
+      "q": "Which maternal complications must be actively sought after shoulder dystocia?",
+      "a": "Postpartum haemorrhage from uterine atony or trauma, third- or fourth-degree perineal injury including OASIS, and vaginal or cervical lacerations. Psychological trauma and fear of future birth should also be recognised and addressed."
+    },
+    {
+      "q": "What is the neonatal injury pattern associated with shoulder dystocia and what is its prognosis?",
+      "a": "Neonatal risks include brachial plexus injury (Erb palsy C5-C6 or less commonly Klumpke-type lower plexus injury), clavicle or humeral fracture, and hypoxic-ischaemic injury. Many brachial plexus injuries improve, but permanent disability is possible."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman with diabetes delivers vaginally at term. After the head delivers, the shoulders fail to deliver with gentle axial traction. At vaginal examination the posterior shoulder is felt impacted against the sacral promontory. Which type of impaction is this?",
+      "options": [
+        "A. Anterior impaction behind the symphysis pubis",
+        "B. Posterior impaction against the sacral promontory",
+        "C. Bilateral shoulder impaction at the pelvic inlet",
+        "D. Brow presentation",
+        "E. Cord prolapse with head entrapment"
+      ],
+      "answer": "B",
+      "explanation": "Posterior impaction, in which the posterior shoulder impacts against the sacral promontory, is less common than anterior impaction behind the symphysis pubis. Management follows the same stepwise manoeuvre sequence because the anatomical type is not reliably known before delivery."
+    },
+    {
+      "stem": "During management of shoulder dystocia, which manoeuvre applies pressure to the anterior surface of the posterior shoulder to rotate the fetus like a screw?",
+      "options": [
+        "A. Rubin manoeuvre",
+        "B. Woods screw",
+        "C. Reverse Woods screw",
+        "D. Zavanelli manoeuvre",
+        "E. Suprapubic pressure"
+      ],
+      "answer": "B",
+      "explanation": "The Woods screw applies pressure to the anterior surface of the posterior shoulder to rotate the fetus like a screw. The Rubin manoeuvre presses on the posterior aspect of the anterior shoulder, and the reverse Woods screw rotates in the opposite direction."
+    },
+    {
+      "stem": "Which statement best describes the role of episiotomy in shoulder dystocia?",
+      "options": [
+        "A. It reliably releases a bony shoulder impaction",
+        "B. It is recommended routinely before any internal manoeuvre",
+        "C. It may create access for internal manoeuvres when the perineum limits access but does not release a bony impaction",
+        "D. It replaces the need for McRoberts manoeuvre",
+        "E. It should be performed only after Zavanelli"
+      ],
+      "answer": "C",
+      "explanation": "Episiotomy does not release a bony shoulder impaction; it may be considered only when the perineum limits access for internal manoeuvres. It is not routine, and McRoberts plus suprapubic pressure remains first-line."
+    },
+    {
+      "stem": "A woman is willing and able to change position during shoulder dystocia after external and internal manoeuvres have failed. Which statement about the all-fours (Gaskin) position is correct?",
+      "options": [
+        "A. It is a substitute for posterior arm delivery in all cases",
+        "B. It is contraindicated in every woman with regional anaesthesia",
+        "C. It may alter pelvic dimensions but should not delay definitive manoeuvres and is an adjunct, not a substitute",
+        "D. It must be used before McRoberts manoeuvre",
+        "E. It should be maintained for at least ten minutes before the next manoeuvre"
+      ],
+      "answer": "C",
+      "explanation": "All-fours may assist delivery by altering pelvic dimensions in a mobile mother without contraindication to repositioning. Regional anaesthesia, monitoring or limited mobility may limit its use, and it should not delay effective manoeuvres."
+    },
+    {
+      "stem": "A woman who had shoulder dystocia in her previous birth is now pregnant again and asks about her mode of birth. What is the most appropriate counselling?",
+      "options": [
+        "A. Caesarean section is mandatory for every subsequent birth",
+        "B. A prior shoulder dystocia does not mandate caesarean; discuss recurrence risk, the circumstances of the previous event and individualised birth options",
+        "C. Induction of labour should be avoided in all cases",
+        "D. The recurrence risk is zero if the baby is not macrosomic",
+        "E. She should be delivered electively at 36 weeks in all cases"
+      ],
+      "answer": "B",
+      "explanation": "Previous shoulder dystocia is an important recurrence risk factor, but it does not mandate caesarean for every subsequent birth. Counselling should individualise care using the previous event, diabetes status, EFW accuracy, maternal preference and local guidance."
+    }
+  ]
+}

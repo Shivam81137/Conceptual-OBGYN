@@ -1,0 +1,235 @@
+{
+  "module": "14",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] OHSS: diagnostic confirmation, timing and severity grading",
+      "lines": [
+        "+------------------------------------------------------------------------+",
+        "| Woman with ovarian stimulation and hCG trigger presents with pain,     |",
+        "| bloating, distension, nausea or vomiting, reduced urine output or      |",
+        "| breathlessness                                                         |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Record trigger date and type, protocol, follicle/oocyte count, fresh   |",
+        "| or frozen transfer, pregnancy possibility, PCOS, high AFC/AMH or       |",
+        "| previous OHSS                                                          |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Examine pulse, BP, perfusion, hydration, girth, ascites and calves;    |",
+        "| send FBC with haematocrit, U&E, creatinine, Na, K, osmolality,         |",
+        "| LFT/albumin, coagulation and CRP; measure urine output; perform        |",
+        "| pelvic and abdominal ultrasound                                       |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "              +--------------------+---------------------+",
+        "              | Onset within 7 days of hCG trigger?       |",
+        "              +------+-----------------------------+------+",
+        "                     | YES                         | NO",
+        "                     v                             v",
+        "+---------------------------------+  +------------------------------------+",
+        "| Early OHSS: exogenous hCG       |  | Late OHSS, generally 10 days or    |",
+        "| trigger; often shorter course   |  | more after trigger: endogenous     |",
+        "|                                 |  | hCG from pregnancy; check          |",
+        "|                                 |  | pregnancy test; often prolonged    |",
+        "+----------------+----------------+  +----------------+-------------------+",
+        "                 |                                  |",
+        "                 +----------------+-----------------+",
+        "                                  |",
+        "                                  v",
+        "+------------------------------------------------------------------------+",
+        "| Exclude surgical and medical mimics when pain is severe or there is    |",
+        "| breathlessness: torsion, ruptured cyst, ectopic pregnancy, pelvic      |",
+        "| infection, appendicitis, pulmonary embolism or cardiac failure         |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Assign RCOG/HFEA severity: mild, moderate, severe or critical.         |",
+        "| Ovarian size supports diagnosis but never grades severity alone        |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "              +--------------------+---------------------+",
+        "              | Any severe or critical feature present?   |",
+        "              | Hct >0.45, Na <135 mmol/L, osm <282,      |",
+        "              | K >5.0 mmol/L, albumin <35 g/L,           |",
+        "              | oliguria <300 mL/day or <30 mL/hour,      |",
+        "              | clinical ascites/hydrothorax; critical    |",
+        "              | adds Hct >0.55, WCC >25,000, anuria,      |",
+        "              | thrombosis, ARDS or tense effusions       |",
+        "              +------+-----------------------------+------+",
+        "                     | YES                         | NO",
+        "                     v                             v",
+        "+---------------------------------+  +------------------------------------+",
+        "| Severe or critical OHSS: admit  |  | Mild or moderate OHSS: assess      |",
+        "| for inpatient monitoring and    |  | outpatient suitability and safety  |",
+        "| supportive care; critical care  |  | netting (see Diagram 2)            |",
+        "| if organ failure                |  +------------------------------------+",
+        "+---------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] OHSS: outpatient versus inpatient management and escalation",
+      "lines": [
+        "+------------------------------------------------------------------------+",
+        "| Confirmed OHSS: decide outpatient versus inpatient care                |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Assess outpatient criteria: mild OHSS, or moderate with stable         |",
+        "| observations; pain controlled with oral analgesia; adequate oral       |",
+        "| intake; able to record urine output; reliable contact and 24-hour      |",
+        "| advice; guaranteed review every 2 to 3 days                            |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "                 +-----------------+------------------+",
+        "                 | All outpatient criteria met?      |",
+        "                 +------+--------------------+------+",
+        "                        | YES                | NO",
+        "                        v                    v",
+        "+---------------------------------+  +------------------------------------+",
+        "| OUTPATIENT: paracetamol first,   |  | ADMIT: supportive care and         |",
+        "| opioids if needed, antiemetics;  |  | monitoring for uncontrolled pain,  |",
+        "| avoid NSAIDs; drink to thirst;   |  | vomiting preventing intake,        |",
+        "| written return advice; review    |  | worsening markers, severe or       |",
+        "| every 2 to 3 days; more often if |  | critical disease, organ            |",
+        "| worsening                        |  | complication or unassured follow-up|",
+        "+----------------+----------------+  +----------------+-------------------+",
+        "                 |                                  |",
+        "                 v                                  v",
+        "+---------------------------------+  +------------------------------------+",
+        "| Return urgently for increasing  |  | INPATIENT CARE:                    |",
+        "| pain or distension, breathless- |  | - Paracetamol first, opioids if    |",
+        "| ness or inability to lie flat,  |  |   needed, antiemetics; avoid NSAIDs|",
+        "| persistent vomiting, markedly   |  | - Oral fluids to thirst; cautious  |",
+        "| reduced urine output, fainting, |  |   IV crystalloid only if depleted  |",
+        "| chest pain, leg swelling, severe|  | - Avoid routine diuretics/albumin  |",
+        "| headache or visual symptoms     |  | - Assess VTE risk; mechanical       |",
+        "+----------------+----------------+  |   stockings +/- LMWH if indicated; |",
+        "                 |                    |   if pregnant, LMWH through first  |",
+        "                 v                    |   trimester (RCOG 2026)            |",
+        "+---------------------------------+   +----------------+-------------------+",
+        "| Deterioration or admission      |                    |",
+        "| needed? YES -> admit            |                    v",
+        "+---------------------------------+  +------------------------------------+",
+        "                                     | Reassess symptoms, urine output,   |",
+        "                                     | fluid balance, Hct, Na, K,         |",
+        "                                     | osmolality, albumin and creatinine |",
+        "                                     +----------------+-------------------+",
+        "                                                      |",
+        "                                                      v",
+        "                 +------------------------------------+-------------------+",
+        "                 | Paracentesis indicated? Severe distension or pain,     |",
+        "                 | respiratory compromise, or persistent oliguria         |",
+        "                 | despite volume replacement                             |",
+        "                 +----------------+---------------------+-----------------+",
+        "                                  | YES                 | NO",
+        "                                  v                     v",
+        "+------------------------------------+   +-------------------------------+",
+        "| Ultrasound-guided transabdominal   |   | Continue supportive care and  |",
+        "| drainage; reassess symptoms, urine |   | frequent reassessment         |",
+        "| output, fluid balance and Hct;     |   +-------------------------------+",
+        "| give colloid/volume support if     |",
+        "| large volume drained or depletion  |",
+        "+----------------+-------------------+",
+        "                 |",
+        "                 v",
+        "+------------------------------------------------------------------------+",
+        "| Critical OHSS or organ failure (thrombosis, ARDS, anuria, renal        |",
+        "| failure)? YES -> involve critical care and MDT; NO -> continue care    |",
+        "+------------------------------------------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "What are the RCOG/HFEA criteria for mild and moderate OHSS?",
+      "a": "Mild OHSS involves mild abdominal pain or discomfort and bloating, with ovaries usually under 8 cm and haematocrit under 0.40. Moderate OHSS involves moderate pain, nausea with or without vomiting and ultrasound ascites, with ovaries usually 8 to 12 cm and haematocrit under 0.45."
+    },
+    {
+      "q": "Which laboratory and clinical findings define severe OHSS apart from haematocrit over 0.45?",
+      "a": "Severe features include clinical ascites or hydrothorax, sodium under 135 mmol/L, osmolality under 282 mOsm/kg, potassium over 5.0 mmol/L, albumin under 35 g/L, and oliguria under 300 mL/day or under 30 mL/hour. Critical disease adds tense ascites or pleural effusions, haematocrit over 0.55, white cell count over 25,000, anuria, thrombosis or ARDS."
+    },
+    {
+      "q": "What is the role of cabergoline in OHSS prevention and how does it work?",
+      "a": "Cabergoline is given around the time of the hCG trigger in at-risk cycles to reduce VEGF-mediated capillary permeability. Use the local protocol for dose and timing, alongside an antagonist protocol, individualised gonadotrophin dosing, GnRH-agonist trigger where appropriate and freeze-all."
+    },
+    {
+      "q": "Which imaging is first-line in suspected OHSS, and which imaging is used for specific complications?",
+      "a": "Pelvic and abdominal ultrasound is first-line for ovarian size, ascites and free fluid; CT is not first-line for uncomplicated OHSS. Ovarian Doppler is used when torsion is suspected, limb vein Doppler for suspected deep vein thrombosis, chest radiograph or thoracic ultrasound for pleural effusion, and CTPA or ventilation-perfusion imaging for suspected pulmonary embolism."
+    },
+    {
+      "q": "Which measures are not reliable as stand-alone or routine prevention of OHSS?",
+      "a": "A reduced-dose hCG trigger alone, routine albumin prophylaxis and routine coasting are not reliable stand-alone or routine prevention measures. A long GnRH-agonist protocol and a standard high gonadotrophin starting dose are associated with higher risk than an antagonist protocol with individualised dosing."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman develops mild abdominal bloating 5 days after an hCG trigger. Her ovaries are 7 cm, haematocrit is 0.37, there is no ascites, pain is controlled with paracetamol and she is drinking adequately. How should her OHSS be graded?",
+      "options": [
+        "A. Mild",
+        "B. Moderate",
+        "C. Severe",
+        "D. Critical",
+        "E. Not OHSS because the ovaries are under 8 cm"
+      ],
+      "answer": "A",
+      "explanation": "Mild OHSS includes mild abdominal pain or discomfort and bloating, ovaries usually under 8 cm and haematocrit under 0.40. There is no ultrasound ascites, severe laboratory feature or critical complication."
+    },
+    {
+      "stem": "A woman with moderate OHSS has ovaries of 10 cm, ultrasound ascites and haematocrit 0.43. Her observations are stable, pain is controlled, oral intake is adequate, she can record urine output and reliable follow-up is available. What is the most appropriate setting of care?",
+      "options": [
+        "A. Admit to critical care for invasive monitoring",
+        "B. Manage as an outpatient with review every 2 to 3 days and written return advice",
+        "C. Give routine intravenous diuretics and discharge",
+        "D. Perform emergency laparotomy",
+        "E. Discharge without follow-up"
+      ],
+      "answer": "B",
+      "explanation": "Selected moderate OHSS with stable observations, controlled pain, adequate oral intake, ability to record urine output and guaranteed review can be managed at home. Provide written return precautions and review every 2 to 3 days, more often if worsening."
+    },
+    {
+      "stem": "A woman with polycystic ovary syndrome is planning an antagonist IVF cycle and is predicted to have an excessive ovarian response. Which measure specifically reduces VEGF-mediated capillary permeability around the trigger?",
+      "options": [
+        "A. Routine albumin prophylaxis",
+        "B. Cabergoline around the time of the trigger",
+        "C. A reduced-dose hCG trigger alone",
+        "D. Routine coasting",
+        "E. Routine diuretics after retrieval"
+      ],
+      "answer": "B",
+      "explanation": "Cabergoline given around the time of the trigger in at-risk cycles reduces VEGF-mediated permeability. It is used as part of a structured prevention strategy with an antagonist protocol, individualised gonadotrophin dose, agonist trigger where appropriate and freeze-all."
+    },
+    {
+      "stem": "A woman with moderate OHSS is being managed at home but returns 2 days later with persistent vomiting and inability to keep fluids down. What is the most appropriate next step?",
+      "options": [
+        "A. Continue outpatient care and repeat review in one week",
+        "B. Admit for supportive care, hydration and monitoring",
+        "C. Prescribe oral NSAIDs and discharge",
+        "D. Start a routine diuretic at home",
+        "E. Reassure because her ovaries were only 10 cm"
+      ],
+      "answer": "B",
+      "explanation": "Vomiting that prevents sufficient oral fluid intake or worsening symptoms are admission criteria. Admit for supportive care, monitoring and further assessment of severity and complications."
+    },
+    {
+      "stem": "A woman with severe OHSS undergoes ultrasound-guided transabdominal paracentesis for respiratory compromise and a large volume of ascitic fluid is drained. What is the most appropriate aftercare?",
+      "options": [
+        "A. Reassess symptoms, urine output, fluid balance and haematocrit, and give colloid or volume support if large-volume drainage or depletion occurred",
+        "B. Discharge immediately without reassessment",
+        "C. Start routine furosemide to prevent reaccumulation",
+        "D. Perform a second paracentesis routinely the next day",
+        "E. Give regular NSAIDs for pain"
+      ],
+      "answer": "A",
+      "explanation": "After paracentesis, reassess symptoms, urine output, fluid balance and haematocrit. Colloid or volume support is used if a large volume is drained or selected depletion occurs, and diuretics are not routine."
+    }
+  ]
+}

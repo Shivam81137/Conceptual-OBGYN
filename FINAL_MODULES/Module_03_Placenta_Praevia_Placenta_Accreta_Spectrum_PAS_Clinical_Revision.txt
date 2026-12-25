@@ -108,6 +108,47 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: rcog.org.uk - Green-top Guideline No. 27a page]
+  - "The first edition of this guideline was published in 2001 (as Placenta
+    Praevia: Diagnosis and Management); the second edition was published in
+    2005 (as Placenta Praevia and Placenta Praevia Accreta: Diagnosis and
+    Management); the third edition was published in 2011 (as Placenta Praevia,
+    Placenta Praevia Accreta and Vasa Praevia: Diagnosis and Management.); the
+    fourth edition of this guideline was published in 2018. This is the fifth
+    edition of this guideline published in 2026. Next review due: 2029."
+  - "The purpose of this guideline is to describe the diagnostic modalities
+    and review the evidence-based approach to the clinical care of pregnancies
+    complicated by placenta praevia and placenta accreta spectrum."
+  - "Placenta praevia and placenta accreta spectrum are associated with high
+    maternal and neonatal morbidity and mortality, due to antepartum
+    haemorrhage and/or major obstetric haemorrhage during birth and preterm
+    birth."
+
+[Evidence source 2: Europe PMC PMID 42374711]
+  - Bibliographic record retrieved (BJOG, 2026; DOI 10.1111/1471-0528.70239;
+    PMID 42374711); no abstract is indexed in the retrieved Europe PMC record.
+
+[Evidence source 3: Europe PMC PMID 29405321]
+  - Bibliographic record retrieved (Int J Gynaecol Obstet, 2018; DOI
+    10.1002/ijgo.12407; PMID 29405321); no abstract is indexed in the
+    retrieved Europe PMC record.
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -573,6 +614,116 @@ and anatomical extent, not the severity of bleeding. The grade is a surgical
 map - grade 1 may allow focal resection, grade 2 usually needs hysterectomy or
 Triple-P, grade 3b needs a bladder surgeon, and grade 3c needs a pelvic
 oncology team.
+
+[DIAGRAM 1] Placental localisation and PAS classification pathway
+```
+            [18+6-21+6 wk anomaly scan: TAS placental localisation]
+                                    |
+                                    v
+                  +----------------------------------+
+                  | TAS suggests low-lying placenta  |
+                  | or praevia?                      |
+                  +----------------+-----------------+
+                                   |
+                     NO -----------+----------- YES
+                     |                          |
+                     v                          v
+         Routine antenatal care     +-----------------------------+
+         (no praevia precautions)   | Immediate TVS: measure edge |
+                                    | to internal os; reclassifies|
+                                    | 26-60% of false-positive TAS|
+                                    +--------------+--------------+
+                                                   |
+                                                   v
+                       +-------------------------------------------+
+                       | TVS placental edge >= 20 mm from os?      |
+                       +-------------------+-----------------------+
+                                           |
+                           YES ------------+----------- NO
+                            |                           |
+                            v                           v
+               Normal location (>= 20 mm);   +------------------------------+
+               routine care                  | Edge < 20 mm: low-lying      |
+                                             | placenta or praevia; repeat  |
+                                             | TVS at 32 weeks (+ cervical  |
+                                             | length if < 34 weeks)        |
+                                             +--------------+---------------+
+                                                            |
+                                                            v
+                              +----------------------------------+
+                              | Edge >= 20 mm at 32-week TVS?    |
+                              +-------+------------------+-------+
+                                      |                  |
+                           YES -------+                  +------- NO
+                            |                                   |
+                            v                                   v
+              Resolved (> 90%);             +---------------------------+
+              routine care                  | Asymptomatic woman?       |
+                                            +------+-------------+------+
+                                                   |             |
+                                          YES -----+             +----- NO
+                                            |                         |
+                                            v                         |
+                            +--------------------------+              |
+                            | Final TVS at 36 weeks    |              |
+                            +------------+-------------+              |
+                                         |                            |
+                                         v                            |
+                          +-----------------------------+             |
+                          | 36-week edge decides mode:  |             |
+                          | > 20 mm routine vaginal;    |             |
+                          | 11-20 mm trial of vaginal   |             |
+                          | birth if head below edge    |             |
+                          | and no bleeding;            |             |
+                          | <= 10 mm or covering os =   |             |
+                          | planned elective CS         |             |
+                          +-----------------------------+             |
+                                                                      v
+                                            +-------------------------------+
+                                            | Complicated/symptomatic       |
+                                            | praevia: admit; steroids;     |
+                                            | tocolysis <= 48 h ONLY to     |
+                                            | complete steroids; deliver    |
+                                            | 34+0-36+6 wks; immediate CS   |
+                                            | if life-threatening bleed     |
+                                            +-------------------------------+
+         [PAS branch: prior caesarean scar + anterior low-lying/praevia]
+                                    |
+                                    v
+                  +----------------------------------+
+                  | Prior caesarean scar AND anterior|
+                  | low-lying placenta/praevia?      |
+                  +----------------+-----------------+
+                                   |
+                     NO -----------+----------- YES
+                     |                          |
+                     v                          v
+        PAS not specifically      +------------------------------+
+        suspected; follow         | Refer to specialist PAS       |
+        location pathway above    | diagnostic centre; scans at   |
+                                  | 18-20, 26-28 and 32-34 weeks  |
+                                  | (+/- non-contrast T2 MRI);    |
+                                  | plan delivery 35+0-36+6 weeks |
+                                  | with NPSA/RCOG bundle         |
+                                  +--------------+---------------+
+                                                 |
+                                                 v
+                    +-------------------------------------------+
+                    | Depth of villous invasion defines grade:   |
+                    | 1 accreta: superficial myometrium         |
+                    | 2 increta: deep myometrium, serosa intact |
+                    | 3a percreta: serosa only; 3b: bladder;    |
+                    | 3c: parametrium/pelvic sidewall           |
+                    +---------------------+---------------------+
+                                          |
+                                          v
+                    +-------------------------------------------+
+                    | Uterine window (scar dehiscence) is NOT   |
+                    | PAS: villi do not invade serosa and       |
+                    | placenta separates cleanly (~43.9% of     |
+                    | prenatally labelled percreta)             |
+                    +-------------------------------------------+
+```
 
 09. Laboratory Investigations
 ==============================================================================
@@ -1451,6 +1602,270 @@ Counselling:
   avoid incising placenta, mobilise MDT and blood bank, then deliver through a
   high incision clear of placenta. If unit lacks resources, close abdomen and
   transfer urgently to a specialist PAS centre.
+
+[DIAGRAM 2] Antenatal, delivery and postoperative management pathway
+```
+       [Diagnosis: low-lying placenta (< 20 mm), praevia or suspected PAS]
+                                     |
+                                     v
+                   +-----------------------------------+
+                   | Life-threatening haemorrhage or   |
+                   | maternal/fetal compromise?        |
+                   +-----------------+-----------------+
+                                     |
+                       YES -----------+----------- NO
+                        |                          |
+                        v                          v
+         Resuscitate; immediate CS    +-----------------------------+
+         (do not delay for steroids   | Single steroid course       |
+         or tocolysis)                | 34+0-35+6 wks (earlier if   |
+                                      | preterm birth threatened)   |
+                                      +--------------+--------------+
+                                                     |
+                                                     v
+                                   +----------------------------------+
+                                   | Active bleeding or contractions  |
+                                   | before 34 weeks?                 |
+                                   +------+--------------------+------+
+                                          |                    |
+                                   YES ---+                    +--- NO
+                                    |                                |
+                                    v                                v
+          +-----------------------------+  +-----------------------------+
+          | Admit; steroids; tocolysis  |  | Outpatient after 32 wks     |
+          | (nifedipine or atosiban;    |  | ONLY if: close to hospital; |
+          | never beta-agonists) for    |  | 24/7 transport; companion   |
+          | <= 48 h ONLY to complete    |  | at home; understands the    |
+          | steroids; deliver 34+0-36+6 |  | warning symptoms            |
+          +--------------+--------------+  +--------------+--------------+
+                         |                               |
+                         +---------------+---------------+
+                                         |
+                                         v
+                         +-----------------------------------+
+                         | Suspected/confirmed PAS?          |
+                         +-----------------+-----------------+
+                                           |
+                              YES ---------+---------- NO
+                               |                      |
+                               v                      v
+          +---------------------------------+   +---------------------------+
+          | Specialist PAS centre; deliver  |   | 36-week TVS edge:         |
+          | 35+0-36+6 wks with NPSA/RCOG    |   | >20 mm routine vaginal    |
+          | 6-element bundle: consultant    |   | 11-20 mm trial if head    |
+          | obstetrician; consultant        |   | below edge and no bleed;  |
+          | anaesthetist; blood products on |   | <=10 mm or covering os:   |
+          | site; MDT; written consent;     |   | elective CS               |
+          | Level 2 critical care bed       |   +---------------------------+
+          +----------------+----------------+
+                           |
+                           v
+          +---------------------------------+
+          | Regional anaesthesia (CSE/      |
+          | spinal); cell salvage + TEG/    |
+          | ROTEM; TXA 1 g IV over 10 min   |
+          | (repeat once after 30 min if    |
+          | bleeding continues)             |
+          +----------------+----------------+
+                           |
+                           v
+          +---------------------------------+
+          | High fundal incision CLEAR of   |
+          | placenta; deliver; clamp cord;  |
+          | omit routine uterotonics;       |
+          | close uterus with placenta in   |
+          | situ -> TOTAL caesarean         |
+          | hysterectomy                    |
+          +----------------+----------------+
+                           |
+             +-------------+-------------+
+             |                           |
+             v                           v
+     +-------------------------+  +-------------------------+
+     | Focal anterior PAS with |  | Expectant (placenta     |
+     | 2 cm healthy lower lip? |  | left in situ): ~78%     |
+     | Consider Triple-P: P1   |  | success, median 3-6 mo; |
+     | incision 2 cm above     |  | 15-30% secondary PPH,   |
+     | placenta; P2 internal   |  | sepsis, DIC, delayed    |
+     | iliac balloons; P3 en-  |  | hysterectomy;           |
+     | bloc excision + repair  |  | methotrexate is         |
+     |                         |  | CONTRAINDICATED         |
+     +------------+------------+  +------------+------------+
+                  |                            |
+                  +-------------+--------------+
+                                |
+                                v
+          +-----------------------------------+
+          | Postoperative monitoring: keep    |
+          | Hb >= 11 g/dL with iron; watch    |
+          | for secondary PPH, sepsis, DIC or |
+          | bladder injury; VTE prophylaxis;   |
+          | counsel on contraception and      |
+          | interpregnancy interval > 1 year  |
+          +-----------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. What four conditions must be met for outpatient management after 32
+       weeks in an asymptomatic woman with placenta praevia or a low-lying
+       placenta?
+  A. She must live close to hospital, have immediate 24/7 transport, have a
+     companion at home at all times, and understand that she must attend
+     immediately for any spotting, bleeding, contractions or vague suprapubic
+     period-like pain. If any condition is not met, individualised admission
+     is considered.
+
+  Q17. Why is a live first-trimester caesarean scar pregnancy clinically
+       important, and what counselling is required at diagnosis?
+  A. A live first-trimester caesarean scar pregnancy is the direct precursor
+     of second- or third-trimester placenta praevia percreta (FIGO grade 3).
+     Senior consultant counselling at the time of diagnosis is mandatory.
+
+  Q18. How does uterine scar dehiscence ('uterine window') differ from true
+       placenta accreta spectrum, and how common is this misdiagnosis?
+  A. In scar dehiscence the myometrium is stretched thin or absent and the
+     placenta may be visible beneath translucent serosa, but chorionic villi
+     do not invade the serosa or adjacent organs and the placenta separates
+     cleanly after delivery. Up to 43.9% of prenatally labelled 'percreta'
+     cases are actually scar dehiscence.
+
+  Q19. Why are prophylactic internal iliac or uterine artery balloon catheters
+       not routinely recommended in placenta accreta spectrum, and when does
+       embolisation have a role?
+  A. Prophylactic balloon catheters have no proven efficacy in randomised
+     trials and carry risks of iliac thrombosis, dissection and limb
+     ischaemia. Therapeutic embolisation remains valuable for persistent
+     postoperative pelvic bleeding.
+
+  Q20. What outcome and risks should be discussed before expectant management
+       of PAS with the placenta left in situ?
+  A. Spontaneous resorption or expulsion occurs over a median of 3-6 months
+     with about 78% success. However, 15-30% of women develop secondary
+     postpartum haemorrhage, sepsis, disseminated intravascular coagulation or
+     require delayed hysterectomy, so serial follow-up is essential.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 34-year-old woman at 33 weeks with an asymptomatic low-lying
+           placenta lives 5 minutes from the hospital, has 24/7 transport, and
+           her partner is at home at all times. She understands she must
+           attend immediately for bleeding, spotting, contractions or
+           suprapubic period-like pain. What is the most appropriate
+           management?
+    A. Admit for inpatient observation until delivery because outpatient care
+       is never appropriate with a low-lying placenta
+    B. Outpatient surveillance is acceptable because all four RCOG criteria
+       for care after 32 weeks are met
+    C. Discharge from obstetric care until 39 weeks because the placenta will
+       certainly have migrated
+    D. Arrange cervical cerclage and prophylactic beta-agonist tocolysis to
+       prevent bleeding
+    E. Perform a digital vaginal examination now to confirm that the placenta
+       no longer covers the os
+  Answer: B
+  Explanation: After 32 weeks, asymptomatic women may be managed as
+               outpatients only if they live close to hospital, have immediate
+               24/7 transport, have a companion at home at all times and
+               understand the warning symptoms. She meets all four criteria;
+               cerclage, prophylactic tocolysis and digital vaginal
+               examination before excluding praevia are not recommended.
+
+  MCQ 12. A 29-year-old woman at 28 weeks with placenta praevia and no
+           bleeding has a transvaginal cervical length of 22 mm. Which
+           statement best reflects the clinical significance of this finding?
+    A. It is reassuring and permits discharge without further review until 36
+       weeks
+    B. It predicts massive antepartum haemorrhage, emergency preterm caesarean
+       before 34 weeks and peripartum hysterectomy, so earlier steroids,
+       admission and a lower delivery threshold should be considered
+    C. It is an indication for immediate McDonald cerclage and maintenance
+       terbutaline
+    D. It excludes placenta accreta spectrum because the cervix is closed
+    E. It should be ignored unless the woman has had two prior caesarean
+       sections
+  Answer: B
+  Explanation: Before 34 weeks, a cervical length < 30 mm (especially < 25 mm)
+               in asymptomatic praevia is a marker of massive antepartum
+               haemorrhage, emergency preterm caesarean section < 34 weeks and
+               peripartum hysterectomy. It triggers earlier corticosteroids,
+               admission and a lower delivery threshold; cerclage and
+               beta-agonist tocolysis are not recommended.
+
+  MCQ 13. A 32-year-old woman with one previous caesarean section attends at 7
+           weeks with a live caesarean scar pregnancy. Which counselling point
+           is most accurate?
+    A. It is a benign finding that reliably resolves with expectant management
+       and requires no specialist review
+    B. It is the direct precursor of second- or third-trimester placenta
+       praevia percreta (FIGO grade 3), and senior consultant counselling at
+       diagnosis is mandatory
+    C. It excludes any future risk of placenta praevia because the current
+       pregnancy is in the first trimester
+    D. It should be treated with prophylactic internal iliac balloon catheters
+       as an outpatient
+    E. It requires no further follow-up because the pregnancy is live and
+       symptoms are absent
+  Answer: B
+  Explanation: A live first-trimester caesarean scar pregnancy is the direct
+               precursor of second- or third-trimester placenta praevia
+               percreta (FIGO grade 3). Senior consultant counselling at the
+               time of diagnosis is mandatory.
+
+  MCQ 14. At elective caesarean section for placenta praevia, the lower
+           uterine segment is thinned, with placenta visible beneath
+           translucent serosa and dense bladder adhesions. After delivery the
+           placenta separates cleanly and there is no serosal neovascularity.
+           What is the most likely diagnosis and appropriate management?
+    A. FIGO grade 3b placenta percreta; proceed to total caesarean
+       hysterectomy and partial cystectomy
+    B. FIGO grade 3a placenta percreta; leave the placenta in situ and give
+       methotrexate
+    C. Uterine scar dehiscence ('uterine window'), not PAS; normal placental
+       separation with routine debridement and hysterotomy closure
+    D. FIGO grade 2 placenta increta; perform the Triple-P procedure
+    E. Placenta accreta with a positive Dimple Sign; proceed to hysterectomy
+       without disturbing the placenta
+  Answer: C
+  Explanation: Scar dehiscence shows stretched or absent myometrium with
+               placenta visible beneath translucent serosa and dense bladder
+               adhesions, but chorionic villi do not invade the serosa or
+               adjacent organs and the placenta separates cleanly. Up to 43.9%
+               of prenatally labelled 'percreta' cases are actually scar
+               dehiscence.
+
+  MCQ 15. A surgical team suggests placing prophylactic bilateral internal
+           iliac artery balloon catheters before a planned caesarean
+           hysterectomy for suspected placenta accreta spectrum. Which
+           statement is most consistent with the module guidance?
+    A. Prophylactic balloons are mandatory for all PAS deliveries and
+       eliminate the risk of hysterectomy
+    B. Prophylactic balloons are not routinely recommended because randomised
+       trials show no proven efficacy and they carry risks of iliac
+       thrombosis, dissection and limb ischaemia
+    C. Prophylactic balloons should replace cell salvage, tranexamic acid and
+       the NPSA/RCOG care bundle
+    D. Prophylactic balloons are indicated only when the placental edge is
+       more than 20 mm from the internal os
+    E. Prophylactic balloons should be given only with methotrexate to prevent
+       placental regrowth
+  Answer: B
+  Explanation: Prophylactic internal iliac or uterine artery balloon catheters
+               are not routinely recommended: they have no proven efficacy in
+               randomised trials and carry a risk of iliac thrombosis,
+               dissection and limb ischaemia. Therapeutic embolisation remains
+               valuable for persistent postoperative pelvic bleeding, while
+               the NPSA/RCOG bundle, cell salvage and tranexamic acid remain
+               standard.
 
 11. Management Flowchart
 ==============================================================================

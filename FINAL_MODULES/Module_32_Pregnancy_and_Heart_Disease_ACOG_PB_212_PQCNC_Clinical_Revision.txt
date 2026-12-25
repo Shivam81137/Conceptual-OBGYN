@@ -92,6 +92,42 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: Europe PMC PMID 31022123]
+  - "Maternal heart disease has emerged as a major threat to safe motherhood
+    and women's long-term cardiovascular health."
+  - "In the United States, disease and dysfunction of the heart and vascular
+    system as "cardiovascular disease" is now the leading cause of death in
+    pregnant women and women in the postpartum period accounting for 4.23
+    deaths per 100,000 live births, a rate almost twice that of the United
+    Kingdom."
+  - "Of further concern are the disparities in cardiovascular disease
+    outcomes, with higher rates of morbidity and mortality among nonwhite and
+    lower-income women."
+  - "The purpose of this document is to 1) describe the prevalence and effect
+    of heart disease among pregnant and postpartum women; 2) provide guidance
+    for early antepartum and postpartum risk factor identification and
+    modification; 3) outline common cardiovascular disorders that cause
+    morbidity and mortality during pregnancy and the puerperium; 4) describe
+    recommendations for care for pregnant and postpartum women with
+    preexisting or new-onset acquired heart disease; and 5) present a
+    comprehensive interpregnancy care plan for women with heart disease."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -565,6 +601,75 @@ Aortopathy surveillance and delivery thresholds [SOURCE NOTE]
 - Surgery if >50 mm or rapid growth.
 - Vascular Ehlers-Danlos: advised to avoid pregnancy.
 - No aortic size guarantees safe pregnancy.
+
+[DIAGRAM 1] Screening, Risk Classification and Diagnostic Workup Pathway
+```
++------------------------------------------------------------+
+| All pregnant and postpartum women: screen antepartum and   |
+| postpartum using California (CMQCC) toolkit algorithm      |
+| (could flag 88% of maternal deaths)                        |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Known or suspected CVD, or red-flag symptoms?              |
++------------------+-----------------------------+-----------+
+                   | NO                          | YES
+                   v                             v
++-----------------------------------+  +---------------------+
+| Routine antenatal/postpartum care |  | Pregnancy Heart Team|
+| reassess if symptoms develop      |  | obstetrician, MFM,  |
++-----------------------------------+  | cardiologist,       |
+                                       | anaesthesiologist   |
+                                       +----------+----------+
+                                                  |
+                                                  v
++------------------------------------------------------------+
+| Assign mWHO class I / II / II-III / III / IV; class III/IV |
+| -> appropriate maternal level of care (Level B)            |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| New or worsening symptoms: dyspnoea, chest pain, syncope,  |
+| palpitations or oedema?                                    |
++------------------+-----------------------------+-----------+
+                   | CHEST PAIN                  | DYSPNOEA / HF
+                   v                             v
++-----------------------------------+  +---------------------+
+| Troponin + ECG for ALL chest pain |  | BNP >100 pg/mL or   |
+| (Level B); assess for ACS, PE and |  | NT-proBNP >450 pg/mL|
+| aortic dissection                 |  | suggest HF; normal  |
++------------------+----------------+  | BNP excludes        |
+                   |                   | decompensation      |
+                   |                   +----------+----------+
+                   +----------------+----------------+
+                                    v
++------------------------------------------------------------+
+| Echocardiogram: key test for suspected PPCM or valve       |
+| disease; LVEF <45% + nonischaemic + late pregnancy or      |
+| first months postpartum + no prior heart disease = PPCM     |
++------------------+-----------------------------+-----------+
+                   | STEMI / high-risk?          | NO
+                   v                             v
++-----------------------------------+  +---------------------+
+| Angiography / reperfusion per     |  | CT for suspected PE |
+| specialist team                   |  | or dissection; MRI  |
++------------------+----------------+  | preferred for aorta |
+                   |                   | and ventricular     |
+                   +----------------+  | function; limit     |
+                                    |  | gadolinium; contrast|
+                                    |  | not teratogenic;    |
+                                    |  | <1% in breast milk; |
+                                    |  | breastfeeding       |
+                                    |  | continues; D-dimer  |
+                                    |  | NOT routine         |
+                                    |  +---------------------+
+                                    v
++------------------------------------------------------------+
+| Document plan: baseline/serial investigations, cardiology  |
+| follow-up by class, fetal echo if CHD, serial growth,      |
+| delivery plan at 20-30 weeks                               |
++------------------------------------------------------------+
+```
 
 09. Laboratory Investigations
 ==============================================================================
@@ -1292,6 +1397,210 @@ mWHO classes at a glance [SOURCE NOTE]
     D. Vaginal ring
     Answer: B. IUDs are the recommended nonpermanent option;
     oestrogen-containing methods are avoided in high-risk conditions.
+
+[DIAGRAM 2] Antenatal Management, Anticoagulation and Postpartum Follow-Up Pathway
+```
++------------------------------------------------------------+
+| Woman with heart disease: antenatal management and         |
+| monitoring plan (delivery plan documented at 20-30 weeks)  |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Which risk or lesion drives care?                          |
++------------------+-----------------------------+-----------+
+                   |                             |
+     High-risk lesion (PAH, severe          Stable cardiac     
+     LV dysfunction, aortopathy)            disease / other    
+                   |                             |
+                   v                             v
++-----------------------------------+  +---------------------+
+| Specialist centre with Pregnancy  |  | Cardiology follow-up|
+| Heart Team; mWHO III/IV care at   |  | by class; serial    |
+| appropriate maternal level (B)    |  | growth assessment   |
++------------------+----------------+  +----------+----------+
+                   |                                |
+                   +----------------+----------------+
+                                    v
++------------------------------------------------------------+
+| Medication safety: ACEi/ARBs contraindicated; warfarin     |
+| teratogenic; heparins do not cross placenta; do NOT stop   |
+| drugs before specialist review; beta-blockers for long QT   |
+| throughout pregnancy and postpartum                         |
++-----------------------------+------------------------------+
+                              v
++------------------------------------------------------------+
+| Hypertension or preeclampsia risk?                         |
++------------------+-----------------------------+-----------+
+                   | YES                         | NO
+                   v                             v
++-----------------------------------+  +---------------------+
+| Treat BP; severe threshold         |  | Continue lesion-    |
+| >=160/110 mmHg; low-dose aspirin   |  | specific care and   |
+| 12-28 weeks if high preeclampsia   |  | surveillance        |
+| risk                               |  |                     |
++------------------+----------------+  +----------+----------+
+                   |                                |
+                   +----------------+----------------+
+                                    v
++------------------------------------------------------------+
+| On anticoagulation or mechanical/bioprosthetic valve?      |
++------------------+-----------------------------+-----------+
+                   | YES                         | NO
+                   v                             v
++-----------------------------------+  +---------------------+
+| Daily aspirin 81 mg for all valve  |  | Intrapartum: vaginal|
+| patients; stop prophylactic LMWH   |  | delivery at 39 weeks|
+| >=12 h or adjusted-dose LMWH 24 h  |  | if stable; caesarean|
+| before induction/CS/neuraxial; UFH |  | for obstetric       |
+| >=7,500 units BID stop 12 h with   |  | indications         |
+| coagulation check                  |  |                     |
++------------------+----------------+  +----------+----------+
+                   |                                |
+                   +----------------+----------------+
+                                    v
++------------------------------------------------------------+
+| Postpartum: monitor closely (risk persists 7 days to 6 mo; |
+| 3-fold rise in hospitalisations; dissection/ACS early pp); |
+| VTE risk protocol (enoxaparin 0.5 mg/kg q12h if BMI >=35); |
+| review at 7-14 days (heart disease) / 7-10 days (HTN);     |
+| contraception: IUD preferred non-permanent option          |
++------------------------------------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. What are the surveillance and delivery thresholds for aortopathy in
+       pregnancy?
+  A. In Marfan syndrome, echo surveillance is each trimester if the aorta is
+     normal, every 4-6 weeks if <40 mm and every 4 weeks if 40-45 mm; vaginal
+     delivery is recommended if the aorta is <40 mm and caesarean if >40 mm.
+     In bicuspid aortopathy, vaginal delivery is recommended if <45 mm and
+     caesarean if 45-50 mm, with surgery if >50 mm or rapid growth; no aortic
+     size guarantees safety.
+
+  Q17. Which echocardiographic and ECG findings are normal in late pregnancy?
+  A. Normal late-pregnancy echo findings include chamber enlargement, mild
+     regurgitation, a small pericardial effusion and diastolic dysfunction,
+     which occurs in about 20% of women at term and resolves within 1 year.
+     Nonspecific ST-T changes occur in up to 14% of pregnancies on ECG, and
+     D-dimer is not recommended routinely.
+
+  Q18. Which obstetric medications require caution in women with heart
+       disease?
+  A. Carboprost and methylergonovine cause vasospasm and hypertension and
+     should be avoided or used with caution in coronary disease, spasm or
+     hypertensive disease. Terbutaline can cause tachycardia and ischaemia,
+     oxytocin should be titrated slowly, magnesium can cause hypotension with
+     caution in heart block, and steroids cause fluid retention.
+
+  Q19. What are the key points about HCM and arrhythmias in pregnancy?
+  A. Hypertrophic cardiomyopathy is the most common genetic cardiac disease,
+     with a prevalence of 2%, and needs cardiovascular and genetic
+     consultation. Any arrhythmia requires a search for structural disease;
+     PSVT is usually AVNRT, RVOT VT responds to beta-blockers or verapamil,
+     and long QT arrhythmia risk is highest postpartum with beta-blockers
+     continued throughout.
+
+  Q20. What fetal surveillance and genetic counselling are needed in maternal
+       cardiac disease?
+  A. Fetal growth restriction is common in maternal cardiac disease, so serial
+     growth assessment is recommended, and fetal echocardiography is indicated
+     when maternal congenital heart disease is present. Genetic counselling is
+     needed for CHD syndromes such as Noonan, Down, Holt-Oram and 22q11
+     deletion, and ACE inhibitors or ARBs and warfarin are avoided because of
+     fetal toxicity.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 28-year-old woman with Marfan syndrome is 12 weeks pregnant. Her
+           aortic root measures 42 mm. What are the recommended surveillance
+           and delivery plans?
+    A. Echocardiography once at 20-30 weeks; vaginal delivery if the aorta
+       remains stable
+    B. Echocardiography every 4 weeks; caesarean delivery because the aorta is
+       >40 mm
+    C. Echocardiography every 8 weeks; vaginal delivery if the aorta is <45 mm
+    D. No further aortic imaging; elective caesarean at 36 weeks
+    E. MRI every 2 weeks; vaginal delivery unless the aorta exceeds 50 mm
+  Answer: B
+  Explanation: In Marfan syndrome, surveillance is every 4 weeks when the
+               aorta is 40-45 mm, and caesarean delivery is recommended when
+               the aorta is >40 mm. Vaginal delivery is recommended only when
+               the aorta is <40 mm, and no aortic size guarantees safe
+               pregnancy.
+
+  MCQ 12. A woman at 36 weeks of gestation has an echocardiogram for
+           palpitations. Which finding is a recognised normal physiological
+           change of late pregnancy rather than a pathological finding?
+    A. Left ventricular ejection fraction of 35%
+    B. Severe mitral stenosis
+    C. Small pericardial effusion with mild regurgitation and diastolic
+       dysfunction
+    D. Aortic dissection flap
+    E. Regional wall motion abnormality
+  Answer: C
+  Explanation: Normal late-pregnancy echocardiographic findings include
+               chamber enlargement, mild regurgitation, a small pericardial
+               effusion and diastolic dysfunction, which occurs in about 20%
+               of women at term and resolves within 1 year. An ejection
+               fraction of 35%, severe stenosis, dissection or regional wall
+               motion abnormality are not normal findings.
+
+  MCQ 13. A woman with known coronary artery disease requires an obstetric
+           medication. Which agent is specifically cautioned because it can
+           cause tachycardia and ischaemia?
+    A. Terbutaline
+    B. Oxytocin
+    C. Magnesium sulfate
+    D. Carboprost
+    E. Methylergonovine
+  Answer: A
+  Explanation: Terbutaline can cause tachycardia and ischaemia and should be
+               used with caution in cardiac disease. Carboprost and
+               methylergonovine are cautioned for vasospasm and hypertension,
+               oxytocin should be titrated slowly, and magnesium can cause
+               hypotension with caution in heart block.
+
+  MCQ 14. A woman at 32 weeks of gestation reports dyspnoea. Her BNP is 160
+           pg/mL and NT-proBNP is 600 pg/mL. Which statement about these
+           results is correct?
+    A. BNP does not change in pregnancy, so any elevation is diagnostic of
+       heart failure
+    B. BNP doubles in normal pregnancy but stays within the normal range;
+       values >100 pg/mL (BNP) or >450 pg/mL (NT-proBNP) suggest heart failure
+    C. A normal BNP confirms heart failure
+    D. BNP replaces echocardiography for diagnosing peripartum cardiomyopathy
+    E. BNP should only be measured postpartum
+  Answer: B
+  Explanation: BNP doubles in normal pregnancy but remains within the normal
+               range, and values >100 pg/mL for BNP or >450 pg/mL for
+               NT-proBNP suggest heart failure. A low or normal BNP excludes
+               decompensation, but echocardiography remains the most important
+               test for suspected PPCM.
+
+  MCQ 15. A woman with a previous pregnancy affected by peripartum
+           cardiomyopathy has recovered left ventricular function and asks
+           about future pregnancy. Which counselling is most appropriate?
+    A. Recurrence risk is zero once ejection fraction has normalised
+    B. Recurrence risk is up to 20% in the next pregnancy; EF <30% at
+       presentation is associated with less recovery
+    C. Future pregnancy is absolutely safe if she remains asymptomatic
+    D. Recurrence risk is over 90% in the next pregnancy
+    E. No counselling is needed until she conceives again
+  Answer: B
+  Explanation: Previous PPCM carries a recurrence risk of up to 20% in the
+               next pregnancy, and EF <30% at presentation is associated with
+               less recovery. Preconception cardiology review, counselling and
+               Pregnancy Heart Team input are needed before another pregnancy.
 
 11. Management Flowchart
 ==============================================================================

@@ -1,0 +1,209 @@
+{
+  "module": "10",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Pre-treatment diagnostic classification and ablation eligibility",
+      "lines": [
+        "       +----------------------------------------------------+",
+        "       | Abnormal screen or biopsy: review HPV, cytology,    |",
+        "       | colposcopy, prior histology, margins and TZ type    |",
+        "       +-------------------------+--------------------------+",
+        "                                 |",
+        "                                 v",
+        "       +----------------------------------------------------+",
+        "       | Histology = CIN2+ or another lesion needing         |",
+        "       | treatment?                                          |",
+        "       +-------------+--------------------------+------------+",
+        "                     | NO                       | YES",
+        "                     v                          v",
+        "    +---------------------------+  +---------------------------+",
+        "    | CIN1 without concerning   |  | Invasion or glandular     |",
+        "    | features: observe with    |  | disease suspected?        |",
+        "    | HPV-based surveillance    |  +-------------+-------------+",
+        "    +---------------------------+                |",
+        "                              +----------------+----------------+",
+        "                              | YES                             | NO",
+        "                              v                                 v",
+        "              +---------------------------+   +---------------------------+",
+        "              | EXCISION or biopsy plus   |   | Assess TZ and lesion:     |",
+        "              | referral; NEVER ABLATION  |   | fully visible Type 1 TZ,  |",
+        "              +---------------------------+   | whole lesion seen, no     |",
+        "                                              | endocervical extension,   |",
+        "                                              | not pregnant?             |",
+        "                                              +-------------+-------------+",
+        "                                                            |",
+        "              +---------------------+---------------------+",
+        "              | YES                                       | NO",
+        "              v                                           v",
+        "    +---------------------------+       +---------------------------+",
+        "    | ABLATION ELIGIBLE if      |       | EXCISION or REFERRAL:     |",
+        "    | probe covers whole lesion |       | LLETZ, cold-knife cone    |",
+        "    | and TZ; document criteria |       | or specialist referral    |",
+        "    +-------------+-------------+       +---------------------------+",
+        "                  |",
+        "                  v",
+        "    +---------------------------+",
+        "    | WHO 2021 caveat: selected |",
+        "    | small Type 2 TZ only if   |",
+        "    | probe reaches whole lesion|",
+        "    | and follow-up is assured  |",
+        "    +---------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Ablative and excisional treatment monitoring pathway",
+      "lines": [
+        "       +----------------------------------------------------+",
+        "       | Ablation or excision chosen: confirm consent,       |",
+        "       | pregnancy status, haemostasis plan and follow-up    |",
+        "       +-------------------------+--------------------------+",
+        "                                 |",
+        "             +-------------------+-------------------+",
+        "             |                                       |",
+        "             v                                       v",
+        " +---------------------------+           +---------------------------+",
+        " | ABLATIVE                  |           | EXCISIONAL                |",
+        " | Cryotherapy or thermal    |           | LEEP/LLETZ or cold-knife  |",
+        " +-------------+-------------+           +-------------+-------------+",
+        "               |                                       |",
+        "               v                                       v",
+        " Cryotherapy: 3-5-3;                    LEEP: largest loop fitting",
+        " ice ball beyond probe edge;            lesion; single pass; cutting",
+        " complete thaw before removal.          or blended current; reserve",
+        " Thermal: >=100 C for 20-30 s           coagulation for haemostasis.",
+        " per field, overlapping.                Cold-knife: intact cone, minimal",
+        "                                        thermal artefact, orient and",
+        "                                        send as one piece with diagram.",
+        "               |                                       |",
+        "               +-------------------+-------------------+",
+        "                                   |",
+        "                                   v",
+        "       +----------------------------------------------------+",
+        "       | Specimen available?                                 |",
+        "       +-------------+--------------------------+------------+",
+        "                     | NO                       | YES",
+        "                     v                          v",
+        "        +---------------------------+  +---------------------------+",
+        "        | Ablation: no specimen for |  | Excision: assess ecto-,   |",
+        "        | margins or invasion;      |  | endocervical and deep     |",
+        "        | document coverage; counsel|  | margins, fragmentation    |",
+        "        | about recurrence risk     |  | and occult invasion       |",
+        "        +-------------+-------------+  +-------------+-------------+",
+        "                      |                               |",
+        "                      |                 +-------------+-------------+",
+        "                      |                 | Positive margin?          |",
+        "                      |                 +------+--------------+-----+",
+        "                      |                        | YES          | NO",
+        "                      |                        v              v",
+        "                      | +----------------------+  +----------------------+",
+        "                      | | AIS: repeat excision |  | HPV-based            |",
+        "                      | | if feasible; else    |  | surveillance; one    |",
+        "                      | | gynaecologic oncology|  | negative does not    |",
+        "                      | +----------+-----------+  | end follow-up        |",
+        "                      |            |              +----------+-----------+",
+        "                      +------------+-------------------------+",
+        "                                            |",
+        "                                            v",
+        "       +----------------------------------------------------+",
+        "       | Post-treatment monitoring: name ONE system         |",
+        "       | WHO: HPV DNA at 12 months; negative -> routine      |",
+        "       | ASCCP: 6, 18, 30 months, then 3-yearly for at least |",
+        "       | 25 years; continues after hysterectomy for CIN2/3   |",
+        "       | or AIS                                              |",
+        "       +-------------------------+--------------------------+",
+        "                                 |",
+        "                                 v",
+        "       +----------------------------------------------------+",
+        "       | Abnormal HPV or cytology, or new symptoms: examine, |",
+        "       | colposcopy and biopsy as indicated. Red flags       |",
+        "       | (heavy bleeding, fever with offensive discharge,    |",
+        "       | severe pain, retention) need urgent review.         |",
+        "       +----------------------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "List the main indications for cold-knife conization in CIN management.",
+      "a": "Cold-knife conization is used for AIS on biopsy or cytology, suspected microinvasion, a Type 3 transformation zone or canal lesion, positive endocervical sampling, and persistent unexplained cytology-histology discordance. It provides an intact specimen with clean margins and minimal thermal artefact."
+    },
+    {
+      "q": "What does the WHO 2026 programme algorithm recommend after a positive screen and triage for CIN treatment?",
+      "a": "The WHO 2026 algorithm recommends visually assessing ablation eligibility after a positive screen and triage. Eligible women receive cryotherapy or thermal ablation; those not eligible receive LLETZ or cold-knife conization if LLETZ is unavailable, while suspected cancer requires diagnostic evaluation or referral; HPV testing follows at one year."
+    },
+    {
+      "q": "What is the difference between CO2 laser vaporization and laser conization?",
+      "a": "CO2 laser vaporization destroys abnormal tissue in situ and is ablative, so it yields no pathology specimen and is inappropriate when microinvasion or glandular disease is suspected. Laser conization cuts out a specimen and is excisional; the word laser alone does not indicate whether a specimen is produced."
+    },
+    {
+      "q": "How can cervical stenosis present after deep or repeated excisional treatment?",
+      "a": "Cervical stenosis may cause dysmenorrhoea, haematometra, or difficulty with future cervical assessment or embryo transfer. Risk is related to deep or repeated excision (and possibly ablation of the canal), so adequate treatment should not be confused with maximal excision."
+    },
+    {
+      "q": "How should positive margins be managed after excision for AIS?",
+      "a": "Repeat excision is preferred when feasible to exclude invasion and reduce residual disease. If repeat excision is not feasible, definitive management should be discussed with gynaecologic oncology; simple hysterectomy is generally recommended after childbearing once excision has excluded invasion."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A 35-year-old woman has histologically confirmed CIN2 in a small Type 2 transformation zone that is fully visualised, with no suspicion of invasion or glandular disease. The probe can reach the whole lesion and reliable follow-up is assured. Which statement best reflects WHO 2021 guidance on ablation?",
+      "options": [
+        "A. Ablation is absolutely contraindicated in every Type 2 transformation zone",
+        "B. Type 2 transformation zone is routine ablation eligibility, identical to Type 1",
+        "C. This selected small Type 2 lesion may be a carefully constrained bridging option for ablation only when the probe truly reaches the lesion and follow-up is assured",
+        "D. Ablation is permitted regardless of whether the whole lesion is reached",
+        "E. A Type 2 transformation zone always mandates hysterectomy"
+      ],
+      "answer": "C",
+      "explanation": "Standard WHO 2021 ablation eligibility requires a Type 1 transformation zone, but selected small Type 2 transformation zones may be a carefully constrained bridging option. It is not routine Type 1 eligibility, and it requires full probe coverage, no invasion or glandular suspicion, and assured follow-up."
+    },
+    {
+      "stem": "A 40-year-old woman has CIN3 suitable for either LEEP/LLETZ or cold-knife conization. According to the WHO 2014 guidance preserved in this module, which procedure is preferred when both are suitable?",
+      "options": [
+        "A. Cold-knife conization is preferred over LEEP for CIN2+",
+        "B. LEEP/LLETZ is preferred over cold-knife conization for CIN2+",
+        "C. Ablation is preferred over both procedures for CIN3",
+        "D. Hysterectomy is the first-line treatment for CIN3",
+        "E. No procedure is preferred because the techniques have identical specimen quality"
+      ],
+      "answer": "B",
+      "explanation": "WHO 2014 preferred LEEP/LLETZ over cold-knife conization for CIN2+ when both are suitable, while cold-knife conization was conditionally suggested over LEEP for AIS. These preferences are not absolute contraindications to the alternative when clinically indicated."
+    },
+    {
+      "stem": "A 29-year-old woman underwent a cold-knife cone 8 days ago and presents with sudden heavy vaginal bleeding. She is haemodynamically stable but anxious. What is the most appropriate action?",
+      "options": [
+        "A. Reassure her that bleeding is expected only after 6 weeks and arrange routine review",
+        "B. Prescribe oral antibiotics alone and review in 1 week",
+        "C. Urgently assess for secondary haemorrhage, including examination and haemostasis as appropriate",
+        "D. Proceed directly to hysterectomy",
+        "E. Repeat the cone immediately without examination"
+      ],
+      "answer": "C",
+      "explanation": "Delayed secondary haemorrhage can occur after cone or LEEP, often around the time of eschar sloughing, and requires urgent assessment. Examination with packing, sutures or cautery and treatment of infection as appropriate should be guided by findings."
+    },
+    {
+      "stem": "A 33-year-old woman living with HIV has been treated for CIN3. Which surveillance schedule is consistent with the module's guidance for this group?",
+      "options": [
+        "A. No further surveillance is needed after treatment",
+        "B. HPV testing at 6, 18 and 30 months, then every 3 years for at least 25 years",
+        "C. HPV testing at 12 months, repeated after a further 12 months if negative, before returning to the routine interval",
+        "D. HPV testing at 5 years only",
+        "E. Annual colposcopy for life regardless of results"
+      ],
+      "answer": "C",
+      "explanation": "For women living with HIV after CIN2/3 or AIS, the module specifies HPV testing at 12 months and again at 12 months if negative before returning to the routine interval. WHO 2026 extended genotyping is not applied to this group, and the ASCCP 6/18/30-month schedule should not be mixed with the HIV pathway."
+    },
+    {
+      "stem": "A 31-year-old woman is undergoing LEEP for CIN3. Which technical approach best supports interpretable margins and avoids thermal artefact?",
+      "options": [
+        "A. Use the smallest loop available and make multiple passes to reduce tissue injury",
+        "B. Use maximal coagulation current throughout to prevent all bleeding",
+        "C. Choose the largest loop that fits the lesion and cervix, excise in a single pass where possible with cutting or blended current, reserve coagulation for haemostasis, and orient and fix the specimen as one intact piece",
+        "D. Fragment the specimen so each quadrant can be sent in a separate container",
+        "E. Omit orientation and diagram because margins are read from the loop shape alone"
+      ],
+      "answer": "C",
+      "explanation": "A single pass with the largest suitable loop reduces fragmentation and gives better specimens. Cutting or blended current limits thermal artefact, coagulation should be reserved for haemostasis, and a single oriented intact specimen with a diagram allows reliable margin interpretation."
+    }
+  ]
+}

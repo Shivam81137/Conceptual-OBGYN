@@ -49,6 +49,34 @@ Items not independently verified in this pass (pending):
 
 Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
 
+Verified evidence synthesis (retrieved-source level)
+------------------------------------------------------
+Access date: original source list retrieved 2026-12-24; abstract/page-level
+content below retrieved 2026-12-25.
+
+Quotations below are verbatim excerpts from material actually returned by the
+sources listed in the Evidence verification record above (source numbers match
+that list). Punctuation and spacing are normalized to ASCII; [sic] marks a
+typographical error on the retrieved page; "..." marks an excerpt cut. This is
+retrieved abstract- or page-level evidence: it adds source-backed context and
+does not replace full-text line-by-line verification.
+
+[Evidence source 1: Europe PMC PMID 30521248]
+  - "Puberty is the process of physical maturation where an adolescent reaches
+    sexual maturity and becomes capable of reproduction."
+  - "On average, puberty typically begins between 8 and 13 in females and 9
+    and 14 in males."
+  - "Puberty is associated with emotional and hormonal changes, as well as
+    physical changes such as breast development in females (thelarche), pubic
+    hair development (pubarche), genital changes in males, voice changes, an
+    increase in height, and the onset of menstruation (menarche)."
+  - "Puberty proceeds through five stages, termed Tanner stages, ranging from
+    prepubertal, to full maturity."
+
+Pending verification: full guideline texts were not downloaded for systematic
+line-by-line review; the retrieved statements above and the module flowcharts
+require clinician sign-off. This module remains not FINALIZED.
+
 02. Definition
 ==============================================================================
 
@@ -389,6 +417,61 @@ Table 40-3. Classification of delayed puberty
 
 [SOURCE NOTE] The source does not describe a formal grading or staging system for puberty disorders beyond Tanner staging and the central/peripheral, hypogonadotropic/hypergonadotropic classifications. [SOURCE NOTE]
 
+[DIAGRAM 1] Diagnostic workup of early pubertal signs: adrenarche, central and peripheral patterns (StatPearls)
+```
++----------------------------------------------------------------------+
+| Child with pubic or axillary hair, acne or early sexual development  |
++----------------------------------------------------------------------+
+                                  |
+                                  v
++----------------------------------------------------------------------+
+| History and examination: Tanner stage, growth chart, fundi, smell,   |
+| skin (cafe-au-lait spots), visual fields, exogenous hormone clues    |
++----------------------------------------------------------------------+
+                                  |
+                                  v
++----------------------------------------------------------------------+
+| Left wrist X-ray for bone age; measure LH, FSH, oestradiol,          |
+| testosterone and DHEAS                                               |
++----------------------------------------------------------------------+
+                                  |
+                                  v
++----------------------------------------------------------------------+
+| Pubertal DHEAS with prepubertal FSH, LH, oestradiol and testosterone |
+| and isolated pubic or axillary hair?                                 |
++----------------------------------------------------------------------+
+       | YES -->                                | NO
+       v                                        v
++----------------------------------+   +----------------------------------+
+| Likely premature adrenarche:     |   | Proceed to gonadotropin          |
+| 100 micrograms GnRH shows a      |   | pattern assessment and           |
+| prepubertal response; ACTH       |   | targeted evaluation below        |
+| stimulation excludes CAH;        |   +----------------------------------+
+| manage as a benign variant       |                                       
++----------------------------------+                                       
+                                                  |
+                                                  v
++----------------------------------------------------------------------+
+| Gonadotropins pubertal with early, normally sequenced development    |
+| and advanced bone age?                                               |
++----------------------------------------------------------------------+
+       | YES -->                                | NO
+       v                                        v
++----------------------------------+   +----------------------------------+
+| Central precocious puberty:      |   | Peripheral precocious puberty:   |
+| more common in girls, mostly     |   | suppressed LH; consider          |
+| idiopathic; targeted MRI if      |   | McCune-Albright (GNAS-related),  |
+| CNS or pituitary lesion is       |   | testotoxicosis, exogenous        |
+| suspected                        |   | hormones or hCG tumour           |
++----------------------------------+   +----------------------------------+
+                                                  |
+                                                  v
++----------------------------------------------------------------------+
+| Peripheral work-up: urinalysis for exogenous hormones; targeted      |
+| pelvic or testicular imaging and genetic testing as indicated        |
++----------------------------------------------------------------------+
+```
+
 09. Laboratory Investigations
 ==============================================================================
 
@@ -683,6 +766,174 @@ Answer: B. First ejaculation follows testicular growth by about 1 year, and fert
 10. Absence of breast development by what age defines delayed puberty in girls?
 A. 10 years  B. 11 years  C. 13 years  D. 16 years
 Answer: C. Girls: absence of breast growth by 13 years or more than 4 years between thelarche and menarche. Boys: no testicular growth by 14 years.
+
+[DIAGRAM 2] Management and monitoring pathway for puberty disorders (StatPearls)
+```
++----------------------------------------------------------------------+
+| Confirm the diagnosis and classify the puberty disorder before care  |
++----------------------------------------------------------------------+
+                                  |
+                                  v
++----------------------------------------------------------------------+
+| Which pattern is confirmed?                                          |
++----------------------------------------------------------------------+
+       | PREMATURE ADRENARCHE             | CPP / PERIPHERAL / DELAYED
+       v                                   v
++----------------------------------+   +----------------------------------+
+| Exclude CAH with ACTH            |   | Treat underlying CNS, pituitary, |
+| stimulation; observe and         |   | systemic, nutritional, thyroid   |
+| reassure; a GnRH analogue        |   | or exogenous cause; stop the     |
+| is not indicated                 |   | exposure when identified         |
++----------------------------------+   +----------------------------------+
+                                               |
+                                               v
++----------------------------------------------------------------------+
+| Central (HPG activation) or peripheral (sex steroids                 |
+| independent of GnRH) pattern?                                        |
++----------------------------------------------------------------------+
+        | CENTRAL (YES) -->                     | PERIPHERAL (NO)
+        v                                       v
++----------------------------------+   +----------------------------------+
+| Definitive therapy for CPP is    |   | Treat MAS, testotoxicosis or     |
+| specialist-directed; MRI if      |   | tumour in specialist or          |
+| CNS or pituitary lesion is       |   | oncology care; stop exogenous    |
+| suspected                        |   | hormone exposure                 |
++----------------------------------+   +----------------------------------+
+        |                                       |
+        +------------------+--------------------+
+                           |
+                           v
++----------------------------------------------------------------------+
+| If delayed puberty: correct systemic or nutritional cause; review    |
+| opioids or glucocorticoids; constitutional delay is self-limited     |
++----------------------------------------------------------------------+
+                           |
+                           v
++----------------------------------------------------------------------+
+| Monitoring and support for every patient: growth chart, Tanner       |
+| stage, bone age when indicated, psychosocial support and             |
+| confidential advice on safe sexual practice; pubertal gynaecomastia  |
+| resolves by 18 years; refer for specialist fertility or              |
+| induction care                                                       |
++----------------------------------------------------------------------+
+```
+
+Additional rapid-recall and clinical MCQ expansion
+==================================================
+
+Author-added practice items derived from this module. They are part of the
+pending verification pass and are not claimed as independently full-text
+verified.
+
+Extended rapid-recall flashcards (additional set)
+------------------------------------------------
+
+  Q16. What are the typical ages of menarche in White and African-American
+       girls?
+  A. Menarche occurs at about 12.8 years in White girls and 3-8 months later
+     in African-American girls. It occurs 1.5-3 years after thelarche.
+
+  Q17. How do ovarian and uterine anatomy change during female puberty?
+  A. Ovarian volume increases from about 0.5 cm3 to about 4.0 cm3. The uterus
+     changes from a tear-drop shape to a pear shape as the body grows, and a
+     clear-white discharge marks impending menarche.
+
+  Q18. What are the features of constitutional delay of growth and puberty?
+  A. Constitutional delay shows delayed bone age, low IGF-1 and a prepubertal
+     GnRH test. Puberty occurs spontaneously, but final height is often below
+     predicted and the trunk is short.
+
+  Q19. What is contrasexual development and what causes it?
+  A. Contrasexual development means features of the opposite sex and is
+     commoner in girls. In girls it results from polycystic ovaries, adrenal
+     over-response, Cushing syndrome, acromegaly, exogenous androgens, adrenal
+     or ovarian tumours or hyperprolactinaemia; in boys it is rare and usually
+     due to oestrogen-secreting tumours.
+
+  Q20. How is premature adrenarche distinguished from central precocious
+       puberty?
+  A. Premature adrenarche presents with pubic or axillary hair and sebaceous
+     activity usually before 6 years, with pubertal DHEAS but prepubertal FSH,
+     LH, oestradiol and testosterone and a prepubertal GnRH response. An ACTH
+     stimulation test excludes CAH, and the variant is managed by observation.
+
+Extended clinical MCQs (additional set)
+--------------------------------------
+
+  MCQ 11. A 9-year-old boy is evaluated for early puberty. Which protocol
+           correctly describes the GnRH stimulation test?
+    A. 100 micrograms GnRH after an overnight fast; measure FSH, LH,
+       oestradiol and testosterone at 15, 30, 45 and 60 minutes
+    B. 100 mg GnRH given orally; single LH at 24 hours
+    C. 100 micrograms GnRH with samples only at baseline and 5 minutes
+    D. Gonadotropin-releasing hormone given after a fatty meal; measure only
+       testosterone at 2 hours
+    E. Leuprolide 3.75 mg depot; no serial sampling required
+  Answer: A
+  Explanation: The GnRH stimulation test uses 100 micrograms GnRH after an
+               overnight fast, with FSH, LH, oestradiol and testosterone
+               measured at 15, 30, 45 and 60 minutes. A rise indicates a
+               central cause, whereas no rise indicates a peripheral cause.
+
+  MCQ 12. A 14-year-old boy has short stature, delayed bone age, low IGF-1 and
+           a prepubertal GnRH test. What is the most likely diagnosis and
+           expected course?
+    A. Kallmann syndrome; permanent hypogonadotropic hypogonadism
+    B. Constitutional delay; spontaneous puberty with final height often below
+       predicted and a short trunk
+    C. Turner syndrome; hypergonadotropic hypogonadism
+    D. Klinefelter syndrome; hypergonadotropic hypogonadism
+    E. McCune-Albright syndrome; gonadotropin-independent puberty
+  Answer: B
+  Explanation: Constitutional delay has delayed bone age, low IGF-1 and a
+               prepubertal GnRH test, but puberty occurs spontaneously. Final
+               height is often below predicted and the trunk is short.
+
+  MCQ 13. A 13-year-old girl presents with hirsutism, clitoromegaly and loss
+           of breast contour. Which group of causes is most appropriate to
+           evaluate?
+    A. Turner syndrome and Noonan syndrome only
+    B. Kallmann syndrome and hypopituitarism only
+    C. Polycystic ovaries, adrenal over-response, Cushing syndrome,
+       acromegaly, exogenous androgens, adrenal or ovarian tumours and
+       hyperprolactinaemia
+    D. Cystic fibrosis and coeliac disease only
+    E. Galactosaemia and torsion only
+  Answer: C
+  Explanation: These features represent contrasexual development in girls.
+               Causes include polycystic ovaries, adrenal over-response,
+               Cushing syndrome, acromegaly, exogenous androgens, adrenal or
+               ovarian tumours and hyperprolactinaemia.
+
+  MCQ 14. A 7-year-old girl has breast development with no pubic hair and
+           darker areolae. Which additional test is specifically included in
+           the evaluation to identify the likely cause?
+    A. Urinalysis for exogenous hormones such as oral contraceptives or
+       anabolic steroids
+    B. Serum inhibin B
+    C. GnRH antagonist test
+    D. Semen analysis
+    E. Serum alpha-fetoprotein only
+  Answer: A
+  Explanation: Exogenous hormones such as oral contraceptives or anabolic
+               steroids can produce breast development with no pubic hair and
+               darker areolae. Urinalysis is included in the evaluation to
+               detect exogenous hormone exposure.
+
+  MCQ 15. A 12-year-old girl has a regular menstrual cycle 4 months after
+           menarche. Which statement best describes her early menstrual
+           physiology?
+    A. Ovulation always begins with the first period
+    B. First cycles are usually anovulatory; first ovulation typically occurs
+       6-9 months after menarche
+    C. Menarche occurs before thelarche in the normal sequence
+    D. Menarche is thelarche minus 2 years
+    E. Ovarian volume has already reached adult size of about 10 cm3
+  Answer: B
+  Explanation: First cycles after menarche are usually anovulatory because the
+               positive-feedback mechanism is immature; first ovulation
+               typically occurs 6-9 months after menarche. Menarche is a late
+               event, occurring 1.5-3 years after thelarche.
 
 11. Management Flowchart
 ==============================================================================

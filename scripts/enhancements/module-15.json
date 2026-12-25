@@ -1,0 +1,216 @@
+{
+  "module": "15",
+  "flowcharts": [
+    {
+      "label": "[DIAGRAM 1] Suspected umbilical cord prolapse: rapid diagnostic confirmation",
+      "lines": [
+        "+------------------------------------------------------------------------+",
+        "| Sudden fetal bradycardia or recurrent variable decelerations           |",
+        "| immediately after spontaneous or artificial rupture of membranes       |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Declare obstetric emergency: call immediate obstetric, midwifery,      |",
+        "| anaesthetic, theatre and neonatal help. Confirm FHR and apply          |",
+        "| continuous CTG while preparing for birth                               |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Inspect introitus and perform immediate speculum and/or digital        |",
+        "| vaginal examination; do not wait for the cord to become visible        |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "              +--------------------+---------------------+",
+        "              | Cord visible or palpable after ROM?       |",
+        "              +------+-----------------------------+------+",
+        "                     | YES                         | NO",
+        "                     v                             v",
+        "+---------------------------------+  +------------------------------------+",
+        "| Confirm cord prolapse; assess   |  | Occult prolapse still possible if  |",
+        "| overt versus occult, cord       |  | abnormal FHR after ROM; examine    |",
+        "| position and cervical dilatation|  | again as needed and manage as an   |",
+        "|                                 |  | obstetric emergency                |",
+        "+----------------+----------------+  +----------------+-------------------+",
+        "                 |                                  |",
+        "                 +----------------+-----------------+",
+        "                                  |",
+        "                                  v",
+        "+------------------------------------------------------------------------+",
+        "| Exclude other causes of abnormal FHR after ROM as far as possible      |",
+        "| without delaying birth: abruption, uterine rupture, vasa praevia,      |",
+        "| cord entanglement, hypotension or rapid descent                       |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Check membranes: cord presentation lies between presenting part and    |",
+        "| cervix with intact or ruptured membranes, whereas prolapse follows     |",
+        "| membrane rupture. Record rupture time and FHR abnormality time         |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Proceed to immediate simultaneous decompression and preparation for    |",
+        "| the fastest safe birth (see Diagram 2)                                 |",
+        "+------------------------------------------------------------------------+"
+      ]
+    },
+    {
+      "label": "[DIAGRAM 2] Umbilical cord prolapse: decompression, birth urgency and aftercare",
+      "lines": [
+        "+------------------------------------------------------------------------+",
+        "| Umbilical cord prolapse confirmed or strongly suspected                |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| SIMULTANEOUS ACTION: call for help; elevate presenting part with a     |",
+        "| gloved hand vaginally and maintain continuously; position knee-chest   |",
+        "| or exaggerated left lateral/Sims with head-down tilt and hip pillow    |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| In hospital and needed: insert Foley catheter, instil 500 to 750 mL    |",
+        "| sterile fluid and clamp; EMPTY bladder immediately before birth.        |",
+        "| Never replace cord above presenting part; minimise cord handling       |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Persistent fetal heart rate abnormality while preparing for caesarean |",
+        "| with expected delay? Consider terbutaline 0.25 mg subcutaneously;      |",
+        "| it is an adjunct only and must never delay birth                       |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "              +--------------------+---------------------+",
+        "              | Is vaginal birth imminent and safe?       |",
+        "              | Fully dilated cervix, low presenting part,|",
+        "              | quick safe operative vaginal birth possible|",
+        "              +------+-----------------------------+------+",
+        "                     | YES                         | NO",
+        "                     v                             v",
+        "+---------------------------------+  +------------------------------------+",
+        "| Prepare for immediate vaginal   |  | Prepare for caesarean birth:       |",
+        "| birth only if it can be done    |  | assess FHR category                |",
+        "| quickly and safely; avoid a     |  +----------------+-------------------+",
+        "| difficult or uncertain          |                   |",
+        "| instrumental birth              |                   v",
+        "+---------------------------------+  +------------------------------------+",
+        "                                     | FHR suspicious or pathological?    |",
+        "                                     +------+----------------------+------+",
+        "                                            | YES                  | NO",
+        "                                            v                      v",
+        "+-----------------------------------+  +----------------------------------+",
+        "| CATEGORY 1 caesarean: aim birth   |  | CATEGORY 2 caesarean with        |",
+        "| within 30 minutes or less without |  | continuous CTG; convert to       |",
+        "| compromising maternal safety;     |  | Category 1 immediately if trace  |",
+        "| verbal consent acceptable if      |  | deteriorates                     |",
+        "| written consent would delay;      |  +----------------------------------+",
+        "| document discussion               |",
+        "+----------------+------------------+",
+        "                 |",
+        "                 v",
+        "+------------------------------------------------------------------------+",
+        "| Birth: neonatal resuscitation practitioner attends; assess newborn;    |",
+        "| obtain paired umbilical arterial and venous cord gases where feasible; |",
+        "| delayed cord clamping only if clinically appropriate                   |",
+        "+----------------------------------+-------------------------------------+",
+        "                                   |",
+        "                                   v",
+        "+------------------------------------------------------------------------+",
+        "| Document timings, cord position, decompression measures and outcome;   |",
+        "| debrief woman and team; incident report; multidisciplinary review      |",
+        "+------------------------------------------------------------------------+"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "What is the difference between overt and occult umbilical cord prolapse?",
+      "a": "Overt prolapse descends past the presenting part and may be visible at the introitus. Occult prolapse lies alongside the presenting part after membrane rupture, may not be visible and an abnormal fetal heart rate may be the only clue."
+    },
+    {
+      "q": "What antenatal prevention advice applies to ultrasound screening, unstable lie and non-cephalic PPROM?",
+      "a": "Routine ultrasound screening for cord presentation is not recommended because sensitivity and specificity are inadequate, though selective ultrasound may be considered for a term breech when vaginal birth is planned. Discuss admission after 37+0 weeks for persistent transverse, oblique or unstable lie, and admit non-cephalic PPROM for inpatient care."
+    },
+    {
+      "q": "What causes fetal compromise in cord prolapse and why should the exteriorised cord not be handled or replaced?",
+      "a": "The cord is compressed between the presenting part and maternal pelvis; umbilical venous flow is impaired first, followed by arterial flow, causing fetal hypoxia and acidosis. Repeated handling provokes umbilical arterial vasospasm, and the cord must never be replaced above the presenting part because there is no evidence supporting replacement."
+    },
+    {
+      "q": "How should cord prolapse at 23+0 to 24+6 weeks be counselled and managed?",
+      "a": "This is a threshold-of-viability period requiring expert discussion, with management depending on gestational age, maternal and fetal condition, local neonatal capability and the woman's wishes. Counselling should be non-directive about continuing pregnancy, neonatal resuscitation intentions and termination options where relevant, and there is no evidence for replacing the prolapsed cord into the uterus."
+    },
+    {
+      "q": "Which fetal monitoring and investigations are used during and after suspected cord prolapse?",
+      "a": "Apply continuous CTG until birth; fetal scalp blood sampling is not appropriate because it delays birth and does not change the emergency decision. After birth, obtain paired umbilical arterial and venous cord gases for pH and base excess where feasible, alongside neonatal assessment."
+    }
+  ],
+  "mcqs": [
+    {
+      "stem": "A woman at 38 weeks has a cord palpated between the presenting part and the cervix with intact membranes and a normal fetal heart rate. What is the most appropriate management?",
+      "options": [
+        "A. Avoid amniotomy; if rupture is essential, ensure immediate caesarean capability and theatre readiness",
+        "B. Perform amniotomy immediately to assess the cord",
+        "C. Arrange routine weekly ultrasound screening for cord presentation",
+        "D. Discharge home with routine review",
+        "E. Attempt to replace the cord above the presenting part"
+      ],
+      "answer": "A",
+      "explanation": "This is cord presentation, where the cord lies between the presenting part and cervix and membranes may be intact. Avoid artificial rupture of membranes; if it is essential, ensure immediate caesarean capability and theatre readiness, and never rupture membranes when a cord is palpated below the presenting part."
+    },
+    {
+      "stem": "A woman at 32 weeks with a breech presentation has preterm prelabour rupture of membranes and is clinically stable. What disposition is generally required?",
+      "options": [
+        "A. Outpatient review in one week",
+        "B. Inpatient care because non-cephalic PPROM generally requires admission",
+        "C. Immediate artificial rupture of membranes",
+        "D. Routine home birth planning",
+        "E. Discharge without fetal monitoring"
+      ],
+      "answer": "B",
+      "explanation": "A non-cephalic presentation with preterm prelabour rupture of membranes generally requires inpatient care because of the risk of cord prolapse. Reassess the fetal heart rate and presentation and manage in a unit with obstetric and neonatal capability."
+    },
+    {
+      "stem": "A woman with confirmed cord prolapse has a normal and reassuring fetal heart rate, a cervix dilated to 6 cm and a high presenting part. The team is preparing for caesarean birth. What urgency is most appropriate?",
+      "options": [
+        "A. Category 1 caesarean with birth within 30 minutes",
+        "B. Category 2 caesarean with continuous CTG, converting to Category 1 if the trace deteriorates",
+        "C. Vaginal birth after oxytocin acceleration",
+        "D. Category 3 caesarean in the next available routine list",
+        "E. Await spontaneous vaginal birth without monitoring"
+      ],
+      "answer": "B",
+      "explanation": "When the fetal heart rate is normal and reassuring, a Category 2 caesarean may be appropriate with continuous CTG monitoring. Convert immediately to Category 1 if the fetal heart rate deteriorates or the clinical situation changes."
+    },
+    {
+      "stem": "A woman at 23+5 weeks has suspected cord prolapse. Which statement best reflects appropriate management at this gestation?",
+      "options": [
+        "A. Routine standard ACS and immediate birth apply exactly as at 30 weeks",
+        "B. The situation requires expert discussion and individualised, non-directive counselling based on gestational age, maternal and fetal condition, local neonatal capability and the woman's wishes",
+        "C. The prolapsed cord should be replaced into the uterus before transfer",
+        "D. Management is identical to term cord prolapse with no discussion of neonatal resuscitation",
+        "E. Fetal monitoring should be stopped without any discussion"
+      ],
+      "answer": "B",
+      "explanation": "23+0 to 24+6 weeks is identified as a threshold-of-viability period requiring expert discussion and individualised, non-directive counselling. There is no evidence supporting replacement of a prolapsed cord into the uterus before or at the threshold of viability."
+    },
+    {
+      "stem": "A woman with known cord prolapse is awaiting ambulance transfer from home to hospital. What positioning should be recommended during the ambulance journey?",
+      "options": [
+        "A. Knee-chest position throughout transfer",
+        "B. Exaggerated Sims left lateral position with a pillow under the hip",
+        "C. Supine with legs raised",
+        "D. Standing upright to reduce cord compression",
+        "E. Lithotomy position with pushing"
+      ],
+      "answer": "B",
+      "explanation": "During ambulance transfer, use the exaggerated Sims left lateral position with a pillow under the hip; knee-chest is used while waiting if feasible and safe but is not practical or safe during transport. Advise immediate ambulance transfer to the nearest consultant-led obstetric unit unless spontaneous vaginal birth is imminent."
+    }
+  ]
+}
