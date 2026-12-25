@@ -2,7 +2,7 @@ import type { TrackId } from '@/types/tracks';
 
 /** Shape of a Revision Studio module and its parts (notes, flashcards, MCQs). */
 
-export type StudioTabId = 'clinical' | 'notes' | 'simulator' | 'flashcards';
+export type StudioTabId = 'notes' | 'simulator' | 'flashcards';
 export type FlashcardRating = 'again' | 'good' | 'easy';
 
 export interface StudioNoteTable {

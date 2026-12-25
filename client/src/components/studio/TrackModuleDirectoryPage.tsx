@@ -21,7 +21,7 @@ import {
 } from 'lucide-react';
 import { Navbar } from '@/components/landing/Navbar';
 import { ConceptNotes } from '@/components/studio/ConceptNotes';
-import { FinalModuleClinical } from '@/components/studio/FinalModuleClinical';
+import { VisualConceptNotes } from '@/components/studio/VisualConceptNotes';
 import { FlashcardDeck } from '@/components/studio/FlashcardDeck';
 import { McqRail } from '@/components/studio/McqRail';
 import { ProgressRing } from '@/components/studio/StudioBits';
@@ -57,7 +57,6 @@ import { moduleOverrideSchema } from '@/types/content';
 import type { ZodIssue } from 'zod';
 
 const TABS: readonly { id: StudioTabId; label: string; short: string; emoji: string }[] = [
-  { id: 'clinical', label: '11-Point Clinical Text', short: 'Clinical', emoji: '🩺' },
   { id: 'notes', label: 'Visual Concept Notes', short: 'Notes', emoji: '📖' },
   { id: 'simulator', label: 'Interactive Clinical Simulator', short: 'Simulator', emoji: '📈' },
   { id: 'flashcards', label: 'Flashcards & Rapid MCQs', short: 'Cards & MCQs', emoji: '🃏' },
@@ -681,7 +680,9 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
 
   /* Editing hides the simulator: its notes-only canvas is what gets saved. */
   const visibleTabs = editing ? tabs.filter((entry) => entry.id !== 'simulator') : tabs;
-  const currentTab: StudioTabId = activeModule ? (tabsByModule[activeModule.id] ?? (visibleTabs.some((e) => e.id === 'clinical') ? 'clinical' : 'notes')) : 'notes';
+  const storedTab = activeModule ? tabsByModule[activeModule.id] : undefined;
+  const currentTab: StudioTabId =
+    storedTab && visibleTabs.some((entry) => entry.id === storedTab) ? storedTab : 'notes';
   const activeTab: StudioTabId = editing && currentTab === 'simulator' ? 'notes' : currentTab;
 
   return activeModule ? (
@@ -913,17 +914,17 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
           className="mt-4"
         >
           <EditorProvider value={editing ? { draft, setAt } : null}>
-          {activeTab === 'clinical' ? (
-            <FinalModuleClinical module={activeModule} number={moduleNumberOf(mergedModules, activeModule.id)} />
-          ) : null}
-
-          {activeTab === 'notes' ? (
+          {activeTab === 'notes' && editing ? (
             <ConceptNotes
               module={activeModule}
               theme={theme}
               topicFilter={topicsByModule[activeModule.id] ?? null}
               onClearTopic={() => setTopicsByModule((previous) => ({ ...previous, [activeModule.id]: null }))}
             />
+          ) : null}
+
+          {activeTab === 'notes' && !editing ? (
+            <VisualConceptNotes module={activeModule} number={moduleNumberOf(mergedModules, activeModule.id)} />
           ) : null}
 
           {activeTab === 'simulator' ? (

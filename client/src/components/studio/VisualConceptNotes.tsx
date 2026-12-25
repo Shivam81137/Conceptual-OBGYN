@@ -3,6 +3,7 @@ import { BadgeCheck, Loader2 } from 'lucide-react';
 import type { FinalBlock, FinalModule } from '@/lib/finalModule';
 import { fetchFinalModule } from '@/lib/finalModule';
 import { FlowchartDiagram } from '@/components/studio/FlowchartDiagram';
+import { ClinicalDiagram } from '@/components/studio/ClinicalDiagram';
 import type { StudioModule } from '@/data/studio/types';
 import { cn } from '@/lib/utils';
 
@@ -30,13 +31,13 @@ function BlockView({ block, diagramIndex }: { block: FinalBlock; diagramIndex: n
     case 'table': {
       const [head, ...rest] = block.rows;
       return (
-        <div className="mt-3 overflow-x-auto rounded-xl border border-slate-900/[0.08] dark:border-white/[0.1]">
+        <div className="mt-3 max-h-[480px] overflow-auto rounded-xl border border-slate-900/[0.08] dark:border-white/[0.1]">
           <table className="w-full border-collapse text-left text-[12.5px]">
             {head ? (
               <thead>
                 <tr className="bg-slate-900/[0.05] dark:bg-white/[0.07]">
                   {head.map((c, i) => (
-                    <th key={i} className="border-b border-slate-900/[0.08] px-3 py-2 font-semibold text-slate-800 dark:border-white/[0.1] dark:text-slate-100">
+                    <th key={i} scope="col" className="sticky top-0 border-b border-slate-900/[0.08] bg-slate-100 px-3 py-2 font-semibold text-slate-800 dark:border-white/[0.1] dark:bg-slate-900 dark:text-slate-100">
                       {c}
                     </th>
                   ))}
@@ -75,12 +76,18 @@ function BlockView({ block, diagramIndex }: { block: FinalBlock; diagramIndex: n
   }
 }
 
-interface FinalModuleClinicalProps {
+interface VisualConceptNotesProps {
   module: StudioModule;
   number: number | string;
 }
 
-export function FinalModuleClinical({ number }: FinalModuleClinicalProps) {
+/**
+ * The single canonical Visual Concept Notes view: the finalized 11-point
+ * clinical text (sections 01-11) rendered as one continuous professional
+ * notes page, followed by the module's bespoke concept diagrams, pearls
+ * and examiner traps migrated from the legacy bundled notes.
+ */
+export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) {
   const moduleNum = Number.parseInt(String(number), 10);
   const [data, setData] = useState<FinalModule | null | undefined>(undefined);
   const roots = useRef(new Map<string, HTMLElement | null>());
@@ -113,6 +120,19 @@ export function FinalModuleClinical({ number }: FinalModuleClinicalProps) {
   }
 
   let diagramCounter = -1;
+
+  // Migrated unique assets from the legacy bundled concept notes: bespoke
+  // SVG diagrams, golden-rule pearls and examiner traps (text content of the
+  // legacy notes is superseded by the canonical 11-section text above).
+  const atlasDiagrams = module.notes.flatMap((n) => [...(n.diagram ?? [])]);
+  const pearls = [...new Set(module.notes.flatMap((n) => [...(n.pearls ?? [])]))];
+  const trapMap = new Map<string, { title: string; body?: string }>();
+  for (const n of module.notes) {
+    for (const t of [...(n.trap ? [n.trap] : []), ...(n.traps ?? [])]) {
+      if (!trapMap.has(t.title)) trapMap.set(t.title, t);
+    }
+  }
+  const traps = [...trapMap.values()];
 
   return (
     <div className="space-y-4">
@@ -167,6 +187,51 @@ export function FinalModuleClinical({ number }: FinalModuleClinicalProps) {
         </section>
       ))}
 
-          </div>
+      {/* Migrated visual atlas: bespoke diagrams, pearls and traps */}
+      {atlasDiagrams.length || pearls.length || traps.length ? (
+        <section
+          aria-label="Visual atlas and examiner pearls"
+          className="rounded-2xl border border-slate-900/[0.07] bg-white/85 p-4 shadow-sm backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/75 sm:p-5"
+        >
+          <h2 className="text-[17px] font-bold text-slate-900 dark:text-white">Visual atlas &amp; examiner pearls</h2>
+          <p className="mt-1 text-[12.5px] text-slate-500 dark:text-slate-400">
+            Bespoke concept diagrams and high-yield rules migrated from the interactive concept vault for this module.
+          </p>
+          {atlasDiagrams.length ? (
+            <div className="mt-4 space-y-4">
+              {atlasDiagrams.map((d, i) => (
+                <ClinicalDiagram key={`${d.kind}-${i}`} diagram={d} />
+              ))}
+            </div>
+          ) : null}
+          {pearls.length ? (
+            <div className="mt-5">
+              <h3 className="text-[13px] font-bold tracking-wide text-slate-800 uppercase dark:text-slate-100">Golden rules</h3>
+              <ul className="mt-2 space-y-1.5">
+                {pearls.map((p, i) => (
+                  <li key={i} className="flex gap-2 text-[13.5px] leading-relaxed text-slate-700 dark:text-slate-300">
+                    <span aria-hidden="true" className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500" />
+                    <span>{p}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
+          {traps.length ? (
+            <div className="mt-5">
+              <h3 className="text-[13px] font-bold tracking-wide text-slate-800 uppercase dark:text-slate-100">Examiner traps</h3>
+              <div className="mt-2 grid gap-2.5 sm:grid-cols-2">
+                {traps.map((t, i) => (
+                  <div key={i} className="rounded-xl border border-rose-500/25 bg-rose-500/[0.06] p-3">
+                    <p className="text-[13px] font-bold text-rose-700 dark:text-rose-300">{t.title}</p>
+                    {t.body ? <p className="mt-1 text-[12.5px] leading-relaxed text-slate-700 dark:text-slate-300">{t.body}</p> : null}
+                  </div>
+                ))}
+              </div>
+            </div>
+          ) : null}
+        </section>
+      ) : null}
+    </div>
   );
 }

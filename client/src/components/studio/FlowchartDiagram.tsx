@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { FileText, Maximize2, Minimize2, Network, ZoomIn, ZoomOut } from 'lucide-react';
+import { Expand, FileText, Maximize2, Minimize2, Network, ZoomIn, ZoomOut } from 'lucide-react';
 import type { FinalFlowGraph } from '@/lib/finalModule';
 import { cn } from '@/lib/utils';
 
@@ -101,6 +101,7 @@ export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = true }
   const [expanded, setExpanded] = useState(defaultExpanded);
   const [showAscii, setShowAscii] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const figureRef = useRef<HTMLElement>(null);
 
   const usable = graph.nodes.length >= 3 && graph.edges.length >= 2;
   const { laid, width, height } = useMemo(() => layoutGraph(graph), [graph]);
@@ -119,10 +120,10 @@ export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = true }
   }, []);
 
   return (
-    <figure className="overflow-hidden rounded-2xl border border-slate-900/[0.08] bg-white/85 shadow-sm backdrop-blur dark:border-white/[0.1] dark:bg-slate-950/70">
+    <figure ref={figureRef} className="overflow-hidden rounded-2xl border border-slate-900/[0.08] bg-white/85 shadow-sm backdrop-blur dark:border-white/[0.1] dark:bg-slate-950/70 [&:fullscreen]:overflow-auto [&:fullscreen]:bg-white dark:[&:fullscreen]:bg-slate-950">
       <figcaption className="flex flex-wrap items-center gap-2 border-b border-slate-900/[0.06] px-3.5 py-2.5 dark:border-white/[0.08]">
         <Network className="h-4 w-4 text-teal-600 dark:text-teal-300" aria-hidden="true" />
-        <span className="min-w-0 flex-1 truncate text-[12px] font-semibold text-slate-800 dark:text-slate-100">
+        <span className="min-w-0 flex-1 text-[12px] font-semibold text-slate-800 dark:text-slate-100">
           {label || 'Clinical pathway'}
         </span>
         <span className="rounded-full bg-teal-500/10 px-2 py-0.5 text-[9.5px] font-semibold text-teal-700 dark:text-teal-300">
@@ -138,6 +139,16 @@ export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = true }
             </button>
             <button type="button" onClick={fit} className="rounded-lg border border-slate-900/10 px-2 py-1 text-[10px] font-semibold text-slate-600 hover:bg-slate-100 dark:border-white/15 dark:text-slate-300 dark:hover:bg-white/10">
               Fit
+            </button>
+            <button
+              type="button"
+              aria-label="View flowchart full screen"
+              onClick={() => {
+                figureRef.current?.requestFullscreen?.().catch(() => undefined);
+              }}
+              className="rounded-lg border border-slate-900/10 p-1.5 text-slate-600 hover:bg-slate-100 dark:border-white/15 dark:text-slate-300 dark:hover:bg-white/10"
+            >
+              <Expand className="h-3.5 w-3.5" />
             </button>
             <button type="button" aria-label={expanded ? 'Collapse flowchart' : 'Expand flowchart'} onClick={() => setExpanded((v) => !v)} className="rounded-lg border border-slate-900/10 p-1.5 text-slate-600 hover:bg-slate-100 dark:border-white/15 dark:text-slate-300 dark:hover:bg-white/10">
               {expanded ? <Minimize2 className="h-3.5 w-3.5" /> : <Maximize2 className="h-3.5 w-3.5" />}
@@ -158,6 +169,16 @@ export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = true }
           <FileText className="h-3.5 w-3.5" /> Original
         </button>
       </figcaption>
+
+      {usable && !showAscii ? (
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 border-b border-slate-900/[0.05] px-3.5 py-1.5 text-[10px] font-medium text-slate-500 dark:border-white/[0.07] dark:text-slate-400">
+          <span className="inline-flex items-center gap-1.5"><span className="inline-block h-2.5 w-4 rounded-full bg-[#1e3a5f]" /> Start</span>
+          <span className="inline-flex items-center gap-1.5"><span className="inline-block h-2.5 w-2.5 rotate-45 bg-amber-300 ring-1 ring-amber-600" /> Decision</span>
+          <span className="inline-flex items-center gap-1.5"><span className="inline-block h-2.5 w-4 rounded bg-teal-100 ring-1 ring-teal-600" /> Assessment / investigation</span>
+          <span className="inline-flex items-center gap-1.5"><span className="inline-block h-2.5 w-4 rounded bg-rose-100 ring-1 ring-rose-600" /> Emergency / escalation</span>
+          <span className="inline-flex items-center gap-1.5"><span className="inline-block h-2.5 w-4 rounded bg-emerald-100 ring-1 ring-emerald-600" /> Endpoint</span>
+        </div>
+      ) : null}
 
       {showAscii || !usable ? (
         <pre className="max-h-[520px] overflow-auto bg-slate-950/[0.03] p-3 font-mono text-[10.5px] leading-relaxed text-slate-700 dark:bg-black/30 dark:text-slate-200">
@@ -245,6 +266,11 @@ export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = true }
                 );
               }
               const isStart = n.layer === 0;
+              const isEnd = !graph.edges.some((e) => e.from === n.id);
+              const isEmergency = /emergency|urgent|resuscitat|call for help|immediate|critical care|crash/i.test(n.text);
+              const isDiagnostic = /diagnos|investigat|screen|confirm|assess|examine|test|measure/i.test(n.text);
+              const fill = isStart ? '#1e3a5f' : isEmergency ? '#fee2e2' : isEnd ? '#dcfce7' : isDiagnostic ? '#ccfbf1' : '#ffffff';
+              const stroke = isStart ? '#1e3a5f' : isEmergency ? '#dc2626' : isEnd ? '#16a34a' : isDiagnostic ? '#0d9488' : '#94a3b8';
               return (
                 <g key={n.id}>
                   <rect
@@ -252,12 +278,12 @@ export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = true }
                     y={n.y}
                     width={n.w}
                     height={n.h}
-                    rx="14"
-                    fill={isStart ? '#dbeafe' : '#ffffff'}
-                    stroke={isStart ? '#2563eb' : '#94a3b8'}
-                    strokeWidth="1.6"
+                    rx={isStart || isEnd ? n.h / 2 : 12}
+                    fill={fill}
+                    stroke={stroke}
+                    strokeWidth="1.8"
                   />
-                  <text x={cx} y={cy - 2} textAnchor="middle" fontSize="11.5" fill="#1e293b">
+                  <text x={cx} y={cy - 2} textAnchor="middle" fontSize="11.5" fill={isStart ? '#ffffff' : '#1e293b'}>
                     {n.lines.map((l, li) => (
                       <tspan key={li} x={cx} dy={li === 0 ? -(n.lines.length - 1) * 7.5 : 15}>
                         {l}

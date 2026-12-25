@@ -278,6 +278,20 @@ const stripTags = (s) => s.replace(TAG_RE, '').replace(/\s{2,}/g, ' ').trim();
  *  - drop Section 01 evidence-record / verified-synthesis meta blocks
  *  - drop flashcard/MCQ blocks from Section 10 (they live in the Flashcards tab)
  *  - drop "Pending verification:" meta paragraphs                     */
+const boxTableToRows = (text) => {
+  const rows = [];
+  for (const line of text.split('\n')) {
+    const t = line.trim();
+    if (!t.startsWith('|')) continue;
+    const cells = t.replace(/^\|/, '').replace(/\|$/, '').split('|').map((c) => c.replace(/\s+/g, ' ').trim());
+    if (cells.length >= 2 && cells.some(Boolean)) rows.push(cells);
+  }
+  if (rows.length < 2) return null;
+  const width = rows[0].length;
+  if (!rows.every((r) => r.length === width)) return null;
+  return rows;
+};
+
 const cleanupBlocks = (secNum, blocks) => {
   let dropRest = false;
   const out = [];
@@ -298,6 +312,10 @@ const cleanupBlocks = (secNum, blocks) => {
     if (b.type === 'paragraph') out.push({ ...b, text: stripTags(b.text) });
     else if (b.type === 'bullets') out.push({ ...b, items: b.items.map(stripTags) });
     else if (b.type === 'heading') out.push({ ...b, text: stripTags(b.text) });
+    else if (b.type === 'pre') {
+      const rows = boxTableToRows(b.text);
+      out.push(rows ? { type: 'table', rows } : b);
+    }
     else out.push(b);
   }
   return out;
