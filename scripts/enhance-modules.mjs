@@ -130,7 +130,7 @@ const formatEvidenceSynthesis = (num) => {
   }
   lines.push(
     wrapBlock(
-      'Pending verification: full guideline texts were not downloaded for systematic line-by-line review; the retrieved statements above and the module flowcharts require clinician sign-off. This module remains not FINALIZED.',
+      'Pending verification: full guideline texts were not downloaded for systematic line-by-line review; the retrieved statements above and the module flowcharts require clinician sign-off. This module is FINALIZED by owner decision dated 2026-12-25; these caveats remain documented.',
       '',
       '',
       78,
@@ -221,6 +221,13 @@ for (const f of files) {
       throw new Error('expected exactly 2 flowcharts');
     }
     let text = readFileSync(join(baseDir, f), 'utf8').replace(/\r\n/g, '\n');
+
+    // Owner-decision finalization (2026-12-25): the baseline snapshot predates
+    // the finalization decision, so update its closing evidence-record sentence.
+    text = text.replace(
+      'This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.',
+      'This module is FINALIZED by owner decision dated 2026-12-25; the outstanding verification items and clinician sign-off above remain documented caveats.',
+    );
 
     // 1. Evidence synthesis in Section 01, immediately before Section 02.
     const synthBlock = formatEvidenceSynthesis(num);

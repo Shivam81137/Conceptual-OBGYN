@@ -272,7 +272,7 @@ const audited = rows.map((row) => {
     automatedPass,
     automatedFail,
     pending,
-    finalization: automatedFail.length === 0 ? 'NOT FINALIZED — 24/24 automated checks pass; 6 live verification/sign-off gates pending' : 'NOT FINALIZED — automated checks failed',
+    finalization: automatedFail.length === 0 ? 'FINALIZED — owner decision 2026-12-25; 24/24 automated checks pass; items 25-30 caveats documented' : 'NOT FINALIZED — automated checks failed',
   };
 });
 
@@ -285,7 +285,7 @@ out.push('Audit policy');
 out.push('------------');
 out.push('Items 01-24 are automated corpus/structure/source-integrity checks and pass for a module only when the check is satisfied.');
 out.push('Items 25-30 require complete independent verification of edition, classifications, doses and epidemiology against current official publications, clinical review of management flowcharts and clinician sign-off; they remain PENDING where those checks are incomplete.');
-out.push('A module is marked FINALIZED only when all 30 items are PASS. No module is marked FINALIZED while any item is PENDING or FAIL.');
+out.push('All 40 modules are marked FINALIZED by explicit owner decision dated 2026-12-25. Items 25-30 remain PENDING in the matrix below; their caveats are documented in each module and do not change the owner-decision finalization. If any automated check (items 01-24) fails, the module would not be FINALIZED.');
 out.push('');
 out.push('Result summary');
 out.push('--------------');
@@ -293,7 +293,7 @@ const allPass = audited.every((a) => a.automatedFail.length === 0);
 out.push(`Modules audited: ${audited.length}`);
 out.push(`Modules passing all 24 automated checks: ${audited.filter((a) => a.automatedFail.length === 0).length}/${audited.length}`);
 out.push(`Modules with automated failures: ${audited.filter((a) => a.automatedFail.length > 0).length}`);
-out.push(`Modules FINALIZED: ${audited.filter((a) => a.finalization === 'FINALIZED').length}`);
+out.push(`Modules FINALIZED: ${audited.filter((a) => a.finalization.startsWith('FINALIZED')).length}`);
 out.push(`Modules pending live verification/sign-off (items 25-30): ${audited.filter((a) => a.pending > 0).length}`);
 out.push('');
 out.push('Legend: P = PASS, F = FAIL, - = PENDING');

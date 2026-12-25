@@ -1,244 +1,244 @@
 OB-GYN 40-MODULE CLINICAL REVISION LIBRARY — MODULE DIRECTORY
-Generated: 2026-12-25T06:47:40.926Z
+Generated: 2026-12-25T06:55:34.083Z
 Source foundation: existing 40-module clinical corpus in client/src/data/studio/modules/pg/
 Format: 11 sections; Section 01 of each module includes an Evidence verification record listing sources actually retrieved.
 
 MODULE 01 — TORCH Infections
   File: FINAL_MODULES/Module_01_TORCH_Infections_Clinical_Revision.txt
-  Words: 18573
+  Words: 18587
   Source tag: Pavika Lal, Renu Gupta, Prativa Verma • Chapter 20: TORCH Infections
   Status: STRUCTURE_VERIFIED
 
 MODULE 02 — Fetal Growth Restriction (SOGC Guideline No. 442)
   File: FINAL_MODULES/Module_02_Fetal_Growth_Restriction_SOGC_Guideline_No_442_Clinical_Revision.txt
-  Words: 13940
+  Words: 13954
   Source tag: SOGC Clinical Practice Guideline No. 442 • Gordijn Delphi Consensus • ISUOG / FIGO
   Status: STRUCTURE_VERIFIED
 
 MODULE 03 — Placenta Praevia & Placenta Accreta Spectrum (PAS)
   File: FINAL_MODULES/Module_03_Placenta_Praevia_Placenta_Accreta_Spectrum_PAS_Clinical_Revision.txt
-  Words: 14313
+  Words: 14327
   Source tag: RCOG Green-top Guideline No. 27a • FIGO PAS Consensus
   Status: STRUCTURE_VERIFIED
 
 MODULE 04 — Endometrial / Uterine Cancer (ECA)
   File: FINAL_MODULES/Module_04_Endometrial_Uterine_Cancer_ECA_Clinical_Revision.txt
-  Words: 14827
+  Words: 14841
   Source tag: Koskas et al., Cancer of the corpus uteri: a 2025 update (FIGO/IJGO) • ESGO–ESTRO–ESP Guidelines Update 2025
   Status: STRUCTURE_VERIFIED
 
 MODULE 05 — Molecular Endometrial Cancer Adjuvant Therapy & Endometrial Hyperplasia
   File: FINAL_MODULES/Module_05_Molecular_Endometrial_Cancer_Adjuvant_Therapy_Endometrial_Hyperplasia_Clinical_Revision.txt
-  Words: 20730
+  Words: 20744
   Source tag: Handwritten clinical revision (Molecular ECA Adjuvant Therapy & Endometrial Hyperplasia) • 2025 ESGO–ESTRO–ESP guideline • RCOG/BSGE Green-top 67 • FIGO 2023
   Status: STRUCTURE_VERIFIED
 
 MODULE 06 — Cervical Precancer (CIN), Epigenetics & HPV-Associated Lesions
   File: FINAL_MODULES/Module_06_Cervical_Precancer_CIN_Epigenetics_HPV_Associated_Lesions_Clinical_Revision.txt
-  Words: 15771
+  Words: 15785
   Source tag: Handwritten clinical revision (Cervical Precancer, CIN & Epigenetics) • WHO 2026 HPV Genotyping Guideline • 2025 FIGO (Bhatla et al.) • CAP-ASCCP 2012 LAST Consensus
   Status: STRUCTURE_VERIFIED
 
 MODULE 07 — Transformation Zone Anatomy & Diagnostic Colposcopy
   File: FINAL_MODULES/Module_07_Transformation_Zone_Anatomy_Diagnostic_Colposcopy_Clinical_Revision.txt
-  Words: 16044
+  Words: 16058
   Source tag: Handwritten clinical revision (TZ Anatomy & Diagnostic Colposcopy) • WHO 2026 HPV Genotyping Guideline • Bhatla et al. 2025 FIGO • IFCPC/IARC • ASCCP 2019/2023
   Status: STRUCTURE_VERIFIED
 
 MODULE 08 — HPV Virology (E6/E7) & Prophylactic Vaccination
   File: FINAL_MODULES/Module_08_HPV_Virology_E6_E7_Prophylactic_Vaccination_Clinical_Revision.txt
-  Words: 18929
+  Words: 18943
   Source tag: Handwritten clinical revision (HPV Virology & Vaccination) • Bhatla et al. 2025 FIGO • WHO 2022 position paper • WHO SAGE October 2026
   Status: STRUCTURE_VERIFIED
 
 MODULE 09 — Primary HPV Screening, LSIL/HSIL & Glandular AIS
   File: FINAL_MODULES/Module_09_Primary_HPV_Screening_LSIL_HSIL_Glandular_AIS_Clinical_Revision.txt
-  Words: 13305
+  Words: 13319
   Source tag: Handwritten clinical revision (Primary HPV Screening & AIS) • WHO 2021 screening • WHO 2026 genotyping • Bhatla et al. 2025 • ASCCP • BHIVA 2025/2026
   Status: STRUCTURE_VERIFIED
 
 MODULE 10 — CIN Treatment Modalities: Ablation, LEEP & Conization
   File: FINAL_MODULES/Module_10_CIN_Treatment_Modalities_Ablation_LEEP_Conization_Clinical_Revision.txt
-  Words: 11766
+  Words: 11780
   Source tag: Handwritten clinical revision (CIN Treatment Modalities) • WHO 2014/2019/2021 • WHO 2026 treatment algorithm • Bhatla et al. 2025
   Status: STRUCTURE_VERIFIED
 
 MODULE 11 — Symptom Relief, Cancer Pain Ladder & Palliative Care
   File: FINAL_MODULES/Module_11_Symptom_Relief_Cancer_Pain_Ladder_Palliative_Care_Clinical_Revision.txt
-  Words: 13541
+  Words: 13555
   Source tag: Handwritten clinical revision (pp. 110-120) • ESGO/ESTRO/ESP cervical cancer • ESGO resource-stratified 2025 • ASCO/ESMO cancer pain
   Status: STRUCTURE_VERIFIED
 
 MODULE 12 — ESGO Follow-Up (PIFU), HPV miRNAs & Oncological Imaging / SLN
   File: FINAL_MODULES/Module_12_ESGO_Follow_Up_PIFU_HPV_miRNAs_Oncological_Imaging_SLN_Clinical_Revision.txt
-  Words: 14432
+  Words: 14446
   Source tag: Handwritten clinical revision (pp. 120-132) • ESGO 2025 follow-up • Renz et al. 2025 ovarian review • IETA • IOTA
   Status: STRUCTURE_VERIFIED
 
 MODULE 13 — Ovarian Cysts in Postmenopausal Women: RCOG GTG 34
   File: FINAL_MODULES/Module_13_Ovarian_Cysts_in_Postmenopausal_Women_RCOG_GTG_34_Clinical_Revision.txt
-  Words: 12925
+  Words: 12939
   Source tag: Handwritten clinical revision (pp. 39-44) • RCOG Green-top Guideline No. 34, amended December 2025 • Renz et al. 2025 ovarian review
   Status: STRUCTURE_VERIFIED
 
 MODULE 14 — Ovarian Hyperstimulation Syndrome (OHSS): RCOG GTG 5
   File: FINAL_MODULES/Module_14_Ovarian_Hyperstimulation_Syndrome_OHSS_RCOG_GTG_5_Clinical_Revision.txt
-  Words: 11685
+  Words: 11699
   Source tag: Handwritten clinical revision (pp. 45-56) • RCOG Green-top Guideline No. 5, 2026 • ASRM 2023 prevention guidance
   Status: STRUCTURE_VERIFIED
 
 MODULE 15 — Umbilical Cord Prolapse (UCP): RCOG GTG 50
   File: FINAL_MODULES/Module_15_Umbilical_Cord_Prolapse_UCP_RCOG_GTG_50_Clinical_Revision.txt
-  Words: 11072
+  Words: 11086
   Source tag: Handwritten clinical revision (pp. 57-68) • RCOG Green-top Guideline No. 50
   Status: STRUCTURE_VERIFIED
 
 MODULE 16 — Antenatal Corticosteroids (ACS): RCOG GTG 74
   File: FINAL_MODULES/Module_16_Antenatal_Corticosteroids_ACS_RCOG_GTG_74_Clinical_Revision.txt
-  Words: 11306
+  Words: 11320
   Source tag: Handwritten clinical revision (pp. 69-80) • RCOG Green-top Guideline No. 74, 2022, reviewed 2025
   Status: STRUCTURE_VERIFIED
 
 MODULE 17 — Prevention of Early-Onset Neonatal GBS Disease: RCOG GTG 36
   File: FINAL_MODULES/Module_17_Prevention_of_Early_Onset_Neonatal_GBS_Disease_RCOG_GTG_36_Clinical_Revision.txt
-  Words: 11893
+  Words: 11907
   Source tag: Handwritten clinical revision (pp. 47-60) • RCOG Green-top Guideline No. 36, 2017 • ACOG Committee Opinion No. 797
   Status: STRUCTURE_VERIFIED
 
 MODULE 18 — Assisted Vaginal Birth & OASIS: RCOG GTG 26 & 29
   File: FINAL_MODULES/Module_18_Assisted_Vaginal_Birth_OASIS_RCOG_GTG_26_29_Clinical_Revision.txt
-  Words: 11573
+  Words: 11587
   Source tag: Handwritten clinical revision (pp. 61-91) • RCOG GTG 26 (2020) • RCOG GTG 29 • FIGO 2025 • IUGA 2026
   Status: STRUCTURE_VERIFIED
 
 MODULE 19 — HIV in Pregnancy & Postpartum: BHIVA 2025
   File: FINAL_MODULES/Module_19_HIV_in_Pregnancy_Postpartum_BHIVA_2025_Clinical_Revision.txt
-  Words: 13419
+  Words: 13433
   Source tag: BHIVA guidelines on the management of HIV in pregnancy and the postpartum period 2025 • HIV Medicine 2025;26:1757-1880
   Status: STRUCTURE_VERIFIED
 
 MODULE 20 — Hepatitis B in Pregnancy
   File: FINAL_MODULES/Module_20_Hepatitis_B_in_Pregnancy_Clinical_Revision.txt
-  Words: 11947
+  Words: 11961
   Source tag: SMFM Consult Series #69, Hepatitis B in pregnancy: updated guidelines, AJOG April 2024 • ACOG-endorsed • CDC/AASLD updates
   Status: STRUCTURE_VERIFIED
 
 MODULE 21 — Uterine Pathology & Mesenchymal Sarcomas
   File: FINAL_MODULES/Module_21_Uterine_Pathology_Mesenchymal_Sarcomas_Clinical_Revision.txt
-  Words: 14104
+  Words: 14118
   Source tag: Handwritten histopathology revision (cancer pdf, pp. 41-46) • WHO-style lineage classification • FIGO grading and molecular updates
   Status: STRUCTURE_VERIFIED
 
 MODULE 22 — Gynae-Oncology Complications, PK/PD & Modern RT
   File: FINAL_MODULES/Module_22_Gynae_Oncology_Complications_PK_PD_Modern_RT_Clinical_Revision.txt
-  Words: 14422
+  Words: 14436
   Source tag: Handwritten gynaecological oncology revision (cancer pdf, pp. 132-136) • ERAS principles • Calvert dosing • Modern radiotherapy platforms
   Status: STRUCTURE_VERIFIED
 
 MODULE 23 — Chronic Pelvic Pain: RCOG GTG 41
   File: FINAL_MODULES/Module_23_Chronic_Pelvic_Pain_RCOG_GTG_41_Clinical_Revision.txt
-  Words: 11552
+  Words: 11566
   Source tag: Handwritten benign gynaecology revision (obygn 2 pdf, pp. 4-14) • RCOG Green-top Guideline No. 41 • Rome III/IV frameworks
   Status: STRUCTURE_VERIFIED
 
 MODULE 24 — Premenstrual Syndrome: ISPMD & NAPS Framework
   File: FINAL_MODULES/Module_24_Premenstrual_Syndrome_ISPMD_NAPS_Framework_Clinical_Revision.txt
-  Words: 10739
+  Words: 10753
   Source tag: Handwritten benign gynaecology revision (obygn 2 pdf, p. 15) • ISPMD Core Premenstrual Disorder framework • DSM-5 PMDD • NAPS patient support
   Status: STRUCTURE_VERIFIED
 
 MODULE 25 — Shoulder Dystocia: RCOG GTG 42
   File: FINAL_MODULES/Module_25_Shoulder_Dystocia_RCOG_GTG_42_Clinical_Revision.txt
-  Words: 8442
+  Words: 8456
   Source tag: Handwritten intrapartum revision (obygn 2 pdf, pp. 17-28) • RCOG Green-top Guideline No. 42, 2026 update
   Status: STRUCTURE_VERIFIED
 
 MODULE 26 — ECV & Breech Presentation: RCOG GTG 20a/20b
   File: FINAL_MODULES/Module_26_ECV_Breech_Presentation_RCOG_GTG_20a_20b_Clinical_Revision.txt
-  Words: 8164
+  Words: 8178
   Source tag: Handwritten intrapartum revision (obygn 2 pdf, pp. 29-36) • RCOG Green-top Guidelines 20a and 20b
   Status: STRUCTURE_VERIFIED
 
 MODULE 27 — Obesity in Pregnancy: RCOG GTG 72
   File: FINAL_MODULES/Module_27_Obesity_in_Pregnancy_RCOG_GTG_72_Clinical_Revision.txt
-  Words: 7797
+  Words: 7811
   Source tag: Handwritten high-risk obstetric revision (obygn 2 pdf, pp. 37-56) • RCOG Green-top Guideline No. 72
   Status: STRUCTURE_VERIFIED
 
 MODULE 28 — Pregnancy & Breast Cancer: RCOG GTG 12
   File: FINAL_MODULES/Module_28_Pregnancy_Breast_Cancer_RCOG_GTG_12_Clinical_Revision.txt
-  Words: 8306
+  Words: 8320
   Source tag: Handwritten high-risk obstetric / oncology revision (obygn pdf, pp. 28-36) • RCOG Green-top Guideline No. 12 (2025 revision)
   Status: STRUCTURE_VERIFIED
 
 MODULE 29 — Bladder Pain Syndrome: RCOG GTG 70
   File: FINAL_MODULES/Module_29_Bladder_Pain_Syndrome_RCOG_GTG_70_Clinical_Revision.txt
-  Words: 9570
+  Words: 9584
   Source tag: Handwritten benign gynaecology revision (obygn pdf, pp. 37-38) • RCOG Green-top Guideline No. 70
   Status: STRUCTURE_VERIFIED
 
 MODULE 30 — Cardiovascular Disease and Pregnancy (2025 ESC Guidelines)
   File: FINAL_MODULES/Module_30_Cardiovascular_Disease_and_Pregnancy_2025_ESC_Guidelines_Clinical_Revision.txt
-  Words: 12455
+  Words: 12469
   Source tag: 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy (Eur Heart J 2025;46:4462-4568)
   Status: STRUCTURE_VERIFIED
 
 MODULE 31 — Heart Failure During Pregnancy and Postpartum (SMFM)
   File: FINAL_MODULES/Module_31_Heart_Failure_During_Pregnancy_and_Postpartum_SMFM_Clinical_Revision.txt
-  Words: 8986
+  Words: 9000
   Source tag: SMFM news release 2 Oct 2025: Consult Series #73, heart failure in pregnancy and postpartum
   Status: STRUCTURE_VERIFIED
 
 MODULE 32 — Pregnancy and Heart Disease (ACOG PB 212 / PQCNC)
   File: FINAL_MODULES/Module_32_Pregnancy_and_Heart_Disease_ACOG_PB_212_PQCNC_Clinical_Revision.txt
-  Words: 12139
+  Words: 12153
   Source tag: ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease (2019), PQCNC resource
   Status: STRUCTURE_VERIFIED
 
 MODULE 33 — Anemia in Pregnancy and Prevention of PPH (FIGO 2025)
   File: FINAL_MODULES/Module_33_Anemia_in_Pregnancy_and_Prevention_of_PPH_FIGO_2025_Clinical_Revision.txt
-  Words: 10474
+  Words: 10488
   Source tag: FIGO good practice recommendations: anemia in pregnancy and PPH (IJGO 2025;171:993-1007)
   Status: STRUCTURE_VERIFIED
 
 MODULE 34 — Preconception Care: A Strategy to Prevent Preterm Birth (FIGO 2025)
   File: FINAL_MODULES/Module_34_Preconception_Care_A_Strategy_to_Prevent_Preterm_Birth_FIGO_2025_Clinical_Revision.txt
-  Words: 11753
+  Words: 11767
   Source tag: FIGO good practice recommendations: preconception care to prevent preterm birth (IJGO 2025;171:574-587)
   Status: STRUCTURE_VERIFIED
 
 MODULE 35 — Clinical Practice Guideline: Preconception Care (Arch Gynecol Obstet 2026)
   File: FINAL_MODULES/Module_35_Clinical_Practice_Guideline_Preconception_Care_Arch_Gynecol_Obstet_2026_Clinical_Revision.txt
-  Words: 12737
+  Words: 12751
   Source tag: SSGO Clinical Practice Guideline "Preconception Care", Arch Gynecol Obstet 2026 (s00404-026-08461-9)
   Status: STRUCTURE_VERIFIED
 
 MODULE 36 — Normal Labor: Physiology, Evaluation and Management
   File: FINAL_MODULES/Module_36_Normal_Labor_Physiology_Evaluation_and_Management_Clinical_Revision.txt
-  Words: 11392
+  Words: 11406
   Source tag: StatPearls: Normal Labor: Physiology, Evaluation, and Management (NBK544290, 2025)
   Status: STRUCTURE_VERIFIED
 
 MODULE 37 — Antenatal Fetal Health Surveillance (SOGC Guideline No. 441)
   File: FINAL_MODULES/Module_37_Antenatal_Fetal_Health_Surveillance_SOGC_Guideline_No_441_Clinical_Revision.txt
-  Words: 9537
+  Words: 9551
   Source tag: SOGC Clinical Practice Guideline No. 441 (JOGC 2023): abstract, statements and recommendations
   Status: STRUCTURE_VERIFIED
 
 MODULE 38 — Antenatal Fetal Surveillance (StatPearls)
   File: FINAL_MODULES/Module_38_Antenatal_Fetal_Surveillance_StatPearls_Clinical_Revision.txt
-  Words: 10222
+  Words: 10236
   Source tag: StatPearls: Antenatal Fetal Surveillance (NBK537123)
   Status: STRUCTURE_VERIFIED
 
 MODULE 39 — Normal and Abnormal Puberty (Endotext)
   File: FINAL_MODULES/Module_39_Normal_and_Abnormal_Puberty_Endotext_Clinical_Revision.txt
-  Words: 12660
+  Words: 12674
   Source tag: Endotext: Normal and Abnormal Puberty (NBK279024)
   Status: STRUCTURE_VERIFIED
 
 MODULE 40 — Physiology of Puberty (StatPearls)
   File: FINAL_MODULES/Module_40_Physiology_of_Puberty_StatPearls_Clinical_Revision.txt
-  Words: 10589
+  Words: 10603
   Source tag: StatPearls: Physiology, Puberty (NBK534827)
   Status: STRUCTURE_VERIFIED

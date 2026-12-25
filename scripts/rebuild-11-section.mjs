@@ -115,7 +115,7 @@ function buildEvidenceRecord(num) {
   for (const p of pending) lines.push(`- ${p}`);
   lines.push('');
   lines.push(
-    'Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.',
+    'Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is FINALIZED by owner decision dated 2026-12-25; the outstanding verification items and clinician sign-off above remain documented caveats.',
   );
   return lines.join('\n');
 }

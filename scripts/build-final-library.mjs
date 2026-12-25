@@ -221,7 +221,7 @@ const linesStatus = [];
 linesStatus.push('MODULE COMPLETION STATUS');
 linesStatus.push(`Generated: ${new Date().toISOString()}`);
 linesStatus.push(
-  'Verification policy: this pass rebuilt modules from the existing clinical corpus into the required 11-section format. Automated corpus/structure/source-integrity checks pass 24/24 for all 40 modules (see MODULE_QUALITY_AUDIT.txt). Each module Section 01 contains an Evidence verification record listing only official or authoritative pages and bibliographic records actually retrieved during this pass (64 records across 40 modules, access date 2026-12-24). Full-text line-by-line guideline verification, clinical review of flowcharts and clinician sign-off (audit items 25-30) remain pending; therefore modules are NOT marked FINALIZED.',
+  'Verification policy: this pass rebuilt modules from the existing clinical corpus into the required 11-section format. Automated corpus/structure/source-integrity checks pass 24/24 for all 40 modules (see MODULE_QUALITY_AUDIT.txt). Each module Section 01 contains an Evidence verification record listing only official or authoritative pages and bibliographic records actually retrieved during this pass (64 records across 40 modules, access date 2026-12-24) plus retrieved-source excerpts (access date 2026-12-25). Full-text line-by-line guideline verification, clinical review of flowcharts and clinician sign-off (audit items 25-30) remain documented caveats in each module. All 40 modules are FINALIZED by explicit owner decision dated 2026-12-25.',
 );
 linesStatus.push('');
 linesStatus.push(
@@ -241,7 +241,7 @@ for (const r of rows) {
       ? 'Flowchart needs review'
       : 'MISSING';
   const completion = r.status === 'STRUCTURE_VERIFIED'
-    ? 'Automated audit 24/24 pass; not FINALIZED — 6 live verification/sign-off gates pending'
+    ? 'Automated audit 24/24 pass; FINALIZED by owner decision 2026-12-25 — items 25-30 caveats documented'
     : r.exists
       ? 'Needs review'
       : 'MISSING';

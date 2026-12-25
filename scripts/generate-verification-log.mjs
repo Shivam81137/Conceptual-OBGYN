@@ -69,7 +69,7 @@ if (enhanced) {
 }
 out.push('');
 out.push(
-  'Limitations: official landing pages confirm title/update information and page-level excerpts, but the complete guideline PDFs were not systematically downloaded; for Europe PMC entries only indexed abstracts (where available) or bibliographic records were retrieved, not the full text. Line-by-line verification of every dose, threshold, classification and epidemiological figure, clinical review of management flowcharts, and clinician sign-off remain pending. No module is marked FINALIZED.',
+  'Limitations: official landing pages confirm title/update information and page-level excerpts, but the complete guideline PDFs were not systematically downloaded; for Europe PMC entries only indexed abstracts (where available) or bibliographic records were retrieved, not the full text. Line-by-line verification of every dose, threshold, classification and epidemiological figure, clinical review of management flowcharts, and clinician sign-off remain pending and are documented as caveats in each module. All modules are FINALIZED by explicit owner decision dated 2026-12-25.',
 );
 out.push('');
 const totalFetched = modules.reduce((sum, m) => sum + m.fetched.length, 0);
