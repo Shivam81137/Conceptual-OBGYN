@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 09 — Primary HPV Screening, LSIL/HSIL &amp; Glandular AIS</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 09 — Primary HPV Screening, LSIL/HSIL &amp; Glandular AIS</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 09 — Primary HPV Screening, LSIL/HSIL &amp; Glandular AIS</h1>
+  <p>Module ID: pg-mod-09-primary-hpv-screening-ais</p>
+<p>Short title: HPV Screening &amp; AIS</p>
+<p>Weightage: Very High Yield</p>
+<p>Source tag: Handwritten clinical revision (Primary HPV Screening &amp; AIS) - WHO 2021 screening - WHO 2026 genotyping - Bhatla et al. 2025 - ASCCP - BHIVA 2025/2026</p>
+<p>Rebuild status: Corpus-derived clinical revision. All facts marked <span class="badge badge-slate">[SOURCE NOTE]</span> are preserved from the existing module source material. Prose marked <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> is added organisational or established textbook explanation. Attributions marked <span class="badge badge-teal">[CURRENT GUIDELINE]</span> or <span class="badge badge-blue">[RESEARCH EVIDENCE]</span> reflect guidelines named in the source material and have NOT been independently re-verified against live publications in this pass.</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p>This module covers primary HPV-based cervical screening and the clinical management of squamous and glandular cervical abnormalities, from screening test selection and genotyping through to colposcopy, histological CIN1/CIN2/CIN3 decision-making, p16 immunohistochemistry, glandular abnormalities (AGC and adenocarcinoma in situ, AIS), and the modified pathways required in pregnancy and in women living with HIV.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Cervical screening has shifted from cytology-first to HPV-first. A validated HPV DNA test is more sensitive and more reproducible than cytology, and a negative result gives stronger reassurance, but it generates more positive screens. The programme must therefore fund and complete triage, colposcopy, treatment and recall for the benefit to be realised. [CURRENT GUIDELINE: WHO 2021 screening; WHO 2026 genotyping; ASCCP; BHIVA 2025/2026; Bhatla et al. 2025]</p>
+<p>Clinical relevance and why it matters in OB-GYN practice:</p>
+<ul class="clinical-list"><li>Cervical cancer is preventable through screening and treatment of high-grade precursors; the screening test is only one link in a chain that also depends on recall systems, colposcopy access, treatment capacity and follow-up completion.</li><li>In gynaecological practice, HPV results increasingly arrive before cytology or histology. The clinician must know when a positive HPV result requires immediate colposcopy, when reflex cytology is appropriate, when persistence changes the decision, and when a negative cytology result must NOT neutralise a high-risk genotype or prior history.</li><li>The glandular pathway (AGC and AIS) is separate from the squamous pathway and more aggressive: a biopsy showing AIS does not exclude invasive adenocarcinoma, so an intact diagnostic excision is required even when hysterectomy is already planned.</li><li>Pregnancy and HIV modify the start age, interval, triage test and permissible procedures, but never justify neglecting a suspicious lesion.</li></ul>
+<p>Main clinical objectives:</p>
+<ol class="clinical-list"><li>Apply the primary HPV screening pathway, including partial versus extended genotyping, reflex liquid-based cytology (LBC), and management of discordant results.</li><li>State WHO 2021 screening intervals and WHO 2026 extended genotype groups 1a-1d, including the 60% programme-capacity threshold.</li><li>Distinguish cytology terms (LSIL/HSIL) from histological grades (CIN1/CIN2/CIN3) and manage CIN1, CIN2 and CIN3 appropriately.</li><li>Use p16 immunohistochemistry correctly as a diagnostic adjunct, not a screening test.</li><li>Execute the AGC/AIS work-up, including endometrial sampling thresholds, endocervical sampling, intact cone requirements and fertility-sparing criteria.</li><li>Modify care safely in pregnancy and in women living with HIV or other immunosuppression.</li><li>Apply post-treatment HPV surveillance and long-term return-to-screening rules without mixing WHO and ASCCP schedules.</li></ol>
+<p>Key associations with pregnancy, labour, postpartum and gynaecological practice:</p>
+<ul class="clinical-list"><li>Pregnancy: colposcopy is performed when indicated by an experienced clinician; endocervical curettage (ECC) and endometrial biopsy are unacceptable; CIN2/3 treatment is generally deferred; excision is reserved for suspected cancer that cannot otherwise be excluded; postpartum colposcopy is recommended by ASCCP no earlier than 4 weeks after delivery.</li><li>HIV: screening starts earlier (age 25) and is more frequent (every 3-5 years with triage); BHIVA 2025 advises routine cervical screening is not recommended during pregnancy in the UK HIV context, with cytology scheduled 3 months after delivery; BHIVA/BASHH September 2026 separates well-controlled HIV (national programme) from poorly controlled HIV/low CD4 (consider annual testing).</li><li>Gynaecological oncology: AIS management, positive cone margins, hysterectomy planning and long-term vaginal surveillance after hysterectomy for CIN2/3 or AIS all fall within this module.</li></ul>
+<p>Evidence base and limitation statement: this document is a corpus-derived rebuild of the existing handwritten clinical revision source. It preserves the source's guideline attributions (WHO 2021, WHO 2026, Bhatla et al. 2025, ASCCP, BHIVA 2025/2026) but has not been independently checked against live guideline publications, and no live web verification was performed in this pass. Numerical incidence and prevalence figures are not supplied in the source material and are handled in Sections 03 and 04 as explicit data limitations.</p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>WHO guideline for screening and treatment of cervical pre-cancer lesions for cervical cancer prevention (MED, 2021). Europe PMC PMID 34314129; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34314129&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li><li>WHO guideline for screening and treatment of cervical pre-cancer lesions for cervical cancer prevention: Use of human papillomavirus (HPV) DNA genotyping (MED, 2026). Europe PMC PMID 42166609; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42166609&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li><li>2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors. (J Low Genit Tract Dis, 2020). Europe PMC PMID 32243307; DOI 10.1097/lgt.0000000000000525. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A32243307&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<h3>[SOURCE NOTE / CLINICAL EXPLANATION]</h3>
+<p>Primary HPV screening: a screening strategy in which a validated HPV DNA assay is the first (primary) test performed on a cervical or validated self-collected vaginal sample. Triage tests (partial or extended genotyping and/or reflex cytology) determine who needs colposcopy. This is distinct from cytology-first screening with reflex HPV testing.</p>
+<p>Screening vs triage vs diagnostic confirmation:</p>
+<ul class="clinical-list"><li>Screening: testing an asymptomatic, largely average-risk population to identify those at increased risk (HPV DNA primary test).</li><li>Triage: a second test applied to a positive screen to select who needs colposcopy (e.g., reflex LBC after a non-16/18 carcinogenic HPV result; VIA or colposcopic impression in WHO 2026 programme algorithms).</li><li>Diagnosis/confirmation: colposcopy with directed biopsy and, where indicated, endocervical or endometrial sampling or diagnostic excision. Cytology and HPV testing do not establish tissue architecture.</li></ul>
+<p>Cytology terminology (exfoliated cells, not tissue):</p>
+<ul class="clinical-list"><li>NILM: negative for intraepithelial lesion or malignancy. The HPV result may still be positive.</li><li>ASC-US: atypical squamous cells of undetermined significance; requires HPV or risk-based triage.</li><li>LSIL: low-grade squamous intraepithelial lesion, commonly reflecting productive HPV infection.</li><li>HSIL: high-grade squamous intraepithelial lesion; requires colposcopic or risk-based assessment.</li><li>AGC: atypical glandular cells (often subclassified as AGC-NOS or AGC-favour neoplasia); evaluate cervical and, when indicated, endometrial sources.</li><li>AIS: adenocarcinoma in situ; a glandular precursor identified on cytology or histology and requiring diagnostic excision.</li></ul>
+<p>Histology terminology (tissue):</p>
+<ul class="clinical-list"><li>CIN1: low-grade cervical intraepithelial neoplasia, usually a manifestation of productive HPV infection with a high spontaneous regression rate.</li><li>CIN2: intermediate/high-grade lesion; heterogeneous, with meaningful regression in some (especially younger) women but possible persistence/progression; selected cases may be observed, otherwise treated.</li><li>CIN3: high-grade direct cancer precursor with substantially higher progression risk; treatment generally recommended.</li><li>Histological HSIL should carry a CIN2 or CIN3 qualifier where possible.</li></ul>
+<p>Time criteria and persistence:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Repeated detection of the same HPV type over about 24 months is more concerning than a single non-16/18 positive result.</li><li>After a positive HPV test with negative triage, WHO 2021 suggests repeat HPV at about 24 months in the general population, and at 12 months in women living with HIV.</li></ul>
+<p>Important distinctions:</p>
+<ul class="clinical-list"><li>LSIL (cytology) is not synonymous with CIN1 (histology). They are related but not interchangeable; cytology cannot establish tissue grade.</li><li>CIN2 and CIN3 are not a single entity: CIN2 may regress and may be observed under strict criteria; CIN3 is generally treated.</li><li>AIS is not a cytology-only diagnosis and is never an ablation diagnosis.</li><li>Primary HPV screening is a programme pathway, not a single test result.</li></ul>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material does not provide numerical incidence rates for HPV infection, LSIL/HSIL, CIN2/3, AGC, AIS or cervical cancer. No incidence rate is therefore quoted.</p>
+<p>Qualitative incidence-related points that ARE supported by the source:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> HPV16 and HPV18 account for a disproportionate share of cervical cancers and carry higher risk than most other carcinogenic types.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Screening very young women detects transient infection and regressive low-grade lesions, causing unnecessary colposcopy and treatment. This implies that incident HPV detection is age-dependent and often transient in younger women.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Cervical screening has moved to HPV-first because HPV DNA testing detects carcinogenic infection before cytological change.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> High-grade disease and glandular lesions are encountered as screen-detected abnormalities; AGC is uncommon but requires disproportionate evaluation because it may reflect cervical glandular neoplasia or endometrial pathology.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> HIV and other immunosuppression are associated with prolonged HPV persistence; WHO therefore starts screening earlier (age 25) and screens more frequently (every 3-5 years) in women living with HIV.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Incidence refers to new cases arising in a population over a defined period. For cervical precancer, incidence is strongly shaped by age, HPV genotype distribution, vaccination coverage, screening intensity and background HPV prevalence, so figures differ widely between settings and time periods. Reliable comparisons require population-based cancer registry or programme data, which are not part of the source material.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Age pattern in broad terms: HPV exposure and transient infection are common after sexual debut in young women; most infections clear, and low-grade abnormalities regress. Persistent infection with high-risk types in later reproductive and perimenopausal years drives high-grade precancer. This is why programmes avoid starting routine screening in very young women and why screening ages and intervals differ between the general population and women living with HIV.</p>
+<p>Geographical differences: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> cervical cancer burden is uneven globally, with higher rates in settings without organised screening or HPV vaccination; the source notes that implementation, test availability and interval vary by country and warns against extrapolating one country's assay-specific algorithm to another programme.</p>
+<p>Data limitation: no incidence numbers can be quoted from this module source. Any examination answer requiring incidence should state the local programme or registry figure or explicitly note that the source does not provide one.</p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material provides no numerical prevalence figures for HPV infection, cytological abnormalities or histologically confirmed CIN/AIS. No prevalence percentage can therefore be quoted.</p>
+<p>Qualitative prevalence-related points supported by the source:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> HPV positivity is common enough in screened populations that a primary HPV programme generates more positive screens than cytology-first screening; a negative result gives stronger reassurance because of higher sensitivity and negative predictive value.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> HPV16/18 carry higher risk than most other carcinogenic types and are over-represented among cervical cancers; partial genotyping separates them from pooled other carcinogenic types.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Women living with HIV and other immunosuppressed groups (transplant recipients, people on immunosuppressive therapy) may have prolonged persistence.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> In pregnancy, cervical changes may be more pronounced and colposcopy must be performed by a clinician experienced in pregnancy-related cervical change.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Prevalence is the proportion of a population with the condition at a point in time (or period). Cervical HPV prevalence is highest in younger sexually active women and falls with age, whereas the prevalence of high-grade histological lesions is concentrated in older age groups with persistent infection. Prevalence also differs by genotype, immune status, vaccination coverage and screening history. These are qualitative textbook patterns, not source-supplied statistics.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Prevalence versus incidence: a high HPV prevalence in young women reflects many transient, incident infections; a high prevalence of CIN3 or cancer in older women reflects persistence rather than high incidence of new infection. In women living with HIV, higher prevalence of persistence and multiple genotypes is expected, which drives the earlier start age and shorter screening intervals.</p>
+<p>Data limitation: the source material contains no prevalence estimates for any specific population (general, pregnant, HIV-positive or immunosuppressed). Do not quote a numerical prevalence from this module without an external local figure.</p>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Risk factors and risk modifiers identified across the source blocks are listed below with their mechanisms and clinical impact.</p>
+<h3>A. Virological / non-modifiable</h3>
+<ol class="clinical-list"><li>HR-HPV genotype:</li></ol>
+<ul class="clinical-list"><li>HPV16 (WHO 2026 group 1a): highest-priority, highest-risk genotype; HPV16 positivity mandates colposcopy even with NILM cytology in the pathway.</li><li>HPV18 and HPV45 (group 1b): high-risk group prioritised for treatment or triage; HPV18 (with HPV16) accounts for a disproportionate share of cervical cancers and is the genotype most associated with AIS.</li><li>HPV31, 33, 35, 52, 58 (group 1c): intermediate-risk group.</li><li>HPV39, 51, 56, 59 (group 1d): lower relative risk among the specified genotypes.</li><li>Non-16/18 carcinogenic types: overall lower risk than 16/18 but still require triage; persistence escalates risk.</li></ul>
+<ol class="clinical-list"><li>Age / life stage: very young women have transient infection and regressive low-grade lesions; screening them causes unnecessary colposcopy and treatment. Older women with persistent infection carry higher risk of high-grade disease.</li><li>Immunosuppression: HIV, transplant recipients and people on immunosuppressive therapy may have prolonged persistence and altered disease course.</li><li>Genetics / familial factors: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> not emphasised in the source; host immune-genetic factors are established background determinants of HPV persistence, but no specific genetic risk factor is listed in the source material.</li></ol>
+<h3>B. Modifiable / behavioural / programme factors</h3>
+<ol class="clinical-list"><li>Lack of or incomplete screening attendance: programme equity, recall systems, transport, colposcopy access and treatment capacity determine outcomes as much as test choice.</li><li>Persistence of the same HPV type over ~24 months: a key risk-modifying observation that triggers escalation.</li><li>Incomplete follow-up or treatment: loss to follow-up below 40% at each step is required for high programme capacity; one weak link (completion below 60%) makes the programme low-capacity and increases risk of unrecognised disease.</li><li>Smoking: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> established co-factor for HPV persistence and progression; it is not numerically quantified in the source material.</li><li>Vaginal flora / other sexually transmitted infections and parity: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> established textbook co-factors; the source material does not discuss them and no figures are given.</li></ol>
+<h3>C. Iatrogenic / treatment-related and prior history factors</h3>
+<ol class="clinical-list"><li>Prior CIN2/3 or AIS: changes the pathway; may preclude simple return to routine screening.</li><li>Positive excision margins: higher residual disease risk; repeat excision or close specialist follow-up depending on lesion and feasibility.</li><li>Prior treatment (excision, ablation, hysterectomy): residual/recurrent disease risk depends on margin status, HPV persistence, immune status, lesion grade and completeness of excision.</li><li>Previous high-grade cytology or unexplained cytology-histology discordance: e.g., HSIL cytology with a CIN1 biopsy may hide endocervical HSIL.</li><li>Type 3 transformation zone (TZ): unseen upper limit precludes standard ablation and increases concern for canal disease.</li><li>Diagnostic test limitation: biopsy showing AIS does not exclude invasive adenocarcinoma.</li></ol>
+<h3>D. Pregnancy-related factors</h3>
+<ol class="clinical-list"><li>Pregnancy does not cause or protect against HPV, but cervical vascularity may increase bleeding at biopsy; pregnancy-related cervical change can complicate colposcopic interpretation.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Pregnancy changes which procedures are safe, not whether a suspicious lesion must be assessed.</li></ol>
+<h3>E. Protective factors</h3>
+<ol class="clinical-list"><li>A negative validated HPV test supports a longer routine interval (source: a negative HPV test supports a longer interval than a negative cytology test).</li><li>HPV vaccination: <span class="badge badge-slate">[SOURCE NOTE]</span> vaccination does not replace surveillance; it is a primary prevention measure, and the source does not quantify its effect size.</li><li>Attendance at follow-up and treatment completion: the main modifiable determinant of programme benefit.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Barrier contraception and smoking cessation are established preventive measures; the source does not quantify them.</li></ol>
+<p>Risk-factor summary table:</p>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------+-------------------------------------------+---------------------------------------+
+| Factor                              | Direction / mechanism                     | Clinical implication                  |
++-------------------------------------+-------------------------------------------+---------------------------------------+
+| HPV16                               | Highest-risk genotype (group 1a)          | Colposcopy even if cytology NILM      |
+| HPV18 / 45                          | High-risk genotype (group 1b); AIS link   | Triage/treatment priority; evaluate glandular disease |
+| HPV31/33/35/52/58                   | Intermediate risk (group 1c)              | Risk-stratified triage/treatment      |
+| HPV39/51/56/59                      | Lower risk among specified types (1d)     | May return to routine screening if algorithm allows |
+| Persistent same-type HPV ~24 months | Sustained oncogenic infection             | Escalate to colposcopy/biopsy         |
+| HIV / immunosuppression             | Prolonged persistence                     | Start age 25, screen every 3-5 years; no extended genotyping (WHO 2026) |
+| Prior CIN2/3, AIS, positive margins | Field change / residual disease           | Long-term HPV surveillance; avoid routine recall |
+| Type 3 TZ                           | Unseen upper limit                        | Excision or referral; not standard ablation |
+| Multiple genotypes                  | Classify in highest applicable risk group | Highest group determines management    |
++-------------------------------------+-------------------------------------------+---------------------------------------+</pre>
+<p>An important rule: <span class="badge badge-slate">[SOURCE NOTE]</span> if a result matches more than one WHO 2026 group, classify it in the highest applicable risk group.</p>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<h3>[SOURCE NOTE / CLINICAL EXPLANATION]</h3>
+<ol class="clinical-list"><li>HPV infection and the transformation zone</li></ol>
+<ul class="clinical-list"><li>HPV infects basal keratinocytes of the cervical transformation zone, the junction between squamous ectocervix and columnar endocervical epithelium.</li><li>Most infections are transient and cleared by host immunity, especially in young women; cytological LSIL commonly reflects productive (lytic, virus-producing) HPV infection.</li><li>Persistent infection with a high-risk genotype over years is the central driver of cervical precancer and cancer.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> HPV DNA testing detects carcinogenic infection before cytological change; this biological lead time underlies its higher sensitivity and negative predictive value compared with cytology.</li></ul>
+<ol class="clinical-list"><li>Squamous carcinogenesis: productive infection versus transforming infection</li></ol>
+<ul class="clinical-list"><li>LSIL/CIN1: usually productive infection with high spontaneous regression. The viral genome is typically episomal; not an immediate cancer precursor.</li><li>HSIL/CIN2-3: transforming infection with viral integration and overexpression of E6/E7 oncoproteins; E6 degrades p53 and E7 inactivates retinoblastoma protein (Rb), driving cell-cycle progression, genomic instability and loss of differentiation. CIN3 is the direct precursor of squamous cell carcinoma.</li><li>CIN2 is biologically heterogeneous: a mixture of productive/regressing lesions and true transforming HSIL. This explains why some CIN2 can regress, especially in younger women, while others persist or progress, and why p16 can help resolve morphologically equivocal cases.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> p16 block-positive staining reflects Rb-pathway inactivation and supports HSIL when morphology is equivocal, particularly around CIN2. Patchy or negative staining may support a lower grade.</li></ul>
+<ol class="clinical-list"><li>Glandular carcinogenesis and AIS</li></ol>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> AIS is a pre-invasive glandular lesion usually associated with HPV18 and also HPV16, arising in the endocervical canal and often multifocal.</li><li>Because AIS frequently has skip lesions in the canal and may extend deeply, a colposcopy-directed biopsy showing AIS cannot exclude invasive adenocarcinoma and cannot define endocervical extent or margins.</li><li>This is the pathophysiological basis for requiring an intact diagnostic excision and for caution with fertility-sparing management.</li><li>AGC on cytology may originate from the cervix (glandular neoplasia) or the endometrium (endometrial hyperplasia or carcinoma) and can occur with a negative HPV result because endometrial and non-HPV glandular pathologies can produce it.</li></ul>
+<ol class="clinical-list"><li>HIV and immunosuppression</li></ol>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> HIV and other immunosuppression change the start age, interval and triage pathway; prolonged persistence is expected, and the 2025/2026 UK guidance separates routine recall from diagnostic work-up.</li><li>WHO 2026 did not extend its new extended-genotyping recommendation to women living with HIV because outcomes in that group had not been evaluated.</li></ul>
+<ol class="clinical-list"><li>Histological progression and the purpose of treatment</li></ol>
+<ul class="clinical-list"><li>The goal of treatment is to remove or destroy the abnormal transformation zone before invasion, while preserving cervical tissue where possible, especially in women planning pregnancy.</li><li>Excision removes the lesion and provides a specimen for grade, margin status and occult microinvasion; ablation destroys tissue in situ and provides no specimen.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Treatment removes the lesion, not the risk: HPV persistence and field change remain after treatment.</li></ul>
+<ol class="clinical-list"><li>From risk factor to clinical presentation - chain of events: HPV exposure -&gt; basal cell infection of TZ -&gt; persistent HR-HPV (same type ~24 months) -&gt; productive LSIL/CIN1 or transforming HSIL/CIN2-3 -&gt; untreated CIN3/ AIS -&gt; invasive squamous or glandular carcinoma. HIV/immunosuppression prolongs persistence; smoking (established co-factor) and host immunity modulate progression; screening and HPV vaccination interrupt the chain at different points.</li></ol>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<h3>[SOURCE NOTE / CLINICAL EXPLANATION]</h3>
+<p>Typical presentation:</p>
+<ul class="clinical-list"><li>Most HPV infections, LSIL, CIN2, CIN3 and AIS are asymptomatic and detected through screening (HPV test, cytology or colposcopic biopsy).</li><li>AIS and AGC are usually screen-detected cytological abnormalities; AGC may prompt evaluation for both cervical and endometrial pathology.</li><li>The source emphasises &quot;symptom override&quot;: a visible lesion, postcoital bleeding or a suspicious appearance requires diagnostic assessment regardless of screening recall. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Symptoms and signs that require attention:</p>
+<ul class="clinical-list"><li>Postcoital or contact bleeding.</li><li>Intermenstrual bleeding, postmenopausal bleeding or persistent abnormal vaginal discharge.</li><li>Visible cervical lesion, ulceration, atypical vessels or exophytic growth on examination.</li><li>In AGC, abnormal uterine bleeding (especially perimenopausal/postmenopausal), chronic anovulation, obesity or other endometrial risk factors increase the probability of endometrial pathology; <span class="badge badge-slate">[SOURCE NOTE]</span> endometrial sampling is recommended at age 35 or older, and in younger patients with abnormal uterine bleeding, chronic anovulation, obesity or other endometrial risk factors.</li><li>Pregnancy: suspicious lesions must still be assessed; pregnancy vascularity may increase bleeding at biopsy. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Advanced disease (outside the screening module but relevant to late presentation): pelvic pain, lower-limb oedema, renal obstruction, etc.; not detailed in the source material.</li></ul>
+<p>Atypical presentations and traps:</p>
+<ul class="clinical-list"><li>A positive HPV test with NILM cytology can still represent significant risk if HPV16/18 or persistence is present. Do not interpret &quot;normal cytology&quot; as reassurance in that setting.</li><li>A CIN1 biopsy after HSIL cytology may reflect sampling error or an endocervical lesion rather than true low-grade disease.</li><li>AGC with a negative HPV test is not reassuring; colposcopy is still required.</li><li>A normal-appearing ectocervix does not exclude AIS, which arises in the endocervical canal and may be multifocal with skip lesions.</li></ul>
+<p>Differential presentation:</p>
+<ul class="clinical-list"><li>Benign causes of postcoital bleeding (cervical ectropion, polyp, infection, trauma) vs cervical neoplasia; any visible lesion or suspicious appearance needs diagnostic assessment rather than watchful waiting.</li><li>AGC may derive from endometrial hyperplasia/carcinoma, endocervical AIS/adenocarcinoma, or benign glandular changes.</li><li>Pelvic pain or discharge in AIS/cancer is non-specific; screening-detected disease is often silent.</li></ul>
+<p>Emergency warning signs: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> heavy vaginal bleeding, severe pain, fever with offensive discharge after a cervical procedure, or suspected invasion (ulceration, firm indurated lesion, parametrial thickening) require urgent assessment. In pregnancy, any suspicious lesion needs urgent specialist colposcopy, not deferral to postpartum.</p>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The screening pathway is a decision tree, not a single test. HPV16/18 positivity goes to colposcopy, other carcinogenic types are triaged with reflex cytology, and persistence rather than a single positive result drives escalation.</p>
+<h3>A. Clinical suspicion and history</h3>
+<ul class="clinical-list"><li>Screening history: previous HPV results (type), cytology, previous CIN2/3 or AIS, treatment history, margin status, hysterectomy, immunosuppression (HIV, transplant, immunosuppressive therapy), pregnancy status.</li><li>Symptoms: postcoital bleeding, intermenstrual or postmenopausal bleeding, discharge, visible lesion.</li><li>Prior history modifies the pathway: previous CIN2/3, positive margins, treatment or high-grade cytology may preclude simple return to routine screening. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Examination</h3>
+<ul class="clinical-list"><li>Speculum examination of cervix and vagina; bimanual examination when indicated (especially for suspected invasion, pelvic mass or pain).</li><li>Look for visible lesion, ulceration, atypical vessels, exophytic growth; document TZ visibility and lesion extent at colposcopy.</li><li>In pregnancy, colposcopy should be performed by a clinician experienced in pregnancy-related cervical change, with the aim of excluding invasion.</li></ul>
+<h3>C. Screening and triage tests (not confirmatory)</h3>
+<ol class="clinical-list"><li>Primary HPV DNA test: validated assay, on clinician-collected or validated self-collected sample.</li></ol>
+<ul class="clinical-list"><li>HPV negative -&gt; return to national routine screening interval.</li><li>HPV16/18 positive (some assays include 45) -&gt; colposcopy; reflex LBC may be added but must not delay referral.</li><li>Other carcinogenic HPV positive -&gt; reflex LBC (or programme-specified triage test).</li></ul>
+<ol class="clinical-list"><li>Reflex LBC: uses the original clinician-collected sample where the assay allows, avoiding a second visit; it should not delay a referral that the pathway already requires. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ol>
+<ul class="clinical-list"><li>LBC HSIL, ASC-H or glandular -&gt; colposcopy.</li><li>LBC NILM or low-grade -&gt; repeat HPV at the programme interval, commonly about 12 months.</li><li>Persistent positivity or worsening cytology -&gt; colposcopy and biopsy.</li><li>Self-collected positive HPV: needs triage; clinician-collected LBC may be required. Self-collection is acceptable for validated HPV DNA assays; LBC usually needs a clinician-collected cervical sample unless the assay and pathway validate an alternative.</li></ul>
+<ol class="clinical-list"><li>Discordance: HPV16/18 positive with NILM, or persistent HPV with negative cytology, needs risk-based management rather than reassurance from cytology alone. A negative cytology result never neutralises HPV16/18 positivity or documented persistence.</li></ol>
+<h3>D. Confirmatory diagnosis</h3>
+<ul class="clinical-list"><li>Colposcopy with directed biopsy when the risk threshold is met (see pathway). Biopsy establishes histological grade.</li><li>p16 immunohistochemistry: block-positive staining supports HSIL when morphology is equivocal, particularly around CIN2; patchy or negative may support a lower grade. p16 is not a stand-alone screening test, not for indiscriminate use on unequivocal CIN1, and different from p16/Ki-67 dual-stain cytology used in triage. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Endocervical sampling: in all non-pregnant patients when glandular abnormality (AGC/AIS) is being evaluated; also considered in high-grade cytology with CIN1/negative biopsy and Type 3 TZ to detect an endocervical HSIL lesion.</li><li>Endometrial sampling: recommended at age 35 or older with AGC, and in younger patients with abnormal uterine bleeding, chronic anovulation, obesity or other endometrial risk factors. Atypical endometrial cells require endometrial evaluation; the work-up must not be limited to the cervix.</li><li>Diagnostic excisional procedure: required for AGC-favour neoplasia or AIS with no explanatory lesion, for AIS on cytology or biopsy, for suspected microinvasion, and for persistent unexplained high-grade discordance. A biopsy showing AIS does not exclude invasive adenocarcinoma; an intact diagnostic excision is required even when hysterectomy is planned.</li></ul>
+<h3>E. Differential diagnosis</h3>
+<ul class="clinical-list"><li>Cytological LSIL vs histological CIN1 (related but not interchangeable).</li><li>CIN2 vs CIN3 vs immature squamous metaplasia; p16 helps in equivocal cases.</li><li>AGC: endocervical glandular neoplasia/AIS vs endometrial hyperplasia/carcinoma vs benign glandular or inflammatory changes.</li><li>High-grade cytology with low-grade biopsy: sampling error, endocervical lesion, small invasive cancer.</li><li>Persistent HPV with negative cytology: true persistence vs transient re-detection; verify assay and timing.</li></ul>
+<h3>F. Diagnostic pitfalls</h3>
+<ul class="clinical-list"><li>Assuming LSIL and CIN1 are the same.</li><li>Treating HPV-positive + NILM as automatically routine.</li><li>Delaying required colposcopy while waiting for reflex cytology.</li><li>Accepting a CIN1 biopsy after persistent HSIL cytology without review.</li><li>Omitting endometrial sampling in AGC at age 35 or older.</li><li>Relying on a negative HPV test in AGC (colposcopy is still required).</li><li>Accepting a fragmented top-hat specimen for AIS margin assessment.</li><li>Performing ECC or endometrial biopsy during pregnancy.</li><li>Applying WHO 2026 extended genotyping to women living with HIV.</li></ul>
+<h3>G. Diagnostic approach summary algorithm (see also Section 11)</h3>
+<p>History/exam + primary HPV test -&gt; HPV negative: routine interval -&gt; HPV16/18 positive: colposcopy (reflex LBC optional, must not delay) -&gt; other HR-HPV positive: reflex LBC/triage -&gt; HSIL/ASC-H/glandular: colposcopy -&gt; NILM/low-grade: repeat HPV at programme interval (usually ~12 months); persistence/worsening -&gt; colposcopy/biopsy -&gt; Colposcopy + biopsy -&gt; histology CIN1/CIN2/CIN3 or AIS/AGC -&gt; Discordance or glandular abnormality -&gt; review + ECC/endometrial sampling/diagnostic excision as above.</p>
+<h3>08.1 Classification, grading and staging</h3>
+<p>This module uses several distinct systems that must not be mixed: cytology categories, histology grades, WHO 2026 HPV genotype risk groups, WHO 2021 screening intervals, and post-treatment surveillance systems. There is no TNM/FIGO staging for CIN or AIS in this module; staging applies only once invasive cancer is diagnosed (outside this module).</p>
+<h3>A. Cytology categories (cells) versus histology grades (tissue)</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------+---------------------------+--------------------------------------------------------------+
+| Term            | What it describes         | Key interpretation / management implication                  |
++-----------------+---------------------------+--------------------------------------------------------------+
+| NILM            | Cytology                  | Negative for intraepithelial lesion or malignancy; HPV may still be positive |
+| ASC-US          | Cytology                  | Atypical squamous cells of undetermined significance; needs HPV or risk-based triage |
+| LSIL            | Cytology                  | Low-grade squamous change, commonly productive HPV infection |
+| HSIL            | Cytology                  | High-grade squamous abnormality; needs colposcopic or risk-based assessment |
+| AGC             | Cytology                  | Atypical glandular cells; evaluate cervix and, when indicated, endometrium |
+| AIS             | Cytology or histology     | Adenocarcinoma in situ; glandular precursor requiring diagnostic excision |
+| CIN1 / LSIL     | Histology                 | Low-grade tissue lesion; observation usually preferred            |
+| CIN2 / HSIL     | Histology                 | Intermediate/high-grade lesion; selected cases may be observed, otherwise treated |
+| CIN3 / HSIL     | Histology                 | High-grade direct precursor; treatment generally recommended      |
++-----------------+---------------------------+--------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Cytology describes cells; histology describes tissue. LSIL/HSIL are cytology terms; CIN1/2/3 are histological grades. A cytology result cannot establish tissue grade, and CIN1 biopsy after HSIL cytology is a discordance problem.</p>
+<h3>B. WHO 2026 extended HPV genotype risk groups</h3>
+<pre class="diagram" aria-label="Clinical diagram">+---------+------------------------------------------+--------------------------------------+--------------------------------------+
+| Group   | Genotypes                                | Relative risk position                | Programme implication                 |
++---------+------------------------------------------+--------------------------------------+--------------------------------------+
+| 1a      | HPV16                                    | Highest-priority genotype group       | Treat or triage highest-risk women    |
+| 1b      | HPV18, HPV45                             | High-risk group                       | Treat or triage                       |
+| 1c      | HPV31, 33, 35, 52, 58                    | Intermediate-risk group               | Triage or treat depending on capacity |
+| 1d      | HPV39, 51, 56, 59                        | Lower relative risk among specified types | Triage or, in some options, return to routine screening |
++---------+------------------------------------------+--------------------------------------+--------------------------------------+</pre>
+<p>Rules:</p>
+<ul class="clinical-list"><li>If a result matches more than one group, classify it in the highest applicable risk group. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Extended genotyping groups apply to the general population and women living with HIV? NO - <span class="badge badge-slate">[SOURCE NOTE]</span> WHO 2026 did not extend the new extended-genotyping recommendation to women living with HIV because outcomes in that group had not been evaluated.</li><li>Partial genotyping separates HPV16 and HPV18 (some assays add HPV45) from a pooled group of other carcinogenic types. Extended genotyping further separates the risk groups 1a-1d. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. WHO 2021 screening schedule classification</h3>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------+-----------------+------------------------------+---------------------------------------------+
+| Setting                            | Start age       | Primary test                 | Interval / recall rule                       |
++------------------------------------+-----------------+------------------------------+---------------------------------------------+
+| WHO general population (2021)      | Age 30          | HPV DNA                      | Every 5-10 years                             |
+| WHO elimination framework          | Ages 35 and 45  | High-performance test        | Two key lifetime screening ages in 90-70-90; a coverage target, not the only acceptable schedule |
+| WHO women living with HIV (2021)   | Age 25          | HPV DNA plus triage          | Every 3-5 years; if HPV positive and triage negative, repeat HPV at 12 months |
+| Australian programme (historical handwritten note) | About age 25 to programme exit | HPV DNA with partial genotyping and reflex LBC | About 5 years after a negative result; 2017-era pathway, use current NCSP version |
+| Bhatla 2025 review                 | Programme-dependent, often 25-30 | HPV testing increasingly preferred | Many guidelines use about 5 years; a review of international programmes, not a single rule |
++------------------------------------+-----------------+------------------------------+---------------------------------------------+</pre>
+<h3>D. WHO 2026 programme capacity classification</h3>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------+---------------------------------------------------------------------------------------------+
+| Category                 | Definition                                                                                  |
++--------------------------+---------------------------------------------------------------------------------------------+
+| High follow-up capacity  | At least 60% completion at EVERY stage of triage, treatment and follow-up, with loss to follow-up below 40% at each step |
+| Low follow-up capacity   | Below 60% completion at ANY single step; one weak link makes the whole programme low-capacity |
++--------------------------+---------------------------------------------------------------------------------------------+</pre>
+<p>Programme options by capacity <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ul class="clinical-list"><li>High capacity options: (i) treat groups 1a-1c and triage 1d; or (ii) treat 1a-1b and triage 1c-1d; or (iii) treat 1a-1b, triage 1c, and return 1d to routine screening.</li><li>Low capacity: favour broader treat-all-positive or simplified algorithms to reduce loss to follow-up.</li><li>Triage test choice: WHO 2026 suggests VIA (visual inspection with acetic acid) or colposcopic impression rather than cytology or dual-stain cytology in programme algorithms, regardless of capacity.</li><li>Before treatment: visually assess ablation eligibility; otherwise LLETZ or referral.</li><li>Caveat: these 2026 recommendations are conditional and low-certainty.</li></ul>
+<h3>E. Cytology-histology discordance and AGC/AIS work-up classification</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------+-------------------------------------+-------------------------------------+------------------------------------------+-------------------------------------+
+| Result                        | Colposcopy                          | Endocervical sampling               | Endometrial sampling                     | Diagnostic excision                  |
++-------------------------------+-------------------------------------+-------------------------------------+------------------------------------------+-------------------------------------+
+| AGC-NOS                       | Yes, regardless of HPV              | Usually in the non-pregnant patient | Age 35 or older, or younger with bleeding or risk factors | If persistent or high-risk findings, or no explanatory pathology |
+| AGC-favour neoplasia          | Yes                                 | Yes                                 | According to age and risk                | Yes if no explanatory high-grade pathology |
+| Atypical endometrial cells    | Cervical evaluation as appropriate  | As indicated                        | Endometrial evaluation is central        | Depends on findings                  |
+| AIS cytology or biopsy        | Yes                                 | Yes, but not in pregnancy           | Based on age, risk and differential      | Required even if hysterectomy is planned |
++-------------------------------+-------------------------------------+-------------------------------------+------------------------------------------+-------------------------------------+</pre>
+<p>[Aggregated in Section 8 from the source's glandular table for classification completeness; management detail in Section 10.]</p>
+<h3>F. Post-treatment surveillance systems (do not mix)</h3>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------+----------------------------------+------------------------------------------------------+
+| Guideline / context                | Initial follow-up                 | Long-term approach                                   |
++------------------------------------+----------------------------------+------------------------------------------------------+
+| WHO public-health programme        | HPV DNA test at 12 months         | If negative, resume recommended routine programme interval |
+| ASCCP after HSIL/CIN2-3 or AIS     | HPV-based tests at 6, 18 and 30 months | After three negative tests, HPV-based testing every 3 years for at least 25 years |
+| After hysterectomy for CIN2+       | Continue vaginal and HPV-based surveillance | The 25-year surveillance period still applies after hysterectomy |
+| Benign hysterectomy without CIN2+  | No routine vaginal screening      | Unless another cervical or vaginal cancer risk history exists |
++------------------------------------+----------------------------------+------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Do not blend WHO 12-month and ASCCP 6/18/30-month schedules into one hybrid rule.</p>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<h3>A. Initial investigations</h3>
+<ul class="clinical-list"><li>History and examination as in Section 8.</li><li>Primary HPV DNA assay with validated collection method (provider-collected or validated self-collected vaginal sample). <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Partial genotyping: separates HPV16 and HPV18 (some assays add 45) from pooled other carcinogenic types; extended genotyping further separates WHO 2026 groups 1a-1d.</li><li>Reflex LBC: performed on the original sample where the assay allows; avoid a second visit; should not delay referral when already indicated.</li></ul>
+<h3>B. Specific laboratory tests</h3>
+<ul class="clinical-list"><li>No routine blood test establishes CIN/AIS. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>HIV testing/status is relevant because HIV changes start age, interval and triage, and because WHO 2026 excludes women living with HIV from extended genotyping recommendations. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Pregnancy testing where relevant before procedures/imaging and to guide management. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li><span class="badge badge-slate">[SOURCE NOTE]</span> No specific biomarker blood test (e.g., serum marker) is recommended in the source for CIN/AIS diagnosis. CA-125 and other markers are not part of this module.</li></ul>
+<h3>C. Confirmatory tests</h3>
+<ul class="clinical-list"><li>Colposcopy with directed biopsy: colposcopic assessment of TZ type and lesion extent; biopsy of abnormal areas.</li><li>Endocervical sampling: usually in non-pregnant patients with AGC/AIS, discordant HSIL cytology/CIN1 biopsy, or Type 3 TZ. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Endometrial sampling/biopsy: age 35 or older with AGC, or younger with abnormal uterine bleeding, chronic anovulation, obesity or other endometrial risk factors; also for atypical endometrial cells.</li><li>Diagnostic excisional procedure (conization/LEEP/LLETZ): for AIS, AGC-favour neoplasia without explanatory lesion, suspected microinvasion, or persistent unexplained discordance. Single intact specimen preferred.</li></ul>
+<h3>D. Imaging</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> The source material does not assign a routine imaging investigation for CIN or AIS. Diagnosis is colposcopic/histological. Pelvic imaging is not a substitute for biopsy or excision; when invasion is suspected, staging imaging belongs to the oncological pathway.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Transvaginal or transrectal ultrasound, MRI or CT may be used in specific situations (e.g., suspected invasion, endometrial evaluation) but are not part of the screening/diagnostic algorithm described in this module.</li></ul>
+<h3>E. Histopathology / cytology</h3>
+<ul class="clinical-list"><li>Cytology reports: NILM, ASC-US, LSIL, HSIL, AGC, AIS (cells).</li><li>Histology reports: CIN1, CIN2, CIN3 (tissue); comment on TZ visibility; for excision specimens comment on ectocervical, endocervical and deep margins.</li><li>p16 immunohistochemistry: block-positive p16 supports HSIL when morphology is equivocal, particularly around CIN2; patchy/negative supports lower grade. Adjunct only; not for upgrading unequivocal CIN1; not a screening test.</li><li>Specimen requirements for AIS: a single intact cone allows assessment of ectocervical, endocervical and deep margins; fragmentation makes margin interpretation unreliable. Cold-knife conization is often favoured for a deep intact specimen; LEEP is acceptable if it yields a single adequate intact specimen.</li><li>Endocervical sampling above the excision bed helps detect residual AIS in the canal in non-pregnant patients.</li></ul>
+<h3>F. Molecular / genetic tests</h3>
+<ul class="clinical-list"><li>HPV genotyping (partial and extended) as above.</li><li>p16/Ki-67 dual-stain cytology: mentioned only to distinguish it from p16 immunohistochemistry; it is a triage test, not the same as p16 IHC.</li><li>No other molecular test is specified in the source for routine care.</li></ul>
+<h3>G. Fetal investigations</h3>
+<ul class="clinical-list"><li>Not applicable to cervical screening/precancer. In pregnancy, management is guided by colposcopy and, when invasion is suspected, directed biopsy; ECC and endometrial biopsy are avoided. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>H. Monitoring / follow-up investigations</h3>
+<ul class="clinical-list"><li>Post-treatment HPV DNA testing:</li><li>WHO programme: HPV DNA at 12 months; if negative, return to routine interval.</li><li>ASCCP: HPV-based tests at 6, 18 and 30 months; after three negative tests, every 3 years for at least 25 years.</li><li>HIV after CIN2/3 or AIS: HPV at 12 months and again at 12 months if negative before returning to routine interval. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Any abnormal surveillance HPV or cytology, or new symptoms, triggers examination, colposcopy and biopsy as indicated.</li></ul>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<h3>A. Programme-level management and triage (WHO 2021/2026)</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> WHO separates the general population from women living with HIV and conditions the 2026 genotyping algorithm on programme capacity.</li><li>General population: HPV DNA from age 30 every 5-10 years (WHO 2021).</li><li>Women living with HIV: HPV DNA with triage from age 25 every 3-5 years; if HPV positive and triage negative, repeat HPV at 12 months.</li><li>Elimination framework: ages 35 and 45 are the two key lifetime screening ages in the 90-70-90 strategy; this is a coverage target, not the only acceptable schedule.</li><li>Negative triage interval: general population, repeat HPV at about 24 months after positive HPV/negative triage (WHO 2021); HIV, 12 months.</li><li>Capacity: high follow-up capacity requires at least 60% completion at every stage and loss to follow-up below 40% at each step. Below 60% at any single step = low capacity.</li><li>High-capacity options: treat 1a-1c and triage 1d; or treat 1a-1b and triage 1c-1d; or treat 1a-1b, triage 1c, and return 1d to routine screening.</li><li>Low capacity: favour broader treat-all-positive or simplified algorithms to reduce loss to follow-up.</li><li>Triage test: WHO 2026 suggests VIA or colposcopic impression rather than cytology or dual-stain cytology, regardless of capacity.</li><li>Before treatment: visually assess ablation eligibility; if eligible, cryotherapy or thermal ablation; if not, LLETZ or cold-knife conization (if LLETZ unavailable) or referral.</li><li>HIV: WHO 2026 did not extend extended genotyping to women living with HIV; continue limited genotyping, colposcopy, VIA or cytology for triage in that group.</li></ul>
+<h3>B. Management of cytological abnormalities</h3>
+<ol class="clinical-list"><li>HPV positive with NILM (general population triage context)</li></ol>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Not automatically routine recall. HPV16/18 positivity requires colposcopy. Other carcinogenic types with NILM/low-grade cytology -&gt; repeat HPV at programme interval (~12 months); persistence or worsening cytology -&gt; colposcopy and biopsy. General population after positive HPV/negative triage: repeat at ~24 months (WHO 2021).</li><li>A negative cytology never neutralises HPV16/18 positivity or documented persistence.</li></ul>
+<ol class="clinical-list"><li>LSIL cytology</li></ol>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> HPV-based risk assessment; colposcopy or surveillance according to programme. Age, genotype, persistence and prior history alter risk.</li></ul>
+<ol class="clinical-list"><li>HSIL cytology</li></ol>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Colposcopy with directed biopsy; expedited treatment only in selected non-pregnant patients. Pregnancy changes treatment options; do not treat CIN2/3 during pregnancy.</li><li>If biopsy shows CIN1 or negative despite HSIL cytology, review cytology, histology, colposcopy adequacy and endocervical sampling, and consider diagnostic excision (a low-grade biopsy may miss an endocervical HSIL lesion).</li></ul>
+<h3>C. Management by histological grade</h3>
+<ol class="clinical-list"><li>CIN1</li></ol>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Usually observation with HPV-based surveillance; diagnostic excision is not justified by a low-grade result alone when the rest of the assessment is reassuring.</li><li>Exceptions that change the decision: persistent high-grade cytology, a Type 3 transformation zone, prior treatment, or unreliable follow-up -&gt; reassess and consider endocervical sampling/diagnostic excision.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> CIN1 is a manifestation of productive HPV infection with a high spontaneous regression rate; progression is uncommon.</li></ul>
+<ol class="clinical-list"><li>CIN2</li></ol>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Treat, or observe only in carefully selected cases. Observation criteria: fully visible lesion and transformation zone, no suspicion of invasion, no endocervical disease, reliable follow-up and informed patient preference (typically a younger patient prioritising fertility).</li><li>Meaningful regression occurs, especially in younger women, but persistence and progression remain possible.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Treatment options are excisional (LEEP/LLETZ or cone, see Module 10) or ablative (cryotherapy/thermal ablation) only when all ablation eligibility criteria are met; do not ablate if invasion or glandular disease is suspected.</li></ul>
+<ol class="clinical-list"><li>CIN3</li></ol>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> A direct cancer precursor with substantially higher progression risk; treatment generally recommended. Excisional treatment generally recommended; exclude invasion and ensure specimen adequate.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Observation is generally inappropriate outside specific exceptions such as pregnancy, where treatment is deferred and surveillance colposcopy/testing at 12-24-week intervals may be used for HSIL depending on risk.</li><li>Do not offer ablation if invasion is suspected.</li></ul>
+<h3>D. Management of p16/equivocal histology and discordance</h3>
+<ul class="clinical-list"><li>p16 block-positive supports HSIL; use to clarify equivocal CIN2; not to upgrade unequivocal CIN1.</li><li>High-grade cytology with CIN1 or negative biopsy: review cytology and histology, confirm colposcopy adequacy and TZ visibility, consider endocervical sampling, and proceed to diagnostic excision if discordance persists.</li></ul>
+<h3>E. Glandular abnormalities: AGC and AIS</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> AGC is not low grade: it requires colposcopic evaluation and endocervical assessment even when HPV is negative, because endometrial and non-HPV glandular pathology can produce it.</li><li>AGC on cytology -&gt; colposcopy regardless of HPV result.</li><li>Endocervical sampling -&gt; in all non-pregnant patients.</li><li>Endometrial sampling -&gt; age 35 or older, or younger with abnormal uterine bleeding, chronic anovulation, obesity or other endometrial risk factors. Atypical endometrial cells -&gt; endometrial evaluation.</li><li>AGC-favour neoplasia or AIS with no explanatory lesion -&gt; diagnostic excisional procedure.</li><li>AIS biology: usually HPV18 and also HPV16; arises in endocervical canal; often multifocal. Biopsy showing AIS cannot exclude invasive adenocarcinoma; diagnostic excision required even when hysterectomy is planned.</li><li>Specimen: single intact cone preferred; avoid fragmented or top-hat excisions. Cold-knife conization often favoured for a deep intact specimen; LEEP acceptable only if it yields a single adequate intact specimen.</li><li>Endocervical sampling above the excision bed helps detect residual AIS in the canal in non-pregnant patients.</li><li>Positive margins: repeat excision is preferred when feasible to exclude invasion and reduce residual disease; otherwise discuss definitive management with gynaecologic oncology.</li><li>Definitive surgery: simple hysterectomy is generally recommended after childbearing once excision has excluded invasion.</li><li>Fertility sparing: only with negative margins, negative endocervical sampling, specialist counselling and strict long-term HPV-based surveillance.</li><li>Ablation is NEVER appropriate for AIS: no specimen is available to exclude invasion or assess margins.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> AIS in pregnancy: gynaecologic oncology review with an individualised plan; endocervical sampling not in pregnancy.</li></ul>
+<h3>F. Pregnancy</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Pregnancy changes which procedures are safe, not whether a suspicious lesion must be assessed. A suspicious lesion or possible invasion must be evaluated; deferring everything until postpartum is unsafe.</li><li>Colposcopy in pregnancy: perform only when indicated, by a clinician experienced in pregnancy-related cervical change, aiming to exclude invasion.</li><li>Biopsy in pregnancy: directed biopsy is appropriate when invasion is suspected or the lesion is concerning; pregnancy vascularity may increase bleeding.</li><li>Absolutely avoid: endocervical curettage (ECC) and endometrial biopsy during pregnancy.</li><li>CIN2/3 in pregnancy: treatment generally deferred; surveillance colposcopy or testing at 12-24-week intervals may be used for HSIL depending on risk.</li><li>Excision in pregnancy: reserved for suspected cancer that cannot otherwise be excluded.</li><li>Postpartum review: ASCCP suggests colposcopy no earlier than 4 weeks after delivery; screening resumption follows the national programme.</li><li>BHIVA 2025 (UK HIV context): routine cervical screening is not recommended during pregnancy; cytology is scheduled 3 months after delivery; individualise known abnormalities. Do not extend this UK HIV-specific rule to all pregnant women.</li><li>Ablation is not performed during pregnancy.</li></ul>
+<h3>G. HIV and other immunocompromised patients</h3>
+<ul class="clinical-list"><li>WHO HIV pathway: HPV DNA from age 25, screen-triage-treat, every 3-5 years; positive HPV with negative triage repeats at 12 months. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Post-treatment HIV: after CIN2/3 or AIS, HPV at 12 months and again at 12 months if negative before returning to routine interval.</li><li>BHIVA/BASHH September 2026: in NHS England, well-controlled HIV follows the national screening programme rather than automatic annual screening; annual testing may be considered for poorly controlled HIV, low CD4 or significant immunosuppression.</li><li>WHO 2026 extended-genotyping recommendation was NOT extended to women living with HIV; continue limited genotyping, colposcopy, VIA or cytology for triage.</li><li>Other immunocompromise: transplant recipients and people on immunosuppressive therapy may have prolonged persistence; individualise the interval and do not skip diagnostic work-up.</li></ul>
+<h3>H. Post-treatment surveillance (after CIN2/3 or AIS)</h3>
+<ul class="clinical-list"><li>WHO: HPV DNA testing at 12 months after treatment; if negative, return to the recommended routine interval.</li><li>ASCCP: HPV-based tests at 6, 18 and 30 months, then every 3 years for at least 25 years after three negative tests.</li><li>Hysterectomy does not end surveillance: 25-year obligation persists after hysterectomy for CIN2/3 or AIS because vaginal HSIL/VAIN can occur.</li><li>Benign hysterectomy: no routine vaginal screening if no history of CIN2+ or other relevant cancer risk.</li><li>Positive margins: higher residual disease risk; repeat excision or close specialist follow-up.</li><li>Abnormal surveillance: any abnormal HPV or cytology, or new symptoms, triggers examination, colposcopy and biopsy as indicated.</li></ul>
+<h3>I. Counselling and prevention</h3>
+<ul class="clinical-list"><li>Explain that surveillance is long-term; vaccination does not replace surveillance; attendance is the main modifiable factor.</li><li>Discuss treatment options (ablation vs excision), failure, recurrence, discharge, bleeding, infection, stenosis and future obstetric risk (see Module 10 for procedural detail).</li><li>Address HPV vaccine and primary prevention without implying it removes the need for screening or follow-up.</li></ul>
+<h3>10.1 Complications and prognosis</h3>
+<p>Natural history / disease complications:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> CIN1 is usually productive HPV infection with a high spontaneous regression rate; progression is uncommon. Untreated CIN1 alone rarely justifies excision when the rest of the assessment is reassuring.</li><li>CIN2 is heterogeneous: meaningful regression occurs, especially in younger women, but persistence and progression remain possible.</li><li>CIN3 is a direct cancer precursor with substantially higher progression risk; untreated or unrecognised CIN3 may progress to invasive squamous cell carcinoma.</li><li>AIS is a glandular precursor that may be multifocal with skip lesions; unrecognised or incompletely excised AIS may progress to invasive adenocarcinoma. Biopsy alone cannot exclude invasion.</li><li>AGC may reflect endometrial hyperplasia or carcinoma, endocervical AIS/adenocarcinoma, or benign glandular pathology; delay in endometrial evaluation may miss endometrial cancer.</li><li>HIV and other immunosuppression are associated with prolonged persistence and higher risk of residual/recurrent disease.</li><li>Pregnancy: CIN2/3 usually does not require treatment during pregnancy; suspected invasion must still be evaluated. Pregnancy does not justify deferring assessment of a suspicious lesion.</li></ul>
+<p>Treatment-related complications (overview; procedural detail in Module 10):</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Excision carries bleeding (immediate/delayed), infection, cervical stenosis, cervical insufficiency and preterm birth risk, related to cone depth/volume and repeat procedures.</li><li>Ablation carries cramping, discharge, incomplete treatment/recurrence and no specimen for margin/invasion assessment.</li><li>Positive margins after excision: higher residual disease risk; repeat excision or close specialist follow-up.</li><li>Hysterectomy does not remove the risk of vaginal HSIL/VAIN after CIN2/3 or AIS; surveillance continues.</li></ul>
+<p>Prognostic factors / risk of recurrence:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Residual or recurrent disease depends on margin status, HPV persistence, immune status, lesion grade and completeness of excision.</li><li>Fertility-sparing AIS management prognosis depends on negative margins, negative endocervical sampling and strict surveillance.</li><li>Programme-level prognosis: loss to follow-up and incomplete treatment are major determinants of failure; high capacity requires &gt;=60% completion at every step.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Prognosis after adequate treatment of CIN is generally excellent, but the patient remains at risk for recurrent dysplasia and vaginal HSIL/VAIN because HPV field change persists; this underpins the 25-year surveillance recommendation.</p>
+<p>Data limitation: the source material provides no numerical recurrence, progression or survival rates; do not quote such figures from this module.</p>
+<h3>10.2 Follow-up and counselling</h3>
+<h3>A. Post-treatment follow-up after CIN2/3 or AIS</h3>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------+----------------------------------+------------------------------------------------------+
+| Guideline / context                | Initial follow-up                 | Long-term approach                                   |
++------------------------------------+----------------------------------+------------------------------------------------------+
+| WHO public-health programme        | HPV DNA test at 12 months         | If negative, resume the recommended routine programme interval |
+| ASCCP after HSIL/CIN2-3 or AIS     | HPV-based tests at 6, 18 and 30 months | After three negative tests, HPV-based testing every 3 years for at least 25 years |
+| After hysterectomy for CIN2+       | Continue vaginal and HPV-based surveillance | The 25-year surveillance period still applies after hysterectomy |
+| Benign hysterectomy without CIN2+  | No routine vaginal screening      | Unless another cervical or vaginal cancer risk history exists |
++------------------------------------+----------------------------------+------------------------------------------------------+</pre>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> A single negative post-treatment HPV test does not close surveillance after high-grade disease. ASCCP requires a series of negative tests before moving to 3-yearly long-term surveillance.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Do not mix WHO 12-month and ASCCP 6/18/30-month schedules into a hybrid rule; state which system is applied.</li><li>HIV after CIN2/3 or AIS: HPV at 12 months and again at 12 months if negative, before routine interval. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Follow-up after CIN1 observation</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Observation with HPV-based surveillance; reassess if high-grade cytology persists, TZ is inadequate (e.g., Type 3), prior treatment, or follow-up is unreliable.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Surveillance intervals in CIN1 observation are programme/risk-based rather than fixed by the source material; follow local protocol.</li></ul>
+<h3>C. Follow-up in pregnancy</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> CIN2/3 in pregnancy: surveillance colposcopy or testing at 12-24-week intervals may be used for HSIL depending on risk; treatment deferred.</li><li>Postpartum colposcopy no earlier than 4 weeks after delivery (ASCCP); resume national screening thereafter.</li><li>BHIVA 2025 (UK HIV context): cytology 3 months after delivery; routine screening not recommended during pregnancy.</li></ul>
+<h3>D. Follow-up in AGC/AIS</h3>
+<ul class="clinical-list"><li>After diagnostic excision: assess margins and endocervical sampling; positive margins -&gt; repeat excision if feasible or gynaecologic oncology.</li><li>Fertility-sparing management: strict long-term HPV-based surveillance; negative margins and negative endocervical sampling mandatory; specialist counselling.</li><li>After simple hysterectomy for AIS: continue vaginal and HPV-based surveillance according to specialist pathway.</li></ul>
+<h3>E. Monitoring parameters</h3>
+<ul class="clinical-list"><li>HPV DNA testing (with genotyping when relevant), cytology if used by programme, colposcopy and biopsy when indicated.</li><li>Any abnormal HPV or cytology, or new symptoms (bleeding, discharge, pain, lesion), triggers examination and investigation.</li><li>Screening attendance, treatment completion and loss to follow-up are programme quality indicators.</li></ul>
+<h3>F. Counselling points</h3>
+<ul class="clinical-list"><li>Explain long-term surveillance, why it continues after hysterectomy, and that HPV vaccination does not replace it.</li><li>Attendance is the main modifiable factor in outcomes.</li><li>Explain treatment options and obstetric implications (see Module 10): deeper/repeated excision increases stenosis, insufficiency and preterm birth risk; ablation vs excision trade-offs.</li><li>Pregnancy: reassure that CIN2/3 is usually managed expectantly, but suspected cancer will be investigated; ECC is not performed; postpartum review is planned.</li><li>HIV: explain earlier start age, more frequent testing, and the 12-month repeat after positive HPV/negative triage; explain why extended genotyping is not yet recommended in this group.</li><li>AIS: explain why a cone is needed even if hysterectomy is planned, and the strict criteria for fertility-sparing management.</li><li>Warn about warning symptoms: postcoital bleeding, intermenstrual/postmenopausal bleeding, persistent discharge, pelvic pain, visible lesion.</li></ul>
+<h3>10.3 High-yield revision, rapid recall and MCQs</h3>
+<h3>A. Numerical values and cutoffs to memorise</h3>
+<ul class="clinical-list"><li>WHO 2021 general population: HPV DNA from age 30, every 5-10 years.</li><li>WHO 2021 women living with HIV: HPV DNA + triage from age 25, every 3-5 years; HPV positive/negative triage -&gt; repeat HPV at 12 months.</li><li>WHO 2021 general population positive HPV/negative triage: repeat HPV at ~24 months.</li><li>WHO elimination framework: ages 35 and 45; 90-70-90 strategy.</li><li>WHO 2026 groups: 1a = HPV16; 1b = HPV18/45; 1c = HPV31/33/35/52/58; 1d = HPV39/51/56/59.</li><li>Multi-group result: classify in highest applicable risk group.</li><li>High follow-up capacity: at least 60% completion at every stage; loss to follow-up below 40% at each step. Below 60% at any step = low capacity.</li><li>WHO 2026 triage preference: VIA or colposcopic impression (not cytology or dual-stain cytology).</li><li>AGC endometrial sampling: age 35 or older, or younger with abnormal uterine bleeding, chronic anovulation, obesity or other endometrial risk factors.</li><li>Postpartum colposcopy: no earlier than 4 weeks after delivery (ASCCP).</li><li>BHIVA 2025: cytology 3 months after delivery (UK HIV context).</li><li>ASCCP post-treatment: HPV-based tests at 6, 18 and 30 months, then every 3 years for at least 25 years after three negative tests; continues after hysterectomy.</li><li>WHO post-treatment: HPV DNA at 12 months.</li><li>HIV post-treatment: HPV at 12 months and again at 12 months if negative.</li><li>Persistence: same HPV type over about 24 months concerning.</li></ul>
+<h3>B. Key differences and frequently confused concepts</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------+------------------------------------+------------------------------------+
+| Concept                     | What it is                         | Common confusion                   |
++-----------------------------+------------------------------------+------------------------------------+
+| LSIL vs CIN1                | LSIL = cytology; CIN1 = histology  | They are not synonymous or interchangeable |
+| CIN2 vs CIN3                | CIN2 may regress/be observed; CIN3 generally treated | Treating them as one entity; observing CIN3 |
+| p16 IHC vs dual-stain       | p16 IHC = diagnostic adjunct in equivocal histology; p16/Ki-67 dual-stain = triage test | Using p16 IHC as a screening test or to upgrade unequivocal CIN1 |
+| AGC vs HPV-negative         | AGC needs colposcopy regardless of HPV; endometrial sampling at age 35+ | Routine recall because HPV negative |
+| AIS biopsy vs intact cone   | Biopsy cannot exclude invasion; intact cone defines margins | Proceeding to hysterectomy without cone |
+| WHO vs ASCCP follow-up      | WHO: 12 months; ASCCP: 6, 18, 30 months then 3-yearly &gt;=25 years | Mixing into hybrid rule |
+| Hysterectomy after CIN2/3   | Does NOT end surveillance          | Assuming cervix removal ends risk |
+| Benign hysterectomy         | No routine vaginal screening       | Screening all hysterectomised women |
+| Ablation vs excision        | Ablation no specimen; excision gives histology | Ablating suspected invasion/AIS |
+| Pregnancy CIN2/3            | Defer treatment; no ECC/endometrial biopsy | Reflex excision or ECC in pregnancy |
++-----------------------------+------------------------------------+------------------------------------+</pre>
+<h3>C. Golden rules / examiner traps (source-derived)</h3>
+<ol class="clinical-list"><li>Cytology describes cells, histology describes tissue; LSIL/HSIL are cytology terms, CIN1/2/3 are histological grades.</li><li>Primary HPV testing buys sensitivity and reproducibility at the cost of more positive screens; the programme must complete the pathway.</li><li>HPV16/18 positive goes to colposcopy even with NILM cytology; other types are triaged; persistence escalates.</li><li>A negative cytology never neutralises HPV16/18 positivity or documented persistence.</li><li>Do not delay a required colposcopy referral while waiting for reflex cytology.</li><li>Do not treat every HPV-positive result immediately in a programme designed for triage.</li><li>General population = age 30 every 5-10 years; women living with HIV = age 25 every 3-5 years with triage.</li><li>High follow-up capacity = at least 60% completion at every step; one step below 60% = low capacity.</li><li>Do not apply WHO 2026 extended genotyping to women living with HIV.</li><li>Quoting 5-10 years as a universal interval is wrong; intervals vary by programme/population.</li><li>The 60% threshold is a definition of capacity, not a target.</li><li>WHO 2026 recommendations are conditional and low-certainty.</li><li>CIN1 is usually observed; excision is not justified by a low-grade result alone.</li><li>CIN2 may be observed only with a fully visible lesion/TZ, no invasion, no endocervical disease, reliable follow-up and informed preference.</li><li>CIN3 is a direct precursor and is generally treated.</li><li>p16 block positivity supports HSIL in equivocal histology; it is not a screening test.</li><li>High-grade cytology with CIN1 biopsy requires review, endocervical sampling and possibly diagnostic excision.</li><li>AGC requires colposcopy regardless of HPV status.</li><li>Endometrial sampling for AGC at age 35 or older, or younger with risk factors.</li><li>Atypical endometrial cells require endometrial evaluation, not just cervical work-up.</li><li>AIS requires an intact diagnostic excision even if hysterectomy is planned.</li><li>AIS needs negative margins before fertility-sparing management.</li><li>AIS is never an ablation diagnosis.</li><li>In pregnancy: no ECC, no endometrial biopsy, no routine treatment of CIN2/3; suspected invasion is investigated.</li><li>After CIN2/3 or AIS, ASCCP surveillance continues at least 25 years, including after hysterectomy.</li><li>Do not use a hybrid WHO/ASCCP surveillance schedule.</li><li>A single negative post-treatment HPV test does not end surveillance after high-grade disease.</li><li>In HIV, WHO 2026 extended genotyping is not recommended; BHIVA 2025 postpartum rule is UK HIV-specific; BHIVA/BASHH 2026 NHS England annual testing is for poorly controlled HIV/low CD4, not well-controlled HIV.</li><li>A self-collected positive HPV test does not complete assessment; it needs triage.</li><li>Starting routine screening in very young women and treating transient low-grade change is a trap.</li></ol>
+<h3>D. Sources and landmark references named in the source material</h3>
+<ul class="clinical-list"><li>WHO 2021 cervical screening guidance (HPV DNA primary; intervals; HIV schedule).</li><li>WHO 2026 extended genotyping and programme capacity framework (conditional, low-certainty).</li><li>Bhatla et al. 2025 review of international screening programmes.</li><li>ASCCP risk-based management and post-treatment surveillance.</li><li>BHIVA 2025 (pregnancy/HIV) and BHIVA/BASHH September 2026 (NHS England HIV screening).</li><li>[No trial name or numerical outcome data beyond these attributions is provided in the source material for this module.]</li></ul>
+<h3>E. Rapid-recall flashcards (source Q&amp;A)</h3>
+<ol class="clinical-list"><li>Q: Why is primary HPV DNA testing preferred over cytology? A: Higher sensitivity and negative predictive value, lower variability/better reproducibility; a negative validated test supports a longer interval.</li><li>Q: WHO 2021 general population HPV screening? A: Start age 30, every 5-10 years; national adaptation allowed; ages 35/45 belong to elimination framework.</li><li>Q: WHO 2021 women living with HIV? A: Start age 25, screen-triage-treat, every 3-5 years; HPV positive with negative triage -&gt; repeat HPV at 12 months.</li><li>Q: Limited vs extended genotyping? A: Limited separates HPV16/18 (sometimes 45) from pooled other carcinogenic types; extended further separates groups 1a-1d.</li><li>Q: WHO 2026 groups? A: 1a=16; 1b=18/45; 1c=31/33/35/52/58; 1d=39/51/56/59; multiple groups -&gt; highest applicable.</li><li>Q: High programme capacity? A: &gt;=60% completion at every stage (triage, treatment, follow-up), loss to follow-up &lt;40% at each step; one step below 60% = low capacity.</li><li>Q: HPV16/18 positive with NILM? A: Refer for colposcopy; negative cytology does not neutralise high-risk genotype; reflex LBC optional but must not delay.</li><li>Q: Usual management of histologically confirmed CIN1? A: Observation with HPV-based surveillance; reassess if persistent HSIL cytology, inadequate TZ or unreliable follow-up.</li><li>Q: When may CIN2 be observed? A: Fully visible lesion/TZ, no invasion or endocervical disease, reliable follow-up, informed patient preference; typically younger fertility-prioritising patient.</li><li>Q: Why is CIN3 treated? A: Direct precursor with substantially higher progression risk; observation inappropriate outside specific situations such as pregnancy.</li><li>Q: Role of p16 IHC? A: Block-positive p16 supports HSIL in equivocal morphology (esp. CIN2); diagnostic adjunct, not screening test; do not use to upgrade unequivocal CIN1.</li><li>Q: Initial work-up of AGC? A: Colposcopy regardless of HPV; endocervical sampling in non-pregnant; endometrial sampling at age 35+ or with bleeding/anovulation/obesity/other risk.</li><li>Q: Why intact excision for AIS? A: May be multifocal with skip lesions; biopsy cannot exclude invasive adenocarcinoma or define endocervical extent/margins; intact cone allows full margin assessment.</li><li>Q: What is forbidden in pregnancy? A: ECC and endometrial biopsy; routine treatment of CIN2/3 deferred; suspected invasion still investigated with colposcopy and directed biopsy.</li><li>Q: How long does ASCCP surveillance continue after CIN2/3 or AIS? A: At least 25 years with HPV-based testing; tests at 6, 18, 30 months then 3-yearly; continues after hysterectomy.</li></ol>
+<h3>F. Clinical vignette MCQs (source, with answers)</h3>
+<ol class="clinical-list"><li>32-year-old, HPV16 positive, NILM cytology. Next step? Answer C: Refer for colposcopy. (Explanation: HPV16 high risk warrants colposcopy even with NILM; negative cytology does not neutralise; routine recall delays assessment.)</li><li>National programme 72% triage completion but 45% treatment completion. WHO 2026 capacity? Answer A: Low capacity, because at least one step is below 60%. (A single step below 60% makes programme low-capacity; simplified algorithms reduce loss to follow-up.)</li><li>29-year-old, biopsy CIN1 after LSIL cytology, TZ fully visible, reliable follow-up. Preferred management? Answer B: Observation with HPV-based surveillance. (CIN1 usually reflects productive HPV and regresses; excision not justified by low-grade alone.)</li><li>41-year-old, HSIL cytology, biopsy CIN1, Type 3 TZ, no endocervical sampling. Appropriate action? Answer D: Review specimens and colposcopy adequacy, obtain endocervical sampling and consider diagnostic excision. (Discordance may hide endocervical HSIL; ablation would destroy evidence.)</li><li>46-year-old, AGC cytology, HPV negative. Correct approach? Answer A: Colposcopy with endocervical and endometrial sampling as indicated. (AGC requires colposcopy regardless of HPV; age &gt;=35 -&gt; endometrial sampling.)</li><li>37-year-old, AIS on colposcopic biopsy, scheduled hysterectomy. Essential next step? Answer C: Diagnostic excisional procedure with intact specimen before hysterectomy. (Biopsy cannot exclude invasion or define extent/margins.)</li><li>30-year-old at 20 weeks, HSIL cytology, colposcopy CIN2/3 no invasion. Preferred management? Answer D: Surveillance during pregnancy and treatment after delivery. (Treatment generally deferred; ECC unacceptable; excision only for suspected cancer.)</li><li>28-year-old with HIV, positive HPV, negative triage. WHO next step? Answer B: Repeat HPV DNA at 12 months. (HIV pathway; WHO 2026 extended genotyping not extended to this group.)</li><li>52-year-old, hysterectomy for CIN3 three years ago, asks if surveillance can stop. Best answer? Answer A: No; HPV-based surveillance continues at least 25 years after CIN2/3, even after hysterectomy. (Vaginal HSIL/VAIN can occur; ASCCP 25 years regardless of hysterectomy.)</li><li>33-year-old, non-16/18 carcinogenic HPV positive, reflex LSIL, no prior abnormal results. Guiding principle? Answer C: Repeat HPV at programme interval with escalation if persistence occurs. (Not immediate excision; persistence/worsening cytology prompts colposcopy.)</li></ol>
+<h3>G. Exam traps - one-line list</h3>
+<ul class="clinical-list"><li>Using LSIL and CIN1 interchangeably.</li><li>Treating HPV-positive + NILM as automatically routine.</li><li>Quoting 5-10 years as universal interval.</li><li>Applying WHO 2026 extended genotyping to women living with HIV.</li><li>Observing CIN3 outside specific exceptions such as pregnancy.</li><li>Using p16 to upgrade unequivocal CIN1.</li><li>Ignoring persistent HSIL cytology because biopsy showed CIN1.</li><li>Omitting endometrial sampling in AGC at age 35+.</li><li>Performing ECC during pregnancy.</li><li>Discharging after a single negative post-treatment HPV test.</li><li>Assuming hysterectomy ends surveillance.</li><li>Mixing WHO and ASCCP follow-up schedules.</li><li>Deferring suspicious lesion assessment until after delivery.</li><li>Extending the BHIVA UK HIV postpartum rule to all pregnant women.</li></ul>
+<h3>END OF MODULE 09</h3>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<h4>Pathway 1 - Primary HPV screening and triage (general population; WHO 2021/2026 framework)</h4>
+<h3>[SOURCE NOTE / CONSISTENT WITH SECTION 11]</h3>
+<pre class="diagram" aria-label="Clinical diagram">                    +-------------------------------+
+                    | Eligible for cervical screening|
+                    +---------------+---------------+
+                                    |
+                                    v
+                    +-------------------------------+
+                    | Primary HPV DNA test          |
+                    | (validated; self-sample ok)   |
+                    +---------------+---------------+
+                                    |
+          +-------------------------+-------------------------+
+          |                                                   |
+          v                                                   v
+  +------------------+                                +------------------+
+  | HPV NEGATIVE     |                                | HPV POSITIVE     |
+  +--------+---------+                                +--------+---------+
+           |                                                   |
+           v                                                   v
+  Return to national                               Is HPV16 or HPV18
+  routine interval                                 (or 45) positive?
+  (WHO general: age 30, every 5-10 y)                     |
+                                            +--------------+--------------+
+                                            | YES                         | NO
+                                            v                             v
+                              +---------------------------+   +---------------------------+
+                              | COLPOSCOPY                |   | Reflex LBC on same sample |
+                              | (even if cytology NILM)   |   | (or programme triage test)|
+                              | Reflex LBC optional;      |   +-------------+-------------+
+                              | must NOT delay referral   |                 |
+                              +-------------+-------------+                 v
+                                            |                  +--------------------------+
+                                            |                  | LBC result?              |
+                                            |                  +----+----------------+----+
+                                            |                       |                |
+                                            |                 HSIL/ASC-H/AGC     NILM/LSIL
+                                            |                       |                |
+                                            |                       v                v
+                                            |            COLPOSCOPY        Repeat HPV at
+                                            |            + directed biopsy programme interval
+                                            |                       |      (commonly ~12 months)
+                                            |                       |                |
+                                            |                       |                v
+                                            |                       |      Persistent positive
+                                            |                       |      or worsening cytology?
+                                            |                       |        | YES        | NO
+                                            |                       |        v            v
+                                            |                       |   COLPOSCOPY    Continue
+                                            |                       |   + biopsy      programme
+                                            |
+          +---------------------------------+---------------------------------+
+          |
+          v
+  +--------------------------------+
+  | Colposcopy + directed biopsy   |
+  | +/- endocervical sampling      |
+  +---------------+----------------+
+                  |
+                  v
+  Histology: CIN1 / CIN2 / CIN3 / AIS / other -&gt; see Pathway 2 or 3</pre>
+<p>Notes:</p>
+<ul class="clinical-list"><li>Symptom override: visible lesion, postcoital bleeding or suspicious appearance -&gt; diagnostic assessment regardless of screening recall.</li><li>Self-collected positive HPV sample: needs triage; clinician-collected LBC may be required.</li><li>Previous CIN2/3, positive margins, prior treatment or high-grade cytology -&gt; do not return to simple routine screening.</li></ul>
+<h4>Pathway 2 - Histological LSIL/CIN1, HSIL/CIN2-3 and discordance</h4>
+<h3>[SOURCE NOTE / CONSISTENT WITH SECTION 11]</h3>
+<pre class="diagram" aria-label="Clinical diagram">                +-------------------------------------+
+                | Colposcopic biopsy result           |
+                | Grade CIN1 / CIN2 / CIN3            |
+                | (comment on TZ visibility)          |
+                +------------------+------------------+
+                                   |
+         +-------------------------+-------------------------+
+         |                                                   |
+         v                                                   v
+  +----------------+                                 +------------------+
+  | CIN1           |                                 | CIN2 or CIN3     |
+  +--------+-------+                                 +--------+---------+
+           |                                                  |
+  Any of:  |                                       +----------+----------+
+  - persistent HSIL cytology                       |                     |
+  - Type 3 TZ                                      v                     v
+  - prior treatment                             CIN2                  CIN3
+  - unreliable follow-up                            |                     |
+           |                              +---------+---------+           |
+     +-----+-----+                        |                   |           |
+     | NO        | YES                    v                   v           v
+     v           v                 Fully visible TZ,   Any criterion   EXCLUDED INVASION?
+  Observe    Review / ECC /        no invasion, no     NOT met          |
+  + HPV      consider diagnostic    endocervical dis.,  -&gt; treat         v
+  surveillance excision             reliable follow-up, (excision or    Excisional treatment
+  (excision not justified           informed preference? ablation if     generally recommended
+  for low-grade alone)              |        |         all criteria)    (LEEP/cone; exclude
+                                    | YES    | NO                        invasion; adequate
+                                    v        v                           specimen)
+                              Observe with   Treat
+                              strict follow-up (excision/ablation)
+                              (young, fertility-
+                              preserving)</pre>
+<p>Discordant HSIL cytology with CIN1/negative biopsy: Review cytology + histology -&gt; confirm colposcopy adequacy and TZ visibility -&gt; endocervical sampling -&gt; persistent discordance: diagnostic excision (ablation would destroy evidence)</p>
+<p>Equivocal histology around CIN2: p16 IHC -&gt; block-positive supports HSIL; patchy/negative supports lower grade (adjunct only; not a screening test; not for upgrading unequivocal CIN1)</p>
+<h4>Pathway 3 - AGC/AIS glandular work-up</h4>
+<h3>[SOURCE NOTE / CONSISTENT WITH SECTION 11]</h3>
+<pre class="diagram" aria-label="Clinical diagram">             +--------------------------------------+
+             | AGC or AIS on cytology / biopsy      |
+             +------------------+-------------------+
+                                |
+                                v
+             +--------------------------------------+
+             | COLPOSCOPY regardless of HPV result  |
+             +------------------+-------------------+
+                                |
+                                v
+             +--------------------------------------+
+             | Endocervical sampling                |
+             | (all non-pregnant patients)          |
+             +------------------+-------------------+
+                                |
+             +------------------+-------------------+
+             |                                      |
+             v                                      v
+   Age &gt;=35, or &lt;35 with:                AGC-favour neoplasia or AIS
+   - abnormal uterine bleeding           with no explanatory lesion?
+   - chronic anovulation                          |
+   - obesity / endometrial risk                   v
+             |                           +---------------------------+
+             v                           | Diagnostic EXCISION       |
+   Endometrial sampling                  | Single intact cone        |
+   (atypical endometrial cells:          | Cold-knife often preferred|
+   endometrial evaluation central)       | Avoid fragmentation/top-hat|
+             |                           +-------------+-------------+
+             +------------------+----------------------+
+                                |
+                                v
+             +--------------------------------------+
+             | Assess margins + endocervical sampling|
+             | above excision bed (non-pregnant)     |
+             +------------------+-------------------+
+                                |
+              +-----------------+-----------------+
+              |                                   |
+              v                                   v
+    Negative margins, negative          Positive margins / residual
+    endocervical sampling               disease / invasion excluded
+              |                                   |
+              v                                   v
+    Fertility-sparing option:            Repeat excision if feasible;
+    specialist counselling +             otherwise gynaecologic oncology
+    strict long-term HPV surveillance    for definitive management
+              |
+              v
+    Simple hysterectomy generally recommended after childbearing
+    (once excision has excluded invasion)</pre>
+<p>Pregnancy version: AGC/AIS in pregnancy -&gt; colposcopy by experienced clinician; NO ECC, NO endometrial biopsy; gynaecologic oncology review; excision only if cancer cannot otherwise be excluded.</p>
+<h4>Pathway 4 - Pregnancy and HIV modifications (summary)</h4>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<h3>PREGNANCY:</h3>
+<p>Abnormal screen at threshold -&gt; colposcopy by experienced clinician -&gt; suspected invasion? YES -&gt; directed biopsy + urgent specialist assessment regardless of gestation -&gt; NO -&gt; histology CIN2/3 without invasion -&gt; surveillance colposcopy/testing (12-24 weekly if HSIL per risk); defer treatment until postpartum; NO routine ablation/excision -&gt; AIS -&gt; gynaecologic oncology individualised plan Avoid: ECC, endometrial biopsy, routine treatment of CIN2/3 during pregnancy. Postpartum: colposcopy no earlier than 4 weeks after delivery (ASCCP); resume national screening programme.</p>
+<p>HIV: HPV DNA from age 25 + triage every 3-5 years (WHO 2021) HPV positive + negative triage -&gt; repeat HPV at 12 months Post-treatment CIN2/3 or AIS -&gt; HPV at 12 months, repeat at 12 months if negative, then routine interval WHO 2026 extended genotyping NOT applied to women living with HIV UK BHIVA 2025 (pregnancy): no routine screening during pregnancy; cytology 3 months postpartum NHS England BHIVA/BASHH Sept 2026: well-controlled HIV -&gt; national programme; consider annual testing if poorly controlled HIV, low CD4 or significant immunosuppression</p>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_09_Primary_HPV_Screening_LSIL_HSIL_Glandular_AIS_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

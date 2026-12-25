@@ -1,9 +1,9 @@
 MODULE 16 — Antenatal Corticosteroids (ACS): RCOG GTG 74
 
-RCOG Green-top Guideline No. 74 (2022, reviewed 2025) — standalone corpus-derived clinical revision module
+RCOG Green-top Guideline No. 74 (2022, reviewed 2025) - standalone corpus-derived clinical revision module
 
-
-01. TOPIC / INTRODUCTION
+01. Topic / Clinical Overview
+==============================================================================
 
 Antenatal corticosteroids (ACS) are administered to a woman at risk of preterm birth to accelerate fetal lung maturation and thereby reduce respiratory and other complications of prematurity. The central clinical principle is timing: a course given within the 7 days before preterm birth reduces perinatal and neonatal death and respiratory distress syndrome (RDS). The benefit is time-limited, so treatment should be offered when birth within 7 days is sufficiently likely, not reflexively to every woman assessed for preterm labour. [SOURCE NOTE]
 
@@ -27,10 +27,41 @@ Main clinical objectives:
 6. Avoid routine serial courses and apply the narrow rescue-course criteria with senior review.
 7. Never delay clinically indicated birth to complete a course. [SOURCE NOTE]
 
-Evidence base and rebuild note: this is a corpus-derived rebuild based on the module source tag "Handwritten clinical revision (pp. 69-80) • RCOG Green-top Guideline No. 74, 2022, reviewed 2025". Facts preserved from the source material are marked [SOURCE NOTE]; added established explanatory prose is marked [CLINICAL EXPLANATION]; guideline attribution appears as [CURRENT GUIDELINE] where explicitly present in the source material. Independent live verification against the published guideline has not been performed in this pass and is pending.
+Evidence base and rebuild note: this is a corpus-derived rebuild based on the module source tag "Handwritten clinical revision (pp. 69-80) - RCOG Green-top Guideline No. 74, 2022, reviewed 2025". Facts preserved from the source material are marked [SOURCE NOTE]; added established explanatory prose is marked [CLINICAL EXPLANATION]; guideline attribution appears as [CURRENT GUIDELINE] where explicitly present in the source material. Independent live verification against the published guideline has not been performed in this pass and is pending.
 
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
 
-02. DEFINITION
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Antenatal corticosteroids to reduce neonatal morbidity and mortality (Green-top Guideline No. 74). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/antenatal-corticosteroids-to-reduce-neonatal-morbidity-and-mortality-green-top-guideline-no-74/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 Antenatal corticosteroids (ACS): a short course of systemic corticosteroid given to a woman at risk of preterm birth to accelerate fetal lung maturation and reduce the respiratory and other complications of prematurity. [SOURCE NOTE]
 
@@ -56,8 +87,8 @@ Terminology distinctions:
 - Rescue course versus routine repeat/serial course: rescue is a single, senior-reviewed exception in a narrow scenario; routine weekly or serial courses are not recommended. [SOURCE NOTE]
 - Established preterm labour versus threatened preterm labour: ACS is indicated when birth within 7 days is likely, not merely because a woman is in a preterm labour assessment area. [SOURCE NOTE]
 
-
-03. INCIDENCE
+03. Incidence
+==============================================================================
 
 Data limitation: the source material for this module does not provide incidence figures for antenatal corticosteroid use, for preterm birth, for RDS, for IVH or for the complications of ACS. No numerical incidence can therefore be quoted. [SOURCE NOTE]
 
@@ -68,8 +99,8 @@ What the source supports qualitatively:
 
 Incidence versus prevalence: incidence would describe new ACS courses per pregnancy or per preterm birth over time, whereas prevalence would describe the proportion of pregnant women who have received ACS at a given point or in a given population. Neither is quantified in the source; the module therefore focuses on indication, regimen and timing rather than on epidemiological rates. [CLINICAL EXPLANATION]
 
-
-04. PREVALENCE
+04. Prevalence
+==============================================================================
 
 Data limitation: the source material does not give a prevalence figure for ACS exposure, for eligible preterm births, or for maternal or neonatal complications after ACS. No prevalence statistic can therefore be quoted. [SOURCE NOTE]
 
@@ -81,8 +112,8 @@ Relevant population concepts:
 
 No high-risk versus general population prevalence data are provided in the source. [CLINICAL EXPLANATION]
 
-
-05. RISK FACTORS
+05. Risk Factors
+==============================================================================
 
 In this module, "risk factors" are best understood as risk factors for preterm birth that create the indication for ACS, together with factors that modify the risk-benefit balance or the maternal safety of treatment.
 
@@ -120,8 +151,8 @@ F. Genetic/familial factors
 
 Mechanistic links: preterm labour, PPROM and planned indicated preterm birth all create the possibility that birth will occur within the 7-day therapeutic window. Diabetes and type 1 diabetes modify the maternal metabolic response to corticosteroids; pre-eclampsia modifies fluid handling; infection modifies the priority of delivery versus steroid completion. [CLINICAL EXPLANATION]
 
-
-06. PATHOPHYSIOLOGY
+06. Pathophysiology
+==============================================================================
 
 A. Fetal lung maturation and surfactant
 - Fetal lung maturation accelerates in late gestation with the production of pulmonary surfactant by type II alveolar pneumocytes. Preterm birth before adequate surfactant production causes neonatal RDS, a classic surfactant-deficiency condition. [CLINICAL EXPLANATION]
@@ -156,8 +187,93 @@ F. Why late-preterm and early-term benefits are less certain
 G. Long-term and repeat-exposure concerns
 - Cumulative steroid exposure may reduce fetal growth and has uncertain long-term effects without clear additional benefit, which is why routine repeat or serial courses are not recommended. [SOURCE NOTE]
 
+07. Clinical Features
+==============================================================================
 
-07. CLASSIFICATION / TYPES / GRADING / STAGING
+ACS is a treatment, not a disease; this section describes the clinical features that indicate treatment and the features of maternal and neonatal effects.
+
+A. Features indicating ACS should be considered
+- Regular uterine contractions with cervical change (established preterm labour) at 24+0 to 34+6 weeks. [SOURCE NOTE]
+- Rupture of membranes before preterm birth (PPROM) with anticipated birth within 7 days. [SOURCE NOTE]
+- Planned medically indicated preterm birth for severe pre-eclampsia, fetal growth restriction or placental insufficiency. [SOURCE NOTE]
+- Cervical dilatation, contraction frequency, membrane status, bleeding and fetal condition are used to judge the probability of birth within 7 days. [SOURCE NOTE]
+
+B. Maternal features during and after ACS
+- Hyperglycaemia: may be asymptomatic or symptomatic (thirst, polyuria); glucose rises after each dose and may remain elevated for several days. [SOURCE NOTE]
+- In type 1 diabetes: nausea, vomiting, abdominal pain, ketoacidosis risk. [SOURCE NOTE]
+- Fluid retention: worsening oedema or hypertension, particularly with pre-eclampsia. [SOURCE NOTE]
+- Transient insomnia, mood change and dyspepsia. [SOURCE NOTE]
+- Local injection-site discomfort is common but not emphasised in the source. [CLINICAL EXPLANATION]
+
+C. Fetal and neonatal features
+- Before treatment: preterm labour, PPROM or fetal compromise prompting planned preterm birth. [SOURCE NOTE]
+- After treatment: the neonate may develop hypoglycaemia, particularly after late-preterm or early-term exposure; maternal hyperglycaemia contributes. [SOURCE NOTE]
+- Reduced RDS, need for respiratory support, IVH, necrotising enterocolitis and neonatal unit admission in preterm populations. [SOURCE NOTE]
+- Possible developmental concerns after early-term exposure require informed discussion. [SOURCE NOTE]
+
+D. Emergency and red flags
+- Maternal or fetal deterioration: delivery takes priority over completing the course. [SOURCE NOTE]
+- Untreated chorioamnionitis: continue appropriate antibiotics and do not delay birth. [SOURCE NOTE]
+- Diabetic ketoacidosis in type 1 diabetes: urgent medical management. [SOURCE NOTE]
+- Pre-eclampsia with worsening hypertension or oedema: monitor closely and escalate. [SOURCE NOTE]
+
+E. Why findings occur
+- Preterm contractions and cervical change indicate labour; membrane rupture indicates PPROM; placental insufficiency or pre-eclampsia may necessitate planned preterm delivery. [CLINICAL EXPLANATION]
+- Corticosteroids raise blood glucose through increased hepatic gluconeogenesis and insulin resistance, which is why monitoring and insulin adjustment are needed. [CLINICAL EXPLANATION]
+
+08. Diagnosis
+==============================================================================
+
+In this module, "diagnosis" means determining eligibility for ACS and identifying contraindications or modifications.
+
+A. Clinical assessment and eligibility
+1. Confirm gestational age and check whether it falls within 24+0 to 34+6 weeks. [SOURCE NOTE]
+2. Establish the indication: established preterm labour, PPROM or planned medically indicated preterm birth. [SOURCE NOTE]
+3. Estimate the likelihood of birth within 7 days using cervical dilatation, contraction frequency, membrane status, bleeding and fetal condition. [SOURCE NOTE]
+4. Assess maternal and fetal condition and any contraindication (hypersensitivity, infection). [SOURCE NOTE]
+5. Discuss benefits, risks and the possibility of an incomplete course. [SOURCE NOTE]
+6. Prescribe the first dose and plan the remaining doses. [SOURCE NOTE]
+7. Reassess if labour stops or the delivery plan changes. [SOURCE NOTE]
+
+B. Probability rule
+- The 7-day window is a probability-based clinical decision, not a guarantee. [SOURCE NOTE]
+- If birth within 7 days is unlikely, ACS may be withheld and the decision revisited if the situation changes. [SOURCE NOTE]
+- Do not give ACS merely because a woman is in a preterm labour assessment unit if birth within 7 days is unlikely. [SOURCE NOTE]
+
+C. Diagnostic criteria by scenario
+
++------------------------------------------------------+---------------------------------------------------------------------------------------------------+
+| Clinical scenario                                    | ACS decision                                                                                      |
++------------------------------------------------------+---------------------------------------------------------------------------------------------------+
+| Established preterm labour at 28 weeks, birth likely| Give ACS; do not delay birth for the course                                                      |
+| within 24 hours                                      |                                                                                                   |
+| PPROM at 30 weeks with anticipated birth within     | Offer ACS as appropriate                                                                          |
+| 7 days                                               |                                                                                                   |
+| Severe pre-eclampsia at 31 weeks with planned       | Offer ACS if birth expected within 7 days; maternal and fetal safety take priority                |
+| delivery                                             |                                                                                                   |
+| Threatened labour at 35+5 weeks with low likelihood of| Do not give automatically; reassess probability and discuss late-preterm trade-offs              |
+| delivery                                             |                                                                                                   |
+| Planned caesarean at 38+0 weeks                      | Inform of potential risks and benefits; not routine ACS                                          |
++------------------------------------------------------+---------------------------------------------------------------------------------------------------+
+
+D. Differential considerations
+- Preterm contractions without cervical change (false labour): probability of birth within 7 days is low; ACS may be withheld. [SOURCE NOTE] [CLINICAL EXPLANATION]
+- PPROM with chorioamnionitis: antibiotics and delivery take priority; steroids are not treatment for infection. [SOURCE NOTE]
+- Maternal diabetes with poor control: does not contraindicate ACS but requires close glucose management. [SOURCE NOTE]
+- Late-preterm contractions: individualise rather than treating automatically. [SOURCE NOTE]
+
+E. Diagnostic pitfalls
+- Treating at 23+5 weeks as if within the standard RCOG window: the window is 24+0 to 34+6 weeks. [SOURCE NOTE]
+- Giving ACS routinely at 36 weeks: late preterm is individualised. [SOURCE NOTE]
+- Doubling the dose for a twin pregnancy: no dose doubling. [SOURCE NOTE]
+- Delaying birth to complete the second dose: never delay clinically indicated birth. [SOURCE NOTE]
+- Quoting a window wider than 24+0 to 34+6 weeks for standard treatment. [SOURCE NOTE]
+- Treating the 7-day window as a guarantee: it is probability-based. [SOURCE NOTE]
+- Giving ACS to every woman assessed for preterm contractions. [SOURCE NOTE]
+- Withholding ACS because of diabetes: diabetes is not an absolute contraindication. [SOURCE NOTE]
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 There is no staging or grading system for ACS. The relevant classifications are gestational-age windows, indication categories, regimen types and repeat-course categories.
 
@@ -230,93 +346,8 @@ E. Repeat-course classification
 | course                                |                                                                                                      |
 +---------------------------------------+------------------------------------------------------------------------------------------------------+
 
-
-08. CLINICAL FEATURES
-
-ACS is a treatment, not a disease; this section describes the clinical features that indicate treatment and the features of maternal and neonatal effects.
-
-A. Features indicating ACS should be considered
-- Regular uterine contractions with cervical change (established preterm labour) at 24+0 to 34+6 weeks. [SOURCE NOTE]
-- Rupture of membranes before preterm birth (PPROM) with anticipated birth within 7 days. [SOURCE NOTE]
-- Planned medically indicated preterm birth for severe pre-eclampsia, fetal growth restriction or placental insufficiency. [SOURCE NOTE]
-- Cervical dilatation, contraction frequency, membrane status, bleeding and fetal condition are used to judge the probability of birth within 7 days. [SOURCE NOTE]
-
-B. Maternal features during and after ACS
-- Hyperglycaemia: may be asymptomatic or symptomatic (thirst, polyuria); glucose rises after each dose and may remain elevated for several days. [SOURCE NOTE]
-- In type 1 diabetes: nausea, vomiting, abdominal pain, ketoacidosis risk. [SOURCE NOTE]
-- Fluid retention: worsening oedema or hypertension, particularly with pre-eclampsia. [SOURCE NOTE]
-- Transient insomnia, mood change and dyspepsia. [SOURCE NOTE]
-- Local injection-site discomfort is common but not emphasised in the source. [CLINICAL EXPLANATION]
-
-C. Fetal and neonatal features
-- Before treatment: preterm labour, PPROM or fetal compromise prompting planned preterm birth. [SOURCE NOTE]
-- After treatment: the neonate may develop hypoglycaemia, particularly after late-preterm or early-term exposure; maternal hyperglycaemia contributes. [SOURCE NOTE]
-- Reduced RDS, need for respiratory support, IVH, necrotising enterocolitis and neonatal unit admission in preterm populations. [SOURCE NOTE]
-- Possible developmental concerns after early-term exposure require informed discussion. [SOURCE NOTE]
-
-D. Emergency and red flags
-- Maternal or fetal deterioration: delivery takes priority over completing the course. [SOURCE NOTE]
-- Untreated chorioamnionitis: continue appropriate antibiotics and do not delay birth. [SOURCE NOTE]
-- Diabetic ketoacidosis in type 1 diabetes: urgent medical management. [SOURCE NOTE]
-- Pre-eclampsia with worsening hypertension or oedema: monitor closely and escalate. [SOURCE NOTE]
-
-E. Why findings occur
-- Preterm contractions and cervical change indicate labour; membrane rupture indicates PPROM; placental insufficiency or pre-eclampsia may necessitate planned preterm delivery. [CLINICAL EXPLANATION]
-- Corticosteroids raise blood glucose through increased hepatic gluconeogenesis and insulin resistance, which is why monitoring and insulin adjustment are needed. [CLINICAL EXPLANATION]
-
-
-09. DIAGNOSIS
-
-In this module, "diagnosis" means determining eligibility for ACS and identifying contraindications or modifications.
-
-A. Clinical assessment and eligibility
-1. Confirm gestational age and check whether it falls within 24+0 to 34+6 weeks. [SOURCE NOTE]
-2. Establish the indication: established preterm labour, PPROM or planned medically indicated preterm birth. [SOURCE NOTE]
-3. Estimate the likelihood of birth within 7 days using cervical dilatation, contraction frequency, membrane status, bleeding and fetal condition. [SOURCE NOTE]
-4. Assess maternal and fetal condition and any contraindication (hypersensitivity, infection). [SOURCE NOTE]
-5. Discuss benefits, risks and the possibility of an incomplete course. [SOURCE NOTE]
-6. Prescribe the first dose and plan the remaining doses. [SOURCE NOTE]
-7. Reassess if labour stops or the delivery plan changes. [SOURCE NOTE]
-
-B. Probability rule
-- The 7-day window is a probability-based clinical decision, not a guarantee. [SOURCE NOTE]
-- If birth within 7 days is unlikely, ACS may be withheld and the decision revisited if the situation changes. [SOURCE NOTE]
-- Do not give ACS merely because a woman is in a preterm labour assessment unit if birth within 7 days is unlikely. [SOURCE NOTE]
-
-C. Diagnostic criteria by scenario
-
-+------------------------------------------------------+---------------------------------------------------------------------------------------------------+
-| Clinical scenario                                    | ACS decision                                                                                      |
-+------------------------------------------------------+---------------------------------------------------------------------------------------------------+
-| Established preterm labour at 28 weeks, birth likely| Give ACS; do not delay birth for the course                                                      |
-| within 24 hours                                      |                                                                                                   |
-| PPROM at 30 weeks with anticipated birth within     | Offer ACS as appropriate                                                                          |
-| 7 days                                               |                                                                                                   |
-| Severe pre-eclampsia at 31 weeks with planned       | Offer ACS if birth expected within 7 days; maternal and fetal safety take priority                |
-| delivery                                             |                                                                                                   |
-| Threatened labour at 35+5 weeks with low likelihood of| Do not give automatically; reassess probability and discuss late-preterm trade-offs              |
-| delivery                                             |                                                                                                   |
-| Planned caesarean at 38+0 weeks                      | Inform of potential risks and benefits; not routine ACS                                          |
-+------------------------------------------------------+---------------------------------------------------------------------------------------------------+
-
-D. Differential considerations
-- Preterm contractions without cervical change (false labour): probability of birth within 7 days is low; ACS may be withheld. [SOURCE NOTE] [CLINICAL EXPLANATION]
-- PPROM with chorioamnionitis: antibiotics and delivery take priority; steroids are not treatment for infection. [SOURCE NOTE]
-- Maternal diabetes with poor control: does not contraindicate ACS but requires close glucose management. [SOURCE NOTE]
-- Late-preterm contractions: individualise rather than treating automatically. [SOURCE NOTE]
-
-E. Diagnostic pitfalls
-- Treating at 23+5 weeks as if within the standard RCOG window: the window is 24+0 to 34+6 weeks. [SOURCE NOTE]
-- Giving ACS routinely at 36 weeks: late preterm is individualised. [SOURCE NOTE]
-- Doubling the dose for a twin pregnancy: no dose doubling. [SOURCE NOTE]
-- Delaying birth to complete the second dose: never delay clinically indicated birth. [SOURCE NOTE]
-- Quoting a window wider than 24+0 to 34+6 weeks for standard treatment. [SOURCE NOTE]
-- Treating the 7-day window as a guarantee: it is probability-based. [SOURCE NOTE]
-- Giving ACS to every woman assessed for preterm contractions. [SOURCE NOTE]
-- Withholding ACS because of diabetes: diabetes is not an absolute contraindication. [SOURCE NOTE]
-
-
-10. LABORATORY / INVESTIGATIONS
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial assessment
 - Gestational age confirmation and clinical assessment for preterm labour/PPROM/planned preterm birth. [SOURCE NOTE]
@@ -355,8 +386,8 @@ H. Monitoring and follow-up investigations
 - Neonatal glucose monitoring after birth, especially after late-preterm or early-term exposure. [SOURCE NOTE]
 - Inform the neonatal team of ACS exposure so that hypoglycaemia and respiratory status are anticipated. [SOURCE NOTE]
 
-
-11. MANAGEMENT
+10. Management
+==============================================================================
 
 A. Initial management and decision to treat
 - Offer ACS from 24+0 to 34+6 weeks when preterm birth is anticipated (established preterm labour, PPROM or planned medically indicated preterm birth). [SOURCE NOTE]
@@ -444,164 +475,8 @@ L. Obstetric, intrapartum and postpartum considerations
 - Postpartum: monitor maternal glucose, especially in diabetes; monitor the neonate for hypoglycaemia and respiratory status; inform the neonatal team of ACS exposure. [SOURCE NOTE]
 - Follow local unit protocol for ACS eligibility and prescribing. [SOURCE NOTE]
 
-
-12. MANAGEMENT FLOWCHART
-
-Pathway 1 — Eligibility and decision to give ACS
-
-+-------------------------------------------------------------------------------+
-| Woman assessed with possible preterm birth                                    |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-+-------------------------------------------------------------------------------+
-| Confirm gestational age                                                       |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-                      +----------------+-------------------+
-                      | Gestation 24+0 to 34+6 weeks?       |
-                      +----+--------------------------+----+
-                           | YES                      | NO
-                           v                          v
-        +-----------------------------------+   +-------------------------------------+
-        | Preterm birth anticipated?        |   | Gestation 35+0 to 36+6 weeks?       |
-        | (preterm labour, PPROM or planned |   +----------------+--------------------+
-        | medically indicated preterm birth)|                    |
-        +----+--------------------------+----+      +-------------+-------------+
-             | YES                      | NO          | YES                     | NO
-             v                          v             v                         v
-+---------------------------+  +------------------+  +---------------------+  +----------------------+
-| Is birth within 7 days    |  | Do not give ACS; |  | Individualise:      |  | Gestation 37+0 to    |
-| sufficiently likely?      |  | reassess if      |  | assess likelihood   |  | 38+6 planned CS?     |
-+----+------------------+---+  | situation changes|  | of birth within     |  +----+-------------+---+
-     | YES              | NO   +------------------+  | 7 days; weigh       |       | YES         | NO
-     v                  v                           | respiratory benefit |       v             v
-+--------------------+ +------------------+         | vs neonatal         | +---------------------+ +------------------+
-| Check maternal     | | Withhold ACS;    |         | hypoglycaemia;      | | Informed discussion | | Not routine ACS; |
-| and fetal status,  | | reassess if      |         | reassess if changes | | of risks and        | | manage per       |
-| contraindications, | | situation changes|         +---------------------+ | benefits; not       | | clinical context |
-| glucose status;    | +------------------+                           | routine ACS         | +------------------+
-| discuss benefit/   |                                              +---------------------+
-| risk and incomplete|
-| course             |
-+---------+----------+
-          |
-          v
-+-------------------------------------------------------------------------------+
-| Prescribe first dose: betamethasone 12 mg IM (repeat after 24 h) OR           |
-| dexamethasone 6 mg IM every 12 h x4 (or 12 mg IM repeated after 24 h per RCOG)|
-| Total dose 24 mg. Do NOT double for twins. Continue unless birth intervenes.  |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-+-------------------------------------------------------------------------------+
-| Monitor glucose (especially diabetes/type 1), BP/fluid balance (pre-eclampsia),|
-| and fetal status. Inform neonatal team. Never delay clinically indicated birth |
-| to complete the course; a partial course may still help.                     |
-+-------------------------------------------------------------------------------+
-
-Pathway 2 — Administration and intrapartum decision
-
-+-------------------------------------------------------------------------------+
-| ACS course prescribed (total 24 mg)                                           |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-                      +----------------+-------------------+
-                      | Is clinically indicated birth       |
-                      | imminent or maternal/fetal          |
-                      | deterioration?                      |
-                      +----+--------------------------+----+
-                           | YES                      | NO
-                           v                          v
-        +-----------------------------------+   +-------------------------------------+
-        | Give first dose if appropriate;   |   | Give scheduled doses:               |
-        | proceed with indicated birth;     |   | Betamethasone 12 mg at 0 h and 24 h |
-        | do not delay birth to complete    |   | OR dexamethasone 6 mg at 0, 12, 24, |
-        | course; document incomplete course|   | 36 h (or RCOG alternative 12 mg at  |
-        | and inform neonatal team          |   | 0 and 24 h). No taper required.     |
-        +----------------+------------------+   +----------------+--------------------+
-                         |                                     |
-                         |                                     v
-                         |                    +-------------------------------------+
-                         |                    | Reassess: if birth intervenes, stop |
-                         |                    | and document incomplete course; if  |
-                         |                    | labour stops or plan changes,       |
-                         |                    | reassess indication                 |
-                         |                    +----------------+--------------------+
-                         |                                     |
-                         +------------------+------------------+
-                                            |
-                                            v
-+-------------------------------------------------------------------------------+
-| After birth: neonatal team aware of ACS exposure; monitor neonatal glucose and|
-| respiratory status; continue maternal glucose monitoring if diabetic;         |
-| document indication, drug, dose, times and completeness.                     |
-+-------------------------------------------------------------------------------+
-
-Pathway 3 — Late preterm and planned caesarean decision
-
-+-------------------------------------------------------------------------------+
-| Gestation 35+0 to 36+6 weeks or planned caesarean 37+0 to 38+6 weeks         |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-                      +----------------+-------------------+
-                      | Late preterm (35+0 to 36+6)?        |
-                      +----+--------------------------+----+
-                           | YES                      | NO -> planned CS 37+0-38+6
-                           v                          v
-        +-----------------------------------+   +-------------------------------------+
-        | Assess likelihood of birth within |   | Informed discussion of potential    |
-        | 7 days, fetal status and maternal |   | risks and benefits; not routine ACS |
-        | preference                        |   +----------------+--------------------+
-        +----------------+------------------+                    |
-                         |                                       v
-                         v                        +-------------------------------------+
-        +-----------------------------------+     | Is there a clinical indication for  |
-        | Birth likely within 7 days?       |     | earlier birth?                      |
-        +----+--------------------------+---+     +----+---------------------------+----+
-             | YES                      | NO         | YES                        | NO
-             v                          v            v                            v
-+---------------------------+  +------------------+ +----------------------+ +----------------------+
-| Individualise ACS: weigh  |  | Do not give      | | Plan birth according | | Plan caesarean at    |
-| uncertain respiratory     |  | automatically;   | | to indication; use   | | 39+0 weeks or later; |
-| benefit vs neonatal       |  | reassess if      | | ACS only per         | | avoid routine early  |
-| hypoglycaemia; document   |  | situation changes| | pathway 1            | | delivery             |
-+---------------------------+  +------------------+ +----------------------+ +----------------------+
-
-Pathway 4 — Rescue course decision
-
-+-------------------------------------------------------------------------------+
-| Woman previously received ACS, now presents with possible new preterm birth   |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-                      +----------------+-------------------+
-                      | Was the initial course given       |
-                      | before 26+0 weeks?                  |
-                      +----+--------------------------+----+
-                           | YES                      | NO
-                           v                          v
-        +-----------------------------------+   +-------------------------------------+
-        | Is there a new indication for      |   | No rescue course; manage per        |
-        | imminent preterm birth with genuine|   | indication and current gestation.   |
-        | likelihood of birth within 7 days? |   +-------------------------------------+
-        +----+--------------------------+----+
-             | YES                      | NO
-             v                          v
-+---------------------------+  +------------------+
-| Senior obstetric review   |  | Do not repeat;   |
-| required. If approved,    |  | reassess if      |
-| consider single rescue    |  | situation changes|
-| course. Do not use        |  +------------------+
-| tocolysis solely to buy   |
-| time for another course.  |
-+---------------------------+
-
-
-13. COMPLICATIONS AND PROGNOSIS
+10.1 Complications and prognosis
+--------------------------------
 
 A. Fetal and neonatal benefits
 - Before 34 weeks: reduced RDS, reduced perinatal and neonatal death, reduced IVH. [SOURCE NOTE]
@@ -631,8 +506,8 @@ E. Prognosis
 - If birth occurs after the 7-day window, the time-limited benefit is reduced. [SOURCE NOTE]
 - Long-term outcomes after ACS are not quantified in the source; developmental uncertainty after early-term exposure is noted. [SOURCE NOTE]
 
-
-14. FOLLOW-UP AND COUNSELLING
+10.2 Follow-up and counselling
+------------------------------
 
 A. Follow-up during the course
 - Complete the scheduled doses unless birth intervenes. [SOURCE NOTE]
@@ -671,8 +546,8 @@ F. Lifestyle and future pregnancy
 - Optimise diabetes control before and during future pregnancies; contraception and preconception counselling are general obstetric considerations not specified in this source. [CLINICAL EXPLANATION]
 - Smoking cessation and general antenatal care are not specific to ACS. [CLINICAL EXPLANATION]
 
-
-15. HIGH-YIELD REVISION
+10.3 High-yield revision, rapid recall and MCQs
+-----------------------------------------------
 
 A. Core numerical facts
 
@@ -904,3 +779,159 @@ G. Rapid-recall MCQs (from source)
 
 H. One-line summary
 ACS is offered at 24+0 to 34+6 weeks when preterm birth is anticipated and birth within 7 days is likely; betamethasone 12 mg IM twice 24 hours apart or dexamethasone 6 mg IM four times 12 hours apart (total 24 mg, IM only) reduces RDS, perinatal/neonatal death and IVH before 34 weeks; never delay indicated birth, monitor and treat maternal hyperglycaemia, individualise late-preterm and early-term caesareans, avoid routine serial courses, and consider a single senior-reviewed rescue course only if the initial course was before 26+0 weeks with a new imminent-birth indication. [SOURCE NOTE]
+
+11. Management Flowchart
+==============================================================================
+
+Pathway 1 - Eligibility and decision to give ACS
+
++-------------------------------------------------------------------------------+
+| Woman assessed with possible preterm birth                                    |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
++-------------------------------------------------------------------------------+
+| Confirm gestational age                                                       |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
+                      +----------------+-------------------+
+                      | Gestation 24+0 to 34+6 weeks?       |
+                      +----+--------------------------+----+
+                           | YES                      | NO
+                           v                          v
+        +-----------------------------------+   +-------------------------------------+
+        | Preterm birth anticipated?        |   | Gestation 35+0 to 36+6 weeks?       |
+        | (preterm labour, PPROM or planned |   +----------------+--------------------+
+        | medically indicated preterm birth)|                    |
+        +----+--------------------------+----+      +-------------+-------------+
+             | YES                      | NO          | YES                     | NO
+             v                          v             v                         v
++---------------------------+  +------------------+  +---------------------+  +----------------------+
+| Is birth within 7 days    |  | Do not give ACS; |  | Individualise:      |  | Gestation 37+0 to    |
+| sufficiently likely?      |  | reassess if      |  | assess likelihood   |  | 38+6 planned CS?     |
++----+------------------+---+  | situation changes|  | of birth within     |  +----+-------------+---+
+     | YES              | NO   +------------------+  | 7 days; weigh       |       | YES         | NO
+     v                  v                           | respiratory benefit |       v             v
++--------------------+ +------------------+         | vs neonatal         | +---------------------+ +------------------+
+| Check maternal     | | Withhold ACS;    |         | hypoglycaemia;      | | Informed discussion | | Not routine ACS; |
+| and fetal status,  | | reassess if      |         | reassess if changes | | of risks and        | | manage per       |
+| contraindications, | | situation changes|         +---------------------+ | benefits; not       | | clinical context |
+| glucose status;    | +------------------+                           | routine ACS         | +------------------+
+| discuss benefit/   |                                              +---------------------+
+| risk and incomplete|
+| course             |
++---------+----------+
+          |
+          v
++-------------------------------------------------------------------------------+
+| Prescribe first dose: betamethasone 12 mg IM (repeat after 24 h) OR           |
+| dexamethasone 6 mg IM every 12 h x4 (or 12 mg IM repeated after 24 h per RCOG)|
+| Total dose 24 mg. Do NOT double for twins. Continue unless birth intervenes.  |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
++-------------------------------------------------------------------------------+
+| Monitor glucose (especially diabetes/type 1), BP/fluid balance (pre-eclampsia),|
+| and fetal status. Inform neonatal team. Never delay clinically indicated birth |
+| to complete the course; a partial course may still help.                     |
++-------------------------------------------------------------------------------+
+
+Pathway 2 - Administration and intrapartum decision
+
++-------------------------------------------------------------------------------+
+| ACS course prescribed (total 24 mg)                                           |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
+                      +----------------+-------------------+
+                      | Is clinically indicated birth       |
+                      | imminent or maternal/fetal          |
+                      | deterioration?                      |
+                      +----+--------------------------+----+
+                           | YES                      | NO
+                           v                          v
+        +-----------------------------------+   +-------------------------------------+
+        | Give first dose if appropriate;   |   | Give scheduled doses:               |
+        | proceed with indicated birth;     |   | Betamethasone 12 mg at 0 h and 24 h |
+        | do not delay birth to complete    |   | OR dexamethasone 6 mg at 0, 12, 24, |
+        | course; document incomplete course|   | 36 h (or RCOG alternative 12 mg at  |
+        | and inform neonatal team          |   | 0 and 24 h). No taper required.     |
+        +----------------+------------------+   +----------------+--------------------+
+                         |                                     |
+                         |                                     v
+                         |                    +-------------------------------------+
+                         |                    | Reassess: if birth intervenes, stop |
+                         |                    | and document incomplete course; if  |
+                         |                    | labour stops or plan changes,       |
+                         |                    | reassess indication                 |
+                         |                    +----------------+--------------------+
+                         |                                     |
+                         +------------------+------------------+
+                                            |
+                                            v
++-------------------------------------------------------------------------------+
+| After birth: neonatal team aware of ACS exposure; monitor neonatal glucose and|
+| respiratory status; continue maternal glucose monitoring if diabetic;         |
+| document indication, drug, dose, times and completeness.                     |
++-------------------------------------------------------------------------------+
+
+Pathway 3 - Late preterm and planned caesarean decision
+
++-------------------------------------------------------------------------------+
+| Gestation 35+0 to 36+6 weeks or planned caesarean 37+0 to 38+6 weeks         |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
+                      +----------------+-------------------+
+                      | Late preterm (35+0 to 36+6)?        |
+                      +----+--------------------------+----+
+                           | YES                      | NO -> planned CS 37+0-38+6
+                           v                          v
+        +-----------------------------------+   +-------------------------------------+
+        | Assess likelihood of birth within |   | Informed discussion of potential    |
+        | 7 days, fetal status and maternal |   | risks and benefits; not routine ACS |
+        | preference                        |   +----------------+--------------------+
+        +----------------+------------------+                    |
+                         |                                       v
+                         v                        +-------------------------------------+
+        +-----------------------------------+     | Is there a clinical indication for  |
+        | Birth likely within 7 days?       |     | earlier birth?                      |
+        +----+--------------------------+---+     +----+---------------------------+----+
+             | YES                      | NO         | YES                        | NO
+             v                          v            v                            v
++---------------------------+  +------------------+ +----------------------+ +----------------------+
+| Individualise ACS: weigh  |  | Do not give      | | Plan birth according | | Plan caesarean at    |
+| uncertain respiratory     |  | automatically;   | | to indication; use   | | 39+0 weeks or later; |
+| benefit vs neonatal       |  | reassess if      | | ACS only per         | | avoid routine early  |
+| hypoglycaemia; document   |  | situation changes| | pathway 1            | | delivery             |
++---------------------------+  +------------------+ +----------------------+ +----------------------+
+
+Pathway 4 - Rescue course decision
+
++-------------------------------------------------------------------------------+
+| Woman previously received ACS, now presents with possible new preterm birth   |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
+                      +----------------+-------------------+
+                      | Was the initial course given       |
+                      | before 26+0 weeks?                  |
+                      +----+--------------------------+----+
+                           | YES                      | NO
+                           v                          v
+        +-----------------------------------+   +-------------------------------------+
+        | Is there a new indication for      |   | No rescue course; manage per        |
+        | imminent preterm birth with genuine|   | indication and current gestation.   |
+        | likelihood of birth within 7 days? |   +-------------------------------------+
+        +----+--------------------------+----+
+             | YES                      | NO
+             v                          v
++---------------------------+  +------------------+
+| Senior obstetric review   |  | Do not repeat;   |
+| required. If approved,    |  | reassess if      |
+| consider single rescue    |  | situation changes|
+| course. Do not use        |  +------------------+
+| tocolysis solely to buy   |
+| time for another course.  |
++---------------------------+

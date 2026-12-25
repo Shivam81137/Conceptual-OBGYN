@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 34 — Preconception Care: A Strategy to Prevent Preterm Birth (FIGO 2025)</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 34 — Preconception Care: A Strategy to Prevent Preterm Birth (FIGO 2025)</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 34 — Preconception Care: A Strategy to Prevent Preterm Birth (FIGO 2025)</h1>
+  <p>Source foundation: FIGO good practice recommendations: preconception care as a strategy to prevent preterm birth (IJGO 2025;171:574-587). This is a corpus-derived rebuild of the existing clinical module; independent live guideline re-verification is pending.</p>
+<p>Annotation key:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> = fact preserved from the existing module source material (FIGO 2025 recommendations as represented there).</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> = added explanatory or organisational prose of established clinical concepts.</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> This module addresses preconception care (PCC) as a strategy to prevent preterm birth (PTB), based on the FIGO 2025 good practice recommendations. It is a topic in obstetrics, gynaecology, reproductive medicine and preventive women's health, and is high-yield for postgraduate examinations.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Global framing:</p>
+<ul class="clinical-list"><li>Globally, one in 10 babies is born prematurely; rates have not improved over the past decade.</li><li>Preterm birth is the leading cause of death in children under 5 years and accounts for more than one in three neonatal deaths.</li><li>Survival gaps persist between high- and low-income settings.</li><li>The &quot;four Cs&quot; - conflict, climate change, COVID-19 and cost-of-living - deepen vulnerability.</li><li>More than half of pregnancies are unplanned, even in high-income countries, and the proportion is higher in low-income settings.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Rationale for a broader preconception approach:</p>
+<ul class="clinical-list"><li>The FIGO checklist question &quot;Are you planning to become pregnant in the next six months?&quot; misses women who are not planning a pregnancy within that window.</li><li>FIGO advocates offering supportive information on how pre-pregnancy health affects outcomes, including preterm birth risk, to everyone of reproductive age.</li><li>Unintended pregnancy is associated with preterm birth, early infant loss and long-term developmental problems.</li><li>The approach shifts from pregnancy-centred care to woman-centred care and adds a baby-centred assessment: every woman of reproductive age is part of the mother-baby dyad.</li><li>Three axes of preconception care are applied at every health-system contact: screening, health promotion, and intervention/referral.</li><li>Quality improvement (QI) matters because providers are more likely to use evidence-based practice after QI projects; bundles of interventions are suggested.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Why this matters in OB-GYN practice: preterm birth is a leading cause of perinatal mortality and lifelong morbidity, yet many of its strongest contributors are identifiable before conception and some are modifiable (smoking, substance use, weight, infections, medication teratogenicity, short interpregnancy interval, multiple embryo transfer, uncontrolled diabetes and thyroid disease). Because most pregnancies are unplanned, waiting for a woman to announce a planned pregnancy excludes the majority. Preconception care must therefore be offered opportunistically at contraception, gynaecology, primary care and postnatal visits.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Main clinical objectives:</p>
+<ul class="clinical-list"><li>Ask every woman of reproductive age about reproductive intentions and preterm birth risk factors.</li><li>Move from a single &quot;preconception visit&quot; to an ongoing process: screening, promotion, intervention or referral.</li><li>Counsel on age, obstetric and gynaecological history, medical and mental health conditions, nutrition, lifestyle, infections, and social/environmental risk.</li><li>Deliver evidence-based interventions such as folic acid, immunisation, medication optimisation, smoking and alcohol cessation, weight optimisation and iron correction.</li><li>Arrange appropriate surveillance in the next pregnancy (for example cervical length after cervical surgery or previous preterm birth) and interdisciplinary referral.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Evidence base and source attribution: the module is based on the FIGO 2025 good practice recommendations on preconception care to prevent preterm birth (IJGO 2025;171:574-587) as captured in the existing source material. This is a corpus-derived rebuild and does not claim independent live verification of the guideline; recommendations are described as they appear in the source.</p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>FIGO good practice recommendations on preconception care: A strategy to prevent preterm birth. (Int J Gynaecol Obstet, 2025). Europe PMC PMID 40856309; DOI 10.1002/ijgo.70495. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A40856309&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Preconception care (PCC) is the provision of biomedical, behavioural, social and educational interventions to women and couples before conception, with the aim of optimising their health and the health of any future pregnancy. It is best understood as a process rather than a single consultation: every contact with the health system in the reproductive years is an opportunity to screen, promote health, and intervene or refer. In FIGO's framing it is both woman-centred (addressing her risks and health) and baby-centred (addressing risks to the future child, including preterm birth).</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Preterm birth is conventionally defined as birth before 37 completed weeks of gestation. The source uses several related terms:</p>
+<ul class="clinical-list"><li>Spontaneous preterm birth: preterm delivery following spontaneous onset of labour or preterm prelabour rupture of membranes (PPROM); previous spontaneous preterm birth or mid-trimester loss is the strongest risk factor.</li><li>Iatrogenic (indicated) preterm birth: delivery before 37 weeks for maternal or fetal indications, for example early preeclampsia.</li><li>Early preterm birth: birth before 32 weeks (used in the source for ART, short interpregnancy interval and heavy smoking risk estimates).</li><li>Extremely preterm birth: birth before 28 weeks (used in the source for obesity, homelessness and IPV-related risk estimates).</li><li>PPROM: rupture of membranes before 37 weeks and before the onset of labour.</li><li>Recurrence risk: the probability of the same outcome in a subsequent pregnancy; the source quantifies this for preterm birth (~20%), PPROM (OR 20.6), preeclampsia (~15%), GDM (up to 48%), FGR (20-30%) and preterm birth after prior preterm birth (~30% in the module's later section; higher after earlier or repeated events).</li><li>Interpregnancy interval (IPI): time from one birth to the next conception; WHO/FIGO recommend 18-24 months as the optimal interval.</li><li>Unplanned pregnancy: a pregnancy that is unintended or occurs earlier than desired; over half of pregnancies are unplanned.</li><li>Preconception vs antenatal care: preconception care occurs before conception or before pregnancy is recognised; antenatal care begins after pregnancy is confirmed. The source stresses that preconception interventions take weeks to months and cannot simply be deferred to antenatal booking.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> FIGO's operational framing: every woman of reproductive age is part of the mother-baby dyad; care is reframed from pregnancy-centred to woman-centred plus baby-centred assessment; three axes are screening, health promotion, and intervention/referral; the approach is linked to the FIGO preconception checklist.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Distinguish similar conditions and thresholds:</p>
+<ul class="clinical-list"><li>Preterm birth (&lt;37 weeks) versus low birth weight (&lt;2500 g): overlap but not synonymous; the source links both to smoking, alcohol and infection.</li><li>Spontaneous versus iatrogenic preterm birth: different risk factors and prevention (for example preeclampsia drives iatrogenic preterm birth and requires aspirin risk assessment).</li><li>Preconception risk assessment versus genetic carrier screening: risk assessment is broad and population-wide; carrier screening is targeted and should be discussed with its limitations.</li><li>Primary prevention (before risk factor develops) versus secondary prevention (treating an identified risk before pregnancy) versus tertiary prevention (reducing recurrence in the next pregnancy); the source uses all three.</li></ul>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material does not provide a true incidence rate (new cases per person-time) for preterm birth. It reports that globally one in 10 babies is born prematurely and that rates have not improved over the past decade. No further primary incidence figure beyond &quot;1 in 10&quot; is given in this module's source. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The &quot;1 in 10&quot; figure is a cross-sectional proportion (prevalence at birth), not an incidence density. Age-specific, region-specific and trimester-specific incidence rates are not available in this source.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Population affected: pregnant women and their newborns worldwide, with a disproportionate burden in low- and middle-income settings and in conflict-affected or climate-vulnerable populations (the &quot;four Cs&quot;). More than one in three neonatal deaths is attributable to preterm birth, and preterm birth is the leading cause of death in children under 5.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Variation: risk is higher among adolescents, women aged 35 and older, women with previous preterm birth or PPROM, short interpregnancy interval, ART, uterine anomalies, cervical surgery, chronic medical and mental health conditions, undernutrition and obesity, infections, substance use, and social disadvantage including violence and homelessness. The source notes survival gaps between high- and low-income settings.</p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Global prevalence: one in 10 babies is born preterm (approximately 10%). This figure has been stable over the past decade, which is the rationale for calling for better preconception prevention. Prevalence of unplanned pregnancy is over 50% even in high-income countries and higher in low-income settings.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> High-risk versus general population:</p>
+<ul class="clinical-list"><li>General obstetric population: about 1 in 10 births preterm.</li><li>Previous spontaneous preterm birth: recurrence around 20% overall, higher with earlier gestation or more preterm births.</li><li>Previous PPROM: OR 20.6 for PPROM and OR 3.6 for preterm delivery in the next pregnancy.</li><li>Previous caesarean at full dilatation: RR 2.71 for second-trimester loss or spontaneous preterm birth.</li><li>Uterine anomalies: PTB about 26.8% overall, up to 60% in unicornuate and 34.5% in didelphys uteri.</li><li>ART: PTB RR 1.72 before 37 weeks and RR 2.19 before 32 weeks; single embryo transfer reduces PTB by 75% (OR 0.25) versus double embryo transfer.</li><li>Previous preeclampsia: recurrence about 15%.</li><li>High trait anxiety: aOR 1.7 for late preterm and 1.4 for early term birth.</li><li>Homelessness: extreme preterm birth (&lt;28 weeks) 34.3 vs 10.8 per 1000; aOR 2.76. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> These are risk-specific recurrence or group proportions reported in the source, not overall population prevalence. The source does not provide prevalence by region for preterm birth in this module, apart from the general &quot;1 in 10&quot; figure; this is a data limitation. These figures should not be confused with incidence or with each other (for example, OR 20.6 for PPROM is a large odds ratio, not a 20.6% prevalence).</li></ul>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> FIGO organises preconception risk into domains so that each can be screened, counselled and acted upon. The source's risks are listed below with their mechanisms and effect sizes. Risks operate through several pathways (inflammation, infection, uteroplacental insufficiency, cervical insufficiency, uterine stretching, metabolic and hormonal factors, and social stress), and many cluster together.</p>
+<h3>A. Age and reproductive timing</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Maternal age: U-shaped risk, lowest at 30-34 years. Adolescents are at higher risk (preeclampsia, PPROM, anemia, sexually transmitted infections (STIs), late antenatal care; the youngest teens are at highest risk). Women aged 50 or older have at least 3 times the risk. Age over 35 should trigger counselling; the recommendation also lists counselling for risks below 19 years and above 35 years and empowerment of adolescents.</li><li>Short interpregnancy interval: &lt;5 months is associated with preterm birth OR 1.82 before 32 weeks and OR 1.64 before 37 weeks (compared with 24-29 months). An interval &lt;12 months has aOR 1.16 in Latin America. WHO recommends 18-24 months.</li><li>Paternal age over 40 is linked to miscarriage, delayed conception (time to conception), single-gene mutations and low birth weight. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Mechanisms: young maternal age may be accompanied by biological immaturity, nutritional competition for growth and social disadvantage; older age increases comorbidities and aneuploidy; short interval does not allow maternal nutrient stores (especially folate and iron) to replete and may be associated with cervical changes and socioeconomic stress; paternal ageing increases de novo mutations and is associated with delayed conception.</li></ul>
+<h3>B. Obstetric and gynaecological history</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Previous spontaneous preterm birth or mid-trimester loss: the strongest risk factor; recurrence about 20%, higher if earlier gestation or more preterm deliveries.</li><li>Previous PPROM: OR 20.6 for PPROM and OR 3.6 for preterm delivery next pregnancy.</li><li>Early preeclampsia leading to preterm delivery: recurs in about 15%; a main cause of iatrogenic preterm birth (Brazil study); start aspirin early in the next pregnancy if indicated.</li><li>Previous caesarean section at full dilatation: RR 2.71 for second-trimester loss or spontaneous preterm birth; risk rises with cervical dilatation at caesarean, peaking at full dilatation; may reflect cervical insufficiency.</li><li>Uterine anomalies: preterm birth about 26.8% overall; up to 60% with unicornuate uterus and 34.5% with didelphys uterus. Evaluate with 3D ultrasound or MRI; hysteroscopic metroplasty for a septate uterus; monitor cervical length; consider progesterone or cerclage.</li><li>Cervical surgery: LLETZ (large loop excision of transformation zone) RR 1.61 and cold-knife conization RR 2.59 for preterm birth before 37 weeks. Part of the risk is attributable to the underlying cervical dysplasia itself. Cone length predicts preterm birth. Radical trachelectomy carries a preterm birth rate of about 60% (live birth rate 71.4%). There is a higher risk of intra-amniotic infection with PPROM.</li><li>Prior cervical surgery counselling: obtain a detailed history of the procedure and cone length; perform early and mid-pregnancy transvaginal cervical length assessment; consider progesterone or cerclage; refer to maternal-fetal medicine (MFM) for significant excision or additional risk. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Mechanisms: previous preterm birth marks a persistent maternal predisposition (cervical, immune, inflammatory, vascular or genetic); caesarean at full dilatation may injure the cervix or identify pre-existing cervical weakness; Mullerian anomalies reduce uterine cavity volume and cervical competence; cervical excision removes tissue and may impair the cervical barrier, permitting ascending infection and shortening the cervix.</li></ul>
+<h3>C. Assisted reproduction</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>ART is associated with preterm birth RR 1.72 (&lt;37 weeks) and RR 2.19 (&lt;32 weeks).</li><li>Fresh embryo transfer carries higher risk than frozen embryo transfer.</li><li>Single embryo transfer reduces preterm birth by 75% (OR 0.25) versus double embryo transfer; the MCQ explanation cites a meta-analysis of 85 studies, with the reduction mainly due to fewer multiple pregnancies.</li><li>Limit ART to situations where less invasive methods fail and minimise embryo manipulation. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Multiple gestation is the dominant driver; the procedure itself and underlying subfertility also contribute.</li></ul>
+<h3>D. Pre-existing medical, mental health and nutritional factors</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Chronic conditions: systemic lupus erythematosus, rheumatoid arthritis, chronic hypertension, congenital heart disease, kidney disease, liver disease and cancer. Most pre-existing medical conditions raise the risk of spontaneous or indicated preterm birth; preconception assessment allows disease control and use of drugs compatible with pregnancy and lactation.</li><li>Diabetes: preterm birth is more frequent with pregestational than gestational diabetes (GDM); GDM still raises preterm birth in singleton and twin pregnancies. Preconception care in diabetes may reduce preterm delivery by 15%.</li><li>Thyroid: overt hypothyroidism and hyperthyroidism raise preterm birth; subclinical hypothyroidism, isolated hypothyroxinaemia and anti-thyroid peroxidase (anti-TPO) antibodies also raise risk. Treatment may help TPO-positive or antibody-positive women; universal levothyroxine is not yet supported.</li><li>Psychiatric disorders: schizophrenia, mood, anxiety and stress disorders raise preterm and early-term birth (Swedish cohort of 1.5 million births). High trait anxiety has aOR 1.7 for late preterm and 1.4 for early term birth (MoBa cohort). Mechanisms include hypothalamic-pituitary-adrenal (HPA) axis activation, inflammation and altered placental function.</li><li>Eating disorders: preterm birth risk 1.31 times; anorexia nervosa has the strongest association.</li><li>Iron deficiency/anemia: RR 1.56 (1.65 in early pregnancy); aOR 2.69 in a case-control study.</li><li>Underweight (BMI &lt;18.5): spontaneous preterm birth 10.1%; aRR 1.29 overall. The lowest preterm birth risk is at BMI 22.5-25.9 (recommendation also uses BMI &lt;19 as a counselling threshold).</li><li>Obesity: J-shaped relationship, highest in class IIIb obesity (aOR 2.80), especially extremely preterm (&lt;28 weeks), and independent of comorbidities. (The source material does not print the numeric BMI range for class IIIb.)</li><li>Omega-3: evidence inconclusive. A systematic review of 26 trials (&gt;20,000 women) found no reduction in preterm birth; DHA might reduce early preterm birth but requires further trials. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Mechanisms: chronic inflammation, endothelial dysfunction, uteroplacental ischaemia (hypertension, lupus, renal disease), hyperglycaemia and infection (diabetes), thyroid dysfunction, undernutrition and nutrient deficiency, obesity-related inflammation and adipose-derived cytokines, psychological stress activating the HPA axis and inflammatory pathways.</li></ul>
+<h3>E. Lifestyle and substance use</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Smoking: heavy smoking (&gt;=10 cigarettes/day) has aOR 1.39 for preterm birth before 32 weeks; smoking impairs placental function and oxygenation. Passive smoking is also relevant in the broader contraception context of the source; stopping reduces risk towards baseline.</li><li>Alcohol: heavy or binge drinking is linked to prematurity and low birth weight; overall preterm birth effect is mixed.</li><li>Cocaine, opiates and cannabis impair placental flow; cocaine and marijuana combined with tobacco are major contributors to preterm birth and fetal growth restriction (FGR). Substance-related mental disorders carry 1.3 times preterm birth risk.</li><li>Exercise: any exercise during pregnancy has HR 0.82 for preterm birth in a Danish cohort; no dose-response was found. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Mechanisms: nicotine causes vasoconstriction and placental ischaemia; alcohol is directly toxic and may impair nutrition; cocaine causes vasoconstriction, abruption and placental insufficiency; opioids and cannabis are associated with inadequate antenatal care, infection and social risk factors. Exercise appears protective through metabolic and vascular pathways.</li></ul>
+<h3>F. Infections</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Trichomonas vaginalis: low birth weight, preterm birth and premature rupture of membranes; bacterial vaginosis (BV) co-infection 40-60%; easy to diagnose and treat.</li><li>Ureaplasma: OR 2.76 for preterm birth, OR 2.71 for chorioamnionitis, OR 2.19 for PROM (low-quality evidence).</li><li>HIV: 3-4 times preterm birth risk; protease-inhibitor ART is controversial; vaginal progesterone is under study.</li><li>Syphilis: congenital syphilis leads to preterm birth; screen at preconception visits.</li><li>Hepatitis B: preterm birth risk increased by 16% (21% if HBsAg positive and HBeAg positive); vaccinate and screen.</li><li>HPV: persistent types 16 and 18 are linked with preterm birth, PPROM and neonatal mortality; risk is higher with treated high-grade cervical intraepithelial neoplasia (CIN).</li><li>Toxoplasmosis: seroconversion before 20 weeks has OR 4.71 for preterm birth.</li><li>Cytomegalovirus (CMV): birth prevalence about 0.67%; about 20% of IgM-positive, seropositive mothers have congenital infection.</li><li>Malaria: perinatal infection raises preterm birth 2.5 times; many infections are asymptomatic or submicroscopic. Chagas disease may raise preterm birth; dengue and Zika show no preterm birth difference, but dengue is linked with maternal death and stillbirth.</li><li>Oral health: gingivitis and periodontal disease are linked to chorioamnionitis and preterm birth. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Mechanisms: ascending genital tract infection and chorioamnionitis release cytokines/prostaglandins, cause membrane remodelling and PPROM; systemic infection (malaria, HIV, syphilis, CMV) causes placental inflammation and dysfunction; oral bacteria may seed the placenta or trigger systemic inflammation.</li></ul>
+<h3>G. Socio-economic and environmental risks</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Occupation: high physical workload, long hours, shift work and whole-body vibration contribute through fatigue, stress, sleep deprivation and circadian disruption.</li><li>Intimate partner violence (IPV): 2.32 times preterm birth risk in a review of &gt;70,000 women; sexual violence is associated with hospitalisations for hyperemesis and threatened preterm labour.</li><li>Homelessness: extreme preterm birth (&lt;28 weeks) 34.3 vs 10.8 per 1000; aOR 2.76.</li><li>Heavy metals and endocrine-disrupting chemicals (EDCs): bisphenol A and phthalates are associated with preterm birth; organophosphate and organochlorine pesticides are implicated; lead and polybrominated diphenyl ethers (PBDEs) show inconsistent evidence.</li><li>Evidence status: collectively the evidence suggests association; providers should enquire about exposure and policymakers should limit exposures. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Mechanisms: stress-related HPA activation and inflammation, reduced access to care, poor nutrition, direct toxicity, oxidative stress and placental endocrine disruption.</li></ul>
+<h3>H. Protective factors</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Folic acid supplementation, rubella and hepatitis B immunisation, smoking and alcohol cessation, healthy nutrition and normal weight, treatment of infections, adequate interpregnancy interval (18-24 months), single embryo transfer, and good control of chronic disease before conception. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Avoidance of teratogens and planned pregnancy are additionally protective.</p>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Preterm birth is a syndrome with multiple pathways rather than a single disease. The source's risk factors converge on several mechanisms:</p>
+<ol class="clinical-list"><li>Inflammation and infection. Ascending genital tract infection (Trichomonas, Ureaplasma, BV, STIs), periodontal disease and systemic infection activate pattern-recognition receptors and release pro-inflammatory cytokines (including TNF-alpha, IL-1 and interleukins) and prostaglandins. This drives cervical ripening, membrane remodelling, ruptured membranes and myometrial contraction. The source specifically links Ureaplasma and oral pathogens to chorioamnionitis, and notes higher intra-amniotic infection with PPROM after cervical surgery.</li></ol>
+<ol class="clinical-list"><li>Cervical insufficiency and barrier failure. Previous spontaneous preterm birth, previous caesarean at full dilatation, cervical excisions (LLETZ RR 1.61, cold-knife cone RR 2.59) and uterine anomalies reduce the mechanical and immunological barrier. Cone length predicts risk; radical trachelectomy carries about 60% preterm birth. The source highlights cervical length as the surveillance marker and progesterone or cerclage as potential interventions.</li></ol>
+<ol class="clinical-list"><li>Uteroplacental insufficiency and vascular disease. Preeclampsia, chronic hypertension, lupus, renal disease, smoking, cocaine and obesity impair spiral artery remodelling and placental perfusion, causing fetal growth restriction, placental abruption and indicated or spontaneous preterm birth. The source notes early preeclampsia as a main cause of iatrogenic preterm birth and smoking as impairing placental function and oxygenation.</li></ol>
+<ol class="clinical-list"><li>Uterine overdistension and altered anatomy. Multiple pregnancy (including multiple embryo transfer in ART), polyhydramnios and uterine anomalies stretch the myometrium and activate contraction-associated proteins. ART's preterm birth risk (RR 1.72 before 37 weeks and RR 2.19 before 32 weeks) is largely driven by multiple gestation; single embryo transfer cuts risk by 75% (OR 0.25).</li></ol>
+<ol class="clinical-list"><li>Endocrine and metabolic pathways. Diabetes, thyroid dysfunction, obesity and underweight disturb the metabolic milieu, increase inflammation and alter placental function. Obesity acts independently of comorbidities; class IIIb obesity has aOR 2.80, especially for birth before 28 weeks. Iron deficiency (RR 1.56) and eating disorders (1.31 times risk) act through nutrition, anaemia and oxidative stress.</li></ol>
+<ol class="clinical-list"><li>Neuroendocrine stress. High trait anxiety (aOR 1.7 late preterm, 1.4 early term), schizophrenia, mood and stress disorders (Swedish cohort, 1.5 million births) activate the maternal HPA axis, increase cortisol and pro-inflammatory cytokines, and alter placental function. Social stressors (IPV, homelessness, work stress, shift work) operate through the same pathways and through barriers to care.</li></ol>
+<ol class="clinical-list"><li>Short interpregnancy interval. An interval under 5 months gives OR 1.82 for preterm birth before 32 weeks and OR 1.64 before 37 weeks versus 24-29 months, likely through incomplete nutrient repletion, persistent inflammation and cervical changes, and social correlates.</li></ol>
+<ol class="clinical-list"><li>Genetic and paternal factors. Paternal age over 40 is associated with delayed conception, miscarriage, single-gene mutations and low birth weight. Family history and genetic susceptibility likely contribute to recurrent preterm birth and preeclampsia.</li></ol>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Disease progression and link to findings: these mechanisms may be active long before pregnancy. Preconception assessment aims to identify and reduce the &quot;risk constellation&quot; (the source's term) before the placenta and cervix are challenged. Because the same pathways recur, a previous preterm birth is the strongest predictor (about 20% overall recurrence; higher with earlier gestation or more events), and PPROM strongly predicts PPROM again (OR 20.6).</p>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Preconception care is largely a risk-assessment activity, and &quot;clinical features&quot; are the presentation of risk factors and pre-existing disease in the non-pregnant woman, not symptoms of preterm birth itself. Key features to elicit:</p>
+<ul class="clinical-list"><li>Reproductive history: previous spontaneous preterm birth (earliest gestation, number of events), PPROM, mid-trimester loss, caesarean section (especially at full dilatation), preeclampsia (severity, gestation), recurrent pregnancy loss, fetal anomaly, stillbirth, FGR, GDM, current contraception and plans for pregnancy.</li><li>Age and interval: maternal and paternal age, index birth date, interpregnancy interval.</li><li>Gynaecological history: uterine anomalies, fibroids, endometriosis, cervical dysplasia and treatment (LLETZ, cone biopsy, radical trachelectomy), HPV vaccination, STIs, consanguinity, family history.</li><li>Medical history: lupus, rheumatoid arthritis, chronic hypertension, heart disease, kidney/liver disease, cancer, diabetes, thyroid disease, mental health disorders, eating disorders, anemia, bariatric surgery, obesity or underweight.</li><li>Medication and teratogens: antiepileptics, anticoagulants, isotretinoin, GLP-1 agonists (in Module 35), antihypertensives and disease-modifying drugs; ask about over-the-counter and online products.</li><li>Lifestyle: smoking, vaping, alcohol, cannabis, cocaine, opioids, caffeine; exercise; occupation and shift work.</li><li>Infections: STI symptoms, vaginal discharge, prior STI, hepatitis B status and vaccination, HIV, syphilis, rubella and varicella immunity, CMV/toxoplasma exposure, malaria/helminth/Chagas exposure, oral health.</li><li>Social: housing instability/homelessness, IPV/sexual violence, financial stress, migration, language barriers, mental health.</li><li>Clinical signs on examination: blood pressure, BMI, physical examination for chronic disease, dental status, and (where relevant) speculum/pelvic examination for infection or cervical abnormality.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Emergency warning signs in pregnancy (once conception occurs) that should be mentioned in counselling include vaginal bleeding, acute abdominal pain, fever &gt;=38 degrees C, abnormal maternal vital signs and abnormal fetal heart rate as per the admission warning signs in related modules; in this module, the source emphasises prompt review of any new symptoms in early pregnancy and the importance of early antenatal care. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> For the preconception woman, &quot;red flags&quot; that should not be deferred include severe hypertension, uncontrolled diabetes, active substance use, major teratogen exposure, untreated sexually transmitted infection, or a history of recurrent preterm loss with current planned pregnancy.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Atypical presentations: risk may be entirely asymptomatic (for example, subclinical hypothyroidism, TPO positivity, iron deficiency, short cervical length in a prior pregnancy not recognised, uterine anomaly on pelvic ultrasound, or a short interpregnancy interval). This is why structured enquiry and screening at every reproductive contact matter. Differential presentations include gynaecological conditions that mimic or coexist with obstetric risk (endometriosis, fibroids, PCOS) and social presentations (depression, IPV) that require multidisciplinary care.</p>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> &quot;Diagnosis&quot; in preconception care means identifying risk factors and modifiable conditions in a woman of reproductive age, through a structured assessment, ideally before stopping contraception. FIGO frames this as three axes at every contact: screening, health promotion, and intervention/referral.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Structured approach:</p>
+<ol class="clinical-list"><li>Ask about pregnancy plans using the FIGO checklist question (&quot;Are you planning to become pregnant in the next six months?&quot;) and extend the conversation to all women of reproductive age, since this question may leave unplanned women unprotected.</li><li>Medical and obstetric history: age, previous preterm birth/PPROM/preeclampsia/caesarean (stage of labour), GDM, FGR, recurrent loss, fetal anomaly, stillbirth; chronic conditions; medications; surgeries; cancer; bariatric surgery; family history.</li><li>Gynaecological history: uterine anomalies, fibroids, endometriosis, cervical dysplasia and treatment, STIs, HPV status, reproductive tract infections.</li><li>Lifestyle: smoking, vaping, alcohol, cannabis, cocaine, opioids, caffeine, occupational exposures, stress, sleep, workload.</li><li>Nutrition: BMI, weight history, eating disorders, diet pattern (vegan/vegetarian), iron and micronutrient intake.</li><li>Mental health: systematic screening for mental and neurodevelopmental disorders and eating disorders.</li><li>Social: IPV, housing, financial precarity, migration, language, support.</li><li>Physical examination: BMI, blood pressure, cardiovascular/thyroid/abdominal examination, pelvic examination where indicated.</li><li>Targeted investigations: see Section 9.</li><li>Risk assessment and plan: estimate recurrence risks, identify modifiable factors, initiate interventions, refer for interdisciplinary care.</li></ol>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Screening versus confirmatory tests:</p>
+<ul class="clinical-list"><li>Screening tests are applied broadly (for example, blood pressure, BMI, HbA1c/glucose, TSH, ferritin, serology for rubella, varicella, HIV, syphilis, hepatitis B).</li><li>Confirmatory tests are used when screening is abnormal (for example, OGTT for diabetes; TPO antibodies plus TSH for autoimmune thyroid disease; echocardiography for suspected cardiac disease; genetic testing for a suspected hemoglobinopathy).</li><li>The source specifically endorses: carbohydrate intolerance assessment with a family history of diabetes; detection of subclinical hypothyroidism, isolated hypothyroxinaemia and TPO antibodies; screening for mental health and eating disorders; ultrasound assessment of uterine anatomy for all women planning pregnancy; CMV and toxoplasma serology based on local prevalence; STI screening for women and partners; and screening for iron deficiency/anemia.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Diagnostic pitfalls:</p>
+<ul class="clinical-list"><li>Asking only about planned pregnancy in the next six months; many pregnancies are unplanned.</li><li>Relying on the absence of symptoms: subclinical thyroid dysfunction, anemia, STIs and uterine anomalies are often asymptomatic.</li><li>Missing paternal age and paternal exposures.</li><li>Treating a positive genetic test as definitive when genetic counselling is needed, or failing to discuss limitations of carrier screening.</li><li>Ordering broad thrombophilia testing in recurrent pregnancy loss; the source later states routine thrombophilia testing is not recommended (in the context of the companion guideline on preconception care).</li><li>Assuming obesity risk acts only through comorbidities; it is independent.</li><li>Ignoring mental health, eating disorders and social determinants.</li><li>Using the same folic acid dose for everyone; dose depends on risk (400 micrograms vs 5 mg).</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Urgent evaluation indications (from preconception perspective): women with uncontrolled chronic disease, suspected active infection, active substance dependence, teratogenic medication exposure, severe eating disorder, or imminent pregnancy with unmanaged risks should be referred urgently or prioritised for interdisciplinary review before conception. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Referral thresholds in the source include: significant cervical excision or additional risk to MFM; previous caesarean at full dilatation; previous preterm birth or PPROM; uterine anomalies requiring imaging; mental health disorders; and social risks requiring support.</p>
+<p>Diagnostic approach algorithm: Woman of reproductive age -&gt; ask about pregnancy intention/start the conversation -&gt; screen all domains -&gt; if risk identified -&gt; confirm/characterise -&gt; counsel and intervene -&gt; refer when needed -&gt; arrange next-pregnancy surveillance.</p>
+<h3>08.1 Classification, grading and staging</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> There is no tumour staging or single universal grading system for preconception risk. The source uses several clinically relevant categories that should not be conflated:</p>
+<ul class="clinical-list"><li>Preterm birth categories by gestational age: &lt;37 weeks (preterm); &lt;32 weeks (early preterm; used for ART, smoking and IPI estimates); &lt;28 weeks (extremely preterm; used for homelessness and obesity estimates).</li><li>Preterm birth by cause: spontaneous preterm birth (including PPROM) versus iatrogenic/indicated preterm birth (for example early preeclampsia).</li><li>Recurrence risk categories after an index pregnancy complication.</li><li>Interpregnancy interval categories: &lt;5 months, &lt;12 months, 18-24 months (recommended), compared with 24-29 months in the OR analysis.</li><li>Maternal age risk pattern: U-shaped, lowest at 30-34 years; risk raised at &lt;19 years and &gt;35 years (counselling thresholds); &gt;=50 years has &gt;=3 times risk.</li><li>BMI categories: underweight (&lt;18.5; counselling threshold &lt;19), normal range with lowest risk 22.5-25.9, obesity (BMI &gt;30 on the module's obesity slide; class IIIb has aOR 2.80). The source does not provide a full WHO class table.</li><li>Infection risk categories by organism and latency; some (toxoplasmosis) are stratified by gestational timing of seroconversion (&lt;20 weeks OR 4.71).</li><li>Evidence categories for interventions: single vs multidomain.</li></ul>
+<h3>TABLE 1. Source risk categories and thresholds</h3>
+<pre class="diagram" aria-label="Clinical diagram">+---------------------------------------+-------------------------------------------------------+
+| Category                              | Definition / threshold used in source                 |
++---------------------------------------+-------------------------------------------------------+
+| Preterm birth                         | &lt;37 weeks                                             |
+| Early preterm                         | &lt;32 weeks                                             |
+| Extremely preterm                     | &lt;28 weeks                                             |
+| Spontaneous preterm birth             | Spontaneous labour or PPROM before 37 weeks           |
+| Iatrogenic preterm birth              | Provider-indicated delivery before 37 weeks           |
+| Short interpregnancy interval         | &lt;5 months (highest risk); &lt;12 months adverse         |
+| Recommended interpregnancy interval   | 18-24 months (WHO/FIGO)                               |
+| Maternal age                          | U-shaped; lowest 30-34; counsel &lt;19 and &gt;35; &gt;=50 risk|
+| Underweight                           | BMI &lt;18.5 (aRR 1.29); counsel BMI &lt;19                 |
+| Overweight/obesity                    | BMI &gt;30 obesity; class IIIb aOR 2.80; lowest risk     |
+|                                       | 22.5-25.9                                            |
+| Prior preterm birth                   | ~20% recurrence; ~30% in later module section         |
+| Prior PPROM                           | OR 20.6 (PPROM), OR 3.6 (preterm delivery)            |
+| Prior caesarean at full dilatation    | RR 2.71 for second-trimester loss or sPTB             |
++---------------------------------------+-------------------------------------------------------+</pre>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Management implications: identifying a category directs the intervention:</p>
+<ul class="clinical-list"><li>Previous spontaneous preterm birth or PPROM: assess cervical length in the next pregnancy; consider progesterone or cerclage; refer to MFM.</li><li>Previous early preeclampsia: screen for risk and start low-dose aspirin early in the next pregnancy.</li><li>ART: prefer single embryo transfer; limit ART.</li><li>Cervical surgery: document cone length; early/mid-pregnancy cervical length; progesterone/cerclage if indicated; MFM referral.</li><li>Uterine anomaly: 3D ultrasound/MRI; hysteroscopic metroplasty for septate uterus; cervical surveillance and progesterone/cerclage.</li><li>Short IPI: recommend 18-24 months.</li><li>Diabetes: preconception glucose/HbA1c optimisation; preterm delivery may fall by 15%.</li><li>Obesity: weight loss before pregnancy; screen HbA1c and consider metabolic risk; bariatric surgery counselling in Module 35 context. The source does not provide a formal risk-scoring system; clinical judgement and local guidelines should be used.</li></ul>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<h3>A. Initial assessment (all women)</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Body mass index (BMI) and blood pressure at every consultation.</li><li>Detailed history and physical examination.</li><li>Baseline investigations are determined by history and local prevalence; the source recommends assessing carbohydrate intolerance where there is a family history of diabetes, detecting subclinical hypothyroidism/isolated hypothyroxinaemia/TPO antibodies (in the context of thyroid risk), and screening for iron deficiency/anemia.</li></ul>
+<h3>B. Specific laboratory tests</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Glucose assessment: fasting glucose and/or HbA1c where diabetes risk exists; OGTT is used to diagnose GDM in pregnancy (24-28 weeks is referenced in the companion guideline in Module 35, not defined in this source material). In this module, the source says &quot;assess carbohydrate intolerance with family history of diabetes&quot;.</li><li>Thyroid: thyroid-stimulating hormone (TSH) and anti-TPO antibodies to detect subclinical hypothyroidism, isolated hypothyroxinaemia and TPO positivity.</li><li>Iron deficiency/anemia: full blood count and iron studies/serum ferritin.</li><li>Hemoglobinopathy screening: full blood count, haemoglobin analysis and iron studies for at-risk ethnic groups (as in Module 35 companion content; in this module, at-risk screening is implied under preconception risk assessment).</li><li>HIV testing, syphilis serology and hepatitis B serology; hepatitis B vaccination if non-immune.</li><li>HPV testing and vaccination as indicated.</li><li>Rubella and varicella immunity status (from Module 35 companion content; in this module vaccination is listed in Table 1 for rubella and hepatitis B).</li><li>CMV and toxoplasma serology by local prevalence, not routine screening; the source says CMV ~0.67% birth prevalence and ~20% of IgM-positive seropositive mothers have congenital infection; toxoplasma seroconversion before 20 weeks has OR 4.71 for preterm birth.</li><li>STI screening of women and partners where indicated.</li><li>Genetic carrier screening discussion including its limitations; not routine for consanguinity alone (Module 35). <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> These tests are chosen because treating or modifying the condition before conception can reduce preterm birth and improve maternal and fetal outcomes. For example, optimising diabetes before conception may reduce preterm delivery by 15%; iron deficiency is a treatable risk factor.</li></ul>
+<h3>C. Confirmatory tests</h3>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Positive screens are confirmed with disease-specific tests: OGTT for diabetes; repeat thyroid function with TPO antibodies; haemoglobin electrophoresis for abnormal red cell indices; echocardiography for cardiac murmurs or symptoms; genetic testing and counselling for suspected heritable disease. The source does not provide specific confirmatory criteria for most conditions; management follows condition-specific guidelines.</p>
+<h3>D. Imaging</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Ultrasound assessment of uterine anatomy is recommended for women planning pregnancy.</li><li>Uterine anomalies are evaluated with 3D ultrasound or MRI.</li><li>Cervical length assessment in the next pregnancy (early and mid-pregnancy transvaginal ultrasound) after previous preterm birth, PPROM or cervical surgery.</li><li>Pelvic ultrasound for fibroids where clinically indicated. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Imaging does not diagnose preterm birth risk by itself but identifies structural contributors (Mullerian anomalies, fibroids) and guides surveillance.</li></ul>
+<h3>E. Histopathology / cytology</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Cervical cytology, colposcopy and histology are relevant when cervical dysplasia is being managed; prior LLETZ/cone histology and cone length inform risk.</li><li>Endometriosis/fibroids may require histological confirmation if surgery is performed. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> There is no routine histopathology test in preconception care.</li></ul>
+<h3>F. Molecular / genetic testing</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Genetic counselling before pregnancy where there is a family history or suspected genetic condition; carrier screening discussion including limitations; genetic testing is not indicated by consanguinity alone (Module 35 companion framing).</li><li>Healthy carrier screening can identify hemoglobinopathies, cystic fibrosis and other conditions depending on ancestry/local programme.</li><li>PGT (preimplantation genetic testing) is mentioned in the companion module for known genetic conditions. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Genetic testing should be paired with counselling; the source does not specify a universal carrier panel.</li></ul>
+<h3>G. Fetal investigations</h3>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Preconception care occurs before conception, so fetal investigations do not apply. Once pregnancy is achieved, antenatal screening and surveillance (including cervical length after prior preterm birth) are arranged according to local guidelines.</p>
+<h3>H. Monitoring and follow-up investigations</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Reassess weight, blood pressure, glucose and thyroid status as indicated before conception.</li><li>Review medication and folic acid adherence before conception and at confirmation of pregnancy.</li><li>In the next pregnancy, arrange early and mid-pregnancy transvaginal cervical length monitoring after cervical surgery or prior preterm birth; consider progesterone or cerclage if indicated.</li><li>Monitor iron deficiency/anemia and treat before conception.</li><li>Review mental health and psychosocial supports. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The source does not give a fixed panel or repeat interval for healthy low-risk women; individualise based on risk and local programmes.</li></ul>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<h3>10.1 Preconception care as a process and health-system actions</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Offer preconception information and risk assessment to all women of reproductive age at every contact, not only women planning pregnancy in the next six months.</li><li>Use the three axes: screening, health promotion, intervention/referral.</li><li>Apply quality improvement (QI) principles; bundles of interventions are suggested because providers more often use evidence-based practice after QI.</li><li>Use the FIGO preconception checklist to structure assessment.</li><li>Move from pregnancy-centred to woman-centred and baby-centred care.</li><li>Address the four Cs (conflict, climate change, COVID-19, cost-of-living) at policy level; policy recommendations are listed below.</li></ul>
+<h3>10.2 Evidence-based interventions (FIGO Table 1)</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source lists the following paired risk factors and interventions:</p>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------------------------------------+---------------------------------------------+
+| Risk factor / condition                            | Intervention                                 |
++----------------------------------------------------+---------------------------------------------+
+| Neural tube defects                                | Folic acid                                   |
+| Rubella seronegativity                            | Immunisation                                 |
+| Diabetes                                           | Proper management                            |
+| Hypothyroidism                                     | Diagnosis and treatment                      |
+| HIV                                                | Timely treatment                             |
+| Phenylketonuria (PKU)                             | Low-phenylalanine diet                       |
+| Oral anticoagulants, antiepileptic drugs          | Change medication / adjust                   |
+| Isotretinoin                                       | Contraception during treatment              |
+| Smoking and alcohol                                | Cessation                                    |
+| Obesity                                            | Weight loss                                  |
+| Nutrition                                          | Healthy diet                                 |
+| Sexually transmitted infections                    | Prevention / screening / treatment           |
+| Hepatitis B                                        | Immunisation                                 |
+| Iron deficiency                                    | Screening and iron                           |
++----------------------------------------------------+---------------------------------------------+</pre>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> These interventions are the practical core of preconception care. Folic acid prevents neural tube defects; rubella immunisation prevents congenital rubella; tight diabetes and thyroid control reduces malformations and obstetric complications; HIV treatment reduces vertical transmission and improves maternal health; low-phenylalanine diet prevents maternal PKU embryopathy; changing anticoagulants (for example to agents safer in pregnancy, under specialist advice) and adjusting antiepileptic drugs reduces teratogenicity; isotretinoin is highly teratogenic so effective contraception during treatment is essential; smoking and alcohol cessation and weight loss improve placental function and reduce preterm birth; STI screening and treatment and hepatitis B immunisation prevent infection-related preterm birth; iron treatment corrects anaemia.</p>
+<h3>10.3 Age, obstetric and gynaecological management</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Counsel women about risks below 19 years and above 35 years; empower adolescents. The source's age-risk evidence notes a U-shaped curve with lowest risk at 30-34 and raised risk at &gt;=50 (&gt;=3 times).</li><li>Counsel women with previous preterm birth: assess cervical length; consider progesterone or cerclage if indicated.</li><li>Counsel after preeclampsia; document the caesarean section timing and nature (especially full dilatation); recommend interpregnancy interval of 18-24 months; counsel on ART risks; perform ultrasound of uterine anatomy for all women planning pregnancy; review cervical procedures.</li><li>Uterine anomalies: 3D ultrasound/MRI; hysteroscopic metroplasty for septate uterus; cervical length monitoring; progesterone or cerclage as indicated.</li><li>Cervical surgery: detailed procedure/cone length history; early and mid-pregnancy transvaginal cervical length; progesterone or cerclage; MFM referral for significant excision or additional risk.</li><li>Fibroids (Module 35 source context): treat before pregnancy only if symptomatic, intracavitary, or submucosal with infertility/miscarriage; avoid unnecessary surgery for asymptomatic fibroids. (The present module's source material does not include this detail; it is included in Module 35.) <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Cervical cerclage and vaginal progesterone are specialist decisions based on history and cervical length; the present module lists progesterone/progesterone or cerclage for prior preterm birth and cervical surgery, and notes vaginal progesterone is under study in HIV.</li></ul>
+<h3>10.4 Medical, mental health and nutritional management</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Confirm good management of chronic conditions; assess carbohydrate intolerance with a family history of diabetes; detect subclinical hypothyroidism, isolated hypothyroxinaemia and TPO antibodies; treat where indicated (treatment may help TPO-positive or antibody-positive women; universal levothyroxine is not yet supported).</li><li>Screen systematically for mental and neurodevelopmental disorders and eating disorders; refer appropriately. Mechanisms include HPA axis, inflammation and placental function.</li><li>BMI: counsel women with BMI &lt;19 and &gt;30; maintain normal weight; lowest risk at 22.5-25.9; underweight (&lt;18.5) aRR 1.29, obesity class IIIb aOR 2.80, especially &lt;28 weeks.</li><li>Iron deficiency/anemia: detect and treat (RR 1.56; aOR 2.69). Omega-3 is not proven to reduce preterm birth (26 trials, &gt;20,000 women); DHA may reduce early preterm birth but further trials are needed.</li><li>Preconception diabetes care may reduce preterm delivery by 15%. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Weight optimisation should be discussed sensitively; referral to dietetics and, where indicated, bariatric surgery services may be appropriate (see Module 35 for bariatric surgery timing). Mental health treatment during preconception should balance maternal mental health against medication teratogenicity; specialist psychiatric input is important.</li></ul>
+<h3>10.5 Lifestyle, substance use and work</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Ask about and address alcohol, tobacco, vaping/heated tobacco, cannabis, cocaine and other substances; provide cessation support and referral for substance use disorder. Smoking cessation reduces risks towards baseline; heavy smoking aOR 1.39 for PTB &lt;32 weeks; substance-related mental disorders 1.3 times PTB.</li><li>Exercise: encourage any exercise; Danish cohort HR 0.82 for preterm birth; no dose-response.</li><li>Nutritional counselling: healthy diet; healthy weight; check iron status.</li><li>Ask about workload, shift work, long hours, stress and sleep. The source's occupational risks include high physical workload, long hours, shift work and whole-body vibration. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Brief motivational interviewing and referral to smoking cessation or addiction services are more effective than advice alone. Folic acid and immunisation should not be delayed while lifestyle change is pursued.</li></ul>
+<h3>10.6 Infections, vaccination and antimicrobial management</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>HPV vaccination and testing.</li><li>STI screening of women and partners; treat infections (Trichomonas, BV, syphilis, HIV, hepatitis B/C, Ureaplasma where relevant).</li><li>CMV and toxoplasma serology based on local prevalence; toxoplasma risk-mitigation counselling; CMV hygiene advice for women with close contact with young children (Module 35).</li><li>Vector-borne disease detection and prevention; malaria prevention in endemic areas.</li><li>Oral health assessment and dental treatment.</li><li>Hepatitis B and rubella immunisation (Table 1); live vaccines should be discussed before pregnancy (Module 35).</li><li>HIV: timely treatment; protease-inhibitor ART is controversial in relation to preterm birth; vaginal progesterone is under study. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Infection prevention reduces preterm birth through avoiding chorioamnionitis and systemic inflammation. Treatment should ideally be completed before conception; some antimicrobials are contraindicated in pregnancy, so drug choice must be checked.</li></ul>
+<h3>10.7 Social and environmental management</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Ask about domestic and sexual violence and housing in a safe, confidential way; refer to support services and safeguarding.</li><li>Ask about occupation and exposures; advise on workplace risk assessment and avoidance of toxic exposures.</li><li>Partner with interdisciplinary services (social work, psychology, dietetics, addiction, haematology, endocrinology, cardiology, nephrology, MFM).</li><li>Policy: prioritise preterm birth and preconception care; supportive policies; regulate substances; fund research.</li></ul>
+<h3>10.8 Policy recommendations (from FIGO)</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> FIGO calls for policies that prioritise preterm birth and preconception care, supportive policies for women, regulation of substances, and funding for research. The broader determinants (conflict, climate change, COVID-19, cost-of-living) require intersectoral action.</p>
+<h3>10.9 Complications and prognosis</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Short-term and long-term consequences of preterm birth:</p>
+<ul class="clinical-list"><li>Preterm birth is the leading cause of death in children under 5 years and accounts for more than one in three neonatal deaths.</li><li>Survival gaps between high- and low-income settings persist.</li><li>Unintended pregnancy is associated with preterm birth, early infant loss and long-term developmental problems.</li><li>Globally, one in 10 babies is born prematurely and rates have not improved over the decade. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Survivors of preterm birth may experience respiratory, neurodevelopmental, visual, hearing and growth morbidities; the risk is greatest at earlier gestational ages. These complications are the reason prevention is a major public health priority.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Maternal and obstetric recurrence risks:</p>
+<ul class="clinical-list"><li>Previous spontaneous preterm birth: ~20% recurrence (higher if earlier or multiple).</li><li>Previous PPROM: OR 20.6 for PPROM and OR 3.6 for preterm delivery.</li><li>Early preeclampsia: ~15% recurrence (up to 50% in companion content if &lt;28 weeks).</li><li>Caesarean at full dilatation: RR 2.71 for second-trimester loss or spontaneous PTB, suggesting cervical insufficiency.</li><li>Uterine anomalies: 26.8% PTB overall, up to 60% unicornuate and 34.5% didelphys.</li><li>Cervical surgery: LLETZ RR 1.61, cold-knife cone RR 2.59; radical trachelectomy ~60% PTB, live birth 71.4%.</li><li>ART: PTB RR 1.72 (&lt;37 weeks) and 2.19 (&lt;32 weeks); fresh transfer higher than frozen; single embryo transfer reduces risk by 75%.</li><li>Short interpregnancy interval: &lt;5 months OR 1.82 (&lt;32 weeks) and 1.64 (&lt;37 weeks); &lt;12 months aOR 1.16 (Latin America).</li><li>Obesity class IIIb: aOR 2.80, especially &lt;28 weeks; underweight aRR 1.29.</li><li>Anemia: RR 1.56; eating disorders 1.31 times; high trait anxiety aOR 1.7/1.4; IPV 2.32; homelessness aOR 2.76.</li><li>HIV 3-4 times; malaria 2.5 times; hepatitis B +16% (21% if HBeAg+); toxoplasma OR 4.71 before 20 weeks; Ureaplasma OR 2.76. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> These risks are not independent; clustering multiplies risk. Preterm birth recurrence is highest with earlier index gestation and multiple previous events.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Risks of missing or delaying preconception care:</p>
+<ul class="clinical-list"><li>More than half of pregnancies are unplanned, so waiting for a planned visit misses most opportunities.</li><li>Interventions need weeks to months to take effect (for example, folic acid before conception, glycaemic control, immune response to vaccination).</li><li>Uncontrolled chronic disease, teratogenic drugs and active substance use increase maternal and fetal morbidity. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Treatment-related considerations: live vaccines cannot be given during pregnancy, so immunity should be established before conception; isotretinoin requires contraception; anticoagulant and antiepileptic changes need specialist planning; iron treatment and weight change take time. Prognosis with preconception optimisation is improved: for example, preconception diabetes care may reduce preterm delivery by 15%, and single embryo transfer reduces PTB by 75%. However, evidence for some interventions is limited (for example, omega-3 supplementation does not reduce PTB in the 26-trial review; universal levothyroxine for subclinical thyroid disease is not yet supported).</li></ul>
+<h3>10.10 Follow-up and counselling</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Follow-up and counselling points from the source:</p>
+<ul class="clinical-list"><li>Plan the next contact before conception; PCC is a process, not a one-off visit.</li><li>Reassess risk factors after interventions (smoking cessation, weight, glycaemia, blood pressure, thyroid, iron status).</li><li>Confirm folic acid and vaccination status before conception; remember live vaccines must be given at least 4 weeks before conception in the companion guideline (Module 35); in this module, immunisation (rubella, hepatitis B) is a key intervention.</li><li>Counsel about the recommended interpregnancy interval of 18-24 months and the risks of a short interval.</li><li>After a previous preterm birth, preeclampsia, PPROM, caesarean at full dilatation or cervical surgery, document risk and arrange early antenatal care and cervical length surveillance in the next pregnancy.</li><li>Refer to MFM for significant cervical excision or additional risk; refer to interdisciplinary teams for chronic disease, mental health, nutrition and social care.</li><li>Discuss the risks of ART, encourage single embryo transfer, and limit ART to when less invasive methods fail.</li><li>Counsel on infection prevention (STI screening for women and partners, HPV vaccination, hygiene, vector avoidance) and oral health.</li><li>Ask about violence and housing; refer safely to support services.</li><li>Lifestyle: stop smoking and substance use; avoid alcohol; exercise; healthy diet; optimise weight.</li><li>For the woman with previous preterm birth, explain recurrent risk (~20%) and the plan (cervical length, progesterone, cerclage; avoidance of unnecessary intervention).</li><li>Reassure that many risks are modifiable; avoid blaming language; use shared decision-making.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Monitoring parameters: weight/BMI, blood pressure, glucose/HbA1c where indicated, thyroid function, ferritin/CBC, medication review, mental health, and adherence to folic acid, vaccination and cessation plans. There is no single recommended repeat-test interval in this source; tailor to the condition. Warning signs in early pregnancy (bleeding, pain, fever, fluid loss) should prompt prompt review.</p>
+<h3>10.11 High-yield revision, rapid recall and MCQs</h3>
+<h3>10.12 Rapid-fire source pearls</h3>
+<ol class="clinical-list"><li>One in 10 babies is born preterm; preterm birth is the leading cause of death in children under 5 and accounts for more than one in three neonatal deaths.</li><li>Over 50% of pregnancies are unplanned.</li><li>FIGO's approach is woman-centred plus baby-centred preconception assessment.</li><li>Previous spontaneous preterm birth or mid-trimester loss is the strongest risk factor (~20% recurrence); assess cervical length.</li><li>Early preeclampsia recurs in ~15%.</li><li>Caesarean at full dilatation: RR 2.71 for spontaneous preterm birth or second-trimester loss.</li><li>Interpregnancy interval 18-24 months (WHO); &lt;6 months is worst.</li><li>ART: RR 1.72 for PTB before 37 weeks and 2.19 before 32 weeks; single embryo transfer reduces PTB by 75% (OR 0.25 vs double).</li><li>Uterine anomalies: 26.8% overall; unicornuate up to 60%; didelphys 34.5%.</li><li>Cold-knife conization RR 2.59; LLETZ RR 1.61; radical trachelectomy ~60% PTB.</li><li>Age risk is U-shaped; lowest at 30-34 years; counsel below 19 and above 35; &gt;=50 years has &gt;=3 times risk.</li><li>BMI with lowest risk: 22.5-25.9; underweight &lt;18.5 aRR 1.29; class IIIb obesity aOR 2.80.</li><li>Hepatitis B: vaccinate and screen; HIV 3-4 times PTB risk.</li><li>IPV 2.32 times; homelessness aOR 2.76 for birth before 28 weeks.</li><li>Omega-3 is not proven to prevent preterm birth (26 trials, &gt;20,000 women); DHA may reduce early PTB.</li></ol>
+<h3>10.13 Examiner traps</h3>
+<ul class="clinical-list"><li>Counselling only women who are planning pregnancy: most pregnancies are unplanned; offer PCC to all women of reproductive age.</li><li>Asking only about plans in the next 6 months.</li><li>Routine omega-3 supplementation to prevent preterm birth: evidence inconclusive; DHA may reduce early PTB but further trials are needed.</li><li>Double embryo transfer to improve ART success: single embryo transfer reduces PTB by 75% versus double.</li><li>Ignoring social determinants (violence, homelessness, occupation, chemicals).</li><li>Attributing cervical surgery risk to the procedure alone: dysplasia itself contributes; cone length is an independent predictor.</li><li>Recommending a short interpregnancy interval for convenience.</li><li>Ignoring the stage of labour at a previous caesarean section.</li><li>Ignoring mental health and eating disorders.</li><li>Assuming obesity acts only through comorbidities.</li><li>Treating asymptomatic malaria as irrelevant: many infections are asymptomatic or submicroscopic; malaria raises PTB 2.5 times.</li><li>Limiting risk assessment to clinical factors only, omitting social, occupational and environmental exposures.</li></ul>
+<h3>10.14 Key numbers table</h3>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------------+------------------------------------------------------+
+| Parameter                                      | Value                                                |
++------------------------------------------------+------------------------------------------------------+
+| Global preterm birth proportion                | 1 in 10 babies                                      |
+| Preterm birth contribution to neonatal deaths  | &gt;1 in 3                                             |
+| Unplanned pregnancies                          | &gt;50% (higher in low-income settings)                 |
+| Recurrence after spontaneous PTB               | ~20%                                                 |
+| Previous PPROM                                 | OR 20.6 (PPROM); OR 3.6 (PTB)                        |
+| Recurrent preeclampsia                         | ~15%                                                 |
+| Caesarean at full dilatation                   | RR 2.71                                              |
+| Interpregnancy interval &lt;5 months              | OR 1.82 (&lt;32 w); OR 1.64 (&lt;37 w)                     |
+| Recommended IPI                                | 18-24 months                                         |
+| ART                                            | RR 1.72 (&lt;37 w); RR 2.19 (&lt;32 w)                     |
+| SET vs double ET                               | 75% reduction (OR 0.25)                              |
+| Uterine anomaly PTB                            | 26.8% overall; unicornuate up to 60%; didelphys 34.5%|
+| LLETZ / cold-knife cone                        | RR 1.61 / RR 2.59                                    |
+| Radical trachelectomy                          | PTB ~60%; live birth 71.4%                           |
+| Maternal age risk                              | U-shaped, lowest 30-34; &gt;=50: &gt;=3x                   |
+| Underweight / class IIIb obesity               | aRR 1.29 / aOR 2.80                                  |
+| Lowest-risk BMI                                | 22.5-25.9                                            |
+| High trait anxiety                             | aOR 1.7 late preterm; 1.4 early term                 |
+| Eating disorder                                | 1.31 times PTB                                       |
+| Iron deficiency anemia                         | RR 1.56 (1.65 early pregnancy); aOR 2.69             |
+| Heavy smoking (&gt;=10/day)                       | aOR 1.39 (&lt;32 weeks)                                 |
+| Exercise                                       | HR 0.82 for PTB                                      |
+| HIV                                            | 3-4 times PTB risk                                   |
+| Hepatitis B                                    | +16% (21% if HBsAg+/HBeAg+)                          |
+| Ureaplasma                                     | OR 2.76 PTB; 2.71 chorioamnionitis; 2.19 PROM        |
+| Toxoplasma (&lt;20 weeks)                         | OR 4.71                                              |
+| Malaria                                        | 2.5 times                                            |
+| CMV birth prevalence                           | ~0.67%; ~20% of IgM+ seropositive mothers congenital |
+| IPV                                            | 2.32 times                                           |
+| Homelessness                                   | &lt;28 w: 34.3 vs 10.8 per 1000; aOR 2.76              |
+| Diabetes preconception care                   | may reduce preterm delivery by 15%                   |
+| Omega-3                                        | 26 trials, &gt;20,000 women: no PTB reduction           |
+| Preconception diabetes reduction               | 15%                                                  |
++------------------------------------------------+------------------------------------------------------+</pre>
+<h3>10.15 Rapid-recall flashcards (source Q&amp;A)</h3>
+<p>Q1. Burden of preterm birth?</p>
+<h3>A. 1 in 10 babies; leading cause of death under 5 years (&gt;1/3 of neonatal deaths); rates not improving globally.</h3>
+<p>Q2. Why reframe the FIGO preconception checklist question? A. Over 50% of pregnancies are unplanned; asking only about plans in the next 6 months leaves many unprotected. Offer information on pre-pregnancy health and preterm risk to all women of reproductive age.</p>
+<p>Q3. Strongest risk factor for preterm birth?</p>
+<h3>A. Previous spontaneous preterm birth or mid-trimester loss (~20% recurrence; higher with earlier gestation or more preterm births).</h3>
+<p>Q4. Effect of previous PPROM?</p>
+<h3>A. OR 20.6 for PPROM and 3.6 for preterm delivery in the next pregnancy.</h3>
+<p>Q5. Preeclampsia recurrence and action?</p>
+<h3>A. ~15% for early preeclampsia with preterm delivery; assess risk preconception and start aspirin early next pregnancy.</h3>
+<p>Q6. Previous caesarean at full dilatation?</p>
+<h3>A. RR 2.71 for second-trimester loss or spontaneous PTB; document timing and nature; possible cervical insufficiency.</h3>
+<p>Q7. Recommended interpregnancy interval?</p>
+<h3>A. 18-24 months (WHO); IPI &lt;5 months gives OR 1.82 for PTB &lt;32 weeks.</h3>
+<p>Q8. ART and preterm birth?</p>
+<h3>A. PTB RR 1.72 (&lt;37 w), 2.19 (&lt;32 w); fresh &gt; frozen; single embryo transfer reduces PTB by 75% vs double; limit ART, minimise embryo manipulation.</h3>
+<p>Q9. PTB rates with uterine anomalies?</p>
+<h3>A. 26.8% overall; up to 60% in unicornuate and 34.5% in didelphys uteri; use 3D US/MRI, metroplasty for septum, cervical length surveillance.</h3>
+<p>Q10. Cervical surgery and PTB? A. LLETZ RR 1.61 and cold-knife conization RR 2.59; dysplasia itself contributes; cone length predicts; trachelectomy ~60%. Plan cervical length surveillance +/- progesterone/cerclage.</p>
+<p>Q11. Thyroid and diabetes preconception points?</p>
+<h3>A. Overt and subclinical thyroid disease and TPO antibodies raise PTB; screen before pregnancy. Preconception diabetes care may reduce preterm delivery by 15%.</h3>
+<p>Q12. BMI and preterm birth?</p>
+<h3>A. Lowest risk at BMI 22.5-25.9; underweight (&lt;18.5) aRR 1.29; obesity J-shaped, class IIIb aOR 2.80, especially &lt;28 weeks.</h3>
+<p>Q13. Which infections raise PTB risk? A. HIV (3-4 times), hepatitis B (+16%), syphilis, Trichomonas, Ureaplasma (OR 2.76), toxoplasma before 20 weeks (OR 4.71), malaria (2.5 times), HPV 16/18 and periodontal disease.</p>
+<p>Q14. Social and environmental risks?</p>
+<h3>A. IPV (2.32 times), homelessness (aOR 2.76 for &lt;28 weeks), heavy workload/shift work, BPA/phthalates and pesticides; ask all women of reproductive age.</h3>
+<p>Q15. Name preconception interventions in FIGO Table 1. A. Folic acid (NTD), immunisation (rubella, HBV), diabetes and thyroid management, HIV treatment, low-phenylalanine diet in PKU, change anticoagulants/antiepileptics, contraception during isotretinoin, smoking/alcohol cessation, weight loss, healthy diet, STI treatment, iron.</p>
+<h3>10.16 MCQs (source)</h3>
+<ol class="clinical-list"><li>What is the approximate recurrence risk of preterm birth after a previous spontaneous preterm birth in singleton pregnancy?</li></ol>
+<h3>A. 2%  B. 20%  C. 60%  D. 90%</h3>
+<p>Answer B. Overall recurrence is about 20%, higher with earlier gestational age or multiple preterm births.</p>
+<ol class="clinical-list"><li>FIGO recommends what interval between pregnancies?</li></ol>
+<h3>A. &lt;6 months  B. 6-12 months  C. 18-24 months  D. 5 years</h3>
+<p>Answer C. WHO/FIGO suggest 18-24 months; short intervals raise preterm birth risk.</p>
+<ol class="clinical-list"><li>By how much does single embryo transfer reduce preterm birth compared with double embryo transfer?</li></ol>
+<h3>A. 10%  B. 25%  C. 75%  D. 90%</h3>
+<p>Answer C. Meta-analysis of 85 studies: OR 0.25 (75% reduction), mainly due to fewer multiple pregnancies.</p>
+<ol class="clinical-list"><li>Which uterine anomaly carries the highest reported preterm birth rate?</li></ol>
+<h3>A. Arcuate uterus  B. Unicornuate uterus  C. Normal uterus  D. Small fibroid</h3>
+<p>Answer B. Up to 60% in unicornuate and 34.5% in didelphys uteri.</p>
+<ol class="clinical-list"><li>A woman had a caesarean at full cervical dilatation. What is the associated risk?</li></ol>
+<h3>A. No risk  B. Increased risk of second-trimester loss or spontaneous preterm birth (RR 2.71)  C. Reduced preterm birth  D. Only placenta accreta</h3>
+<p>Answer B. Risk rises with dilatation, peaking at full; cervical insufficiency may contribute.</p>
+<ol class="clinical-list"><li>Which BMI range is associated with the lowest preterm birth risk?</li></ol>
+<h3>A. &lt;18.5  B. 18.5-21  C. 22.5-25.9  D. &gt;35</h3>
+<p>Answer C. Nonlinear relationship; lowest risk at BMI 22.5-25.9.</p>
+<ol class="clinical-list"><li>Which statement on omega-3 supplementation and preterm birth is correct?</li></ol>
+<h3>A. It definitely prevents PTB  B. Evidence is inconclusive; DHA might reduce early PTB  C. It causes PTB  D. It is mandatory</h3>
+<p>Answer B. Systematic review of 26 trials found no PTB reduction; DHA may reduce early PTB but requires further trials.</p>
+<ol class="clinical-list"><li>Which procedure carries the highest relative risk of preterm birth among cervical excisions listed?</li></ol>
+<h3>A. LLETZ (RR 1.61)  B. Cold-knife conization (RR 2.59)  C. Colposcopy only  D. Cryotherapy</h3>
+<p>Answer B. Cold-knife conization RR 2.59 versus LLETZ RR 1.61.</p>
+<ol class="clinical-list"><li>Which social factor is associated with a 2.32-fold higher preterm birth risk?</li></ol>
+<h3>A. Intimate partner violence  B. Urban residence  C. Parity  D. Left-handedness</h3>
+<p>Answer A. A systematic review of &gt;70,000 women found IPV 2.32 times more likely preterm birth.</p>
+<ol class="clinical-list"><li>What is the pivotal rationale for FIGO's broader approach to preconception care?</li></ol>
+<h3>A. Most pregnancies are planned  B. Over 50% of pregnancies are unplanned  C. Preterm birth is rare  D. Prenatal care starts early enough</h3>
+<p>Answer B. More than half of pregnancies are unplanned, so risk assessment and counselling must cover all women of reproductive age.</p>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<h4>CHART A. Every contact with a woman of reproductive age</h4>
+<pre class="diagram" aria-label="Clinical diagram">Woman of reproductive age (any health contact)
+                    |
+                    v
+  Ask about reproductive plans and offer PCC information
+  (not only &quot;planning in next 6 months&quot;)
+                    |
+                    v
+  Screen domains: age | obstetric/gynae | medical |
+  mental health | nutrition | lifestyle | infections |
+  social/environmental
+                    |
+        +-----------+-----------+
+        |                       |
+        v                       v
+  No risk identified      Risk(s) identified
+        |                       |
+        v                       v
+  Promote health:        Characterise/confirm (history,
+  folic acid, diet,      exam, targeted tests, imaging)
+  immunisation,          Counsel on preterm risk
+  pre-pregnancy advice          |
+        |                       v
+        |             Can risk be modified preconceptionally?
+        |                    /              \
+        |                  YES               NO / complex
+        |                   |                  |
+        |                   v                  v
+        |             Intervene:        Refer interdisciplinary
+        |             - folic acid       (MFM, endocrinology,
+        |             - immunise         haematology, mental
+        |             - change drugs     health, social work)
+        |             - cessation        and plan surveillance
+        |             - weight loss
+        |             - treat infection
+        |             - iron
+        |                   |
+        +-----------+-------+
+                    |
+                    v
+  Document plan; arrange follow-up and next-pregnancy
+  surveillance (e.g., cervical length, aspirin if indicated)</pre>
+<h4>CHART B. Preterm birth risk stratification and next-pregnancy action</h4>
+<pre class="diagram" aria-label="Clinical diagram">Previous pregnancy history?
+        |
+        +--&gt; Previous spontaneous PTB / mid-trimester loss (~20% recurrence)
+        |         -&gt; assess cervical length next pregnancy
+        |         -&gt; consider vaginal progesterone / cerclage
+        |         -&gt; MFM referral
+        |
+        +--&gt; Previous PPROM (OR 20.6 PPROM; OR 3.6 PTB)
+        |         -&gt; same cervical surveillance; progesterone/cerclage
+        |
+        +--&gt; Previous caesarean at full dilatation (RR 2.71)
+        |         -&gt; document stage of labour; cervical length;
+        |            consider cervical insufficiency
+        |
+        +--&gt; Previous early preeclampsia (~15% recurrence)
+        |         -&gt; risk assessment; start aspirin early next pregnancy
+        |
+        +--&gt; Cervical surgery (LLETZ RR 1.61; cone RR 2.59;
+        |     radical trachelectomy ~60%)
+        |         -&gt; cone length; early/mid transvaginal cervical length;
+        |            progesterone/cerclage; MFM referral
+        |
+        +--&gt; Uterine anomaly (overall ~26.8%; unicornuate up to 60%;
+              didelphys 34.5%)
+                  -&gt; 3D US/MRI; hysteroscopic metroplasty for septum;
+                     cervical length; progesterone/cerclage
+        |
+        +--&gt; No previous PTB but current risk factors
+                  -&gt; modify risks preconceptionally</pre>
+<h4>CHART C. ART and interpregnancy interval decisions</h4>
+<pre class="diagram" aria-label="Clinical diagram">Woman considering ART
+        |
+        v
+Can less invasive methods be tried? -- YES --&gt; prefer less invasive
+        | NO
+        v
+Prefer SINGLE embryo transfer (reduces PTB 75%, OR 0.25 vs double)
+        |
+        v
+Minimise embryo manipulation; counsel on RR 1.72 (&lt;37 w), 2.19 (&lt;32 w)
+Fresh vs frozen: fresh transfer has higher risk than frozen
+
+Woman with recent birth
+        |
+        v
+Interpregnancy interval
+        |
+        +--&gt; &lt;5 months: OR 1.82 PTB &lt;32 w; OR 1.64 PTB &lt;37 w
+        |         -&gt; advise delay if feasible
+        +--&gt; 18-24 months: recommended (WHO/FIGO)
+        +--&gt; &lt;12 months: adverse outcomes; counsel</pre>
+<h4>CHART D. Preconception intervention bundles</h4>
+<pre class="diagram" aria-label="Clinical diagram">Preconception assessment completed
+        |
+        v
+Start/modify interventions:
+- Folic acid
+- Immunisation (rubella, hepatitis B; live vaccine timing)
+- Medication changes (anticoagulants, antiepileptics, isotretinoin)
+- Diabetes and thyroid optimisation
+- Smoking/alcohol/substance cessation
+- Weight optimisation
+- STI screening/treatment
+- Iron deficiency correction
+- Dental/oral health
+- Mental health and social support
+        |
+        v
+Review response and adherence; confirm pregnancy intention
+        |
+        v
+At conception: confirm ongoing medications, folic acid, and
+arrange early antenatal care and surveillance</pre>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_34_Preconception_Care_A_Strategy_to_Prevent_Preterm_Birth_FIGO_2025_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

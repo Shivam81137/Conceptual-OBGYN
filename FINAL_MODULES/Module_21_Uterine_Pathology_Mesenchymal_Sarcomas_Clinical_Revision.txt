@@ -4,8 +4,9 @@ Source tag: Handwritten histopathology revision (cancer pdf, pp. 41-46); WHO-sty
 Rebuild basis: Corpus-derived rebuild of the existing structured module source material. No source PDF was opened in this pass and no live guideline verification was performed; independent verification against current WHO/FIGO texts remains pending. [SOURCE NOTE]
 
 ======================================================================
-01. TOPIC / INTRODUCTION
-======================================================================
+
+01. Topic / Clinical Overview
+==============================================================================
 
 [SOURCE NOTE] This module is a complete PG histopathology revision of uterine tumours, organised by lineage: epithelial, smooth-muscle, endometrial stromal and biphasic lesions. It is a pathology-centred module that underpins gynaecological oncology and benign gynaecology practice, because the name of a uterine tumour determines prognosis, the need for further staging, the extent of surgery, whether morcellation is safe and whether genetic counselling is indicated.
 
@@ -33,9 +34,41 @@ Rebuild basis: Corpus-derived rebuild of the existing structured module source m
 
 [SOURCE NOTE] Evidence base: this is a handwritten histopathology revision module scored as very high yield, with a WHO-style lineage classification, FIGO endometrioid grading and molecular updates. It is a corpus-derived rebuild; live verification of current guideline versions is pending.
 
-======================================================================
-02. DEFINITION
-======================================================================
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Revising the WHO classification: female genital tract tumours. (Histopathology, 2020). Europe PMC PMID 31846528; DOI 10.1111/his.13977. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A31846528&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+2. Key changes to the World Health Organization (WHO) classification of female genital tumours introduced in the 5th edition (2020). (Histopathology, 2022). Europe PMC PMID 34996131; DOI 10.1111/his.14609. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34996131&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+Items not independently verified in this pass (pending):
+- Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] Definitions and key concepts used in this module:
 
@@ -81,9 +114,8 @@ Rebuild basis: Corpus-derived rebuild of the existing structured module source m
 - Serous EIC versus benign in-situ change: serous EIC is malignant cells in surface/glandular epithelium and can accompany extrauterine disease.
 - Adenosarcoma versus carcinosarcoma: the glandular epithelium is typically benign in adenosarcoma but malignant in carcinosarcoma; the stroma is malignant in both, so the epithelial component decides the name.
 
-======================================================================
-03. INCIDENCE
-======================================================================
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source material does not report incidence figures, rates or age-specific incidence for uterine hyperplasia, endometrial carcinoma histotypes, leiomyoma variants, leiomyosarcoma, stromal tumours or biphasic tumours. No numerical incidence statistic can be quoted from this source material.
 
@@ -95,9 +127,8 @@ Rebuild basis: Corpus-derived rebuild of the existing structured module source m
 
 Data limitation: incidence is the number of new cases arising in a defined population over a defined period. Reliable incidence data by histotype and age are not present in the source and should be taken from a current cancer registry or WHO/FIGO reference rather than from this module.
 
-======================================================================
-04. PREVALENCE
-======================================================================
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] The source material does not provide prevalence figures for any entity in this module. No percentage or ratio is given for:
 - hyperplasia without atypia versus atypical hyperplasia/EIN;
@@ -109,9 +140,8 @@ Data limitation: incidence is the number of new cases arising in a defined popul
 
 [CLINICAL EXPLANATION] Prevalence is the proportion of a population with the condition at a point in time or during a period, and must not be confused with incidence. The source gives relative qualitative descriptions only (for example, clear-cell carcinoma is uncommon; atypical hyperplasia/EIN is premalignant and carries a clinically important risk of concurrent or subsequent carcinoma) but does not quantify prevalence in the general population or in high-risk groups. Any exact prevalence figure would require external epidemiological data and independent verification.
 
-======================================================================
-05. RISK FACTORS
-======================================================================
+05. Risk Factors
+==============================================================================
 
 [SOURCE NOTE] Risk and predisposing factors explicitly identified in the source material:
 
@@ -143,9 +173,8 @@ F. Protective factors
 
 No maternal, fetal or neonatal risk factors are described; this is not an obstetric module. Data limitation: the source is a histopathology revision text and does not provide a formal epidemiological risk-factor table.
 
-======================================================================
-06. PATHOPHYSIOLOGY
-======================================================================
+06. Pathophysiology
+==============================================================================
 
 [SOURCE NOTE] Lineage-based pathogenesis and morphology:
 
@@ -189,9 +218,94 @@ No maternal, fetal or neonatal risk factors are described; this is not an obstet
 - In stromal tumours, the molecular alteration correlates with morphology and grade: JAZF1-related fusion with LG-ESS, YWHAE::NUTM2 or BCOR alteration with HG-ESS.
 - In adenosarcoma, sarcomatous overgrowth reflects progression of the malignant stromal component and worsens prognosis; in carcinosarcoma, the metaplastic carcinoma model explains its aggressive clinical behaviour and its treatment as a carcinoma.
 
-======================================================================
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-======================================================================
+07. Clinical Features
+==============================================================================
+
+[SOURCE NOTE] This source material is organised around histopathological morphology and does not contain a dedicated clinical presentation section. The following clinical correlations are provided as established clinical framing and are marked accordingly.
+
+[CLINICAL EXPLANATION] Typical clinical contexts in which these diagnoses arise:
+- Endometrial hyperplasia and atypical hyperplasia/EIN: usually identified during investigation of abnormal uterine bleeding (especially heavy or intermenstrual bleeding) in reproductive-age or perimenopausal women, or incidentally in a hysterectomy specimen. Risk factors such as obesity, chronic anovulation and unopposed oestrogen raise clinical suspicion.
+- Endometrioid carcinoma: abnormal uterine bleeding, often postmenopausal bleeding in older women or intermenstrual/heavy bleeding in younger women; may be incidental.
+- Serous carcinoma and serous EIC: often postmenopausal bleeding in a woman with an atrophic uterus; because serous EIC can be associated with extrauterine disease, presentation may reflect peritoneal or adnexal spread as well as endometrial bleeding.
+- Clear-cell carcinoma: postmenopausal bleeding or abnormal uterine bleeding; may present at advanced stage because it is high risk.
+- Mucinous carcinoma: bleeding or discharge; clinical/endoscopic evaluation of the cervix and gastrointestinal tract may be needed to exclude another primary.
+- Leiomyoma variants: often asymptomatic or cause heavy menstrual bleeding, pelvic pressure, dysmenorrhoea or a pelvic mass; a cellular or bizarre leiomyoma is not distinguished clinically from an ordinary fibroid.
+- FH-deficient leiomyoma/HLRCC: uterine leiomyomas (often early-onset or multiple), cutaneous leiomyomas and family history of renal cancer; recognition is a clinical clue to a hereditary syndrome.
+- Leiomyosarcoma: may present as a rapidly enlarging uterine mass, postmenopausal bleeding or pelvic pain; however, the source emphasises that rapid growth alone is not a diagnostic test and imaging cannot reliably exclude sarcoma in every case. LMS may also be an unexpected histological finding after morcellation or hysterectomy for presumed leiomyoma.
+- STUMP: typically a pathological diagnosis after surgery; may be unexpected. Recurrence is uncommon but possible after a prolonged interval.
+- Endometrial stromal tumours: abnormal uterine bleeding, pelvic mass or pain; LG-ESS and HG-ESS may be diagnosed after hysterectomy or curettage. HG-ESS behaves aggressively.
+- Adenomyoma/adenofibroma: may be an incidental polypoid or intramural lesion or cause bleeding/pain; benign.
+- APA: polypoid lesion causing abnormal bleeding, often in a woman wishing to preserve fertility; associated with hyperplasia/carcinoma, so sampling matters.
+- Adenosarcoma: often a polypoid intracavitary mass with bleeding or tissue protruding through the cervix; may recur or metastasise, especially with sarcomatous overgrowth.
+- Carcinosarcoma: typically an aggressive postmenopausal uterine mass with bleeding, pelvic pain or protruding polypoid tissue; can spread beyond the uterus.
+
+[CLINICAL EXPLANATION] Emergency and warning features:
+- Postmenopausal bleeding, unexplained abnormal uterine bleeding, a rapidly enlarging pelvic mass or a prolapsing necrotic mass require prompt gynaecological assessment and tissue diagnosis.
+- In any woman with presumed benign leiomyoma, a suspicious feature (rapid growth, postmenopausal bleeding, new pelvic pain) prompts reassessment, but the source cautions that clinical growth rate alone cannot diagnose LMS.
+- After uterine morcellation, an unexpected diagnosis of LMS or STUMP requires urgent multidisciplinary review.
+- FH deficiency or HLRCC features (cutaneous leiomyomas, family history of renal cancer) require genetic counselling and renal surveillance as clinically indicated.
+
+[CLINICAL EXPLANATION] Atypical presentations and why findings occur:
+- A normal pelvic examination or ultrasound does not exclude early endometrial neoplasia; tissue sampling is needed for diagnosis.
+- Serous EIC may have minimal intrauterine disease yet extrauterine spread, reflecting its high-grade biology.
+- Bizarre leiomyoma may have marked nuclear pleomorphism that looks alarming but lacks the full malignant triad.
+- STUMP presents diagnostic uncertainty rather than a distinct clinical syndrome.
+
+08. Diagnosis
+==============================================================================
+
+[SOURCE NOTE] Diagnostic approach: start with lineage, then integrate morphology, immunohistochemistry and (where indicated) molecular testing. One isolated feature or immunostain rarely establishes the diagnosis.
+
+A. Stepwise diagnostic approach
+1. Identify the lineage: epithelial, smooth-muscle, endometrial stromal or biphasic.
+2. Assess architecture, cytology, mitotic activity, tumour-cell necrosis, invasion and immunophenotype together.
+3. Ensure adequate sampling; classification of smooth-muscle and stromal tumours depends on representative sections.
+4. Correlate morphology with immunohistochemistry and molecular testing when they genuinely resolve a differential.
+5. Integrate histotype, grade, stage, LVSI and molecular group where relevant to final risk.
+
+B. Diagnostic criteria by entity
+- Hyperplasia without atypia versus atypical hyperplasia/EIN: assess gland-to-stroma ratio and glandular architecture, then look for cytological atypia relative to the background endometrium. No atypia = hyperplasia without atypia (lower progression risk). Atypia present = atypical hyperplasia/EIN (premalignant); exclude concurrent endometrioid carcinoma before calling it an isolated precursor.
+- Endometrioid grading: estimate percentage solid non-squamous growth; exclude squamous areas and ignore villoglandular architecture as a marker of serous change; integrate nuclear atypia (one-grade upgrade in appropriate setting).
+- Serous carcinoma: complex papillary/micropapillary/glandular/solid architecture, marked pleomorphism, prominent nucleoli, brisk mitoses; assess p53 as part of a panel; high grade by definition.
+- Serous EIC: look for surface/glandular replacement by malignant serous cells and pagetoid spread without destructive stromal invasion in that focus; staged thoroughly because extrauterine disease may coexist.
+- Clear-cell carcinoma: look for hobnail cells and hyalinised papillary cores with tubulocystic/papillary/solid architecture; exclude secretory/hormonal change (Arias-Stella reaction), clear-cell change in other carcinomas and metastatic clear-cell tumour.
+- Mucinous carcinoma: confirm primary endometrial mucinous carcinoma and exclude cervical or gastrointestinal primary.
+- Mixed/undifferentiated/neuroendocrine: report components/proportions; specialist review for uncommon aggressive diagnoses.
+- Conventional spindle-cell LMS: assess diffuse moderate-to-severe atypia, coagulative tumour-cell necrosis and mitotic activity; at least two of three supported; mitotic threshold conventionally around 10 or more per 10 HPF. Beware >15 mitoses/10 HPF in a bland leiomyoma without other features.
+- Variant LMS: epithelioid and myxoid variants require variant-specific assessment; myxoid LMS may have low mitotic activity but infiltrative growth/cytology establishes malignancy.
+- STUMP: diagnosis after adequate sampling and specialist review when features remain equivocal between leiomyoma and LMS.
+- FH-deficient leiomyoma: look for eosinophilic globules/inclusions, prominent nucleoli with perinucleolar halos, branching vessels; confirm with FH loss and/or 2SC positivity; consider HLRCC.
+- Endometrial stromal tumours: assess circumscription versus infiltrative margins and vascular invasion; classify morphology and use molecular testing for YWHAE::NUTM2, ZC3H7B::BCOR or BCOR ITD when morphology/immunophenotype suggests HG-ESS. Do not use CD10 alone.
+- Biphasic lesions: decide whether epithelial and stromal components are benign or malignant. Adenomyoma = benign glands and stroma within smooth muscle; adenofibroma = benign epithelium and fibrous stroma; APA = atypical endometrioid glands with myofibromatous stroma; adenosarcoma = benign-appearing glands with malignant stroma; carcinosarcoma = malignant epithelium and malignant mesenchyme. In adenosarcoma, assess sarcomatous overgrowth and heterologous elements.
+
+C. Differential diagnosis and pitfalls
+- Gland crowding is not atypia: hyperplasia without atypia can be architecturally crowded; EIN requires cytology differing from background and exclusion of concurrent carcinoma.
+- Squamous differentiation in endometrioid carcinoma is not pure squamous carcinoma and is excluded from the solid-growth grade.
+- Villoglandular endometrioid carcinoma is not serous carcinoma.
+- Clear cytoplasm is not diagnostic of clear-cell carcinoma.
+- Serous EIC is not harmless in-situ change; extrauterine disease may coexist.
+- Bizarre nuclei alone do not prove LMS; red or hyaline degeneration is not coagulative tumour-cell necrosis; a high mitotic count alone does not diagnose LMS, and the 2-of-3 rule does not apply mechanically to epithelioid/myxoid LMS.
+- Cellular leiomyoma must be distinguished from endometrial stromal tumour.
+- STUMP is not atypical leiomyoma and not low-grade LMS.
+- LG-ESS is not a stromal nodule: look for infiltrative margins and/or vascular invasion.
+- YWHAE::NUTM2 and BCOR-associated HG-ESS are separate groups; JAZF1 is not the classic high-grade group.
+- Adenofibroma is not adenosarcoma without stromal atypia/mitoses; adenosarcoma is not carcinosarcoma (benign versus malignant glands).
+- Do not diagnose from one immunostain or from a single feature.
+- Adequate sampling is part of the diagnosis; an unrepresentative sample can under-call malignancy.
+
+D. Diagnostic algorithm (approach)
+1. Confirm the specimen is representative and adequately sampled.
+2. Assign lineage from morphology.
+3. Apply entity-specific criteria and assess all relevant features.
+4. Add immunohistochemistry as a panel, not a single marker.
+5. Add molecular testing only where it resolves a differential or informs risk (FH/2SC for FH deficiency; fusion/ITD testing for HG-ESS; molecular classification for endometrial carcinoma where available).
+6. If features remain equivocal after adequate sampling and specialist review, use the appropriate uncertainty category (for example STUMP) and discuss in multidisciplinary review.
+7. Communicate uncertainty and its management implications clearly.
+
+[CLINICAL EXPLANATION] There is no population screening test for uterine sarcomas or stromal tumours; diagnosis is histopathological. For endometrial neoplasia, endometrial sampling is the diagnostic test and is not a screening test in asymptomatic average-risk women.
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 [SOURCE NOTE] This module uses a WHO-style lineage classification. The lineage-first framework is:
 
@@ -429,97 +543,8 @@ G. MIXED EPITHELIAL-MESENCHYMAL LESIONS: ADENOMYOMA TO CARCINOSARCOMA
 H. STAGING
 [SOURCE NOTE] The source material does not reproduce an endometrial carcinoma, leiomyosarcoma or uterine sarcoma staging table. It states that modern endometrial carcinoma risk integrates histotype, grade, stage, LVSI and molecular group, and that carcinosarcoma is managed as a metaplastic carcinoma. [CLINICAL EXPLANATION] Formal FIGO/AJCC stage tables and sarcoma staging systems are not provided in the source; use current official staging manuals for stage definitions rather than inferring them from this module. Do not confuse histopathological grade (for example FIGO endometrioid grade 1-3) with stage.
 
-======================================================================
-08. CLINICAL FEATURES
-======================================================================
-
-[SOURCE NOTE] This source material is organised around histopathological morphology and does not contain a dedicated clinical presentation section. The following clinical correlations are provided as established clinical framing and are marked accordingly.
-
-[CLINICAL EXPLANATION] Typical clinical contexts in which these diagnoses arise:
-- Endometrial hyperplasia and atypical hyperplasia/EIN: usually identified during investigation of abnormal uterine bleeding (especially heavy or intermenstrual bleeding) in reproductive-age or perimenopausal women, or incidentally in a hysterectomy specimen. Risk factors such as obesity, chronic anovulation and unopposed oestrogen raise clinical suspicion.
-- Endometrioid carcinoma: abnormal uterine bleeding, often postmenopausal bleeding in older women or intermenstrual/heavy bleeding in younger women; may be incidental.
-- Serous carcinoma and serous EIC: often postmenopausal bleeding in a woman with an atrophic uterus; because serous EIC can be associated with extrauterine disease, presentation may reflect peritoneal or adnexal spread as well as endometrial bleeding.
-- Clear-cell carcinoma: postmenopausal bleeding or abnormal uterine bleeding; may present at advanced stage because it is high risk.
-- Mucinous carcinoma: bleeding or discharge; clinical/endoscopic evaluation of the cervix and gastrointestinal tract may be needed to exclude another primary.
-- Leiomyoma variants: often asymptomatic or cause heavy menstrual bleeding, pelvic pressure, dysmenorrhoea or a pelvic mass; a cellular or bizarre leiomyoma is not distinguished clinically from an ordinary fibroid.
-- FH-deficient leiomyoma/HLRCC: uterine leiomyomas (often early-onset or multiple), cutaneous leiomyomas and family history of renal cancer; recognition is a clinical clue to a hereditary syndrome.
-- Leiomyosarcoma: may present as a rapidly enlarging uterine mass, postmenopausal bleeding or pelvic pain; however, the source emphasises that rapid growth alone is not a diagnostic test and imaging cannot reliably exclude sarcoma in every case. LMS may also be an unexpected histological finding after morcellation or hysterectomy for presumed leiomyoma.
-- STUMP: typically a pathological diagnosis after surgery; may be unexpected. Recurrence is uncommon but possible after a prolonged interval.
-- Endometrial stromal tumours: abnormal uterine bleeding, pelvic mass or pain; LG-ESS and HG-ESS may be diagnosed after hysterectomy or curettage. HG-ESS behaves aggressively.
-- Adenomyoma/adenofibroma: may be an incidental polypoid or intramural lesion or cause bleeding/pain; benign.
-- APA: polypoid lesion causing abnormal bleeding, often in a woman wishing to preserve fertility; associated with hyperplasia/carcinoma, so sampling matters.
-- Adenosarcoma: often a polypoid intracavitary mass with bleeding or tissue protruding through the cervix; may recur or metastasise, especially with sarcomatous overgrowth.
-- Carcinosarcoma: typically an aggressive postmenopausal uterine mass with bleeding, pelvic pain or protruding polypoid tissue; can spread beyond the uterus.
-
-[CLINICAL EXPLANATION] Emergency and warning features:
-- Postmenopausal bleeding, unexplained abnormal uterine bleeding, a rapidly enlarging pelvic mass or a prolapsing necrotic mass require prompt gynaecological assessment and tissue diagnosis.
-- In any woman with presumed benign leiomyoma, a suspicious feature (rapid growth, postmenopausal bleeding, new pelvic pain) prompts reassessment, but the source cautions that clinical growth rate alone cannot diagnose LMS.
-- After uterine morcellation, an unexpected diagnosis of LMS or STUMP requires urgent multidisciplinary review.
-- FH deficiency or HLRCC features (cutaneous leiomyomas, family history of renal cancer) require genetic counselling and renal surveillance as clinically indicated.
-
-[CLINICAL EXPLANATION] Atypical presentations and why findings occur:
-- A normal pelvic examination or ultrasound does not exclude early endometrial neoplasia; tissue sampling is needed for diagnosis.
-- Serous EIC may have minimal intrauterine disease yet extrauterine spread, reflecting its high-grade biology.
-- Bizarre leiomyoma may have marked nuclear pleomorphism that looks alarming but lacks the full malignant triad.
-- STUMP presents diagnostic uncertainty rather than a distinct clinical syndrome.
-
-======================================================================
-09. DIAGNOSIS
-======================================================================
-
-[SOURCE NOTE] Diagnostic approach: start with lineage, then integrate morphology, immunohistochemistry and (where indicated) molecular testing. One isolated feature or immunostain rarely establishes the diagnosis.
-
-A. Stepwise diagnostic approach
-1. Identify the lineage: epithelial, smooth-muscle, endometrial stromal or biphasic.
-2. Assess architecture, cytology, mitotic activity, tumour-cell necrosis, invasion and immunophenotype together.
-3. Ensure adequate sampling; classification of smooth-muscle and stromal tumours depends on representative sections.
-4. Correlate morphology with immunohistochemistry and molecular testing when they genuinely resolve a differential.
-5. Integrate histotype, grade, stage, LVSI and molecular group where relevant to final risk.
-
-B. Diagnostic criteria by entity
-- Hyperplasia without atypia versus atypical hyperplasia/EIN: assess gland-to-stroma ratio and glandular architecture, then look for cytological atypia relative to the background endometrium. No atypia = hyperplasia without atypia (lower progression risk). Atypia present = atypical hyperplasia/EIN (premalignant); exclude concurrent endometrioid carcinoma before calling it an isolated precursor.
-- Endometrioid grading: estimate percentage solid non-squamous growth; exclude squamous areas and ignore villoglandular architecture as a marker of serous change; integrate nuclear atypia (one-grade upgrade in appropriate setting).
-- Serous carcinoma: complex papillary/micropapillary/glandular/solid architecture, marked pleomorphism, prominent nucleoli, brisk mitoses; assess p53 as part of a panel; high grade by definition.
-- Serous EIC: look for surface/glandular replacement by malignant serous cells and pagetoid spread without destructive stromal invasion in that focus; staged thoroughly because extrauterine disease may coexist.
-- Clear-cell carcinoma: look for hobnail cells and hyalinised papillary cores with tubulocystic/papillary/solid architecture; exclude secretory/hormonal change (Arias-Stella reaction), clear-cell change in other carcinomas and metastatic clear-cell tumour.
-- Mucinous carcinoma: confirm primary endometrial mucinous carcinoma and exclude cervical or gastrointestinal primary.
-- Mixed/undifferentiated/neuroendocrine: report components/proportions; specialist review for uncommon aggressive diagnoses.
-- Conventional spindle-cell LMS: assess diffuse moderate-to-severe atypia, coagulative tumour-cell necrosis and mitotic activity; at least two of three supported; mitotic threshold conventionally around 10 or more per 10 HPF. Beware >15 mitoses/10 HPF in a bland leiomyoma without other features.
-- Variant LMS: epithelioid and myxoid variants require variant-specific assessment; myxoid LMS may have low mitotic activity but infiltrative growth/cytology establishes malignancy.
-- STUMP: diagnosis after adequate sampling and specialist review when features remain equivocal between leiomyoma and LMS.
-- FH-deficient leiomyoma: look for eosinophilic globules/inclusions, prominent nucleoli with perinucleolar halos, branching vessels; confirm with FH loss and/or 2SC positivity; consider HLRCC.
-- Endometrial stromal tumours: assess circumscription versus infiltrative margins and vascular invasion; classify morphology and use molecular testing for YWHAE::NUTM2, ZC3H7B::BCOR or BCOR ITD when morphology/immunophenotype suggests HG-ESS. Do not use CD10 alone.
-- Biphasic lesions: decide whether epithelial and stromal components are benign or malignant. Adenomyoma = benign glands and stroma within smooth muscle; adenofibroma = benign epithelium and fibrous stroma; APA = atypical endometrioid glands with myofibromatous stroma; adenosarcoma = benign-appearing glands with malignant stroma; carcinosarcoma = malignant epithelium and malignant mesenchyme. In adenosarcoma, assess sarcomatous overgrowth and heterologous elements.
-
-C. Differential diagnosis and pitfalls
-- Gland crowding is not atypia: hyperplasia without atypia can be architecturally crowded; EIN requires cytology differing from background and exclusion of concurrent carcinoma.
-- Squamous differentiation in endometrioid carcinoma is not pure squamous carcinoma and is excluded from the solid-growth grade.
-- Villoglandular endometrioid carcinoma is not serous carcinoma.
-- Clear cytoplasm is not diagnostic of clear-cell carcinoma.
-- Serous EIC is not harmless in-situ change; extrauterine disease may coexist.
-- Bizarre nuclei alone do not prove LMS; red or hyaline degeneration is not coagulative tumour-cell necrosis; a high mitotic count alone does not diagnose LMS, and the 2-of-3 rule does not apply mechanically to epithelioid/myxoid LMS.
-- Cellular leiomyoma must be distinguished from endometrial stromal tumour.
-- STUMP is not atypical leiomyoma and not low-grade LMS.
-- LG-ESS is not a stromal nodule: look for infiltrative margins and/or vascular invasion.
-- YWHAE::NUTM2 and BCOR-associated HG-ESS are separate groups; JAZF1 is not the classic high-grade group.
-- Adenofibroma is not adenosarcoma without stromal atypia/mitoses; adenosarcoma is not carcinosarcoma (benign versus malignant glands).
-- Do not diagnose from one immunostain or from a single feature.
-- Adequate sampling is part of the diagnosis; an unrepresentative sample can under-call malignancy.
-
-D. Diagnostic algorithm (approach)
-1. Confirm the specimen is representative and adequately sampled.
-2. Assign lineage from morphology.
-3. Apply entity-specific criteria and assess all relevant features.
-4. Add immunohistochemistry as a panel, not a single marker.
-5. Add molecular testing only where it resolves a differential or informs risk (FH/2SC for FH deficiency; fusion/ITD testing for HG-ESS; molecular classification for endometrial carcinoma where available).
-6. If features remain equivocal after adequate sampling and specialist review, use the appropriate uncertainty category (for example STUMP) and discuss in multidisciplinary review.
-7. Communicate uncertainty and its management implications clearly.
-
-[CLINICAL EXPLANATION] There is no population screening test for uterine sarcomas or stromal tumours; diagnosis is histopathological. For endometrial neoplasia, endometrial sampling is the diagnostic test and is not a screening test in asymptomatic average-risk women.
-
-======================================================================
-10. LABORATORY / INVESTIGATIONS
-======================================================================
+09. Laboratory Investigations
+==============================================================================
 
 [SOURCE NOTE] The source material is a pathology revision text and does not list routine blood tests, imaging protocols or serum tumour markers. The investigations that are central are histopathological, immunohistochemical and molecular.
 
@@ -578,33 +603,32 @@ H. Monitoring/follow-up investigations
 
 Data limitation: reference ranges, assay cutoffs and detailed imaging protocols are not provided in the source material.
 
-======================================================================
-11. MANAGEMENT
-======================================================================
+10. Management
+==============================================================================
 
 [SOURCE NOTE] Management principles in this module are histology-driven. The source gives no drug doses, regimens or surveillance intervals; where it states a management principle, it is reproduced below. All management should occur within local gynaecological-oncology and pathology pathways.
 
-11.1 General principles
+10.1 General principles
 - Name the lineage before naming the tumour; classification determines management.
 - Adequate sampling and specialist gynaecological pathology review are part of diagnosis and management.
 - Use a multidisciplinary team (MDT) approach for confirmed LMS, unexpected STUMP, complex stromal and biphasic tumours, and FH deficiency.
 - Do not use one immunostain or one clinical feature to make a management decision.
 
-11.2 Hyperplasia without atypia
+10.2 Hyperplasia without atypia
 - [SOURCE NOTE] Usually progestogen-based management with follow-up sampling according to symptoms, risk factors and response.
 - [CLINICAL EXPLANATION] Management is individualised according to bleeding pattern, fertility wishes, risk factors (obesity, anovulation, unopposed oestrogen) and desire for contraception. The source does not specify drug choice, dose or duration; follow local protocol. Address modifiable risk factors.
 
-11.3 Atypical hyperplasia/EIN
+10.3 Atypical hyperplasia/EIN
 - [SOURCE NOTE] Exclude invasive cancer by adequate sampling before assuming the lesion is an isolated precursor.
 - [SOURCE NOTE] Definitive surgery: hysterectomy is definitive when childbearing is complete and the patient is suitable for surgery.
 - [SOURCE NOTE] Fertility-sparing: progestin treatment requires careful selection, exclusion of invasive cancer, repeated histological surveillance and specialist follow-up.
 - [CLINICAL EXPLANATION] Hysterectomy should be planned with attention to ovaries and staging if concurrent carcinoma is found; the source does not give a specific surgical protocol. Fertility-sparing management is not for everyone and requires specialist gynaecological-oncology input and counselling about the risk of progression and of missed concurrent carcinoma.
 
-11.4 Endometrial carcinoma histotypes
+10.4 Endometrial carcinoma histotypes
 - [SOURCE NOTE] Management integrates histotype, grade, stage, LVSI and molecular group. Serous carcinoma is high grade by definition and should not be managed using the low-grade endometrioid grading scheme. Serous EIC may be associated with extrauterine disease and requires thorough staging assessment. Clear-cell carcinoma is high risk. Mucinous carcinoma requires exclusion of cervical and gastrointestinal primaries. Mixed carcinoma should report components and proportions because a minor component may be clinically relevant. Undifferentiated/dedifferentiated and neuroendocrine carcinomas require specialist pathology review.
 - [CLINICAL EXPLANATION] Primary treatment is generally surgical staging by a gynaecological oncologist, with adjuvant therapy determined by stage, histotype and molecular risk; the source does not provide drug regimens, radiation doses or specific adjuvant indications. Refer to current gynaecological-oncology guidelines. Fertility-sparing treatment may be considered only in highly selected early endometrioid disease under specialist care; the source specifically discusses fertility-sparing management for atypical hyperplasia/EIN, not for serous or clear-cell carcinoma.
 
-11.5 Smooth-muscle tumours
+10.5 Smooth-muscle tumours
 - Conventional leiomyoma and benign variants: management is symptom-directed (bleeding, pressure, fertility); no specific medical or surgical regimen is given in the source. [CLINICAL EXPLANATION] Do not over-treat a benign variant on the basis of atypia alone.
 - FH-deficient leiomyoma: take family history and refer for genetic counselling/risk assessment when FH deficiency is recognised; consider HLRCC and aggressive renal cancer risk.
 - Leiomyosarcoma:
@@ -620,29 +644,241 @@ Data limitation: reference ranges, assay cutoffs and detailed imaging protocols 
   - If unexpectedly diagnosed after surgery: review the specimen, operative details and follow-up plan in a multidisciplinary setting.
   - [CLINICAL EXPLANATION] Treatment is individualised; the source does not state an indication for routine completion surgery or adjuvant therapy. Discuss the uncertainty honestly with the patient.
 
-11.6 Endometrial stromal tumours
+10.6 Endometrial stromal tumours
 - [SOURCE NOTE] Classification (stromal nodule versus LG-ESS versus HG-ESS, with molecular group) drives management. Infiltrative margins and/or vascular invasion define LG-ESS; HG-ESS is biologically aggressive.
 - [CLINICAL EXPLANATION] Primary management is surgical under gynaecological-oncology care with staging and MDT discussion; the source does not specify surgical extent, hormonal therapy or adjuvant regimens. Molecular confirmation of YWHAE::NUTM2 or BCOR alteration is valuable when the diagnosis is suspected.
 
-11.7 Biphasic and mixed lesions
+10.7 Biphasic and mixed lesions
 - Adenomyoma and adenofibroma: benign; no oncological treatment needed. [CLINICAL EXPLANATION] Manage symptoms/bleeding as clinically appropriate.
 - Atypical polypoid adenomyoma: requires adequate sampling and follow-up, especially when fertility preservation is considered; may coexist with endometrial hyperplasia/carcinoma, so exclude coexistent neoplasia. The source does not specify hysteroscopic resection technique or progestin regimen.
 - Adenosarcoma: malignant; surgical management with assessment of sarcomatous overgrowth (>=25% pure sarcomatous component), which worsens prognosis. [CLINICAL EXPLANATION] Adjuvant therapy and surveillance are individualised by gynaecological oncology; the source gives no specific regimens.
 - Carcinosarcoma: managed as a high-grade metaplastic carcinoma, not as a conventional sarcoma. [CLINICAL EXPLANATION] Surgical staging and systemic/adjuvant therapy follow gynaecological-oncology carcinoma protocols; the source provides no drug doses or regimens. Recognise homologous versus heterologous mesenchymal differentiation for reporting.
 
-11.8 Fertility, pregnancy and counselling
+10.8 Fertility, pregnancy and counselling
 - [SOURCE NOTE] Hysterectomy is definitive for atypical hyperplasia/EIN when childbearing is complete. Fertility-sparing progestin treatment for atypical hyperplasia/EIN requires careful selection, exclusion of invasive cancer, repeated histological surveillance and specialist follow-up. In APA, adequate sampling and follow-up are especially important when fertility preservation is considered.
 - [CLINICAL EXPLANATION] The source does not provide pregnancy-specific management for uterine sarcomas or endometrial cancer; such cases require specialist maternal-fetal medicine and gynaecological-oncology input. Patients should be counselled about fertility implications before definitive surgery, and about the hereditary implications of FH deficiency.
 
-11.9 Emergency and escalation
+10.9 Emergency and escalation
 - [CLINICAL EXPLANATION] Rapidly enlarging mass, postmenopausal bleeding, suspicious clinical or radiological features, or unexpected LMS/STUMP after morcellation should be escalated to gynaecological oncology. There is no acute obstetric emergency covered in this module.
 
-11.10 Surveillance
+10.10 Surveillance
 - [SOURCE NOTE] Follow-up sampling for hyperplasia without atypia is guided by symptoms, risk factors and response; repeated histological surveillance is required for fertility-sparing EIN management; STUMP follow-up is individualised because late recurrence can occur. No fixed interval or duration is given in the source.
 
-======================================================================
-12. MANAGEMENT FLOWCHART
-======================================================================
+10.11 Complications and prognosis
+---------------------------------
+
+[SOURCE NOTE] Prognostic meaning and complications by entity:
+
+A. Precursor lesions
+- Hyperplasia without atypia: progression risk substantially lower than atypical hyperplasia/EIN. Managed with progestogen and follow-up; the source gives no numerical progression rate.
+- Atypical hyperplasia/EIN: premalignant with a clinically important risk of concurrent or subsequent endometrioid carcinoma. Adequate sampling is needed to exclude a concurrent carcinoma before assuming it is an isolated precursor. Under-treatment risks progression; fertility-sparing therapy requires repeated histological surveillance.
+
+B. Endometrial carcinomas
+- Serous carcinoma: aggressive high-grade carcinoma by definition, often p53-abnormal; p16 often diffuse. Not to be graded by the endometrioid scheme.
+- Serous EIC: despite being intraepithelial, may be associated with extrauterine disease and requires thorough staging assessment. Under-recognition is a key trap.
+- Clear-cell carcinoma: uncommon but high risk. Clear cytoplasm alone is non-specific; misdiagnosis can occur with secretory change, Arias-Stella reaction, clear-cell change in other carcinomas or metastatic clear-cell tumour.
+- Mucinous carcinoma: must exclude cervical or gastrointestinal primary to avoid misdiagnosis and wrong management.
+- Mixed carcinoma: a minor component may still be clinically relevant; report components and proportions.
+- Undifferentiated/dedifferentiated and neuroendocrine carcinomas: uncommon and aggressive; specialist review required.
+- Modern risk integrates histotype, grade, stage, LVSI and molecular group (POLE-mutated, MMR-deficient, NSMP, p53-abnormal).
+
+C. Smooth-muscle tumours
+- Conventional leiomyoma and its benign variants: benign; not LMS. Bizarre atypia or high mitoses alone must not be over-called.
+- Cellular leiomyoma can mimic endometrial stromal tumour; misclassification risks inappropriate management.
+- FH-deficient leiomyoma: marker of FH deficiency and possible HLRCC (autosomal dominant; cutaneous and uterine leiomyomas; aggressive renal cancer risk). Missing the diagnosis means missing genetic counselling and renal cancer risk for the patient and family.
+- Leiomyosarcoma: malignant smooth-muscle tumour; management depends on stage, histology, resectability and patient factors. Uncontained morcellation when malignancy is suspected or cannot be excluded is a major avoidable hazard.
+- STUMP: uncertain malignant potential; recurrence is uncommon but possible and can occur after a prolonged interval. Individualised follow-up is required. Unexpected STUMP after surgery requires MDT review of the specimen, operative details and follow-up plan.
+- Variant LMS: epithelioid and myxoid variants have their own criteria; myxoid LMS may have deceptively low mitotic activity, so under-recognition is a risk.
+
+D. Endometrial stromal tumours
+- Stromal nodule: circumscribed, no infiltration or vascular invasion; separated from LG-ESS by these features.
+- LG-ESS: infiltrative margins and/or vascular invasion; JAZF1-related fusions more characteristic.
+- HG-ESS: biologically aggressive; YWHAE::NUTM2 and BCOR-associated groups carry high-grade morphology and distinct molecular drivers. Merging these groups or assigning JAZF1 to classic high-grade ESS is an exam and diagnostic error.
+
+E. Mixed/biphasic tumours
+- Adenomyoma and adenofibroma: benign.
+- Atypical polypoid adenomyoma: may coexist with or be associated with endometrial hyperplasia/carcinoma; adequate sampling and follow-up are needed, especially for fertility preservation.
+- Adenosarcoma: malignant; sarcomatous overgrowth (>=25% pure sarcomatous component) is associated with a more aggressive clinical course and poorer prognosis; heterologous elements may occur.
+- Carcinosarcoma: highly aggressive biphasic tumour with two malignant components; behaves and is treated as a high-grade metaplastic carcinoma. Missing the carcinoma nature risks inappropriate sarcoma-type management.
+
+[CLINICAL EXPLANATION] Complications of clinical management:
+- Inadequate sampling may miss concurrent or invasive carcinoma, leading to undertreatment.
+- Morcellation of an unsuspected malignancy risks peritoneal dissemination and upstaging; avoid uncontained morcellation when malignancy is suspected or cannot be excluded.
+- Unnecessary radical surgery for a benign variant may cause avoidable morbidity and loss of fertility.
+- Missed FH deficiency/HLRCC leads to missed renal cancer surveillance and family counselling.
+- Fertility-sparing management of EIN requires repeated histological surveillance; non-adherence risks progression.
+- The source provides no survival percentages, recurrence rates or complication frequencies; these are data limitations.
+
+10.12 Follow-up and counselling
+-------------------------------
+
+[SOURCE NOTE] Follow-up and counselling points stated or implied in the source:
+- Hyperplasia without atypia: progestogen-based management with follow-up sampling according to symptoms, risk factors and response.
+- Atypical hyperplasia/EIN: after fertility-sparing progestin treatment, repeated histological surveillance and specialist follow-up are required. Hysterectomy is definitive when childbearing is complete.
+- FH-deficient leiomyoma: take family history and refer for genetic counselling/risk assessment when FH deficiency is recognised; HLRCC is autosomal dominant and carries aggressive renal cancer risk.
+- STUMP: recurrence is uncommon but possible and can occur after a prolonged interval; follow-up is individualised. If diagnosed unexpectedly after surgery, review the specimen, operative details and follow-up plan in an MDT setting.
+- LMS: multidisciplinary care depending on stage, histology, resectability and patient factors; avoid morcellation when suspected.
+- APA: adequate sampling and follow-up, especially when fertility preservation is considered, because of association with endometrial hyperplasia/carcinoma.
+- Adenosarcoma: assess sarcomatous overgrowth (>=25%) and heterologous elements; overgrowth predicts a more aggressive course and poorer prognosis.
+- Carcinosarcoma: managed as a metaplastic carcinoma within gynaecological-oncology pathways.
+
+[CLINICAL EXPLANATION] Counselling themes:
+- Explain the diagnosis in plain language and the difference between benign variants, uncertain potential (STUMP) and sarcoma; avoid using "atypical" and "malignant" interchangeably.
+- Discuss the possibility of upgrade on final pathology or of unexpected findings, especially after morcellation.
+- For women desiring fertility, explain that fertility-sparing options exist only for carefully selected atypical hyperplasia/EIN (and selective early endometrioid disease) and require close histological surveillance and specialist input.
+- For FH deficiency, explain autosomal-dominant inheritance and the need for genetic counselling and renal risk assessment for the patient and relatives.
+- Report components and proportions in mixed tumours because a minor component can matter clinically.
+- Ensure that molecular testing is used where it resolves a differential or informs risk, not as a replacement for morphology.
+
+[SOURCE NOTE] The source does not specify a follow-up interval, duration, imaging schedule or tumour-marker surveillance; these must come from current disease-specific guidelines. [CLINICAL EXPLANATION] In general gynaecological-oncology practice, patients with LMS, HG-ESS, adenosarcoma with overgrowth or carcinosarcoma need specialist surveillance; the exact schedule is outside the source. For patients with HLRCC, renal surveillance is guided by genetics/oncology services. No specific contraception or future-pregnancy protocol is given in the source.
+
+10.13 High-yield revision, rapid recall and MCQs
+------------------------------------------------
+
+10.14 Must-know numbers and cutoffs
+- Chronic hyperplasia risk factors: prolonged unopposed oestrogen, obesity, chronic anovulation, exogenous oestrogen without adequate progestogen.
+- FIGO endometrioid grade: Grade 1 <=5% solid non-squamous growth; Grade 2 6-50%; Grade 3 >50%. Squamous areas excluded.
+- Nuclear atypia: may justify a one-grade upgrade in the appropriate setting.
+- High mitotic pitfall: >15 mitoses per 10 HPF can occur in an otherwise bland leiomyoma without significant atypia or coagulative tumour-cell necrosis.
+- Conventional spindle-cell LMS: >=2 of 3 features (moderate-to-severe atypia, coagulative tumour-cell necrosis, mitoses conventionally ~>=10/10 HPF).
+- STUMP: uncertain after adequate sampling and specialist review; recurrence uncommon but possible after prolonged interval.
+- Adenosarcoma sarcomatous overgrowth: pure sarcomatous component >=25% of tumour.
+- FH-deficient leiomyoma: FH loss and/or 2SC positive; HLRCC autosomal dominant with aggressive renal cancer risk.
+- Serous EIC: may have extrauterine spread; not harmless.
+- p53, p16, ER/PR, CD10, cyclin D1, BCOR, desmin, SMA, h-caldesmon, JAZF1, YWHAE::NUTM2, ZC3H7B::BCOR, BCOR ITD.
+- Molecular groups of endometrial carcinoma: POLE-mutated, MMR-deficient, NSMP, p53-abnormal.
+
+10.15 Golden rules (all)
+1. Name the lineage before naming the tumour.
+2. Hyperplasia without atypia has a lower progression risk than atypical hyperplasia/EIN.
+3. Atypical hyperplasia/EIN is premalignant; exclude concurrent carcinoma.
+4. FIGO endometrioid grade uses non-squamous solid growth: <=5%, 6-50%, >50%.
+5. Marked nuclear atypia may justify a one-grade upgrade in the appropriate setting.
+6. Squamous differentiation does not turn endometrioid carcinoma into pure squamous carcinoma.
+7. Villoglandular endometrioid carcinoma is not serous carcinoma.
+8. Serous carcinoma is high grade by definition and often p53-abnormal.
+9. Serous EIC can be associated with extrauterine disease.
+  10. Hobnail cells with tubulocystic/papillary architecture suggest clear-cell carcinoma; clear cytoplasm alone is not enough.
+  11. Cellular leiomyoma is cellular but cytologically bland.
+  12. Bizarre nuclei alone do not prove LMS.
+  13. Coagulative tumour-cell necrosis differs from hyaline/infarct-type necrosis.
+  14. The classic 2-of-3 LMS rule applies to conventional spindle-cell tumours, not to epithelioid or myxoid variants.
+  15. STUMP means uncertain malignant potential, not proven malignancy.
+  16. Avoid uncontained morcellation when LMS or STUMP is suspected.
+  17. FH-deficient leiomyoma can signal HLRCC and aggressive renal cancer risk.
+  18. LG-ESS shows infiltrative margins and/or vascular invasion.
+  19. YWHAE::NUTM2 and BCOR alterations identify HG-ESS molecular groups.
+  20. JAZF1 fusions are more characteristic of LG-ESS.
+  21. Adenosarcoma has benign glands and malignant stroma; sarcomatous overgrowth (>=25%) is adverse.
+  22. Carcinosarcoma/MMT is a metaplastic carcinoma in modern classification.
+  23. Carcinosarcoma has two malignant components; adenosarcoma has benign glands.
+  24. Clear cytoplasm alone does not diagnose clear-cell carcinoma; mimics include Arias-Stella reaction, secretory change and metastatic clear-cell tumour.
+
+10.16 Scope-of-error / examiner traps (all)
+- Calling every biphasic uterine tumour a sarcoma (adenofibroma is benign; adenosarcoma has malignant stroma; carcinosarcoma has two malignant components).
+- Diagnosing from one immunostain instead of full morphology.
+- Treating carcinosarcoma as a conventional uterine sarcoma.
+- Forgetting adequate sampling is part of the diagnosis.
+- Equating gland crowding with atypia; calling all complex hyperplasia atypical.
+- Including squamous areas in the solid-growth grade.
+- Treating a villoglandular endometrioid tumour as serous.
+- Applying the low-grade endometrioid grading scheme to serous carcinoma.
+- Treating serous EIC as a harmless in-situ lesion.
+- Diagnosing clear-cell carcinoma from clear cytoplasm alone.
+- Ignoring a cervical or gastrointestinal primary for mucinous carcinoma.
+- Treating red or hyaline degeneration as tumour-cell necrosis.
+- Calling a bizarre leiomyoma malignant on atypia alone.
+- Diagnosing LMS from mitotic count alone; missing the FH/HLRCC family history.
+- Using rapid growth as a diagnostic test.
+- Morcellating an unclassified smooth-muscle tumour.
+- Treating STUMP as a confirmed low-grade sarcoma.
+- Calling a stromal nodule an ESS without invasion; using CD10 alone to define stromal differentiation.
+- Assigning a JAZF1 fusion to classic high-grade YWHAE/BCOR ESS; merging YWHAE::NUTM2 with BCOR-associated HG-ESS.
+- Calling an adenofibroma an adenosarcoma without stromal atypia/mitoses; missing coexistent carcinoma in APA; confusing adenosarcoma with carcinosarcoma.
+
+10.17 Quick comparison tables
+
+Table 15A: Endometrioid grading
++----------+------------------------------------+
+| Grade    | Solid non-squamous growth          |
++----------+------------------------------------+
+| Grade 1  | 5% or less                         |
+| Grade 2  | 6-50%                              |
+| Grade 3  | More than 50%                      |
++----------+------------------------------------+
+Note: nuclear atypia may justify a one-grade upgrade in the appropriate setting; exclude squamous differentiation; serous carcinoma is not graded by this scheme.
+
+Table 15B: Leiomyoma versus LMS versus STUMP
++-----------------------------+----------------------+----------------------+----------------------------+
+| Feature                     | Leiomyoma variants   | LMS                  | STUMP                      |
++-----------------------------+----------------------+----------------------+----------------------------+
+| Atypia                      | None to bizarre      | Moderate-severe      | Equivocal                  |
+| Coagulative necrosis        | Absent               | Present              | Equivocal                  |
+| Mitoses                      | Low (high pitfall    | High (~>=10/10 HPF)  | Equivocal                  |
+|                             | >15/10 HPF possible) |                      |                            |
+| Diagnosis                   | Benign               | >=2 of 3 (classic    | Uncertain after adequate   |
+|                             |                      | spindle-cell)        | specialist review          |
++-----------------------------+----------------------+----------------------+----------------------------+
+
+Table 15C: Endometrial stromal tumours
++----------------------------+----------------------------------------------------+------------------------------------------------------+
+| Entity                     | Key morphology                                     | Molecular / marker clue                              |
++----------------------------+----------------------------------------------------+------------------------------------------------------+
+| Stromal nodule             | Circumscribed, no infiltration/vascular invasion   | JAZF1-related fusions may occur                      |
+| LG-ESS                     | Uniform small cells, delicate arterioles, invasive | JAZF1-related fusion                                 |
+| HG-ESS (YWHAE::NUTM2)      | High-grade round cells +/- spindle component       | YWHAE::NUTM2; cyclin D1/BCOR strong; CD10 variable   |
+| HG-ESS (BCOR-associated)   | High-grade morphology                              | ZC3H7B::BCOR fusion or BCOR ITD; BCOR/cyclin D1      |
++----------------------------+----------------------------------------------------+------------------------------------------------------+
+
+Table 15D: Biphasic lesions
++-------------------------------+-------------------------------+-------------------------------+-----------------------------------+
+| Lesion                        | Epithelium                    | Stroma                        | Behaviour                         |
++-------------------------------+-------------------------------+-------------------------------+-----------------------------------+
+| Adenomyoma                    | Benign glands                 | Benign, in smooth muscle      | Benign                            |
+| Adenofibroma                  | Benign epithelium             | Benign fibrous                | Benign                            |
+| Atypical polypoid adenomyoma  | Atypical endometrioid glands  | Myofibromatous                | Hyperplasia/carcinoma association |
+| Adenosarcoma                  | Benign-appearing glands       | Malignant                     | Malignant; overgrowth >=25% worse |
+| Carcinosarcoma                | Malignant carcinoma           | Malignant mesenchymal-appearing| Metaplastic carcinoma            |
++-------------------------------+-------------------------------+-------------------------------+-----------------------------------+
+
+10.18 Rapid-recall flashcards (source)
+1. Q: First step in a uterine histopathology question? A: Identify lineage (epithelial, smooth-muscle, endometrial stromal or biphasic), then assess architecture, cytology, mitoses, tumour-cell necrosis, invasion and immunophenotype together.
+2. Q: How is hyperplasia without atypia distinguished from atypical hyperplasia/EIN? A: Both have increased gland-to-stroma ratio and altered architecture; EIN additionally has cytological features differing from the background endometrium and is premalignant.
+3. Q: FIGO architectural grades for endometrioid carcinoma? A: Grade 1 <=5% solid non-squamous growth; Grade 2 6-50%; Grade 3 >50%; marked nuclear atypia may justify one-grade upgrade.
+4. Q: Why is serous carcinoma always high grade? A: Defined by high-grade cytology (marked pleomorphism, prominent nucleoli, brisk mitoses) and strongly associated with abnormal p53; endometrioid grading does not apply.
+5. Q: Why is serous EIC not harmless? A: Despite "intraepithelial", it may be associated with extrauterine disease and needs thorough staging assessment.
+6. Q: Morphology suggesting clear-cell carcinoma? A: Tubulocystic, papillary and solid patterns with hobnail cells, hyalinised papillary cores and clear or eosinophilic cytoplasm; clear cytoplasm alone is not diagnostic.
+7. Q: Which leiomyoma variant is cellular but bland? A: Cellular leiomyoma; distinguish from endometrial stromal tumour.
+8. Q: Classic triad of conventional spindle-cell LMS? A: Diffuse moderate-to-severe atypia, coagulative tumour-cell necrosis, high mitotic activity (~>=10/10 HPF); >=2 of 3 commonly used.
+9. Q: Which variants do not follow the conventional 2-of-3 rule? A: Epithelioid and myxoid LMS; variant-specific criteria; myxoid LMS may have deceptively low mitotic activity.
+  10. Q: Define STUMP. A: Uterine smooth-muscle tumour that cannot be confidently classified as benign leiomyoma or malignant LMS after adequate sampling and specialist gynaecological pathology review.
+  11. Q: What distinguishes LG-ESS from a stromal nodule? A: Infiltrative margins and/or vascular invasion.
+  12. Q: Molecular groups of HG-ESS? A: YWHAE::NUTM2-rearranged and BCOR-associated (ZC3H7B::BCOR fusion or BCOR ITD); JAZF1 is more characteristic of LG-ESS.
+  13. Q: Defining components of adenosarcoma? A: Benign-appearing epithelial glands with malignant mesenchymal stroma, leaf-like architecture and stromal condensation around glands.
+  14. Q: Sarcomatous overgrowth in adenosarcoma? A: Pure sarcomatous component >=25% of tumour; associated with more aggressive course and poorer prognosis.
+  15. Q: How is uterine carcinosarcoma classified today? A: High-grade metaplastic carcinoma, not conventional sarcoma; both components malignant and usually share clonal origin.
+
+10.19 Rapid-recall MCQs (source, with answers)
+1. 58-year-old, curettage shows crowded glands with cytology differing from background. Next consideration? B. Atypical hyperplasia/EIN; exclude concurrent endometrioid carcinoma. (EIN is premalignant; adequate sampling needed.)
+2. Endometrioid carcinoma with 35% solid non-squamous growth and focal squamous differentiation. Grade? B. Grade 2. (6-50% solid non-squamous growth; squamous areas excluded.)
+3. True of serous endometrial carcinoma? B. High grade by definition and often abnormal p53. (Endometrioid 5/50% scheme not applied.)
+4. Bland smooth-muscle fascicles, 18 mitoses/10 HPF, no significant atypia, no coagulative necrosis. Best interpretation? B. Potential pitfall: very high mitoses can occur in bland leiomyoma; specialist assessment required. (Counts >15/10 HPF pitfall; not mitotic-count-only diagnosis.)
+5. Classic triad for conventional spindle-cell LMS? B. Atypia, coagulative tumour-cell necrosis and high mitotic activity. (At least 2 of 3.)
+6. Smooth-muscle tumour not confidently classified after adequate sampling and specialist review? B. STUMP.
+7. Separates LG-ESS from stromal nodule? B. Infiltrative margins and/or vascular invasion. (CD10, uniform cells and JAZF1 can occur in both.)
+8. HG-ESS with round-cell component, strong cyclin D1 and BCOR. Molecular group? B. YWHAE::NUTM2-rearranged HG-ESS. (BCOR-associated HG-ESS is separate; CD10 variable.)
+9. Biphasic tumour with benign-appearing glands and malignant stromal component, leaf-like architecture? B. Adenosarcoma. (Carcinosarcoma has two malignant components; adenofibroma/adenomyoma benign.)
+  10. True of uterine carcinosarcoma? B. Metaplastic high-grade carcinoma with clonal epithelial and sarcomatous components. (Not conventional sarcoma; not adenosarcoma.)
+
+10.20 Data limitations of this rebuild
+- No incidence, prevalence, survival, recurrence-rate or drug-dose data are provided in the source; no figures can therefore be quoted.
+- No formal staging table is included in the source.
+- Source content is a handwritten histopathology revision with no live guideline re-verification in this pass.
+
+END OF MODULE 21
+
+11. Management Flowchart
+==============================================================================
 
 Flowchart 1: Lineage-first approach to a uterine tumour
 
@@ -824,219 +1060,3 @@ Flowchart 4: Biphasic uterine lesion
                                                                     | sarcoma; gynaecological-oncology|
                                                                     | MDT                            |
                                                                     +--------------------------------+
-
-======================================================================
-13. COMPLICATIONS AND PROGNOSIS
-======================================================================
-
-[SOURCE NOTE] Prognostic meaning and complications by entity:
-
-A. Precursor lesions
-- Hyperplasia without atypia: progression risk substantially lower than atypical hyperplasia/EIN. Managed with progestogen and follow-up; the source gives no numerical progression rate.
-- Atypical hyperplasia/EIN: premalignant with a clinically important risk of concurrent or subsequent endometrioid carcinoma. Adequate sampling is needed to exclude a concurrent carcinoma before assuming it is an isolated precursor. Under-treatment risks progression; fertility-sparing therapy requires repeated histological surveillance.
-
-B. Endometrial carcinomas
-- Serous carcinoma: aggressive high-grade carcinoma by definition, often p53-abnormal; p16 often diffuse. Not to be graded by the endometrioid scheme.
-- Serous EIC: despite being intraepithelial, may be associated with extrauterine disease and requires thorough staging assessment. Under-recognition is a key trap.
-- Clear-cell carcinoma: uncommon but high risk. Clear cytoplasm alone is non-specific; misdiagnosis can occur with secretory change, Arias-Stella reaction, clear-cell change in other carcinomas or metastatic clear-cell tumour.
-- Mucinous carcinoma: must exclude cervical or gastrointestinal primary to avoid misdiagnosis and wrong management.
-- Mixed carcinoma: a minor component may still be clinically relevant; report components and proportions.
-- Undifferentiated/dedifferentiated and neuroendocrine carcinomas: uncommon and aggressive; specialist review required.
-- Modern risk integrates histotype, grade, stage, LVSI and molecular group (POLE-mutated, MMR-deficient, NSMP, p53-abnormal).
-
-C. Smooth-muscle tumours
-- Conventional leiomyoma and its benign variants: benign; not LMS. Bizarre atypia or high mitoses alone must not be over-called.
-- Cellular leiomyoma can mimic endometrial stromal tumour; misclassification risks inappropriate management.
-- FH-deficient leiomyoma: marker of FH deficiency and possible HLRCC (autosomal dominant; cutaneous and uterine leiomyomas; aggressive renal cancer risk). Missing the diagnosis means missing genetic counselling and renal cancer risk for the patient and family.
-- Leiomyosarcoma: malignant smooth-muscle tumour; management depends on stage, histology, resectability and patient factors. Uncontained morcellation when malignancy is suspected or cannot be excluded is a major avoidable hazard.
-- STUMP: uncertain malignant potential; recurrence is uncommon but possible and can occur after a prolonged interval. Individualised follow-up is required. Unexpected STUMP after surgery requires MDT review of the specimen, operative details and follow-up plan.
-- Variant LMS: epithelioid and myxoid variants have their own criteria; myxoid LMS may have deceptively low mitotic activity, so under-recognition is a risk.
-
-D. Endometrial stromal tumours
-- Stromal nodule: circumscribed, no infiltration or vascular invasion; separated from LG-ESS by these features.
-- LG-ESS: infiltrative margins and/or vascular invasion; JAZF1-related fusions more characteristic.
-- HG-ESS: biologically aggressive; YWHAE::NUTM2 and BCOR-associated groups carry high-grade morphology and distinct molecular drivers. Merging these groups or assigning JAZF1 to classic high-grade ESS is an exam and diagnostic error.
-
-E. Mixed/biphasic tumours
-- Adenomyoma and adenofibroma: benign.
-- Atypical polypoid adenomyoma: may coexist with or be associated with endometrial hyperplasia/carcinoma; adequate sampling and follow-up are needed, especially for fertility preservation.
-- Adenosarcoma: malignant; sarcomatous overgrowth (>=25% pure sarcomatous component) is associated with a more aggressive clinical course and poorer prognosis; heterologous elements may occur.
-- Carcinosarcoma: highly aggressive biphasic tumour with two malignant components; behaves and is treated as a high-grade metaplastic carcinoma. Missing the carcinoma nature risks inappropriate sarcoma-type management.
-
-[CLINICAL EXPLANATION] Complications of clinical management:
-- Inadequate sampling may miss concurrent or invasive carcinoma, leading to undertreatment.
-- Morcellation of an unsuspected malignancy risks peritoneal dissemination and upstaging; avoid uncontained morcellation when malignancy is suspected or cannot be excluded.
-- Unnecessary radical surgery for a benign variant may cause avoidable morbidity and loss of fertility.
-- Missed FH deficiency/HLRCC leads to missed renal cancer surveillance and family counselling.
-- Fertility-sparing management of EIN requires repeated histological surveillance; non-adherence risks progression.
-- The source provides no survival percentages, recurrence rates or complication frequencies; these are data limitations.
-
-======================================================================
-14. FOLLOW-UP AND COUNSELLING
-======================================================================
-
-[SOURCE NOTE] Follow-up and counselling points stated or implied in the source:
-- Hyperplasia without atypia: progestogen-based management with follow-up sampling according to symptoms, risk factors and response.
-- Atypical hyperplasia/EIN: after fertility-sparing progestin treatment, repeated histological surveillance and specialist follow-up are required. Hysterectomy is definitive when childbearing is complete.
-- FH-deficient leiomyoma: take family history and refer for genetic counselling/risk assessment when FH deficiency is recognised; HLRCC is autosomal dominant and carries aggressive renal cancer risk.
-- STUMP: recurrence is uncommon but possible and can occur after a prolonged interval; follow-up is individualised. If diagnosed unexpectedly after surgery, review the specimen, operative details and follow-up plan in an MDT setting.
-- LMS: multidisciplinary care depending on stage, histology, resectability and patient factors; avoid morcellation when suspected.
-- APA: adequate sampling and follow-up, especially when fertility preservation is considered, because of association with endometrial hyperplasia/carcinoma.
-- Adenosarcoma: assess sarcomatous overgrowth (>=25%) and heterologous elements; overgrowth predicts a more aggressive course and poorer prognosis.
-- Carcinosarcoma: managed as a metaplastic carcinoma within gynaecological-oncology pathways.
-
-[CLINICAL EXPLANATION] Counselling themes:
-- Explain the diagnosis in plain language and the difference between benign variants, uncertain potential (STUMP) and sarcoma; avoid using "atypical" and "malignant" interchangeably.
-- Discuss the possibility of upgrade on final pathology or of unexpected findings, especially after morcellation.
-- For women desiring fertility, explain that fertility-sparing options exist only for carefully selected atypical hyperplasia/EIN (and selective early endometrioid disease) and require close histological surveillance and specialist input.
-- For FH deficiency, explain autosomal-dominant inheritance and the need for genetic counselling and renal risk assessment for the patient and relatives.
-- Report components and proportions in mixed tumours because a minor component can matter clinically.
-- Ensure that molecular testing is used where it resolves a differential or informs risk, not as a replacement for morphology.
-
-[SOURCE NOTE] The source does not specify a follow-up interval, duration, imaging schedule or tumour-marker surveillance; these must come from current disease-specific guidelines. [CLINICAL EXPLANATION] In general gynaecological-oncology practice, patients with LMS, HG-ESS, adenosarcoma with overgrowth or carcinosarcoma need specialist surveillance; the exact schedule is outside the source. For patients with HLRCC, renal surveillance is guided by genetics/oncology services. No specific contraception or future-pregnancy protocol is given in the source.
-
-======================================================================
-15. HIGH-YIELD REVISION
-======================================================================
-
-15.1 Must-know numbers and cutoffs
-- Chronic hyperplasia risk factors: prolonged unopposed oestrogen, obesity, chronic anovulation, exogenous oestrogen without adequate progestogen.
-- FIGO endometrioid grade: Grade 1 <=5% solid non-squamous growth; Grade 2 6-50%; Grade 3 >50%. Squamous areas excluded.
-- Nuclear atypia: may justify a one-grade upgrade in the appropriate setting.
-- High mitotic pitfall: >15 mitoses per 10 HPF can occur in an otherwise bland leiomyoma without significant atypia or coagulative tumour-cell necrosis.
-- Conventional spindle-cell LMS: >=2 of 3 features (moderate-to-severe atypia, coagulative tumour-cell necrosis, mitoses conventionally ~>=10/10 HPF).
-- STUMP: uncertain after adequate sampling and specialist review; recurrence uncommon but possible after prolonged interval.
-- Adenosarcoma sarcomatous overgrowth: pure sarcomatous component >=25% of tumour.
-- FH-deficient leiomyoma: FH loss and/or 2SC positive; HLRCC autosomal dominant with aggressive renal cancer risk.
-- Serous EIC: may have extrauterine spread; not harmless.
-- p53, p16, ER/PR, CD10, cyclin D1, BCOR, desmin, SMA, h-caldesmon, JAZF1, YWHAE::NUTM2, ZC3H7B::BCOR, BCOR ITD.
-- Molecular groups of endometrial carcinoma: POLE-mutated, MMR-deficient, NSMP, p53-abnormal.
-
-15.2 Golden rules (all)
-1. Name the lineage before naming the tumour.
-2. Hyperplasia without atypia has a lower progression risk than atypical hyperplasia/EIN.
-3. Atypical hyperplasia/EIN is premalignant; exclude concurrent carcinoma.
-4. FIGO endometrioid grade uses non-squamous solid growth: <=5%, 6-50%, >50%.
-5. Marked nuclear atypia may justify a one-grade upgrade in the appropriate setting.
-6. Squamous differentiation does not turn endometrioid carcinoma into pure squamous carcinoma.
-7. Villoglandular endometrioid carcinoma is not serous carcinoma.
-8. Serous carcinoma is high grade by definition and often p53-abnormal.
-9. Serous EIC can be associated with extrauterine disease.
-  10. Hobnail cells with tubulocystic/papillary architecture suggest clear-cell carcinoma; clear cytoplasm alone is not enough.
-  11. Cellular leiomyoma is cellular but cytologically bland.
-  12. Bizarre nuclei alone do not prove LMS.
-  13. Coagulative tumour-cell necrosis differs from hyaline/infarct-type necrosis.
-  14. The classic 2-of-3 LMS rule applies to conventional spindle-cell tumours, not to epithelioid or myxoid variants.
-  15. STUMP means uncertain malignant potential, not proven malignancy.
-  16. Avoid uncontained morcellation when LMS or STUMP is suspected.
-  17. FH-deficient leiomyoma can signal HLRCC and aggressive renal cancer risk.
-  18. LG-ESS shows infiltrative margins and/or vascular invasion.
-  19. YWHAE::NUTM2 and BCOR alterations identify HG-ESS molecular groups.
-  20. JAZF1 fusions are more characteristic of LG-ESS.
-  21. Adenosarcoma has benign glands and malignant stroma; sarcomatous overgrowth (>=25%) is adverse.
-  22. Carcinosarcoma/MMT is a metaplastic carcinoma in modern classification.
-  23. Carcinosarcoma has two malignant components; adenosarcoma has benign glands.
-  24. Clear cytoplasm alone does not diagnose clear-cell carcinoma; mimics include Arias-Stella reaction, secretory change and metastatic clear-cell tumour.
-
-15.3 Scope-of-error / examiner traps (all)
-- Calling every biphasic uterine tumour a sarcoma (adenofibroma is benign; adenosarcoma has malignant stroma; carcinosarcoma has two malignant components).
-- Diagnosing from one immunostain instead of full morphology.
-- Treating carcinosarcoma as a conventional uterine sarcoma.
-- Forgetting adequate sampling is part of the diagnosis.
-- Equating gland crowding with atypia; calling all complex hyperplasia atypical.
-- Including squamous areas in the solid-growth grade.
-- Treating a villoglandular endometrioid tumour as serous.
-- Applying the low-grade endometrioid grading scheme to serous carcinoma.
-- Treating serous EIC as a harmless in-situ lesion.
-- Diagnosing clear-cell carcinoma from clear cytoplasm alone.
-- Ignoring a cervical or gastrointestinal primary for mucinous carcinoma.
-- Treating red or hyaline degeneration as tumour-cell necrosis.
-- Calling a bizarre leiomyoma malignant on atypia alone.
-- Diagnosing LMS from mitotic count alone; missing the FH/HLRCC family history.
-- Using rapid growth as a diagnostic test.
-- Morcellating an unclassified smooth-muscle tumour.
-- Treating STUMP as a confirmed low-grade sarcoma.
-- Calling a stromal nodule an ESS without invasion; using CD10 alone to define stromal differentiation.
-- Assigning a JAZF1 fusion to classic high-grade YWHAE/BCOR ESS; merging YWHAE::NUTM2 with BCOR-associated HG-ESS.
-- Calling an adenofibroma an adenosarcoma without stromal atypia/mitoses; missing coexistent carcinoma in APA; confusing adenosarcoma with carcinosarcoma.
-
-15.4 Quick comparison tables
-
-Table 15A: Endometrioid grading
-+----------+------------------------------------+
-| Grade    | Solid non-squamous growth          |
-+----------+------------------------------------+
-| Grade 1  | 5% or less                         |
-| Grade 2  | 6-50%                              |
-| Grade 3  | More than 50%                      |
-+----------+------------------------------------+
-Note: nuclear atypia may justify a one-grade upgrade in the appropriate setting; exclude squamous differentiation; serous carcinoma is not graded by this scheme.
-
-Table 15B: Leiomyoma versus LMS versus STUMP
-+-----------------------------+----------------------+----------------------+----------------------------+
-| Feature                     | Leiomyoma variants   | LMS                  | STUMP                      |
-+-----------------------------+----------------------+----------------------+----------------------------+
-| Atypia                      | None to bizarre      | Moderate-severe      | Equivocal                  |
-| Coagulative necrosis        | Absent               | Present              | Equivocal                  |
-| Mitoses                      | Low (high pitfall    | High (~>=10/10 HPF)  | Equivocal                  |
-|                             | >15/10 HPF possible) |                      |                            |
-| Diagnosis                   | Benign               | >=2 of 3 (classic    | Uncertain after adequate   |
-|                             |                      | spindle-cell)        | specialist review          |
-+-----------------------------+----------------------+----------------------+----------------------------+
-
-Table 15C: Endometrial stromal tumours
-+----------------------------+----------------------------------------------------+------------------------------------------------------+
-| Entity                     | Key morphology                                     | Molecular / marker clue                              |
-+----------------------------+----------------------------------------------------+------------------------------------------------------+
-| Stromal nodule             | Circumscribed, no infiltration/vascular invasion   | JAZF1-related fusions may occur                      |
-| LG-ESS                     | Uniform small cells, delicate arterioles, invasive | JAZF1-related fusion                                 |
-| HG-ESS (YWHAE::NUTM2)      | High-grade round cells +/- spindle component       | YWHAE::NUTM2; cyclin D1/BCOR strong; CD10 variable   |
-| HG-ESS (BCOR-associated)   | High-grade morphology                              | ZC3H7B::BCOR fusion or BCOR ITD; BCOR/cyclin D1      |
-+----------------------------+----------------------------------------------------+------------------------------------------------------+
-
-Table 15D: Biphasic lesions
-+-------------------------------+-------------------------------+-------------------------------+-----------------------------------+
-| Lesion                        | Epithelium                    | Stroma                        | Behaviour                         |
-+-------------------------------+-------------------------------+-------------------------------+-----------------------------------+
-| Adenomyoma                    | Benign glands                 | Benign, in smooth muscle      | Benign                            |
-| Adenofibroma                  | Benign epithelium             | Benign fibrous                | Benign                            |
-| Atypical polypoid adenomyoma  | Atypical endometrioid glands  | Myofibromatous                | Hyperplasia/carcinoma association |
-| Adenosarcoma                  | Benign-appearing glands       | Malignant                     | Malignant; overgrowth >=25% worse |
-| Carcinosarcoma                | Malignant carcinoma           | Malignant mesenchymal-appearing| Metaplastic carcinoma            |
-+-------------------------------+-------------------------------+-------------------------------+-----------------------------------+
-
-15.5 Rapid-recall flashcards (source)
-1. Q: First step in a uterine histopathology question? A: Identify lineage (epithelial, smooth-muscle, endometrial stromal or biphasic), then assess architecture, cytology, mitoses, tumour-cell necrosis, invasion and immunophenotype together.
-2. Q: How is hyperplasia without atypia distinguished from atypical hyperplasia/EIN? A: Both have increased gland-to-stroma ratio and altered architecture; EIN additionally has cytological features differing from the background endometrium and is premalignant.
-3. Q: FIGO architectural grades for endometrioid carcinoma? A: Grade 1 <=5% solid non-squamous growth; Grade 2 6-50%; Grade 3 >50%; marked nuclear atypia may justify one-grade upgrade.
-4. Q: Why is serous carcinoma always high grade? A: Defined by high-grade cytology (marked pleomorphism, prominent nucleoli, brisk mitoses) and strongly associated with abnormal p53; endometrioid grading does not apply.
-5. Q: Why is serous EIC not harmless? A: Despite "intraepithelial", it may be associated with extrauterine disease and needs thorough staging assessment.
-6. Q: Morphology suggesting clear-cell carcinoma? A: Tubulocystic, papillary and solid patterns with hobnail cells, hyalinised papillary cores and clear or eosinophilic cytoplasm; clear cytoplasm alone is not diagnostic.
-7. Q: Which leiomyoma variant is cellular but bland? A: Cellular leiomyoma; distinguish from endometrial stromal tumour.
-8. Q: Classic triad of conventional spindle-cell LMS? A: Diffuse moderate-to-severe atypia, coagulative tumour-cell necrosis, high mitotic activity (~>=10/10 HPF); >=2 of 3 commonly used.
-9. Q: Which variants do not follow the conventional 2-of-3 rule? A: Epithelioid and myxoid LMS; variant-specific criteria; myxoid LMS may have deceptively low mitotic activity.
-  10. Q: Define STUMP. A: Uterine smooth-muscle tumour that cannot be confidently classified as benign leiomyoma or malignant LMS after adequate sampling and specialist gynaecological pathology review.
-  11. Q: What distinguishes LG-ESS from a stromal nodule? A: Infiltrative margins and/or vascular invasion.
-  12. Q: Molecular groups of HG-ESS? A: YWHAE::NUTM2-rearranged and BCOR-associated (ZC3H7B::BCOR fusion or BCOR ITD); JAZF1 is more characteristic of LG-ESS.
-  13. Q: Defining components of adenosarcoma? A: Benign-appearing epithelial glands with malignant mesenchymal stroma, leaf-like architecture and stromal condensation around glands.
-  14. Q: Sarcomatous overgrowth in adenosarcoma? A: Pure sarcomatous component >=25% of tumour; associated with more aggressive course and poorer prognosis.
-  15. Q: How is uterine carcinosarcoma classified today? A: High-grade metaplastic carcinoma, not conventional sarcoma; both components malignant and usually share clonal origin.
-
-15.6 Rapid-recall MCQs (source, with answers)
-1. 58-year-old, curettage shows crowded glands with cytology differing from background. Next consideration? B. Atypical hyperplasia/EIN; exclude concurrent endometrioid carcinoma. (EIN is premalignant; adequate sampling needed.)
-2. Endometrioid carcinoma with 35% solid non-squamous growth and focal squamous differentiation. Grade? B. Grade 2. (6-50% solid non-squamous growth; squamous areas excluded.)
-3. True of serous endometrial carcinoma? B. High grade by definition and often abnormal p53. (Endometrioid 5/50% scheme not applied.)
-4. Bland smooth-muscle fascicles, 18 mitoses/10 HPF, no significant atypia, no coagulative necrosis. Best interpretation? B. Potential pitfall: very high mitoses can occur in bland leiomyoma; specialist assessment required. (Counts >15/10 HPF pitfall; not mitotic-count-only diagnosis.)
-5. Classic triad for conventional spindle-cell LMS? B. Atypia, coagulative tumour-cell necrosis and high mitotic activity. (At least 2 of 3.)
-6. Smooth-muscle tumour not confidently classified after adequate sampling and specialist review? B. STUMP.
-7. Separates LG-ESS from stromal nodule? B. Infiltrative margins and/or vascular invasion. (CD10, uniform cells and JAZF1 can occur in both.)
-8. HG-ESS with round-cell component, strong cyclin D1 and BCOR. Molecular group? B. YWHAE::NUTM2-rearranged HG-ESS. (BCOR-associated HG-ESS is separate; CD10 variable.)
-9. Biphasic tumour with benign-appearing glands and malignant stromal component, leaf-like architecture? B. Adenosarcoma. (Carcinosarcoma has two malignant components; adenofibroma/adenomyoma benign.)
-  10. True of uterine carcinosarcoma? B. Metaplastic high-grade carcinoma with clonal epithelial and sarcomatous components. (Not conventional sarcoma; not adenosarcoma.)
-
-15.7 Data limitations of this rebuild
-- No incidence, prevalence, survival, recurrence-rate or drug-dose data are provided in the source; no figures can therefore be quoted.
-- No formal staging table is included in the source.
-- Source content is a handwritten histopathology revision with no live guideline re-verification in this pass.
-
-END OF MODULE 21

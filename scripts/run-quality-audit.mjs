@@ -7,22 +7,87 @@ const validation = JSON.parse(readFileSync(validationPath, 'utf8'));
 const rows = validation.rows;
 
 const HEADINGS = [
-  '01. TOPIC / INTRODUCTION',
-  '02. DEFINITION',
-  '03. INCIDENCE',
-  '04. PREVALENCE',
-  '05. RISK FACTORS',
-  '06. PATHOPHYSIOLOGY',
-  '07. CLASSIFICATION / TYPES / GRADING / STAGING',
-  '08. CLINICAL FEATURES',
-  '09. DIAGNOSIS',
-  '10. LABORATORY / INVESTIGATIONS',
-  '11. MANAGEMENT',
-  '12. MANAGEMENT FLOWCHART',
-  '13. COMPLICATIONS AND PROGNOSIS',
-  '14. FOLLOW-UP AND COUNSELLING',
-  '15. HIGH-YIELD REVISION',
+  '01. Topic / Clinical Overview',
+  '02. Definition',
+  '03. Incidence',
+  '04. Prevalence',
+  '05. Risk Factors',
+  '06. Pathophysiology',
+  '07. Clinical Features',
+  '08. Diagnosis',
+  '09. Laboratory Investigations',
+  '10. Management',
+  '11. Management Flowchart',
 ];
+
+const EMOJI_RE = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/u;
+
+const countDiagramBlocks = (text) => {
+  const lines = text.replace(/\r\n/g, '\n').split('\n');
+  let blocks = 0;
+  let inFence = false;
+  let fenceHasConnector = false;
+  let inBlock = false;
+  let blockHasConnector = false;
+  let blockLines = 0;
+  const flush = () => {
+    if (inBlock && blockLines >= 3 && blockHasConnector) blocks++;
+    inBlock = false;
+    blockHasConnector = false;
+    blockLines = 0;
+  };
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (trimmed.startsWith('```')) {
+      if (inFence) {
+        if (fenceHasConnector) blocks++;
+        inFence = false;
+        fenceHasConnector = false;
+      } else {
+        inFence = true;
+        fenceHasConnector = false;
+      }
+      continue;
+    }
+    if (inFence) {
+      if (/-->|->|=>|^\s*v\s*$|\|/.test(line)) fenceHasConnector = true;
+      continue;
+    }
+    const isArt =
+      /[+][-]{2,}[+]/.test(line) ||
+      /-->|->|=>/.test(line) ||
+      /^\s*\|\s*/.test(line) ||
+      /^\s*v\s*$/.test(line) ||
+      /^\s*\[.*\]\s*$/.test(line);
+    const isConnector = /-->|->|=>|^\s*v\s*$/.test(line);
+    if (!trimmed) {
+      flush();
+      continue;
+    }
+    if (isArt) {
+      if (!inBlock) {
+        inBlock = true;
+        blockLines = 0;
+        blockHasConnector = false;
+      }
+      blockLines++;
+      if (isConnector) blockHasConnector = true;
+    } else {
+      flush();
+    }
+  }
+  flush();
+  return blocks;
+};
+
+const countPathways = (flowText) => {
+  const lines = flowText.replace(/\r\n/g, '\n').split('\n');
+  const labelLines = lines.filter((l) =>
+    /^\s*\[?(?:FLOWCHART|PATHWAY|CHART|DIAGRAM|ALGORITHM|FIGURE)\s+[0-9A-Z]/i.test(l.trim()),
+  ).length;
+  const numberedSubs = lines.filter((l) => /^11\.\d+\s+\S/.test(l.trim())).length;
+  return Math.max(labelLines, numberedSubs);
+};
 
 const PROHIBITED = ['Source Scope', 'Target Track', 'References and Source Notes'];
 
@@ -30,26 +95,26 @@ const ITEMS = [
   ['01', 'FILE_NAME_EXACT', 'Required module filename exists and matches registry number/title'],
   ['02', 'UTF8_CLEAN', 'UTF-8 text readable with no replacement characters or NUL bytes'],
   ['03', 'TITLE_NUMBER_TOPIC', 'Document opens with MODULE NN — exact registry topic title'],
-  ['04', 'ALL_15_SECTIONS', 'All 15 required numbered section headings are present'],
-  ['05', 'SECTION_ORDER', 'All 15 headings occur in the exact required sequence'],
+  ['04', 'ALL_11_SECTIONS', 'All 11 required numbered section headings are present'],
+  ['05', 'SECTION_ORDER', 'All 11 headings occur in the exact required sequence'],
   ['06', 'NO_PROHIBITED_TITLES', 'No prohibited section titles appear as headings'],
-  ['07', 'NO_PLACEHOLDERS_OR_AI_META', 'No unfinished markers, placeholders or AI meta-commentary'],
+  ['07', 'NO_PLACEHOLDERS_OR_AI_META', 'No unfinished markers, placeholders, emoji or AI meta-commentary'],
   ['08', 'MINIMUM_WORD_COUNT', 'Substantive standalone document length (>=2,500 words)'],
   ['09', 'SEC01_TOPIC_INTRO_OBJECTIVES_SOURCING', 'Section 01 states topic, relevance, objectives and evidence/sourcing'],
   ['10', 'SEC02_DEFINITION_CRITERIA', 'Section 02 gives accepted/diagnostic definition and distinctions'],
   ['11', 'SEC03_SEC04_INCIDENCE_PREVALENCE_SEPARATE', 'Incidence and prevalence are separate sections with data-limitation statements'],
   ['12', 'SEC05_RISK_FACTORS', 'Section 05 covers risk factors or states source limitations'],
   ['13', 'SEC06_PATHOPHYSIOLOGY', 'Section 06 explains mechanism/pathophysiology'],
-  ['14', 'SEC07_CLASSIFICATION_GRADING_STAGING', 'Section 07 preserves classification, grading, staging or clinical categories'],
-  ['15', 'SEC08_CLINICAL_FEATURES', 'Section 08 covers symptoms, signs and clinical presentations'],
-  ['16', 'SEC09_DIAGNOSIS_DIFFERENTIAL', 'Section 09 gives diagnostic approach, criteria and differential/pitfalls'],
-  ['17', 'SEC10_INVESTIGATIONS', 'Section 10 gives laboratory, imaging, histology or other investigations'],
-  ['18', 'SEC11_MANAGEMENT', 'Section 11 gives management options, treatment details and escalation'],
-  ['19', 'SEC12_ASCII_FLOWCHART', 'Section 12 contains readable ASCII box-and-connector flowchart artwork'],
-  ['20', 'SEC12_DECISION_BRANCHES', 'Section 12 contains decision nodes/branching logic consistent with management'],
-  ['21', 'SEC13_COMPLICATIONS_PROGNOSIS', 'Section 13 covers complications and prognosis/outcomes'],
-  ['22', 'SEC14_FOLLOW_UP_COUNSELLING', 'Section 14 covers follow-up, monitoring and counselling'],
-  ['23', 'SEC15_HIGH_YIELD_REVISION', 'Section 15 consolidates numerical high-yield revision and rapid-recall material'],
+  ['14', 'SEC08_CLASSIFICATION_GRADING_STAGING', 'Section 08 preserves classification, grading, staging or clinical categories'],
+  ['15', 'SEC07_CLINICAL_FEATURES', 'Section 07 covers symptoms, signs and clinical presentations'],
+  ['16', 'SEC08_DIAGNOSIS_DIFFERENTIAL', 'Section 08 gives diagnostic approach, criteria and differential/pitfalls'],
+  ['17', 'SEC09_INVESTIGATIONS', 'Section 09 gives laboratory, imaging, histology or other investigations'],
+  ['18', 'SEC10_MANAGEMENT', 'Section 10 gives management options, treatment details and escalation'],
+  ['19', 'SEC11_ASCII_FLOWCHART', 'Section 11 contains >=2 distinctive ASCII box-and-connector flowcharts and the module has >=4 diagrams'],
+  ['20', 'SEC11_DECISION_BRANCHES', 'Section 11 contains decision nodes/branching logic consistent with management'],
+  ['21', 'SEC10_COMPLICATIONS_PROGNOSIS', 'Section 10 covers complications and prognosis/outcomes'],
+  ['22', 'SEC10_FOLLOW_UP_COUNSELLING', 'Section 10 covers follow-up, monitoring and counselling'],
+  ['23', 'SEC10_HIGH_YIELD_REVISION', 'Section 10 consolidates numerical high-yield revision and rapid-recall material'],
   ['24', 'SOURCE_ATTRIBUTION_EVIDENCE_LABELS_NUMERIC_RETENTION', 'Source attribution, evidence labels and >=75% clinical numerical-token retention'],
   ['25', 'LIVE_GUIDELINE_VERSION_VERIFICATION', 'Guideline edition/version independently verified against official publication'],
   ['26', 'CLASSIFICATION_STAGING_VERIFICATION', 'Classifications/staging/grading independently verified against official source'],
@@ -121,10 +186,14 @@ const auditRow = (row) => {
     ? (sourceNums.size - missingNums.length) / sourceNums.size
     : 1;
 
-  const hasFlowBox = /[+][-]{2,}[+]/.test(sections[11]) || /\|/.test(sections[11]);
-  const hasFlowConnector =
-    /-->|->|=>/.test(sections[11]) || /^\s*v\s*$/m.test(sections[11]);
-  const hasDecision = /\?/.test(sections[11]) || /\bYES\b/i.test(sections[11]) || /\bNO\b/i.test(sections[11]);
+  const flow = sections[10] || '';
+  const hasFlowBox = /[+][-]{2,}[+]/.test(flow) || /^\s*\[.*\]\s*$/m.test(flow) || /```/.test(flow);
+  const hasFlowConnector = /-->|->|=>/.test(flow) || /^\s*v\s*$/m.test(flow);
+  const hasDecision =
+    /\?/.test(flow) || /\bYES\b/i.test(flow) || /\bNO\b/i.test(flow) || /\|.*\|.*(YES|NO)/i.test(flow);
+  const diagramBlocks = countDiagramBlocks(text);
+  const pathwayCount = countPathways(flow);
+  const noEmoji = !EMOJI_RE.test(text);
 
   const pass = [
     row.exists,
@@ -133,13 +202,17 @@ const auditRow = (row) => {
     positions.every((p) => p >= 0),
     positions.every((p, i) => i === 0 || (p >= 0 && p > positions[i - 1])),
     row.exists && prohibitedFound.length === 0,
-    row.exists && !/\[CONTINUE\]|\bTODO\b|\bTBD\b|\bPLACEHOLDER\b|lorem ipsum|as an AI|ChatGPT|language model/i.test(text),
+    row.exists &&
+      noEmoji &&
+      !/\[CONTINUE\]|\bTODO\b|\bTBD\b|\bPLACEHOLDER\b|lorem ipsum|as an AI|ChatGPT|language model/i.test(text),
     row.words >= 2500,
     sections[0].length >= 250 &&
-      /specialt|relevan|introduction/i.test(sections[0]) &&
+      /specialt|relevan|introduction|clinical overview/i.test(sections[0]) &&
       /objective/i.test(sections[0]) &&
       /source|evidence/i.test(sections[0]) &&
-      text.includes('[SOURCE NOTE]'),
+      text.includes('[SOURCE NOTE]') &&
+      text.includes('Visual and clinical label key') &&
+      text.includes('Evidence verification record'),
     sections[1].length >= 200 && /definition|defined|criteria/i.test(sections[1]),
     sections[2].length >= 120 &&
       /incidence/i.test(sections[2]) &&
@@ -147,18 +220,20 @@ const auditRow = (row) => {
       /prevalence/i.test(sections[3]),
     sections[4].length >= 200 && /risk|protective|factor/i.test(sections[4]),
     sections[5].length >= 250 && /pathophys|mechanis|pathogen|aetiolog|etiology/i.test(sections[5]),
-    sections[6].length >= 250 && /classif|stage|grade|type|category/i.test(sections[6]),
-    sections[7].length >= 250 && /symptom|sign|present|feature/i.test(sections[7]),
-    sections[8].length >= 300 && /diagnos|differential/i.test(sections[8]),
-    sections[9].length >= 300 && /investigat|test|imagin|ultrasound|histolog|laborator|screen/i.test(sections[9]),
-    sections[10].length >= 500 && /management|treat|therap|surg|medical|conservative/i.test(sections[10]),
-    sections[11].length >= 300 && hasFlowBox && hasFlowConnector,
-    sections[11].length >= 300 && hasDecision,
-    sections[12].length >= 250 && /complication|prognos|outcome|sequelae/i.test(sections[12]),
-    sections[13].length >= 250 && /follow|surveillance|monitor|counsel|contracept|future pregnancy/i.test(sections[13]),
-    sections[14].length >= 800 &&
-      /golden|key number|rapid|flashcard|mcq|self-|high-yield/i.test(sections[14]) &&
-      /\d/.test(sections[14]),
+    sections[7].length >= 500 &&
+      /classification, grading and staging/i.test(sections[7]) &&
+      /classif|stage|grade|type|category/i.test(sections[7]),
+    sections[6].length >= 250 && /symptom|sign|present|feature/i.test(sections[6]),
+    sections[7].length >= 300 && /diagnos|differential/i.test(sections[7]),
+    sections[8].length >= 300 && /investigat|test|imagin|ultrasound|histolog|laborator|screen/i.test(sections[8]),
+    sections[9].length >= 500 && /management|treat|therap|surg|medical|conservative/i.test(sections[9]),
+    sections[10].length >= 300 && hasFlowBox && hasFlowConnector && pathwayCount >= 2 && diagramBlocks >= 4,
+    sections[10].length >= 300 && hasDecision,
+    sections[9].length >= 500 && /complication|prognos|outcome|sequelae/i.test(sections[9]),
+    sections[9].length >= 500 && /follow|surveillance|monitor|counsel|contracept|future pregnancy/i.test(sections[9]),
+    sections[9].length >= 800 &&
+      /golden|key number|rapid|flashcard|mcq|self-|high-yield/i.test(sections[9]) &&
+      /\d/.test(sections[9]),
     /source tag|source foundation|source attribution|rebuilt from|corpus-derived|source material/i.test(text) &&
       text.includes('[SOURCE NOTE]') &&
       text.includes('[CLINICAL EXPLANATION]') &&
@@ -169,6 +244,9 @@ const auditRow = (row) => {
     retention: Number((retention * 100).toFixed(1)),
     missingNumericTokens: missingNums.slice(0, 12),
     prohibitedFound,
+    diagramBlocks,
+    pathwayCount,
+    noEmoji,
   };
 
   const result = ITEMS.map(([id, key, label], idx) => ({
@@ -206,7 +284,7 @@ out.push('');
 out.push('Audit policy');
 out.push('------------');
 out.push('Items 01-24 are automated corpus/structure/source-integrity checks and pass for a module only when the check is satisfied.');
-out.push('Items 25-30 require independent access to current official publications, clinical review of management flowcharts and clinician sign-off; they are therefore marked PENDING in this corpus-derived rebuild pass.');
+out.push('Items 25-30 require complete independent verification of edition, classifications, doses and epidemiology against current official publications, clinical review of management flowcharts and clinician sign-off; they remain PENDING where those checks are incomplete.');
 out.push('A module is marked FINALIZED only when all 30 items are PASS. No module is marked FINALIZED while any item is PENDING or FAIL.');
 out.push('');
 out.push('Result summary');
@@ -243,6 +321,7 @@ for (const a of audited) {
   out.push(`MODULE ${a.num} — ${a.title}`);
   out.push(`  File: FINAL_MODULES/${a.filename}`);
   out.push(`  Automated: ${a.automatedPass}/24 pass; live verification/sign-off pending: ${a.pending}/6`);
+  out.push(`  Diagrams detected: ${a.details.diagramBlocks}; Section 11 pathways detected: ${a.details.pathwayCount}`);
   out.push(`  Numerical token retention: ${a.details.retention}%${a.details.missingNumericTokens.length ? ` (first missing tokens: ${a.details.missingNumericTokens.join(', ')})` : ''}`);
   const failed = a.result.filter((x) => x.status === 'FAIL');
   if (failed.length) {

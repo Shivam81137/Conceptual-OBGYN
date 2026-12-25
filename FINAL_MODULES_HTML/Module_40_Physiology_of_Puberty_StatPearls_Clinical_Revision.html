@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 40 — Physiology of Puberty (StatPearls)</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 40 — Physiology of Puberty (StatPearls)</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 40 — Physiology of Puberty (StatPearls)</h1>
+  <p>Short title: Physiology of Puberty</p>
+<p>Clinical specialty: Paediatric endocrinology, adolescent medicine, reproductive endocrinology</p>
+<p>Source foundation: StatPearls: Physiology, Puberty (NBK534827). This is a corpus-derived rebuild of the existing module source material; independent live verification against the published source is pending.</p>
+<p>Source weighting in the module corpus: Very High Yield.</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Puberty is the physical maturation through which an adolescent reaches sexual maturity and becomes capable of reproduction. It typically begins at 8-13 years in girls and 9-14 years in boys and proceeds through five Tanner stages. The source reviews the hormonal axis, female and male pubertal sequences, adrenarche, the growth spurt, evaluation of pubertal disorders, premature adrenarche, precocious puberty (central and peripheral), delayed puberty, hypogonadotropic and hypergonadotropic hypogonadism, and contrasexual development. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The hypothalamic-pituitary-gonadal (HPG) axis controls the initiation of puberty through pulsatile gonadotropin-releasing hormone (GnRH). Kisspeptin neurons in the arcuate nucleus release neurokinin B and dynorphin to generate GnRH pulses. Luteinising hormone (LH) and follicle-stimulating hormone (FSH) act on Leydig and Sertoli cells in the testes and on theca and granulosa cells in the ovaries. The adrenal zona reticularis drives adrenarche separately from the HPG axis. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The earliest hormonal sign of puberty is pulsatile LH release during sleep; at the end of puberty the sleep/wake difference disappears. Before puberty, FSH and LH are low. Growth hormone (GH) and insulin-like growth factor-1 (IGF-1) support the growth spurt: GH augments FSH-induced granulosa differentiation and ovarian IGF-1, and isolated GH deficiency often delays puberty. Prolactin rises in female puberty but is stable in male puberty. Insulin rises during puberty and correlates positively with IGF-1. Limbic receptors for sex steroids contribute to increased sex drive, emotional volatility and impulsivity. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The physiology of puberty is foundational to OB-GYN practice because it determines the timing of menarche and ovulation, adult height, bone mass and future fertility, and because disorders of puberty frequently present first to gynaecologists or adolescent health services. The clinical objectives are to recognise normal pubertal timing and sequence, distinguish central from peripheral precocious puberty, identify pathological delayed puberty, avoid mislabelling benign variants, and counsel adolescents and families about normal variation and psychosocial consequences. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The evidence base is the StatPearls review as captured in the module source material. This is a corpus-derived rebuild that preserves the source's milestones, definitions, test protocols and clinical pearls. It does not claim live verification of the original StatPearls article. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>Physiology, Puberty (MED, 2023). Europe PMC PMID 30521248; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30521248&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Puberty is the process of physical maturation through which an adolescent reaches sexual maturity and becomes capable of reproduction. Normal onset is 8-13 years in girls and 9-14 years in boys. Tanner staging describes five stages of secondary sexual development; in boys it assesses testes, penis, pubic hair and linear growth, and in girls it assesses breast, pubic hair and linear growth. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Key terms and definitions in the source:</p>
+<ul class="clinical-list"><li>Thelarche: breast development, typically the first sign in girls at about 9-10 years; oestrogen develops the lactiferous ducts.</li><li>Pubarche: pubic hair development, about 6 months after thelarche in girls; adrenal androgens produce coarse, thick, dark hair.</li><li>Adrenarche: maturation of the adrenal zona reticularis with rising DHEA, DHEAS and androstenedione at about 6-8 years; it produces pubarche, apocrine odour, oily skin and acne and is independent of the HPG axis.</li><li>Menarche: first menstrual bleeding; it occurs 1.5-3 years after thelarche, at about 12.8 years in White girls and 3-8 months later in African-American girls.</li><li>First ovulation: about 6-9 months after menarche, due to an immature positive-feedback mechanism.</li><li>First ejaculation: occurs about 1 year after the testes begin to enlarge; it does not by itself indicate fertility, which is achieved on average about one year later.</li><li>Precocious puberty: secondary sexual characteristics before 8 years in girls or before 9 years in boys.</li><li>Central precocious puberty (CPP): HPG activation with early but normally sequenced puberty.</li><li>Peripheral precocious puberty (PPP): non-HPG sex steroids causing rapid, atypically sequenced progression.</li><li>Premature adrenarche: pubic/axillary hair and sebaceous activity usually before 6 years, with pubertal DHEAS but prepubertal FSH, LH, oestradiol and testosterone; an ACTH test excludes congenital adrenal hyperplasia (CAH).</li><li>Delayed puberty: absence of puberty at 2-2.5 standard deviations above the mean age. In girls: no breast growth by 13 years or more than 4 years from thelarche to menarche. In boys: no testicular growth by 14 years or more than 4 years from first testicular enlargement to the end of puberty.</li><li>Hypogonadotropic hypogonadism: low gonadotropins due to hypothalamic or pituitary dysfunction (for example constitutional delay, Kallmann syndrome, hypopituitarism, systemic illness, opioids or glucocorticoids).</li><li>Hypergonadotropic hypogonadism: elevated FSH/LH due to gonadal failure (for example Turner syndrome, Klinefelter syndrome, torsion, cryptorchidism, autoimmune ovarian failure, galactosaemia).</li><li>Constitutional delay: transient delay with delayed bone age, low IGF-1 and a prepubertal GnRH test; puberty occurs spontaneously, final height is often below predicted, and the trunk is short.</li><li>Contrasexual development: features of the opposite sex; it is commoner in girls. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> This source uses more than 4 years from thelarche to menarche (girls) or from first testicular enlargement to completion (boys) as a delayed-puberty criterion. Other sources use a 3-year interval for girls. Apply the criterion specified by the source being examined and state the definition explicitly. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Normal onset (8-13 years in girls, 9-14 years in boys) must not be confused with the thresholds for precocious puberty (before 8 years in girls, before 9 years in boys). A girl who begins puberty at 7 years has precocious puberty; a girl who begins at 8 years is within the normal range. A boy who begins at 14 years is at the upper limit of normal; absence of testicular growth by 14 years, or delayed progression, raises concern for delayed puberty. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source does not report incidence rates for precocious puberty, delayed puberty, premature adrenarche, hypogonadotropic or hypergonadotropic hypogonadism, or contrasexual development. Its figures describe the normal age of onset (8-13 years in girls and 9-14 years in boys), the five Tanner stages and the timing of normal milestones; these are not incidence figures. This is a data limitation, and no incidence statistic can therefore be quoted. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Population timing data included in the source:</p>
+<ul class="clinical-list"><li>Menarche occurs 1.5-3 years after thelarche, at about 12.8 years in White girls and 3-8 months later in African-American girls.</li><li>First ovulation usually occurs 6-9 months after menarche.</li><li>Ovarian volume increases from about 0.5 cm3 to about 4.0 cm3.</li><li>The first hormonal sign (sleep-entrained pulsatile LH) precedes the physical signs; the source does not give an incidence for this pattern. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Incidence would describe new cases of a puberty disorder in a population over time. The source's milestone ages and proportions (for example, menarche timing by racial group) are descriptive epidemiology, not incidence of disorder. A clinical examination question may expect the normal age ranges; these should not be re-labelled as incidence. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> No prevalence estimates are provided in this source for central or peripheral precocious puberty, premature adrenarche, delayed puberty, constitutional delay, hypogonadotropic or hypergonadotropic hypogonadism, or contrasexual development. There are no general-population versus high-risk prevalence data in the source material. This is an explicit data limitation; no statistic can therefore be quoted. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> What can be stated from the source is the relative ranking of causes rather than prevalence. For example, the source notes that central precocious puberty is more common in girls and is mostly idiopathic, while peripheral precocious puberty causes rapid, atypically sequenced progression. It also notes that contrasexual development is commoner in girls. These are qualitative clinical patterns, not prevalence estimates. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source identifies the following aetiological and risk categories.</p>
+<h3>A. Genetic and chromosomal factors</h3>
+<ul class="clinical-list"><li>Kallmann syndrome: failure of GnRH neuron migration, causing anosmia and absent hypothalamic GnRH cells (hypogonadotropic hypogonadism).</li><li>Turner syndrome (45,X): gonadal failure and hypergonadotropic hypogonadism; features include webbed neck, short stature, coarctation, shield chest and primary amenorrhoea.</li><li>Klinefelter syndrome (47,XXY): hypergonadotropic hypogonadism; small testes, gynaecomastia, tall stature, long legs and short arms.</li><li>Noonan syndrome, myotonic dystrophy and LH receptor mutations are listed among causes of hypergonadotropic hypogonadism.</li><li>Testotoxicosis: constitutive LHCGR activating mutation, causing gonadotropin-independent puberty in boys.</li><li>McCune-Albright syndrome: GNAS-related (the table in this source labels it GNAS-related), with café-au-lait spots, polyostotic fibrous dysplasia and precocious puberty.</li><li>Genetic defects are also listed among causes of hypogonadotropic hypogonadism.</li><li>The evaluation flow lists genetics, growth pattern, nutrition, exercise and exogenous steroids as history domains. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Age and sex factors</h3>
+<ul class="clinical-list"><li>Central precocious puberty is more common in girls and is mostly idiopathic.</li><li>Contrasexual development is commoner in girls.</li><li>Premature adrenarche usually presents before 6 years.</li><li>McCune-Albright can cause vaginal bleeding as early as 2 years.</li><li>Testotoxicosis presents in boys at 2-4 years.</li><li>Delayed puberty is defined by the 13-year (girls) and 14-year (boys) thresholds, or by more than 4 years of progression.</li><li>First ejaculation occurs about 1 year after testicular enlargement, and fertility about 1 year after that. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. CNS and pituitary factors</h3>
+<ul class="clinical-list"><li>CNS/pituitary lesions can produce normal but early puberty, advanced bone age and visual field defects.</li><li>Causes listed for central precocious puberty include neoplasm, radiation, head trauma and genetic causes.</li><li>Hypopituitarism and hypothalamic-pituitary damage (surgery, tumour, infection, injury) cause hypogonadotropic hypogonadism.</li><li>Kallmann syndrome causes anosmia through failed GnRH neuron migration. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Systemic and nutritional factors</h3>
+<ul class="clinical-list"><li>Systemic illness causing delayed puberty or hypogonadotropic hypogonadism: hypothyroidism, cystic fibrosis, sickle cell disease, coeliac disease, diabetes, poor nutrition, stress, long-term glucocorticoids, opioids and iron overload.</li><li>Hypergonadotropic causes include torsion, cryptorchidism, autoimmune ovarian failure and galactosaemia (about half of girls with galactosaemia have ovarian failure according to the source).</li><li>Functional hypogonadism is associated with energy deficit, nutrition, stress, illness and glucocorticoids. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Exogenous and iatrogenic factors</h3>
+<ul class="clinical-list"><li>Exogenous hormones: oral contraceptives or anabolic steroids; detect with urinalysis. Girls may have no pubic hair and darker areolae; boys may have small testes.</li><li>Exogenous androgens cause virilisation in girls; oestrogen-secreting tumours cause contrasexual development in boys.</li><li>Radiation, surgery, infection or injury to the hypothalamic-pituitary region; torsion; cryptorchidism; chemotherapy or radiation (hypergonadotropic gonadal failure). <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Protective factors</h3>
+<ul class="clinical-list"><li>The source does not list specific protective factors. It emphasises normal nutrition, growth and absence of inappropriate exogenous hormones in the evaluation. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The mechanism common to many risk factors is disruption of the HPG axis at one or more levels. Hypothalamic or pituitary disease reduces GnRH/LH/FSH drive; gonadal disease or chromosomal abnormalities impair steroidogenesis and follicular development; exogenous sex steroids or activating receptor mutations bypass normal central control. Psychosocial stressors and energy deficit suppress the axis, while obesity and exogenous oestrogens can produce breast tissue that may be mistaken for true thelarche. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Normal HPG axis:</p>
+<ul class="clinical-list"><li>CNS inhibition of GnRH wanes about 1 year before puberty.</li><li>Kisspeptin neurons in the arcuate nucleus release neurokinin B and dynorphin to generate pulses of GnRH.</li><li>Pulsatile GnRH from the hypothalamus stimulates pituitary gonadotropes to release LH and FSH.</li><li>Gonads produce sex steroids and support gametogenesis; negative feedback keeps levels stable.</li><li>FSH rises to increase oestrogen synthesis and oogenesis in females and to start sperm production in males.</li><li>LH rises to increase progesterone in females and testosterone in males.</li><li>Before puberty, FSH and LH are low.</li><li>The earliest hormonal sign of puberty is pulsatile LH release during sleep; at the end of puberty the sleep/wake difference disappears. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Female pubertal physiology and sequence:</p>
+<ul class="clinical-list"><li>Thelarche is typically the first sign, around 9-10 years; oestrogen develops the lactiferous ducts, and progesterone increases lobular alveoli.</li><li>Pubarche occurs about 6 months after thelarche; pubic hair becomes coarse, thick and dark.</li><li>Axillary hair appears about 2 years after pubarche and is mediated by testosterone.</li><li>Menarche occurs 1.5-3 years after thelarche, at about 12.8 years in White girls and 3-8 months later in African-American girls.</li><li>The endometrium undergoes cycles of proliferation and regression with fluctuating oestradiol until oestrogen withdrawal triggers the first bleed.</li><li>Progesterone remains low until a post-menarchal rise indicates ovulation.</li><li>First ovulation occurs 6-9 months after menarche because the positive-feedback mechanism is immature.</li><li>Oestradiol causes secondary sexual characteristics, reproductive organ growth, fat deposition in hips and breasts, and bone maturation. Ovarian volume increases from about 0.5 cm3 to about 4.0 cm3.</li><li>The uterus changes from a tear-drop shape (cervix and isthmus make up to two-thirds of the volume) to a pear shape as the body grows.</li><li>The labia enlarge; a clear-white discharge occurs before menarche. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Male pubertal physiology and sequence:</p>
+<ul class="clinical-list"><li>LH stimulates testosterone synthesis by Leydig cells.</li><li>FSH stimulates sperm production by Sertoli cells.</li><li>Testicular enlargement, from seminiferous tubule growth, is the first sign. The testis increases in size to Tanner stage 4, when adult length and volume are reached; scrotal skin thins and darkens.</li><li>The penis grows after testicular enlargement.</li><li>First ejaculation occurs about 1 year after the testes begin to enlarge; it does not itself mean fertility, which is achieved on average about one year later.</li><li>Adrenarche at about 6-8 years produces pubic hair, apocrine odour, oily skin and acne.</li><li>The growth spurt arises because sex steroids raise GH, GH raises IGF-1, and IGF-1 drives somatic growth, for example trabecular bone.</li><li>The larynx and vocal cords enlarge after the growth spurt; the voice may crack and deepen.</li><li>Axillary, chest and facial hair appear about 2 years after pubarche.</li><li>Pubertal gynaecomastia is benign, due to a transient oestrogen-testosterone imbalance, and usually resolves by 18 years with reassurance. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Pathophysiology of disorders:</p>
+<ul class="clinical-list"><li>Central precocious puberty: premature HPG activation gives early but normally sequenced puberty, usually idiopathic in girls; CNS or pituitary lesions cause normal but early puberty with advanced bone age and visual field defects; neoplasm, radiation, head trauma and genetic causes are listed.</li><li>Peripheral precocious puberty: sex steroids are produced independently of the HPG axis, giving rapid, atypically sequenced progression. Examples include McCune-Albright syndrome (café-au-lait spots, polyostotic fibrous dysplasia, precocious puberty; vaginal bleeding as early as age 2), testotoxicosis (constitutive LHCGR-activating mutation with high sex steroids and low LH), exogenous hormones, and hCG-secreting tumours in boys.</li><li>hCG-secreting tumours in boys: hepatoma, teratoma and pineal germinoma; hCG acts like LH on Leydig cells, causing incomplete puberty because the testes remain small without FSH. Girls do not develop precocious puberty because they also need FSH for ovarian oestrogen production.</li><li>Premature adrenarche: DHEAS is pubertal, but FSH, LH, oestradiol and testosterone are prepubertal; an ACTH stimulation test excludes CAH.</li><li>Delayed puberty: hypogonadotropic hypogonadism results from hypothalamic/pituitary damage (surgery, tumour, infection, injury), genetic defects, stress, opioids, glucocorticoids, nutrition or iron overload. Hypergonadotropic hypogonadism results from gonadal failure (Turner, Klinefelter, Noonan, myotonic dystrophy, LH receptor mutations, torsion, cryptorchidism, autoimmune ovarian failure, galactosaemia).</li><li>Constitutional delay: transient, with delayed bone age and low IGF-1, a prepubertal GnRH test, spontaneous puberty, final height often below predicted and short trunk.</li><li>Kallmann syndrome: failure of GnRH neuron migration leads to anosmia and absent hypothalamic GnRH cells, causing hypogonadotropic hypogonadism.</li><li>Turner syndrome (45,X): webbed neck, short stature, coarctation, shield chest and primary amenorrhoea; hypergonadotropic due to gonadal failure.</li><li>Klinefelter syndrome (47,XXY): small testes, gynaecomastia, tall stature, long legs and short arms; hypergonadotropic.</li><li>Contrasexual development: in girls, male-pattern hair, hirsutism, clitoromegaly and loss of breast contour can result from polycystic ovaries, adrenal over-response, Cushing syndrome, acromegaly, exogenous androgens, adrenal or ovarian tumours, or hyperprolactinaemia. In boys it is rare and usually due to oestrogen-secreting tumours. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The central versus peripheral distinction is physiological: in central precocious puberty the whole HPG axis is reactivated, so GnRH stimulation produces a rise in LH/FSH and puberty follows a normal sequence. In peripheral precocious puberty the gonads or an exogenous source produce sex steroids despite suppressed gonadotropins, so GnRH stimulation produces no rise and the sequence is often atypical. In delayed puberty, the pattern of LH/FSH separates central (low) from gonadal (high) failure. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h4>DIAGRAM: Puberty as re-activation of the HPG axis</h4>
+<pre class="diagram" aria-label="Clinical diagram">  Childhood: CNS inhibition of GnRH; FSH and LH are low
+                            |
+                            v  (inhibition wanes about 1 year before puberty)
+  Kisspeptin neurons (arcuate nucleus)
+     neurokinin B and dynorphin modulate GnRH pulses
+                            |
+                            v
+  Pulsatile GnRH --&gt; pituitary gonadotropes --&gt; LH + FSH
+                            |                      |
+             +--------------+----------------------+
+             v                                     v
+  Females: LH drives theca androgens;     Males: LH drives Leydig
+  FSH drives granulosa aromatase          testosterone; FSH drives
+  (oestrogen, oogenesis)                  Sertoli cells (spermatogenesis)
+             |                                     |
+             +------------------+------------------+
+                                v
+  Gonadal sex steroids and gametogenesis; negative feedback maintains levels
+  Earliest hormonal sign: pulsatile LH release during sleep</pre>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Normal female development:</p>
+<ul class="clinical-list"><li>Thelarche at about 9-10 years, then pubarche about 6 months later, then axillary hair about 2 years after pubarche, then menarche 1.5-3 years after thelarche, then first ovulation 6-9 months after menarche.</li><li>Menarche is a late event, not the first sign. The first cycles are not automatically ovulatory; ovulation begins 6-9 months after menarche.</li><li>Ovarian volume increases from about 0.5 cm3 to about 4.0 cm3; the uterus changes from a tear-drop shape to a pear shape; labia enlarge and a clear-white discharge precedes menarche. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Normal male development:</p>
+<ul class="clinical-list"><li>Testicular enlargement is the first sign, from seminiferous tubule growth; the testis reaches adult length and volume at Tanner stage 4; scrotal skin thins and darkens.</li><li>Penile growth follows testicular enlargement; first ejaculation occurs about 1 year after testicular enlargement; fertility is achieved on average about 1 year after first ejaculation.</li><li>Pubarche occurs alongside testicular growth; axillary, chest and facial hair appear about 2 years after pubarche; larynx enlargement, voice deepening and the growth spurt occur; pubertal gynaecomastia is usually transient and resolves by 18 years. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Precocious puberty:</p>
+<ul class="clinical-list"><li>Secondary sexual characteristics before 8 years in girls or 9 years in boys.</li><li>Central: early but normally sequenced puberty; may be idiopathic or due to CNS/pituitary lesions (neoplasm, radiation, head trauma, genetic); girls are more often affected and mostly idiopathic. CNS lesions may present with normal but early puberty, advanced bone age and visual field defects. Constitutional/idiopathic central precocious puberty shows a pubertal GnRH response and advanced bone age, and other causes must be excluded.</li><li>Peripheral: rapid, atypically sequenced progression; McCune-Albright (café-au-lait spots, polyostotic fibrous dysplasia, precocious puberty, vaginal bleeding as early as 2 years), testotoxicosis in boys 2-4 years (high sex steroids, low LH), hCG-secreting tumours in boys (incomplete puberty with small testes), exogenous hormones (no pubic hair, darker areolae in girls, small testes in boys; detected by urinalysis).</li><li>Premature adrenarche: pubic/axillary hair and sebaceous activity usually before 6 years; DHEAS pubertal; FSH, LH, oestradiol and testosterone prepubertal; GnRH response prepubertal; ACTH test excludes CAH. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Delayed puberty:</p>
+<ul class="clinical-list"><li>Absence of puberty at 2-2.5 standard deviations above the mean age. Girls: no breast growth by 13 years or more than 4 years from thelarche to menarche. Boys: no testicular growth by 14 years or more than 4 years from first testicular enlargement to the end of puberty.</li><li>Hypogonadotropic: constitutional delay, hypothalamic-pituitary damage (surgery, tumour, infection, injury), genetic defects, Kallmann, stress, opioids, glucocorticoids, nutrition, iron overload, systemic illness.</li><li>Constitutional delay: delayed bone age, low IGF-1, prepubertal GnRH test; puberty occurs spontaneously; final height often below predicted; short trunk.</li><li>Hypergonadotropic: gonadal failure with high FSH/LH; Turner (45,X; webbed neck, short stature, coarctation, shield chest, primary amenorrhoea), Klinefelter (47,XXY; small testes, gynaecomastia, tall stature, long legs, short arms), Noonan, myotonic dystrophy, LH receptor mutations, torsion, cryptorchidism, autoimmune ovarian failure, galactosaemia (about half of girls affected).</li><li>Kallmann syndrome: hypogonadotropic hypogonadism plus anosmia from failed GnRH neuron migration.</li><li>Systemic illness: hypothyroidism, cystic fibrosis, sickle cell disease, coeliac disease, diabetes, poor nutrition, long-term glucocorticoids. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Contrasexual development:</p>
+<ul class="clinical-list"><li>Girls: male-pattern hair, hirsutism, clitoromegaly and loss of breast contour; causes include polycystic ovaries, adrenal over-response, Cushing syndrome, acromegaly, exogenous androgens, adrenal or ovarian tumours and hyperprolactinaemia.</li><li>Boys: rare; usually oestrogen-secreting tumours.</li><li>Psychosocial: early or late maturers are at higher risk of emotional distress and low self-esteem. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Clinical red flags requiring prompt specialist assessment include visual field defects or signs of an intracranial lesion, very early or rapid virilisation, ambiguous genitalia or severe hypospadias in a boy with gynaecomastia (consider Klinefelter), anosmia with delayed puberty (Kallmann), and uncorrected systemic illness. These features help separate normal variants from pathology. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h4>DIAGRAM: Sequence of female pubertal development</h4>
+<pre class="diagram" aria-label="Clinical diagram">  Thelarche (about 9-10 years)
+       |
+       +--&gt; Pubarche (about 6 months after thelarche)
+       |         |
+       |         +--&gt; Axillary hair (about 2 years after pubarche)
+       |
+       +--&gt; Menarche (1.5-3 years after thelarche)
+                 |
+                 +--&gt; First ovulation (6-9 months after menarche)</pre>
+<p>Ovarian volume: about 0.5 cm3 -&gt; about 4.0 cm3 Uterus: tear-drop shape -&gt; pear shape</p>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> First-line assessment is history and examination with Tanner staging, growth charts and bone age; testing is tailored to the likely cause. The evaluation flow is: history (genetics, growth pattern, nutrition, exercise, exogenous steroids); examination (Tanner stage, fundi, smell, skin lesions); left wrist X-ray for bone age; LH, FSH, oestradiol and testosterone; GnRH stimulation test; MRI brain if CNS suspected; and karyotype, thyroid and other tests as indicated. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Clinical clues:</p>
+<ul class="clinical-list"><li>Smell and fundus: help detect Kallmann syndrome and CNS lesions.</li><li>Skin: café-au-lait spots suggest McCune-Albright syndrome.</li><li>Visual field defects suggest a CNS/pituitary lesion.</li><li>Exogenous hormone exposure: oral contraceptives or anabolic steroids; detect with urinalysis; no pubic hair and darker areolae in girls, small testes in boys.</li><li>Anosmia with delayed puberty suggests Kallmann syndrome.</li><li>Micropenis or cryptorchidism with delayed puberty suggests hypogonadotropic hypogonadism.</li><li>Downward centile crossing suggests constitutional delay; upward centile crossing suggests precocious puberty. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Diagnostic criteria:</p>
+<ul class="clinical-list"><li>Precocious puberty: secondary sexual characteristics before 8 years in girls or 9 years in boys.</li><li>Central precocious puberty: early secondary sexual characteristics with a pubertal rise in LH/FSH on GnRH stimulation; advanced bone age; normal or early sequence; more common in girls and mostly idiopathic.</li><li>Peripheral precocious puberty: suppressed gonadotropins with no rise on GnRH stimulation; sex steroids from a non-HPG source; rapid, atypical sequence.</li><li>Premature adrenarche: pubic/axillary hair and sebaceous activity usually before 6 years; DHEAS pubertal; FSH, LH, oestradiol and testosterone prepubertal; prepubertal GnRH test; ACTH test to exclude CAH.</li><li>Delayed puberty: no breast growth by 13 years or more than 4 years from thelarche to menarche in girls; no testicular growth by 14 years or more than 4 years from first enlargement to completion in boys; LH/FSH low in hypogonadotropic and high in hypergonadotropic causes.</li><li>Constitutional delay: delayed bone age, low IGF-1, prepubertal GnRH test; spontaneous puberty occurs; final height often below predicted; short trunk.</li><li>GnRH stimulation test: 100 micrograms GnRH after an overnight fast; measure FSH, LH, oestradiol and testosterone at 15, 30, 45 and 60 minutes; a rise occurs in central causes and no rise in peripheral causes. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Table 40-5. Test interpretation summary</p>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------------+--------------------------------------------------------------------------------------------+
+| Test                              | Purpose and interpretation                                                                 |
++-----------------------------------+--------------------------------------------------------------------------------------------+
+| Left wrist X-ray                  | Bone age; advanced bone age suggests precocious puberty; delayed in constitutional delay.  |
+| LH, FSH, oestradiol, testosterone | Baseline axis assessment; low/low in hypogonadotropic and high in hypergonadotropic delay. |
+| GnRH stimulation (100 micrograms) | Rise in central causes; no rise in peripheral causes.                                      |
+| MRI brain                         | CNS/pituitary lesion if CNS is suspected.                                                  |
+| Karyotype                         | Turner (45,X) and Klinefelter (47,XXY).                                                    |
+| ACTH stimulation                  | Exclude CAH in premature adrenarche.                                                       |
+| Urinalysis                        | Detect exogenous hormones (oral contraceptives or anabolic steroids).                      |
+| TSH, T3, T4                       | Thyroid disease evaluation in delayed puberty or thyroid-associated precocity.             |
+| Glucose, CBC, liver enzymes, ESR  | Systemic illness evaluation.                                                               |
++-----------------------------------+--------------------------------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Diagnostic pitfalls:</p>
+<ul class="clinical-list"><li>Treating premature adrenarche as central precocious puberty: premature adrenarche has pubertal DHEAS but prepubertal gonadotropins and sex steroids with a prepubertal GnRH response; ACTH testing excludes CAH.</li><li>Assuming menarche is the first sign of puberty; breast budding is the first sign in most girls.</li><li>Forgetting urinalysis for exogenous hormones.</li><li>Missing Kallmann syndrome in delayed puberty with anosmia.</li><li>Confusing constitutional delay with hypogonadism: both can show prepubertal gonadotropins on stimulation, but constitutional delay has delayed bone age and eventually progresses spontaneously.</li><li>Performing routine imaging for every early puberty: tailor testing; MRI is for suspected CNS or pituitary lesions, and karyotype for suspected chromosomal causes.</li><li>Expecting hCG-secreting tumours to cause puberty in girls; they cause precocity in boys only.</li><li>Confusing adrenarche with gonadarche: pubic hair alone does not mean central puberty.</li><li>Stating that FSH makes androgens (it is LH) or placing adrenarche under GnRH control. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> A rational diagnostic sequence is to confirm true precocious or delayed puberty, determine whether the HPG axis is active (central) or suppressed (peripheral), exclude a CNS/pituitary lesion when indicated, and then investigate the specific gonadal, adrenal, exogenous or systemic cause. Urgent evaluation is warranted for suspected CNS lesions with visual field defects or neurological signs, rapid virilisation, or ambiguous genitalia. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>08.1 Classification, grading and staging</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Tanner staging: five stages are used. In boys, assess testes, penis, pubic hair and linear growth; in girls, assess breast, pubic hair and linear growth. The source does not reproduce a full stage-by-stage descriptor table. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Table 40-1. Normal female and male puberty milestones</p>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------+------------------------------------------------------+----------------------------------------------------+
+| Event                        | Girls                                                | Boys                                               |
++------------------------------+------------------------------------------------------+----------------------------------------------------+
+| First sign                   | Thelarche (~9-10 years)                              | Testicular enlargement                             |
+| Pubarche                     | ~6 months after thelarche                            | Alongside testicular growth                        |
+| Axillary / body hair         | Axillary hair ~2 years after pubarche (testosterone) | Axillary, chest and facial hair ~2 years after     |
+|                              |                                                      | pubarche                                           |
+| Menarche / first ejaculation | Menarche 1.5-3 years after thelarche (~12.8 years in | First ejaculation ~1 year after testes begin to    |
+|                              | White girls; 3-8 months later in African-American    | enlarge                                            |
+|                              | girls)                                               |                                                    |
+| Fertility / ovulation        | First ovulation 6-9 months after menarche            | Fertility ~1 year after first ejaculation          |
+| Growth spurt / voice         | Growth spurt in female sequence                      | Growth spurt; larynx and vocal cords enlarge       |
+|                              |                                                      | after the growth spurt, voice deepens              |
+| Adrenarche                   | DHEA, DHEAS, androstenedione ~6-8 years; pubarche,   | Same adrenal process; pubarche, apocrine odour,    |
+|                              | apocrine odour, oily skin, acne; independent of HPG  | oily skin, acne                                    |
+| Ovarian volume / testis      | Ovarian volume ~0.5 to ~4.0 cm3                      | Testis reaches adult length and volume at Tanner 4 |
+| Gynaecomastia                | Not applicable                                       | Benign, transient; usually resolves by 18 years    |
++------------------------------+------------------------------------------------------+----------------------------------------------------+</pre>
+<p>Table 40-2. Classification of precocious puberty</p>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------+-----------------------------------------------------------------------------------------+
+| Type                          | Mechanism and examples                                                                  |
++-------------------------------+-----------------------------------------------------------------------------------------+
+| Central precocious puberty    | HPG activation; early but normal sequence; more common in girls; mostly idiopathic;     |
+| (CPP)                         | neoplasm, radiation, head trauma, genetic causes; GnRH test shows a pubertal rise.      |
+| Peripheral precocious puberty | Sex steroids independent of HPG; rapid, atypical sequence; McCune-Albright syndrome,    |
+| (PPP)                         | testotoxicosis, exogenous hormones, hCG-secreting tumours (boys), CNS/pituitary causes  |
+|                               | are central; GnRH test shows no rise.                                                   |
+| Premature adrenarche          | Pubic/axillary hair and sebaceous activity usually before 6 years; DHEAS pubertal;      |
+|                               | FSH, LH, oestradiol and testosterone prepubertal; GnRH test prepubertal; ACTH test      |
+|                               | excludes CAH.                                                                           |
+| McCune-Albright syndrome      | Café-au-lait spots, polyostotic fibrous dysplasia, precocious puberty; vaginal bleeding |
+|                               | as early as 2 years; GNAS-related; peripheral pattern.                                  |
+| Testotoxicosis                | Boys 2-4 years; constitutive LHCGR activating mutation; high sex steroids with low LH.  |
+| Exogenous hormones            | Oral contraceptives or anabolic steroids; detected by urinalysis; no pubic hair, darker |
+|                               | areolae in girls, small testes in boys.                                                 |
+| hCG-secreting tumours         | Boys only: hepatoma, teratoma, pineal germinoma; incomplete puberty with small testes.  |
++-------------------------------+-----------------------------------------------------------------------------------------+</pre>
+<p>Table 40-3. Classification of delayed puberty</p>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------+--------+-----------------------------------------------------+
+| Category          | FSH/LH | Examples                                            |
++-------------------+--------+-----------------------------------------------------+
+| Hypogonadotropic  | Low    | Constitutional delay, Kallmann syndrome,            |
+|                   |        | hypopituitarism, hypothalamic-pituitary damage,     |
+|                   |        | genetic defects, stress, opioids, glucocorticoids,  |
+|                   |        | nutrition, iron overload, systemic illness          |
+| Hypergonadotropic | High   | Turner (45,X), Klinefelter (47,XXY), Noonan,        |
+|                   |        | myotonic dystrophy, LH receptor mutations, torsion, |
+|                   |        | cryptorchidism, autoimmune ovarian failure,         |
+|                   |        | galactosaemia                                       |
++-------------------+--------+-----------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Table 40-4. Contrasexual development</p>
+<pre class="diagram" aria-label="Clinical diagram">+-------+----------------------------------------------------------------------------------------------------------+
+| Sex   | Causes                                                                                                   |
++-------+----------------------------------------------------------------------------------------------------------+
+| Girls | Polycystic ovaries, adrenal over-response, Cushing syndrome, acromegaly, exogenous androgens, adrenal or |
+|       | ovarian tumours, hyperprolactinaemia; features include male-pattern hair, hirsutism, clitoromegaly and   |
+|       | loss of breast contour.                                                                                  |
+| Boys  | Rare; usually oestrogen-secreting tumours.                                                               |
++-------+----------------------------------------------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source does not describe a formal grading or staging system for puberty disorders beyond Tanner staging and the central/peripheral, hypogonadotropic/hypergonadotropic classifications. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source's investigation set is summarised below.</p>
+<h3>A. Initial assessment</h3>
+<ul class="clinical-list"><li>History: genetics, growth pattern, nutrition, exercise, exogenous steroids, sense of smell, neurological symptoms.</li><li>Examination: Tanner staging (boys: testes, penis, pubic hair, linear growth; girls: breast, pubic hair, linear growth), growth chart, fundi, smell and skin lesions (café-au-lait spots).</li><li>Left wrist X-ray for bone age. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Specific laboratory tests</h3>
+<ul class="clinical-list"><li>LH and FSH.</li><li>Oestradiol and testosterone.</li><li>DHEAS in suspected premature adrenarche (pubertal DHEAS with prepubertal gonadotropins and sex steroids).</li><li>TSH, T3 and T4 for thyroid disease.</li><li>Glucose, complete blood count (CBC), liver enzymes and erythrocyte sedimentation rate (ESR) for systemic illness.</li><li>Urinalysis for exogenous hormones.</li><li>ACTH stimulation test to exclude CAH in premature adrenarche.</li><li>Karyotype for suspected Turner or Klinefelter syndrome.</li><li>Genetic testing as clinically indicated for hypogonadotropic or hypergonadotropic hypogonadism; LH receptor mutations and LHCGR activation in testotoxicosis are named in the source. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Confirmatory testing</h3>
+<ul class="clinical-list"><li>GnRH stimulation test: 100 micrograms GnRH after an overnight fast; FSH, LH, oestradiol and testosterone at 15, 30, 45 and 60 minutes; a rise indicates central activation, no rise indicates peripheral cause.</li><li>ACTH stimulation test for CAH in premature adrenarche.</li><li>Karyotype for Turner (45,X) and Klinefelter (47,XXY).</li><li>MRI brain when CNS or pituitary lesion is suspected. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Imaging</h3>
+<ul class="clinical-list"><li>Left wrist X-ray for bone age; advanced bone age suggests premature puberty; delayed bone age in constitutional delay.</li><li>MRI brain for suspected CNS/pituitary lesion (for example visual field defects, neurological features, or central precocious puberty). The source does not recommend routine MRI for every early puberty and advises tailoring testing. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Histopathology / cytology</h3>
+<ul class="clinical-list"><li>Not described in this physiology source as part of the routine puberty evaluation. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Molecular / genetic testing</h3>
+<ul class="clinical-list"><li>Karyotype for Turner (45,X) and Klinefelter (47,XXY).</li><li>Genetic causes are considered in central precocious puberty, hypogonadotropic hypogonadism and Kallmann syndrome; the source names LHCGR activation in testotoxicosis, GNAS-related McCune-Albright syndrome and LH receptor mutations in hypergonadotropic hypogonadism. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>G. Fetal / neonatal investigations</h3>
+<ul class="clinical-list"><li>Not applicable in this source. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>H. Monitoring / follow-up investigations</h3>
+<ul class="clinical-list"><li>The source does not specify a detailed monitoring schedule; it emphasises growth charts, Tanner staging, bone age and targeted testing. In clinical practice, height/growth velocity, pubertal progression, bone age and the specific hormone abnormality are followed; the source itself does not provide a schedule or drug monitoring protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Timing and interpretation matter: a single LH/FSH value can be prepubertal in early central puberty or in constitutional delay, so GnRH stimulation can help; the source's 100-microgram protocol is the specific one to remember. Exogenous hormone exposure can suppress gonadotropins and mimic central or gonadal disease, which is why urinalysis is included in the diagnostic work-up. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> This is a physiology-focused source. It does not give drug names, doses, routes or durations for the treatment of precocious or delayed puberty. The management principles supported by the source are summarised below; definitive hormonal therapy and puberty induction are specialist-directed.</p>
+<h3>A. General principles</h3>
+<ul class="clinical-list"><li>Confirm the diagnosis and classify the cause before treatment.</li><li>Tailor investigations: MRI is for suspected CNS or pituitary lesions; karyotype for suspected chromosomal causes; ACTH test to exclude CAH in premature adrenarche.</li><li>Address the underlying CNS, pituitary, systemic, nutritional, thyroid or exogenous cause.</li><li>Provide psychosocial counselling and confidential discussion of sexuality and safe sexual practice during adolescence.</li><li>Do not confuse premature adrenarche with central precocious puberty; do not treat it as CPP. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Premature adrenarche</h3>
+<ul class="clinical-list"><li>Usually presents before 6 years with pubic/axillary hair and sebaceous activity; DHEAS is pubertal, FSH, LH, oestradiol and testosterone are prepubertal, and the GnRH response is prepubertal.</li><li>Perform an ACTH stimulation test to exclude CAH.</li><li>Manage by observation and reassurance once CAH and other significant causes are excluded; the source does not recommend GnRH analogue therapy for this benign variant. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Central precocious puberty</h3>
+<ul class="clinical-list"><li>Identify the cause: idiopathic (more common in girls) or CNS/pituitary lesion (neoplasm, radiation, head trauma, genetic); MRI when CNS or pituitary lesion is suspected.</li><li>Treat the underlying CNS or systemic cause when present.</li><li>The source does not give a GnRH analogue dose or monitoring regimen. <span class="badge badge-slate">[SOURCE NOTE]</span> Definitive therapy for CPP is specialist-directed. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>D. Peripheral precocious puberty</h3>
+<ul class="clinical-list"><li>Treat the specific cause.</li><li>Exogenous hormones: stop the exposure; urinalysis can help identify it.</li><li>McCune-Albright syndrome: manage the associated endocrinopathies and precocity in specialist care; the source does not list drug doses.</li><li>Testotoxicosis: constitutive LHCGR activation with high sex steroids and low LH; specialist management is required; the source gives no dose regimen.</li><li>hCG-secreting tumours in boys (hepatoma, teratoma, pineal germinoma): oncology/specialist management of the tumour.</li><li>Premature thelarche or isolated breast tissue: if the picture is benign, reassurance and follow-up are appropriate; avoid treating a benign variant as CPP. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>E. Delayed puberty</h3>
+<ul class="clinical-list"><li>Treat systemic illness, nutritional deficiency, thyroid disease, coeliac disease, diabetes, cystic fibrosis or other underlying disease.</li><li>Review medications such as opioids or long-term glucocorticoids; address stress and energy deficit.</li><li>Constitutional delay: explain that puberty occurs spontaneously; monitor growth and pubertal progression; final height may be below predicted and the trunk short.</li><li>Hypogonadotropic hypogonadism: evaluate for Kallmann syndrome (anosmia), hypopituitarism and CNS lesions; genetic and pituitary assessment as indicated.</li><li>Hypergonadotropic hypogonadism: karyotype for Turner/Klinefelter; evaluate for ovarian failure (autoimmune, galactosaemia, torsion); specialist fertility and hormone therapy.</li><li>The source does not give a puberty-induction drug regimen. <span class="badge badge-slate">[SOURCE NOTE]</span> Refer to paediatric or reproductive endocrinology for induction. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>F. Contrasexual development</h3>
+<ul class="clinical-list"><li>Girls: evaluate for polycystic ovaries, adrenal over-response, Cushing syndrome, acromegaly, exogenous androgens, adrenal or ovarian tumours and hyperprolactinaemia.</li><li>Boys: rare; evaluate for oestrogen-secreting tumours.</li><li>Treat the cause; referral to endocrinology, gynaecology or oncology is indicated. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>G. Psychosocial management</h3>
+<ul class="clinical-list"><li>Early or late maturers are at higher risk of emotional distress and low self-esteem.</li><li>Offer confidential discussion of sexuality and safe sexual practice during adolescence.</li><li>Gynaecomastia of puberty is benign and usually resolves by 18 years with reassurance. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Maternal and fetal safety is not directly relevant to this non-obstetric physiology module. For adolescents who may become pregnant, counselling should include contraception and safe sexual practice, and any hormone treatment must be supervised by a specialist. The source provides no drug doses; hence first-line, second-line and rescue drug regimens cannot be extracted from it. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>10.1 Complications and prognosis</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Complications and prognostic points in the source:</p>
+<ul class="clinical-list"><li>Early or late maturers are at higher risk of emotional distress and low self-esteem.</li><li>The source identifies advanced bone age as a feature of CNS lesions and premature puberty. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Advanced bone age in precocious puberty may compromise adult height. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>Central precocious puberty may be caused by a CNS/pituitary neoplasm, radiation, head trauma or genetic defect; visual field defects can occur with CNS lesions.</li><li>McCune-Albright syndrome: café-au-lait spots, polyostotic fibrous dysplasia and precocious puberty; vaginal bleeding can occur as early as 2 years.</li><li>hCG-secreting tumours in boys (hepatoma, teratoma, pineal germinoma) cause incomplete puberty with small testes.</li><li>Exogenous hormones (oral contraceptives or anabolic steroids) can produce precocious or contrasexual features and are detected with urinalysis.</li><li>Constitutional delay ends in spontaneous puberty, but final height is often below predicted and the trunk is short.</li><li>Kallmann syndrome leads to anosmia and absent hypothalamic GnRH cells, with hypogonadotropic hypogonadism.</li><li>Turner syndrome (45,X) is associated with webbed neck, short stature, coarctation, shield chest and primary amenorrhoea; Klinefelter syndrome (47,XXY) with small testes, gynaecomastia, tall stature, long legs and short arms.</li><li>Galactosaemia is associated with ovarian failure in about half of affected girls.</li><li>Pubertal gynaecomastia is benign and usually resolves by 18 years.</li><li>First ejaculation does not itself mean fertility; fertility is achieved on average about 1 year later. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Long-term management of complications includes psychosocial support, growth and bone-age monitoring, treatment of the underlying endocrine or CNS cause, and specialist fertility care for gonadal failure. Precocious puberty may require early evaluation and treatment to preserve final height; delayed puberty may require induction therapy when the diagnosis is confirmed. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>10.2 Follow-up and counselling</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Follow-up and counselling points in the source:</p>
+<ul class="clinical-list"><li>Early or late maturers are at higher risk of emotional distress and low self-esteem; address psychosocial impact alongside investigation.</li><li>Offer confidential discussion of sexuality and safe sexual practice during adolescence.</li><li>Pubertal gynaecomastia is benign and usually resolves by 18 years with reassurance.</li><li>Explain the normal sequence: thelarche, pubarche, axillary hair, menarche and ovulation in girls; testicular enlargement, penile growth, first ejaculation, fertility and body/voice changes in boys.</li><li>Explain that menarche is a late event and that first cycles are not automatically ovulatory; ovulation usually begins 6-9 months after menarche.</li><li>Explain that first ejaculation is not the same as fertility; fertility is achieved on average about 1 year after first ejaculation.</li><li>Constitutional delay is eventually self-limited; monitor growth and pubertal progression.</li><li>For premature adrenarche, exclude CAH with an ACTH test and manage as a benign variant.</li><li>For suspected CNS/pituitary disease, visual field defects, or chromosomal causes, ensure appropriate specialist review and/or karyotype.</li><li>The source does not specify a structured follow-up interval or a long-term surveillance schedule; care should be individualised. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Counselling should also address the normal age range of puberty (8-13 years in girls, 9-14 years in boys), the wide variation in timing and the distinction between normal variation and pathology. Adolescents with delayed puberty should be reassured that constitutional delay is common and self-limited, but should be reviewed for growth and progress. Families should be advised to avoid exogenous hormones and anabolic steroids and to seek care for red-flag features. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>10.3 High-yield revision, rapid recall and MCQs</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Unless otherwise marked, all items in this section are preserved or adapted from the module source material (StatPearls clinical notes, golden rules, examiner traps, 15 flashcards and 10 MCQs).</p>
+<h3>A. Fifteen last-minute pearls (source)</h3>
+<ol class="clinical-list"><li>Puberty onset: girls 8-13 years, boys 9-14 years.</li><li>Kisspeptin/neurokinin B/dynorphin drive GnRH pulses.</li><li>First hormonal sign: sleep-entrained LH pulses.</li><li>Girls: thelarche first; boys: testicular enlargement first.</li><li>Pubarche about 6 months after thelarche; menarche 1.5-3 years after thelarche.</li><li>First ovulation 6-9 months after menarche.</li><li>Ovarian volume 0.5 to 4.0 cm3.</li><li>Adrenarche (6-8 years) is independent of the HPG axis.</li><li>Precocious: before 8 years in girls, before 9 years in boys.</li><li>GnRH test: 100 micrograms; rise means central.</li><li>hCG tumours cause precocity in boys only.</li><li>McCune-Albright: café-au-lait spots, fibrous dysplasia and precocious puberty.</li><li>Delayed: no breast by 13 years in girls, no testis growth by 14 years in boys.</li><li>Kallmann: anosmia plus low GnRH.</li><li>Turner 45,X; Klinefelter 47,XXY.</li></ol>
+<h3>B. Numbers and thresholds to memorise</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------------+----------------------------------------------------------------------+
+| Item                              | Value / rule                                                         |
++-----------------------------------+----------------------------------------------------------------------+
+| Normal puberty onset              | Girls 8-13 years; boys 9-14 years                                    |
+| Tanner stages                     | Five stages                                                          |
+| Thelarche                         | About 9-10 years (first sign in girls)                               |
+| Pubarche                          | About 6 months after thelarche in girls; alongside testicular growth |
+|                                   | in boys                                                              |
+| Axillary hair                     | About 2 years after pubarche                                         |
+| Menarche                          | 1.5-3 years after thelarche; about 12.8 years in White girls;        |
+|                                   | 3-8 months later in African-American girls                           |
+| First ovulation                   | 6-9 months after menarche                                            |
+| Ovarian volume                    | About 0.5 to 4.0 cm3                                                 |
+| First ejaculation                 | About 1 year after testes begin to enlarge                           |
+| Fertility after first ejaculation | About 1 year later on average                                        |
+| Body/axillary/facial hair (boys)  | About 2 years after pubarche                                         |
+| Adrenarche                        | About 6-8 years; independent of HPG                                  |
+| Testis adult size                 | Reached at Tanner stage 4                                            |
+| Gynaecomastia                     | Benign, transient, usually resolves by 18 years                      |
+| Precocious puberty                | Before 8 years (girls) or 9 years (boys)                             |
+| Premature adrenarche              | Usually before 6 years; DHEAS pubertal, gonadotropins/sex steroids   |
+|                                   | prepubertal; prepubertal GnRH test; ACTH test excludes CAH           |
+| McCune-Albright vaginal bleeding  | Can occur as early as 2 years                                        |
+| Testotoxicosis                    | Boys 2-4 years; LHCGR activating mutation; high steroids, low LH     |
+| Delayed puberty (girls)           | No breast growth by 13 years or &gt;4 years thelarche to menarche       |
+| Delayed puberty (boys)            | No testicular growth by 14 years or &gt;4 years from first enlargement  |
+|                                   | to completion                                                        |
+| Constitutional delay              | Delayed bone age, low IGF-1, prepubertal GnRH test; spontaneous      |
+|                                   | puberty; final height often below predicted; short trunk             |
+| Galactosaemia ovarian failure     | About half of affected girls                                         |
+| GnRH stimulation test             | 100 micrograms after overnight fast; FSH, LH, oestradiol,            |
+|                                   | testosterone at 15, 30, 45, 60 minutes                               |
+| GnRH test interpretation          | Rise = central; no rise = peripheral                                 |
+| Karyotypes                        | Turner 45,X; Klinefelter 47,XXY                                      |
++-----------------------------------+----------------------------------------------------------------------+</pre>
+<h3>C. Source examiner traps</h3>
+<ul class="clinical-list"><li>Confusing adrenarche with gonadarche; pubic hair alone does not mean central puberty.</li><li>Treating premature adrenarche as central precocious puberty.</li><li>Assuming menarche is the first sign of puberty.</li><li>Forgetting urinalysis for exogenous hormones.</li><li>Missing Kallmann syndrome in delayed puberty with anosmia.</li><li>Confusing constitutional delay with hypogonadism; both can show prepubertal gonadotropins on stimulation, but constitutional delay has delayed bone age and eventually progresses spontaneously.</li><li>Expecting hCG-secreting tumours to cause puberty in girls; they cause precocity in boys only.</li><li>Stating that FSH makes androgens (it is LH).</li><li>Placing adrenarche under GnRH control.</li><li>Assuming first ejaculation equals fertility; fertility is achieved about 1 year later.</li><li>Assuming first cycles are ovulatory.</li><li>Doing routine imaging for every early puberty; tailor testing to suspected CNS/pituitary or chromosomal causes.</li><li>Calling every early breast development central precocious puberty without checking for premature adrenarche/thelarche or exogenous oestrogen. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Source flashcards (concise Q&amp;A)</h3>
+<p>Q1. What is the age range of normal pubertal onset?</p>
+<h3>A. 8-13 years in girls and 9-14 years in boys, progressing through five Tanner stages.</h3>
+<p>Q2. What generates GnRH pulses at puberty?</p>
+<h3>A. Kisspeptin neurons in the arcuate nucleus releasing neurokinin B and dynorphin; CNS inhibition of GnRH wanes about a year before puberty.</h3>
+<p>Q3. What is the earliest hormonal sign of puberty?</p>
+<h3>A. Pulsatile LH release during sleep; at the end of puberty the sleep/wake difference disappears.</h3>
+<p>Q4. What is the role of LH versus FSH?</p>
+<h3>A. LH: testosterone from Leydig cells and progesterone in females. FSH: sperm production by Sertoli cells and oestrogen synthesis/oogenesis.</h3>
+<p>Q5. What is the sequence in girls? A. Thelarche (~9-10 years), pubarche (~6 months later), axillary hair (~2 years later), menarche (1.5-3 years after thelarche), ovulation 6-9 months after menarche.</p>
+<p>Q6. What is the first sign of puberty in boys?</p>
+<h3>A. Testicular enlargement from seminiferous tubule growth; first ejaculation about 1 year later and fertility about 1 year after that.</h3>
+<p>Q7. What is adrenarche? A. Rise in DHEA, DHEAS and androstenedione from the zona reticularis at about 6-8 years, giving pubarche, apocrine odour, oily skin and acne; independent of the HPG axis.</p>
+<p>Q8. What is the mechanism of the pubertal growth spurt?</p>
+<h3>A. Sex steroids raise GH, which raises IGF-1; IGF-1 drives somatic and trabecular bone growth.</h3>
+<p>Q9. How does the GnRH stimulation test work? A. 100 micrograms GnRH after fasting; measure FSH, LH, oestradiol and testosterone at 15, 30, 45 and 60 minutes. A rise indicates a central cause; no rise indicates a peripheral cause.</p>
+<p>Q10. Define precocious puberty. A. Secondary sexual characteristics before age 8 in girls or 9 in boys. Central means HPG activation; peripheral means non-HPG steroids with an atypical sequence.</p>
+<p>Q11. What are the features of McCune-Albright syndrome?</p>
+<h3>A. Café-au-lait spots, polyostotic fibrous dysplasia, precocious puberty (vaginal bleeding as early as 2 years) and other endocrinopathies.</h3>
+<p>Q12. Why do hCG-secreting tumours cause precocity only in boys?</p>
+<h3>A. hCG acts like LH on Leydig cells; girls also need FSH for ovarian oestrogen. Examples are hepatoma, teratoma and pineal germinoma.</h3>
+<p>Q13. Define delayed puberty. A. Girls: no breast growth by 13 years or more than 4 years from thelarche to menarche. Boys: no testicular growth by 14 years or more than 4 years from onset to completion.</p>
+<p>Q14. What are the causes of hypogonadotropic versus hypergonadotropic delay? A. Hypogonadotropic: constitutional delay, Kallmann, hypopituitarism, illness, opioids/steroids. Hypergonadotropic: Turner, Klinefelter, ovarian failure, torsion, cryptorchidism, galactosaemia.</p>
+<p>Q15. What is Kallmann syndrome?</p>
+<h3>A. Failure of GnRH neuron migration causing anosmia and absent hypothalamic GnRH cells, with delayed puberty.</h3>
+<h3>E. Source MCQs with answers</h3>
+<ol class="clinical-list"><li>What is the usual first sign of puberty in girls?</li></ol>
+<h3>A. Menarche  B. Pubarche  C. Thelarche  D. Axillary hair</h3>
+<p>Answer: C. Breast budding (thelarche) around 9-10 years is typically first; menarche follows 1.5-3 years later.</p>
+<ol class="clinical-list"><li>Which hormonal change is the earliest sign that puberty is imminent?</li></ol>
+<h3>A. Rise in prolactin  B. Sleep-related pulsatile LH release  C. Rise in progesterone  D. Rise in cortisol</h3>
+<p>Answer: B. Pulsatile LH during sleep is the first hormonal change.</p>
+<ol class="clinical-list"><li>A 5-year-old girl has pubic hair and acne; DHEAS is elevated, LH/FSH prepubertal, GnRH test prepubertal. Diagnosis?</li></ol>
+<h3>A. Central precocious puberty  B. Premature adrenarche  C. McCune-Albright  D. Turner syndrome</h3>
+<p>Answer: B. Premature adrenarche: elevated DHEAS with prepubertal gonadotropins and GnRH response; ACTH test excludes CAH.</p>
+<ol class="clinical-list"><li>A 3-year-old girl has vaginal bleeding, café-au-lait macules and polyostotic fibrous dysplasia. Diagnosis?</li></ol>
+<h3>A. Testotoxicosis  B. McCune-Albright syndrome  C. Kallmann syndrome  D. Constitutional delay</h3>
+<p>Answer: B. The triad of café-au-lait spots, fibrous dysplasia and precocious puberty defines McCune-Albright.</p>
+<ol class="clinical-list"><li>A GnRH stimulation test produces a marked LH/FSH rise. This indicates:</li></ol>
+<h3>A. Peripheral precocious puberty  B. Central activation of the HPG axis  C. Exogenous hormone exposure  D. Premature adrenarche</h3>
+<p>Answer: B. A pubertal response indicates central HPG activation; peripheral causes do not raise gonadotropins.</p>
+<ol class="clinical-list"><li>A 4-year-old boy has early virilisation, a hepatic mass and incomplete puberty with small testes. What is the likely mechanism?</li></ol>
+<h3>A. LHCGR mutation  B. hCG-secreting tumour  C. Kallmann  D. Klinefelter</h3>
+<p>Answer: B. hCG-secreting tumours (hepatoma, teratoma, pineal germinoma) stimulate Leydig cells via LH-like action, giving incomplete puberty in boys.</p>
+<ol class="clinical-list"><li>A 15-year-old boy has delayed puberty and anosmia. What is the most likely diagnosis?</li></ol>
+<h3>A. Klinefelter  B. Kallmann syndrome  C. Turner  D. Noonan</h3>
+<p>Answer: B. Kallmann syndrome combines GnRH deficiency with anosmia from failed neuronal migration.</p>
+<ol class="clinical-list"><li>A 15-year-old girl with webbed neck, short stature, shield chest and no breast development. What gonadotropin pattern is expected?</li></ol>
+<h3>A. Low FSH and LH  B. High FSH and LH  C. Normal  D. Low FSH only</h3>
+<p>Answer: B. Turner syndrome (45,X) causes ovarian failure with hypergonadotropic hypogonadism.</p>
+<ol class="clinical-list"><li>Which statement about the first ejaculation in boys is correct? A. It signals immediate fertility  B. Fertility is achieved about one year later on average  C. It occurs before testicular enlargement  D. It occurs at Tanner stage 1 Answer: B. First ejaculation follows testicular growth by about 1 year, and fertility is on average achieved another year later.</li></ol>
+<ol class="clinical-list"><li>Absence of breast development by what age defines delayed puberty in girls?</li></ol>
+<h3>A. 10 years  B. 11 years  C. 13 years  D. 16 years</h3>
+<p>Answer: C. Girls: absence of breast growth by 13 years or more than 4 years between thelarche and menarche. Boys: no testicular growth by 14 years.</p>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The flowcharts below render the source's diagnostic and classification logic. They preserve the age thresholds, GnRH stimulation test protocol, investigation choices and management principles. They do not add drug doses or regimens absent from the source.</p>
+<h4>Flowchart 40-1. Evaluation of early (precocious) puberty</h4>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------------------------------------+
+| Secondary sexual characteristics before 8 years (girls) or        |
+| before 9 years (boys)                                              |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| History: genetics, growth pattern, nutrition, exercise, exogenous |
+| steroids; examination: Tanner stage, growth, fundi, smell, skin   |
+| (cafe-au-lait spots), visual fields                                |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Left wrist X-ray for bone age; LH, FSH, oestradiol, testosterone; |
+| DHEAS; urinalysis for exogenous hormones                           |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| GnRH stimulation test: 100 micrograms after overnight fast;       |
+| measure FSH, LH, oestradiol, testosterone at 15, 30, 45, 60 min   |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| LH/FSH rise after GnRH stimulation?                               |
++-------------------------------------------------------------------+
+                | YES (central)                        | NO (peripheral)
+                v                                      v
++-----------------------------------+   +-----------------------------------------------+
+| Central cause: rise in LH/FSH     |   | Peripheral cause: no rise; suppressed         |
+| (precocious puberty, early but    |   | gonadotropins; rapid, atypical sequence       |
+| normal sequence)                  |   |                                               |
+| - More common in girls; mostly    |   | - McCune-Albright: cafe-au-lait, fibrous      |
+|   idiopathic                       |   |   dysplasia, precocious puberty; vaginal      |
+| - Evaluate for CNS/pituitary      |   |   bleeding as early as 2 years                |
+|   lesion if suspected (MRI for    |   | - Testotoxicosis: boys 2-4 years, high sex    |
+|   CNS/pituitary findings)         |   |   steroids, low LH                            |
+| - Treat underlying cause; refer   |   | - Exogenous hormones (urinalysis)             |
+|   for specialist management       |   | - hCG-secreting tumour (boys only)            |
++-----------------------------------+   +-----------------------------------------------+</pre>
+<p>Parallel consideration (prepubertal/isolated presentation): premature adrenarche</p>
+<ul class="clinical-list"><li>Pubic/axillary hair and sebaceous activity usually before 6 years</li><li>DHEAS pubertal; FSH/LH/E2/T prepubertal; GnRH response prepubertal</li><li>Perform ACTH stimulation test to exclude CAH; manage as a benign variant, not as CPP</li></ul>
+<h4>Flowchart 40-2. Evaluation of delayed puberty</h4>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------------------------------------+
+| Delayed puberty: girls no breast growth by 13 years or &gt;4 years   |
+| thelarche to menarche; boys no testicular growth by 14 years or    |
+| &gt;4 years from first enlargement to completion                     |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| History (genetics, growth pattern, nutrition, exercise, exogenous |
+| steroids, anosmia); examination (Tanner, fundi, smell, visual     |
+| fields, growth); left wrist X-ray for bone age                     |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| LH and FSH; evaluate IGF-1, thyroid, glucose, CBC, liver enzymes,  |
+| ESR; urinalysis as indicated                                       |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Low LH/FSH (hypogonadotropic pattern)?                            |
++-------------------------------------------------------------------+
+                | YES                                  | NO (high LH/FSH)
+                v                                      v
++------------------------------------+   +-----------------------------------------------+
+| Low LH/FSH: hypogonadotropic       |   | High LH/FSH: hypergonadotropic                |
+| - Constitutional delay: delayed    |   | - Gonadal failure: Turner (45,X) or           |
+|   bone age, low IGF-1, prepubertal |   |   Klinefelter (47,XXY); karyotype; Noonan,    |
+|   GnRH test; spontaneous puberty;  |   |   myotonic dystrophy, LH receptor mutations,  |
+|   final height often below         |   |   torsion, cryptorchidism, autoimmune ovarian |
+|   predicted; short trunk           |   |   failure, galactosaemia                      |
+| - Kallmann: anosmia from failed    |   | - Evaluate/treat cause; specialist hormone and|
+|   GnRH neuron migration            |   |   fertility care                              |
+| - Hypothalamic-pituitary damage    |   +-----------------------------------------------+
+|   (surgery, tumour, infection,     |
+|   injury), genetic defects, stress,|
+|   opioids, glucocorticoids,        |
+|   nutrition, iron overload,        |
+|   systemic illness                 |
+| - Treat cause; MRI if CNS suspected|
++------------------------------------+</pre>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The flowcharts reflect the source's logic and should be individualised. In particular, the GnRH test result must be interpreted with the clinical picture; in apparent central precocious puberty, CNS or pituitary lesions may present with normal but early puberty, advanced bone age and visual field defects, so targeted MRI is important. In delayed puberty, constitutional delay is distinguished by delayed bone age, low IGF-1, a prepubertal GnRH test and eventual spontaneous progression. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_40_Physiology_of_Puberty_StatPearls_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

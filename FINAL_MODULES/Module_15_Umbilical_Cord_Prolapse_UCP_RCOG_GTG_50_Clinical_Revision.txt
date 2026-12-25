@@ -1,9 +1,9 @@
 MODULE 15 — Umbilical Cord Prolapse (UCP): RCOG GTG 50
 
-RCOG Green-top Guideline No. 50 — standalone corpus-derived clinical revision module
+RCOG Green-top Guideline No. 50 - standalone corpus-derived clinical revision module
 
-
-01. TOPIC / INTRODUCTION
+01. Topic / Clinical Overview
+==============================================================================
 
 Umbilical cord prolapse (UCP) is an obstetric emergency in which the umbilical cord descends through the cervix alongside or past the fetal presenting part after rupture of membranes. The cord may be visible at the introitus or may remain occult, in which case an abnormal fetal heart rate (FHR) pattern may be the only clue. Compression of the cord between the presenting part and the maternal pelvis obstructs umbilical blood flow and can rapidly cause fetal hypoxia, acidosis, hypoxic-ischaemic injury or death. [SOURCE NOTE]
 
@@ -25,10 +25,41 @@ Main clinical objectives:
 6. Choose the urgency and mode of birth: Category 1 caesarean within 30 minutes for a suspicious or pathological FHR; Category 2 only for a normal reassuring FHR; vaginal birth only when imminent and safe.
 7. Manage community/out-of-hospital UCP and apply clinical governance: debrief, documentation, incident reporting and simulation. [SOURCE NOTE]
 
-Evidence base and rebuild note: this document is a corpus-derived rebuild based on the source tag "Handwritten clinical revision (pp. 57-68) • RCOG Green-top Guideline No. 50". Facts preserved from the source material are marked [SOURCE NOTE]; added established explanatory prose is marked [CLINICAL EXPLANATION]; guideline attribution appears as [CURRENT GUIDELINE] where explicitly present in the source material. Independent live verification against the published guideline has not been performed in this pass and is pending.
+Evidence base and rebuild note: this document is a corpus-derived rebuild based on the source tag "Handwritten clinical revision (pp. 57-68) - RCOG Green-top Guideline No. 50". Facts preserved from the source material are marked [SOURCE NOTE]; added established explanatory prose is marked [CLINICAL EXPLANATION]; guideline attribution appears as [CURRENT GUIDELINE] where explicitly present in the source material. Independent live verification against the published guideline has not been performed in this pass and is pending.
 
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
 
-02. DEFINITION
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Umbilical Cord Prolapse (Green-top Guideline No. 50). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/umbilical-cord-prolapse-green-top-guideline-no-50/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 Cord presentation: the umbilical cord lies between the fetal presenting part and the cervix, with or without rupture of membranes. Because the membranes may be intact, cord presentation is not the same as cord prolapse. [SOURCE NOTE]
 
@@ -44,8 +75,8 @@ Key distinctions:
 - A normal fetal heart rate does not exclude occult prolapse, but routine vaginal examination is not required in every low-risk woman with spontaneous rupture of membranes and a normal fetal heart rate. [SOURCE NOTE]
 - Any palpable or visible cord after rupture should be treated as an obstetric emergency. [SOURCE NOTE]
 
-
-03. INCIDENCE
+03. Incidence
+==============================================================================
 
 Incidence from the source:
 - Approximately 0.1 to 0.6 percent of pregnancies overall. [SOURCE NOTE]
@@ -59,8 +90,8 @@ Population variation:
 
 Incidence versus prevalence: incidence refers to new cases of UCP per pregnancy or birth over a defined period, whereas prevalence would describe the proportion of pregnancies affected at a point in time. UCP is an event occurring at membrane rupture rather than a chronic condition, so incidence per birth is the appropriate measure; the source provides only the approximate incidence range above. [CLINICAL EXPLANATION]
 
-
-04. PREVALENCE
+04. Prevalence
+==============================================================================
 
 Data limitation: the source material does not distinguish prevalence from incidence for UCP and provides only the incidence figures of approximately 0.1 to 0.6 percent overall and slightly above 1 percent in breech presentation. Because cord prolapse is an intrapartum event rather than a persistent state, a point prevalence is not clinically meaningful in the same way as for chronic conditions. [CLINICAL EXPLANATION]
 
@@ -72,8 +103,8 @@ Relevant populations:
 
 No prevalence figure for occult prolapse or for recurrent UCP is provided in the source; no figure can therefore be quoted. [SOURCE NOTE]
 
-
-05. RISK FACTORS
+05. Risk Factors
+==============================================================================
 
 The dangerous combination is a cord that can descend through the potential space between a high or mobile presenting part and the cervix, especially when membranes rupture. Malpresentation alone is not the whole story; the high presenting part is the anatomical precondition. [SOURCE NOTE]
 
@@ -115,8 +146,8 @@ Mechanisms linking risk factors to prolapse:
 - Fetal anomaly may cause malpresentation or polyhydramnios, or may make the presenting part poorly applied. [CLINICAL EXPLANATION]
 - Multiparity causes laxity of the abdominal wall and uterus, permitting unstable lie and a high presenting part. [SOURCE NOTE]
 
-
-06. PATHOPHYSIOLOGY
+06. Pathophysiology
+==============================================================================
 
 A. Mechanical compression
 - The cord is compressed between the presenting part and the maternal pelvis after membrane rupture; this obstructs umbilical blood flow. [SOURCE NOTE]
@@ -144,8 +175,85 @@ E. Iatrogenic mechanisms
 F. Timing and documentation
 - Record the time of membrane rupture (spontaneous or artificial) and the time of the fetal heart rate abnormality, because these intervals inform urgency and governance. [SOURCE NOTE]
 
+07. Clinical Features
+==============================================================================
 
-07. CLASSIFICATION / TYPES / GRADING / STAGING
+A. Classic presentation
+- Sudden fetal bradycardia or recurrent variable decelerations immediately after spontaneous or artificial rupture of membranes. [SOURCE NOTE]
+- Visible cord at the introitus in overt prolapse. [SOURCE NOTE]
+- Palpable cord in the vagina or beside the presenting part on digital examination. [SOURCE NOTE]
+
+B. Occult prolapse
+- The cord may not be visible or easily palpable; an abnormal fetal heart rate is the presenting clue. [SOURCE NOTE]
+- A normal fetal heart rate does not exclude occult prolapse. [SOURCE NOTE]
+
+C. Maternal features
+- The mother may report a sudden gush of liquor followed by decreased fetal movements, or may be asymptomatic. [CLINICAL EXPLANATION]
+- Maternal examination may show a high or mobile presenting part, malpresentation or a cord at the introitus. [CLINICAL EXPLANATION]
+- Maternal vital signs are usually stable; maternal collapse is not a typical feature of UCP itself, but haemorrhage or other emergencies should be assessed. [CLINICAL EXPLANATION]
+
+D. Fetal features
+- Abnormal fetal heart rate is the key fetal feature: sudden bradycardia, recurrent variable decelerations or other acute abnormality after ROM. [SOURCE NOTE]
+- Prolonged compression leads to hypoxia, acidosis and potential hypoxic-ischaemic injury or death. [SOURCE NOTE]
+- Neonatal condition at birth depends on the interval to delivery and the effectiveness of decompression; a neonatologist or practitioner competent in neonatal resuscitation should attend. [SOURCE NOTE] [CLINICAL EXPLANATION]
+
+E. Atypical presentations
+- Cord may become visible only after maternal pushing or position change; repeated examination may be needed if the CTG remains abnormal. [CLINICAL EXPLANATION]
+- A cord may be palpated as a pulsatile or non-pulsatile tubular structure beside the presenting part; absence of pulsation is an ominous sign and should not delay emergency delivery. [CLINICAL EXPLANATION]
+- Occult prolapse may present only with an abnormal trace after spontaneous ROM, without any visible cord. [SOURCE NOTE]
+
+F. Why findings occur
+- Sudden bradycardia occurs because cord compression abruptly increases umbilical vascular resistance and reduces fetal perfusion. [CLINICAL EXPLANATION]
+- Variable decelerations reflect intermittent cord compression during contractions or maternal movement. [CLINICAL EXPLANATION]
+- Visible or palpable cord confirms that the cord has descended alongside or past the presenting part after membrane rupture. [SOURCE NOTE]
+
+08. Diagnosis
+==============================================================================
+
+A. Clinical suspicion
+- Sudden fetal bradycardia immediately after spontaneous or artificial rupture of membranes is cord prolapse until proven otherwise. [SOURCE NOTE]
+- Recurrent variable decelerations after membrane rupture should also prompt suspicion. [SOURCE NOTE]
+- The classic trigger and trace pattern are the key prompts; do not wait for the cord to become visible. [SOURCE NOTE]
+
+B. History
+- Time of membrane rupture and whether spontaneous or artificial. [SOURCE NOTE]
+- Time of fetal heart rate abnormality. [SOURCE NOTE]
+- Risk factors: malpresentation, high or mobile presenting part, prematurity, polyhydramnios, multiple pregnancy, previous procedures (ARM, ECV, internal podalic version, intrauterine pressure catheter, balloon catheter). [SOURCE NOTE] [CLINICAL EXPLANATION]
+
+C. Examination
+- Inspection at the introitus for visible cord. [SOURCE NOTE]
+- Immediate speculum examination and/or digital vaginal examination when prolapse is suspected. [SOURCE NOTE]
+- Confirm the presenting part, cervical dilatation and cord position. [SOURCE NOTE]
+- Assess whether the cord is overt or occult and whether it is pulsatile (pulsatility is not required for diagnosis or action). [SOURCE NOTE] [CLINICAL EXPLANATION]
+
+D. Diagnostic confirmation
+- Visible or palpable cord confirms the diagnosis. [SOURCE NOTE]
+- When cord prolapse is suspected but no cord is seen or felt, the abnormal fetal heart rate pattern and clinical context support the diagnosis and emergency management; occult prolapse may be confirmed at examination or at birth. [SOURCE NOTE] [CLINICAL EXPLANATION]
+- If the cord is felt or seen, declare an obstetric emergency immediately. [SOURCE NOTE]
+
+E. Differential diagnosis
+- Cord presentation with intact membranes (not prolapse). [SOURCE NOTE]
+- Other causes of sudden fetal bradycardia after ROM: placental abruption, uterine rupture, amniotic fluid embolism, maternal hypotension, rapid descent or impending birth, vasa praevia, sustained umbilical cord compression from a nuchal cord or oligohydramnios. [CLINICAL EXPLANATION]
+- Other causes of variable decelerations: oligohydramnios, cord entanglement, fetal movement. [CLINICAL EXPLANATION]
+- Distinguishing requires immediate examination and simultaneous preparation for birth; do not delay emergency management while seeking a differential. [CLINICAL EXPLANATION]
+
+F. Diagnostic pitfalls
+- Waiting for the cord to become visible: occult prolapse may never be visible; a sudden bradycardia or recurrent variable decelerations after ROM should prompt immediate vaginal examination and emergency preparation. [SOURCE NOTE]
+- Reassuring because the cord is not visible at the introitus. [SOURCE NOTE]
+- Delaying examination until the next routine review. [SOURCE NOTE]
+- Failing to document the time of membrane rupture. [SOURCE NOTE]
+- Assuming a normal fetal heart rate excludes occult prolapse. [SOURCE NOTE]
+- Performing routine vaginal examination solely to exclude prolapse in a low-risk woman with a normal fetal heart rate after spontaneous ROM is not required. [SOURCE NOTE]
+
+G. Documentation (source)
+Record:
+- Time of membrane rupture and whether spontaneous or artificial; time of fetal heart rate abnormality. [SOURCE NOTE]
+- Time prolapse was suspected or confirmed; cord location; overt or occult; presenting part and dilatation. [SOURCE NOTE]
+- Every decompression measure and position used. [SOURCE NOTE]
+- Time of decision, theatre arrival, birth, mode of birth and neonatal condition. [SOURCE NOTE]
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 There is no staging or grading system for UCP; the relevant categories are anatomical and clinical.
 
@@ -195,85 +303,8 @@ D. Viability and place-of-birth categories
 - The handwritten notes identify 23+0 to 24+6 weeks as a period requiring expert discussion at the threshold of viability. [SOURCE NOTE]
 - Place of birth: home birth or birth-centre care without immediate caesarean access requires antenatal risk assessment and discussion of consultant-led care if risk is significant. [SOURCE NOTE]
 
-
-08. CLINICAL FEATURES
-
-A. Classic presentation
-- Sudden fetal bradycardia or recurrent variable decelerations immediately after spontaneous or artificial rupture of membranes. [SOURCE NOTE]
-- Visible cord at the introitus in overt prolapse. [SOURCE NOTE]
-- Palpable cord in the vagina or beside the presenting part on digital examination. [SOURCE NOTE]
-
-B. Occult prolapse
-- The cord may not be visible or easily palpable; an abnormal fetal heart rate is the presenting clue. [SOURCE NOTE]
-- A normal fetal heart rate does not exclude occult prolapse. [SOURCE NOTE]
-
-C. Maternal features
-- The mother may report a sudden gush of liquor followed by decreased fetal movements, or may be asymptomatic. [CLINICAL EXPLANATION]
-- Maternal examination may show a high or mobile presenting part, malpresentation or a cord at the introitus. [CLINICAL EXPLANATION]
-- Maternal vital signs are usually stable; maternal collapse is not a typical feature of UCP itself, but haemorrhage or other emergencies should be assessed. [CLINICAL EXPLANATION]
-
-D. Fetal features
-- Abnormal fetal heart rate is the key fetal feature: sudden bradycardia, recurrent variable decelerations or other acute abnormality after ROM. [SOURCE NOTE]
-- Prolonged compression leads to hypoxia, acidosis and potential hypoxic-ischaemic injury or death. [SOURCE NOTE]
-- Neonatal condition at birth depends on the interval to delivery and the effectiveness of decompression; a neonatologist or practitioner competent in neonatal resuscitation should attend. [SOURCE NOTE] [CLINICAL EXPLANATION]
-
-E. Atypical presentations
-- Cord may become visible only after maternal pushing or position change; repeated examination may be needed if the CTG remains abnormal. [CLINICAL EXPLANATION]
-- A cord may be palpated as a pulsatile or non-pulsatile tubular structure beside the presenting part; absence of pulsation is an ominous sign and should not delay emergency delivery. [CLINICAL EXPLANATION]
-- Occult prolapse may present only with an abnormal trace after spontaneous ROM, without any visible cord. [SOURCE NOTE]
-
-F. Why findings occur
-- Sudden bradycardia occurs because cord compression abruptly increases umbilical vascular resistance and reduces fetal perfusion. [CLINICAL EXPLANATION]
-- Variable decelerations reflect intermittent cord compression during contractions or maternal movement. [CLINICAL EXPLANATION]
-- Visible or palpable cord confirms that the cord has descended alongside or past the presenting part after membrane rupture. [SOURCE NOTE]
-
-
-09. DIAGNOSIS
-
-A. Clinical suspicion
-- Sudden fetal bradycardia immediately after spontaneous or artificial rupture of membranes is cord prolapse until proven otherwise. [SOURCE NOTE]
-- Recurrent variable decelerations after membrane rupture should also prompt suspicion. [SOURCE NOTE]
-- The classic trigger and trace pattern are the key prompts; do not wait for the cord to become visible. [SOURCE NOTE]
-
-B. History
-- Time of membrane rupture and whether spontaneous or artificial. [SOURCE NOTE]
-- Time of fetal heart rate abnormality. [SOURCE NOTE]
-- Risk factors: malpresentation, high or mobile presenting part, prematurity, polyhydramnios, multiple pregnancy, previous procedures (ARM, ECV, internal podalic version, intrauterine pressure catheter, balloon catheter). [SOURCE NOTE] [CLINICAL EXPLANATION]
-
-C. Examination
-- Inspection at the introitus for visible cord. [SOURCE NOTE]
-- Immediate speculum examination and/or digital vaginal examination when prolapse is suspected. [SOURCE NOTE]
-- Confirm the presenting part, cervical dilatation and cord position. [SOURCE NOTE]
-- Assess whether the cord is overt or occult and whether it is pulsatile (pulsatility is not required for diagnosis or action). [SOURCE NOTE] [CLINICAL EXPLANATION]
-
-D. Diagnostic confirmation
-- Visible or palpable cord confirms the diagnosis. [SOURCE NOTE]
-- When cord prolapse is suspected but no cord is seen or felt, the abnormal fetal heart rate pattern and clinical context support the diagnosis and emergency management; occult prolapse may be confirmed at examination or at birth. [SOURCE NOTE] [CLINICAL EXPLANATION]
-- If the cord is felt or seen, declare an obstetric emergency immediately. [SOURCE NOTE]
-
-E. Differential diagnosis
-- Cord presentation with intact membranes (not prolapse). [SOURCE NOTE]
-- Other causes of sudden fetal bradycardia after ROM: placental abruption, uterine rupture, amniotic fluid embolism, maternal hypotension, rapid descent or impending birth, vasa praevia, sustained umbilical cord compression from a nuchal cord or oligohydramnios. [CLINICAL EXPLANATION]
-- Other causes of variable decelerations: oligohydramnios, cord entanglement, fetal movement. [CLINICAL EXPLANATION]
-- Distinguishing requires immediate examination and simultaneous preparation for birth; do not delay emergency management while seeking a differential. [CLINICAL EXPLANATION]
-
-F. Diagnostic pitfalls
-- Waiting for the cord to become visible: occult prolapse may never be visible; a sudden bradycardia or recurrent variable decelerations after ROM should prompt immediate vaginal examination and emergency preparation. [SOURCE NOTE]
-- Reassuring because the cord is not visible at the introitus. [SOURCE NOTE]
-- Delaying examination until the next routine review. [SOURCE NOTE]
-- Failing to document the time of membrane rupture. [SOURCE NOTE]
-- Assuming a normal fetal heart rate excludes occult prolapse. [SOURCE NOTE]
-- Performing routine vaginal examination solely to exclude prolapse in a low-risk woman with a normal fetal heart rate after spontaneous ROM is not required. [SOURCE NOTE]
-
-G. Documentation (source)
-Record:
-- Time of membrane rupture and whether spontaneous or artificial; time of fetal heart rate abnormality. [SOURCE NOTE]
-- Time prolapse was suspected or confirmed; cord location; overt or occult; presenting part and dilatation. [SOURCE NOTE]
-- Every decompression measure and position used. [SOURCE NOTE]
-- Time of decision, theatre arrival, birth, mode of birth and neonatal condition. [SOURCE NOTE]
-
-
-10. LABORATORY / INVESTIGATIONS
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial assessment and fetal monitoring
 - Confirm the fetal heart rate and apply continuous cardiotocography (CTG) while preparing for birth. [SOURCE NOTE]
@@ -308,8 +339,8 @@ H. Monitoring and follow-up investigations
 - Continuous CTG until birth. [SOURCE NOTE]
 - After birth: paired umbilical arterial and venous gases, neonatal assessment, and documentation of timing intervals. [SOURCE NOTE]
 
-
-11. MANAGEMENT
+10. Management
+==============================================================================
 
 Management is simultaneous, not sequential: call for help, elevate the presenting part, position the woman to reduce cord compression and prepare for the fastest safe birth. Every measure is an adjunct to delivery. [SOURCE NOTE]
 
@@ -394,166 +425,8 @@ L. Documentation and governance
 - Debrief the woman, birth companions and team. [SOURCE NOTE]
 - Submit an incident report, conduct multidisciplinary review and maintain simulation training. [SOURCE NOTE]
 
-
-12. MANAGEMENT FLOWCHART
-
-Pathway 1 — Diagnosis and immediate management of suspected UCP
-
-+-------------------------------------------------------------------------------+
-| Sudden fetal bradycardia or recurrent variable decelerations immediately     |
-| after spontaneous or artificial rupture of membranes                         |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-+-------------------------------------------------------------------------------+
-| CALL FOR HELP immediately: obstetric, midwifery, anaesthetic, theatre,       |
-| neonatal teams. Apply continuous CTG. Perform immediate speculum and/or      |
-| digital vaginal examination.                                                 |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-                      +----------------+-------------------+
-                      | Cord visible or palpable?          |
-                      +----+--------------------------+----+
-                           | YES                      | NO
-                           v                          v
-        +-----------------------------------+   +-------------------------------------+
-        | CONFIRMED CORD PROLAPSE:          |   | Suspected occult prolapse:          |
-        | declare obstetric emergency;      |   | manage as emergency if trace is     |
-        | start simultaneous decompression  |   | abnormal after ROM; examine again   |
-        | and prepare for birth             |   | as needed; do not wait for cord to  |
-        +----------------+------------------+   | become visible                      |
-                         |                      +------------------+------------------+
-                         |                                         |
-                         +--------------------+--------------------+
-                                              |
-                                              v
-+-------------------------------------------------------------------------------+
-| SIMULTANEOUS DECOMPRESSION:                                                   |
-| - Gloved hand vaginally elevates presenting part continuously                 |
-| - Knee-chest or exaggerated left lateral/Sims head-down position              |
-| - If needed and in hospital: Foley bladder fill 500-750 mL, clamp;            |
-|   EMPTY bladder immediately before birth                                      |
-| - Never replace cord above presenting part; minimise cord handling            |
-| - Consider terbutaline 0.25 mg SC only for persistent FHR abnormality while   |
-|   preparing for caesarean with expected delay; never delay birth              |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-                      +----------------+-------------------+
-                      | Is vaginal birth imminent and safe?|
-                      | (fully dilated, low presenting part,|
-                      | quick safe operative birth possible)|
-                      +----+--------------------------+----+
-                           | YES                      | NO
-                           v                          v
-        +-----------------------------------+   +-------------------------------------+
-        | Prepare for immediate vaginal      |   | Prepare for caesarean birth:        |
-        | birth only if it can be completed  |   | assess fetal heart rate             |
-        | quickly and safely; do not attempt |   +----------------+--------------------+
-        | difficult/uncertain instrumental   |                    |
-        +-----------------------------------+                    v
-                                              +-------------------------------------------+
-                                              | Fetal heart rate suspicious or pathological?|
-                                              +----+---------------------------------+----+
-                                                   | YES                             | NO (normal)
-                                                   v                                 v
-                                  +-----------------------------------+   +------------------------------------+
-                                  | CATEGORY 1 caesarean:             |   | CATEGORY 2 caesarean with          |
-                                  | aim birth within 30 minutes or    |   | continuous CTG; convert to Category|
-                                  | less without compromising maternal|   | 1 immediately if trace deteriorates|
-                                  | safety; verbal consent acceptable |   +------------------------------------+
-                                  | if written consent would delay;   |
-                                  | document discussion               |
-                                  +----------------+------------------+
-                                                   |
-                                                   v
-+-------------------------------------------------------------------------------+
-| Birth: neonatal resuscitation practitioner present; assess newborn promptly;   |
-| obtain paired umbilical arterial and venous cord gases where feasible;        |
-| delayed clamping only if clinically appropriate.                              |
-+-------------------------------------------------------------------------------+
-                                                   |
-                                                   v
-+-------------------------------------------------------------------------------+
-| Document timings, findings, measures and outcome; debrief woman and team;     |
-| incident report; multidisciplinary review.                                    |
-+-------------------------------------------------------------------------------+
-
-Pathway 2 — Prevention and antenatal/intrapartum decision points
-
-+-------------------------------------------------------------------------------+
-| Antenatal assessment                                                          |
-+--------------------------------------+----------------------------------------+
-                                       |
-            +--------------------------+---------------------------+
-            | Non-cephalic / unstable lie / breech / other risk   |
-            v                                                      v
-+-------------------------------------+       +-------------------------------------+
-| Persistent transverse, oblique or   |       | Term breech with planned vaginal    |
-| unstable lie?                       |       | birth?                              |
-+-----------------+-------------------+       +-----------------+-------------------+
-                  | YES                                           | YES
-                  v                                               v
-+-------------------------------------+       +-------------------------------------+
-| Discuss admission after 37+0 weeks; |       | Selective ultrasound may be         |
-| counsel urgent presentation with    |       | considered; do not use routine      |
-| labour or suspected ROM             |       | ultrasound as a screening test      |
-+-----------------+-------------------+       +-----------------+-------------------+
-                  |                                               |
-                  v                                               v
-+-------------------------------------------------------------------------------+
-| PPROM with non-cephalic presentation -> generally admit for inpatient care     |
-| Home birth/birth centre planning -> assess UCP risk; discuss consultant-led   |
-| care if significant                                                            |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-+-------------------------------------------------------------------------------+
-| Intrapartum: is the presenting part high or mobile?                           |
-+----------------+----------------------------------------------+---------------+
-                 | YES                                          | NO
-                 v                                              v
-+-----------------------------------+          +-----------------------------------+
-| AVOID ARM. If ARM essential,      |          | Proceed per local protocol;       |
-| ensure immediate caesarean         |          | still reassess FHR after ROM      |
-| capability and theatre readiness   |          +-----------------------------------+
-+----------------+------------------+
-                 |
-                 v
-+-------------------------------------------------------------------------------+
-| After any ROM or procedure that may displace the presenting part:             |
-| assess FHR promptly; perform vaginal examination if risk factors or abnormal  |
-| FHR; reassess presentation and FHR after the procedure                        |
-+-------------------------------------------------------------------------------+
-
-Pathway 3 — Out-of-hospital UCP
-
-+-------------------------------------------------------------------------------+
-| Known or suspected cord prolapse outside hospital                             |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-+-------------------------------------------------------------------------------+
-| Call emergency ambulance immediately; advise knee-chest or face-down position |
-| while waiting if feasible and safe; avoid handling cord                       |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-+-------------------------------------------------------------------------------+
-| During ambulance transfer: exaggerated Sims left lateral with pillow under   |
-| hip. Maintain manual elevation only if a competent professional can do so     |
-| without delaying transfer. Transfer nearest consultant-led obstetric unit    |
-| unless spontaneous vaginal birth is imminent.                                |
-+--------------------------------------+----------------------------------------+
-                                       |
-                                       v
-+-------------------------------------------------------------------------------+
-| On arrival: declare obstetric emergency, proceed per Pathway 1               |
-+-------------------------------------------------------------------------------+
-
-
-13. COMPLICATIONS AND PROGNOSIS
+10.1 Complications and prognosis
+--------------------------------
 
 A. Fetal and neonatal complications
 - Umbilical venous flow is impaired first, followed by arterial flow, causing fetal hypoxia and acidosis. [SOURCE NOTE]
@@ -587,8 +460,8 @@ E. Prevention of complications
 - Admit unstable lie after 37+0 weeks and non-cephalic PPROM. [SOURCE NOTE]
 - Debrief and incident reporting to improve system performance. [SOURCE NOTE]
 
-
-14. FOLLOW-UP AND COUNSELLING
+10.2 Follow-up and counselling
+------------------------------
 
 A. Immediate post-event care
 - Debrief the woman and birth companions; offer the opportunity to discuss events and explain the sequence and outcome. [SOURCE NOTE]
@@ -613,8 +486,8 @@ D. Lifestyle and recurrence prevention
 E. Staff and team follow-up
 - Review the emergency response, documentation and equipment readiness through multidisciplinary review and simulation. [SOURCE NOTE]
 
-
-15. HIGH-YIELD REVISION
+10.3 High-yield revision, rapid recall and MCQs
+-----------------------------------------------
 
 A. Core numerical facts and rules
 
@@ -849,3 +722,161 @@ G. Rapid-recall MCQs (from source)
     C. Give antibiotics and discharge without review
     D. Delay neonatal resuscitation until cord gases are sent
     Answer: B. Good practice includes paired umbilical arterial and venous cord gases where feasible, prompt neonatal assessment, debrief and incident reporting with multidisciplinary review. [SOURCE NOTE]
+
+11. Management Flowchart
+==============================================================================
+
+Pathway 1 - Diagnosis and immediate management of suspected UCP
+
++-------------------------------------------------------------------------------+
+| Sudden fetal bradycardia or recurrent variable decelerations immediately     |
+| after spontaneous or artificial rupture of membranes                         |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
++-------------------------------------------------------------------------------+
+| CALL FOR HELP immediately: obstetric, midwifery, anaesthetic, theatre,       |
+| neonatal teams. Apply continuous CTG. Perform immediate speculum and/or      |
+| digital vaginal examination.                                                 |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
+                      +----------------+-------------------+
+                      | Cord visible or palpable?          |
+                      +----+--------------------------+----+
+                           | YES                      | NO
+                           v                          v
+        +-----------------------------------+   +-------------------------------------+
+        | CONFIRMED CORD PROLAPSE:          |   | Suspected occult prolapse:          |
+        | declare obstetric emergency;      |   | manage as emergency if trace is     |
+        | start simultaneous decompression  |   | abnormal after ROM; examine again   |
+        | and prepare for birth             |   | as needed; do not wait for cord to  |
+        +----------------+------------------+   | become visible                      |
+                         |                      +------------------+------------------+
+                         |                                         |
+                         +--------------------+--------------------+
+                                              |
+                                              v
++-------------------------------------------------------------------------------+
+| SIMULTANEOUS DECOMPRESSION:                                                   |
+| - Gloved hand vaginally elevates presenting part continuously                 |
+| - Knee-chest or exaggerated left lateral/Sims head-down position              |
+| - If needed and in hospital: Foley bladder fill 500-750 mL, clamp;            |
+|   EMPTY bladder immediately before birth                                      |
+| - Never replace cord above presenting part; minimise cord handling            |
+| - Consider terbutaline 0.25 mg SC only for persistent FHR abnormality while   |
+|   preparing for caesarean with expected delay; never delay birth              |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
+                      +----------------+-------------------+
+                      | Is vaginal birth imminent and safe?|
+                      | (fully dilated, low presenting part,|
+                      | quick safe operative birth possible)|
+                      +----+--------------------------+----+
+                           | YES                      | NO
+                           v                          v
+        +-----------------------------------+   +-------------------------------------+
+        | Prepare for immediate vaginal      |   | Prepare for caesarean birth:        |
+        | birth only if it can be completed  |   | assess fetal heart rate             |
+        | quickly and safely; do not attempt |   +----------------+--------------------+
+        | difficult/uncertain instrumental   |                    |
+        +-----------------------------------+                    v
+                                              +-------------------------------------------+
+                                              | Fetal heart rate suspicious or pathological?|
+                                              +----+---------------------------------+----+
+                                                   | YES                             | NO (normal)
+                                                   v                                 v
+                                  +-----------------------------------+   +------------------------------------+
+                                  | CATEGORY 1 caesarean:             |   | CATEGORY 2 caesarean with          |
+                                  | aim birth within 30 minutes or    |   | continuous CTG; convert to Category|
+                                  | less without compromising maternal|   | 1 immediately if trace deteriorates|
+                                  | safety; verbal consent acceptable |   +------------------------------------+
+                                  | if written consent would delay;   |
+                                  | document discussion               |
+                                  +----------------+------------------+
+                                                   |
+                                                   v
++-------------------------------------------------------------------------------+
+| Birth: neonatal resuscitation practitioner present; assess newborn promptly;   |
+| obtain paired umbilical arterial and venous cord gases where feasible;        |
+| delayed clamping only if clinically appropriate.                              |
++-------------------------------------------------------------------------------+
+                                                   |
+                                                   v
++-------------------------------------------------------------------------------+
+| Document timings, findings, measures and outcome; debrief woman and team;     |
+| incident report; multidisciplinary review.                                    |
++-------------------------------------------------------------------------------+
+
+Pathway 2 - Prevention and antenatal/intrapartum decision points
+
++-------------------------------------------------------------------------------+
+| Antenatal assessment                                                          |
++--------------------------------------+----------------------------------------+
+                                       |
+            +--------------------------+---------------------------+
+            | Non-cephalic / unstable lie / breech / other risk   |
+            v                                                      v
++-------------------------------------+       +-------------------------------------+
+| Persistent transverse, oblique or   |       | Term breech with planned vaginal    |
+| unstable lie?                       |       | birth?                              |
++-----------------+-------------------+       +-----------------+-------------------+
+                  | YES                                           | YES
+                  v                                               v
++-------------------------------------+       +-------------------------------------+
+| Discuss admission after 37+0 weeks; |       | Selective ultrasound may be         |
+| counsel urgent presentation with    |       | considered; do not use routine      |
+| labour or suspected ROM             |       | ultrasound as a screening test      |
++-----------------+-------------------+       +-----------------+-------------------+
+                  |                                               |
+                  v                                               v
++-------------------------------------------------------------------------------+
+| PPROM with non-cephalic presentation -> generally admit for inpatient care     |
+| Home birth/birth centre planning -> assess UCP risk; discuss consultant-led   |
+| care if significant                                                            |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
++-------------------------------------------------------------------------------+
+| Intrapartum: is the presenting part high or mobile?                           |
++----------------+----------------------------------------------+---------------+
+                 | YES                                          | NO
+                 v                                              v
++-----------------------------------+          +-----------------------------------+
+| AVOID ARM. If ARM essential,      |          | Proceed per local protocol;       |
+| ensure immediate caesarean         |          | still reassess FHR after ROM      |
+| capability and theatre readiness   |          +-----------------------------------+
++----------------+------------------+
+                 |
+                 v
++-------------------------------------------------------------------------------+
+| After any ROM or procedure that may displace the presenting part:             |
+| assess FHR promptly; perform vaginal examination if risk factors or abnormal  |
+| FHR; reassess presentation and FHR after the procedure                        |
++-------------------------------------------------------------------------------+
+
+Pathway 3 - Out-of-hospital UCP
+
++-------------------------------------------------------------------------------+
+| Known or suspected cord prolapse outside hospital                             |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
++-------------------------------------------------------------------------------+
+| Call emergency ambulance immediately; advise knee-chest or face-down position |
+| while waiting if feasible and safe; avoid handling cord                       |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
++-------------------------------------------------------------------------------+
+| During ambulance transfer: exaggerated Sims left lateral with pillow under   |
+| hip. Maintain manual elevation only if a competent professional can do so     |
+| without delaying transfer. Transfer nearest consultant-led obstetric unit    |
+| unless spontaneous vaginal birth is imminent.                                |
++--------------------------------------+----------------------------------------+
+                                       |
+                                       v
++-------------------------------------------------------------------------------+
+| On arrival: declare obstetric emergency, proceed per Pathway 1               |
++-------------------------------------------------------------------------------+

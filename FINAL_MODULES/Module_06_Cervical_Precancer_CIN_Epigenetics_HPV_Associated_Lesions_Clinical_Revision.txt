@@ -2,7 +2,7 @@ MODULE 06 — Cervical Precancer (CIN), Epigenetics & HPV-Associated Lesions
 
 Module ID: pg-mod-06-cervical-precancer-cin-epigenetics
 Specialty: Gynaecological oncology, colposcopy and cervical pathology
-Source attribution: Handwritten clinical revision (Cervical Precancer, CIN & Epigenetics) • WHO 2026 HPV Genotyping Guideline • 2025 FIGO (Bhatla et al.) • CAP-ASCCP 2012 LAST Consensus
+Source attribution: Handwritten clinical revision (Cervical Precancer, CIN & Epigenetics) - WHO 2026 HPV Genotyping Guideline - 2025 FIGO (Bhatla et al.) - CAP-ASCCP 2012 LAST Consensus
 Evidence status: Corpus-derived rebuild from the existing clinical module source. Guideline attributions are reproduced from that source; independent live guideline verification has not been performed in this pass.
 
 Provenance labels used in this document:
@@ -12,8 +12,9 @@ Provenance labels used in this document:
   [UPDATE / CORRECTION]   Not used; no inconsistency was checked against a separately accessed source.
 
 ================================================================================
-01. TOPIC / INTRODUCTION
-================================================================================
+
+01. Topic / Clinical Overview
+==============================================================================
 
 [SOURCE NOTE] Cervical intraepithelial neoplasia (CIN) describes HPV-associated
 dysplastic changes in the cervical squamous epithelium. These lesions
@@ -31,29 +32,29 @@ module integrates:
       DNA methyltransferases (DNMTs) and promoter hypermethylation.
   (C) Diagnostic pathology and triage: p16 immunohistochemistry (IHC) on
       tissue biopsies, the p16/Ki-67 dual-stain cytology assay, and the WHO
-      2026 HPV DNA genotyping framework with its 1a–1d risk groups and
+      2026 HPV DNA genotyping framework with its 1a-1d risk groups and
       follow-up-capacity algorithms.
-  (D) Clinical management: natural history of CIN 1–3 from the 2025 FIGO
+  (D) Clinical management: natural history of CIN 1-3 from the 2025 FIGO
       meta-analytic update, ablation eligibility rules, excisional management
       (LLETZ/LEEP or cone biopsy) and referral for suspected invasion, plus
       WHO 90-70-90 elimination targets.
 
 [CLINICAL EXPLANATION] Why this module matters in OB-GYN practice:
-  • Cervical cancer is preventable through HPV vaccination, screening,
+  - Cervical cancer is preventable through HPV vaccination, screening,
     risk-based colposcopy, and treatment of high-grade precursors. Almost all
     cervical squamous carcinomas arise from persistent infection with
-    high-risk HPV, with a long latency (estimated at 10–12 years on average
+    high-risk HPV, with a long latency (estimated at 10-12 years on average
     from precursor to invasive cancer, with substantial individual variation).
-  • CIN 1, CIN 2 and CIN 3 are not simply progressive stages of one uniform
+  - CIN 1, CIN 2 and CIN 3 are not simply progressive stages of one uniform
     disease. CIN 1 is usually a productive, self-limiting HPV infection; CIN 2
     is a biologically heterogeneous and poorly reproducible category; CIN 3 is
     a committed high-grade precursor that usually requires treatment in
     non-pregnant women.
-  • The discovery that p16 overexpression reflects E7-mediated pRB
+  - The discovery that p16 overexpression reflects E7-mediated pRB
     inactivation transformed diagnostic pathology, but p16 IHC is frequently
     overused or misinterpreted. This module emphasises exactly when tissue
-    p16 IHC is indicated — and, crucially, when it is NOT.
-  • The 2022 WHO global strategy (90-70-90 targets for 2030) frames screening
+    p16 IHC is indicated - and, crucially, when it is NOT.
+  - The 2022 WHO global strategy (90-70-90 targets for 2030) frames screening
     and treatment as part of a public-health elimination agenda. The WHO 2026
     HPV genotyping guideline adds a programme-level distinction: the optimal
     use of genotyping depends on whether the health system can complete at
@@ -72,7 +73,7 @@ Main clinical and examination objectives:
      2012 indications and contraindications for tissue p16 IHC, and never
      upgrade an unequivocal morphologic CIN 1 to HSIL based only on p16.
   6. Distinguish tissue p16 IHC from p16/Ki-67 dual-stain cytology.
-  7. Recall the WHO 2026 genotype groups 1a–1d and the 60% follow-up-capacity
+  7. Recall the WHO 2026 genotype groups 1a-1d and the 60% follow-up-capacity
      rule, and apply them to programme-level management decisions.
   8. Apply ablation eligibility criteria and recognise absolute
      contraindications (suspected invasive cancer, Type 3 TZ/unvisualised
@@ -81,17 +82,17 @@ Main clinical and examination objectives:
      for CIN 3 in non-pregnant women.
 
 Pregnancy and fertility relevance:
-  • CIN is often diagnosed in women of reproductive age during screening or
+  - CIN is often diagnosed in women of reproductive age during screening or
     in pregnancy. Pregnancy is not a reason to treat CIN 1 or CIN 2, and
     treatment of CIN 3 is generally deferred until after delivery; colposcopy
     with directed biopsy is used to exclude invasion when indicated, while
     endocervical assessment must not be performed during pregnancy because it
     is unacceptable in pregnancy (see related colposcopy module).
-  • Excisional treatment can affect future pregnancy (cervical shortening,
+  - Excisional treatment can affect future pregnancy (cervical shortening,
     preterm birth risk), so avoiding overtreatment of regressive CIN 1 and
     heterogeneous CIN 2 is important for obstetric as well as oncological
     reasons.
-  • HPV vaccination before exposure is primary prevention; vaccination is
+  - HPV vaccination before exposure is primary prevention; vaccination is
     prophylactic and does not treat existing lesions. Screening continues
     after vaccination.
 
@@ -101,9 +102,43 @@ Guideline; 2025 FIGO/Bhatla et al.; CAP-ASCCP 2012 LAST Consensus) are
 reproduced as stated in the source material and have not been independently
 re-verified against live guideline documents in this pass.
 
-================================================================================
-02. DEFINITION
-================================================================================
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. WHO guideline for screening and treatment of cervical pre-cancer lesions for cervical cancer prevention: Use of human papillomavirus (HPV) DNA genotyping (MED, 2026). Europe PMC PMID 42166609; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42166609&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+2. 2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors. (J Low Genit Tract Dis, 2020). Europe PMC PMID 32243307; DOI 10.1097/lgt.0000000000000525. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A32243307&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+3. 2019 ASCCP Risk-Based Management Consensus Guidelines: Updates Through 2023. (J Low Genit Tract Dis, 2024). Europe PMC PMID 38117563; DOI 10.1097/lgt.0000000000000788. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A38117563&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+Items not independently verified in this pass (pending):
+- Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] Cervical intraepithelial neoplasia (CIN): HPV-associated
 dysplastic proliferation of the cervical squamous epithelium with nuclear
@@ -113,46 +148,46 @@ membrane into stroma defines invasive carcinoma. Most CIN arises in the
 transformation zone around the squamocolumnar junction.
 
 Anatomical definitions:
-  • Transformation zone (TZ): the dynamic strip of cervix between the original
+  - Transformation zone (TZ): the dynamic strip of cervix between the original
     squamocolumnar junction (SCJ) and the new SCJ, where squamous metaplasia is
     active. It is the principal site of HPV-associated cervical precancer.
-  • Original SCJ: developmental junction between ectocervical squamous and
+  - Original SCJ: developmental junction between ectocervical squamous and
     endocervical columnar epithelium; relatively stable.
-  • New SCJ: advancing junction between newly formed metaplastic squamous
+  - New SCJ: advancing junction between newly formed metaplastic squamous
     epithelium and residual endocervical columnar epithelium; moves with
     metaplasia and hormonal state.
-  • (Detailed colposcopic anatomy is covered in the transformation zone
+  - (Detailed colposcopic anatomy is covered in the transformation zone
     module; here the TZ is relevant as the site of origin of CIN.)
 
 Richart 3-tier histological grades [SOURCE NOTE]:
-  • CIN 1 (mild dysplasia): atypia confined largely to the lower one-third of
+  - CIN 1 (mild dysplasia): atypia confined largely to the lower one-third of
     the epithelium; koilocytosis present in the upper maturing layers;
     represents productive HPV infection with high spontaneous regression.
-  • CIN 2 (moderate dysplasia): atypia extends into the middle two-thirds of
+  - CIN 2 (moderate dysplasia): atypia extends into the middle two-thirds of
     the epithelium; biologically heterogeneous with poor interobserver and
     intraobserver reproducibility.
-  • CIN 3 (severe dysplasia / carcinoma in situ): atypia extends through more
+  - CIN 3 (severe dysplasia / carcinoma in situ): atypia extends through more
     than two-thirds up to the full epithelial thickness; basement membrane
     remains intact; true high-grade precursor requiring treatment.
 
 LAST 2012 two-tier terminology [SOURCE NOTE]:
-  • LSIL (low-grade squamous intraepithelial lesion): corresponds
+  - LSIL (low-grade squamous intraepithelial lesion): corresponds
     histologically to CIN 1.
-  • HSIL (high-grade squamous intraepithelial lesion): corresponds to CIN 2
+  - HSIL (high-grade squamous intraepithelial lesion): corresponds to CIN 2
     and CIN 3.
-  • The site-specific intraepithelial neoplasia qualifier may be appended,
+  - The site-specific intraepithelial neoplasia qualifier may be appended,
     e.g. LSIL (CIN 1), HSIL (CIN 2), HSIL (CIN 3).
-  • The LAST 2012 consensus standardises lower anogenital squamous terminology
+  - The LAST 2012 consensus standardises lower anogenital squamous terminology
     across cervical, vaginal, vulvar, anal and penile sites into the same
     two-tier system.
 
 [SOURCE NOTE] Productive vs transforming HPV infection definitions:
-  • Productive / transient infection: viral replication occurs in maturing
+  - Productive / transient infection: viral replication occurs in maturing
     squamous cells; typically produces LSIL/CIN 1; approximately 90% clear
     spontaneously within 2 years (2025 FIGO).
-  • Persistent transforming infection: high-risk HPV (especially 16 and 18)
-    persists beyond 6–12 months; high-level E6/E7 oncoprotein expression
-    disrupts host cell-cycle checkpoints, producing HSIL/CIN 2–3 and
+  - Persistent transforming infection: high-risk HPV (especially 16 and 18)
+    persists beyond 6-12 months; high-level E6/E7 oncoprotein expression
+    disrupts host cell-cycle checkpoints, producing HSIL/CIN 2-3 and
     invasive-cancer risk.
 
 [SOURCE NOTE] p16 IHC block positivity definition:
@@ -163,293 +198,442 @@ LAST 2012 two-tier terminology [SOURCE NOTE]:
   compatible with CIN 2 or CIN 3.
 
 [SOURCE NOTE] Epigenetic definitions:
-  • DNA methylation: addition of a methyl group to cytosine in CpG
+  - DNA methylation: addition of a methyl group to cytosine in CpG
     dinucleotides (CpG islands in gene promoters); promoter hypermethylation
     silences transcription.
-  • DNMT1: maintenance methyltransferase, preserving existing methylation
+  - DNMT1: maintenance methyltransferase, preserving existing methylation
     patterns during DNA replication.
-  • DNMT3A and DNMT3B: de novo methyltransferases establishing new
+  - DNMT3A and DNMT3B: de novo methyltransferases establishing new
     methylation patterns.
-  • DNMT3L: regulatory cofactor lacking catalytic activity; facilitates
+  - DNMT3L: regulatory cofactor lacking catalytic activity; facilitates
     DNMT3A/3B function but is not itself a catalytic methyltransferase.
 
 [CLINICAL EXPLANATION] Differences that matter:
-  • CIN vs invasive carcinoma: intact basement membrane vs stromal invasion.
-  • LSIL vs HSIL: two-tier terminology reflecting the biological distinction
+  - CIN vs invasive carcinoma: intact basement membrane vs stromal invasion.
+  - LSIL vs HSIL: two-tier terminology reflecting the biological distinction
     between productive (usually regressive) and transforming (potentially
     progressive) infection; HSIL encompasses CIN 2 and CIN 3, which still
     differ in natural history and reproducibility.
-  • Tissue p16 IHC vs p16/Ki-67 dual-stain cytology: tissue p16 IHC is a
+  - Tissue p16 IHC vs p16/Ki-67 dual-stain cytology: tissue p16 IHC is a
     histopathological stain on a biopsy used to adjudicate equivocal
     morphology; p16/Ki-67 dual-stain cytology is a separate liquid cytology
     screening/triage assay detecting co-expression of p16 (cell-cycle arrest
     marker) and Ki-67 (proliferation marker) within the same single cell. They
     are not interchangeable.
-  • HPV genotyping risk groups (WHO 2026) are programme-management categories
+  - HPV genotyping risk groups (WHO 2026) are programme-management categories
     based on carcinogenic risk, not histological diagnoses. Detecting a
     carcinogenic HPV genotype is not a diagnosis of CIN or cancer.
-  • Persistent infection is defined by repeated detection of the same type over
-    6–12 months; a single positive test is not persistence.
+  - Persistent infection is defined by repeated detection of the same type over
+    6-12 months; a single positive test is not persistence.
 
-================================================================================
-03. INCIDENCE
-================================================================================
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source module does not provide a population incidence rate
 for CIN, LSIL/HSIL or HPV-associated lesions. No age-specific incidence figures
 are available in the source. Independent epidemiological incidence rates are not available from the source material.
 
 [SOURCE NOTE] Source-derived quantitative data relevant to disease burden:
-  • Invasive carcinoma takes an estimated 10–12 years to develop from a
+  - Invasive carcinoma takes an estimated 10-12 years to develop from a
     precursor lesion on average. Individual natural history varies
     substantially.
-  • Approximately 90% of incident HPV infections clear spontaneously within
+  - Approximately 90% of incident HPV infections clear spontaneously within
     2 years (2025 FIGO/Bhatla et al.); only roughly 10% persist beyond
-    12–24 months.
-  • HPV genotypes 16 and 18 cause approximately 78% of cervical cancers
+    12-24 months.
+  - HPV genotypes 16 and 18 cause approximately 78% of cervical cancers
     globally (2025 FIGO source citation).
-  • FIGO 2025 meta-analytic natural history of CIN:
-       – CIN 1: ~60% regression, 25% persistence, 11% progression to CIN 2+,
+  - FIGO 2025 meta-analytic natural history of CIN:
+       - CIN 1: ~60% regression, 25% persistence, 11% progression to CIN 2+,
          ~2% progression to CIN 3+.
-       – CIN 2: ~55% regression, 23% persistence, ~19% progression to CIN 3+.
-       – CIN 3: ~28% regression, ~67% persistence; treatment indicated in
+       - CIN 2: ~55% regression, 23% persistence, ~19% progression to CIN 3+.
+       - CIN 3: ~28% regression, ~67% persistence; treatment indicated in
          non-pregnant women.
-  • CIN 2 can regress in over 50% of cases (especially in younger women);
+  - CIN 2 can regress in over 50% of cases (especially in younger women);
     CIN 3 is a committed high-grade precursor with high persistence (~67%).
   These are natural-history outcome proportions from cited meta-analytic data,
   not incidence rates.
 
 [CLINICAL EXPLANATION] Distinguishing incidence from prevalence and natural
 history:
-  • Incidence = new cases per population per unit time. It would be expected
-    to be highest in women aged around 25–35 in unscreened populations, but
+  - Incidence = new cases per population per unit time. It would be expected
+    to be highest in women aged around 25-35 in unscreened populations, but
     the source provides no age-specific incidence data, so no such claim with
     numbers is made here.
-  • Point prevalence of HPV infection is high in young sexually active women,
+  - Point prevalence of HPV infection is high in young sexually active women,
     but most infections are transient (about 90% clear within 2 years).
-  • Progression proportions describe the fate of an existing lesion (CIN 1,
+  - Progression proportions describe the fate of an existing lesion (CIN 1,
     2 or 3) over follow-up; they are neither incidence nor prevalence.
-  • The 78% figure for HPV 16/18 is the proportion of cervical cancers
+  - The 78% figure for HPV 16/18 is the proportion of cervical cancers
     attributable to these two types, not an incidence of infection or lesion.
 
-Data limitations for Section 03:
-  • No population CIN incidence, age-specific rates, geographical variation
+Data limitations for Section 3:
+  - No population CIN incidence, age-specific rates, geographical variation
     or secular trends are present in the source.
-  • No incidence data specific to women living with HIV (WLHIV) are supplied;
+  - No incidence data specific to women living with HIV (WLHIV) are supplied;
     the source gives only their screening recommendation (start primary HPV
-    DNA screening at age 25, every 3–5 years).
+    DNA screening at age 25, every 3-5 years).
 
-================================================================================
-04. PREVALENCE
-================================================================================
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] The source module does not provide a population prevalence of
 CIN, HSIL, HPV infection or HPV-associated lesions. No prevalence percentage can therefore be quoted.
 
 [SOURCE NOTE] Source-grounded frequency and distribution information:
-  • HPV 16 and 18 cause approximately 78% of cervical cancers globally, with
+  - HPV 16 and 18 cause approximately 78% of cervical cancers globally, with
     other carcinogenic types contributing the remainder (the module describes
     types 31, 33, 35, 52 and 58 in WHO 2026 Group 1c and types 39, 51, 56 and
     59 in Group 1d; the source does not give individual prevalence
     percentages for these).
-  • Approximately 90% of incident HPV infections clear within 2 years; about
-    10% persist beyond 12–24 months.
-  • Among CIN lesions, ~60% of CIN 1 lesion outcomes in meta-analytic
+  - Approximately 90% of incident HPV infections clear within 2 years; about
+    10% persist beyond 12-24 months.
+  - Among CIN lesions, ~60% of CIN 1 lesion outcomes in meta-analytic
     follow-up are regression, 25% persistence, 11% progression to CIN 2+, ~2%
     to CIN 3+; CIN 2 ~55% regression, 23% persistence, ~19% progression to
     CIN 3+; CIN 3 ~28% regression, ~67% persistence.
-  • These are outcome distributions in selected cohorts, not community
+  - These are outcome distributions in selected cohorts, not community
     prevalence.
 
 [CLINICAL EXPLANATION] High-risk vs general populations:
-  • General population: many women are exposed to HPV, most clear it, and
+  - General population: many women are exposed to HPV, most clear it, and
     only a small minority develop persistent high-risk infection and HSIL.
-  • High-risk groups: women with persistent high-risk HPV (especially HPV 16
+  - High-risk groups: women with persistent high-risk HPV (especially HPV 16
     or 18), immunocompromised women including WLHIV, women with prior HSIL or
     treatment, and under-screened women carry a higher prevalence of HSIL and
     warrant closer follow-up.
-  • The source notes that WLHIV should start primary HPV DNA screening at age
-    25 every 3–5 years; extended genotyping is NOT specifically recommended
+  - The source notes that WLHIV should start primary HPV DNA screening at age
+    25 every 3-5 years; extended genotyping is NOT specifically recommended
     for WLHIV because evidence is unassessed.
-  • Prevalence of HPV positivity is much higher than prevalence of CIN 3 or
-    cancer — a positive HPV test is a risk marker, not a diagnosis.
+  - Prevalence of HPV positivity is much higher than prevalence of CIN 3 or
+    cancer - a positive HPV test is a risk marker, not a diagnosis.
 
-Data limitations for Section 04:
-  • No general-population, age-specific, pregnancy or HIV-specific prevalence
+Data limitations for Section 4:
+  - No general-population, age-specific, pregnancy or HIV-specific prevalence
     figures for CIN or HPV infection are available in the source.
-  • The source does not report prevalence of each WHO 2026 genotype group.
+  - The source does not report prevalence of each WHO 2026 genotype group.
 
-================================================================================
-05. RISK FACTORS
-================================================================================
+05. Risk Factors
+==============================================================================
 
 [SOURCE NOTE] Risk factors explicitly present or directly implied in the
 source module:
-  • Persistent high-risk HPV infection — the central causal risk factor;
-    persistence of the same high-risk genotype over 6–12 months is the state
+  - Persistent high-risk HPV infection - the central causal risk factor;
+    persistence of the same high-risk genotype over 6-12 months is the state
     that leads to transforming infection and HSIL/CIN 3.
-  • High-risk HPV genotypes, especially HPV 16 and HPV 18 — responsible for
+  - High-risk HPV genotypes, especially HPV 16 and HPV 18 - responsible for
     approximately 78% of cervical cancers globally; E6/E7 from these types
     drive p53 and pRB pathway disruption.
-  • Productive HPV infection is common and usually clears (about 90% within
+  - Productive HPV infection is common and usually clears (about 90% within
     2 years), so a single positive test is not a risk state equivalent to
     persistence.
-  • HIV and immunosuppression — the source specifically addresses WLHIV:
-    primary HPV DNA screening starts at age 25 every 3–5 years. Impaired
+  - HIV and immunosuppression - the source specifically addresses WLHIV:
+    primary HPV DNA screening starts at age 25 every 3-5 years. Impaired
     cell-mediated immunity reduces viral clearance and increases persistence
     and HSIL risk. (Established clinical concept; the source gives the
     screening schedule but no relative-risk number.)
-  • Prior cervical precancer/treatment — the source mentions post-treatment
+  - Prior cervical precancer/treatment - the source mentions post-treatment
     follow-up as a component of the WHO 2026 capacity pathway and states that
     p16 IHC may be indicated in biopsies with prior high-risk cytology. It does
     not give a recurrence percentage.
-  • Absence of HPV vaccination before sexual exposure — implied by the
+  - Absence of HPV vaccination before sexual exposure - implied by the
     primary-prevention framework and WHO 90-70-90 targets (90% of girls
     vaccinated by age 15).
-  • Lack of screening or treatment — the WHO 2030 targets (70% screened at 35
+  - Lack of screening or treatment - the WHO 2030 targets (70% screened at 35
     and 45 years; 90% treated) imply that under-screening and untreated HSIL
     are major drivers of invasive cancer.
 
 [CLINICAL EXPLANATION] Additional established cofactors (not quantified in the
 source module; no numerical risks asserted):
-  • Tobacco smoking — impairs local cervical immune surveillance and is
+  - Tobacco smoking - impairs local cervical immune surveillance and is
     associated with higher persistence and SCC risk.
-  • Co-infection with other sexually transmitted infections (e.g. Chlamydia
+  - Co-infection with other sexually transmitted infections (e.g. Chlamydia
     trachomatis, HSV) and chronic cervicovaginal inflammation may facilitate
     persistence.
-  • Early age at sexual debut, multiple sexual partners and high parity have
+  - Early age at sexual debut, multiple sexual partners and high parity have
     been associated with cervical cancer risk, largely through HPV exposure and
     host factors.
-  • Long-term immunosuppression (transplant recipients, systemic
+  - Long-term immunosuppression (transplant recipients, systemic
     immunosuppressive therapy) increases persistence and precancer risk.
-  • Diethylstilbestrol (DES) exposure in utero is a rare established risk
+  - Diethylstilbestrol (DES) exposure in utero is a rare established risk
     factor for clear-cell adenocarcinoma, not CIN.
-  • Protective factors: HPV vaccination before exposure, regular
+  - Protective factors: HPV vaccination before exposure, regular
     high-performance screening with treatment of HSIL, smoking cessation, and
     condom use (reduces but does not eliminate sexual transmission).
 
 [CLINICAL EXPLANATION] Mechanisms linking risk factors to pathogenesis:
-  • HPV reaches basal keratinocytes through epithelial microabrasions. The
+  - HPV reaches basal keratinocytes through epithelial microabrasions. The
     transformation zone, with active squamous metaplasia and immature reserve
     cells, is especially susceptible.
-  • Cell-mediated immunity normally clears most infections; HIV and other
+  - Cell-mediated immunity normally clears most infections; HIV and other
     immunosuppression impair this, increasing the chance of persistence.
-  • High-risk E6 and E7 from genotypes 16/18 are more potent at degrading p53
+  - High-risk E6 and E7 from genotypes 16/18 are more potent at degrading p53
     and inactivating pRB, giving the strongest per-infection transforming
     potential.
-  • Smoking-related carcinogens and altered Langerhans cell function promote
+  - Smoking-related carcinogens and altered Langerhans cell function promote
     persistence and additional genetic damage.
-  • Vaginal microbiota, local inflammation and hormonal transitions may alter
+  - Vaginal microbiota, local inflammation and hormonal transitions may alter
     susceptibility, but the source does not quantify these.
 
-================================================================================
-06. PATHOPHYSIOLOGY
-================================================================================
+06. Pathophysiology
+==============================================================================
 
 [SOURCE NOTE] Stepwise model of HPV-associated cervical carcinogenesis:
 
-  Step 1 — Exposure and entry:
-    • HPV infects basal epithelial cells through microabrasions in the
+  Step 1 - Exposure and entry:
+    - HPV infects basal epithelial cells through microabrasions in the
       cervical epithelium. The transformation zone around the SCJ is the
       principal anatomical site because active squamous metaplasia exposes
       dividing basal/reserve cells.
 
-  Step 2 — Productive infection:
-    • In permissive, differentiating squamous epithelium, viral replication
+  Step 2 - Productive infection:
+    - In permissive, differentiating squamous epithelium, viral replication
       occurs in maturing upper-layer cells.
-    • Histologically this produces koilocytosis and mild atypia confined
+    - Histologically this produces koilocytosis and mild atypia confined
       largely to the lower one-third: LSIL/CIN 1.
-    • Host cell-cycle control is relatively preserved; approximately 90% of
+    - Host cell-cycle control is relatively preserved; approximately 90% of
       incident infections clear spontaneously within 2 years (2025 FIGO).
 
-  Step 3 — Persistence and progression to transforming infection:
-    • Persistence of high-risk HPV (especially 16/18) beyond 6–12 months leads
+  Step 3 - Persistence and progression to transforming infection:
+    - Persistence of high-risk HPV (especially 16/18) beyond 6-12 months leads
       to increased expression of E6/E7 oncoproteins.
-    • E6 binds p53 and promotes ubiquitin-mediated proteasomal degradation,
+    - E6 binds p53 and promotes ubiquitin-mediated proteasomal degradation,
       abolishing p53-dependent apoptosis and DNA repair; E6 additionally
       activates telomerase (hTERT).
-    • E7 binds and inactivates retinoblastoma protein (pRB), releasing E2F
+    - E7 binds and inactivates retinoblastoma protein (pRB), releasing E2F
       transcription factors to drive continuous S-phase entry and proliferation.
-    • Disrupted maturation and proliferation produce HSIL/CIN 2–3, with
+    - Disrupted maturation and proliferation produce HSIL/CIN 2-3, with
       atypia extending into the middle and upper thirds of the epithelium; the
       basement membrane remains intact until invasion occurs.
 
-  Step 4 — Accumulation of genetic/epigenetic changes and invasion:
-    • Persistent proliferative signalling and impaired DNA-damage responses
+  Step 4 - Accumulation of genetic/epigenetic changes and invasion:
+    - Persistent proliferative signalling and impaired DNA-damage responses
       permit accumulation of mutations and epigenetic alterations.
-    • Promoter hypermethylation silences host tumour-suppressor genes,
+    - Promoter hypermethylation silences host tumour-suppressor genes,
       providing an additional layer of carcinogenesis independent of (but
       linked to) HPV oncoproteins.
-    • After an estimated average of 10–12 years from precursor lesion to
+    - After an estimated average of 10-12 years from precursor lesion to
       invasive carcinoma (with wide individual variation), dysplastic cells
       breach the basement membrane and invade cervical stroma.
 
 [SOURCE NOTE] HPV oncoproteins and checkpoint pathways:
-  • E6 oncoprotein: binds p53 and promotes its ubiquitin-mediated proteasomal
+  - E6 oncoprotein: binds p53 and promotes its ubiquitin-mediated proteasomal
     degradation, abolishing p53-dependent apoptosis and DNA repair. E6 also
     increases DNMT1 activity through p53 degradation and activates hTERT.
-  • E7 oncoprotein: binds and functionally inactivates pRB, releasing E2F
+  - E7 oncoprotein: binds and functionally inactivates pRB, releasing E2F
     transcription factors and driving S-phase entry. E7 also directly binds
     and stimulates DNMT1, and upregulates DNMT1 via pRB/E2F signalling.
-  • p16 overexpression: inactivation of pRB by E7 releases negative feedback on
+  - p16 overexpression: inactivation of pRB by E7 releases negative feedback on
     the CDKN2A/p16INK4a locus, resulting in marked intracellular accumulation
-    of p16 protein — detectable as strong diffuse block-positive p16 IHC in
+    of p16 protein - detectable as strong diffuse block-positive p16 IHC in
     transforming lesions.
 
 [SOURCE NOTE] Epigenetics of cervical carcinogenesis:
-  • Aberrant DNA methylation mediated by DNA methyltransferases (DNMTs) leads
+  - Aberrant DNA methylation mediated by DNA methyltransferases (DNMTs) leads
     to promoter hypermethylation and silencing of host tumour-suppressor genes
     in persistent high-risk HPV infection.
-  • DNMT1 maintains existing DNA methylation patterns during DNA replication;
+  - DNMT1 maintains existing DNA methylation patterns during DNA replication;
     DNMT3A and DNMT3B establish new methylation patterns (de novo); DNMT3L is
     a regulatory cofactor lacking catalytic activity.
-  • Cross-talk: HPV E7 directly binds and stimulates DNMT1 and upregulates
+  - Cross-talk: HPV E7 directly binds and stimulates DNMT1 and upregulates
     DNMT1 via pRB/E2F signalling; HPV E6 increases DNMT1 activity through p53
     degradation.
-  • Host methylation biomarkers (FAM19A4, miR-124-2, PAX1, CADM1, MAL, EPB41L3)
+  - Host methylation biomarkers (FAM19A4, miR-124-2, PAX1, CADM1, MAL, EPB41L3)
     are promising triage/monitoring markers that indicate transforming
     disease, but they do not yet replace validated screening or histology.
 
 [CLINICAL EXPLANATION] Linking pathogenesis to classification and findings:
-  • Productive infection â†’ low-grade lesion (LSIL/CIN 1): p16 is usually
+  - Productive infection -> low-grade lesion (LSIL/CIN 1): p16 is usually
     negative or focal/patchy (non-block); koilocytosis is prominent; upper
     epithelial maturation is preserved.
-  • Transforming infection â†’ HSIL (CIN 2/3): p16 is strong, diffuse,
+  - Transforming infection -> HSIL (CIN 2/3): p16 is strong, diffuse,
     continuous nuclear and cytoplasmic block-positive; maturation is
     disorganised and mitotic activity extends upward.
-  • CIN 2 is biologically heterogeneous: some lesions retain a productive-like
+  - CIN 2 is biologically heterogeneous: some lesions retain a productive-like
     programme and regress (>50%, especially in younger women), while others
     are truly transforming; this is why CIN 2 has poor reproducibility and
     why p16 IHC is used to adjudicate equivocal CIN 2.
-  • CIN 3 is a committed high-grade precursor: persistence ~67%, regression
+  - CIN 3 is a committed high-grade precursor: persistence ~67%, regression
     only ~28% in meta-analytic data, and treatment is indicated in non-pregnant
     women.
-  • Why p16 is a surrogate: pRB loss of function removes feedback repression
+  - Why p16 is a surrogate: pRB loss of function removes feedback repression
     of p16INK4a; strong p16 accumulation marks cells with disrupted pRB
     pathway, which is the hallmark of transforming HPV E7 activity.
-  • Why methylation markers may become useful: promoter hypermethylation of
+  - Why methylation markers may become useful: promoter hypermethylation of
     host genes (e.g. FAM19A4, PAX1) is associated with transforming
     high-grade disease and cancer, so testing methylation could triage
     HPV-positive women, though the source stresses it is not yet standard of
     care to replace validated tests.
-  • Why vaccination prevents but does not treat: L1 virus-like particle
+  - Why vaccination prevents but does not treat: L1 virus-like particle
     vaccines induce neutralising antibodies that block new viral entry; they
     do not clear established infection or regress existing CIN (detailed in
     the HPV virology/vaccination module).
 
 [SOURCE NOTE] Natural history summary from source:
-  • CIN 1: ~60% regression, 25% persistence, 11% progression to CIN 2+, ~2%
+  - CIN 1: ~60% regression, 25% persistence, 11% progression to CIN 2+, ~2%
     progression to CIN 3+.
-  • CIN 2: ~55% regression, 23% persistence, ~19% progression to CIN 3+.
-  • CIN 3: ~28% regression, ~67% persistence; treatment generally indicated
+  - CIN 2: ~55% regression, 23% persistence, ~19% progression to CIN 3+.
+  - CIN 3: ~28% regression, ~67% persistence; treatment generally indicated
     in non-pregnant women.
-  • Approximately 90% of incident HPV infections clear within 24 months.
-  • Invasive carcinoma takes an estimated 10–12 years to develop from a
+  - Approximately 90% of incident HPV infections clear within 24 months.
+  - Invasive carcinoma takes an estimated 10-12 years to develop from a
     precursor on average.
 
-================================================================================
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-================================================================================
+07. Clinical Features
+==============================================================================
+
+[CLINICAL EXPLANATION] CIN and HPV-associated precancer:
+  - Typically asymptomatic and detected through screening (HPV DNA testing
+    and/or cervical cytology) or colposcopy for an abnormal result.
+  - Symptoms, when present, are non-specific: intermenstrual bleeding,
+    postcoital bleeding, abnormal vaginal discharge, or bleeding after
+    menopause. Symptoms do not correlate with histological grade and cannot
+    distinguish CIN 1 from CIN 3 or from invasive cancer.
+  - On examination the cervix may appear normal; LSIL/HSIL may be invisible
+    to the naked eye. Colposcopy may show acetowhite change, punctation,
+    mosaicism or abnormal vessels (see transformation zone/colposcopy module).
+  - A visible exophytic, ulcerated, necrotic or friable lesion, or an
+    endophytic lesion, should raise suspicion of invasive carcinoma - not
+    simple CIN - and requires biopsy and referral.
+
+[CLINICAL EXPLANATION] Presentation in specific groups:
+  - Pregnancy: CIN is usually asymptomatic and detected by screening, but
+    pregnancy colposcopy is performed for abnormal cytology/HPV results;
+    treatment is generally deferred until after delivery unless invasive
+    cancer is suspected. Pregnancy does not worsen CIN.
+  - Women living with HIV: may have higher risk of persistence and
+    precancer; screening starts at age 25 every 3-5 years per WHO 2026.
+  - Postmenopausal women: may have abnormal cytology/HPV positivity or
+    bleeding; colposcopy may be harder because the SCJ recedes, making Type 3
+    TZ more likely (see colposcopy module). Postmenopausal bleeding always
+    needs endometrial and cervical evaluation.
+
+[CLINICAL EXPLANATION] Invasive carcinoma - warning signs and advanced
+features:
+  - Early invasive disease may also be asymptomatic; screening detects it.
+  - Symptomatic: postcoital, intermenstrual or postmenopausal bleeding;
+    foul or blood-stained vaginal discharge; pelvic pain; dyspareunia.
+  - Advanced: pelvic sidewall pain, leg oedema, hydronephrosis/uraemia,
+    bladder or rectal symptoms (fistula), weight loss, anaemia and cachexia.
+  - Emergency red flags: torrential vaginal bleeding, severe pelvic pain
+    with fever (suggests pelvic infection/haematometra/pyonephrosis),
+    acute urinary retention or renal failure in advanced disease.
+
+[CLINICAL EXPLANATION] Differential presentation:
+  - Benign: cervical polyp, cervicitis, ectropion, atrophic vaginitis,
+    cervical ectopy, endometrial polyp, pregnancy-related bleeding,
+    leiomyoma, endometriosis.
+  - Premalignant: CIN 1-3, AIS (adenocarcinoma in situ - glandular lesion;
+    not classified as CIN but part of HPV-associated cervical neoplasia).
+  - Malignant: squamous cell carcinoma, adenocarcinoma, adenosquamous,
+    neuroendocrine, metastatic disease.
+  - Because symptoms and appearance overlap extensively, colposcopy with
+    directed biopsy remains the diagnostic standard.
+
+[SOURCE NOTE] Screening-related clinical features: p16/Ki-67 dual-stain
+cytology detects single-cell co-expression of p16 (cell-cycle arrest marker)
+and Ki-67 (proliferation marker) in liquid-based cytology; it is a
+screening/triage result, not a symptom test. A positive WHO Group 1a/1b/1c
+genotype or high-grade cytology is an indication for action per programme
+pathway, not a symptom finding.
+
+08. Diagnosis
+==============================================================================
+
+[CLINICAL EXPLANATION] Diagnosis of CIN is histological. Screening tests
+identify women at risk; colposcopy localises; biopsy confirms and grades.
+
+A. SCREENING (ASYMPTOMATIC POPULATION)
+  - Primary HPV DNA testing is the preferred screening approach underlying
+    the WHO 2026 genotyping framework. WLHIV start at age 25 every 3-5 years.
+  - Cervical cytology (Pap) may be used alone or with HPV testing; dual-stain
+    cytology (p16/Ki-67) is a triage/screening assay.
+  - Screening tests do not diagnose CIN. HPV positivity is common and often
+    transient (~90% clearance within 2 years); cytology has imperfect
+    sensitivity/specificity. Positive or abnormal screens require triage and
+    colposcopy/biopsy according to programme rules.
+  - p16/Ki-67 dual-stain cytology: liquid cytology assay detecting single-cell
+    co-expression of p16 (cell-cycle arrest marker) and Ki-67 (proliferation
+    marker); indicates deregulated cell cycle; it is distinct from tissue
+    p16 IHC.
+
+B. CLINICAL SUSPICION AND HISTORY
+  - Abnormal screening result (HPV-positive, abnormal cytology, positive
+    dual stain).
+  - Symptoms: postcoital/intermenstrual/postmenopausal bleeding or abnormal
+    discharge; pelvic pain.
+  - Risk history: persistent high-risk HPV, HIV/immunosuppression, prior
+    HSIL/treatment, smoking, lack of vaccination/screening.
+  - Obstetric history and future fertility desires are relevant to management
+    decisions (excision vs observation).
+
+C. EXAMINATION
+  - Speculum examination of the cervix and vagina: look for visible lesion,
+    ulceration, exophytic mass, friability, contact bleeding, discharge.
+  - Bimanual and rectovaginal examination for parametrial/pelvic sidewall
+    involvement if invasive cancer suspected.
+  - Colposcopy with magnification and directed biopsy is the key diagnostic
+    procedure for women referred with abnormal screening; it assesses the
+    transformation zone, SCJ visibility and lesion characteristics.
+  - Do not treat on visual impression alone: histology is required before
+    ablative or excisional treatment.
+
+D. CONFIRMATORY CRITERIA AND HISTOLOGICAL DIAGNOSIS
+  - Colposcopy-directed punch biopsy of the most severe acetowhite/abnormal
+    area(s); endocervical sampling when indicated; excision if colposcopy is
+    inadequate or suspicion of invasion.
+  - Histological diagnosis reported using LAST 2012 two-tier terminology
+    (LSIL/HSIL) with optional CIN qualifier (CIN 1, CIN 2, CIN 3).
+  - p16 IHC is an adjunct for equivocal cases (see below); it is not the
+    primary diagnostic test.
+  - If invasion is suspected, diagnostic biopsy/excisional biopsy and
+    gynaecological oncology referral are mandatory - never ablation.
+
+E. p16 IHC IN DIAGNOSTIC PATHOLOGY - APPROPRIATE USE
+  - Indicated for adjudication of morphologic CIN 2, differentiation of HSIL
+    from mimics, disagreement between pathologists when the differential
+    includes high-grade disease, and biopsies with <=CIN 1 morphology but
+    preceding high-risk cytology (HSIL, ASC-H, ASC-US/HPV16+) to look for a
+    missed focal high-grade lesion.
+  - NOT indicated routinely for unequivocal negative, unequivocal CIN 1 or
+    unequivocal CIN 3 biopsies.
+  - Block-positive p16 (strong, diffuse, continuous nuclear and cytoplasmic
+    staining from the basal layer into at least the lower one-third to
+    one-half) supports HSIL only when H&E morphology is compatible.
+  - Never upgrade unequivocal CIN 1 to HSIL on p16 positivity alone.
+
+F. DIFFERENTIAL DIAGNOSIS AND DIAGNOSTIC PITFALLS
+  - Histological mimics of HSIL: immature squamous metaplasia, atrophy,
+    reparative atypia, tangential sectioning - p16 IHC helps distinguish.
+  - CIN vs invasive carcinoma: basement membrane integrity; suspected
+    invasion requires biopsy/referral, not ablation.
+  - Glandular lesions (adenocarcinoma in situ, adenocarcinoma) are distinct
+    from squamous CIN and require appropriate glandular management.
+  - False reassurance from a normal appearance: CIN can be invisible to the
+    naked eye; colposcopy and biopsy are needed for abnormal screening.
+  - Overdiagnosis from p16: a p16-positive result in morphologic CIN 1 does
+    not make it HSIL.
+  - Underdiagnosis from p16 omission in equivocal CIN 2: CIN 2 is poorly
+    reproducible; p16 helps classify.
+  - HPV test positive != CIN/cancer; does not indicate treatment by itself.
+  - Endocervical/Type 3 TZ lesions may be missed on ectocervical assessment.
+  - Pregnancy: endocervical curettage is unacceptable; colposcopy is adapted
+    and invasive cancer must be excluded by directed biopsy when suspected.
+
+G. DIAGNOSTIC APPROACH SUMMARY
+  1. Screen with HPV DNA testing +/- cytology; start WLHIV screening at age 25
+     every 3-5 years.
+  2. Triage positive screens using cytology, dual stain, genotyping (per
+     programme capacity) and referral to colposcopy.
+  3. Colposcopy: assess TZ, sample abnormal areas; biopsy for histology.
+  4. Histology: report LSIL/HSIL with CIN qualifier; use p16 IHC only for
+     approved indications.
+  5. If HSIL: assess ablation eligibility or perform excision/refer.
+  6. If invasion suspected: biopsy and oncology referral; no ablation.
+  7. If LSIL/CIN 1: generally observe, with surveillance per programme;
+     treat if high-risk features or persistence.
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 [SOURCE NOTE] Cervical precancer has no TNM/FIGO "stage" in the way invasive
 cancer does; it is classified histologically. Four classification frameworks
@@ -457,11 +641,11 @@ appear in this module and must not be mixed:
   (1) Richart three-tier CIN grading (historical and still used as a
       qualifier).
   (2) LAST 2012 two-tier histological terminology (LSIL/HSIL) with optional
-      CIN qualifier — the current reporting standard.
+      CIN qualifier - the current reporting standard.
   (3) p16 IHC / p16-Ki-67 biomarker classification used as an adjunct to
       histology, not a standalone diagnosis.
-  (4) WHO 2026 HPV DNA genotyping risk groups (1a–1d) and programme
-      follow-up-capacity categories (high vs low) — public-health programme
+  (4) WHO 2026 HPV DNA genotyping risk groups (1a-1d) and programme
+      follow-up-capacity categories (high vs low) - public-health programme
       categories, not histological diagnoses.
 
 A. RICHART THREE-TIER CIN GRADING AND LAST 2012 TWO-TIER MAPPING
@@ -484,15 +668,15 @@ A. RICHART THREE-TIER CIN GRADING AND LAST 2012 TWO-TIER MAPPING
 +------------------+---------------------------------------------+----------------------+---------------------------------------------------------------+
 
 [SOURCE NOTE] LAST 2012 rules:
-  • Two-tier system: LSIL and HSIL.
-  • Optional site-specific intraepithelial neoplasia qualifier may be
+  - Two-tier system: LSIL and HSIL.
+  - Optional site-specific intraepithelial neoplasia qualifier may be
     appended: LSIL (CIN 1), HSIL (CIN 2), HSIL (CIN 3).
-  • The 2012 CAP-ASCCP LAST consensus standardises terminology across lower
-    anogenital sites — cervical, vaginal, vulvar, anal and penile — as LSIL
+  - The 2012 CAP-ASCCP LAST consensus standardises terminology across lower
+    anogenital sites - cervical, vaginal, vulvar, anal and penile - as LSIL
     and HSIL.
-  • All CIN changes remain above the basement membrane; penetration of
+  - All CIN changes remain above the basement membrane; penetration of
     stroma defines invasive carcinoma.
-  • CIN 2 is the category with the poorest diagnostic reproducibility between
+  - CIN 2 is the category with the poorest diagnostic reproducibility between
     pathologists, which is the primary rationale for p16 IHC as an ancillary
     stain.
 
@@ -516,12 +700,12 @@ B. PRODUCTIVE/TRANSIENT VS PERSISTENT TRANSFORMING HPV INFECTION
 +----------------------------+-------------------------------------------------------+-----------------------------------------------------------+
 
 [SOURCE NOTE] Oncoprotein targets (high-yield):
-  • HPV E6 → binds p53, promotes ubiquitin-mediated proteasomal degradation,
+  - HPV E6 -> binds p53, promotes ubiquitin-mediated proteasomal degradation,
     abolishes p53-dependent apoptosis and DNA repair; E6 also activates
     telomerase (hTERT).
-  • HPV E7 → binds and functionally inactivates retinoblastoma protein
+  - HPV E7 -> binds and functionally inactivates retinoblastoma protein
     (pRB), releasing E2F transcription factors and driving S-phase entry.
-  • Mnemonic: "Six = p53; Seven = pRB."
+  - Mnemonic: "Six = p53; Seven = pRB."
 
 C. p16 IHC BLOCK POSITIVITY AND LAST 2012 INDICATIONS/CONTRAINDICATIONS
 
@@ -531,24 +715,24 @@ C. p16 IHC BLOCK POSITIVITY AND LAST 2012 INDICATIONS/CONTRAINDICATIONS
   the epithelium.
 
 [SOURCE NOTE] LAST-approved indications for tissue p16 IHC:
-  • Adjudication of H&E CIN 2 (morphologically equivocal intermediate
+  - Adjudication of H&E CIN 2 (morphologically equivocal intermediate
     lesions).
-  • Differential diagnosis between HSIL (CIN 2/3) and morphologic mimics —
+  - Differential diagnosis between HSIL (CIN 2/3) and morphologic mimics -
     immature squamous metaplasia, atrophy, reparative atypia, tangential
     sectioning.
-  • Disagreement between pathologists when the differential includes a
+  - Disagreement between pathologists when the differential includes a
     high-grade precancerous lesion.
-  • Biopsies with ≤CIN 1 morphology but preceding high-risk cytology (HSIL,
+  - Biopsies with <=CIN 1 morphology but preceding high-risk cytology (HSIL,
     ASC-H, ASC-US/HPV16+), to search for a missed focal high-grade lesion.
 
 [SOURCE NOTE] Contraindications / non-indications:
-  • p16 IHC is NOT recommended routinely for unequivocal negative,
+  - p16 IHC is NOT recommended routinely for unequivocal negative,
     unequivocal CIN 1, or unequivocal CIN 3 biopsies.
-  • NEVER upgrade an unequivocal morphologic CIN 1 to HSIL based solely on
+  - NEVER upgrade an unequivocal morphologic CIN 1 to HSIL based solely on
     p16 positivity. Block-positive p16 supports HSIL ONLY when H&E morphology
     is compatible with CIN 2 or CIN 3.
-  • A positive p16 stain in morphologic CIN 1 does NOT convert it into HSIL.
-  • p16 does not establish stromal invasion.
+  - A positive p16 stain in morphologic CIN 1 does NOT convert it into HSIL.
+  - p16 does not establish stromal invasion.
 
 [SOURCE NOTE] Tissue p16 IHC vs p16/Ki-67 dual-stain cytology:
 
@@ -576,12 +760,12 @@ DNA genotyping to risk-stratify HPV-positive women in screening programmes
 based on follow-up capacity.
 
 Genotyping output levels:
-  • No genotyping — pooled positive/negative result for carcinogenic HPV types.
-  • Limited genotyping — separately identifies HPV 16 and HPV 18 (±45); pools
+  - No genotyping - pooled positive/negative result for carcinogenic HPV types.
+  - Limited genotyping - separately identifies HPV 16 and HPV 18 (+/-45); pools
     remaining carcinogenic types.
-  • Extended genotyping — identifies HPV 16, 18/45 separately and categorises
+  - Extended genotyping - identifies HPV 16, 18/45 separately and categorises
     remaining high-risk types into risk groups.
-  • Full genotyping — reports each individual high-risk type separately.
+  - Full genotyping - reports each individual high-risk type separately.
 
 WHO 2026 extended-genotype risk groups:
 
@@ -598,32 +782,32 @@ WHO 2026 extended-genotype risk groups:
 |                  |                                            | triage or return to routine screening                         |
 +------------------+--------------------------------------------+---------------------------------------------------------------+
 
-[SOURCE NOTE] Follow-up capacity threshold — the 60% rule:
-  • High follow-up capacity: at least 60% completion at EVERY step of the care
+[SOURCE NOTE] Follow-up capacity threshold - the 60% rule:
+  - High follow-up capacity: at least 60% completion at EVERY step of the care
     continuum (screening follow-up, triage/treatment, post-treatment
     follow-up).
-  • Low follow-up capacity: less than 60% completion at ANY step (i.e. ≥40%
+  - Low follow-up capacity: less than 60% completion at ANY step (i.e. >=40%
     loss to follow-up).
 
 [SOURCE NOTE] Programme recommendations:
-  • High follow-up capacity + adequate ablation: WHO suggests extended or
+  - High follow-up capacity + adequate ablation: WHO suggests extended or
     limited genotyping to risk-stratify treatment (e.g. treat Groups 1a/1b/1c
     and triage Group 1d).
-  • Low follow-up capacity: WHO suggests simpler screen-and-treat strategies
+  - Low follow-up capacity: WHO suggests simpler screen-and-treat strategies
     (e.g. treat all carcinogenic HPV-positive women or treat Groups 1a/1b
     directly) to minimise loss to follow-up.
-  • Women living with HIV (WLHIV): start primary HPV DNA screening at age 25,
-    every 3–5 years. Extended genotyping is NOT specifically recommended for
+  - Women living with HIV (WLHIV): start primary HPV DNA screening at age 25,
+    every 3-5 years. Extended genotyping is NOT specifically recommended for
     WLHIV because of unassessed evidence.
 
 [CLINICAL EXPLANATION] Important interpretive rules:
-  • WHO genotype groups are not individual diagnoses. A positive HPV 16 test
+  - WHO genotype groups are not individual diagnoses. A positive HPV 16 test
     means high risk requiring colposcopy/triage/treatment per programme, not
     a histological diagnosis of CIN 3 or cancer.
-  • Do not mix Group 1c and Group 1d: 1c = 31, 33, 35, 52, 58; 1d = 39, 51,
+  - Do not mix Group 1c and Group 1d: 1c = 31, 33, 35, 52, 58; 1d = 39, 51,
     56, 59. Group 1b includes 18 and 45; 45 is grouped with 18 because of its
     adenocarcinoma association.
-  • The 60% rule is an operational public-health criterion, not a biological
+  - The 60% rule is an operational public-health criterion, not a biological
     threshold. A programme that completes 80% of colposcopies but only 45% of
     treatments is LOW follow-up capacity because one step is below 60%.
 
@@ -642,294 +826,136 @@ E. NATURAL HISTORY CLASSIFICATION / FOLLOW-UP SUMMARY
 +------------------+----------------+----------------+-------------------------------------------+---------------------------------------------------+
 
 [SOURCE NOTE] Important caveats:
-  • CIN 2 regresses in over 50% of cases, especially in younger women; this
+  - CIN 2 regresses in over 50% of cases, especially in younger women; this
     is why overtreatment of CIN 2 should be avoided in selected women, while
     CIN 3 is a committed high-grade precursor with high persistence (~67%)
     requiring treatment in non-pregnant patients.
-  • Invasive carcinoma takes an estimated 10–12 years to develop from a
+  - Invasive carcinoma takes an estimated 10-12 years to develop from a
     precursor lesion on average; individual natural history varies
     substantially.
-  • Approximately 90% of incident HPV infections clear spontaneously within
-    24 months; only about 10% persist beyond 12–24 months.
+  - Approximately 90% of incident HPV infections clear spontaneously within
+    24 months; only about 10% persist beyond 12-24 months.
 
-================================================================================
-08. CLINICAL FEATURES
-================================================================================
-
-[CLINICAL EXPLANATION] CIN and HPV-associated precancer:
-  • Typically asymptomatic and detected through screening (HPV DNA testing
-    and/or cervical cytology) or colposcopy for an abnormal result.
-  • Symptoms, when present, are non-specific: intermenstrual bleeding,
-    postcoital bleeding, abnormal vaginal discharge, or bleeding after
-    menopause. Symptoms do not correlate with histological grade and cannot
-    distinguish CIN 1 from CIN 3 or from invasive cancer.
-  • On examination the cervix may appear normal; LSIL/HSIL may be invisible
-    to the naked eye. Colposcopy may show acetowhite change, punctation,
-    mosaicism or abnormal vessels (see transformation zone/colposcopy module).
-  • A visible exophytic, ulcerated, necrotic or friable lesion, or an
-    endophytic lesion, should raise suspicion of invasive carcinoma — not
-    simple CIN — and requires biopsy and referral.
-
-[CLINICAL EXPLANATION] Presentation in specific groups:
-  • Pregnancy: CIN is usually asymptomatic and detected by screening, but
-    pregnancy colposcopy is performed for abnormal cytology/HPV results;
-    treatment is generally deferred until after delivery unless invasive
-    cancer is suspected. Pregnancy does not worsen CIN.
-  • Women living with HIV: may have higher risk of persistence and
-    precancer; screening starts at age 25 every 3–5 years per WHO 2026.
-  • Postmenopausal women: may have abnormal cytology/HPV positivity or
-    bleeding; colposcopy may be harder because the SCJ recedes, making Type 3
-    TZ more likely (see colposcopy module). Postmenopausal bleeding always
-    needs endometrial and cervical evaluation.
-
-[CLINICAL EXPLANATION] Invasive carcinoma — warning signs and advanced
-features:
-  • Early invasive disease may also be asymptomatic; screening detects it.
-  • Symptomatic: postcoital, intermenstrual or postmenopausal bleeding;
-    foul or blood-stained vaginal discharge; pelvic pain; dyspareunia.
-  • Advanced: pelvic sidewall pain, leg oedema, hydronephrosis/uraemia,
-    bladder or rectal symptoms (fistula), weight loss, anaemia and cachexia.
-  • Emergency red flags: torrential vaginal bleeding, severe pelvic pain
-    with fever (suggests pelvic infection/haematometra/pyonephrosis),
-    acute urinary retention or renal failure in advanced disease.
-
-[CLINICAL EXPLANATION] Differential presentation:
-  • Benign: cervical polyp, cervicitis, ectropion, atrophic vaginitis,
-    cervical ectopy, endometrial polyp, pregnancy-related bleeding,
-    leiomyoma, endometriosis.
-  • Premalignant: CIN 1–3, AIS (adenocarcinoma in situ — glandular lesion;
-    not classified as CIN but part of HPV-associated cervical neoplasia).
-  • Malignant: squamous cell carcinoma, adenocarcinoma, adenosquamous,
-    neuroendocrine, metastatic disease.
-  • Because symptoms and appearance overlap extensively, colposcopy with
-    directed biopsy remains the diagnostic standard.
-
-[SOURCE NOTE] Screening-related clinical features: p16/Ki-67 dual-stain
-cytology detects single-cell co-expression of p16 (cell-cycle arrest marker)
-and Ki-67 (proliferation marker) in liquid-based cytology; it is a
-screening/triage result, not a symptom test. A positive WHO Group 1a/1b/1c
-genotype or high-grade cytology is an indication for action per programme
-pathway, not a symptom finding.
-
-================================================================================
-09. DIAGNOSIS
-================================================================================
-
-[CLINICAL EXPLANATION] Diagnosis of CIN is histological. Screening tests
-identify women at risk; colposcopy localises; biopsy confirms and grades.
-
-A. SCREENING (ASYMPTOMATIC POPULATION)
-  • Primary HPV DNA testing is the preferred screening approach underlying
-    the WHO 2026 genotyping framework. WLHIV start at age 25 every 3–5 years.
-  • Cervical cytology (Pap) may be used alone or with HPV testing; dual-stain
-    cytology (p16/Ki-67) is a triage/screening assay.
-  • Screening tests do not diagnose CIN. HPV positivity is common and often
-    transient (~90% clearance within 2 years); cytology has imperfect
-    sensitivity/specificity. Positive or abnormal screens require triage and
-    colposcopy/biopsy according to programme rules.
-  • p16/Ki-67 dual-stain cytology: liquid cytology assay detecting single-cell
-    co-expression of p16 (cell-cycle arrest marker) and Ki-67 (proliferation
-    marker); indicates deregulated cell cycle; it is distinct from tissue
-    p16 IHC.
-
-B. CLINICAL SUSPICION AND HISTORY
-  • Abnormal screening result (HPV-positive, abnormal cytology, positive
-    dual stain).
-  • Symptoms: postcoital/intermenstrual/postmenopausal bleeding or abnormal
-    discharge; pelvic pain.
-  • Risk history: persistent high-risk HPV, HIV/immunosuppression, prior
-    HSIL/treatment, smoking, lack of vaccination/screening.
-  • Obstetric history and future fertility desires are relevant to management
-    decisions (excision vs observation).
-
-C. EXAMINATION
-  • Speculum examination of the cervix and vagina: look for visible lesion,
-    ulceration, exophytic mass, friability, contact bleeding, discharge.
-  • Bimanual and rectovaginal examination for parametrial/pelvic sidewall
-    involvement if invasive cancer suspected.
-  • Colposcopy with magnification and directed biopsy is the key diagnostic
-    procedure for women referred with abnormal screening; it assesses the
-    transformation zone, SCJ visibility and lesion characteristics.
-  • Do not treat on visual impression alone: histology is required before
-    ablative or excisional treatment.
-
-D. CONFIRMATORY CRITERIA AND HISTOLOGICAL DIAGNOSIS
-  • Colposcopy-directed punch biopsy of the most severe acetowhite/abnormal
-    area(s); endocervical sampling when indicated; excision if colposcopy is
-    inadequate or suspicion of invasion.
-  • Histological diagnosis reported using LAST 2012 two-tier terminology
-    (LSIL/HSIL) with optional CIN qualifier (CIN 1, CIN 2, CIN 3).
-  • p16 IHC is an adjunct for equivocal cases (see below); it is not the
-    primary diagnostic test.
-  • If invasion is suspected, diagnostic biopsy/excisional biopsy and
-    gynaecological oncology referral are mandatory — never ablation.
-
-E. p16 IHC IN DIAGNOSTIC PATHOLOGY — APPROPRIATE USE
-  • Indicated for adjudication of morphologic CIN 2, differentiation of HSIL
-    from mimics, disagreement between pathologists when the differential
-    includes high-grade disease, and biopsies with ≤CIN 1 morphology but
-    preceding high-risk cytology (HSIL, ASC-H, ASC-US/HPV16+) to look for a
-    missed focal high-grade lesion.
-  • NOT indicated routinely for unequivocal negative, unequivocal CIN 1 or
-    unequivocal CIN 3 biopsies.
-  • Block-positive p16 (strong, diffuse, continuous nuclear and cytoplasmic
-    staining from the basal layer into at least the lower one-third to
-    one-half) supports HSIL only when H&E morphology is compatible.
-  • Never upgrade unequivocal CIN 1 to HSIL on p16 positivity alone.
-
-F. DIFFERENTIAL DIAGNOSIS AND DIAGNOSTIC PITFALLS
-  • Histological mimics of HSIL: immature squamous metaplasia, atrophy,
-    reparative atypia, tangential sectioning — p16 IHC helps distinguish.
-  • CIN vs invasive carcinoma: basement membrane integrity; suspected
-    invasion requires biopsy/referral, not ablation.
-  • Glandular lesions (adenocarcinoma in situ, adenocarcinoma) are distinct
-    from squamous CIN and require appropriate glandular management.
-  • False reassurance from a normal appearance: CIN can be invisible to the
-    naked eye; colposcopy and biopsy are needed for abnormal screening.
-  • Overdiagnosis from p16: a p16-positive result in morphologic CIN 1 does
-    not make it HSIL.
-  • Underdiagnosis from p16 omission in equivocal CIN 2: CIN 2 is poorly
-    reproducible; p16 helps classify.
-  • HPV test positive ≠ CIN/cancer; does not indicate treatment by itself.
-  • Endocervical/Type 3 TZ lesions may be missed on ectocervical assessment.
-  • Pregnancy: endocervical curettage is unacceptable; colposcopy is adapted
-    and invasive cancer must be excluded by directed biopsy when suspected.
-
-G. DIAGNOSTIC APPROACH SUMMARY
-  1. Screen with HPV DNA testing ± cytology; start WLHIV screening at age 25
-     every 3–5 years.
-  2. Triage positive screens using cytology, dual stain, genotyping (per
-     programme capacity) and referral to colposcopy.
-  3. Colposcopy: assess TZ, sample abnormal areas; biopsy for histology.
-  4. Histology: report LSIL/HSIL with CIN qualifier; use p16 IHC only for
-     approved indications.
-  5. If HSIL: assess ablation eligibility or perform excision/refer.
-  6. If invasion suspected: biopsy and oncology referral; no ablation.
-  7. If LSIL/CIN 1: generally observe, with surveillance per programme;
-     treat if high-risk features or persistence.
-
-================================================================================
-10. LABORATORY / INVESTIGATIONS
-================================================================================
+09. Laboratory Investigations
+==============================================================================
 
 A. INITIAL / BASIC INVESTIGATIONS
-  • Pregnancy test when relevant before colposcopy/treatment/biopsy
+  - Pregnancy test when relevant before colposcopy/treatment/biopsy
     [CLINICAL EXPLANATION].
-  • HIV test where status unknown or risk factors present (WHO 2026
+  - HIV test where status unknown or risk factors present (WHO 2026
     addresses WLHIV screening) [CLINICAL EXPLANATION].
-  • Full blood count if abnormal bleeding/anaemia [CLINICAL EXPLANATION].
-  • No specific blood test diagnoses CIN or HPV infection.
+  - Full blood count if abnormal bleeding/anaemia [CLINICAL EXPLANATION].
+  - No specific blood test diagnoses CIN or HPV infection.
 
-B. SPECIFIC LABORATORY TESTS — SCREENING AND TRIAGE
-  • HPV DNA testing: detects high-risk/carcinogenic HPV; primary screening
+B. SPECIFIC LABORATORY TESTS - SCREENING AND TRIAGE
+  - HPV DNA testing: detects high-risk/carcinogenic HPV; primary screening
     test. Genotyping output may be none, limited, extended or full.
-  • WHO 2026 genotyping risk groups: 1a (HPV16), 1b (HPV18/45), 1c (31, 33,
+  - WHO 2026 genotyping risk groups: 1a (HPV16), 1b (HPV18/45), 1c (31, 33,
     35, 52, 58), 1d (39, 51, 56, 59).
-  • Cervical cytology: Pap smear (liquid-based or conventional); reports
+  - Cervical cytology: Pap smear (liquid-based or conventional); reports
     according to Bethesda system (NILM, ASC-US, LSIL, ASC-H, HSIL, AGC,
-    cancer) — Bethesda detail is general/[CLINICAL EXPLANATION], the source
+    cancer) - Bethesda detail is general/[CLINICAL EXPLANATION], the source
     mentions HSIL, ASC-H, ASC-US/HPV16+ as high-risk cytology examples.
-  • p16/Ki-67 dual-stain cytology: liquid cytology assay detecting co-
+  - p16/Ki-67 dual-stain cytology: liquid cytology assay detecting co-
     expression of p16 and Ki-67 in the same single cell; used as a
     screening/triage biomarker; positive result indicates deregulated cell
     cycle.
-  • Host methylation biomarkers: FAM19A4, miR-124-2, PAX1, CADM1, MAL,
-    EPB41L3 — promising triage/monitoring markers indicating transforming
+  - Host methylation biomarkers: FAM19A4, miR-124-2, PAX1, CADM1, MAL,
+    EPB41L3 - promising triage/monitoring markers indicating transforming
     disease; do NOT yet replace validated screening or histology.
 
 C. CONFIRMATORY TESTS
-  • Colposcopy with directed biopsy: histological confirmation and grading.
-  • Endocervical sampling/excisional biopsy when indicated (not in
-    pregnancy for ECC — see colposcopy module).
-  • Histopathology remains the diagnostic gold standard; p16 IHC is an
+  - Colposcopy with directed biopsy: histological confirmation and grading.
+  - Endocervical sampling/excisional biopsy when indicated (not in
+    pregnancy for ECC - see colposcopy module).
+  - Histopathology remains the diagnostic gold standard; p16 IHC is an
     adjunct to histology, not a substitute.
 
 D. IMAGING
-  • No routine imaging for CIN; colposcopy is the key visual examination.
-  • Pelvic MRI/CT/PET and renal imaging are used for staging invasive
+  - No routine imaging for CIN; colposcopy is the key visual examination.
+  - Pelvic MRI/CT/PET and renal imaging are used for staging invasive
     cervical cancer, not for CIN diagnosis [CLINICAL EXPLANATION; not
     detailed in the source].
-  • The source does not give imaging indications for CIN beyond colposcopy.
+  - The source does not give imaging indications for CIN beyond colposcopy.
 
 E. HISTOPATHOLOGY / CYTOLOGY
-  • H&E histology: Richart CIN grade and LAST 2012 LSIL/HSIL terminology.
-  • p16 IHC: strong diffuse continuous nuclear and cytoplasmic block
+  - H&E histology: Richart CIN grade and LAST 2012 LSIL/HSIL terminology.
+  - p16 IHC: strong diffuse continuous nuclear and cytoplasmic block
     positivity from basal layer into at least lower 1/3 to 1/2 of epithelium;
     indicates E7-pRB inactivation and transforming infection; use per LAST
     indications.
-  • Ki-67 IHC: suprabasal nuclear staining indicates abnormal proliferation.
-  • CIN 1 morphology: atypia confined to lower 1/3, koilocytosis in upper
+  - Ki-67 IHC: suprabasal nuclear staining indicates abnormal proliferation.
+  - CIN 1 morphology: atypia confined to lower 1/3, koilocytosis in upper
     layers; p16 typically negative/focal patchy.
-  • CIN 2: atypia into middle 2/3; p16 block positivity supports HSIL when
+  - CIN 2: atypia into middle 2/3; p16 block positivity supports HSIL when
     morphology compatible; heterogeneous category.
-  • CIN 3: atypia >2/3 to full thickness; basement membrane intact.
-  • Cytology: liquid-based cytology for screening, including dual-stain
+  - CIN 3: atypia >2/3 to full thickness; basement membrane intact.
+  - Cytology: liquid-based cytology for screening, including dual-stain
     testing; colposcopy correlation required.
 
 F. MOLECULAR / GENETIC / EPIGENETIC INVESTIGATIONS
-  • HPV DNA genotyping (WHO 2026): no, limited, extended or full genotyping;
-    risk groups 1a–1d; used for programme-level risk stratification.
-  • HPV E6/E7 oncoprotein biology informs p16 IHC interpretation and
+  - HPV DNA genotyping (WHO 2026): no, limited, extended or full genotyping;
+    risk groups 1a-1d; used for programme-level risk stratification.
+  - HPV E6/E7 oncoprotein biology informs p16 IHC interpretation and
     therapeutic targets (not a routine clinical assay in this module).
-  • DNA methylation: DNMT1 (maintenance), DNMT3A/3B (de novo), DNMT3L
+  - DNA methylation: DNMT1 (maintenance), DNMT3A/3B (de novo), DNMT3L
     (regulatory, non-catalytic); HPV E7 stimulates/upregulates DNMT1 via
     pRB/E2F; E6 increases DNMT1 activity via p53 degradation.
-  • Methylation biomarkers (FAM19A4, miR-124-2, PAX1, CADM1, MAL, EPB41L3) —
+  - Methylation biomarkers (FAM19A4, miR-124-2, PAX1, CADM1, MAL, EPB41L3) -
     research/triage tools, not yet standard replacement for screening/
     histology.
-  • p16/Ki-67 dual stain is a cytological protein biomarker assay — do not
+  - p16/Ki-67 dual stain is a cytological protein biomarker assay - do not
     confuse with tissue p16 IHC or with germline genetic testing.
 
 G. FETAL INVESTIGATIONS
-  • Not applicable to CIN diagnosis. In pregnancy, obstetric ultrasound and
+  - Not applicable to CIN diagnosis. In pregnancy, obstetric ultrasound and
     fetal surveillance are dictated by gestational age and complications,
     not by CIN. Diagnosis of CIN in pregnancy uses colposcopy and directed
     biopsy when indicated; endocervical curettage is unacceptable in
     pregnancy.
 
 H. MONITORING / FOLLOW-UP INVESTIGATIONS
-  • Post-treatment follow-up and test of cure: the source mentions
+  - Post-treatment follow-up and test of cure: the source mentions
     post-treatment follow-up as part of the WHO 2026 follow-up-capacity
     definition but does NOT specify an interval or test schedule. Follow the
     national programme (commonly HPV-based testing and colposcopy when
     indicated) [CLINICAL EXPLANATION].
-  • CIN 1 observation: repeat testing/colposcopy per programme; source does
+  - CIN 1 observation: repeat testing/colposcopy per programme; source does
     not provide a specific schedule.
-  • WHO 2026 capacity is measured at every step: screening follow-up,
-    triage/treatment and post-treatment follow-up, with ≥60% completion
+  - WHO 2026 capacity is measured at every step: screening follow-up,
+    triage/treatment and post-treatment follow-up, with >=60% completion
     needed for "high follow-up capacity".
-  • If ablation/excision performed, follow-up should ensure complete
+  - If ablation/excision performed, follow-up should ensure complete
     treatment, detect residual/recurrent HSIL and manage obstetric risks.
 
-================================================================================
-11. MANAGEMENT
-================================================================================
+10. Management
+==============================================================================
 
-11.1 GENERAL PRINCIPLES
-  • CIN management is stratified by histological grade (LSIL/CIN 1 vs
-    HSIL/CIN 2–3), risk (HPV genotype, persistence, immune status, age,
+10.1 GENERAL PRINCIPLES
+  - CIN management is stratified by histological grade (LSIL/CIN 1 vs
+    HSIL/CIN 2-3), risk (HPV genotype, persistence, immune status, age,
     reproductive wishes) and programme capacity.
-  • Confirm diagnosis histologically before treatment; never ablate on visual
+  - Confirm diagnosis histologically before treatment; never ablate on visual
     impression or HPV positivity alone.
-  • Rule out invasive carcinoma before any ablative therapy. Suspected
+  - Rule out invasive carcinoma before any ablative therapy. Suspected
     invasive cancer is an ABSOLUTE contraindication to ablation.
-  • Prevent overcervical treatment: CIN 1 and many CIN 2 lesions regress; the
+  - Prevent overcervical treatment: CIN 1 and many CIN 2 lesions regress; the
     balance is preventing cancer while preserving fertility and obstetric
     outcomes.
-  • Treat HSIL in non-pregnant women; treatment of CIN 3 is generally
+  - Treat HSIL in non-pregnant women; treatment of CIN 3 is generally
     indicated because it is a committed high-grade precursor (persistence
     ~67%, regression ~28%).
-  • Offer HIV testing where status unknown; follow WLHIV-specific screening.
-  • Address modifiable risk factors (smoking cessation, vaccination of
+  - Offer HIV testing where status unknown; follow WLHIV-specific screening.
+  - Address modifiable risk factors (smoking cessation, vaccination of
     eligible individuals, condom use) and explain that vaccination does not
     treat existing CIN.
 
-11.2 PRIMARY PREVENTION — HPV VACCINATION AND WHO 90-70-90
+10.2 PRIMARY PREVENTION - HPV VACCINATION AND WHO 90-70-90
 [SOURCE NOTE] WHO 2030 elimination targets (90-70-90):
-  • 90% of girls fully vaccinated with HPV vaccine by age 15.
-  • 70% of women screened with a high-performance (HPV DNA) test by ages 35
+  - 90% of girls fully vaccinated with HPV vaccine by age 15.
+  - 70% of women screened with a high-performance (HPV DNA) test by ages 35
     and 45.
-  • 90% of women identified with cervical disease receive treatment:
+  - 90% of women identified with cervical disease receive treatment:
     90% of women with precancer treated and 90% of women with invasive
     cancer managed.
 [CLINICAL EXPLANATION] Vaccination prevents new vaccine-type HPV infection
@@ -937,56 +963,56 @@ but does not clear existing infection or treat established CIN; vaccinated
 women still require screening. The WHO 2026 genotyping guideline addresses
 screening/triage of HPV-positive women, not vaccination schedules.
 
-11.3 MANAGEMENT OF CIN 1 / LSIL
-  • Observation is the usual approach in most women: CIN 1 represents
+10.3 MANAGEMENT OF CIN 1 / LSIL
+  - Observation is the usual approach in most women: CIN 1 represents
     productive HPV infection with ~60% regression, 25% persistence, 11%
     progression to CIN 2+ and ~2% to CIN 3+.
-  • Do NOT ablate or excise CIN 1 routinely; overtreatment causes unnecessary
+  - Do NOT ablate or excise CIN 1 routinely; overtreatment causes unnecessary
     obstetric and procedural morbidity.
-  • Treat if there is high-grade risk or persistence (e.g. high-risk HPV
+  - Treat if there is high-grade risk or persistence (e.g. high-risk HPV
     persistence, high-grade cytology, prior high-grade treatment, inability
     to follow up, immunocompromise, or progression on surveillance).
-  • Follow-up using HPV testing/cytology per national programme; the source
+  - Follow-up using HPV testing/cytology per national programme; the source
     does not specify exact follow-up intervals.
-  • If a biopsy with ≤CIN 1 morphology has preceding high-risk cytology
+  - If a biopsy with <=CIN 1 morphology has preceding high-risk cytology
     (HSIL, ASC-H, ASC-US/HPV16+), p16 IHC is indicated to search for missed
     focal HSIL; if HSIL is identified, manage as HSIL.
 
-11.4 MANAGEMENT OF CIN 2 / HSIL (CIN 2)
-  • CIN 2 is heterogeneous: ~55% regression, 23% persistence, ~19%
+10.4 MANAGEMENT OF CIN 2 / HSIL (CIN 2)
+  - CIN 2 is heterogeneous: ~55% regression, 23% persistence, ~19%
     progression to CIN 3+; can regress in over 50% of cases, especially in
     younger women.
-  • Because CIN 2 has poor reproducibility, p16 IHC is recommended to
+  - Because CIN 2 has poor reproducibility, p16 IHC is recommended to
     adjudicate equivocal CIN 2; block-positive p16 along with compatible H&E
     supports HSIL (CIN 2).
-  • Management options:
-       – Ablation (thermal ablation or cryotherapy) if fully eligible (see
+  - Management options:
+       - Ablation (thermal ablation or cryotherapy) if fully eligible (see
          11.6).
-       – Excision (LLETZ/LEEP or cone biopsy) — mandatory if ablation is
+       - Excision (LLETZ/LEEP or cone biopsy) - mandatory if ablation is
          ineligible; also preferred if glandular abnormality, Type 3 TZ,
          suspicion of invasion or discordance.
-       – Observation in selected women (especially younger women wishing to
+       - Observation in selected women (especially younger women wishing to
          preserve fertility with smaller/low-risk lesions and reliable
          follow-up) is acceptable only with careful counselling and
          surveillance; source notes regression is common.
-  • In pregnancy, treatment is deferred; colposcopy surveillance is used and
+  - In pregnancy, treatment is deferred; colposcopy surveillance is used and
     invasion excluded if suspected.
 
-11.5 MANAGEMENT OF CIN 3 / HSIL (CIN 3)
-  • CIN 3 is a definite high-grade precursor; treatment is indicated in
+10.5 MANAGEMENT OF CIN 3 / HSIL (CIN 3)
+  - CIN 3 is a definite high-grade precursor; treatment is indicated in
     non-pregnant women.
-  • Treatment options: ablation (thermal ablation or cryotherapy) if fully
+  - Treatment options: ablation (thermal ablation or cryotherapy) if fully
     eligible; otherwise excisional treatment (LLETZ/LEEP or cone biopsy).
-  • Referral to gynaecological oncology for suspected invasive or
+  - Referral to gynaecological oncology for suspected invasive or
     microinvasive carcinoma; diagnostic excision/biopsy first.
-  • Do not manage CIN 3 by observation outside defined research or special
+  - Do not manage CIN 3 by observation outside defined research or special
     circumstances (e.g. pregnancy, where treatment is deferred until
     delivery).
-  • After treatment, ensure follow-up for residual/recurrent disease.
-  • HIV-positive women with HSIL should be treated per programme; they
+  - After treatment, ensure follow-up for residual/recurrent disease.
+  - HIV-positive women with HSIL should be treated per programme; they
     require closer follow-up.
 
-11.6 ABLATIVE TREATMENT — ELIGIBILITY AND CONTRAINDICATIONS
+10.6 ABLATIVE TREATMENT - ELIGIBILITY AND CONTRAINDICATIONS
 [SOURCE NOTE] Ablative treatment (thermal ablation or cryotherapy) requires
 strict visual eligibility evaluation. Ineligible patients must receive
 excisional treatment (LLETZ/LEEP) or referral.
@@ -1014,55 +1040,55 @@ Ablation eligibility table:
 +-------------------------------+-----------------------------------------------------+---------------------------------------------------------------+
 
 Management if ineligible:
-  • Perform LLETZ (large loop excision of the transformation zone) / cone
+  - Perform LLETZ (large loop excision of the transformation zone) / cone
     biopsy or refer to gynaecological oncology.
-  • Suspected invasive cancer MUST be referred for diagnostic evaluation and
+  - Suspected invasive cancer MUST be referred for diagnostic evaluation and
     NEVER ablated.
-  • Endocervical/Type 3 extension (lesion or SCJ extends into canal) is an
+  - Endocervical/Type 3 extension (lesion or SCJ extends into canal) is an
     absolute contraindication to ablation because the active disease cannot be
     visually verified or adequately treated.
 
 [CLINICAL EXPLANATION] Procedure notes (general; the source does not detail
 techniques):
-  • Thermal ablation destroys abnormal tissue using a heated probe; cryotherapy
+  - Thermal ablation destroys abnormal tissue using a heated probe; cryotherapy
     freezes tissue, causing coagulative necrosis. Both require full
     visualisation of the lesion and SCJ, and adequate ablation of the entire
     transformation zone to reduce recurrence.
-  • Complications of ablation: bleeding, infection, vaginal discharge, pain,
+  - Complications of ablation: bleeding, infection, vaginal discharge, pain,
     cervical stenosis, rarely perforation, incomplete treatment and
     recurrence; may impair future colposcopic assessment if scarring.
-  • Excision (LLETZ/LEEP, cold-knife conization): removes the transformation
+  - Excision (LLETZ/LEEP, cold-knife conization): removes the transformation
     zone for histology, permitting assessment of margins and exclusion of
     invasive disease; complications include bleeding, infection, cervical
     stenosis, preterm birth risk in future pregnancy and rarely injury to
     surrounding structures.
-  • LLETZ/LEEP is both diagnostic and therapeutic; cold-knife conization may
+  - LLETZ/LEEP is both diagnostic and therapeutic; cold-knife conization may
     be preferred for glandular lesions or suspected microinvasive disease.
-  • Follow national protocols for haemostasis, infection prophylaxis,
+  - Follow national protocols for haemostasis, infection prophylaxis,
     analgesia, post-procedure bleeding precautions, and advice on avoiding
     intercourse/tampons for the recovery period.
 
-11.7 MANAGEMENT IN PREGNANCY
+10.7 MANAGEMENT IN PREGNANCY
 [SOURCE NOTE] CIN 3 treatment is indicated in non-pregnant women, implying
 deferral in pregnancy. Suspected invasive cancer is referred for diagnostic
 evaluation.
 [CLINICAL EXPLANATION] Standard pregnancy approach:
-  • Colposcopy by an experienced colposcopist; directed biopsy if invasive
+  - Colposcopy by an experienced colposcopist; directed biopsy if invasive
     cancer is suspected or colposcopic appearance is non-reassuring.
-  • Endocervical curettage is unacceptable in pregnancy.
-  • Do not perform ablation or routine excision for CIN during pregnancy.
-  • Reassess with colposcopy each trimester in selected cases and after
+  - Endocervical curettage is unacceptable in pregnancy.
+  - Do not perform ablation or routine excision for CIN during pregnancy.
+  - Reassess with colposcopy each trimester in selected cases and after
     delivery; treatment can be performed postpartum once involution has
     occurred and histology reviewed.
-  • Pregnancy does not alter the natural history of CIN toward cancer in the
+  - Pregnancy does not alter the natural history of CIN toward cancer in the
     short term; the aim is to exclude invasive carcinoma.
 
-11.8 MANAGEMENT IN WOMEN LIVING WITH HIV (WLHIV)
+10.8 MANAGEMENT IN WOMEN LIVING WITH HIV (WLHIV)
 [SOURCE NOTE]
-  • Start primary HPV DNA screening at age 25, every 3–5 years.
-  • Extended genotyping is NOT specifically recommended for WLHIV because the
+  - Start primary HPV DNA screening at age 25, every 3-5 years.
+  - Extended genotyping is NOT specifically recommended for WLHIV because the
     evidence is unassessed.
-  • WHO 2026 capacity-based algorithms should be applied operationally; low
+  - WHO 2026 capacity-based algorithms should be applied operationally; low
     capacity favours simpler screen-and-treat approaches.
 [CLINICAL EXPLANATION] HIV-positive women with HSIL require prompt treatment
 and closer follow-up; antiretroviral therapy and immune reconstitution reduce
@@ -1070,16 +1096,16 @@ persistent HPV risk but do not eliminate it. Manage according to national
 HIV/cervical-cancer programme and treat HSIL as for HIV-negative women with
 attention to immune status and comorbidity.
 
-11.9 PROGRAMME-LEVEL MANAGEMENT — WHO 2026 CAPACITY-BASED APPROACH
+10.9 PROGRAMME-LEVEL MANAGEMENT - WHO 2026 CAPACITY-BASED APPROACH
 [SOURCE NOTE]
-  • High follow-up capacity: ≥60% completion at EVERY step (screening
+  - High follow-up capacity: >=60% completion at EVERY step (screening
     follow-up, triage/treatment, post-treatment follow-up).
-       – With adequate ablation, WHO suggests extended or limited genotyping
+       - With adequate ablation, WHO suggests extended or limited genotyping
          to risk-stratify treatment: e.g. treat Groups 1a/1b/1c and triage
          Group 1d.
-  • Low follow-up capacity: <60% completion at ANY step (≥40% loss to
+  - Low follow-up capacity: <60% completion at ANY step (>=40% loss to
     follow-up).
-       – WHO suggests simpler screen-and-treat strategies: e.g. treat all
+       - WHO suggests simpler screen-and-treat strategies: e.g. treat all
          carcinogenic HPV-positive women, or treat Groups 1a/1b directly, to
          minimise loss to follow-up.
 [CLINICAL EXPLANATION] The purpose of genotyping is to identify the highest-
@@ -1089,34 +1115,615 @@ women being lost before treatment, so simpler screen-and-treat algorithms are
 preferred even if they treat more women than would a genotyping-based
 approach.
 
-11.10 TREATMENT OF SUSPECTED INVASIVE CANCER
-  • Suspected invasive or microinvasive carcinoma on cytology, colposcopy or
+10.10 TREATMENT OF SUSPECTED INVASIVE CANCER
+  - Suspected invasive or microinvasive carcinoma on cytology, colposcopy or
     biopsy: prompt referral to gynaecological oncology; diagnostic
     excisional biopsy or directed biopsy as indicated.
-  • Do not ablate. Imaging (pelvic MRI, CT/PET) and staging follow[CLINICAL
+  - Do not ablate. Imaging (pelvic MRI, CT/PET) and staging follow[CLINICAL
     EXPLANATION; staging detail not in source].
-  • Biopsy/excision should be performed where the whole lesion and upper
+  - Biopsy/excision should be performed where the whole lesion and upper
     margin can be assessed histologically.
 
-11.11 COUNSELLING POINTS AT MANAGEMENT
-  • Explain the difference between LSIL/CIN 1 (usually regresses) and HSIL
+10.11 COUNSELLING POINTS AT MANAGEMENT
+  - Explain the difference between LSIL/CIN 1 (usually regresses) and HSIL
     (CIN 2/3; transforming).
-  • Explain that treatment reduces cancer risk but does not remove HPV and
+  - Explain that treatment reduces cancer risk but does not remove HPV and
     that follow-up is essential.
-  • Discuss obstetric considerations of excision (preterm birth risk) vs
+  - Discuss obstetric considerations of excision (preterm birth risk) vs
     ablation, and fertility wishes.
-  • Warn about post-procedure bleeding, infection, discharge and when to seek
+  - Warn about post-procedure bleeding, infection, discharge and when to seek
     help.
-  • Explain that HPV is sexually transmitted, condoms reduce but do not
+  - Explain that HPV is sexually transmitted, condoms reduce but do not
     eliminate transmission, and vaccination protects against new types.
-  • Explain that smoking cessation improves outcomes.
-  • Explain that HIV/immunosuppression requires longer/tighter follow-up.
+  - Explain that smoking cessation improves outcomes.
+  - Explain that HIV/immunosuppression requires longer/tighter follow-up.
 
-================================================================================
-12. MANAGEMENT FLOWCHART
-================================================================================
+10.12 Complications and prognosis
+---------------------------------
 
-PATHWAY 1 — WHO 2026 HPV-POSITIVE SCREENING AND MANAGEMENT BY CAPACITY
+10.13 NATURAL HISTORY AND PROGNOSIS OF CIN
+[SOURCE NOTE]
+  - CIN 1 / LSIL: approximately 60% regression, 25% persistence, 11%
+    progression to CIN 2+, about 2% progression to CIN 3+; most productive
+    HPV infections clear (~90% within 2 years).
+  - CIN 2 / HSIL: approximately 55% regression, 23% persistence, about 19%
+    progression to CIN 3+; can regress in >50%, especially in younger women.
+  - CIN 3 / HSIL: approximately 28% regression, about 67% persistence;
+    treatment is indicated in non-pregnant women.
+  - Invasive carcinoma takes an estimated 10-12 years to develop from a
+    precursor lesion on average; individual natural history varies
+    substantially.
+[CLINICAL EXPLANATION]
+  - If left untreated, persistent CIN 3 carries the greatest risk of
+    progression to invasive cancer; however, even CIN 3 can regress in a
+    minority (~28% in cited data), and not every HPV infection or low-grade
+    lesion progresses.
+  - Prognosis is excellent when HSIL is detected and completely treated.
+    Recurrence/residual disease can occur after ablation or excision,
+    particularly with positive margins, persistent high-risk HPV (especially
+    16/18), immunosuppression (including HIV) or inadequate treatment;
+    post-treatment follow-up is therefore essential.
+  - HIV/immunosuppression increases persistence and recurrence risk; WLHIV
+    require programme follow-up starting at age 25 every 3-5 years for
+    primary screening.
+
+10.14 COMPLICATIONS OF ABLATIVE THERAPY (THERMAL ABLATION / CRYOTHERAPY)
+[CLINICAL EXPLANATION]
+  - Bleeding, serosanguinous/blood-stained discharge, pelvic pain/cramping.
+  - Infection/cervicitis; secondary haemorrhage.
+  - Cervical stenosis, which can impair future colposcopy and cause
+    haematometra/dysmenorrhoea.
+  - Incomplete ablation or missed endocervical lesion - leading to persistent
+    or recurrent HSIL and false reassurance.
+  - Rarely uterine perforation, burns (thermal) or vasovagal reaction.
+  - Future obstetric effects are generally less than with excision, but
+    cervical function may be altered; individualise.
+  - Absolute contraindications (Type 3 TZ/unvisualised lesion, >75% ectocervix
+    or vaginal extension, suspected invasive/microinvasive cancer) are also
+    the situations where ablation is most dangerous because it can delay
+    cancer diagnosis or leave disease untreated.
+
+10.15 COMPLICATIONS OF EXCISIONAL THERAPY (LLETZ/LEEP, CONE BIOPSY)
+[CLINICAL EXPLANATION]
+  - Immediate: bleeding (primary or secondary), infection, pain, vasovagal
+    reaction; rarely uterine perforation or thermal injury to vagina/
+    surrounding structures.
+  - Early/late: cervical stenosis, cervical shortening, dysmenorrhoea,
+    haematometra, dyspareunia, impaired mucus production.
+  - Obstetric: increased risk of preterm birth, preterm premature rupture of
+    membranes and low birth weight, especially with repeated/deep excisions;
+    risk is one reason to avoid overtreating CIN 1/selected CIN 2.
+  - Oncological: positive margins, residual/recurrent HSIL, missed invasive
+    carcinoma, inadequate specimen; follow-up and, where indicated,
+    re-excision or hysterectomy.
+  - Post-procedure infection and bleeding require advice and review.
+
+10.16 COMPLICATIONS OF UNTREATED OR MISSED DISEASE
+[CLINICAL EXPLANATION]
+  - Progression to invasive cervical carcinoma with risks of local invasion,
+    urinary tract obstruction, renal failure, bleeding, pain, fistula and
+    death.
+  - Missed invasive cancer presenting later with advanced disease.
+  - In pregnancy, delayed diagnosis of invasive cancer can be particularly
+    serious; colposcopy and biopsy are used to exclude invasion while
+    treatment of CIN is deferred.
+
+10.17 PROGNOSTIC FACTORS / RISK OF RECURRENCE
+[CLINICAL EXPLANATION]
+  - HPV genotype: HPV 16 and 18 carry the highest risk; WHO 2026 Group 1a
+    (16) highest; Group 1b (18/45) high; Groups 1c and 1d lower relative
+    risk.
+  - Persistence of the same high-risk type over 6-12 months.
+  - Histological grade: CIN 3 > CIN 2 > CIN 1 for progression.
+  - Treatment completeness/margins and type of treatment.
+  - Immune status: HIV/immunosuppression.
+  - Age, smoking, screening/follow-up adherence.
+  - p16 block positivity confirms transforming biology and supports HSIL
+    classification.
+  - Source does not provide recurrence percentages after treatment or
+    stage-specific cancer survival figures; these data are not available in the source material.
+
+10.18 PREVENTION OF COMPLICATIONS
+[CLINICAL EXPLANATION]
+  - Do not treat CIN 1 or selected low-risk CIN 2 unnecessarily; use shared
+    decision-making.
+  - Use p16 IHC to resolve equivocal CIN 2 and avoid both under- and
+    overdiagnosis.
+  - Ensure complete visual assessment and strict ablation eligibility; when in
+    doubt, excise.
+  - Refer suspected invasive cancer; never ablate.
+  - Schedule post-treatment follow-up; treat persistent/recurrent HSIL.
+  - Offer HPV vaccination and smoking cessation; test for HIV where indicated.
+  - In pregnancy, defer treatment and use colposcopy; do not perform ECC.
+
+10.19 Follow-up and counselling
+-------------------------------
+
+10.20 FOLLOW-UP AFTER SCREENING / HPV POSITIVITY
+[SOURCE NOTE]
+  - WHO 2026 defines follow-up capacity by >=60% completion at every step:
+    screening follow-up, triage/treatment, and post-treatment follow-up.
+  - High follow-up capacity programmes can use extended/limited genotyping:
+    treat Groups 1a/1b/1c; triage Group 1d.
+  - Low follow-up capacity programmes should use simpler screen-and-treat
+    algorithms (treat all carcinogenic HPV-positive women or treat 1a/1b
+    directly) to reduce loss to follow-up.
+  - WLHIV: primary HPV DNA screening at age 25 every 3-5 years.
+[CLINICAL EXPLANATION] General counselling:
+  - A positive HPV test is common and usually transient (~90% clear within
+    2 years); it is not a diagnosis of cancer.
+  - Explain the type-specific risk in plain language: HPV 16 highest risk;
+    18/45 associated with adenocarcinoma; Groups 1c/1d lower relative risk.
+  - Emphasise completing the follow-up pathway - most programme failures are
+    loss to follow-up.
+  - Condom use reduces (but does not eliminate) transmission; smoking
+    cessation improves clearance; vaccination prevents new infections.
+
+10.21 FOLLOW-UP OF CIN 1 / LOW-GRADE LESIONS
+[CLINICAL EXPLANATION]
+  - Observation with repeat HPV/cytology testing and colposcopy as indicated
+    by the national programme; source gives no specific intervals beyond the
+    WHO 2026 capacity framework.
+  - Advise reporting new abnormal bleeding, postcoital bleeding or discharge.
+  - Ensure pregnancy is excluded before procedures.
+  - If persistence, progression or high-risk features (HPV 16/18, high-grade
+    cytology, immunocompromise), escalate to biopsy/treatment.
+
+10.22 FOLLOW-UP AFTER TREATMENT OF HSIL
+[SOURCE NOTE] The source defines post-treatment follow-up as one of the steps
+by which follow-up capacity is measured; it does NOT specify an exact
+post-treatment schedule.
+[CLINICAL EXPLANATION]
+  - Follow-up aims to detect residual or recurrent HSIL and invasive cancer;
+    national programmes commonly use HPV-based test of cure with cytology/
+    colposcopy as indicated.
+  - Advise persistent/recurrent abnormal bleeding or discharge, pelvic pain
+    or fever after procedure to return promptly.
+  - Advise avoiding intercourse/tampons and heavy activity for the
+    post-procedure period per local protocol; provide written aftercare
+    advice.
+  - Discuss obstetric implications: excisional treatment increases preterm
+    birth risk; future pregnancies should be flagged as history of cervical
+    excision; ablation has less obstetric impact but may still alter cervical
+    function.
+  - If fertility is desired, reassure that most women conceive after LLETZ,
+    but preterm risk warrants obstetric vigilance; smoking cessation improves
+    outcomes.
+  - Continue age-appropriate screening for life (or per programme policy)
+    even after treatment and vaccination.
+
+10.23 FOLLOW-UP IN PREGNANCY
+[CLINICAL EXPLANATION]
+  - CIN is not treated during pregnancy except invasive cancer; colposcopy
+    (and directed biopsy if suspicion of invasion) guides care.
+  - Reassess after delivery; definitive treatment postpartum if still
+    indicated.
+  - ECC is unacceptable in pregnancy.
+  - Document the lesion and recommend postpartum follow-up to avoid loss to
+    follow-up.
+
+10.24 COUNSELLING ON HPV, VACCINATION AND SCREENING
+  - HPV is a common sexually transmitted virus; most infections clear.
+    Persistent high-risk types cause nearly all cervical cancers after a long
+    latency (~10-12 years on average).
+  - Vaccination is prophylactic, not therapeutic: it does not treat existing
+    infection or CIN and does not replace screening.
+  - Vaccinated women still need screening because vaccines do not cover every
+    carcinogenic type and prior infection may exist.
+  - Screening can prevent cancer by finding and treating HSIL; with high
+    follow-up capacity, genotyping helps target the highest-risk women.
+  - Partners and fertility: HPV does not cause infertility; treatment of CIN
+    preserves fertility in the great majority; excision changes preterm birth
+    risk.
+  - HIV: people living with HIV should start screening at age 25 every 3-5
+    years and adhere to follow-up; antiretroviral therapy improves immune
+    control.
+  - Psychological support: HPV positivity and abnormal cytology cause anxiety;
+    clear explanation of low cancer risk and the follow-up plan improves
+    adherence.
+
+10.25 WARNING SIGNS TO REPORT
+  - Postcoital bleeding, intermenstrual bleeding, postmenopausal bleeding;
+  - Abnormal or blood-stained vaginal discharge;
+  - Heavy bleeding after treatment, fever, severe pelvic pain;
+  - Pelvic pain, leg swelling, urinary symptoms or weight loss suggesting
+    advanced disease.
+
+10.26 High-yield revision, rapid recall and MCQs
+------------------------------------------------
+
+10.27 NUMERICAL VALUES AND CUTOFFS - RAPID TABLE
+
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Item                                                    | Value / detail                                                     |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| CIN 1 / LSIL                                            | Atypia lower 1/3; koilocytosis upper layers; ~60% regression,      |
+|                                                         | 25% persistence, 11% progression to CIN 2+, ~2% to CIN 3+         |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| CIN 2 / HSIL                                            | Atypia middle 2/3; ~55% regression, 23% persistence, ~19% to       |
+|                                                         | CIN 3+; regresses >50% especially in younger women; poorest        |
+|                                                         | interobserver reproducibility                                      |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| CIN 3 / HSIL                                            | Atypia >2/3 to full thickness; basement membrane intact;           |
+|                                                         | ~28% regression, ~67% persistence; treatment indicated in          |
+|                                                         | non-pregnant women                                                 |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| HPV clearance                                           | ~90% of incident infections clear within 2 years (24 months);      |
+|                                                         | only ~10% persist beyond 12-24 months                              |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Persistence definition                                  | Repeated detection of same type over 6-12 months                   |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| HPV 16/18 cancer contribution                           | ~78% of cervical cancers globally                                  |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Precursor-to-cancer timeline                            | Estimated 10-12 years on average (wide individual variation)       |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| p16 block positivity                                    | Strong, diffuse, continuous nuclear AND cytoplasmic staining       |
+|                                                         | from basal layer into at least lower 1/3 to 1/2 of epithelium      |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| p16 IHC use                                             | Adjunct for equivocal CIN 2/mimics/disagreement/<=CIN1 with prior   |
+|                                                         | high-risk cytology; NOT routine for unequivocal negative, CIN1 or  |
+|                                                         | CIN3; NEVER upgrade unequivocal CIN1 to HSIL on p16 alone          |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| WHO 2026 Group 1a                                       | HPV 16                                                             |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| WHO 2026 Group 1b                                       | HPV 18 and HPV 45                                                  |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| WHO 2026 Group 1c                                       | HPV 31, 33, 35, 52, 58                                             |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| WHO 2026 Group 1d                                       | HPV 39, 51, 56, 59                                                 |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| High follow-up capacity                                 | >=60% completion at EVERY step (screening follow-up,                |
+|                                                         | triage/treatment, post-treatment follow-up)                        |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Low follow-up capacity                                  | <60% completion at ANY step (>=40% loss to follow-up)               |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Ablation lesion size limit                              | Lesion covers <75% of ectocervix; no vaginal extension             |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Ablation TZ requirement                                 | Type 1 or Type 2 TZ; entire TZ and upper lesion limit fully visible|
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Ablation contraindications                              | Type 3 TZ/endocervical extension beyond reach; >75% ectocervix or  |
+|                                                         | vaginal extension; suspected invasive/microinvasive cancer         |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| WHO 90-70-90                                            | 90% girls vaccinated by 15; 70% women screened at 35 and 45;       |
+|                                                         | 90% precancer treated and 90% invasive cancer managed              |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| WLHIV screening                                         | Start primary HPV DNA screening at age 25, every 3-5 years;        |
+|                                                         | extended genotyping NOT specifically recommended                   |
++---------------------------------------------------------+--------------------------------------------------------------------+
+| Methylation biomarkers                                  | FAM19A4, miR-124-2, PAX1, CADM1, MAL, EPB41L3 (triage/monitoring;   |
+|                                                         | do not yet replace validated screening/histology)                  |
++---------------------------------------------------------+--------------------------------------------------------------------+
+
+10.28 CLASSIFICATION / DIAGNOSTIC QUICK COMPARISON
+
+A. Richart vs LAST 2012:
+  - CIN 1 = mild dysplasia, lower 1/3, koilocytosis -> LSIL (CIN 1).
+  - CIN 2 = moderate dysplasia, middle 2/3 -> HSIL (CIN 2) if p16 block+.
+  - CIN 3 = severe dysplasia/CIS, >2/3 to full thickness -> HSIL (CIN 3).
+  - LAST 2012 = two-tier LSIL/HSIL across cervical, vaginal, vulvar, anal
+    and penile sites; optional CIN qualifier retained.
+
+B. E6 vs E7:
+  - E6 -> p53 ubiquitin-proteasome degradation; also hTERT activation and
+    increases DNMT1 activity via p53 degradation.
+  - E7 -> pRB binding/inactivation, E2F release -> S-phase entry; directly
+    binds/stimulates DNMT1 and upregulates it via pRB/E2F.
+
+C. DNMT enzymes:
+  - DNMT1 = maintenance methylation.
+  - DNMT3A + DNMT3B = de novo methylation.
+  - DNMT3L = regulatory cofactor, no catalytic methyltransferase activity.
+
+D. p16 tissue IHC vs p16/Ki-67 dual stain:
+  - p16 IHC = tissue biopsy; LAST adjunct to adjudicate morphologic dilemmas;
+    block positivity = strong diffuse continuous nuclear + cytoplasmic from
+    basal layer through >= lower 1/3-1/2.
+  - p16/Ki-67 dual stain = liquid cytology triage/screening assay; single-cell
+    co-expression of p16 and Ki-67 = deregulated cell cycle.
+
+E. WHO 2026 genotyping groups:
+  - 1a = 16; 1b = 18/45; 1c = 31/33/35/52/58; 1d = 39/51/56/59.
+  - High capacity: genotype to treat 1a/1b/1c and triage 1d.
+  - Low capacity: treat all HPV-positive or treat 1a/1b directly.
+
+F. Ablation eligibility:
+  - Visible entire TZ + upper lesion limit; Type 1/2 TZ; no invasion
+    suspicion; <75% ectocervix and no vaginal extension -> ablation.
+  - Type 3 TZ, >75% or vaginal extension, suspected invasion -> LLETZ/excision
+    or referral.
+
+10.29 GOLDEN RULES - CONSOLIDATED FROM SOURCE
+
+  1. CIN 2 is the category with the poorest diagnostic reproducibility
+     between pathologists - the primary rationale for p16 IHC.
+  2. All dysplastic changes in CIN remain above the intact basement
+     membrane; penetration into stroma defines invasive carcinoma.
+  3. High-risk HPV E6 targets p53 for degradation; HPV E7 inactivates pRB
+     releasing E2F ("Six = p53, Seven = pRB").
+  4. LAST 2012 unifies cervical, vaginal, vulvar, anal and penile HPV
+     precancers under two histological tiers: LSIL and HSIL.
+  5. DNMT1 = maintenance methyltransferase; DNMT3A and DNMT3B = de novo
+     methyltransferases; DNMT3L is a non-catalytic regulatory cofactor.
+  6. HPV E7 directly binds and stimulates DNMT1; HPV E6 increases DNMT1
+     activity via p53 degradation.
+  7. Block-positive p16 supports HSIL ONLY when H&E morphology is compatible
+     with CIN 2 or CIN 3.
+  8. NEVER upgrade an unequivocal morphologic CIN 1 to HSIL based solely on
+     p16 positivity.
+  9. p16 IHC is NOT recommended for routine use on unequivocal CIN 1 or
+     CIN 3; tissue p16 IHC is distinct from p16/Ki-67 dual-stain cytology.
+ 10. High follow-up capacity = >=60% completion at every single step of the
+     care continuum.
+ 11. WHO 2026 genotype groups: 1a = 16; 1b = 18/45; 1c = 31/33/35/52/58;
+     1d = 39/51/56/59.
+ 12. Suspected invasive cervical cancer is an absolute contraindication to
+     ablative therapy; diagnostic biopsy and referral are required.
+ 13. Ablation requires full visualisation of TZ and lesion, Type 1/2 TZ, no
+     invasion suspicion, <75% ectocervix and no vaginal extension.
+ 14. Type 3 TZ/endocervical extension -> ablation contraindicated; LLETZ/
+     conization or referral.
+ 15. WHO 90-70-90: 90% vaccinated by 15; 70% screened at 35 and 45; 90%
+     precancer treated and 90% invasive cancer managed.
+ 16. ~90% of incident HPV infections clear spontaneously within 2 years.
+ 17. HPV 16 and 18 cause ~78% of cervical cancers globally.
+ 18. CIN 3 is a committed high-grade precursor with ~67% persistence and ~28%
+     regression; treatment indicated in non-pregnant women.
+ 19. CIN 2 can regress in >50%, especially in younger women; avoid
+     overtreatment.
+ 20. WHO 2026 programme logic: high capacity -> extended/limited genotyping
+     to treat 1a/1b/1c and triage 1d; low capacity -> simpler screen-and-treat.
+
+10.30 EXAMINER TRAPS - COMPLETE SOURCE LIST
+
+  1. Upgrading morphologic CIN 1 to HSIL based on p16 positivity alone.
+  2. Swapping HPV E6 (p53) and E7 (pRB) targets.
+  3. Classifying DNMT3L as a catalytic methyltransferase alongside DNMT1/
+     3A/3B.
+  4. Conflating tissue p16 IHC with p16/Ki-67 dual-stain cytology.
+  5. Ordering p16 IHC routinely for clear CIN 1 or clear CIN 3 biopsies.
+  6. Performing ablation on a Type 3 transformation zone or suspected
+     invasive carcinoma.
+  7. Confusing WHO 2026 Extended Genotype Group 1c (31/33/35/52/58) with
+     Group 1d (39/51/56/59).
+  8. Assuming 100% of HPV infections lead to CIN 3 (90% clear within
+     24 months).
+  9. Confusing CIN 2 and CIN 3 progression potential - CIN 2 heterogeneous/
+     can regress >50%; CIN 3 committed precursor with ~67% persistence.
+ 10. Misclassifying DNMT3L as a functional DNA methylating enzyme.
+ 11. Treating an iodine- or visual-appearance lesion without histology;
+     using ablation when invasion is suspected.
+ 12. Quoting outdated genotype counts or using HPV positivity as a cancer
+     diagnosis.
+ 13. Applying high-capacity genotyping algorithms in low-capacity programmes
+     (or assuming >=60% at one step is enough - it must be EVERY step).
+ 14. Recommending extended genotyping for WLHIV as though evidence is
+     established - WHO 2026 does not specifically recommend it.
+
+10.31 RAPID-RECALL FLASHCARDS (SOURCE) - Q&A
+
+  1. Q: What are the three historical Richart CIN grades and their
+     epithelial thickness extents?
+     A: CIN 1 = mild dysplasia (lower 1/3); CIN 2 = moderate dysplasia
+     (middle 2/3); CIN 3 = severe dysplasia / carcinoma in situ (>2/3 to full
+     thickness).
+
+  2. Q: What terminology was recommended by the 2012 CAP-ASCCP LAST
+     consensus?
+     A: A two-tier histopathological system: LSIL and HSIL, with optional
+     site-specific qualifiers e.g. LSIL (CIN 1), HSIL (CIN 2), or HSIL
+     (CIN 3).
+
+  3. Q: Which CIN grade exhibits the lowest diagnostic interobserver
+     reproducibility?
+     A: CIN 2. Because it is a heterogeneous intermediate category, p16 IHC
+     is recommended to help resolve equivocal cases.
+
+  4. Q: Which host cellular proteins are targeted by high-risk HPV
+     oncoproteins E6 and E7?
+     A: E6 promotes p53 degradation via the ubiquitin ligase pathway; E7
+     binds and inactivates retinoblastoma protein (pRB), releasing E2F.
+
+  5. Q: What are the distinct functions of DNMT1 vs DNMT3A and DNMT3B?
+     A: DNMT1 maintains existing DNA methylation patterns after replication;
+     DNMT3A and DNMT3B catalyze de novo methylation.
+
+  6. Q: How does HPV E7 alter host DNA methylation?
+     A: HPV E7 directly binds and stimulates DNMT1 activity, and upregulates
+     DNMT1 via pRB/E2F signaling, promoting promoter hypermethylation.
+
+  7. Q: What defines p16 IHC block positivity on a cervical tissue biopsy?
+     A: Strong, diffuse, continuous nuclear and cytoplasmic staining involving
+     the basal layer and extending into at least the lower 1/3 to 1/2 of the
+     epithelium.
+
+  8. Q: Can a p16-positive stain upgrade an unequivocal morphologic CIN 1
+     biopsy to HSIL?
+     A: No! LAST explicitly states that p16 positivity alone must NOT upgrade
+     morphologic CIN 1 to HSIL; H&E morphology must be compatible.
+
+  9. Q: What is the key difference between tissue p16 IHC and p16/Ki-67
+     dual-stain cytology?
+     A: Tissue p16 IHC is a histopathology biopsy adjunct for H&E dilemmas;
+     p16/Ki-67 dual-stain cytology is a liquid cytology triage assay detecting
+     single-cell co-expression.
+
+ 10. Q: According to the 2025 FIGO update, what proportion of incident HPV
+     infections clear within 2 years?
+     A: Approximately 90% clear spontaneously within 24 months. Only ~10%
+     persist beyond 12-24 months.
+
+ 11. Q: What are the WHO 2026 Extended-Genotype Risk Groups 1a, 1b, 1c and
+     1d?
+     A: Group 1a = HPV 16; Group 1b = HPV 18 and 45; Group 1c = HPV 31, 33,
+     35, 52, 58; Group 1d = HPV 39, 51, 56, 59.
+
+ 12. Q: How does WHO 2026 define high follow-up capacity in a screening
+     programme?
+     A: At least 60% completion at every single step of the care continuum
+     (screening follow-up, triage/treatment, post-treatment follow-up).
+
+ 13. Q: What is an absolute contraindication to thermal ablation or
+     cryotherapy for cervical precancer?
+     A: Suspected microinvasive/invasive carcinoma, or an endocervical/
+     Type 3 transformation zone where the lesion is not fully visible.
+
+ 14. Q: What management is required if a patient is ineligible for ablative
+     treatment?
+     A: Excisional treatment (LLETZ/LEEP or cold knife conization) or formal
+     diagnostic referral to gynecologic oncology.
+
+ 15. Q: What are the three WHO 2030 elimination targets (90-70-90)?
+     A: 90% of girls fully vaccinated by age 15; 70% of women screened by 35
+     and 45 years; 90% of identified cervical lesions treated/managed.
+
+10.32 CLINICAL VIGNETTE MCQs (SOURCE) - QUESTIONS, ANSWERS AND RATIONALES
+
+  MCQ 1. A cervical punch biopsy demonstrates dysplastic cell proliferation,
+  nuclear atypia, and loss of polarity limited to the lower one-third of the
+  squamous epithelium. Upper epithelial layers show koilocytotic vacuolation.
+  How is this lesion classified under the 2012 LAST consensus?
+    A. LSIL (CIN 1)
+    B. HSIL (CIN 2)
+    C. HSIL (CIN 3)
+    D. Invasive squamous cell carcinoma
+  Answer: A. Atypia confined to the lower third with upper-layer koilocytosis
+  corresponds to Richart CIN 1, which maps to LSIL (CIN 1) in the 2012 LAST
+  two-tier system. CIN 2 and 3 represent HSIL.
+
+  MCQ 2. A pathologist evaluates a cervical biopsy with morphologic features
+  suggestive of CIN 2. p16 IHC displays strong, continuous, diffuse nuclear
+  and cytoplasmic staining from the basal layer through the middle third of
+  the epithelium. What is the correct interpretation under LAST guidelines?
+    A. Negative result because p16 is a tumour suppressor
+    B. HSIL (CIN 2), as block p16 positivity supports a transforming lesion
+       when morphology is compatible
+    C. LSIL, because p16 positivity is present in all productive HPV
+       infections
+    D. Invasive carcinoma
+  Answer: B. Under LAST 2012, strong diffuse block-positive p16 in a
+  morphologically compatible CIN 2 biopsy supports classification as a
+  transforming high-grade lesion, HSIL (CIN 2). p16 does not establish
+  stromal invasion.
+
+  MCQ 3. A cervical biopsy shows unequivocal H&E features of CIN 1. p16 IHC is
+  performed and shows focal staining. What is the correct diagnostic
+  management under LAST 2012 guidelines?
+    A. Upgrade the diagnosis to HSIL (CIN 2) based on p16 positivity
+    B. Diagnose invasive carcinoma
+    C. Retain the morphologic CIN 1 (LSIL) diagnosis; p16 must not upgrade an
+       unequivocal CIN 1
+    D. Order DNMT3L gene sequencing
+  Answer: C. LAST 2012 explicitly warns that p16 positivity alone must NOT
+  upgrade an unequivocal morphologic CIN 1 to HSIL. H&E architecture remains
+  the primary determinant.
+
+  MCQ 4. During high-risk HPV carcinogenesis, the viral E7 oncoprotein
+  promotes unconstrained cell-cycle progression through which specific
+  mechanism?
+    A. Binding and inactivating pRB, causing release of E2F transcription
+       factors
+    B. Promoting p53 degradation via E6-AP ubiquitin ligase
+    C. Inhibiting DNMT1 maintenance methylation
+    D. Directly activating p21 cyclin-dependent kinase inhibitor
+  Answer: A. HPV E7 binds and inactivates retinoblastoma protein (pRB),
+  causing release of E2F transcription factors to drive S-phase entry. HPV E6
+  targets p53 for degradation.
+
+  MCQ 5. In epigenetic regulation of host tumour-suppressor genes, which
+  enzyme is primarily responsible for maintaining DNA methylation patterns
+  during DNA replication?
+    A. DNMT1
+    B. DNMT3A
+    C. DNMT3B
+    D. DNMT3L
+  Answer: A. DNMT1 is the maintenance DNA methyltransferase. DNMT3A and DNMT3B
+  mediate de novo methylation. DNMT3L is a non-catalytic regulatory cofactor.
+
+  MCQ 6. A 24-year-old asymptomatic woman tests positive for high-risk HPV on
+  screening. According to the 2025 FIGO update, what is the expected 2-year
+  natural history of incident HPV infection in this age group?
+    A. 100% will progress to CIN 3
+    B. Approximately 90% of incident infections will clear spontaneously
+       within 2 years
+    C. All patients require immediate cryotherapy
+    D. Persistent infection is diagnosed after 2 weeks of positivity
+  Answer: B. FIGO 2025 reports that ~90% of incident high-risk HPV infections
+  clear spontaneously within 24 months. Persistence is defined as repeated
+  detection of the same type over 6-12 months.
+
+  MCQ 7. An extended HPV DNA genotyping assay detects HPV types 31, 33, 52
+  and 58. Under the WHO 2026 framework, to which extended-genotype risk group
+  do these types belong?
+    A. Group 1a
+    B. Group 1b
+    C. Group 1c
+    D. Group 1d
+  Answer: C. WHO 2026 groups: 1a = HPV 16; 1b = HPV 18/45; 1c = HPV 31, 33,
+  35, 52, 58; 1d = HPV 39, 51, 56, 59.
+
+  MCQ 8. A regional cervical screening programme tracks 100 HPV-positive
+  women: 80% complete colposcopy, but only 45% of those needing treatment
+  complete their procedure. Under WHO 2026 operational definitions, how is
+  this programme classified?
+    A. High follow-up capacity
+    B. Low follow-up capacity
+    C. Full operational capacity
+    D. Zero follow-up capacity
+  Answer: B. WHO 2026 defines High Follow-Up Capacity as >=60% completion at
+  EVERY step of the continuum. Because treatment completion fell to 45%
+  (<60%), the programme is classified as Low Follow-Up Capacity.
+
+  MCQ 9. A 38-year-old woman is evaluated for treatment of a biopsy-confirmed
+  cervical precancerous lesion. Visual inspection demonstrates that the
+  lesion extends 1.5 cm into the endocervical canal beyond visual reach
+  (Type 3 transformation zone). Which treatment is indicated?
+    A. Thermal ablation
+    B. Cryotherapy
+    C. Excisional treatment (LLETZ / conization)
+    D. Hysterectomy without biopsy
+  Answer: C. Extension of the lesion or transformation zone into the
+  endocervical canal (Type 3 TZ) is an absolute contraindication to ablative
+  therapy (thermal ablation/cryotherapy). Excisional treatment (LLETZ /
+  conization) is required.
+
+  MCQ 10. What is the key diagnostic distinction between tissue p16 IHC and
+  liquid p16/Ki-67 dual-stain testing?
+    A. Tissue p16 IHC is performed on cytology slides; dual-stain is performed
+       on frozen tissue sections
+    B. Tissue p16 IHC is a LAST biopsy adjunct for H&E diagnostic dilemmas;
+       dual-stain cytology detects single-cell co-expression as a
+       screening/triage biomarker
+    C. Dual-stain testing proves invasive cervical cancer
+    D. Both tests are identical and interchangeable in pathology reports
+  Answer: B. Tissue p16 IHC is an immunohistochemical adjunct on tissue
+  biopsies used under LAST guidelines. p16/Ki-67 dual-stain cytology is a
+  liquid cytology triage assay detecting co-expression of p16 and Ki-67 in
+  the same individual cell.
+
+10.33 MNEMONICS AND LAST-MINUTE PEARLS
+  - "Six = p53, Seven = pRB": E6 degrades p53; E7 inactivates pRB.
+  - "MLH1-PMS2, MSH2-MSH6" is MMR pairing (see molecular module); for HPV,
+    "E6 eats p53 and turns on telomerase; E7 releases E2F."
+  - DNMT: "1 maintains, 3A/3B create, 3L regulates but does not catalyse."
+  - LAST = two tiers: LSIL (CIN 1) vs HSIL (CIN 2/3).
+  - p16 block = "strong, diffuse, continuous, nuclear + cytoplasmic, basal
+    layer up through >=1/3-1/2."
+  - p16 rule: "Adjudicate equivocal CIN 2; never upgrade clear CIN 1; never
+    routinely stain clear CIN 3."
+  - WHO 2026 groups count upward from 16: "16 | 18/45 | 31/33/35/52/58 |
+    39/51/56/59."
+  - 60% rule: "every step, or it's low capacity."
+  - Ablation rule: "See it all, Type 1/2, no invasion, <75%, no vagina - else
+    excise or refer."
+  - Natural history: "CIN1 60/25/11/2; CIN2 55/23/19; CIN3 28/67."
+  - WHO 90-70-90: "90 by 15, 70 by 35 & 45, 90 treated."
+
+[END OF MODULE 06]
+
+11. Management Flowchart
+==============================================================================
+
+PATHWAY 1 - WHO 2026 HPV-POSITIVE SCREENING AND MANAGEMENT BY CAPACITY
 
 +---------------------------------------------------------------------+
 | HPV DNA primary screening positive (carcinogenic HPV detected)      |
@@ -1160,7 +1767,7 @@ PATHWAY 1 — WHO 2026 HPV-POSITIVE SCREENING AND MANAGEMENT BY CAPACITY
                           | (ablation vs excision).         |
                           +---------------------------------+
 
-PATHWAY 2 — HISTOLOGICAL DIAGNOSIS, LAST 2012 p16 USE AND TREATMENT
+PATHWAY 2 - HISTOLOGICAL DIAGNOSIS, LAST 2012 p16 USE AND TREATMENT
 
 +----------------------------------------------------------------------+
 | Colposcopy-directed cervical biopsy in woman with abnormal screening |
@@ -1245,7 +1852,7 @@ PATHWAY 2 — HISTOLOGICAL DIAGNOSIS, LAST 2012 p16 USE AND TREATMENT
                           | invasion; ECC unacceptable in pregnancy.                       |
                           +------------------------------------------------------------------+
 
-PATHWAY 3 — NATURAL HISTORY AND SURVEILLANCE OF CIN
+PATHWAY 3 - NATURAL HISTORY AND SURVEILLANCE OF CIN
 
 +------------------------------------------------------------------+
 | CIN 1 / LSIL                                                     |
@@ -1303,592 +1910,3 @@ PATHWAY 3 — NATURAL HISTORY AND SURVEILLANCE OF CIN
 | Ablation if fully eligible; otherwise excision. Suspected        |
 | invasion --> biopsy + referral, NEVER ablation.                  |
 +------------------------------------------------------------------+
-
-================================================================================
-13. COMPLICATIONS AND PROGNOSIS
-================================================================================
-
-13.1 NATURAL HISTORY AND PROGNOSIS OF CIN
-[SOURCE NOTE]
-  • CIN 1 / LSIL: approximately 60% regression, 25% persistence, 11%
-    progression to CIN 2+, about 2% progression to CIN 3+; most productive
-    HPV infections clear (~90% within 2 years).
-  • CIN 2 / HSIL: approximately 55% regression, 23% persistence, about 19%
-    progression to CIN 3+; can regress in >50%, especially in younger women.
-  • CIN 3 / HSIL: approximately 28% regression, about 67% persistence;
-    treatment is indicated in non-pregnant women.
-  • Invasive carcinoma takes an estimated 10–12 years to develop from a
-    precursor lesion on average; individual natural history varies
-    substantially.
-[CLINICAL EXPLANATION]
-  • If left untreated, persistent CIN 3 carries the greatest risk of
-    progression to invasive cancer; however, even CIN 3 can regress in a
-    minority (~28% in cited data), and not every HPV infection or low-grade
-    lesion progresses.
-  • Prognosis is excellent when HSIL is detected and completely treated.
-    Recurrence/residual disease can occur after ablation or excision,
-    particularly with positive margins, persistent high-risk HPV (especially
-    16/18), immunosuppression (including HIV) or inadequate treatment;
-    post-treatment follow-up is therefore essential.
-  • HIV/immunosuppression increases persistence and recurrence risk; WLHIV
-    require programme follow-up starting at age 25 every 3–5 years for
-    primary screening.
-
-13.2 COMPLICATIONS OF ABLATIVE THERAPY (THERMAL ABLATION / CRYOTHERAPY)
-[CLINICAL EXPLANATION]
-  • Bleeding, serosanguinous/blood-stained discharge, pelvic pain/cramping.
-  • Infection/cervicitis; secondary haemorrhage.
-  • Cervical stenosis, which can impair future colposcopy and cause
-    haematometra/dysmenorrhoea.
-  • Incomplete ablation or missed endocervical lesion — leading to persistent
-    or recurrent HSIL and false reassurance.
-  • Rarely uterine perforation, burns (thermal) or vasovagal reaction.
-  • Future obstetric effects are generally less than with excision, but
-    cervical function may be altered; individualise.
-  • Absolute contraindications (Type 3 TZ/unvisualised lesion, >75% ectocervix
-    or vaginal extension, suspected invasive/microinvasive cancer) are also
-    the situations where ablation is most dangerous because it can delay
-    cancer diagnosis or leave disease untreated.
-
-13.3 COMPLICATIONS OF EXCISIONAL THERAPY (LLETZ/LEEP, CONE BIOPSY)
-[CLINICAL EXPLANATION]
-  • Immediate: bleeding (primary or secondary), infection, pain, vasovagal
-    reaction; rarely uterine perforation or thermal injury to vagina/
-    surrounding structures.
-  • Early/late: cervical stenosis, cervical shortening, dysmenorrhoea,
-    haematometra, dyspareunia, impaired mucus production.
-  • Obstetric: increased risk of preterm birth, preterm premature rupture of
-    membranes and low birth weight, especially with repeated/deep excisions;
-    risk is one reason to avoid overtreating CIN 1/selected CIN 2.
-  • Oncological: positive margins, residual/recurrent HSIL, missed invasive
-    carcinoma, inadequate specimen; follow-up and, where indicated,
-    re-excision or hysterectomy.
-  • Post-procedure infection and bleeding require advice and review.
-
-13.4 COMPLICATIONS OF UNTREATED OR MISSED DISEASE
-[CLINICAL EXPLANATION]
-  • Progression to invasive cervical carcinoma with risks of local invasion,
-    urinary tract obstruction, renal failure, bleeding, pain, fistula and
-    death.
-  • Missed invasive cancer presenting later with advanced disease.
-  • In pregnancy, delayed diagnosis of invasive cancer can be particularly
-    serious; colposcopy and biopsy are used to exclude invasion while
-    treatment of CIN is deferred.
-
-13.5 PROGNOSTIC FACTORS / RISK OF RECURRENCE
-[CLINICAL EXPLANATION]
-  • HPV genotype: HPV 16 and 18 carry the highest risk; WHO 2026 Group 1a
-    (16) highest; Group 1b (18/45) high; Groups 1c and 1d lower relative
-    risk.
-  • Persistence of the same high-risk type over 6–12 months.
-  • Histological grade: CIN 3 > CIN 2 > CIN 1 for progression.
-  • Treatment completeness/margins and type of treatment.
-  • Immune status: HIV/immunosuppression.
-  • Age, smoking, screening/follow-up adherence.
-  • p16 block positivity confirms transforming biology and supports HSIL
-    classification.
-  • Source does not provide recurrence percentages after treatment or
-    stage-specific cancer survival figures; these data are not available in the source material.
-
-13.6 PREVENTION OF COMPLICATIONS
-[CLINICAL EXPLANATION]
-  • Do not treat CIN 1 or selected low-risk CIN 2 unnecessarily; use shared
-    decision-making.
-  • Use p16 IHC to resolve equivocal CIN 2 and avoid both under- and
-    overdiagnosis.
-  • Ensure complete visual assessment and strict ablation eligibility; when in
-    doubt, excise.
-  • Refer suspected invasive cancer; never ablate.
-  • Schedule post-treatment follow-up; treat persistent/recurrent HSIL.
-  • Offer HPV vaccination and smoking cessation; test for HIV where indicated.
-  • In pregnancy, defer treatment and use colposcopy; do not perform ECC.
-
-================================================================================
-14. FOLLOW-UP AND COUNSELLING
-================================================================================
-
-14.1 FOLLOW-UP AFTER SCREENING / HPV POSITIVITY
-[SOURCE NOTE]
-  • WHO 2026 defines follow-up capacity by ≥60% completion at every step:
-    screening follow-up, triage/treatment, and post-treatment follow-up.
-  • High follow-up capacity programmes can use extended/limited genotyping:
-    treat Groups 1a/1b/1c; triage Group 1d.
-  • Low follow-up capacity programmes should use simpler screen-and-treat
-    algorithms (treat all carcinogenic HPV-positive women or treat 1a/1b
-    directly) to reduce loss to follow-up.
-  • WLHIV: primary HPV DNA screening at age 25 every 3–5 years.
-[CLINICAL EXPLANATION] General counselling:
-  • A positive HPV test is common and usually transient (~90% clear within
-    2 years); it is not a diagnosis of cancer.
-  • Explain the type-specific risk in plain language: HPV 16 highest risk;
-    18/45 associated with adenocarcinoma; Groups 1c/1d lower relative risk.
-  • Emphasise completing the follow-up pathway — most programme failures are
-    loss to follow-up.
-  • Condom use reduces (but does not eliminate) transmission; smoking
-    cessation improves clearance; vaccination prevents new infections.
-
-14.2 FOLLOW-UP OF CIN 1 / LOW-GRADE LESIONS
-[CLINICAL EXPLANATION]
-  • Observation with repeat HPV/cytology testing and colposcopy as indicated
-    by the national programme; source gives no specific intervals beyond the
-    WHO 2026 capacity framework.
-  • Advise reporting new abnormal bleeding, postcoital bleeding or discharge.
-  • Ensure pregnancy is excluded before procedures.
-  • If persistence, progression or high-risk features (HPV 16/18, high-grade
-    cytology, immunocompromise), escalate to biopsy/treatment.
-
-14.3 FOLLOW-UP AFTER TREATMENT OF HSIL
-[SOURCE NOTE] The source defines post-treatment follow-up as one of the steps
-by which follow-up capacity is measured; it does NOT specify an exact
-post-treatment schedule.
-[CLINICAL EXPLANATION]
-  • Follow-up aims to detect residual or recurrent HSIL and invasive cancer;
-    national programmes commonly use HPV-based test of cure with cytology/
-    colposcopy as indicated.
-  • Advise persistent/recurrent abnormal bleeding or discharge, pelvic pain
-    or fever after procedure to return promptly.
-  • Advise avoiding intercourse/tampons and heavy activity for the
-    post-procedure period per local protocol; provide written aftercare
-    advice.
-  • Discuss obstetric implications: excisional treatment increases preterm
-    birth risk; future pregnancies should be flagged as history of cervical
-    excision; ablation has less obstetric impact but may still alter cervical
-    function.
-  • If fertility is desired, reassure that most women conceive after LLETZ,
-    but preterm risk warrants obstetric vigilance; smoking cessation improves
-    outcomes.
-  • Continue age-appropriate screening for life (or per programme policy)
-    even after treatment and vaccination.
-
-14.4 FOLLOW-UP IN PREGNANCY
-[CLINICAL EXPLANATION]
-  • CIN is not treated during pregnancy except invasive cancer; colposcopy
-    (and directed biopsy if suspicion of invasion) guides care.
-  • Reassess after delivery; definitive treatment postpartum if still
-    indicated.
-  • ECC is unacceptable in pregnancy.
-  • Document the lesion and recommend postpartum follow-up to avoid loss to
-    follow-up.
-
-14.5 COUNSELLING ON HPV, VACCINATION AND SCREENING
-  • HPV is a common sexually transmitted virus; most infections clear.
-    Persistent high-risk types cause nearly all cervical cancers after a long
-    latency (~10–12 years on average).
-  • Vaccination is prophylactic, not therapeutic: it does not treat existing
-    infection or CIN and does not replace screening.
-  • Vaccinated women still need screening because vaccines do not cover every
-    carcinogenic type and prior infection may exist.
-  • Screening can prevent cancer by finding and treating HSIL; with high
-    follow-up capacity, genotyping helps target the highest-risk women.
-  • Partners and fertility: HPV does not cause infertility; treatment of CIN
-    preserves fertility in the great majority; excision changes preterm birth
-    risk.
-  • HIV: people living with HIV should start screening at age 25 every 3–5
-    years and adhere to follow-up; antiretroviral therapy improves immune
-    control.
-  • Psychological support: HPV positivity and abnormal cytology cause anxiety;
-    clear explanation of low cancer risk and the follow-up plan improves
-    adherence.
-
-14.6 WARNING SIGNS TO REPORT
-  • Postcoital bleeding, intermenstrual bleeding, postmenopausal bleeding;
-  • Abnormal or blood-stained vaginal discharge;
-  • Heavy bleeding after treatment, fever, severe pelvic pain;
-  • Pelvic pain, leg swelling, urinary symptoms or weight loss suggesting
-    advanced disease.
-
-================================================================================
-15. HIGH-YIELD REVISION
-================================================================================
-
-15.1 NUMERICAL VALUES AND CUTOFFS — RAPID TABLE
-
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| Item                                                    | Value / detail                                                     |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| CIN 1 / LSIL                                            | Atypia lower 1/3; koilocytosis upper layers; ~60% regression,      |
-|                                                         | 25% persistence, 11% progression to CIN 2+, ~2% to CIN 3+         |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| CIN 2 / HSIL                                            | Atypia middle 2/3; ~55% regression, 23% persistence, ~19% to       |
-|                                                         | CIN 3+; regresses >50% especially in younger women; poorest        |
-|                                                         | interobserver reproducibility                                      |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| CIN 3 / HSIL                                            | Atypia >2/3 to full thickness; basement membrane intact;           |
-|                                                         | ~28% regression, ~67% persistence; treatment indicated in          |
-|                                                         | non-pregnant women                                                 |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| HPV clearance                                           | ~90% of incident infections clear within 2 years (24 months);      |
-|                                                         | only ~10% persist beyond 12–24 months                              |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| Persistence definition                                  | Repeated detection of same type over 6–12 months                   |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| HPV 16/18 cancer contribution                           | ~78% of cervical cancers globally                                  |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| Precursor-to-cancer timeline                            | Estimated 10–12 years on average (wide individual variation)       |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| p16 block positivity                                    | Strong, diffuse, continuous nuclear AND cytoplasmic staining       |
-|                                                         | from basal layer into at least lower 1/3 to 1/2 of epithelium      |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| p16 IHC use                                             | Adjunct for equivocal CIN 2/mimics/disagreement/≤CIN1 with prior   |
-|                                                         | high-risk cytology; NOT routine for unequivocal negative, CIN1 or  |
-|                                                         | CIN3; NEVER upgrade unequivocal CIN1 to HSIL on p16 alone          |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| WHO 2026 Group 1a                                       | HPV 16                                                             |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| WHO 2026 Group 1b                                       | HPV 18 and HPV 45                                                  |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| WHO 2026 Group 1c                                       | HPV 31, 33, 35, 52, 58                                             |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| WHO 2026 Group 1d                                       | HPV 39, 51, 56, 59                                                 |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| High follow-up capacity                                 | ≥60% completion at EVERY step (screening follow-up,                |
-|                                                         | triage/treatment, post-treatment follow-up)                        |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| Low follow-up capacity                                  | <60% completion at ANY step (≥40% loss to follow-up)               |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| Ablation lesion size limit                              | Lesion covers <75% of ectocervix; no vaginal extension             |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| Ablation TZ requirement                                 | Type 1 or Type 2 TZ; entire TZ and upper lesion limit fully visible|
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| Ablation contraindications                              | Type 3 TZ/endocervical extension beyond reach; >75% ectocervix or  |
-|                                                         | vaginal extension; suspected invasive/microinvasive cancer         |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| WHO 90-70-90                                            | 90% girls vaccinated by 15; 70% women screened at 35 and 45;       |
-|                                                         | 90% precancer treated and 90% invasive cancer managed              |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| WLHIV screening                                         | Start primary HPV DNA screening at age 25, every 3–5 years;        |
-|                                                         | extended genotyping NOT specifically recommended                   |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-| Methylation biomarkers                                  | FAM19A4, miR-124-2, PAX1, CADM1, MAL, EPB41L3 (triage/monitoring;   |
-|                                                         | do not yet replace validated screening/histology)                  |
-+---------------------------------------------------------+--------------------------------------------------------------------+
-
-15.2 CLASSIFICATION / DIAGNOSTIC QUICK COMPARISON
-
-A. Richart vs LAST 2012:
-  • CIN 1 = mild dysplasia, lower 1/3, koilocytosis → LSIL (CIN 1).
-  • CIN 2 = moderate dysplasia, middle 2/3 → HSIL (CIN 2) if p16 block+.
-  • CIN 3 = severe dysplasia/CIS, >2/3 to full thickness → HSIL (CIN 3).
-  • LAST 2012 = two-tier LSIL/HSIL across cervical, vaginal, vulvar, anal
-    and penile sites; optional CIN qualifier retained.
-
-B. E6 vs E7:
-  • E6 → p53 ubiquitin-proteasome degradation; also hTERT activation and
-    increases DNMT1 activity via p53 degradation.
-  • E7 → pRB binding/inactivation, E2F release → S-phase entry; directly
-    binds/stimulates DNMT1 and upregulates it via pRB/E2F.
-
-C. DNMT enzymes:
-  • DNMT1 = maintenance methylation.
-  • DNMT3A + DNMT3B = de novo methylation.
-  • DNMT3L = regulatory cofactor, no catalytic methyltransferase activity.
-
-D. p16 tissue IHC vs p16/Ki-67 dual stain:
-  • p16 IHC = tissue biopsy; LAST adjunct to adjudicate morphologic dilemmas;
-    block positivity = strong diffuse continuous nuclear + cytoplasmic from
-    basal layer through ≥ lower 1/3–1/2.
-  • p16/Ki-67 dual stain = liquid cytology triage/screening assay; single-cell
-    co-expression of p16 and Ki-67 = deregulated cell cycle.
-
-E. WHO 2026 genotyping groups:
-  • 1a = 16; 1b = 18/45; 1c = 31/33/35/52/58; 1d = 39/51/56/59.
-  • High capacity: genotype to treat 1a/1b/1c and triage 1d.
-  • Low capacity: treat all HPV-positive or treat 1a/1b directly.
-
-F. Ablation eligibility:
-  • Visible entire TZ + upper lesion limit; Type 1/2 TZ; no invasion
-    suspicion; <75% ectocervix and no vaginal extension → ablation.
-  • Type 3 TZ, >75% or vaginal extension, suspected invasion → LLETZ/excision
-    or referral.
-
-15.3 GOLDEN RULES — CONSOLIDATED FROM SOURCE
-
-  1. CIN 2 is the category with the poorest diagnostic reproducibility
-     between pathologists — the primary rationale for p16 IHC.
-  2. All dysplastic changes in CIN remain above the intact basement
-     membrane; penetration into stroma defines invasive carcinoma.
-  3. High-risk HPV E6 targets p53 for degradation; HPV E7 inactivates pRB
-     releasing E2F ("Six = p53, Seven = pRB").
-  4. LAST 2012 unifies cervical, vaginal, vulvar, anal and penile HPV
-     precancers under two histological tiers: LSIL and HSIL.
-  5. DNMT1 = maintenance methyltransferase; DNMT3A and DNMT3B = de novo
-     methyltransferases; DNMT3L is a non-catalytic regulatory cofactor.
-  6. HPV E7 directly binds and stimulates DNMT1; HPV E6 increases DNMT1
-     activity via p53 degradation.
-  7. Block-positive p16 supports HSIL ONLY when H&E morphology is compatible
-     with CIN 2 or CIN 3.
-  8. NEVER upgrade an unequivocal morphologic CIN 1 to HSIL based solely on
-     p16 positivity.
-  9. p16 IHC is NOT recommended for routine use on unequivocal CIN 1 or
-     CIN 3; tissue p16 IHC is distinct from p16/Ki-67 dual-stain cytology.
- 10. High follow-up capacity = ≥60% completion at every single step of the
-     care continuum.
- 11. WHO 2026 genotype groups: 1a = 16; 1b = 18/45; 1c = 31/33/35/52/58;
-     1d = 39/51/56/59.
- 12. Suspected invasive cervical cancer is an absolute contraindication to
-     ablative therapy; diagnostic biopsy and referral are required.
- 13. Ablation requires full visualisation of TZ and lesion, Type 1/2 TZ, no
-     invasion suspicion, <75% ectocervix and no vaginal extension.
- 14. Type 3 TZ/endocervical extension → ablation contraindicated; LLETZ/
-     conization or referral.
- 15. WHO 90-70-90: 90% vaccinated by 15; 70% screened at 35 and 45; 90%
-     precancer treated and 90% invasive cancer managed.
- 16. ~90% of incident HPV infections clear spontaneously within 2 years.
- 17. HPV 16 and 18 cause ~78% of cervical cancers globally.
- 18. CIN 3 is a committed high-grade precursor with ~67% persistence and ~28%
-     regression; treatment indicated in non-pregnant women.
- 19. CIN 2 can regress in >50%, especially in younger women; avoid
-     overtreatment.
- 20. WHO 2026 programme logic: high capacity → extended/limited genotyping
-     to treat 1a/1b/1c and triage 1d; low capacity → simpler screen-and-treat.
-
-15.4 EXAMINER TRAPS — COMPLETE SOURCE LIST
-
-  1. Upgrading morphologic CIN 1 to HSIL based on p16 positivity alone.
-  2. Swapping HPV E6 (p53) and E7 (pRB) targets.
-  3. Classifying DNMT3L as a catalytic methyltransferase alongside DNMT1/
-     3A/3B.
-  4. Conflating tissue p16 IHC with p16/Ki-67 dual-stain cytology.
-  5. Ordering p16 IHC routinely for clear CIN 1 or clear CIN 3 biopsies.
-  6. Performing ablation on a Type 3 transformation zone or suspected
-     invasive carcinoma.
-  7. Confusing WHO 2026 Extended Genotype Group 1c (31/33/35/52/58) with
-     Group 1d (39/51/56/59).
-  8. Assuming 100% of HPV infections lead to CIN 3 (90% clear within
-     24 months).
-  9. Confusing CIN 2 and CIN 3 progression potential — CIN 2 heterogeneous/
-     can regress >50%; CIN 3 committed precursor with ~67% persistence.
- 10. Misclassifying DNMT3L as a functional DNA methylating enzyme.
- 11. Treating an iodine- or visual-appearance lesion without histology;
-     using ablation when invasion is suspected.
- 12. Quoting outdated genotype counts or using HPV positivity as a cancer
-     diagnosis.
- 13. Applying high-capacity genotyping algorithms in low-capacity programmes
-     (or assuming ≥60% at one step is enough — it must be EVERY step).
- 14. Recommending extended genotyping for WLHIV as though evidence is
-     established — WHO 2026 does not specifically recommend it.
-
-15.5 RAPID-RECALL FLASHCARDS (SOURCE) — Q&A
-
-  1. Q: What are the three historical Richart CIN grades and their
-     epithelial thickness extents?
-     A: CIN 1 = mild dysplasia (lower 1/3); CIN 2 = moderate dysplasia
-     (middle 2/3); CIN 3 = severe dysplasia / carcinoma in situ (>2/3 to full
-     thickness).
-
-  2. Q: What terminology was recommended by the 2012 CAP-ASCCP LAST
-     consensus?
-     A: A two-tier histopathological system: LSIL and HSIL, with optional
-     site-specific qualifiers e.g. LSIL (CIN 1), HSIL (CIN 2), or HSIL
-     (CIN 3).
-
-  3. Q: Which CIN grade exhibits the lowest diagnostic interobserver
-     reproducibility?
-     A: CIN 2. Because it is a heterogeneous intermediate category, p16 IHC
-     is recommended to help resolve equivocal cases.
-
-  4. Q: Which host cellular proteins are targeted by high-risk HPV
-     oncoproteins E6 and E7?
-     A: E6 promotes p53 degradation via the ubiquitin ligase pathway; E7
-     binds and inactivates retinoblastoma protein (pRB), releasing E2F.
-
-  5. Q: What are the distinct functions of DNMT1 vs DNMT3A and DNMT3B?
-     A: DNMT1 maintains existing DNA methylation patterns after replication;
-     DNMT3A and DNMT3B catalyze de novo methylation.
-
-  6. Q: How does HPV E7 alter host DNA methylation?
-     A: HPV E7 directly binds and stimulates DNMT1 activity, and upregulates
-     DNMT1 via pRB/E2F signaling, promoting promoter hypermethylation.
-
-  7. Q: What defines p16 IHC block positivity on a cervical tissue biopsy?
-     A: Strong, diffuse, continuous nuclear and cytoplasmic staining involving
-     the basal layer and extending into at least the lower 1/3 to 1/2 of the
-     epithelium.
-
-  8. Q: Can a p16-positive stain upgrade an unequivocal morphologic CIN 1
-     biopsy to HSIL?
-     A: No! LAST explicitly states that p16 positivity alone must NOT upgrade
-     morphologic CIN 1 to HSIL; H&E morphology must be compatible.
-
-  9. Q: What is the key difference between tissue p16 IHC and p16/Ki-67
-     dual-stain cytology?
-     A: Tissue p16 IHC is a histopathology biopsy adjunct for H&E dilemmas;
-     p16/Ki-67 dual-stain cytology is a liquid cytology triage assay detecting
-     single-cell co-expression.
-
- 10. Q: According to the 2025 FIGO update, what proportion of incident HPV
-     infections clear within 2 years?
-     A: Approximately 90% clear spontaneously within 24 months. Only ~10%
-     persist beyond 12–24 months.
-
- 11. Q: What are the WHO 2026 Extended-Genotype Risk Groups 1a, 1b, 1c and
-     1d?
-     A: Group 1a = HPV 16; Group 1b = HPV 18 and 45; Group 1c = HPV 31, 33,
-     35, 52, 58; Group 1d = HPV 39, 51, 56, 59.
-
- 12. Q: How does WHO 2026 define high follow-up capacity in a screening
-     programme?
-     A: At least 60% completion at every single step of the care continuum
-     (screening follow-up, triage/treatment, post-treatment follow-up).
-
- 13. Q: What is an absolute contraindication to thermal ablation or
-     cryotherapy for cervical precancer?
-     A: Suspected microinvasive/invasive carcinoma, or an endocervical/
-     Type 3 transformation zone where the lesion is not fully visible.
-
- 14. Q: What management is required if a patient is ineligible for ablative
-     treatment?
-     A: Excisional treatment (LLETZ/LEEP or cold knife conization) or formal
-     diagnostic referral to gynecologic oncology.
-
- 15. Q: What are the three WHO 2030 elimination targets (90-70-90)?
-     A: 90% of girls fully vaccinated by age 15; 70% of women screened by 35
-     and 45 years; 90% of identified cervical lesions treated/managed.
-
-15.6 CLINICAL VIGNETTE MCQs (SOURCE) — QUESTIONS, ANSWERS AND RATIONALES
-
-  MCQ 1. A cervical punch biopsy demonstrates dysplastic cell proliferation,
-  nuclear atypia, and loss of polarity limited to the lower one-third of the
-  squamous epithelium. Upper epithelial layers show koilocytotic vacuolation.
-  How is this lesion classified under the 2012 LAST consensus?
-    A. LSIL (CIN 1)
-    B. HSIL (CIN 2)
-    C. HSIL (CIN 3)
-    D. Invasive squamous cell carcinoma
-  Answer: A. Atypia confined to the lower third with upper-layer koilocytosis
-  corresponds to Richart CIN 1, which maps to LSIL (CIN 1) in the 2012 LAST
-  two-tier system. CIN 2 and 3 represent HSIL.
-
-  MCQ 2. A pathologist evaluates a cervical biopsy with morphologic features
-  suggestive of CIN 2. p16 IHC displays strong, continuous, diffuse nuclear
-  and cytoplasmic staining from the basal layer through the middle third of
-  the epithelium. What is the correct interpretation under LAST guidelines?
-    A. Negative result because p16 is a tumour suppressor
-    B. HSIL (CIN 2), as block p16 positivity supports a transforming lesion
-       when morphology is compatible
-    C. LSIL, because p16 positivity is present in all productive HPV
-       infections
-    D. Invasive carcinoma
-  Answer: B. Under LAST 2012, strong diffuse block-positive p16 in a
-  morphologically compatible CIN 2 biopsy supports classification as a
-  transforming high-grade lesion, HSIL (CIN 2). p16 does not establish
-  stromal invasion.
-
-  MCQ 3. A cervical biopsy shows unequivocal H&E features of CIN 1. p16 IHC is
-  performed and shows focal staining. What is the correct diagnostic
-  management under LAST 2012 guidelines?
-    A. Upgrade the diagnosis to HSIL (CIN 2) based on p16 positivity
-    B. Diagnose invasive carcinoma
-    C. Retain the morphologic CIN 1 (LSIL) diagnosis; p16 must not upgrade an
-       unequivocal CIN 1
-    D. Order DNMT3L gene sequencing
-  Answer: C. LAST 2012 explicitly warns that p16 positivity alone must NOT
-  upgrade an unequivocal morphologic CIN 1 to HSIL. H&E architecture remains
-  the primary determinant.
-
-  MCQ 4. During high-risk HPV carcinogenesis, the viral E7 oncoprotein
-  promotes unconstrained cell-cycle progression through which specific
-  mechanism?
-    A. Binding and inactivating pRB, causing release of E2F transcription
-       factors
-    B. Promoting p53 degradation via E6-AP ubiquitin ligase
-    C. Inhibiting DNMT1 maintenance methylation
-    D. Directly activating p21 cyclin-dependent kinase inhibitor
-  Answer: A. HPV E7 binds and inactivates retinoblastoma protein (pRB),
-  causing release of E2F transcription factors to drive S-phase entry. HPV E6
-  targets p53 for degradation.
-
-  MCQ 5. In epigenetic regulation of host tumour-suppressor genes, which
-  enzyme is primarily responsible for maintaining DNA methylation patterns
-  during DNA replication?
-    A. DNMT1
-    B. DNMT3A
-    C. DNMT3B
-    D. DNMT3L
-  Answer: A. DNMT1 is the maintenance DNA methyltransferase. DNMT3A and DNMT3B
-  mediate de novo methylation. DNMT3L is a non-catalytic regulatory cofactor.
-
-  MCQ 6. A 24-year-old asymptomatic woman tests positive for high-risk HPV on
-  screening. According to the 2025 FIGO update, what is the expected 2-year
-  natural history of incident HPV infection in this age group?
-    A. 100% will progress to CIN 3
-    B. Approximately 90% of incident infections will clear spontaneously
-       within 2 years
-    C. All patients require immediate cryotherapy
-    D. Persistent infection is diagnosed after 2 weeks of positivity
-  Answer: B. FIGO 2025 reports that ~90% of incident high-risk HPV infections
-  clear spontaneously within 24 months. Persistence is defined as repeated
-  detection of the same type over 6–12 months.
-
-  MCQ 7. An extended HPV DNA genotyping assay detects HPV types 31, 33, 52
-  and 58. Under the WHO 2026 framework, to which extended-genotype risk group
-  do these types belong?
-    A. Group 1a
-    B. Group 1b
-    C. Group 1c
-    D. Group 1d
-  Answer: C. WHO 2026 groups: 1a = HPV 16; 1b = HPV 18/45; 1c = HPV 31, 33,
-  35, 52, 58; 1d = HPV 39, 51, 56, 59.
-
-  MCQ 8. A regional cervical screening programme tracks 100 HPV-positive
-  women: 80% complete colposcopy, but only 45% of those needing treatment
-  complete their procedure. Under WHO 2026 operational definitions, how is
-  this programme classified?
-    A. High follow-up capacity
-    B. Low follow-up capacity
-    C. Full operational capacity
-    D. Zero follow-up capacity
-  Answer: B. WHO 2026 defines High Follow-Up Capacity as ≥60% completion at
-  EVERY step of the continuum. Because treatment completion fell to 45%
-  (<60%), the programme is classified as Low Follow-Up Capacity.
-
-  MCQ 9. A 38-year-old woman is evaluated for treatment of a biopsy-confirmed
-  cervical precancerous lesion. Visual inspection demonstrates that the
-  lesion extends 1.5 cm into the endocervical canal beyond visual reach
-  (Type 3 transformation zone). Which treatment is indicated?
-    A. Thermal ablation
-    B. Cryotherapy
-    C. Excisional treatment (LLETZ / conization)
-    D. Hysterectomy without biopsy
-  Answer: C. Extension of the lesion or transformation zone into the
-  endocervical canal (Type 3 TZ) is an absolute contraindication to ablative
-  therapy (thermal ablation/cryotherapy). Excisional treatment (LLETZ /
-  conization) is required.
-
-  MCQ 10. What is the key diagnostic distinction between tissue p16 IHC and
-  liquid p16/Ki-67 dual-stain testing?
-    A. Tissue p16 IHC is performed on cytology slides; dual-stain is performed
-       on frozen tissue sections
-    B. Tissue p16 IHC is a LAST biopsy adjunct for H&E diagnostic dilemmas;
-       dual-stain cytology detects single-cell co-expression as a
-       screening/triage biomarker
-    C. Dual-stain testing proves invasive cervical cancer
-    D. Both tests are identical and interchangeable in pathology reports
-  Answer: B. Tissue p16 IHC is an immunohistochemical adjunct on tissue
-  biopsies used under LAST guidelines. p16/Ki-67 dual-stain cytology is a
-  liquid cytology triage assay detecting co-expression of p16 and Ki-67 in
-  the same individual cell.
-
-15.7 MNEMONICS AND LAST-MINUTE PEARLS
-  • "Six = p53, Seven = pRB": E6 degrades p53; E7 inactivates pRB.
-  • "MLH1-PMS2, MSH2-MSH6" is MMR pairing (see molecular module); for HPV,
-    "E6 eats p53 and turns on telomerase; E7 releases E2F."
-  • DNMT: "1 maintains, 3A/3B create, 3L regulates but does not catalyse."
-  • LAST = two tiers: LSIL (CIN 1) vs HSIL (CIN 2/3).
-  • p16 block = "strong, diffuse, continuous, nuclear + cytoplasmic, basal
-    layer up through ≥1/3–1/2."
-  • p16 rule: "Adjudicate equivocal CIN 2; never upgrade clear CIN 1; never
-    routinely stain clear CIN 3."
-  • WHO 2026 groups count upward from 16: "16 | 18/45 | 31/33/35/52/58 |
-    39/51/56/59."
-  • 60% rule: "every step, or it's low capacity."
-  • Ablation rule: "See it all, Type 1/2, no invasion, <75%, no vagina — else
-    excise or refer."
-  • Natural history: "CIN1 60/25/11/2; CIN2 55/23/19; CIN3 28/67."
-  • WHO 90-70-90: "90 by 15, 70 by 35 & 45, 90 treated."
-
-[END OF MODULE 06]
-
-
-
-

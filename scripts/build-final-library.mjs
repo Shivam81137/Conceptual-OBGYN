@@ -16,22 +16,89 @@ const fileNameFor = (num, title) =>
   `Module_${num}_${slug(title)}_Clinical_Revision.txt`;
 
 const HEADINGS = [
-  '01. TOPIC / INTRODUCTION',
-  '02. DEFINITION',
-  '03. INCIDENCE',
-  '04. PREVALENCE',
-  '05. RISK FACTORS',
-  '06. PATHOPHYSIOLOGY',
-  '07. CLASSIFICATION / TYPES / GRADING / STAGING',
-  '08. CLINICAL FEATURES',
-  '09. DIAGNOSIS',
-  '10. LABORATORY / INVESTIGATIONS',
-  '11. MANAGEMENT',
-  '12. MANAGEMENT FLOWCHART',
-  '13. COMPLICATIONS AND PROGNOSIS',
-  '14. FOLLOW-UP AND COUNSELLING',
-  '15. HIGH-YIELD REVISION',
+  '01. Topic / Clinical Overview',
+  '02. Definition',
+  '03. Incidence',
+  '04. Prevalence',
+  '05. Risk Factors',
+  '06. Pathophysiology',
+  '07. Clinical Features',
+  '08. Diagnosis',
+  '09. Laboratory Investigations',
+  '10. Management',
+  '11. Management Flowchart',
 ];
+
+const EMOJI_RE =
+  /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/u;
+
+const countDiagramBlocks = (text) => {
+  const lines = text.replace(/\r\n/g, '\n').split('\n');
+  let blocks = 0;
+  let inFence = false;
+  let fenceHasConnector = false;
+  let inBlock = false;
+  let blockHasConnector = false;
+  let blockLines = 0;
+  const flush = () => {
+    if (inBlock && blockLines >= 3 && blockHasConnector) blocks++;
+    inBlock = false;
+    blockHasConnector = false;
+    blockLines = 0;
+  };
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (trimmed.startsWith('```')) {
+      if (inFence) {
+        if (fenceHasConnector) blocks++;
+        inFence = false;
+        fenceHasConnector = false;
+      } else {
+        inFence = true;
+        fenceHasConnector = false;
+      }
+      continue;
+    }
+    if (inFence) {
+      if (/-->|->|=>|^\s*v\s*$|\|/.test(line)) fenceHasConnector = true;
+      continue;
+    }
+    const isArt =
+      /[+][-]{2,}[+]/.test(line) ||
+      /-->|->|=>/.test(line) ||
+      /^\s*\|\s*/.test(line) ||
+      /^\s*v\s*$/.test(line) ||
+      /^\s*\[.*\]\s*$/.test(line) ||
+      /^\s*\+-{2,}/.test(line);
+    const isConnector = /-->|->|=>|^\s*v\s*$/.test(line);
+    if (!trimmed) {
+      flush();
+      continue;
+    }
+    if (isArt) {
+      if (!inBlock) {
+        inBlock = true;
+        blockLines = 0;
+        blockHasConnector = false;
+      }
+      blockLines++;
+      if (isConnector) blockHasConnector = true;
+    } else {
+      flush();
+    }
+  }
+  flush();
+  return blocks;
+};
+
+const countPathways = (flowText) => {
+  const lines = flowText.replace(/\r\n/g, '\n').split('\n');
+  const labelLines = lines.filter((l) =>
+    /^\s*\[?(?:FLOWCHART|PATHWAY|CHART|DIAGRAM|ALGORITHM|FIGURE)\s+[0-9A-Z]/i.test(l.trim()),
+  ).length;
+  const numberedSubs = lines.filter((l) => /^11\.\d+\s+\S/.test(l.trim())).length;
+  return Math.max(labelLines, numberedSubs);
+};
 
 const PROHIBITED = ['Source Scope', 'Target Track', 'References and Source Notes'];
 
@@ -73,18 +140,28 @@ for (const [index, m] of modules.entries()) {
   }
 
   const words = text.trim() ? text.trim().split(/\s+/).length : 0;
-  const flowStart = headingPositions[11];
-  const flowEnd = headingPositions[12];
-  const flowText =
-    flowStart >= 0 && flowEnd > flowStart ? text.slice(flowStart, flowEnd) : '';
-  const hasFlowchartBox = /[+][-]{2,}[+]/.test(flowText) || /[|]/.test(flowText);
-  const hasFlowArrows =
-    /-->|->|=>/.test(flowText) || /^\s*v\s*$/m.test(flowText);
+  const flowStart = headingPositions[10];
+  const flowText = flowStart >= 0 ? text.slice(flowStart) : '';
+  const hasFlowchartBox =
+    /[+][-]{2,}[+]/.test(flowText) || /^\s*\[.*\]\s*$/m.test(flowText) || /```/.test(flowText);
+  const hasFlowArrows = /-->|->|=>/.test(flowText) || /^\s*v\s*$/m.test(flowText);
   const hasYesNo = /\bYES\b/i.test(flowText) && /\bNO\b/i.test(flowText);
-  // Some pathways use categorical branches (e.g. METHYLATED / NOT METHYLATED)
-  // instead of literal YES/NO. Accept those when a clear decision node exists.
-  const hasDecisionNode = hasYesNo || /\?/.test(flowText);
-  const flowOk = flowText.length > 150 && hasFlowchartBox && hasFlowArrows && hasDecisionNode;
+  // Some pathways use categorical branches instead of literal YES/NO.
+  const hasDecisionNode = hasYesNo || /\?/.test(flowText) || /\|.*\|.*(YES|NO)/i.test(flowText);
+  const pathwayCount = countPathways(flowText);
+  const diagramBlocks = countDiagramBlocks(text);
+  const hasEvidenceRecord = /Evidence verification record/i.test(text);
+  const hasLabelKey = /Visual and clinical label key/i.test(text);
+  const noEmoji = !EMOJI_RE.test(text);
+  const flowOk =
+    flowText.length > 150 &&
+    hasFlowchartBox &&
+    hasFlowArrows &&
+    hasDecisionNode &&
+    pathwayCount >= 2 &&
+    diagramBlocks >= 4 &&
+    hasEvidenceRecord &&
+    noEmoji;
 
   const sectionsOk = exists && missingHeadings.length === 0 && ordered && prohibitedFound.length === 0;
   const reviewFlags = [];
@@ -96,6 +173,11 @@ for (const [index, m] of modules.entries()) {
   if (exists && !hasFlowchartBox) reviewFlags.push('FLOWCHART_BOX_ART_MISSING');
   if (exists && !hasFlowArrows) reviewFlags.push('FLOWCHART_CONNECTOR_MISSING');
   if (exists && !hasDecisionNode) reviewFlags.push('FLOWCHART_DECISION_NODE_MISSING');
+  if (exists && pathwayCount < 2) reviewFlags.push('FLOWCHART_PATHWAY_COUNT_LT_2');
+  if (exists && diagramBlocks < 4) reviewFlags.push('DIAGRAM_BLOCK_COUNT_LT_4');
+  if (exists && !hasEvidenceRecord) reviewFlags.push('EVIDENCE_VERIFICATION_RECORD_MISSING');
+  if (exists && !hasLabelKey) reviewFlags.push('LABEL_KEY_MISSING');
+  if (exists && !noEmoji) reviewFlags.push('EMOJI_OR_PICTOGRAPH_PRESENT');
   if (exists && text.includes('\uFFFD')) reviewFlags.push('ENCODING_REPLACEMENT_CHARACTER');
   if (exists && /\[CONTINUE\]/i.test(text)) reviewFlags.push('CONTINUE_MARKER_PRESENT');
 
@@ -113,6 +195,8 @@ for (const [index, m] of modules.entries()) {
     words,
     sectionsOk,
     flowOk,
+    pathwayCount,
+    diagramBlocks,
     missingHeadings,
     prohibitedFound,
     reviewFlags,
@@ -124,6 +208,7 @@ const linesDir = [];
 linesDir.push('OB-GYN 40-MODULE CLINICAL REVISION LIBRARY — MODULE DIRECTORY');
 linesDir.push(`Generated: ${new Date().toISOString()}`);
 linesDir.push('Source foundation: existing 40-module clinical corpus in client/src/data/studio/modules/pg/');
+linesDir.push('Format: 11 sections; Section 01 of each module includes an Evidence verification record listing sources actually retrieved.');
 linesDir.push('');
 for (const r of rows) {
   linesDir.push(
@@ -136,7 +221,7 @@ const linesStatus = [];
 linesStatus.push('MODULE COMPLETION STATUS');
 linesStatus.push(`Generated: ${new Date().toISOString()}`);
 linesStatus.push(
-  'Verification policy: this pass rebuilt modules from the existing clinical corpus. Automated corpus/structure/source-integrity checks pass 24/24 for all 40 modules (see MODULE_QUALITY_AUDIT.txt); independent live guideline re-verification, flowchart clinical review and clinician sign-off (audit items 25-30) are pending and therefore modules are NOT marked FINALIZED until that review is completed.',
+  'Verification policy: this pass rebuilt modules from the existing clinical corpus into the required 11-section format. Automated corpus/structure/source-integrity checks pass 24/24 for all 40 modules (see MODULE_QUALITY_AUDIT.txt). Each module Section 01 contains an Evidence verification record listing only official or authoritative pages and bibliographic records actually retrieved during this pass (64 records across 40 modules, access date 2026-12-24). Full-text line-by-line guideline verification, clinical review of flowcharts and clinician sign-off (audit items 25-30) remain pending; therefore modules are NOT marked FINALIZED.',
 );
 linesStatus.push('');
 linesStatus.push(
@@ -146,12 +231,12 @@ linesStatus.push('---|---|---|---|---|---|---|---');
 for (const r of rows) {
   const sourceAvail =
     r.bytes > 0
-      ? 'Existing module corpus + source attribution present; original PDFs absent'
+      ? 'Existing module corpus + source attribution present; Section 01 evidence record lists fetched sources; original PDFs absent'
       : 'No output';
   const verification =
-    'Corpus-derived with source attribution; independent live guideline verification pending';
+    'Corpus-derived with evidence record of retrieved sources; full guideline line-by-line verification pending';
   const flow = r.flowOk
-    ? 'ASCII flowchart detected with decision branches (needs clinical review)'
+    ? `ASCII flowcharts: ${r.pathwayCount} Section 11 pathways, ${r.diagramBlocks} diagrams detected (needs clinical review)`
     : r.exists
       ? 'Flowchart needs review'
       : 'MISSING';
@@ -174,7 +259,7 @@ const linesMapping = [];
 linesMapping.push('MODULE SOURCE MAPPING');
 linesMapping.push(`Generated: ${new Date().toISOString()}`);
 linesMapping.push(
-  'Note: No source PDFs or original TXT files are present in the repository. Primary source attributions are preserved from each existing structured module; the plain-text source extraction used for this rebuild is listed below.',
+  'Note: Original source PDFs are absent. Primary source attributions are preserved from each existing structured module; the plain-text source extraction used for this rebuild is listed below, and official pages or bibliographic records actually retrieved are listed in each module Section 01 evidence verification record.',
 );
 linesMapping.push('');
 for (const r of rows) {
@@ -183,10 +268,10 @@ for (const r of rows) {
   linesMapping.push(`  Plain-text source extraction used: ${r.sourceFile}`);
   linesMapping.push(`  Source attribution carried forward: ${r.sourceTag}`);
   linesMapping.push(
-    '  Source availability: Existing module corpus derived from cited source(s); original source PDF/pages unavailable in workspace; supplementary material marked [CLINICAL EXPLANATION].',
+    '  Source availability: Existing module corpus derived from cited source(s); original source PDF/pages unavailable in workspace; Section 01 evidence record lists official pages or bibliographic records actually retrieved on 2026-12-24; supplementary material marked [CLINICAL EXPLANATION].',
   );
   linesMapping.push(
-    '  Update/verification status: Current-guideline re-verification not performed live in this pass; treat update-sensitive items (doses, cutoffs, guideline editions) as requiring verification against the latest official publication.',
+    '  Update/verification status: Retrieved sources are recorded in Section 01; full guideline texts were not systematically downloaded, so update-sensitive items (doses, cutoffs, guideline editions) still require line-by-line verification against the latest official publication and clinician sign-off.',
   );
   linesMapping.push('');
 }

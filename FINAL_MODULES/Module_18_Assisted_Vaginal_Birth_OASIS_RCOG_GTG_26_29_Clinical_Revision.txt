@@ -4,7 +4,8 @@ Source and tag convention
 [SOURCE NOTE] This document is rebuilt from the existing clinical module corpus (handwritten clinical revision, pp. 61-91), which draws on RCOG Green-top Guideline No. 26 (2020), RCOG Green-top Guideline No. 29, FIGO 2025 and IUGA 2026 as represented in the source module. It is a corpus-derived rebuild; independent live guideline verification is pending.
 [SOURCE NOTE] Facts preserved from the source module are marked [SOURCE NOTE]. Added organizational or established clinical explanation is marked [CLINICAL EXPLANATION]. Where the source material gives no reliable figure, the gap is stated explicitly and no statistic can therefore be quoted.
 
-01. TOPIC / INTRODUCTION
+01. Topic / Clinical Overview
+==============================================================================
 
 Full topic: assisted vaginal birth (AVB) using vacuum or forceps, and obstetric anal sphincter injuries (OASIS), including the station classification of assisted birth, prerequisites before instrument application, vacuum and forceps complications, the flexion point, stopping rules, episiotomy and perineal protection, the ANODE trial, Sultan grading of OASIS, layered repair, postoperative care, follow-up and future pregnancy counselling.
 
@@ -28,7 +29,41 @@ Full topic: assisted vaginal birth (AVB) using vacuum or forceps, and obstetric 
 
 [SOURCE NOTE] Evidence base: RCOG Green-top Guideline No. 26 (2020), RCOG Green-top Guideline No. 29, FIGO 2025 and IUGA 2026, as represented in the existing clinical module source. This is a corpus-derived rebuild; independent live guideline verification is pending.
 
-02. DEFINITION
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Assisted Vaginal Birth (Green-top Guideline No. 26). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/assisted-vaginal-birth-green-top-guideline-no-26/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+2. Third- and Fourth-degree Perineal Tears, Management (Green-top Guideline No. 29). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/third-and-fourth-degree-perineal-tears-management-green-top-guideline-no-29/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] Assisted vaginal birth: vaginal birth using an instrument to assist delivery of the fetal head.
 [SOURCE NOTE] Vacuum: a cup applied to the fetal scalp, with traction coordinated with contractions and maternal pushing.
@@ -53,7 +88,8 @@ Full topic: assisted vaginal birth (AVB) using vacuum or forceps, and obstetric 
 - Third-degree versus fourth-degree: 3c involves both sphincters but spares the anorectal mucosa; fourth-degree adds mucosal involvement.
 - 3a versus 3b: the dividing line is 50 percent of EAS thickness; if uncertain, classify as 3b.
 
-03. INCIDENCE
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source material does not provide a population incidence of assisted vaginal birth, failed assisted vaginal birth, or OASIS. No numerical rate per 100 or per 1,000 births is given, and no numerical rate is quoted.
 
@@ -61,7 +97,8 @@ Full topic: assisted vaginal birth (AVB) using vacuum or forceps, and obstetric 
 
 [CLINICAL EXPLANATION] Incidence of OASIS varies with instrument used, episiotomy practice, operator training, parity and case mix; the source provides no numerical rates, so no local or national incidence should be inferred from this module. The source does state that forceps is associated with a higher OASI risk than vacuum, and midline episiotomy increases extension risk.
 
-04. PREVALENCE
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] The source material provides no prevalence figures for OASIS, anal incontinence after OASIS, or long-term pelvic-floor symptoms. This is a stated data limitation.
 
@@ -69,7 +106,8 @@ Full topic: assisted vaginal birth (AVB) using vacuum or forceps, and obstetric 
 
 [CLINICAL EXPLANATION] Prevalence should not be confused with incidence. OASIS is an event occurring at birth; subsequent symptoms such as faecal urgency, flatal incontinence and faecal incontinence represent prevalent postpartum morbidity, but the source does not quantify them. Follow-up at 6 to 12 weeks is therefore symptom-based rather than based on any quoted prevalence.
 
-05. RISK FACTORS
+05. Risk Factors
+==============================================================================
 
 [SOURCE NOTE] The following risk factors and protective or decision factors are supported by the source material.
 
@@ -107,7 +145,8 @@ D. Protective and modifiable factors
 
 [SOURCE NOTE] Data limitation: no numerical odds ratios or adjusted risk estimates for these factors are supplied in the source material.
 
-06. PATHOPHYSIOLOGY
+06. Pathophysiology
+==============================================================================
 
 [CLINICAL EXPLANATION] Anatomy and mechanics of assisted birth and OASIS:
 1. The perineum comprises skin, subcutaneous tissue, the perineal body, superficial and deep perineal muscles and the pelvic floor. The anal sphincter complex consists of the external anal sphincter (striated skeletal muscle under voluntary control) and the internal anal sphincter (smooth muscle under involuntary control, contributing substantially to resting anal tone).
@@ -123,7 +162,94 @@ D. Protective and modifiable factors
 
 [SOURCE NOTE] Data limitation: the source material does not provide detailed microvascular, neuropathic or long-term continence mechanisms beyond the anatomical and clinical principles above.
 
-07. CLASSIFICATION / TYPES / GRADING / STAGING
+07. Clinical Features
+==============================================================================
+
+A. Indications and clinical setting
+[SOURCE NOTE] Main indications:
+- fetal compromise when vaginal birth is judged achievable more safely and promptly than caesarean;
+- prolonged second stage with inadequate descent or rotation despite appropriate contractions and pushing;
+- maternal exhaustion, inability to push effectively, or a condition in which prolonged active pushing is undesirable;
+- selected persistent occipito-posterior or transverse positions when the head is sufficiently low and a skilled operator is available.
+[SOURCE NOTE] There is no single indication that automatically mandates an instrument; the decision balances maternal and fetal condition, progress, station, position, predicted success, skills and informed preference.
+```
++-------------------------------+-------------------------------------------------------------------------------------------+
+| Domain                        | Key point                                                                                 |
++-------------------------------+-------------------------------------------------------------------------------------------+
+| Vacuum                        | Cup on the fetal scalp; traction coordinated with contractions and maternal effort        |
+| Forceps                       | Paired blades around the fetal head; traction and selected rotation by a trained operator |
+| Fetal indication              | Suspected compromise when vaginal birth is safer and faster than caesarean                |
+| Prolonged second stage        | Failure of descent or rotation despite adequate contractions and pushing                  |
+| Maternal indication           | Exhaustion or a condition in which prolonged pushing is undesirable                       |
+| Malposition                   | Selected occipito-posterior or transverse positions with a low head and skilled operator  |
++-------------------------------+-------------------------------------------------------------------------------------------+
+```
+
+B. Maternal features of OASIS and pelvic-floor injury
+[SOURCE NOTE] OASIS is identified at perineal examination after birth by inspecting the vaginal walls, fourchette, perineal body and anal verge and by rectal examination when required or when a tear is suspected.
+[SOURCE NOTE] Follow-up symptoms to ask about at 6 to 12 weeks include perineal pain, wound healing, dyspareunia, urinary symptoms, fecal urgency, flatal incontinence and fecal incontinence.
+[CLINICAL EXPLANATION] Acute presentations may include excessive perineal bleeding, a visible or palpable sphincter defect, an anal mucosal tear or a buttonhole tear with an apparently intact perineal surface. Longer-term features reflect EAS dysfunction (urgency, urge incontinence) and IAS dysfunction (passive leakage, soiling, flatal incontinence). Wound complications include infection, dehiscence and persistent pain. The source does not quantify the frequency of these symptoms.
+
+C. Neonatal features
+[SOURCE NOTE] Vacuum effects: chignon, cephalohaematoma, scalp laceration and, rarely, subgaleal haemorrhage; retinal haemorrhage and neonatal jaundice may occur more often than after forceps.
+[SOURCE NOTE] Forceps effects: facial marks, bruising, facial nerve injury and rare skull injury.
+[CLINICAL EXPLANATION] Subgaleal haemorrhage can be life-threatening because of concealed blood loss and requires urgent neonatal assessment; the source mentions it as a rare vacuum complication without numerical risk. Sequential instruments increase both maternal and neonatal trauma.
+
+D. Warning signs after assisted birth
+- Maternal: severe or expanding perineal pain, brisk bleeding, wound breakdown, fever, urinary retention or incontinence, fecal urgency or incontinence, soiling, flatus incontinence [CLINICAL EXPLANATION; follow-up symptoms from SOURCE NOTE].
+- Neonatal: poor feeding, lethargy, abnormal tone, respiratory distress, pallor, jaundice, scalp swelling or suspected subgaleal collection, seizures [CLINICAL EXPLANATION].
+- Failure to progress during the attempt: no descent, cup detachment, difficult forceps application - stop and reassess [SOURCE NOTE].
+
+08. Diagnosis
+==============================================================================
+
+A. Assessment before assisted birth
+[SOURCE NOTE] Structured approach:
+1. Confirm the indication and consider the alternative of caesarean without an instrument attempt; weigh the risk of a failed AVB followed by caesarean against the risks of AVB itself.
+2. Obtain informed consent covering the indication, instrument, likelihood of success, possibility of failure and emergency caesarean, and relevant maternal and neonatal risks.
+3. Confirm full cervical dilatation and ruptured membranes.
+4. Confirm the fetal head is engaged with no suspected cephalopelvic disproportion or mechanical obstruction.
+5. Identify exact fetal head position, attitude and station.
+6. Use intrapartum ultrasound where available and appropriate; it improves position diagnosis before forceps application.
+7. Assess caput and moulding because severe caput or moulding can mimic a lower station.
+8. Confirm the pelvis is clinically adequate for the proposed procedure.
+9. Empty the bladder, catheterising if necessary.
+  10. Ensure adequate analgesia or anaesthesia appropriate to the procedure.
+  11. Confirm the correct instrument is assembled, functioning and immediately available.
+  12. Confirm a skilled operator competent in the chosen instrument, with rotational procedures only by specifically competent operators.
+  13. Confirm an assistant and maternal monitoring.
+  14. Confirm personnel able to assess and resuscitate the newborn are present or immediately available.
+  15. Confirm facilities for urgent caesarean birth and anaesthesia are available if the attempt fails.
+  16. Agree a stop rule and alternative birth plan before the first pull.
+  17. If an essential prerequisite is not met, reconsider the route of birth or obtain senior help rather than making an unsafe attempt.
+
+B. Diagnosis of OASIS
+[SOURCE NOTE] After birth, examination must be systematic, with consent, adequate analgesia, lighting, exposure and positioning:
+1. inspect the vaginal walls, fourchette, perineal body and anal verge;
+2. identify the apex and full extent of the tear;
+3. perform a rectal examination when required or when a tear is suspected;
+4. assess the external anal sphincter, internal anal sphincter and anorectal mucosa;
+5. classify using the Sultan system and document the structures involved;
+6. consider an isolated rectal buttonhole tear because an intact perineal surface does not always exclude deeper injury;
+7. obtain senior or specialist help if anatomy is uncertain rather than guessing.
+
+C. Diagnostic pitfalls
+- Severe caput and moulding giving a false impression of a lower station [SOURCE NOTE].
+- Calling a +1 station low cavity [SOURCE NOTE].
+- Forgetting to subdivide low cavity into rotational and non-rotational [SOURCE NOTE].
+- Attempting high forceps [SOURCE NOTE].
+- Mistaking the superficial transverse perineal muscle for the EAS [SOURCE NOTE].
+- Under-classifying a borderline 3a as less severe instead of 3b [SOURCE NOTE].
+- Calling a 3c tear fourth degree [SOURCE NOTE].
+- Missing a rectal buttonhole tear because the perineum looks intact [SOURCE NOTE].
+- Assuming an instrument birth is always for fetal distress [SOURCE NOTE].
+- Proceeding without theatre or neonatal backup [SOURCE NOTE].
+
+D. Differential diagnosis
+[CLINICAL EXPLANATION] In perineal trauma, differentiate first- and second-degree tears from third-degree (3a, 3b, 3c) and fourth-degree tears; distinguish the EAS from the superficial transverse perineal muscle; consider buttonhole tear; consider a high vaginal or cervical tear when bleeding persists despite apparent perineal haemostasis. In second-stage delay, distinguish inadequate pushing from true obstruction, malposition, caput/moulding and cephalopelvic disproportion before choosing an instrument.
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 [SOURCE NOTE] Two separate classification systems are essential: (1) station classification of assisted vaginal birth, and (2) Sultan classification of perineal trauma/OASIS. They must never be mixed.
 
@@ -219,91 +345,8 @@ E. Key distinctions that examiners test
 - 3a versus 3b: less than versus more than 50 percent EAS thickness; when uncertain, call it 3b.
 - 3c versus fourth degree: both sphincters versus both sphincters plus anorectal mucosa.
 
-08. CLINICAL FEATURES
-
-A. Indications and clinical setting
-[SOURCE NOTE] Main indications:
-- fetal compromise when vaginal birth is judged achievable more safely and promptly than caesarean;
-- prolonged second stage with inadequate descent or rotation despite appropriate contractions and pushing;
-- maternal exhaustion, inability to push effectively, or a condition in which prolonged active pushing is undesirable;
-- selected persistent occipito-posterior or transverse positions when the head is sufficiently low and a skilled operator is available.
-[SOURCE NOTE] There is no single indication that automatically mandates an instrument; the decision balances maternal and fetal condition, progress, station, position, predicted success, skills and informed preference.
-```
-+-------------------------------+-------------------------------------------------------------------------------------------+
-| Domain                        | Key point                                                                                 |
-+-------------------------------+-------------------------------------------------------------------------------------------+
-| Vacuum                        | Cup on the fetal scalp; traction coordinated with contractions and maternal effort        |
-| Forceps                       | Paired blades around the fetal head; traction and selected rotation by a trained operator |
-| Fetal indication              | Suspected compromise when vaginal birth is safer and faster than caesarean                |
-| Prolonged second stage        | Failure of descent or rotation despite adequate contractions and pushing                  |
-| Maternal indication           | Exhaustion or a condition in which prolonged pushing is undesirable                       |
-| Malposition                   | Selected occipito-posterior or transverse positions with a low head and skilled operator  |
-+-------------------------------+-------------------------------------------------------------------------------------------+
-```
-
-B. Maternal features of OASIS and pelvic-floor injury
-[SOURCE NOTE] OASIS is identified at perineal examination after birth by inspecting the vaginal walls, fourchette, perineal body and anal verge and by rectal examination when required or when a tear is suspected.
-[SOURCE NOTE] Follow-up symptoms to ask about at 6 to 12 weeks include perineal pain, wound healing, dyspareunia, urinary symptoms, fecal urgency, flatal incontinence and fecal incontinence.
-[CLINICAL EXPLANATION] Acute presentations may include excessive perineal bleeding, a visible or palpable sphincter defect, an anal mucosal tear or a buttonhole tear with an apparently intact perineal surface. Longer-term features reflect EAS dysfunction (urgency, urge incontinence) and IAS dysfunction (passive leakage, soiling, flatal incontinence). Wound complications include infection, dehiscence and persistent pain. The source does not quantify the frequency of these symptoms.
-
-C. Neonatal features
-[SOURCE NOTE] Vacuum effects: chignon, cephalohaematoma, scalp laceration and, rarely, subgaleal haemorrhage; retinal haemorrhage and neonatal jaundice may occur more often than after forceps.
-[SOURCE NOTE] Forceps effects: facial marks, bruising, facial nerve injury and rare skull injury.
-[CLINICAL EXPLANATION] Subgaleal haemorrhage can be life-threatening because of concealed blood loss and requires urgent neonatal assessment; the source mentions it as a rare vacuum complication without numerical risk. Sequential instruments increase both maternal and neonatal trauma.
-
-D. Warning signs after assisted birth
-- Maternal: severe or expanding perineal pain, brisk bleeding, wound breakdown, fever, urinary retention or incontinence, fecal urgency or incontinence, soiling, flatus incontinence [CLINICAL EXPLANATION; follow-up symptoms from SOURCE NOTE].
-- Neonatal: poor feeding, lethargy, abnormal tone, respiratory distress, pallor, jaundice, scalp swelling or suspected subgaleal collection, seizures [CLINICAL EXPLANATION].
-- Failure to progress during the attempt: no descent, cup detachment, difficult forceps application — stop and reassess [SOURCE NOTE].
-
-09. DIAGNOSIS
-
-A. Assessment before assisted birth
-[SOURCE NOTE] Structured approach:
-1. Confirm the indication and consider the alternative of caesarean without an instrument attempt; weigh the risk of a failed AVB followed by caesarean against the risks of AVB itself.
-2. Obtain informed consent covering the indication, instrument, likelihood of success, possibility of failure and emergency caesarean, and relevant maternal and neonatal risks.
-3. Confirm full cervical dilatation and ruptured membranes.
-4. Confirm the fetal head is engaged with no suspected cephalopelvic disproportion or mechanical obstruction.
-5. Identify exact fetal head position, attitude and station.
-6. Use intrapartum ultrasound where available and appropriate; it improves position diagnosis before forceps application.
-7. Assess caput and moulding because severe caput or moulding can mimic a lower station.
-8. Confirm the pelvis is clinically adequate for the proposed procedure.
-9. Empty the bladder, catheterising if necessary.
-  10. Ensure adequate analgesia or anaesthesia appropriate to the procedure.
-  11. Confirm the correct instrument is assembled, functioning and immediately available.
-  12. Confirm a skilled operator competent in the chosen instrument, with rotational procedures only by specifically competent operators.
-  13. Confirm an assistant and maternal monitoring.
-  14. Confirm personnel able to assess and resuscitate the newborn are present or immediately available.
-  15. Confirm facilities for urgent caesarean birth and anaesthesia are available if the attempt fails.
-  16. Agree a stop rule and alternative birth plan before the first pull.
-  17. If an essential prerequisite is not met, reconsider the route of birth or obtain senior help rather than making an unsafe attempt.
-
-B. Diagnosis of OASIS
-[SOURCE NOTE] After birth, examination must be systematic, with consent, adequate analgesia, lighting, exposure and positioning:
-1. inspect the vaginal walls, fourchette, perineal body and anal verge;
-2. identify the apex and full extent of the tear;
-3. perform a rectal examination when required or when a tear is suspected;
-4. assess the external anal sphincter, internal anal sphincter and anorectal mucosa;
-5. classify using the Sultan system and document the structures involved;
-6. consider an isolated rectal buttonhole tear because an intact perineal surface does not always exclude deeper injury;
-7. obtain senior or specialist help if anatomy is uncertain rather than guessing.
-
-C. Diagnostic pitfalls
-- Severe caput and moulding giving a false impression of a lower station [SOURCE NOTE].
-- Calling a +1 station low cavity [SOURCE NOTE].
-- Forgetting to subdivide low cavity into rotational and non-rotational [SOURCE NOTE].
-- Attempting high forceps [SOURCE NOTE].
-- Mistaking the superficial transverse perineal muscle for the EAS [SOURCE NOTE].
-- Under-classifying a borderline 3a as less severe instead of 3b [SOURCE NOTE].
-- Calling a 3c tear fourth degree [SOURCE NOTE].
-- Missing a rectal buttonhole tear because the perineum looks intact [SOURCE NOTE].
-- Assuming an instrument birth is always for fetal distress [SOURCE NOTE].
-- Proceeding without theatre or neonatal backup [SOURCE NOTE].
-
-D. Differential diagnosis
-[CLINICAL EXPLANATION] In perineal trauma, differentiate first- and second-degree tears from third-degree (3a, 3b, 3c) and fourth-degree tears; distinguish the EAS from the superficial transverse perineal muscle; consider buttonhole tear; consider a high vaginal or cervical tear when bleeding persists despite apparent perineal haemostasis. In second-stage delay, distinguish inadequate pushing from true obstruction, malposition, caput/moulding and cephalopelvic disproportion before choosing an instrument.
-
-10. LABORATORY / INVESTIGATIONS
+09. Laboratory Investigations
+==============================================================================
 
 [SOURCE NOTE] The source module is predominantly clinical and procedural. It does not specify routine laboratory tests or numerical cut-offs for assisted birth or OASIS.
 
@@ -345,7 +388,8 @@ H. Monitoring and follow-up investigations
 - At 6 to 12 weeks, symptom review; if persistent pain, bowel symptoms, wound complications or suspected sphincter dysfunction, refer and consider endoanal ultrasound and anorectal manometry [SOURCE NOTE].
 - The source gives no laboratory reference ranges or radiological grading criteria; follow local laboratory and radiology standards [CLINICAL EXPLANATION].
 
-11. MANAGEMENT
+10. Management
+==============================================================================
 
 A. Deciding on assisted vaginal birth
 [SOURCE NOTE] Assisted vaginal birth can expedite birth and avoid a second-stage caesarean when circumstances are suitable and the operator has the required skills. The decision must balance maternal and fetal condition, progress, station, position, predicted success, operator skills and informed preference. Weigh the risk of failed AVB followed by caesarean against the risks of AVB itself. There is no automatic instrument indication; individualise. Rotational procedures require specific competence and should not be attempted without it.
@@ -477,141 +521,8 @@ J. Special situations
 - [SOURCE NOTE] Failed AVB: reassess promptly and proceed to the safest alternative; do not repeat failed manoeuvre or use sequential instruments routinely.
 - [SOURCE NOTE] Previous OASIS: does not mandate caesarean or routine prophylactic episiotomy; individualise future birth after counselling and assessment.
 
-12. MANAGEMENT FLOWCHART
-
-Flowchart 1. Second-stage decision and prerequisites for assisted vaginal birth
-```
-                 Second-stage delay or fetal compromise
-                                  |
-                                  v
-            +--------------------------------------------------+
-            | Is vaginal birth achievable more safely and      |
-            | promptly than caesarean, with a skilled operator?|
-            +--------------------------------------------------+
-                 NO |                                   | YES
-                    v                                   v
-        Consider caesarean birth          Confirm all prerequisites:
-        without instrument attempt        - indication + informed consent
-                    |                     - full dilatation, ruptured membranes
-                    |                     - engaged head, no obstruction
-                    |                     - exact position, attitude, station
-                    |                     - ultrasound if uncertain
-                    |                     - caput/moulding assessed
-                    |                     - adequate pelvis, empty bladder
-                    |                     - analgesia/anaesthesia
-                    |                     - instrument, assistant, neonatal team
-                    |                     - theatre/caesarean backup
-                    |                     - stop rule and alternative plan
-                    |                                 |
-                    |                    +------------+------------+
-                    |                    |                         |
-                    |                 ALL MET                  NOT MET
-                    |                    |                         |
-                    |                    v                         v
-                    |          Proceed with chosen        Reconsider route of birth
-                    |          instrument and stop rule   or obtain senior help;
-                    |                                     do not make unsafe attempt
-                    +--------------------+--------------------+
-                                         |
-                                         v
-                         Document indication, station, position,
-                         instrument, consent, outcome and perineal trauma
-```
-
-Flowchart 2. Instrument selection and stopping rules
-```
-                 Is the head engaged and is the presentation suitable?
-                                        |
-                     +------------------+------------------+
-                     |                                     |
-                 FACE or UNENGAGED                    Cephalic, engaged
-                     |                                     |
-                     v                                     v
-             Do not use vacuum                     Choose instrument
-                                                   |
-                     +-----------------------------+-----------------------------+
-                     |                                                           |
-                     v                                                           v
-              VACUUM candidate                                            FORCEPS candidate
-              - less maternal trauma                                     - rapid delivery, malposition,
-              - no bleeding disorder/fragile bones                         rotational skill, or fetal
-              - >= 34 weeks (caution 34-36)                                bleeding disorder/fragile bones
-              - cup at flexion point (3 cm ant PF, 6 cm post AF)          - blades correctly applied
-                     |                                                           |
-                     v                                                           v
-              Reassess descent every pull                                 Reassess descent every pull
-                     |                                                           |
-          +----------+----------+                                     +----------+----------+
-          |                     |                                     |                     |
-      DESCENDING            STOP RULE MET                           DESCENDING            STOP/RULE
-          |                     |                                     |                     |
-          v                     v                                     v                     v
-     Continue traction    STOP: 3 pulls no descent,             Continue traction    STOP: no progressive
-     with contractions    2 pop-offs, or 20 minutes;            with contractions    descent with each pull,
-                          or earlier for wrong placement,                           or 3 pulls of correctly
-                          displacement or suspected injury                         applied forceps without
-                                    |                                               descent and birth not
-                                    |                                               imminent; or difficult
-                                    |                                               application/handles not meeting
-                                    |                                                           |
-                                    +-----------------------------+-----------------------------+
-                                                                  |
-                                                                  v
-                                              Reassess promptly; proceed to safest
-                                              alternative (including caesarean);
-                                              do not repeat failed manoeuvre or use
-                                              sequential instruments routinely
-```
-
-Flowchart 3. OASIS classification, repair and follow-up
-```
-              Examine perineum after birth with consent, analgesia,
-              lighting, exposure and positioning
-                                  |
-                                  v
-              Inspect vaginal walls, fourchette, perineal body, anal verge
-              Identify apex and full extent; rectal examination if needed
-                                  |
-                                  v
-              Anal sphincter complex or anorectal mucosa involved?
-                       NO |                               | YES
-                          v                               v
-              First/second-degree tear          Sultan classification:
-              repair as appropriate             - 3a: < 50% EAS thickness
-                                                - 3b: > 50% EAS thickness
-                                                - 3c: EAS + IAS
-                                                - 4th: EAS + IAS + anorectal mucosa
-                                                (uncertain 3a vs 3b -> classify 3b)
-                                                          |
-                                                          v
-              Repair by trained clinician, usually in theatre under regional/GA
-              - anorectal mucosa: continuous/interrupted 3-0 polyglactin; no figure-of-eight
-              - IAS: separate end-to-end interrupted mattress; never overlap
-              - partial EAS: end-to-end; full-thickness EAS: end-to-end or overlap
-              - reconstruct perineal body; avoid dead space and tension
-              - final rectal check to exclude mucosal suture
-              - IV broad-spectrum prophylaxis per local OASI protocol
-                (IUGA 2026: within 1 hour before repair)
-                                                          |
-                                                          v
-              Postoperative: analgesia, laxatives/stool softener, catheter,
-              physiotherapy, wound and bowel monitoring
-                                                          |
-                                                          v
-              Follow-up at 6-12 weeks: pain, healing, dyspareunia, urinary
-              symptoms, fecal urgency, flatal/fecal incontinence
-                  |                                       |
-              ABNORMAL                                REASSURING and
-                  |                                    asymptomatic
-                  v                                       v
-              Refer specialist; consider              Future pregnancy: previous OASIS
-              endoanal US and manometry               does not mandate caesarean; planned
-                                                       vaginal birth may be reasonable after
-                                                       counselling; no routine prophylactic
-                                                       episiotomy
-```
-
-13. COMPLICATIONS AND PROGNOSIS
+10.1 Complications and prognosis
+--------------------------------
 
 A. Maternal complications
 [SOURCE NOTE] Vacuum usually causes less maternal perineal trauma; forceps causes more maternal vaginal, perineal and pelvic-floor trauma with a higher OASI risk.
@@ -636,7 +547,8 @@ D. Prognosis
 [SOURCE NOTE] The source does not provide numerical rates of recovery, persistent incontinence or long-term outcomes after OASIS. Prognosis depends on accurate classification, competent layered repair, avoidance of figure-of-eight and IAS overlap, and follow-up. Many women with a repaired OASIS can have a subsequent vaginal birth if asymptomatic with a reassuring sphincter assessment, but ongoing symptoms or abnormal endoanal ultrasound/manometry warrant discussion of elective caesarean birth.
 [CLINICAL EXPLANATION] The IAS contributes substantially to resting tone, so IAS injury is particularly relevant to passive leakage and flatal incontinence; EAS injury is more associated with urgency and urge incontinence. Prompt recognition and specialist referral for persistent symptoms are important because the source does not quantify the benefit of specific treatments.
 
-14. FOLLOW-UP AND COUNSELLING
+10.2 Follow-up and counselling
+------------------------------
 
 A. Postoperative care
 [SOURCE NOTE] Provide adequate analgesia and stool softeners/laxatives; do not routinely add a bulking agent unless specifically indicated. Maintain a catheter until recovery from anaesthesia and return of mobility or voiding, according to the local pathway. Offer pelvic floor physiotherapy according to the local pathway. Perform a final rectal examination after repair to exclude a suture through the anorectal mucosa. Give broad-spectrum intravenous antibiotic prophylaxis according to the local OASI protocol; IUGA 2026 recommends administration within 1 hour before repair.
@@ -660,7 +572,8 @@ D. Counselling after assisted birth and OASIS
 
 [CLINICAL EXPLANATION] General postnatal advice includes maintaining stool softness, avoiding constipation, pelvic-floor exercises as taught by physiotherapy, and seeking review for worsening pain, fever, discharge, urinary retention or bowel leakage. Content beyond the source above is established general postnatal care, not a numerical guideline claim.
 
-15. HIGH-YIELD REVISION
+10.3 High-yield revision, rapid recall and MCQs
+-----------------------------------------------
 
 A. Twenty-five last-minute examination pearls [SOURCE NOTE]
 1. AVB means vacuum or forceps assisted vaginal birth.
@@ -862,3 +775,138 @@ F. Frequently confused concepts [CLINICAL EXPLANATION]
 - ANODE prophylaxis is a single dose for maternal infection after AVB, not GBS prophylaxis and not a repeated course.
 - Previous OASIS does not automatically mandate caesarean or prophylactic episiotomy.
 - A mediolateral episiotomy is not a midline episiotomy; the angle is about 60 degrees at crowning.
+
+11. Management Flowchart
+==============================================================================
+
+Flowchart 1. Second-stage decision and prerequisites for assisted vaginal birth
+```
+                 Second-stage delay or fetal compromise
+                                  |
+                                  v
+            +--------------------------------------------------+
+            | Is vaginal birth achievable more safely and      |
+            | promptly than caesarean, with a skilled operator?|
+            +--------------------------------------------------+
+                 NO |                                   | YES
+                    v                                   v
+        Consider caesarean birth          Confirm all prerequisites:
+        without instrument attempt        - indication + informed consent
+                    |                     - full dilatation, ruptured membranes
+                    |                     - engaged head, no obstruction
+                    |                     - exact position, attitude, station
+                    |                     - ultrasound if uncertain
+                    |                     - caput/moulding assessed
+                    |                     - adequate pelvis, empty bladder
+                    |                     - analgesia/anaesthesia
+                    |                     - instrument, assistant, neonatal team
+                    |                     - theatre/caesarean backup
+                    |                     - stop rule and alternative plan
+                    |                                 |
+                    |                    +------------+------------+
+                    |                    |                         |
+                    |                 ALL MET                  NOT MET
+                    |                    |                         |
+                    |                    v                         v
+                    |          Proceed with chosen        Reconsider route of birth
+                    |          instrument and stop rule   or obtain senior help;
+                    |                                     do not make unsafe attempt
+                    +--------------------+--------------------+
+                                         |
+                                         v
+                         Document indication, station, position,
+                         instrument, consent, outcome and perineal trauma
+```
+
+Flowchart 2. Instrument selection and stopping rules
+```
+                 Is the head engaged and is the presentation suitable?
+                                        |
+                     +------------------+------------------+
+                     |                                     |
+                 FACE or UNENGAGED                    Cephalic, engaged
+                     |                                     |
+                     v                                     v
+             Do not use vacuum                     Choose instrument
+                                                   |
+                     +-----------------------------+-----------------------------+
+                     |                                                           |
+                     v                                                           v
+              VACUUM candidate                                            FORCEPS candidate
+              - less maternal trauma                                     - rapid delivery, malposition,
+              - no bleeding disorder/fragile bones                         rotational skill, or fetal
+              - >= 34 weeks (caution 34-36)                                bleeding disorder/fragile bones
+              - cup at flexion point (3 cm ant PF, 6 cm post AF)          - blades correctly applied
+                     |                                                           |
+                     v                                                           v
+              Reassess descent every pull                                 Reassess descent every pull
+                     |                                                           |
+          +----------+----------+                                     +----------+----------+
+          |                     |                                     |                     |
+      DESCENDING            STOP RULE MET                           DESCENDING            STOP/RULE
+          |                     |                                     |                     |
+          v                     v                                     v                     v
+     Continue traction    STOP: 3 pulls no descent,             Continue traction    STOP: no progressive
+     with contractions    2 pop-offs, or 20 minutes;            with contractions    descent with each pull,
+                          or earlier for wrong placement,                           or 3 pulls of correctly
+                          displacement or suspected injury                         applied forceps without
+                                    |                                               descent and birth not
+                                    |                                               imminent; or difficult
+                                    |                                               application/handles not meeting
+                                    |                                                           |
+                                    +-----------------------------+-----------------------------+
+                                                                  |
+                                                                  v
+                                              Reassess promptly; proceed to safest
+                                              alternative (including caesarean);
+                                              do not repeat failed manoeuvre or use
+                                              sequential instruments routinely
+```
+
+Flowchart 3. OASIS classification, repair and follow-up
+```
+              Examine perineum after birth with consent, analgesia,
+              lighting, exposure and positioning
+                                  |
+                                  v
+              Inspect vaginal walls, fourchette, perineal body, anal verge
+              Identify apex and full extent; rectal examination if needed
+                                  |
+                                  v
+              Anal sphincter complex or anorectal mucosa involved?
+                       NO |                               | YES
+                          v                               v
+              First/second-degree tear          Sultan classification:
+              repair as appropriate             - 3a: < 50% EAS thickness
+                                                - 3b: > 50% EAS thickness
+                                                - 3c: EAS + IAS
+                                                - 4th: EAS + IAS + anorectal mucosa
+                                                (uncertain 3a vs 3b -> classify 3b)
+                                                          |
+                                                          v
+              Repair by trained clinician, usually in theatre under regional/GA
+              - anorectal mucosa: continuous/interrupted 3-0 polyglactin; no figure-of-eight
+              - IAS: separate end-to-end interrupted mattress; never overlap
+              - partial EAS: end-to-end; full-thickness EAS: end-to-end or overlap
+              - reconstruct perineal body; avoid dead space and tension
+              - final rectal check to exclude mucosal suture
+              - IV broad-spectrum prophylaxis per local OASI protocol
+                (IUGA 2026: within 1 hour before repair)
+                                                          |
+                                                          v
+              Postoperative: analgesia, laxatives/stool softener, catheter,
+              physiotherapy, wound and bowel monitoring
+                                                          |
+                                                          v
+              Follow-up at 6-12 weeks: pain, healing, dyspareunia, urinary
+              symptoms, fecal urgency, flatal/fecal incontinence
+                  |                                       |
+              ABNORMAL                                REASSURING and
+                  |                                    asymptomatic
+                  v                                       v
+              Refer specialist; consider              Future pregnancy: previous OASIS
+              endoanal US and manometry               does not mandate caesarean; planned
+                                                       vaginal birth may be reasonable after
+                                                       counselling; no routine prophylactic
+                                                       episiotomy
+```

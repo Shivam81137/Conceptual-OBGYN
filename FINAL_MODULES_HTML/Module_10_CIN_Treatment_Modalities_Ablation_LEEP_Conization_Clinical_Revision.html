@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 10 — CIN Treatment Modalities: Ablation, LEEP &amp; Conization</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 10 — CIN Treatment Modalities: Ablation, LEEP &amp; Conization</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 10 — CIN Treatment Modalities: Ablation, LEEP &amp; Conization</h1>
+  <p>Module ID: pg-mod-10-cin-treatment-modalities</p>
+<p>Short title: CIN Treatment Modalities</p>
+<p>Weightage: Very High Yield</p>
+<p>Source tag: Handwritten clinical revision (CIN Treatment Modalities) - WHO 2014/2019/2021 - WHO 2026 treatment algorithm - Bhatla et al. 2025</p>
+<p>Rebuild status: Corpus-derived clinical revision. Facts marked <span class="badge badge-slate">[SOURCE NOTE]</span> are preserved from the existing module source material. Prose marked <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> is added organisational or established textbook explanation. Attributions marked <span class="badge badge-teal">[CURRENT GUIDELINE]</span> or <span class="badge badge-blue">[RESEARCH EVIDENCE]</span> reflect guidelines named in the source material and have NOT been independently re-verified against live publications in this pass.</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p>This module covers the treatment of cervical intraepithelial neoplasia (CIN): the choice between ablative and excisional modalities, the technical and eligibility rules for cryotherapy, thermal ablation and CO2 laser vaporization, the technique and specimen requirements of LEEP/LLETZ and cold-knife conization, complications and obstetric risk, and post-treatment surveillance including the requirements for adenocarcinoma in situ (AIS) and suspected microinvasion.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Every treatment for CIN either destroys the abnormal transformation zone (TZ) in situ or removes it. The choice is driven less by technology than by three questions: can the whole lesion be seen, is invasion or glandular disease suspected, and is a histological specimen needed?</p>
+<p>Clinical relevance in OB-GYN practice:</p>
+<ul class="clinical-list"><li>Cervical precancer treatment is one of the most effective cancer-prevention interventions in gynaecology, but it is also a common source of avoidable harm when the wrong modality is chosen: ablation of an occult invasive cancer or AIS, inadequate excision, or excessively deep/repeated excision in a woman planning pregnancy.</li><li>Treatment decisions must integrate cytology, colposcopy, histology, transformation-zone type, patient age, fertility plans, pregnancy status, HIV/immune status and the resources of the programme.</li><li>In screen-and-treat programmes, the choice between cryotherapy, thermal ablation and LLETZ determines whether the programme can be delivered at scale and whether follow-up is feasible.</li><li>Post-treatment HPV-based surveillance is mandatory regardless of modality, and the surveillance system (WHO vs ASCCP) must be named explicitly.</li></ul>
+<p>Main clinical objectives:</p>
+<ol class="clinical-list"><li>Explain the ablative-versus-excisional decision and its eligibility rules.</li><li>Apply WHO ablation eligibility criteria, including the Type 1 TZ requirement and the carefully constrained Type 2 caveat.</li><li>Describe cryotherapy technique (3-5-3), ice-ball endpoint and temperature concepts.</li><li>State thermal-ablation parameters (WHO: at least 100 degrees C for 20-30 seconds per application, overlapping) and laser vaporization principles.</li><li>Describe LEEP/LLETZ technique, approximate handwritten depth/power values and their caveats, and specimen handling.</li><li>Explain when cold-knife conization is preferred (AIS, suspected microinvasion, Type 3 TZ/canal disease, discordance) and why hysterectomy does not replace diagnostic excision.</li><li>Counsel about complications and obstetric risk.</li><li>Apply post-treatment HPV surveillance and know the WHO 2014-2026 evolution.</li></ol>
+<p>Associations with pregnancy and gynaecological practice:</p>
+<ul class="clinical-list"><li>Treatment of CIN2/3 is generally deferred during pregnancy; ablation is not performed during pregnancy; excision in pregnancy is reserved for suspected cancer that cannot otherwise be excluded.</li><li>Cone depth and volume, and repeat procedures, increase the risk of cervical stenosis, cervical insufficiency and preterm birth; deeper is not better.</li><li>AIS may be multifocal with skip lesions in the endocervical canal; management typically concludes with simple hysterectomy after childbearing once invasion has been excluded, or strict fertility-sparing surveillance if criteria are met.</li></ul>
+<p>Evidence base and limitation statement: this document rebuilds the existing handwritten clinical revision source, preserving its named attributions (WHO 2014, 2019, 2021, 2026; Bhatla et al. 2025). Several numerical settings in the source are explicitly labelled handwritten/note-level estimates rather than universal guideline values; they are preserved with those caveats. No live guideline re-verification was performed in this pass. No numerical incidence or prevalence data for CIN or its treatment are supplied in the source material; Sections 03 and 04 state that limitation.</p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>WHO guidelines for the use of thermal ablation for cervical pre-cancer lesions (MED, 2019). Europe PMC PMID 31661202; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A31661202&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li><li>WHO guideline for screening and treatment of cervical pre-cancer lesions for cervical cancer prevention (MED, 2021). Europe PMC PMID 34314129; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34314129&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<h3>[SOURCE NOTE / CLINICAL EXPLANATION]</h3>
+<p>CIN treatment: the destruction or removal of a histologically confirmed cervical intraepithelial lesion (usually CIN2 or CIN3, and selected CIN1 with concerning features), together with the abnormal transformation zone, to prevent progression to invasive cancer.</p>
+<p>Ablative treatment: destroys abnormal tissue in situ. Modalities include cryotherapy, thermal ablation (thermocoagulation) and CO2 laser vaporization. No histological specimen is produced, so margin status and occult invasion cannot be assessed.</p>
+<p>Excisional treatment: removes the abnormal transformation zone and provides a specimen. Modalities include LEEP/LLETZ (loop electrosurgical excision procedure / large loop excision of the transformation zone), laser conization and cold-knife conization. The specimen allows grading, margin assessment and detection of occult microinvasion.</p>
+<p>Therapeutic versus diagnostic excision:</p>
+<ul class="clinical-list"><li>Therapeutic excision removes a known high-grade lesion.</li><li>Diagnostic excision is performed when invasion, glandular disease (AIS), or unexplained cytology-histology discordance must be excluded or defined; here the specimen is the diagnosis.</li></ul>
+<p>LEEP and LLETZ: <span class="badge badge-slate">[SOURCE NOTE]</span> often used interchangeably; LLETZ explicitly describes excision of the transformation zone.</p>
+<p>Cold-knife conization: removal of a cone of cervix with a scalpel, producing an intact specimen with clean margins and minimal thermal artefact. <span class="badge badge-slate">[SOURCE NOTE]</span> It is the reference procedure when glandular disease or microinvasion must be excluded.</p>
+<p>Thermal ablation terminology: <span class="badge badge-slate">[SOURCE NOTE]</span> also called thermocoagulation or cold coagulation; the historical term &quot;cold coagulation&quot; refers to the probe, not to low temperature. It is a hot ablative method, not cryotherapy.</p>
+<p>Laser terminology: <span class="badge badge-slate">[SOURCE NOTE]</span> CO2 laser vaporization destroys tissue and is ablative; laser conization cuts out a specimen and is excisional. The word &quot;laser&quot; does not tell you whether there is a specimen.</p>
+<p>Suspected microinvasion: early stromal invasion beyond the basement membrane that cannot be reliably excluded on biopsy; requires excisional biopsy or conization, never ablation. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>AIS: adenocarcinoma in situ, a pre-invasive glandular lesion usually associated with HPV18 and also HPV16, arising in the endocervical canal and often multifocal; requires a diagnostic excisional specimen even when hysterectomy is planned. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material does not provide numerical incidence rates for CIN1, CIN2, CIN3, AIS, or for treatment complications. No incidence rate is therefore quoted.</p>
+<p>Qualitative points supported by the source:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> CIN2+ lesions are common enough that screen-and-treat programmes are built around ablation and LLETZ; in eligible women with CIN2+, LLETZ, cryotherapy or thermal ablation may be used according to training, resources and quality assurance (WHO 2019).</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> CIN2 regression occurs especially in younger women, while persistence and progression remain possible.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> CIN3 is a direct precursor with a substantially higher progression risk; treatment is generally recommended.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Deeper and repeated excisions increase stenosis, insufficiency and preterm birth risk.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> In screen-and-treat settings, reducing loss to follow-up is a major benefit of same-visit treatment.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Incidence of CIN and of treatment-related complications varies with population HPV prevalence, age, screening frequency, HIV/immune status, smoking, treatment modality and operator experience. The source material gives no numerical incidence for any of these; local programme or registry data are needed for figures.</p>
+<p>Incidence versus prevalence: incidence refers to new cases over time; prevalence refers to existing cases at a point in time. The source provides neither numerically for this module.</p>
+<p>Age and pregnancy variation: [CLINICAL EXPLANATION / SOURCE NOTE] younger women have more regressive CIN2 and more future childbearing, so treatment thresholds and depth are more conservative; pregnancy defers treatment of CIN2/3. HIV and immunosuppression increase persistence and recurrence risk (source: recurrence depends on immune status).</p>
+<p>Geographical differences: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> resource-stratified guidance explicitly recognises differences in available treatment modalities, trained staff, equipment, follow-up and referral pathways; screen-and-treat with cryotherapy or thermal ablation is used where colposcopy and excision access is limited.</p>
+<p>Data limitation: no numerical incidence can be quoted from this module source.</p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material provides no numerical prevalence figures for CIN grades, AIS or transformation-zone types. No prevalence percentage can therefore be quoted.</p>
+<p>Qualitative points:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> CIN2 is described as heterogeneous, with meaningful regression in younger women but possible persistence/progression.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> CIN1 is usually a manifestation of productive HPV infection with high spontaneous regression.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> AIS is rare relative to squamous precancer but clinically critical because of multifocality, skip lesions and the need for intact excision.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> In pregnancy, CIN2/3 is encountered and managed expectantly; treatment is deferred.</li></ul>
+<p>Prevalence vs incidence: a high prevalence of low-grade lesions in young women reflects transient infection, while high-grade prevalence in older women reflects persistence. The source gives no numbers for either.</p>
+<p>Data limitation: no numerical prevalence is available in this module source. Vaccination and screening coverage, age structure and HIV prevalence all alter prevalence; a numerical answer requires local data.</p>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p>Risk factors for the development/persistence of CIN (and therefore for needing treatment):</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Persistent high-risk HPV infection, especially HPV16/18; HPV genotype risk differences are reflected in the WHO 2026 genotyping algorithm (see Module 09).</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Immune status: recurrence/residual risk depends on HPV persistence and immune status; HIV and immunosuppression prolong persistence.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Prior treatment, positive margins, lesion grade and completeness of excision determine residual/recurrent disease risk.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Age/life stage: CIN2 regression occurs especially in younger women; older women with persistent disease have higher risk.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Cigarette smoking, long-term combined oral contraceptive use and multiparity are established co-factors for HPV persistence/progression; the source material does not quantify them.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Lack of screening and delayed treatment allow lesions to persist and progress.</li></ul>
+<p>Risk factors for complications / adverse outcomes of treatment:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Deeper excision and repeated excisions increase the risk of cervical stenosis, cervical insufficiency and preterm birth.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Cone depth and volume and repeat procedures drive obstetric risk after cold-knife conization.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Incomplete coverage (probe smaller than lesion/TZ) or poor technique leads to treatment failure/recurrence after ablation.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Excessive coagulation current on the loop produces thermal artefact and obscures margins.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Fragmented excision (including top-hat fragmentation for AIS) makes margin interpretation unreliable.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Operator experience, equipment (generator waveform, loop size, probe type) and specimen handling influence outcomes.</li></ul>
+<p>Factors that INCREASE risk of choosing the wrong treatment (selection errors):</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Ablating a lesion that harbours occult invasion or AIS is the commonest serious mistake.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Type 3 TZ (unseen upper limit) precludes standard ablation.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Unexplained cytology-histology discordance should not be ablated.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Pregnancy: ablation is not performed; treatment of CIN2/3 is deferred.</li></ul>
+<p>Protective / favourable factors:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Complete excision with negative margins and adequate specimen; negative endocervical sampling for AIS; reliable follow-up; informed patient preference for CIN2 observation.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> In properly selected CIN2+ lesions, well-performed ablation and excision have comparable cure rates.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Screen-and-treat reduces loss to follow-up in resource-constrained programmes (Bhatla 2025).</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> HPV vaccination and smoking cessation reduce HPV-related risk, but do not replace treatment or surveillance.</li></ul>
+<p>Summary table:</p>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------------------+-----------------------------------------------+----------------------------------------+
+| Factor                                  | Mechanism / effect                            | Clinical relevance                     |
++-----------------------------------------+-----------------------------------------------+----------------------------------------+
+| High-risk HPV persistence               | Sustained transforming infection              | Drives CIN2+ and recurrence risk       |
+| HIV / immunosuppression                 | Impaired immune control                       | Higher persistence/recurrence; closer follow-up |
+| Positive excision margins               | Residual disease at margin or canal           | Repeat excision or close specialist follow-up |
+| Type 3 TZ                               | Lesion upper limit unseen                     | Not standard ablation; excision/referral |
+| Suspected invasion or AIS               | Occult cancer / glandular skip lesions        | Excision ONLY, never ablation          |
+| Deep or repeat excision                 | Certical tissue loss/remodelling              | Stenosis, insufficiency, preterm birth |
+| Fragmented specimen / excessive cautery | Uninterpretable margins                       | Obscures management decisions          |
+| Untreated CIN3                          | Direct precursor                              | Progression to invasive cancer         |
++-----------------------------------------+-----------------------------------------------+----------------------------------------+</pre>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<h3>[SOURCE NOTE / CLINICAL EXPLANATION]</h3>
+<ol class="clinical-list"><li>From HPV infection to CIN</li></ol>
+<ul class="clinical-list"><li>High-risk HPV infects the basal cells of the transformation zone. Persistent infection with viral E6/E7 expression drives cell-cycle dysregulation and genomic instability, producing squamous intraepithelial neoplasia graded CIN1-3.</li><li>CIN1 usually reflects productive HPV infection and has a high spontaneous regression rate; it is not an immediate cancer precursor.</li><li>CIN2 is biologically heterogeneous: some lesions regress (especially in younger women), while others are true transforming HSIL with progression potential.</li><li>CIN3 is the direct precursor of squamous cell carcinoma; progression risk is substantially higher and treatment is generally recommended.</li></ul>
+<ol class="clinical-list"><li>Why the transformation zone and its visibility matter</li></ol>
+<ul class="clinical-list"><li>The TZ is the site of HPV-driven neoplasia and the target of treatment. Its type determines whether the whole lesion can be seen and covered:</li><li>Type 1 TZ: <span class="badge badge-slate">[SOURCE NOTE]</span> fully visible, ectocervical; standard ablation eligibility requires a Type 1 TZ.</li><li>Type 2 TZ: <span class="badge badge-slate">[SOURCE NOTE]</span> has an endocervical component but can be fully visualised; selected small Type 2 TZs may be a carefully constrained bridging option for ablation only where the probe truly reaches the whole lesion, follow-up is assured, and this is not routine Type 1 eligibility (WHO 2021).</li><li>Type 3 TZ: <span class="badge badge-slate">[SOURCE NOTE]</span> extends into the endocervical canal with the upper limit not fully visible; standard ablation is precluded because the lesion cannot be fully covered or assessed. Excision or referral is required.</li><li>A lesion extending into the canal may harbour AIS or microinvasion that a surface ablative procedure will neither treat nor reveal.</li></ul>
+<ol class="clinical-list"><li>Glandular disease and microinvasion</li></ol>
+<ul class="clinical-list"><li>AIS usually arises in the endocervical canal, is associated with HPV18 and HPV16, and is often multifocal with skip lesions. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>A biopsy showing AIS cannot exclude invasive adenocarcinoma or define endocervical extent and margins; therefore diagnostic excision of the entire transformation zone/canal is required even when hysterectomy is planned. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Suspected microinvasion requires excisional biopsy or conization for histological assessment, never ablation. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<ol class="clinical-list"><li>Mechanisms of treatment effect and injury</li></ol>
+<ul class="clinical-list"><li>Cryotherapy: freezing causes intracellular ice crystal formation, cell dehydration and vascular stasis leading to coagulative necrosis. Probe temperature (about -65 to -85 degrees C) is not the same as tissue lethal temperature (about -20 to -30 degrees C); the clinical endpoint is the ice ball extending beyond the probe edge. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Thermal ablation: a heated metallic probe produces coagulative necrosis at at least 100 degrees C for 20-30 seconds per application, with overlapping applications to cover the whole TZ. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>CO2 laser vaporization: focused infrared energy vaporizes tissue with precise depth/lateral control, but no specimen. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Excision: electrosurgical loop (LEEP/LLETZ) or scalpel cone removes the TZ. Electrosurgery uses cutting/blended current for excision and coagulation for haemostasis; excessive coagulation causes thermal artefact at margins. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Excision also removes normal cervical stroma, which can weaken the cervix (stenosis, insufficiency) and increase preterm birth risk, especially with deeper cones and repeat procedures. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<ol class="clinical-list"><li>Why recurrence occurs despite treatment</li></ol>
+<ul class="clinical-list"><li>Treatment removes the visible lesion, not the HPV infection or field change. Residual or recurrent disease depends on margin status, HPV persistence, immune status, lesion grade and completeness of excision. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<h3>[SOURCE NOTE / CLINICAL EXPLANATION]</h3>
+<p>Presentation of the condition:</p>
+<ul class="clinical-list"><li>CIN is usually asymptomatic and detected by screening (HPV test, cytology) or colposcopic biopsy; it does not produce a distinctive symptom complex.</li><li>Symptoms that may prompt assessment include postcoital bleeding, intermenstrual or postmenopausal bleeding, persistent discharge, or a visible cervical lesion; these may reflect CIN, cancer or benign causes, so histological assessment is required.</li><li>AIS is usually screen-detected and silent; glandular abnormality may present with abnormal bleeding or discharge but often has no symptoms.</li><li>Suspected microinvasion or invasive cancer may present with a visible/ulcerated lesion, contact bleeding, induration or abnormal vessels; these are contraindications to ablation.</li></ul>
+<p>Presentation after treatment (complications):</p>
+<ul class="clinical-list"><li>Cryotherapy/thermal ablation: cramping, copious watery or blood-stained discharge for days to weeks; warn about fever, offensive discharge and heavy bleeding. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>LEEP/LLETZ: immediate or delayed bleeding, infection, discharge, cervical stenosis; symptoms of stenosis may include dysmenorrhoea, haematometra or difficulty with future procedures/pregnancy.</li><li>Cold-knife conization: bleeding (immediate or delayed), infection, stenosis, cervical insufficiency; obstetric consequences include preterm birth and mid-trimester loss.</li><li>AIS/post-excision: abnormal surveillance HPV or cytology, persistent discharge/bleeding; positive margins increase concern for residual disease.</li><li>Pregnancy: bleeding after biopsy or excision; preterm birth risk in subsequent pregnancies related to cone depth/volume and repeat procedures.</li></ul>
+<p>Differential presentation:</p>
+<ul class="clinical-list"><li>Benign cervical causes of bleeding (ectropion, polyp, cervicitis, trauma) vs CIN/cancer.</li><li>Post-treatment bleeding vs residual/recurrent disease vs infection.</li><li>Pelvic pain after ablation vs infection, haematometra from stenosis, or unrecognised malignancy.</li></ul>
+<p>Emergency warning signs:</p>
+<ul class="clinical-list"><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Heavy or persistent vaginal bleeding after cone/LEEP (secondary haemorrhage), fever with offensive discharge, severe pelvic pain, inability to void/retained menses (stenosis) require urgent assessment. In pregnancy, any suspect lesion or bleeding requires urgent specialist review.</li></ul>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<h3>[SOURCE NOTE / CLINICAL EXPLANATION]</h3>
+<h3>A. Clinical suspicion and history</h3>
+<ul class="clinical-list"><li>Review screening history (HPV genotype, cytology), prior biopsies/treatment, margin status, obstetric history and fertility plans, HIV/immune status, pregnancy, and symptoms (postcoital bleeding, abnormal discharge).</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Confirm histology (CIN2+ or a lesion requiring treatment) with cytology and colposcopy reviewed before treatment.</li><li>The commonest serious mistake is selection error: ablating a lesion with occult invasion or AIS. Prevention requires careful history, prior histology review and colposcopic assessment.</li></ul>
+<h3>B. Examination and colposcopy</h3>
+<ul class="clinical-list"><li>Speculum examination; assess lesion size, type, visibility of the whole lesion and TZ; look for atypical vessels, ulceration or exophytic components (suspicious for invasion - do NOT ablate).</li><li>Colposcopy maps the lesion, defines TZ type (Type 1/2/3), and guides biopsy and choice of loop/probe.</li><li>Bimanual examination when invasion or pelvic pathology is suspected.</li></ul>
+<h3>C. Diagnostic criteria / when treatment is indicated</h3>
+<ul class="clinical-list"><li>Histologically confirmed CIN2 or CIN3 (or CIN2+ from an adequate colposcopic biopsy) with an appropriate indication for treatment.</li><li>Selected CIN1 only when there are concerning features (persistent high-grade cytology, Type 3 TZ, prior treatment, unreliable follow-up); otherwise observe.</li><li>AIS or AGC-favour neoplasia: diagnostic excision, not primary ablation.</li><li>Suspected microinvasion: excisional biopsy/conization.</li><li>Unexplained high-grade cytology with low-grade biopsy: review + endocervical sampling +/- diagnostic excision.</li></ul>
+<h3>D. Excluding cancer before treatment (pre-treatment checks)</h3>
+<ul class="clinical-list"><li>Review cytology, histology and colposcopy; exclude visible suspicious lesions (atypical vessels, ulceration, exophytic mass).</li><li>For suspected invasion or AIS: biopsy/excision and referral; never ablation.</li><li>Pregnancy testing when relevant; pregnancy changes procedural safety.</li></ul>
+<h3>E. Differential diagnosis</h3>
+<ul class="clinical-list"><li>CIN1 vs CIN2 vs CIN3 vs immature metaplasia (p16 in equivocal cases, see Module 09).</li><li>AIS vs benign glandular changes vs invasive adenocarcinoma (requires excision).</li><li>High-grade cytology with low-grade biopsy: discordance vs endocervical lesion.</li><li>Post-treatment recurrence vs residual disease vs new HPV-related lesion.</li></ul>
+<h3>F. Diagnostic pitfalls</h3>
+<ul class="clinical-list"><li>Assuming a fully visible ectocervical lesion makes ablation safe - visibility is necessary but not sufficient; must have no invasion/glandular suspicion, no endocervical extension, Type 1 TZ.</li><li>Ablating a lesion with atypical vessels, ulceration or exophytic component.</li><li>Choosing ablation when cytology-histology discordance is unexplained.</li><li>Quoting LEEP power/depth note values as universal settings.</li><li>Accepting a fragmented top-hat specimen for AIS margins.</li><li>Skipping diagnostic excision because hysterectomy is planned for AIS.</li></ul>
+<h3>G. Diagnostic/decision algorithm -&gt; see Section 11 (Pathway 1).</h3>
+<h3>08.1 Classification, grading and staging</h3>
+<h3>A. Treatment modality classification</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------------------+-------------------------------------------+-----------------------------+----------------------------------------------+
+| Category                         | Modalities                                | Specimen?                   | Defining principle                           |
++----------------------------------+-------------------------------------------+-----------------------------+----------------------------------------------+
+| Ablative                         | Cryotherapy, thermal ablation, CO2 laser vaporization | No                | Destroys abnormal TZ in situ; no margins/invasion assessment |
+| Excisional                       | LEEP/LLETZ, laser conization, cold-knife conization | Yes (if intact)   | Removes TZ; provides specimen for grade, margins, occult invasion |
++----------------------------------+-------------------------------------------+-----------------------------+----------------------------------------------+</pre>
+<h3>B. WHO ablation eligibility (WHO 2021 standard criteria)</h3>
+<p>To perform ablation, ALL of the following must hold <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ol class="clinical-list"><li>No suspicion of invasive cancer.</li><li>No suspicion of glandular disease (AIS/AGC).</li><li>Fully visible transformation zone.</li><li>Whole lesion visible.</li><li>No endocervical extension.</li><li>Type 1 transformation zone. Additional procedural requirements: probe covers the entire lesion and TZ; ice ball extends beyond the probe edge (cryotherapy); not in pregnancy. <span class="badge badge-slate">[SOURCE NOTE]</span> WHO 2021 Type 2 caveat: selected small Type 2 TZs may be a carefully constrained bridging option only where the probe truly reaches the whole lesion and follow-up is assured; this is NOT routine Type 1 eligibility. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ol>
+<h3>C. Histological grade and treatment implication</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+-----------------------------------------------------+---------------------------------------------------------------+
+| Histology            | Nature / behaviour                                  | Usual management implication                                  |
++----------------------+-----------------------------------------------------+---------------------------------------------------------------+
+| CIN1                 | Usually productive HPV infection; high regression   | Observation and HPV-based surveillance generally preferred; excision not justified by low-grade alone |
+| CIN2                 | Heterogeneous; regression possible, persistence/progression possible | Treat, or observe only in carefully selected cases (fully visible lesion/TZ, no invasion/endocervical disease, reliable follow-up, informed preference) |
+| CIN3                 | Direct cancer precursor; higher progression risk    | Excisional treatment generally recommended; exclude invasion |
+| AIS                  | Glandular precursor; often multifocal/skip lesions; HPV18/16 | Diagnostic excision required (cold-knife often preferred); never ablation |
+| Suspected microinvasion | Occult early invasive disease                     | Excisional biopsy or conization; never ablation               |
++----------------------+-----------------------------------------------------+---------------------------------------------------------------+</pre>
+<h3>D. Handwritten LEEP excision-depth categories (approximate; note-level)</h3>
+<pre class="diagram" aria-label="Clinical diagram">+------------------+----------------------------------------+--------------------------------------------------------------+
+| Category         | Approximate depth as written           | Interpretation                                               |
++------------------+----------------------------------------+--------------------------------------------------------------+
+| Type 1           | About 8-10 mm                          | Shallow excision of an ectocervical TZ                       |
+| Type 2           | Up to less than 15 mm                  | Intermediate excision with an endocervical component         |
+| Type 3           | More than 15 mm or a deeper cone       | Deeper endocervical TZ or cone excision                     |
++------------------+----------------------------------------+--------------------------------------------------------------+</pre>
+<p>Caveat <span class="badge badge-slate">[SOURCE NOTE]</span>: these handwritten ranges overlap and are approximate teaching values; tailor excision depth to TZ anatomy, lesion extent and diagnostic need. They are not fixed prescriptions. (Note: these LEEP depth categories are distinct from the colposcopic Type 1/2/3 TZ classification.)</p>
+<h3>E. WHO guideline classification of recommendations (as preserved in source)</h3>
+<pre class="diagram" aria-label="Clinical diagram">+--------------+--------------------------------------+--------------------------------------------------------------------------------------------------+
+| Guideline    | Focus                                | Key treatment message                                                                           |
++--------------+--------------------------------------+--------------------------------------------------------------------------------------------------+
+| WHO 2014     | CIN2+ and AIS treatment              | Treat CIN2+; cryotherapy or LEEP acceptable; LEEP preferred over cold-knife conization for CIN2+; cold-knife conization preferred for AIS |
+| WHO 2019     | Thermal ablation technique           | Metallic probe at about 100 degrees C, 20-40-second applications; LLETZ, cryotherapy or thermal ablation are options in eligible CIN2+ |
+| WHO 2021     | Ablation eligibility                 | No invasion/glandular disease, fully visible TZ and lesion, no endocervical extension, Type 1 TZ; constrained Type 2 caveat |
+| WHO 2026     | Genotype-based programme algorithm   | Assess ablation eligibility after positive screen/triage; eligible -&gt; cryotherapy or thermal ablation; not eligible -&gt; LLETZ or cold-knife conization (if LLETZ unavailable); HPV test at one year |
+| Bhatla 2025  | Whole-pathway programme review       | Screening must be linked to triage, treatment, referral, infrastructure, training, quality assurance and feasible follow-up |
++--------------+--------------------------------------+--------------------------------------------------------------------------------------------------+</pre>
+<h3>F. Complications classification by timing</h3>
+<pre class="diagram" aria-label="Clinical diagram">+--------------+---------------------------------------------------------------------------------------------+
+| Timing       | Complications                                                                               |
++--------------+---------------------------------------------------------------------------------------------+
+| Immediate    | Bleeding, pain, vasovagal reaction; (later) infection                                       |
+| Early        | Discharge, secondary haemorrhage, cervical stenosis                                         |
+| Late         | Recurrence or residual disease, stenosis, cervical insufficiency and preterm birth          |
++--------------+---------------------------------------------------------------------------------------------+</pre>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<h3>A. Initial investigations</h3>
+<ul class="clinical-list"><li>Current validated HPV test/genotyping and cervical cytology (LBC), with review of prior results. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Pregnancy test where relevant before treatment/anaesthesia. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>Review prior cervical biopsy histology and colposcopy findings; p16 IHC if the prior biopsy was equivocal. [SOURCE NOTE / CLINICAL EXPLANATION]</li><li>Baseline haemoglobin/blood group if significant bleeding risk or procedures; routine pre-operative tests per local protocol. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>B. Specific laboratory tests</h3>
+<ul class="clinical-list"><li>No blood test establishes the need for CIN treatment. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>HIV testing/status is relevant because HIV alters surveillance and recurrence risk. <span class="badge badge-slate">[SOURCE NOTE]</span> HIV status should be known or tested where appropriate; WHO programmes use different pathways for women living with HIV.</li><li>No routine tumour marker is indicated for CIN/AIS.</li></ul>
+<h3>C. Confirmatory investigations</h3>
+<ul class="clinical-list"><li>Colposcopy with directed biopsy: establishes histological grade and TZ type.</li><li>Endocervical sampling/curettage: when glandular abnormality, discordant cytology/histology, Type 3 TZ or positive margins are being assessed (not in pregnancy). <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Diagnostic excisional procedure: when AIS, suspected microinvasion, AGC-favour neoplasia or persistent unexplained discordance must be assessed; intact specimen for margins. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Imaging</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> No routine imaging is specified in the source for CIN or colposcopic assessment. Pelvic imaging does not replace histological diagnosis.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Imaging (e.g., pelvic MRI) is used only when invasion/parametrial or adjacent-organ disease is suspected, or for staging if cancer is confirmed; it is not part of routine precancer treatment planning.</li></ul>
+<h3>E. Histopathology / cytology</h3>
+<ul class="clinical-list"><li>Report histological grade (CIN1/2/3), TZ visibility comment, lesion extent, and for excision specimens: ectocervical, endocervical and deep margins; presence of fragmentation; any invasive focus or microinvasion.</li><li>AIS: assessment of endocervical, ectocervical and deep margins; endocervical sampling above excision bed helps detect residual AIS in non-pregnant patients. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Specimen handling: avoid fragmentation; a single oriented piece is essential when margins matter; orient, fix and send as one intact piece with a diagram. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Thermal artefact: excessive coagulation obscures margins; use cutting/blended current for the loop and reserve coagulation for haemostasis. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Molecular / genetic tests</h3>
+<ul class="clinical-list"><li>HPV genotyping (partial/extended) as per programme; p16 immunochemistry for equivocal histology (diagnostic adjunct, not screening). No other molecular test is specified for treatment selection in the source. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>G. Fetal investigations</h3>
+<ul class="clinical-list"><li>Not applicable to CIN treatment. In pregnancy, treatment is deferred; fetal surveillance follows routine obstetric care unless malignancy is suspected. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>H. Monitoring / follow-up investigations</h3>
+<ul class="clinical-list"><li>Post-treatment HPV DNA testing: WHO 12 months; ASCCP 6, 18, 30 months then 3-yearly for at least 25 years; after hysterectomy for CIN2/3 or AIS, surveillance continues. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Any abnormal HPV/cytology or new symptoms -&gt; examination, colposcopy and biopsy as indicated. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>After cone/LEEP: check for delayed bleeding and stenosis; obstetric follow-up in future pregnancies. [CLINICAL EXPLANATION / SOURCE NOTE]</li></ul>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<h3>A. Core decision: ablation or excision</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The choice is driven by three questions: can the whole lesion be seen, is invasion or glandular disease suspected, and is a histological specimen needed? Steps:</p>
+<ol class="clinical-list"><li>Confirm histology: CIN2+ or a lesion requiring treatment, with cytology and colposcopy reviewed.</li><li>Exclude cancer: suspected invasion mandates biopsy or excision and referral, never ablation.</li><li>Exclude glandular disease: AIS or AGC requires an excisional diagnostic specimen.</li><li>Assess the transformation zone: full visibility and complete lesion coverage are mandatory for ablation.</li><li>Choose: ablation if all eligibility criteria are met; excision if the canal, margins or histology demand it.</li><li>Follow up: HPV-based surveillance regardless of modality.</li></ol>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> In properly selected CIN2+ lesions, well-performed ablation and excision have comparable cure rates. The commonest serious mistake is ablating a lesion that harbours occult invasion or AIS.</p>
+<h3>B. Cryotherapy</h3>
+<p>Indication/eligibility <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ul class="clinical-list"><li>Histology CIN2+ in a woman suitable for treatment.</li><li>Fully visible Type 1 TZ; whole lesion visible; no endocervical extension; no suspicion of invasion or glandular disease; probe covers entire lesion and TZ; not pregnant. Not eligible: Type 3 TZ, suspected AIS or cancer, lesion extending into canal, lesion larger than any available probe, pregnancy.</li></ul>
+<p>Technique (double-freeze, 3-5-3):</p>
+<ol class="clinical-list"><li>Confirm eligibility.</li><li>Select the largest flat probe that covers the entire lesion and TZ.</li><li>Apply with firm, central contact; ensure vaginal walls do not contact the probe (protect vaginal walls to avoid freezing adjacent mucosa).</li><li>Freeze 1: 3 minutes, until the ice ball extends beyond the probe edge.</li><li>Thaw: 5 minutes, allowing complete thaw.</li><li>Freeze 2: 3 minutes, then allow complete thaw before removing probe.</li><li>Aftercare: check haemostasis; counsel about discharge; arrange HPV follow-up. Temperature concepts <span class="badge badge-slate">[SOURCE NOTE]</span>:</li></ol>
+<ul class="clinical-list"><li>Cryoprobe temperature: handwritten estimate about -65 to -85 degrees C (differs between CO2 and N2O systems).</li><li>Tissue lethal temperature: handwritten estimate about -20 to -30 degrees C.</li><li>The probe temperature is NOT the tissue lethal temperature; clinical endpoint is the ice ball. Effectiveness caveats:</li><li>Ice ball must extend beyond probe edge to ensure the full lesion margin is treated.</li><li>If probe cannot cover whole lesion, do not proceed; choose excision or refer.</li><li>Do not remove probe before complete thaw. Expected course: cramping and copious watery or blood-stained discharge for days to weeks; warn about fever, offensive discharge and heavy bleeding. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Thermal ablation (thermocoagulation / cold coagulation)</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Also called thermocoagulation or cold coagulation; &quot;cold coagulation&quot; is a historical name for a probe heated to about 100 degrees C; it is a hot ablative method, not cryotherapy.</li><li>WHO updated technical specification: minimum 100 degrees C for 20-30 seconds per application, with overlapping applications to cover the whole TZ. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Earlier WHO guidance (2019): reusable metallic probe heated electrically to about 100 degrees C, with 20-40-second applications and multiple applications as needed. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Handwritten note values: about 90-100 degrees C for 30-45 seconds; the WHO technical specification (100 degrees C, 20-30 s per application, overlapping) is the updated reference value. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Eligibility: same WHO ablation criteria (fully visible Type 1 TZ and lesion; no invasion or glandular suspicion); not in pregnancy.</li><li>Technique: apply probe at minimum 100 degrees C for 20-30 seconds per application; use overlapping applications until entire TZ is covered; inspect treated area for haemostasis; counsel about discharge and follow-up.</li><li>Programme role: portable, fast, attractive for screen-and-treat where cryotherapy logistics are difficult. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Complications: cramping, watery discharge, spotting, incomplete coverage and recurrence; no specimen. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. CO2 laser vaporization</h3>
+<ul class="clinical-list"><li>Mechanism: focused infrared energy vaporizes tissue with precise control of depth and lateral extent. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Handwritten note values: power figures about 25 W and more than 60 W both appear, with power density around 750-2,000 W/cm2 and vaporization depth around 7-10 mm; these are inconsistent note-level values, not universal settings. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Limitations: expensive equipment, operator skill, plume extraction, no pathology specimen. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Laser vaporization is ablative and inappropriate when microinvasion, AIS or glandular disease is suspected; no specimen for margins. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Laser conization is different: it cuts out a specimen and is excisional. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Technique outline: assess ablation eligibility; set power/spot size to vaporize intended depth with visible margin; inspect and achieve haemostasis; counsel about discharge and follow-up. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. LEEP / LLETZ</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Thin electrosurgical wire loop excises the transformation zone; diagnostic and therapeutic.</li><li>Key advantage: specimen permits grading, margin assessment and detection of occult microinvasion. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Loop selection: choose largest loop that fits the lesion and cervix; a single pass reduces fragmentation. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Handwritten depth categories: Type 1 about 8-10 mm; Type 2 up to less than 15 mm; Type 3 more than 15 mm or a deeper cone. <span class="badge badge-slate">[SOURCE NOTE]</span> Approximate/overlapping; tailor to TZ anatomy, lesion extent and diagnostic need.</li><li>Handwritten power values: about 35-55 W for loop cutting or blended current; 40-60 W for ball-electrode coagulation. <span class="badge badge-slate">[SOURCE NOTE]</span> Note-level examples, NOT universal WHO settings; output depends on generator, waveform, electrode size, tissue impedance and technique. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Thermal artefact: excessive coagulation obscures margins; use cutting or blended current for loop and reserve coagulation for haemostasis. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Specimen integrity: avoid fragmentation; single oriented piece essential when margins matter. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Technique steps: assess (review cytology, histology, TZ type, lesion extent; consent for bleeding and obstetric risk) -&gt; colposcopy map and choose loop size/orientation -&gt; local anaesthetic with vasoconstrictor to reduce bleeding/pain -&gt; excise with loop in a single pass where possible, including whole TZ -&gt; haemostasis with ball electrode or sutures, avoiding excessive thermal artefact -&gt; orient, fix and send as one intact piece with diagram -&gt; HPV-based surveillance and wound-healing review.</li><li>Acceptable alternative for AIS ONLY if carefully performed and yields a single, intact, sufficiently deep specimen. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Complications: immediate/delayed bleeding, infection, cervical stenosis, specimen fragmentation, obstetric risk with deeper or repeated excision. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Cold-knife conization</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Removes a cone of cervix with a scalpel, producing an intact specimen with clean margins and minimal thermal artefact; reference procedure when glandular disease or microinvasion must be excluded. Indications:</li></ul>
+<ol class="clinical-list"><li>AIS on biopsy or cytology: diagnostic excision; cold-knife conization often preferred.</li><li>AIS with hysterectomy planned: excision first to exclude invasion and assess margins.</li><li>Suspected microinvasion: excisional biopsy or conization.</li><li>Type 3 TZ or canal lesion: excision or referral (ablation not standard eligible).</li><li>Positive endocervical sampling: excisional assessment of canal.</li><li>Unexplained cytology-histology discordance persisting after review.</li></ol>
+<ul class="clinical-list"><li>WHO 2014 preference: conditionally suggests cold-knife conization over LEEP for histologically confirmed AIS, on low or very low certainty evidence. <span class="badge badge-slate">[SOURCE NOTE]</span> Technique steps <span class="badge badge-slate">[SOURCE NOTE]</span>:</li></ul>
+<ol class="clinical-list"><li>Indication/plan: assess canal length and lesion extent; consent for bleeding, stenosis and obstetric risk.</li><li>Place traction sutures, inject vasoconstrictor, excise a cone including the whole TZ.</li><li>Mark orientation, keep specimen intact; send for serial margin assessment.</li><li>Haemostasis with sutures or haemostatic agents, avoiding obscuring the specimen.</li><li>Endocervical sampling above the excision bed when not pregnant.</li><li>Definitive plan: hysterectomy after childbearing, or fertility-sparing surveillance with negative margins.</li></ol>
+<ul class="clinical-list"><li>AIS-specific management:</li><li>Diagnostic excision required even if hysterectomy planned. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Single intact cone preferred; avoid fragmented or top-hat excisions. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Positive margins: repeat excision preferred when feasible to exclude invasion and reduce residual disease; otherwise discuss definitive management with gynaecologic oncology. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Simple hysterectomy generally recommended after childbearing once excision excludes invasion. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Fertility sparing ONLY with negative margins, negative endocervical sampling, specialist counselling and strict long-term HPV-based surveillance. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Ablation is NEVER appropriate for AIS. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Complications: bleeding (immediate/delayed), infection, stenosis, cervical insufficiency, preterm birth risk related to cone depth/volume and repeat procedures. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>G. Treatment in pregnancy</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Treatment of CIN2/3 is generally deferred during pregnancy; ablation is not performed.</li><li>Excision in pregnancy is reserved for suspected cancer that cannot otherwise be excluded.</li><li>Colposcopy by an experienced clinician when indicated, aiming to exclude invasion; directed biopsy if invasion suspected (pregnancy vascularity may increase bleeding); NO ECC or endometrial biopsy.</li><li>Postpartum colposcopy no earlier than 4 weeks after delivery (ASCCP); resume screening per national programme.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Mode of delivery is not determined by CIN or prior cone alone; obstetric review is individualised.</li></ul>
+<h3>H. HIV / immunosuppression</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Recurrence risk depends on immune status; HIV and other immunosuppression may prolong HPV persistence.</li><li>WHO HIV pathway: screening from age 25 with triage, every 3-5 years; post-treatment HPV at 12 months and again at 12 months if negative before routine interval. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Treatment eligibility/modality follows the same principles; ensure reliable follow-up. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li><span class="badge badge-slate">[SOURCE NOTE]</span> WHO 2026 extended-genotyping programme algorithm was not extended to women living with HIV; treatment is embedded in limited-genotyping/triage pathways.</li></ul>
+<h3>I. Post-treatment surveillance</h3>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------+----------------------------------+------------------------------------------------------+
+| Guideline / context                | Initial follow-up                 | Long-term approach                                   |
++------------------------------------+----------------------------------+------------------------------------------------------+
+| WHO public-health programme        | HPV DNA test at 12 months         | If negative, resume recommended routine programme interval |
+| ASCCP after HSIL/CIN2-3 or AIS     | HPV-based tests at 6, 18 and 30 months | After three negative tests, HPV-based testing every 3 years for at least 25 years |
+| After hysterectomy for CIN2+       | Continue vaginal and HPV-based surveillance | The 25-year surveillance period still applies after hysterectomy |
+| Benign hysterectomy without CIN2+  | No routine vaginal screening      | Unless another cervical or vaginal cancer risk history exists |
++------------------------------------+----------------------------------+------------------------------------------------------+</pre>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> WHO 2026 follow-up: HPV testing at one year after treatment in the programme algorithm.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> HPV persistence, positive margins, immune status, lesion grade and completeness of excision drive recurrence risk.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Abnormal surveillance result or new symptoms -&gt; examination, colposcopy, biopsy as indicated.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A single negative post-treatment HPV test does not close surveillance after high-grade disease.</li></ul>
+<h3>J. Counselling before treatment</h3>
+<ul class="clinical-list"><li>Discuss failure, recurrence, discharge, bleeding, infection, stenosis and future obstetric risk for either approach. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Explain the trade-off: ablation is simpler, shorter and lower-resource in eligible cases but provides no histology; excision diagnoses and treats but carries bleeding/stenosis/obstetric risk. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>For AIS: explain why a cone is required even if hysterectomy is planned, and the strict criteria for fertility sparing. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>For pregnancy: explain deferral of CIN2/3 treatment, the need for surveillance and postpartum review, and that suspected cancer will still be investigated. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>10.1 Complications and prognosis</h3>
+<h3>A. Procedural complications by modality <span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------+------------------------------------------------------------------------------------------------------+
+| Procedure                   | Possible adverse effects                                                                            |
++-----------------------------+------------------------------------------------------------------------------------------------------+
+| Cryotherapy                 | Cramping, watery discharge, prolonged discharge, incomplete treatment or recurrence, rare infection or bleeding |
+| Thermal ablation            | Cramping, watery discharge, spotting, incomplete coverage or recurrence                              |
+| CO2 laser vaporization      | Thermal injury, pain, discharge, incomplete ablation, no specimen for margins                        |
+| LEEP/LLETZ                  | Immediate or delayed bleeding, infection, cervical stenosis, specimen fragmentation, obstetric risk with deep or repeated excision |
+| Cold-knife cone             | Bleeding, infection, stenosis, cervical insufficiency and preterm birth risk related to cone depth, volume and repeat procedures |
++-----------------------------+------------------------------------------------------------------------------------------------------+</pre>
+<h3>B. Timing of complications</h3>
+<ul class="clinical-list"><li>Immediate: bleeding, pain, vasovagal reaction (and later infection).</li><li>Early: discharge, secondary haemorrhage, cervical stenosis.</li><li>Late: recurrence/residual disease, stenosis, insufficiency and preterm birth.</li></ul>
+<h3>C. Specific issues</h3>
+<ul class="clinical-list"><li>Secondary haemorrhage after cone/LEEP may be delayed (often around the time of eschar sloughing); patients should be warned and reviewed urgently if heavy bleeding occurs. [SOURCE NOTE / CLINICAL EXPLANATION]</li><li>Cervical stenosis: may cause dysmenorrhoea, haematometra, difficulty with future cervical assessment or embryo transfer; related to deep/repeat excision and perhaps ablation of the canal. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>Obstetric risk: preterm birth, cervical insufficiency, mid-trimester loss; risk increases with cone depth and volume and repeat procedures. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Incomplete treatment/recurrence after ablation: related to probe coverage, lesion size/TZ and missed occult disease. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Specimen fragmentation: makes margin assessment unreliable; critical in AIS. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>No specimen with ablation: means an occult cancer or AIS may be missed and cannot be staged/margined. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Prognosis</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> In properly selected CIN2+ lesions, well-performed ablation and excision have comparable cure rates.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Residual/recurrent disease risk depends on margin status, HPV persistence, immune status, lesion grade and completeness of excision.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Deeper and repeated excision increases stenosis and preterm birth risk; adequate treatment is not the same as maximal excision.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> AIS: recurrence/residual risk is higher with positive margins; fertility-sparing requires negative margins, negative endocervical sampling, specialist counselling and strict long-term surveillance. Simple hysterectomy after childbearing is generally recommended once invasion is excluded.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> After hysterectomy for CIN2/3 or AIS, vaginal HSIL/VAIN can still occur; surveillance continues for at least 25 years under ASCCP.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> With complete excision and negative margins, clearance rates are high, but HPV field change persists; lifelong programme follow-up remains necessary.</li></ul>
+<h3>E. Prevention/management of key complications</h3>
+<ul class="clinical-list"><li>Bleeding: meticulous haemostasis; avoid excessive coagulation; treat delayed bleeding with examination, packing/sutures/cautery as appropriate and antibiotics if infection; advice to attend for heavy bleeding. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>Infection: aseptic technique; anticipate and treat; counsel about fever/offensive discharge. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>Stenosis/insufficiency: avoid unnecessarily deep/repeat excision; consider fertility-sparing approaches; obstetric surveillance in future pregnancy. [SOURCE NOTE / CLINICAL EXPLANATION]</li><li>Recurrence: HPV-based surveillance; repeat excision for positive margins if feasible; specialist referral. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Selection error (ablating invasion/AIS): prevent by strict eligibility and pre-treatment review. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Data limitation: no numerical complication, cure or recurrence rates are provided in the source material.</p>
+<h3>10.2 Follow-up and counselling</h3>
+<h3>A. Follow-up schedule after treatment <span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------+----------------------------------+------------------------------------------------------+
+| Guideline / context                | Initial follow-up                 | Long-term approach                                   |
++------------------------------------+----------------------------------+------------------------------------------------------+
+| WHO public-health programme        | HPV DNA test at 12 months         | If negative, resume recommended routine programme interval |
+| ASCCP after HSIL/CIN2-3 or AIS     | HPV-based tests at 6, 18 and 30 months | After three negative tests, HPV-based testing every 3 years for at least 25 years |
+| After hysterectomy for CIN2+       | Continue vaginal and HPV-based surveillance | The 25-year surveillance period still applies after hysterectomy |
+| Benign hysterectomy without CIN2+  | No routine vaginal screening      | Unless another cervical or vaginal cancer risk history exists |
++------------------------------------+----------------------------------+------------------------------------------------------+</pre>
+<ul class="clinical-list"><li>WHO 2026 programme algorithm: HPV testing at one year after treatment. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Do not blend WHO and ASCCP schedules; state which system is being applied. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>A single negative post-treatment HPV test does not end surveillance after CIN2/3 or AIS. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. After specific situations</h3>
+<ul class="clinical-list"><li>Positive margins: repeat excision is preferred when feasible; otherwise close specialist follow-up / gynaecologic oncology. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>AIS after hysterectomy: continue vaginal and HPV-based surveillance according to specialist pathway. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Postpartum after surveillance during pregnancy: colposcopy no earlier than 4 weeks after delivery (ASCCP); resume national screening. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>HIV: after CIN2/3 or AIS, HPV at 12 months and again at 12 months if negative before routine interval. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Benign hysterectomy without CIN2+ history: no routine vaginal screening. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Monitoring parameters</h3>
+<ul class="clinical-list"><li>HPV DNA testing (and cytology per programme) at scheduled intervals; colposcopy and biopsy for abnormal results or symptoms.</li><li>Symptoms: abnormal bleeding, discharge, pelvic pain, dysmenorrhoea/amenorrhoea (stenosis) - assess promptly.</li><li>Pregnancy: obstetric surveillance for preterm birth risk after deep/repeat excision; cervical length monitoring per local obstetric practice. [CLINICAL EXPLANATION / SOURCE NOTE]</li><li>Documentation of treatment modality, depth/volume, margins, endocervical sampling and follow-up plan. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>D. Counselling</h3>
+<ul class="clinical-list"><li>Before treatment: explain indication, alternatives (ablation vs excision), need for specimen when relevant, failure/recurrence risk, bleeding/infection/stenosis, and future obstetric risk; obtain informed consent. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>After treatment: explain that surveillance is long-term, continues after hysterectomy when CIN2/3 or AIS was treated, and that HPV vaccination does not replace surveillance. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Warn about warning signs: heavy bleeding, fever/offensive discharge, severe pain, inability to menstruate/void. [SOURCE NOTE / CLINICAL EXPLANATION]</li><li>Pregnancy planning: deeper or repeated excision increases preterm birth/insufficiency risk; involve obstetric care early in future pregnancy. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>AIS: explain why intact cone is essential before hysterectomy; fertility-sparing criteria; risk of residual disease with positive margins. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Recurrence prevention: attend follow-up, HPV vaccination (as eligible), smoking cessation and lifestyle advice where relevant. [CLINICAL EXPLANATION / SOURCE NOTE]</li></ul>
+<h3>10.3 High-yield revision, rapid recall and MCQs</h3>
+<h3>A. Numbers and technical parameters</h3>
+<ul class="clinical-list"><li>Cryotherapy double-freeze: 3 minutes freeze, 5 minutes thaw, 3 minutes freeze (3-5-3).</li><li>Cryoprobe temperature (handwritten approx): about -65 to -85 degrees C; tissue lethal (handwritten approx): about -20 to -30 degrees C; endpoint = ice ball beyond probe edge.</li><li>Thermal ablation (WHO updated): minimum 100 degrees C for 20-30 seconds per application, overlapping to cover whole TZ.</li><li>Thermal ablation (earlier WHO 2019): reusable metallic probe about 100 degrees C, 20-40-second applications, multiple as needed.</li><li>Handwritten thermal values: about 90-100 degrees C for 30-45 seconds (WHO spec is updated reference).</li><li>CO2 laser (handwritten note, inconsistent): about 25 W and &gt;60 W both appear; power density ~750-2,000 W/cm2; vaporization depth ~7-10 mm; not universal settings.</li><li>LEEP handwritten depths: Type 1 ~8-10 mm; Type 2 up to &lt;15 mm; Type 3 &gt;15 mm or deeper cone (approximate, overlapping, not fixed prescriptions).</li><li>LEEP handwritten power: ~35-55 W loop cutting/blended current; ~40-60 W ball-electrode coagulation; device- and operator-dependent, not universal WHO settings.</li><li>WHO ablation eligibility: no invasion, no glandular disease, fully visible TZ and lesion, no endocervical extension, Type 1 TZ.</li><li>WHO 2021 Type 2 caveat: selected small Type 2 TZ only, probe must reach whole lesion, assured follow-up; not routine.</li><li>WHO post-treatment HPV: 12 months.</li><li>ASCCP post-treatment: 6, 18, 30 months, then 3-yearly for at least 25 years after 3 negative tests; continues after hysterectomy.</li><li>WHO 2026: assess ablation eligibility after positive screen; eligible -&gt; cryotherapy or thermal ablation; not eligible -&gt; LLETZ or cold-knife conization (if LLETZ unavailable); HPV at 1 year.</li><li>WHO 2014: LEEP preferred over cold-knife conization for CIN2+ when both suitable; cold-knife conization conditionally suggested over LEEP for AIS (low/very low certainty).</li><li>WHO 2014: when both suitable, cryotherapy preferred over cold-knife conization because conization is more invasive.</li></ul>
+<h3>B. Key comparisons</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------+------------------------------------------+------------------------------------------+
+| Feature                       | Ablative                                 | Excisional                               |
++-------------------------------+------------------------------------------+------------------------------------------+
+| Examples                      | Cryotherapy, thermal ablation, CO2 laser vaporization | LEEP/LLETZ, laser cone, cold-knife conization |
+| Action                        | Tissue destroyed in situ                 | Abnormal TZ removed                      |
+| Specimen                      | No                                       | Yes                                      |
+| Margin assessment             | Not possible                             | Possible on excised specimen             |
+| Occult invasion               | Cannot be assessed directly              | Can be assessed within specimen          |
+| Best suited to                | Fully visible lesion, Type 1 TZ, no invasion/glandular suspicion | Canal component, Type 2/3 TZ, discordant tests, AIS concern |
+| Main advantage                | Simpler, shorter, portable, lower resource use | Diagnosis and treatment in one procedure with interpretable margins |
+| Main limitation               | No histology; strict eligibility required| Bleeding, stenosis and obstetric risk    |
++-------------------------------+------------------------------------------+------------------------------------------+</pre>
+<h3>C. Golden rules / examiner traps (source-derived)</h3>
+<ol class="clinical-list"><li>Ablation treats what you can see; excision also tells you what you could not see.</li><li>If invasion or AIS is possible, the answer is excision - never ablation.</li><li>Ablation eligibility is a clinical assessment made BEFORE treatment, not an assumption from a visible ectocervical lesion.</li><li>Cryotherapy = 3-5-3 with an ice ball beyond the probe edge; incomplete coverage means treatment has failed before it starts.</li><li>Probe temperature is not tissue lethal temperature.</li><li>If the probe cannot cover the lesion, do not proceed with cryotherapy.</li><li>Do not remove the cryoprobe before complete thaw.</li><li>Cryotherapy is never used when invasion or AIS must be excluded.</li><li>WHO thermal ablation = at least 100 degrees C for 20-30 seconds per application, overlapping to cover the whole TZ.</li><li>Cold coagulation is a historical name for a hot thermal probe, not cryotherapy.</li><li>Laser vaporization is ablative; laser conization is excisional. &quot;Laser&quot; does not tell you whether there is a specimen.</li><li>Do not quote handwritten laser power values as universal machine settings.</li><li>LEEP/LLETZ treats and diagnoses because it produces a specimen.</li><li>Depth follows the TZ, not a fixed number; handwritten 8-10 / &lt;15 / &gt;15 mm are approximate teaching values.</li><li>35-55 W is a note-level handwritten value, not a universal WHO setting.</li><li>Excessive coagulation on the loop destroys margins.</li><li>Avoid fragmented specimens when margin status decides management.</li><li>Cold-knife conization gives an intact specimen with minimal thermal artefact.</li><li>AIS means an intact cone, not a biopsy and not ablation - the specimen is the diagnosis.</li><li>Hysterectomy does not replace diagnostic excision for AIS.</li><li>WHO 2014: cold-knife conization preferred for AIS; LEEP preferred over cold-knife for CIN2+.</li><li>Suspected microinvasion requires excision, never ablation.</li><li>Type 3 TZ or canal lesion is not eligible for routine ablation.</li><li>Positive endocervical sampling requires excisional assessment of canal.</li><li>Fertility sparing requires negative margins, negative endocervical sampling, specialist counselling and strict surveillance.</li><li>Simple hysterectomy is generally recommended after childbearing once invasion excluded.</li><li>Deeper and repeated excisions increase stenosis and preterm birth risk; adequate treatment is not maximal excision.</li><li>WHO post-treatment follow-up: HPV DNA at 12 months.</li><li>ASCCP post-treatment follow-up: 6, 18, 30 months, then 3-yearly for at least 25 years.</li><li>Hysterectomy does not end surveillance after CIN2/3 or AIS.</li><li>Do not mix WHO and ASCCP follow-up into one hybrid rule.</li><li>WHO 2026 is NOT a new cryotherapy or LEEP protocol; it embeds existing technical guidance in a genotype-based programme pathway.</li><li>WHO 2014 preferences are not absolute contraindications to the alternative procedure.</li><li>WHO 2026 recommendations are conditional; AIS cold-knife preference rests on low/very low certainty evidence.</li></ol>
+<h3>D. Rapid-recall flashcards (source Q&amp;A)</h3>
+<ol class="clinical-list"><li>Q: Fundamental difference between ablative and excisional treatment? A: Ablation destroys abnormal tissue in situ and yields no specimen; excision removes tissue and provides a specimen for grading, margins and detection of occult microinvasion.</li><li>Q: Key WHO criteria for ablation eligibility? A: No suspicion of invasive cancer/glandular disease/AIS; fully visible TZ; whole lesion visible; no endocervical extension; Type 1 TZ under standard criteria.</li><li>Q: WHO-recommended double-freeze cryotherapy schedule? A: Freeze 3 minutes, thaw 5 minutes, freeze again 3 minutes (3-5-3).</li><li>Q: Why must the ice ball extend beyond the cryoprobe edge? A: To ensure the full lesion margin is frozen; if the whole lesion cannot be covered, cryotherapy should not be performed because incomplete treatment leaves disease behind.</li><li>Q: Why is cryotherapy inappropriate for Type 3 TZ or suspected AIS? A: Type 3 TZ is incompletely visible and may hide canal disease; AIS needs a diagnostic specimen and margin assessment. Cryotherapy produces no specimen and cannot cover unseen disease.</li><li>Q: Major diagnostic advantage of LEEP/LLETZ over cryotherapy? A: Provides an excised tissue specimen for histopathology, margin assessment and evaluation for occult microinvasion while treating the lesion.</li><li>Q: LEEP power settings in handwritten notes? A: About 35-55 W loop cutting/blended current; 40-60 W ball-electrode coagulation. Note-level examples, not universal settings; follow device protocol.</li><li>Q: Approximate Type 1/2/3 excision depths in handwritten notes? A: Type 1 ~8-10 mm; Type 2 up to &lt;15 mm; Type 3 &gt;15 mm or deeper cone. Ranges overlap and are teaching values, not fixed prescriptions.</li><li>Q: Why is CO2 laser vaporization inappropriate if microinvasion is suspected? A: Vaporization destroys tissue and produces no specimen for histopathology; diagnostic excisional procedure required when invasion must be excluded.</li><li>Q: WHO technical temperature and time for thermal ablation? A: Minimum 100 degrees C for 20-30 seconds per application, with overlapping applications as needed to cover the whole TZ.</li><li>Q: Why is thermal coagulation called cold coagulation even though it uses heat? A: Cold coagulation is a historical name; the device uses a heated metallic probe at about 100 degrees C to produce coagulative necrosis; it is a hot ablative method, not cryotherapy.</li><li>Q: What does WHO 2014 suggest for histologically confirmed AIS: LEEP or cold-knife conization? A: WHO conditionally suggests cold-knife conization over LEEP, because an intact diagnostic specimen with interpretable margins is important to exclude occult invasive adenocarcinoma; ablation is inappropriate.</li><li>Q: Important complications of cervical conization? A: Haemorrhage, infection, cervical stenosis, cervical insufficiency and adverse obstetric outcomes including preterm birth; risk influenced by cone depth/volume and repeat excision.</li><li>Q: When does WHO recommend HPV DNA retesting after treatment for cervical precancer? A: At 12 months after treatment in its public-health pathway; a negative result permits return to the recommended routine screening interval.</li><li>Q: Does hysterectomy end surveillance after treatment for CIN2/3, HSIL or AIS? A: No. Under ASCCP guidance, HPV-based surveillance continues for at least 25 years after treatment, even if hysterectomy is performed, because vaginal HSIL/VAIN can still develop.</li></ol>
+<h3>E. Clinical vignette MCQs (source, with answers)</h3>
+<ol class="clinical-list"><li>42-year-old, biopsy CIN2; colposcopy Type 3 TZ with lesion extending into canal, upper limit not fully visible, no gross invasion. Most appropriate treatment? Answer C: Excisional assessment with LEEP/LLETZ or appropriate cone procedure. (Ablation requires full visualisation/coverage; Type 3 TZ upper limit unseen; excision supplies specimen and evaluates canal.)</li><li>Small, fully visible ectocervical CIN2 eligible for cryotherapy. Double-freeze schedule? Answer B: 3 minutes freeze, 5 minutes thaw, 3 minutes freeze. (Ice ball must cover lesion and extend beyond probe edge; remove probe only after complete thaw.)</li><li>During cryotherapy the probe does not cover entire lesion. Best action? Answer C: Do not proceed with incomplete cryotherapy; select appropriate alternative or refer. (Complete coverage essential; freezing vaginal wall causes injury and does not correct coverage.)</li><li>High-grade cytology, biopsy CIN1, unsatisfactory colposcopy, abnormal endocervical sampling. Why LEEP/LLETZ over ablation? Answer D: Provides excisional specimen for histology and margin assessment. (Removes TZ; discordant high-grade cytology, inadequate colposcopy and abnormal ECC are common reasons to choose excision.)</li><li>Trainee reads loop cutting ~35-55 W and ball coagulation ~40-60 W. Most accurate statement? Answer A: Device- and operator-dependent note-level examples, not universal prescriptions. (Output depends on generator, waveform, electrode size, tissue impedance and technique.)</li><li>36-year-old, histologically confirmed AIS, desires future fertility. Correct statement? Answer C: Diagnostic excisional procedure required to exclude invasion and assess margins; cold-knife conization often preferred. (Glandular disease may extend into canal with skip lesions; intact specimen needed; WHO conditionally suggests cold-knife over LEEP; ablation inappropriate.)</li><li>Programme adopts WHO technical guidance for thermal ablation. Which parameter set? Answer B: Minimum 100 degrees C for 20-30 seconds per application, with overlapping applications covering entire TZ. (Cryotherapy uses freezing temperatures instead.)</li><li>CIN3 with fully visible lesion, biopsy raises concern for possible microinvasion. Statement about CO2 laser vaporization? Answer D: Destroys tissue and provides no specimen; diagnostic excision required if microinvasion must be excluded. (Laser conization is different because it yields a specimen.)</li><li>29-year-old has deep repeat cervical cone for persistent CIN3. Most important complication to discuss for future pregnancy? Answer A: Cervical stenosis and increased risk of insufficiency/preterm birth, related to excision depth and repeat procedures. (Ovarian failure and ectopic pregnancy are not consequences; placenta accreta is not inevitable.)</li><li>48-year-old had total hysterectomy for CIN3 two years ago; asks whether vaginal surveillance can stop. Best answer reflecting ASCCP? Answer B: No; HPV-based surveillance continues at least 25 years after CIN2/3, even after hysterectomy. (High-grade precancer confers ongoing vaginal HSIL/VAIN risk; symptom-triggered evaluation does not replace scheduled surveillance.)</li></ol>
+<h3>F. Guideline evolution summary</h3>
+<ul class="clinical-list"><li>WHO 2014: treat CIN2+; cryotherapy or LEEP acceptable; LEEP preferred over cold-knife for CIN2+; cold-knife conization conditionally suggested for AIS; these preferences are not absolute contraindications.</li><li>WHO 2019: thermal ablation (reusable metallic probe ~100 degrees C, 20-40 s applications, multiple as needed); LLETZ, cryotherapy or thermal ablation all options in eligible CIN2+.</li><li>WHO 2021: ablation eligibility criteria (no invasion/glandular disease, fully visible TZ/lesion, no endocervical extension, Type 1 TZ); constrained Type 2 caveat.</li><li>WHO 2026: genotype-based programme algorithm; visual ablation eligibility assessment; eligible -&gt; cryotherapy/thermal ablation; others -&gt; LLETZ or cold-knife conization (if LLETZ unavailable); suspected cancer -&gt; diagnostic evaluation/biopsy/referral; HPV at one year.</li><li>Bhatla 2025: whole-pathway approach - eligibility, triage, treatment options, referral criteria, infrastructure, trained staff, quality assurance and feasible follow-up; screen-and-treat reduces loss to follow-up in resource-constrained programmes.</li><li>Evidence caveat: AIS preference for cold-knife conization rests on low/very low certainty evidence; clinical judgement and specimen adequacy still govern.</li></ul>
+<h3>END OF MODULE 10</h3>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<h4>Pathway 1 - Ablative versus excisional decision</h4>
+<h3>[SOURCE NOTE / CONSISTENT WITH SECTION 11]</h3>
+<pre class="diagram" aria-label="Clinical diagram">                 +---------------------------------------------+
+                 | Histology CIN2+ (or lesion requiring        |
+                 | treatment); review cytology + colposcopy    |
+                 +----------------------+----------------------+
+                                        |
+                                        v
+                 +---------------------------------------------+
+                 | Is invasive cancer suspected?               |
+                 | (atypical vessels, ulceration, exophytic    |
+                 | lesion, induration, cytology-histology      |
+                 | discordance, suspected microinvasion)       |
+                 +----------------------+----------------------+
+                                        |
+                       +----------------+----------------+
+                       | YES                              | NO
+                       v                                  v
+          +--------------------------+     +----------------------------------+
+          | EXCISION or BIOPSY +     |     | Is glandular disease suspected?  |
+          | REFERRAL; NEVER ABLATION |     | (AIS, AGC, positive endocervical |
+          +--------------------------+     | sampling, Type 3 TZ/canal lesion)|
+                                         +----------------+-----------------+
+                                                          |
+                                        +-----------------+-----------------+
+                                        | YES                               | NO
+                                        v                                   v
+                          +--------------------------+      +------------------------------+
+                          | Diagnostic EXCISION      |      | Is the whole lesion and TZ   |
+                          | (cold-knife cone often   |      | fully visible, Type 1 TZ,    |
+                          | preferred for AIS)       |      | no endocervical extension?   |
+                          +--------------------------+      +--------------+---------------+
+                                                                           |
+                                                          +----------------+----------------+
+                                                          | NO                               | YES
+                                                          v                                  v
+                                            +--------------------------+      +------------------------------+
+                                            | EXCISION or REFERRAL     |      | ABLATION ELIGIBLE?           |
+                                            | (LLETZ/cone; not routine |      | Confirm probe covers lesion  |
+                                            | ablation)                |      | and TZ; not pregnant         |
+                                            +--------------------------+      +--------------+---------------+
+                                                                                             |
+                                                                    +------------------------+------------------------+
+                                                                    |                                                 |
+                                                                    v                                                 v
+                                                     +---------------------------+                    +----------------------------+
+                                                     | Cryotherapy 3-5-3         |                    | Thermal ablation           |
+                                                     | or thermal ablation       |                    | (&gt;=100 C, 20-30 s/field,   |
+                                                     | (or laser vaporization)   |                    | overlapping)               |
+                                                     | Ice ball beyond probe     |                    | or CO2 laser vaporization  |
+                                                     +-------------+-------------+                    +-------------+--------------+
+                                                                   |                                                |
+                                                                   +--------------------+---------------------------+
+                                                                                        |
+                                                                                        v
+                                                                     HPV-based surveillance regardless of modality
+                                                                     (WHO: HPV at 12 months; ASCCP: 6, 18, 30 months
+                                                                      then 3-yearly for &gt;=25 years)</pre>
+<h4>Pathway 2 - Cryotherapy procedure (3-5-3)</h4>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<pre class="diagram" aria-label="Clinical diagram">   Confirm eligibility (CIN2+, Type 1 TZ, whole lesion visible,
+   no invasion/AIS, no endocervical extension, not pregnant)
+                         |
+                         v
+   Select largest flat probe covering entire lesion + TZ;
+   protect vaginal walls from contact
+                         |
+                         v
+   FREEZE 1: 3 minutes -&gt; ice ball extends beyond probe edge
+                         |
+                         v
+   THAW: 5 minutes (complete thaw)
+                         |
+                         v
+   FREEZE 2: 3 minutes -&gt; allow complete thaw before removing probe
+                         |
+                         v
+   Check haemostasis; counsel about cramping, watery/blood-stained
+   discharge; warn about fever, offensive discharge, heavy bleeding
+                         |
+                         v
+   Arrange HPV-based follow-up</pre>
+<p>Probe cannot cover whole lesion? -&gt; DO NOT PROCEED; choose excision or refer.</p>
+<h4>Pathway 3 - LEEP/LLETZ and cold-knife conization workflow</h4>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<h3>LEEP/LLETZ:</h3>
+<p>Assess (cytology, histology, TZ type, lesion extent; consent) -&gt; colposcopy map; choose largest loop fitting lesion/cervix -&gt; local anaesthetic + vasoconstrictor -&gt; excise TZ in single pass where possible -&gt; haemostasis (ball electrode/sutures; avoid excess thermal artefact) -&gt; orient, fix, send as ONE intact specimen with diagram -&gt; HPV surveillance + wound review</p>
+<p>Cold-knife cone (AIS / suspected microinvasion / Type 3 TZ / positive ECC): Assess canal length + lesion extent; consent for bleeding, stenosis, obstetric risk -&gt; traction sutures; vasoconstrictor; excise cone including whole TZ -&gt; mark orientation; keep intact; serial margin assessment -&gt; haemostasis (sutures/haemostatic agents) -&gt; endocervical sampling above excision bed (if not pregnant) -&gt; margins? NEGATIVE + negative endocervical sampling -&gt; fertility-sparing option ONLY with specialist counselling + strict long-term HPV surveillance -&gt; OR simple hysterectomy after childbearing</p>
+<h3>POSITIVE</h3>
+<p>-&gt; repeat excision if feasible; otherwise gynaecologic oncology for definitive management AIS with hysterectomy planned -&gt; STILL perform diagnostic excision first.</p>
+<h4>Pathway 4 - Post-treatment surveillance</h4>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<pre class="diagram" aria-label="Clinical diagram">   After treatment of CIN2/3 or AIS
+            |
+            +-- WHO programme: HPV DNA at 12 months
+            |        -&gt; negative: return to routine programme interval
+            |        -&gt; positive/abnormal: examine, colposcopy, biopsy
+            |
+            +-- ASCCP: HPV-based tests at 6, 18 and 30 months
+                     -&gt; after 3 negative tests: every 3 years for &gt;=25 years
+                     -&gt; continues even after hysterectomy for CIN2/3 or AIS
+            |
+            +-- Benign hysterectomy without CIN2+ -&gt; no routine vaginal screening
+            |
+            +-- Abnormal HPV/cytology or new symptoms -&gt; examination + colposcopy + biopsy</pre>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_10_CIN_Treatment_Modalities_Ablation_LEEP_Conization_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,12 +1,13 @@
 MODULE 29 — Bladder Pain Syndrome: RCOG GTG 70
 
-Source tag: Handwritten benign gynaecology revision (obygn pdf, pp. 37-38) • RCOG Green-top Guideline No. 70
+Source tag: Handwritten benign gynaecology revision (obygn pdf, pp. 37-38) - RCOG Green-top Guideline No. 70
 Module ID: pg-mod-29-bladder-pain-syndrome
 Weightage: Very High Yield
 
 ================================================================================
-01. TOPIC / INTRODUCTION
-================================================================================
+
+01. Topic / Clinical Overview
+==============================================================================
 
 Bladder pain syndrome (BPS), also discussed under the combined term interstitial
 cystitis/bladder pain syndrome (IC/BPS), is a chronic, burdensome condition
@@ -55,9 +56,39 @@ Key exam anchor: RCOG Green-top Guideline No. 70 addresses bladder pain
 syndrome; Green-top Guideline No. 48 addresses premenstrual syndrome (PMS). Do
 not exchange the two numbers [SOURCE NOTE].
 
-================================================================================
-02. DEFINITION
-================================================================================
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Management of Bladder Pain Syndrome (Green-top Guideline No. 70). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-bladder-pain-syndrome-green-top-guideline-no-70/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 Core clinical definition [SOURCE NOTE]
 BPS is a chronic condition characterised by pain, pressure or discomfort
@@ -111,9 +142,8 @@ A required pain-filling-voiding pattern is a useful clue rather than an absolute
 diagnostic criterion; pain relief by voiding is reported in about 90% of
 patients but is not required in every case [SOURCE NOTE].
 
-================================================================================
-03. INCIDENCE
-================================================================================
+03. Incidence
+==============================================================================
 
 Data limitation [SOURCE NOTE]: the source material for Module 29 does not provide a
 numerical incidence of BPS (new cases per population per year). The incidence
@@ -135,7 +165,7 @@ What can be said from the source content [SOURCE NOTE / CLINICAL EXPLANATION]:
   when quoting any epidemiological statement [CLINICAL EXPLANATION].
 - Incidence (new cases over a defined period) must be distinguished from
   prevalence (all existing cases at a point or period). This module does not
-  contain reliable data for either; see Section 04.
+  contain reliable data for either; see Section 4.
 
 Pregnancy/age/geographical variation: not specified in the source material. The
 condition is not a pregnancy-specific disease; the same principles of diagnosis
@@ -143,9 +173,8 @@ of exclusion and trauma-informed care apply if symptoms appear or worsen during
 pregnancy, with pregnancy test included when pregnancy is possible [SOURCE
 NOTE].
 
-================================================================================
-04. PREVALENCE
-================================================================================
+04. Prevalence
+==============================================================================
 
 Data limitation [SOURCE NOTE]: the source material does not report a prevalence
 figure for BPS in the general population or in any high-risk subgroup. No
@@ -165,15 +194,14 @@ What the source does establish [SOURCE NOTE / CLINICAL EXPLANATION]:
   whom BPS should be actively considered rather than diagnosed presumptively
   [CLINICAL EXPLANATION].
 - Prevalence (existing cases) must not be confused with incidence (new cases)
-  (see Section 03).
+  (see Section 3).
 
 To quote a precise prevalence in an examination or guideline, use the current
 RCOG GTG 70 text or a recognised epidemiological source and state the definition
 used; that verification is pending for this source material-derived rebuild.
 
-================================================================================
-05. RISK FACTORS
-================================================================================
+05. Risk Factors
+==============================================================================
 
 The source material frames risk around clinical associations and history features
 rather than quantified odds ratios. The following categories preserve those
@@ -224,11 +252,10 @@ NOTE; CLINICAL EXPLANATION].
 Mechanistic summary: risk accumulates through an interacting combination of
 peripheral bladder/urothelial sensitivity, central pain amplification, pelvic
 floor myofascial dysfunction, bowel comorbidity and psychological/sleep factors
-rather than a single cause (see Section 06) [CLINICAL EXPLANATION].
+rather than a single cause (see Section 6) [CLINICAL EXPLANATION].
 
-================================================================================
-06. PATHOPHYSIOLOGY
-================================================================================
+06. Pathophysiology
+==============================================================================
 
 The source material does not commit to one causal mechanism and explicitly states
 that overlapping pain-processing mechanisms may explain the coexistence of BPS
@@ -236,7 +263,7 @@ with other chronic pain conditions, without proving that the bladder is the
 only source of pain [SOURCE NOTE]. The pathophysiology is best understood as
 multifactorial [CLINICAL EXPLANATION]:
 
-Step 1 — Bladder pain generation and filling-related signalling
+Step 1 - Bladder pain generation and filling-related signalling
 - The cardinal feature is pain, pressure or discomfort perceived as bladder
   related. Pain commonly increases as the bladder fills and may improve
   temporarily after voiding; patients may void frequently to pre-empt or avoid
@@ -252,7 +279,7 @@ Step 1 — Bladder pain generation and filling-related signalling
   nonspecific findings that can occur in other conditions and may be absent in
   BPS [SOURCE NOTE; CLINICAL EXPLANATION].
 
-Step 2 — Central sensitisation and overlapping pain syndromes
+Step 2 - Central sensitisation and overlapping pain syndromes
 - Chronic nociceptive input from the bladder and pelvic floor can amplify pain
   processing in the spinal cord and brain (central sensitisation), producing
   hyperalgesia and allodynia beyond the bladder and explaining overlap with IBS,
@@ -263,7 +290,7 @@ Step 2 — Central sensitisation and overlapping pain syndromes
   trigger flares, forming a bidirectional pain-sleep-mood loop [SOURCE NOTE;
   CLINICAL EXPLANATION].
 
-Step 3 — Pelvic floor myofascial and bowel contributions
+Step 3 - Pelvic floor myofascial and bowel contributions
 - A hypertonic, tender pelvic floor with myofascial trigger points can produce
   dyspareunia, post-coital pain and pelvic pain that mimics or compounds
   bladder pain. Strengthening an already hypertonic floor with automatic Kegel
@@ -273,7 +300,7 @@ Step 3 — Pelvic floor myofascial and bowel contributions
   pathways and mechanical/autonomic interaction; bowel management is therefore
   part of the pain plan [SOURCE NOTE; CLINICAL EXPLANATION].
 
-Step 4 — Dietary and chemical triggers
+Step 4 - Dietary and chemical triggers
 - Caffeine, alcohol, carbonated drinks, citrus, acidic and spicy foods and
   artificial sweeteners may irritate the sensitised lower urinary tract and
   provoke flares in susceptible individuals; the effect is individual, so a
@@ -283,7 +310,7 @@ Step 4 — Dietary and chemical triggers
   neurogenic/central trigger effects rather than allergy [CLINICAL
   EXPLANATION].
 
-Step 5 — Chronicity, dysfunction and complications
+Step 5 - Chronicity, dysfunction and complications
 - Persistent pain drives frequent voiding, avoidance of intimacy, sleep
   fragmentation, anxiety/depression and reduced work/function; these become
   maintaining factors in a chronic pain cycle [SOURCE NOTE; CLINICAL
@@ -300,60 +327,8 @@ recurrent pain on filling with urgency/frequency -> central amplification,
 sleep/mood disturbance, avoidance behaviours -> chronic fluctuating pain
 syndrome with comorbidities [CLINICAL EXPLANATION].
 
-================================================================================
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-================================================================================
-
-There is no single staging or grading system in the source material that governs
-prognosis or management [SOURCE NOTE]. Two practical classification axes are
-used in this module.
-
-Axis 1 — Duration/definition framework (never mix them) [SOURCE NOTE]
-
-    +------------------+-------------------------------------+-----------------------+
-    | Framework        | Criterion                           | Implication           |
-    +------------------+-------------------------------------+-----------------------+
-    | AUA              | Symptoms >6 weeks                   | Broader, earlier      |
-    |                  |                                     | threshold             |
-    | ESSIC            | Chronic bladder-related pain        | Strict chronicity     |
-    |                  | >=6 months                          | criterion             |
-    | Source notes     | Range >6 weeks to several months    | Use a duration range  |
-    +------------------+-------------------------------------+-----------------------+
-
-Axis 2 — Cystoscopic phenotype (when cystoscopy is performed) [SOURCE NOTE]
-
-    +---------------------+------------------------------------------------------+
-    | Phenotype / finding | Significance                                         |
-    +---------------------+------------------------------------------------------+
-    | Hunner lesion       | A recognised cystoscopic phenotype that may guide    |
-    |                     | treatment; cystoscopic treatment may help this       |
-    |                     | phenotype. Not present in all patients.               |
-    | Glomerulations      | Nonspecific; their absence does NOT exclude BPS;     |
-    |                     | they should not be used to "diagnose" BPS.           |
-    | Normal/nonspecific  | Does not exclude BPS; diagnosis remains clinical     |
-    | findings            | and of exclusion.                                     |
-    +---------------------+------------------------------------------------------+
-
-Important principles:
-- Cystoscopy is selective, not mandatory at the initial assessment. Indications
-  include diagnostic uncertainty, haematuria, suspected Hunner lesion,
-  treatment planning or exclusion of other pathology [SOURCE NOTE].
-- Biopsy is reserved for suspicious lesions or another specific indication,
-  not for routine confirmation of BPS [SOURCE NOTE].
-- There is no single cystoscopic finding (including glomerulations) that
-  confirms every case [SOURCE NOTE].
-
-Related but distinct categories to avoid confusing with BPS:
-- Uncomplicated overactive bladder: urgency/frequency without primary pain.
-- Recurrent bacterial UTI: positive cultures, usually responds to appropriate
-  antimicrobials; recurrent culture-positive infection should prompt
-  reevaluation.
-- Other pelvic pain sources: endometriosis, vulvodynia, pelvic floor myofascial
-  pain, IBS and genitourinary syndrome of menopause [SOURCE NOTE].
-
-================================================================================
-08. CLINICAL FEATURES
-================================================================================
+07. Clinical Features
+==============================================================================
 
 Typical presentation [SOURCE NOTE]
 - Pain, pressure or discomfort perceived to be bladder related, felt in the
@@ -418,9 +393,8 @@ bladder or ureteric stone, bladder malignancy, overactive bladder, urethral
 diverticulum, endometriosis, vulvodynia, pelvic floor myofascial pain,
 genitourinary syndrome of menopause and IBS.
 
-================================================================================
-09. DIAGNOSIS
-================================================================================
+08. Diagnosis
+==============================================================================
 
 Diagnostic principles
 BPS is a clinical diagnosis of exclusion requiring (1) a characteristic
@@ -514,9 +488,58 @@ cause is found -> diagnose BPS and begin multimodal management. If diagnosis is
 uncertain, haematuria persists, Hunner lesion is suspected, or disease is
 severe/refractory -> refer for cystoscopy/specialist assessment [SOURCE NOTE].
 
-================================================================================
-10. LABORATORY / INVESTIGATIONS
-================================================================================
+08.1 Classification, grading and staging
+----------------------------------------
+
+There is no single staging or grading system in the source material that governs
+prognosis or management [SOURCE NOTE]. Two practical classification axes are
+used in this module.
+
+Axis 1 - Duration/definition framework (never mix them) [SOURCE NOTE]
+
+    +------------------+-------------------------------------+-----------------------+
+    | Framework        | Criterion                           | Implication           |
+    +------------------+-------------------------------------+-----------------------+
+    | AUA              | Symptoms >6 weeks                   | Broader, earlier      |
+    |                  |                                     | threshold             |
+    | ESSIC            | Chronic bladder-related pain        | Strict chronicity     |
+    |                  | >=6 months                          | criterion             |
+    | Source notes     | Range >6 weeks to several months    | Use a duration range  |
+    +------------------+-------------------------------------+-----------------------+
+
+Axis 2 - Cystoscopic phenotype (when cystoscopy is performed) [SOURCE NOTE]
+
+    +---------------------+------------------------------------------------------+
+    | Phenotype / finding | Significance                                         |
+    +---------------------+------------------------------------------------------+
+    | Hunner lesion       | A recognised cystoscopic phenotype that may guide    |
+    |                     | treatment; cystoscopic treatment may help this       |
+    |                     | phenotype. Not present in all patients.               |
+    | Glomerulations      | Nonspecific; their absence does NOT exclude BPS;     |
+    |                     | they should not be used to "diagnose" BPS.           |
+    | Normal/nonspecific  | Does not exclude BPS; diagnosis remains clinical     |
+    | findings            | and of exclusion.                                     |
+    +---------------------+------------------------------------------------------+
+
+Important principles:
+- Cystoscopy is selective, not mandatory at the initial assessment. Indications
+  include diagnostic uncertainty, haematuria, suspected Hunner lesion,
+  treatment planning or exclusion of other pathology [SOURCE NOTE].
+- Biopsy is reserved for suspicious lesions or another specific indication,
+  not for routine confirmation of BPS [SOURCE NOTE].
+- There is no single cystoscopic finding (including glomerulations) that
+  confirms every case [SOURCE NOTE].
+
+Related but distinct categories to avoid confusing with BPS:
+- Uncomplicated overactive bladder: urgency/frequency without primary pain.
+- Recurrent bacterial UTI: positive cultures, usually responds to appropriate
+  antimicrobials; recurrent culture-positive infection should prompt
+  reevaluation.
+- Other pelvic pain sources: endometriosis, vulvodynia, pelvic floor myofascial
+  pain, IBS and genitourinary syndrome of menopause [SOURCE NOTE].
+
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial / bedside
 1. Urinalysis and urine culture [SOURCE NOTE]
@@ -604,9 +627,8 @@ Investigation summary table [SOURCE NOTE]
     | Glomerulations         | Nonspecific; absence does not exclude BPS      |
     +------------------------+------------------------------------------------+
 
-================================================================================
-11. MANAGEMENT
-================================================================================
+10. Management
+==============================================================================
 
 Overarching principles [SOURCE NOTE]
 There is no single curative treatment for all patients. Set goals around pain
@@ -615,7 +637,7 @@ decision-making; review response over time. Management is stepwise, multimodal
 and individualised, and must not treat only the bladder while missing
 comorbidities.
 
-11.1 Education, self-care and trigger modification [SOURCE NOTE]
+10.1 Education, self-care and trigger modification [SOURCE NOTE]
 - Education: explain that symptoms fluctuate and several mechanisms may
   contribute; explain it is a chronic pain syndrome, not an active infection,
   and that no single cure exists.
@@ -629,13 +651,13 @@ comorbidities.
   when bladder filling causes severe pain.
 - Bowel: manage constipation and bowel comorbidity (IBS).
 
-11.2 Pelvic floor physiotherapy [SOURCE NOTE]
+10.2 Pelvic floor physiotherapy [SOURCE NOTE]
 - Assess for hypertonicity, tenderness and trigger points.
 - Use myofascial release, relaxation and down-training.
 - Avoid automatic Kegel strengthening: repeated strengthening may worsen pain
   in a hypertonic pelvic floor. Assess first.
 
-11.3 Pain and mood [SOURCE NOTE]
+10.3 Pain and mood [SOURCE NOTE]
 - Simple analgesia or anti-inflammatory medication when safe.
 - Consider neuropathic pain strategies for burning/central sensitisation under
   supervision.
@@ -644,7 +666,7 @@ comorbidities.
 - Provide psychological support where distress is substantial; it is an adjunct
   to, not a replacement for, physical assessment.
 
-11.4 Oral therapies [SOURCE NOTE]
+10.4 Oral therapies [SOURCE NOTE]
 Options may include amitriptyline, hydroxyzine, cimetidine or pentosan
 polysulfate depending on guideline, availability and patient profile. Specific
 doses, titration schedules and durations are NOT provided in the source material;
@@ -671,7 +693,7 @@ EXPLANATION].
   exposure and eye monitoring; watch for visual symptoms and refer for
   ophthalmic assessment if concerned. Do not ignore eye safety [SOURCE NOTE].
 
-11.5 Intravesical and cystoscopic options [SOURCE NOTE]
+10.5 Intravesical and cystoscopic options [SOURCE NOTE]
 - Intravesical: selected patients may receive lidocaine, heparin,
   dimethyl sulfoxide (DMSO) or other local treatments depending on
   availability and guideline.
@@ -680,18 +702,18 @@ EXPLANATION].
 - These options require appropriate specialist/urogynaecology/urology setting
   and counselling; they are not first-line for every patient.
 
-11.6 Invasive / specialist options [SOURCE NOTE]
+10.6 Invasive / specialist options [SOURCE NOTE]
 - Neuromodulation, botulinum toxin and other approaches are reserved for
   selected refractory patients with specialist counselling.
 - Refer when symptoms are severe/refractory or when Hunner lesion/invasive
   treatment is being considered.
 
-11.7 Comorbidity-directed care [SOURCE NOTE]
+10.7 Comorbidity-directed care [SOURCE NOTE]
 Manage IBS, endometriosis, vulvodynia/pelvic floor pain and fibromyalgia with
 appropriate specialist input. Coexisting conditions may contribute to pain;
 coexistence does not prove the bladder is the only source.
 
-11.8 Special situations
+10.8 Special situations
 - Pregnancy: diagnosis and management follow the same principles; pregnancy
   test when pregnancy is possible and avoid unsafe drug choices; involve
   obstetrics if pregnant. Specific pregnancy dosing is not provided in the
@@ -702,7 +724,7 @@ coexistence does not prove the bladder is the only source.
 - Postoperative/pelvic floor myofascial pain: assess trigger points and
   address hypertonicity rather than strengthening.
 
-11.9 Escalation and referral [SOURCE NOTE]
+10.9 Escalation and referral [SOURCE NOTE]
 Refer to urology/urogynaecology when: diagnosis is uncertain; haematuria or
 structural pathology is suspected; symptoms are severe or refractory; Hunner
 lesion is suspected; invasive treatment is being considered. Coordinate
@@ -727,113 +749,8 @@ Summary of stepwise management table [SOURCE NOTE]
     |                          | specialist options                              |
     +--------------------------+------------------------------------------------+
 
-================================================================================
-12. MANAGEMENT FLOWCHART
-================================================================================
-
-PATHWAY A — DIAGNOSTIC APPROACH TO SUSPECTED BPS
-
-    [ Suprapubic/pelvic/urethral/perineal pain or pressure
-      related to bladder filling + frequency/urgency/nocturia ]
-                                  |
-                                  v
-    [ Duration meets chosen framework?
-      AUA >6 weeks  OR  ESSIC >=6 months ] ----- NO ----> Reassess / observe;
-                                  |                       document framework
-                                 YES
-                                  v
-    [ Urinalysis + urine culture ]
-             |                                   |
-        Positive / infection treated ------> Reassess after treatment
-             |                                   |
-        Negative and symptoms persist            +--> Recurrent positive cultures?
-             v                                            YES -> evaluate other
-    [ Any red flag? ]                                             pathology/refer
-      - Visible or persistent microscopic haematuria?         NO
-      - Fever, weight loss, new mass?
-      - New neurological symptoms?
-             |                         |
-            YES                       NO
-             v                         v
-    [ Evaluate haematuria /      [ Consider STI testing, pregnancy test,
-      malignancy / structural      cytology if indicated, ultrasound if
-      cause; REFER appropriately ] stones/obstruction/mass suspected ]
-             |                         |
-             +-----------+-------------+
-                         v
-    [ Alternative cause found? ] -- YES --> Treat cause; reassess
-                         |
-                        NO
-                         v
-    [ Diagnosis of BPS (clinical, diagnosis of exclusion);
-      document framework used ]
-                         |
-                         v
-    [ Cystoscopy needed now? ] -- NO --> Start stepwise multimodal care
-                         |                (Pathway B)
-                        YES (uncertainty, haematuria, suspected Hunner,
-                             treatment planning, excluding other pathology)
-                         v
-    [ Cystoscopy: Hunner lesion? glomerulations? suspicious lesion? ]
-      - Glomerulations: nonspecific; do NOT use alone to diagnose/exclude
-      - Suspicious lesion: biopsy
-      - Hunner lesion: recognise phenotype; may guide treatment ]
-
-PATHWAY B — STEPWISE MULTIMODAL MANAGEMENT
-
-    [ Confirm BPS diagnosis; set goals: pain, urinary function,
-      sleep, quality of life; shared decision-making ]
-                                  |
-                                  v
-    [ Step 1: Education + bladder/voiding diary + fluid balance
-      + trial single trigger reductions + bowel care ]
-                                  |
-                                  v
-    [ Step 2: Assess pelvic floor -> hypertonic/tender?
-      YES -> physiotherapy: myofascial release, relaxation, down-training
-      NO / not applicable -> pelvic floor assessment still advised
-      (AVOID automatic Kegels in a hypertonic painful floor) ]
-                                  |
-                                  v
-    [ Step 3: Pain/mood/sleep]
-      - Simple analgesia/anti-inflammatory if safe
-      - Burning/central sensitisation -> neuropathic strategy under supervision
-      - Treat sleep/mood disturbance; psychological support if substantial
-      - Avoid long-term opioid escalation where possible ]
-                                  |
-                                  v
-    [ Adequate response? ] -- YES --> Review periodically; maintain and
-                         |           monitor medication effects/goals
-                        NO
-                         v
-    [ Step 4: Consider oral therapy by guideline/profile
-      amitriptyline OR hydroxyzine OR cimetidine OR pentosan polysulfate ]
-      - Amitriptyline: sedation, dry mouth, constipation
-      - Hydroxyzine: sedation
-      - Cimetidine: drug interactions
-      - Pentosan polysulfate: pigmentary maculopathy risk -> discuss benefit,
-        cumulative exposure, eye monitoring
-                                  |
-                                  v
-    [ Symptom control and tolerance adequate? ] -- YES --> Continue; review
-                         |                                 regularly
-                        NO / severe / refractory
-                         v
-    [ Step 5: Specialist / urogynaecology / urology referral +/- cystoscopy ]
-      - Hunner lesion? -> cystoscopic treatment
-      - Consider intravesical lidocaine, heparin, DMSO (selected)
-      - Refractory: neuromodulation, botulinum toxin, other specialist options
-      - Comorbidity-directed care: IBS, endometriosis, vulvodynia,
-        pelvic floor pain, fibromyalgia
-                                  |
-                                  v
-    [ Red flag develops at ANY stage: haematuria, fever, weight loss,
-      new mass, recurrent culture-positive infection, new neurological
-      symptoms ] ---> STOP attributing to BPS; RE-EVALUATE and REFER ]
-
-================================================================================
-13. COMPLICATIONS AND PROGNOSIS
-================================================================================
+10.10 Complications and prognosis
+---------------------------------
 
 Disease course and prognosis [SOURCE NOTE / CLINICAL EXPLANATION]
 - BPS is a chronic condition with a fluctuating course; symptoms can vary with
@@ -875,9 +792,8 @@ Prevention of key complications [SOURCE NOTE]
 - Address psychological distress with support as an adjunct to physical care.
 - Reconsider diagnosis if red flags appear.
 
-================================================================================
-14. FOLLOW-UP AND COUNSELLING
-================================================================================
+10.11 Follow-up and counselling
+-------------------------------
 
 Follow-up review [SOURCE NOTE]
 Review the symptom/voiding diary, urinary frequency, pain, sleep, medication
@@ -930,11 +846,10 @@ Counselling points [SOURCE NOTE / CLINICAL EXPLANATION]
 - Long-term surveillance: no defined cure test; monitor symptoms and red flags,
   and coordinate comorbidity care (IBS, endometriosis, vulvodynia, fibromyalgia).
 
-================================================================================
-15. HIGH-YIELD REVISION
-================================================================================
+10.12 High-yield revision, rapid recall and MCQs
+------------------------------------------------
 
-15.1 GOLDEN RULES [SOURCE NOTE]
+10.13 GOLDEN RULES [SOURCE NOTE]
 1. BPS is bladder-related pain/pressure with lower urinary tract symptoms and
    no infection or other adequate cause.
 2. AUA duration is often more than 6 weeks; ESSIC uses at least 6 months.
@@ -966,7 +881,7 @@ Additional management pearls [SOURCE NOTE]
 - Do not escalate long-term opioids.
 - Psychological support is adjunct, not a replacement for physical assessment.
 
-15.2 EXAMINER TRAPS [SOURCE NOTE]
+10.14 EXAMINER TRAPS [SOURCE NOTE]
 - Quoting one universal duration criterion (AUA >6 weeks vs ESSIC >=6 months);
   always state the framework.
 - Calling every culture-negative dysuria BPS without excluding other causes.
@@ -991,7 +906,7 @@ Additional management pearls [SOURCE NOTE]
   delaying referral for refractory symptoms.
 - RCOG Green-top numbers: GTG 70 = BPS, GTG 48 = PMS.
 
-15.3 KEY NUMBERS AND CUTOFFS [SOURCE NOTE]
+10.15 KEY NUMBERS AND CUTOFFS [SOURCE NOTE]
 
     +-------------------------------------+---------------------------------------+
     | Item                                | Value / statement                     |
@@ -1010,7 +925,7 @@ No drug doses are stated in the source material for amitriptyline, hydroxyzine,
 cimetidine or pentosan polysulfate; use the current formulary and do not invent
 doses.
 
-15.4 QUICK COMPARISON [SOURCE NOTE]
+10.16 QUICK COMPARISON [SOURCE NOTE]
 
     +---------------------------+--------------------------------+---------------------------+
     | Feature                   | BPS                            | Uncomplicated OAB         |
@@ -1023,7 +938,7 @@ doses.
     | Cystoscopy                | Selective                      | Not for primary diagnosis |
     +---------------------------+--------------------------------+---------------------------+
 
-15.5 RAPID-RECALL FLASHCARDS (15) [SOURCE NOTE]
+10.17 RAPID-RECALL FLASHCARDS (15) [SOURCE NOTE]
 1. Q: Define bladder pain syndrome.
    A: A chronic condition with pain, pressure or discomfort perceived to be
    related to the urinary bladder, usually with urgency and frequency, in the
@@ -1080,7 +995,7 @@ doses.
 15. Q: Which RCOG Green-top guideline numbers cover BPS and PMS?
     A: GTG No. 70 = bladder pain syndrome; GTG No. 48 = premenstrual syndrome.
 
-15.6 CLINICAL VIGNETTE MCQs (10) [SOURCE NOTE]
+10.18 CLINICAL VIGNETTE MCQs (10) [SOURCE NOTE]
 1. A 32-year-old woman has 8 weeks of suprapubic pain that worsens with
    bladder filling and improves after voiding, with frequency and urgency.
    Urine culture is negative. Most likely diagnosis?
@@ -1150,3 +1065,106 @@ doses.
     Answer: B. Management is stepwise and multimodal, including education,
     self-management, pelvic floor physiotherapy, pain strategies, selected oral
     or intravesical therapies and comorbidity-directed care.
+
+11. Management Flowchart
+==============================================================================
+
+PATHWAY A - DIAGNOSTIC APPROACH TO SUSPECTED BPS
+
+    [ Suprapubic/pelvic/urethral/perineal pain or pressure
+      related to bladder filling + frequency/urgency/nocturia ]
+                                  |
+                                  v
+    [ Duration meets chosen framework?
+      AUA >6 weeks  OR  ESSIC >=6 months ] ----- NO ----> Reassess / observe;
+                                  |                       document framework
+                                 YES
+                                  v
+    [ Urinalysis + urine culture ]
+             |                                   |
+        Positive / infection treated ------> Reassess after treatment
+             |                                   |
+        Negative and symptoms persist            +--> Recurrent positive cultures?
+             v                                            YES -> evaluate other
+    [ Any red flag? ]                                             pathology/refer
+      - Visible or persistent microscopic haematuria?         NO
+      - Fever, weight loss, new mass?
+      - New neurological symptoms?
+             |                         |
+            YES                       NO
+             v                         v
+    [ Evaluate haematuria /      [ Consider STI testing, pregnancy test,
+      malignancy / structural      cytology if indicated, ultrasound if
+      cause; REFER appropriately ] stones/obstruction/mass suspected ]
+             |                         |
+             +-----------+-------------+
+                         v
+    [ Alternative cause found? ] -- YES --> Treat cause; reassess
+                         |
+                        NO
+                         v
+    [ Diagnosis of BPS (clinical, diagnosis of exclusion);
+      document framework used ]
+                         |
+                         v
+    [ Cystoscopy needed now? ] -- NO --> Start stepwise multimodal care
+                         |                (Pathway B)
+                        YES (uncertainty, haematuria, suspected Hunner,
+                             treatment planning, excluding other pathology)
+                         v
+    [ Cystoscopy: Hunner lesion? glomerulations? suspicious lesion? ]
+      - Glomerulations: nonspecific; do NOT use alone to diagnose/exclude
+      - Suspicious lesion: biopsy
+      - Hunner lesion: recognise phenotype; may guide treatment ]
+
+PATHWAY B - STEPWISE MULTIMODAL MANAGEMENT
+
+    [ Confirm BPS diagnosis; set goals: pain, urinary function,
+      sleep, quality of life; shared decision-making ]
+                                  |
+                                  v
+    [ Step 1: Education + bladder/voiding diary + fluid balance
+      + trial single trigger reductions + bowel care ]
+                                  |
+                                  v
+    [ Step 2: Assess pelvic floor -> hypertonic/tender?
+      YES -> physiotherapy: myofascial release, relaxation, down-training
+      NO / not applicable -> pelvic floor assessment still advised
+      (AVOID automatic Kegels in a hypertonic painful floor) ]
+                                  |
+                                  v
+    [ Step 3: Pain/mood/sleep]
+      - Simple analgesia/anti-inflammatory if safe
+      - Burning/central sensitisation -> neuropathic strategy under supervision
+      - Treat sleep/mood disturbance; psychological support if substantial
+      - Avoid long-term opioid escalation where possible ]
+                                  |
+                                  v
+    [ Adequate response? ] -- YES --> Review periodically; maintain and
+                         |           monitor medication effects/goals
+                        NO
+                         v
+    [ Step 4: Consider oral therapy by guideline/profile
+      amitriptyline OR hydroxyzine OR cimetidine OR pentosan polysulfate ]
+      - Amitriptyline: sedation, dry mouth, constipation
+      - Hydroxyzine: sedation
+      - Cimetidine: drug interactions
+      - Pentosan polysulfate: pigmentary maculopathy risk -> discuss benefit,
+        cumulative exposure, eye monitoring
+                                  |
+                                  v
+    [ Symptom control and tolerance adequate? ] -- YES --> Continue; review
+                         |                                 regularly
+                        NO / severe / refractory
+                         v
+    [ Step 5: Specialist / urogynaecology / urology referral +/- cystoscopy ]
+      - Hunner lesion? -> cystoscopic treatment
+      - Consider intravesical lidocaine, heparin, DMSO (selected)
+      - Refractory: neuromodulation, botulinum toxin, other specialist options
+      - Comorbidity-directed care: IBS, endometriosis, vulvodynia,
+        pelvic floor pain, fibromyalgia
+                                  |
+                                  v
+    [ Red flag develops at ANY stage: haematuria, fever, weight loss,
+      new mass, recurrent culture-positive infection, new neurological
+      symptoms ] ---> STOP attributing to BPS; RE-EVALUATE and REFER ]

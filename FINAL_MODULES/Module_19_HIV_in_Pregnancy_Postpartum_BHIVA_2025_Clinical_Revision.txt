@@ -4,7 +4,8 @@ Source and tag convention
 [SOURCE NOTE] This document is rebuilt from the existing clinical module corpus, which follows the BHIVA guidelines on the management of HIV in pregnancy and the postpartum period 2025 (HIV Medicine 2025;26:1757-1880) as represented in the source material. It is a corpus-derived rebuild; independent live guideline verification is pending.
 [SOURCE NOTE] Facts preserved from the source module are marked [SOURCE NOTE]. Added organizational or established clinical explanation is marked [CLINICAL EXPLANATION]. Where the source material gives no reliable figure, the gap is stated explicitly and no statistic can therefore be quoted.
 
-01. TOPIC / INTRODUCTION
+01. Topic / Clinical Overview
+==============================================================================
 
 Full topic: HIV in pregnancy and the postpartum period, following the BHIVA 2025 guideline.
 
@@ -12,7 +13,7 @@ Full topic: HIV in pregnancy and the postpartum period, following the BHIVA 2025
 
 [SOURCE NOTE] The prevention package has several components: suppressive antiretroviral therapy (ART), an appropriately planned mode and timing of birth, intrapartum antiretroviral cover when indicated, neonatal postnatal prophylaxis matched to risk, an informed infant-feeding decision, and continued maternal ART and HIV care after birth.
 
-[CLINICAL EXPLANATION] This is a high-yield integrated obstetric–infectious disease topic because management changes at every stage: ART selection and monitoring in pregnancy, interpretation of the 36-week viral load for mode of birth, a separate higher threshold for intrapartum intravenous zidovudine, time-critical neonatal prophylaxis, and a shared infant-feeding decision where undetectable viral load is not a guarantee against breastmilk transmission. Care is delivered by a multidisciplinary team (MDT) with written communication to the delivery unit.
+[CLINICAL EXPLANATION] This is a high-yield integrated obstetric-infectious disease topic because management changes at every stage: ART selection and monitoring in pregnancy, interpretation of the 36-week viral load for mode of birth, a separate higher threshold for intrapartum intravenous zidovudine, time-critical neonatal prophylaxis, and a shared infant-feeding decision where undetectable viral load is not a guarantee against breastmilk transmission. Care is delivered by a multidisciplinary team (MDT) with written communication to the delivery unit.
 
 [SOURCE NOTE] Main clinical objectives:
 1. Maintain maternal health with lifelong combination ART.
@@ -26,7 +27,42 @@ Full topic: HIV in pregnancy and the postpartum period, following the BHIVA 2025
 
 [SOURCE NOTE] Evidence base: BHIVA guidelines on the management of HIV in pregnancy and the postpartum period 2025 (HIV Medicine 2025;26:1757-1880), as represented in the existing source module. This rebuild preserves the source facts; independent live guideline verification is pending.
 
-02. DEFINITION
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. HIV in Pregnancy, Management (Green-top Guideline No. 39). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/hiv-in-pregnancy-management-green-top-guideline-no-39/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+2. BHIVA guidelines on the management of HIV in pregnancy and the postpartum period 2025. (HIV Med, 2025). Europe PMC PMID 41201115; DOI 10.1111/hiv.70091. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41201115&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] HIV: human immunodeficiency virus; in this module the focus is confirmed maternal HIV infection in pregnancy and the postpartum period.
 [SOURCE NOTE] Vertical transmission: mother-to-child transmission, which may occur in utero, during labour and delivery, and postnatally through breastmilk.
@@ -53,20 +89,23 @@ Full topic: HIV in pregnancy and the postpartum period, following the BHIVA 2025
 - Formula versus breast feeding: formula removes postnatal transmission risk; breast feeding on suppressive ART is low risk but not zero.
 - HBV-active drugs: tenofovir plus lamivudine or emtricitabine are two HBV-active agents; lamivudine or emtricitabine alone is inadequate for HBV.
 
-03. INCIDENCE
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source material does not provide numerical incidence rates for maternal HIV in pregnancy, vertical HIV transmission, preterm birth, or neonatal HIV infection. No incidence figures are therefore quoted. This is a stated data limitation.
 
 [SOURCE NOTE] What the source does establish qualitatively is that vertical transmission can occur in utero, during labour and delivery, and postnatally through breastmilk, and that suppression below 50 copies/mL is associated with a very low risk of intrapartum transmission when ART is taken effectively.
 [CLINICAL EXPLANATION] Incidence of transmission should not be inferred from the viral-load bands, which are management thresholds rather than measured transmission rates. No transmission percentages by viral-load band are supplied in the source material.
 
-04. PREVALENCE
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] The source material provides no prevalence figures for HIV among pregnant people, no prevalence of HIV/HBV co-infection, and no prevalence of antiretroviral resistance. These are stated data limitations.
 
 [CLINICAL EXPLANATION] Prevalence and incidence are distinct: prevalence would describe the proportion of pregnant people living with HIV in a population, whereas incidence would describe new infections during pregnancy. The source module is a management pathway and does not quantify either. Do not present the 10-week or 6-week low-risk criteria as prevalence estimates.
 
-05. RISK FACTORS
+05. Risk Factors
+==============================================================================
 
 [SOURCE NOTE] The following risk factors for vertical transmission and for failure of low-risk classification are supported by the source material.
 
@@ -78,7 +117,7 @@ A. Maternal virological and treatment factors
 - Suboptimal adherence, access barriers, mental health difficulties or social circumstances affecting adherence.
 - Recent ART initiation, uncertain adherence or a rising viral-load trajectory.
 - Resistance to antiretroviral drugs, including integrase resistance where relevant.
-- Baseline viral load above 100,000 copies/mL or CD4 below 200 cells/mm³, which are settings for especially early ART initiation.
+- Baseline viral load above 100,000 copies/mL or CD4 below 200 cells/mm^3, which are settings for especially early ART initiation.
 - Poor virological response: a fall of less than 1 log at 4 weeks, or failure to suppress below 200 copies/mL.
 
 B. Obstetric and intrapartum factors
@@ -111,7 +150,8 @@ D. Protective factors and risk reduction
 
 [SOURCE NOTE] Data limitation: the source material does not supply adjusted odds ratios or transmission rates for individual risk factors.
 
-06. PATHOPHYSIOLOGY
+06. Pathophysiology
+==============================================================================
 
 [CLINICAL EXPLANATION] Stepwise mechanisms:
 1. HIV infection and viraemia: HIV is a retrovirus that infects CD4-bearing cells. Untreated infection produces plasma HIV RNA (viral load), which reflects circulating virus and correlates with transmission risk. Plasma HIV RNA is the key quantitative marker used to plan mode of birth and prophylaxis.
@@ -124,9 +164,88 @@ D. Protective factors and risk reduction
 8. HIV/HBV co-infection: both viruses require active drugs. Tenofovir plus lamivudine or emtricitabine provides two HBV-active agents. Using lamivudine or emtricitabine alone as the only HBV-active drug risks HBV resistance. Stopping HBV-active drugs abruptly can cause HBV rebound and hepatic flare.
 9. Immune reconstitution and hepatotoxicity: starting ART can be followed by immune reconstitution inflammatory syndrome (IRIS) or drug-related hepatotoxicity, particularly in co-infection; liver function is checked 2 to 4 weeks after starting or switching ART and at routine antenatal visits, and at 2 and 4 weeks in HBV co-infection.
 
-[SOURCE NOTE] The source material does not provide detailed immunological data, CD4 thresholds beyond those used for monitoring and initiation (baseline CD4 below 200 cells/mm³, repeat when below 350 cells/mm³), or transmission rates by exposure route.
+[SOURCE NOTE] The source material does not provide detailed immunological data, CD4 thresholds beyond those used for monitoring and initiation (baseline CD4 below 200 cells/mm^3, repeat when below 350 cells/mm^3), or transmission rates by exposure route.
 
-07. CLASSIFICATION / TYPES / GRADING / STAGING
+07. Clinical Features
+==============================================================================
+
+A. Maternal features
+[SOURCE NOTE] Many pregnant people with HIV are asymptomatic and are identified through antenatal HIV testing. The first assessment establishes whether HIV is newly diagnosed in pregnancy or known before conception, ART history, adherence, co-infections and obstetric history.
+[SOURCE NOTE] Symptoms and signs that should prompt assessment include: missed ART doses, access barriers, mental health difficulties, social circumstances or safeguarding needs; features of advanced HIV or opportunistic infection; and liver-related symptoms in HBV co-infection.
+[CLINICAL EXPLANATION] Established clinical features of acute HIV seroconversion include fever, sore throat, lymphadenopathy, rash, myalgia and fatigue, though many infections are asymptomatic. Advanced HIV may present with weight loss, chronic diarrhoea, oral candidiasis, tuberculosis, pneumocystis pneumonia, cytomegalovirus disease, toxoplasmosis or other opportunistic infections. Pregnancy itself does not produce specific HIV signs; the diagnosis is serological. Antiretroviral adverse effects include nausea and vomiting (especially early in pregnancy, which may prevent reliable ART), weight gain with tenofovir alafenamide, and renal or bone concerns with tenofovir disoproxil.
+
+B. Obstetric and intrapartum features
+[SOURCE NOTE] Clinical warning features include:
+- preterm labour before 37 weeks;
+- rupture of membranes at term or preterm;
+- a rising viral load or viral load above 50 copies/mL;
+- new or worsening adherence difficulties;
+- unknown viral load at presentation in labour or with ruptured membranes;
+- suspected intra-amniotic infection or maternal sepsis, which requires prompt assessment and treatment.
+[CLINICAL EXPLANATION] Chorioamnionitis may present with maternal fever, uterine tenderness, fetal tachycardia and abnormal liquor. The source does not list specific maternal symptoms of HIV in labour beyond these obstetric warning features.
+
+C. Fetal and neonatal features
+[SOURCE NOTE] Most infants born to mothers with HIV are well at birth. A positive infant PCR indicates infection, not prophylaxis failure; it requires urgent specialist paediatric HIV referral for confirmatory testing and full treatment.
+[CLINICAL EXPLANATION] Neonatal HIV infection may be asymptomatic initially; when symptomatic, features are non-specific and may include failure to thrive, recurrent infection, lymphadenopathy, hepatosplenomegaly, developmental delay or opportunistic infection. Because clinical features are unreliable, diagnosis depends on virological testing at the scheduled time points. Report poor feeding, lethargy, respiratory distress or other neonatal illness promptly.
+
+D. HIV/HBV co-infection features
+[SOURCE NOTE] Check HBV DNA, HBeAg, liver tests and disease stage. Repeat liver function tests at 2 and 4 weeks after starting ART to detect hepatotoxicity or immune reconstitution inflammatory syndrome. Monitor for hepatitis flare, particularly if HBV-active treatment is interrupted or stopped.
+[CLINICAL EXPLANATION] Features of hepatitis flare include fatigue, nausea, right upper quadrant pain, jaundice and rising transaminases; some flares are asymptomatic and detected only on liver tests.
+
+E. Emergency warning signs
+- Maternal: labour or ruptured membranes with unknown or high viral load; suspected sepsis/chorioamnionitis; severe hepatotoxicity or HBV flare; inability to take ART with vomiting [SOURCE NOTE for components; CLINICAL EXPLANATION for presentation].
+- Neonatal: any unwell infant requires urgent neonatal assessment; a positive HIV PCR requires urgent specialist referral [SOURCE NOTE].
+
+08. Diagnosis
+==============================================================================
+
+A. Diagnosis of maternal HIV
+[SOURCE NOTE] Confirm maternal HIV status as part of antenatal care. At first assessment, establish whether HIV is newly diagnosed in pregnancy or known before conception.
+[CLINICAL EXPLANATION] HIV diagnosis in pregnancy follows the national HIV testing algorithm: initial antigen/antibody testing, with confirmatory testing on a separate specimen according to local protocol. A single reactive screening test is not a confirmed diagnosis. The source material does not specify the exact assay sequence, so local virology policy applies.
+
+B. First-assessment and baseline evaluation
+[SOURCE NOTE] Establish:
+1. whether HIV is newly diagnosed or known before conception;
+2. current regimen, start date, previous regimens, resistance history and tolerability;
+3. missed doses, access barriers, mental health, social circumstances and safeguarding needs;
+4. baseline plasma HIV RNA, CD4 count and resistance profile, including integrase resistance testing where indicated;
+5. renal and hepatic function;
+6. hepatitis B and C status, other sexually transmitted infections and tuberculosis risk;
+7. gestational age, prior preterm birth and any obstetric factor affecting the delivery plan;
+8. a documented birth and neonatal-prophylaxis plan available to the delivery unit.
+[SOURCE NOTE] In a newly diagnosed person, arrange prompt specialist HIV assessment plus the usual antenatal investigations.
+
+C. Diagnosis of viral failure or poor response
+[SOURCE NOTE] Check HIV RNA about 2 weeks after starting or changing ART, then monthly until undetectable. Once suppressed, test at least every 2 months, including at 36 weeks and at delivery. A fall of less than 1 log at 4 weeks, or failure to suppress below 200 copies/mL, prompts review of adherence, absorption, interactions and resistance with the HIV team.
+[SOURCE NOTE] If already suppressed at conception, test every 2 months, at 36 weeks and at delivery. If ART started in pregnancy, earlier monitoring follows the schedule above.
+
+D. Diagnosis of neonatal HIV infection
+[SOURCE NOTE] Obtain maternal and infant HIV RNA PCR samples on the day of delivery and aim for results within 24 hours. Do not delay prophylaxis for a laboratory result.
+[SOURCE NOTE] Infant HIV RNA or DNA PCR schedule:
+- all infants: at birth or within 24 hours;
+- low-risk infants: repeat at 4 to 6 weeks and 10 to 12 weeks;
+- high-risk infants: add testing at 2, 6 and 12 weeks;
+- serology: antibody testing later documents seroreversion, with testing at 24 months and timing adapted for ongoing breast-feeding exposure.
+[SOURCE NOTE] A positive PCR requires urgent specialist paediatric HIV referral for confirmatory testing and full treatment. Prophylaxis is not treatment of established infection.
+
+E. Differential diagnosis
+[CLINICAL EXPLANATION] Maternal HIV should be distinguished from other causes of immune deficiency, seroconversion illness, viral hepatitis and opportunistic infection; co-infections must be actively sought because they change management. Neonatal non-specific features may reflect sepsis from other organisms, congenital infection, prematurity, metabolic disease or birth trauma; the definitive distinction is virological testing.
+[SOURCE NOTE] In HIV/HBV co-infection, baseline HBV DNA, HBeAg, liver tests and disease stage define the HBV component and its treatment.
+
+F. Diagnostic pitfalls
+- Treating delivery mode as the whole prevention strategy [SOURCE NOTE].
+- Forgetting the postnatal breastmilk route [SOURCE NOTE].
+- Assuming caesarean alone prevents transmission [SOURCE NOTE].
+- Stopping ART once pregnancy ends [SOURCE NOTE].
+- Omitting resistance testing before starting ART [SOURCE NOTE].
+- Missing hepatitis B status in a newly diagnosed person [SOURCE NOTE].
+- Leaving the birth plan only in the HIV clinic notes [SOURCE NOTE].
+- Waiting for the maternal viral load before starting neonatal prophylaxis [SOURCE NOTE].
+- Treating a positive infant PCR as prophylaxis failure rather than infection [SOURCE NOTE].
+- Applying U=U to breast feeding [SOURCE NOTE].
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 [SOURCE NOTE] The module does not use a single staging system for HIV in pregnancy. The clinically relevant classifications are: timing of vertical transmission, viral-load bands for mode of birth, intrapartum IV zidovudine indications, neonatal risk category and prophylaxis regimen, and infant testing schedule.
 
@@ -246,87 +365,12 @@ G. HIV/HBV co-infection classification of regimen requirement
 - [SOURCE NOTE] Continue HBV-active ART postpartum; do not stop tenofovir plus lamivudine or emtricitabine without specialist planning because of rebound and flare risk.
 - [SOURCE NOTE] Maternal tenofovir does not replace infant hepatitis B vaccine and HBIG.
 
-08. CLINICAL FEATURES
-
-A. Maternal features
-[SOURCE NOTE] Many pregnant people with HIV are asymptomatic and are identified through antenatal HIV testing. The first assessment establishes whether HIV is newly diagnosed in pregnancy or known before conception, ART history, adherence, co-infections and obstetric history.
-[SOURCE NOTE] Symptoms and signs that should prompt assessment include: missed ART doses, access barriers, mental health difficulties, social circumstances or safeguarding needs; features of advanced HIV or opportunistic infection; and liver-related symptoms in HBV co-infection.
-[CLINICAL EXPLANATION] Established clinical features of acute HIV seroconversion include fever, sore throat, lymphadenopathy, rash, myalgia and fatigue, though many infections are asymptomatic. Advanced HIV may present with weight loss, chronic diarrhoea, oral candidiasis, tuberculosis, pneumocystis pneumonia, cytomegalovirus disease, toxoplasmosis or other opportunistic infections. Pregnancy itself does not produce specific HIV signs; the diagnosis is serological. Antiretroviral adverse effects include nausea and vomiting (especially early in pregnancy, which may prevent reliable ART), weight gain with tenofovir alafenamide, and renal or bone concerns with tenofovir disoproxil.
-
-B. Obstetric and intrapartum features
-[SOURCE NOTE] Clinical warning features include:
-- preterm labour before 37 weeks;
-- rupture of membranes at term or preterm;
-- a rising viral load or viral load above 50 copies/mL;
-- new or worsening adherence difficulties;
-- unknown viral load at presentation in labour or with ruptured membranes;
-- suspected intra-amniotic infection or maternal sepsis, which requires prompt assessment and treatment.
-[CLINICAL EXPLANATION] Chorioamnionitis may present with maternal fever, uterine tenderness, fetal tachycardia and abnormal liquor. The source does not list specific maternal symptoms of HIV in labour beyond these obstetric warning features.
-
-C. Fetal and neonatal features
-[SOURCE NOTE] Most infants born to mothers with HIV are well at birth. A positive infant PCR indicates infection, not prophylaxis failure; it requires urgent specialist paediatric HIV referral for confirmatory testing and full treatment.
-[CLINICAL EXPLANATION] Neonatal HIV infection may be asymptomatic initially; when symptomatic, features are non-specific and may include failure to thrive, recurrent infection, lymphadenopathy, hepatosplenomegaly, developmental delay or opportunistic infection. Because clinical features are unreliable, diagnosis depends on virological testing at the scheduled time points. Report poor feeding, lethargy, respiratory distress or other neonatal illness promptly.
-
-D. HIV/HBV co-infection features
-[SOURCE NOTE] Check HBV DNA, HBeAg, liver tests and disease stage. Repeat liver function tests at 2 and 4 weeks after starting ART to detect hepatotoxicity or immune reconstitution inflammatory syndrome. Monitor for hepatitis flare, particularly if HBV-active treatment is interrupted or stopped.
-[CLINICAL EXPLANATION] Features of hepatitis flare include fatigue, nausea, right upper quadrant pain, jaundice and rising transaminases; some flares are asymptomatic and detected only on liver tests.
-
-E. Emergency warning signs
-- Maternal: labour or ruptured membranes with unknown or high viral load; suspected sepsis/chorioamnionitis; severe hepatotoxicity or HBV flare; inability to take ART with vomiting [SOURCE NOTE for components; CLINICAL EXPLANATION for presentation].
-- Neonatal: any unwell infant requires urgent neonatal assessment; a positive HIV PCR requires urgent specialist referral [SOURCE NOTE].
-
-09. DIAGNOSIS
-
-A. Diagnosis of maternal HIV
-[SOURCE NOTE] Confirm maternal HIV status as part of antenatal care. At first assessment, establish whether HIV is newly diagnosed in pregnancy or known before conception.
-[CLINICAL EXPLANATION] HIV diagnosis in pregnancy follows the national HIV testing algorithm: initial antigen/antibody testing, with confirmatory testing on a separate specimen according to local protocol. A single reactive screening test is not a confirmed diagnosis. The source material does not specify the exact assay sequence, so local virology policy applies.
-
-B. First-assessment and baseline evaluation
-[SOURCE NOTE] Establish:
-1. whether HIV is newly diagnosed or known before conception;
-2. current regimen, start date, previous regimens, resistance history and tolerability;
-3. missed doses, access barriers, mental health, social circumstances and safeguarding needs;
-4. baseline plasma HIV RNA, CD4 count and resistance profile, including integrase resistance testing where indicated;
-5. renal and hepatic function;
-6. hepatitis B and C status, other sexually transmitted infections and tuberculosis risk;
-7. gestational age, prior preterm birth and any obstetric factor affecting the delivery plan;
-8. a documented birth and neonatal-prophylaxis plan available to the delivery unit.
-[SOURCE NOTE] In a newly diagnosed person, arrange prompt specialist HIV assessment plus the usual antenatal investigations.
-
-C. Diagnosis of viral failure or poor response
-[SOURCE NOTE] Check HIV RNA about 2 weeks after starting or changing ART, then monthly until undetectable. Once suppressed, test at least every 2 months, including at 36 weeks and at delivery. A fall of less than 1 log at 4 weeks, or failure to suppress below 200 copies/mL, prompts review of adherence, absorption, interactions and resistance with the HIV team.
-[SOURCE NOTE] If already suppressed at conception, test every 2 months, at 36 weeks and at delivery. If ART started in pregnancy, earlier monitoring follows the schedule above.
-
-D. Diagnosis of neonatal HIV infection
-[SOURCE NOTE] Obtain maternal and infant HIV RNA PCR samples on the day of delivery and aim for results within 24 hours. Do not delay prophylaxis for a laboratory result.
-[SOURCE NOTE] Infant HIV RNA or DNA PCR schedule:
-- all infants: at birth or within 24 hours;
-- low-risk infants: repeat at 4 to 6 weeks and 10 to 12 weeks;
-- high-risk infants: add testing at 2, 6 and 12 weeks;
-- serology: antibody testing later documents seroreversion, with testing at 24 months and timing adapted for ongoing breast-feeding exposure.
-[SOURCE NOTE] A positive PCR requires urgent specialist paediatric HIV referral for confirmatory testing and full treatment. Prophylaxis is not treatment of established infection.
-
-E. Differential diagnosis
-[CLINICAL EXPLANATION] Maternal HIV should be distinguished from other causes of immune deficiency, seroconversion illness, viral hepatitis and opportunistic infection; co-infections must be actively sought because they change management. Neonatal non-specific features may reflect sepsis from other organisms, congenital infection, prematurity, metabolic disease or birth trauma; the definitive distinction is virological testing.
-[SOURCE NOTE] In HIV/HBV co-infection, baseline HBV DNA, HBeAg, liver tests and disease stage define the HBV component and its treatment.
-
-F. Diagnostic pitfalls
-- Treating delivery mode as the whole prevention strategy [SOURCE NOTE].
-- Forgetting the postnatal breastmilk route [SOURCE NOTE].
-- Assuming caesarean alone prevents transmission [SOURCE NOTE].
-- Stopping ART once pregnancy ends [SOURCE NOTE].
-- Omitting resistance testing before starting ART [SOURCE NOTE].
-- Missing hepatitis B status in a newly diagnosed person [SOURCE NOTE].
-- Leaving the birth plan only in the HIV clinic notes [SOURCE NOTE].
-- Waiting for the maternal viral load before starting neonatal prophylaxis [SOURCE NOTE].
-- Treating a positive infant PCR as prophylaxis failure rather than infection [SOURCE NOTE].
-- Applying U=U to breast feeding [SOURCE NOTE].
-
-10. LABORATORY / INVESTIGATIONS
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial maternal investigations
 [SOURCE NOTE] Baseline plasma HIV RNA, CD4 count and resistance profile (including integrase resistance testing where indicated); renal and hepatic function; hepatitis B and C status; other sexually transmitted infections; tuberculosis risk; obstetric history and gestational age.
-[SOURCE NOTE] Baseline CD4 count in the first trimester; repeat particularly when baseline CD4 is below 350 cells/mm³.
+[SOURCE NOTE] Baseline CD4 count in the first trimester; repeat particularly when baseline CD4 is below 350 cells/mm^3.
 [SOURCE NOTE] First-assessment domains at a glance:
 ```
 +--------------------------+-------------------------------------------------------------------------------------------+
@@ -368,17 +412,18 @@ G. Fetal and neonatal investigations
 [SOURCE NOTE] Do not delay neonatal prophylaxis while awaiting the maternal or infant result.
 
 H. Monitoring and follow-up investigations
-[SOURCE NOTE] HIV RNA monitoring as above; CD4 baseline first trimester and repeat particularly when below 350 cells/mm³; liver function 2 to 4 weeks after starting or switching ART and at routine antenatal visits; in HBV co-infection, liver function at 2 and 4 weeks after starting ART and HBV DNA/HBeAg baseline.
+[SOURCE NOTE] HIV RNA monitoring as above; CD4 baseline first trimester and repeat particularly when below 350 cells/mm^3; liver function 2 to 4 weeks after starting or switching ART and at routine antenatal visits; in HBV co-infection, liver function at 2 and 4 weeks after starting ART and HBV DNA/HBeAg baseline.
 [SOURCE NOTE] The source gives no numerical reference ranges beyond the thresholds quoted; use local laboratory ranges.
 
-11. MANAGEMENT
+10. Management
+==============================================================================
 
 A. Antenatal antiretroviral therapy
 [SOURCE NOTE] Start ART as soon as possible in pregnancy (Grade 1B). Start as early as possible; if already suppressed on effective ART, usually continue rather than automatically switching.
 [SOURCE NOTE] Preferred first-line: dolutegravir plus emtricitabine/tenofovir disoproxil (FTC/TDF) where there are no renal or bone concerns (Grade 1A).
 [SOURCE NOTE] Alternative first-line: dolutegravir plus emtricitabine/tenofovir alafenamide (FTC/TAF), discussing weight gain and baseline weight (Grade 1A).
 [SOURCE NOTE] Selected regimens: dolutegravir/lamivudine/abacavir only with HLA-B*5701 negativity and other eligibility conditions; rilpivirine-based therapy, raltegravir 400 mg twice daily and darunavir/ritonavir twice daily are options in selected circumstances.
-[SOURCE NOTE] Start in the first trimester where possible, particularly when baseline viral load exceeds 100,000 copies/mL or CD4 is below 200 cells/mm³.
+[SOURCE NOTE] Start in the first trimester where possible, particularly when baseline viral load exceeds 100,000 copies/mL or CD4 is below 200 cells/mm^3.
 [SOURCE NOTE] If vomiting prevents reliable treatment, treat the symptoms and aim for consistent ART by about 18 to 20 weeks. ART should have been started by 18 to 20 weeks where possible and at the latest by 24 weeks.
 [SOURCE NOTE] Do not delay a high-genetic-barrier regimen while waiting for resistance results when the guideline permits starting first and modifying later.
 [SOURCE NOTE] Do not interrupt ART in pregnancy or postpartum without specialist direction.
@@ -386,7 +431,7 @@ A. Antenatal antiretroviral therapy
 
 B. Monitoring ART response
 [SOURCE NOTE] Check HIV RNA about 2 weeks after starting or changing ART, then monthly until undetectable. Once suppressed, test at least every 2 months, including at 36 weeks and at delivery. If already suppressed at conception, test every 2 months, at 36 weeks and at delivery.
-[SOURCE NOTE] Obtain a baseline CD4 count in the first trimester; repeat particularly when baseline CD4 is below 350 cells/mm³.
+[SOURCE NOTE] Obtain a baseline CD4 count in the first trimester; repeat particularly when baseline CD4 is below 350 cells/mm^3.
 [SOURCE NOTE] Check liver function 2 to 4 weeks after initiation or switch and at routine antenatal visits.
 [SOURCE NOTE] Poor response: a fall of less than 1 log at 4 weeks, or failure to suppress below 200 copies/mL, prompts review of adherence, absorption, interactions and resistance with the HIV team.
 
@@ -461,184 +506,8 @@ L. Other management and communication
 [SOURCE NOTE] Counselling: confidentiality, stigma, adherence, partner testing, sexual health, infant testing, feeding choices and postpartum retention in care.
 [SOURCE NOTE] The source does not specify a maternal vaccination schedule, a specific duration of neonatal prophylaxis beyond the regimens above, or a detailed drug interaction table; follow specialist pharmacy advice.
 
-12. MANAGEMENT FLOWCHART
-
-Flowchart 1. Antenatal ART initiation and monitoring
-```
-             Confirmed maternal HIV in pregnancy
-                             |
-                             v
-            Newly diagnosed or known before conception?
-             - review current/previous ART, adherence, resistance
-             - baseline HIV RNA, CD4, renal/hepatic function
-             - HBV, HCV, STIs, TB risk; document birth plan
-                             |
-                             v
-              Start ART as soon as possible (Grade 1B)
-              - aim by 18-20 weeks; at the latest by 24 weeks
-              - preferred: dolutegravir + FTC/TDF if no renal/bone concerns
-              - alternative: dolutegravir + FTC/TAF (discuss weight gain)
-              - if already suppressed on effective ART, usually continue
-                             |
-                             v
-              Check HIV RNA about 2 weeks after start or switch
-                             |
-                   +---------+---------+
-                   |                   |
-             Undetectable?         Not undetectable
-                   |                   |
-                   v                   v
-        Test at least every 2     Repeat monthly until undetectable;
-        months, at 36 weeks and    review adherence, absorption,
-        at delivery               interactions and resistance if
-                   |              < 1 log fall at 4 weeks or
-                   |              not < 200 copies/mL
-                   |                   |
-                   +---------+---------+
-                             |
-                             v
-              Check liver function 2-4 weeks after start/switch
-              CD4 baseline first trimester; repeat if < 350 cells/mm3
-                             |
-                             v
-              Finalise birth and neonatal plan by 36 weeks
-```
-
-Flowchart 2. Viral load at about 36 weeks and mode of birth
-```
-           Latest HIV RNA (usually around 36 weeks)
-                            |
-            +---------------+---------------+----------------+
-            |               |               |                |
-            v               v               v                v
-       Below 50        50 to 399       400 or above      Unknown/untreated
-            |               |               |                |
-            v               v               v                v
-   Support planned   Plan caesarean   Caesarean       Assess urgently with
-   vaginal birth if  after individual  recommended    MDT; optimise ART;
-   no obstetric      discussion of    (Grade 1C);     manage labour/PPROM
-   contraindication  value, trend,    consider timing  by latest available
-   (Grade 1C);       ART duration,    from 38 weeks    result and clinical
-   VBAC possible     adherence and    for transmission  factors
-   if appropriate    obstetric views  prevention > 50
-            |               |               |
-            v               v               v
-   Term rupture < 50: prompt induction/augmentation, deliver within 24 h
-   Term rupture 50-399: caesarean after individualised assessment
-   Term rupture >= 400: urgent category 2 caesarean
-   PPROM: assess viral load on admission; decide with MDT
-   Preterm labour: assess viral load urgently; optimise ART if > 50
-   Give steroids, MgSO4 and GBS prophylaxis per national guidance
-   Delayed cord clamping may be supported if RNA < 50
-```
-
-Flowchart 3. Intrapartum IV zidovudine
-```
-              Is the person in labour or with ruptured membranes,
-              or admitted for planned caesarean?
-                              |
-                              v
-             Check latest HIV RNA and whether ART has been taken
-                              |
-          +-------------------+-------------------+-------------------+
-          |                   |                   |                   |
-          v                   v                   v                   v
-   Planned caesarean   Labour/rupture,     Labour/rupture,     Untreated with
-   HIV RNA > 1,000     planned vaginal     planned caesarean    unknown viral load
-          |            birth, RNA > 1,000  RNA > 1,000         in labour/rupture
-          v                   |                   |                   |
-   Start IV zidovudine        v                   v                   v
-   4 hours before CS     Give IV zidovudine  Start at presentation Give IV zidovudine
-          |              through labour and  but DO NOT delay     regardless of intended
-          |              delivery            caesarean            mode of birth
-          |                   |                   |                   |
-          +-------------------+-------------------+-------------------+
-                              |
-                              v
-              On ART with RNA 50-1,000: individualise with MDT
-                              |
-                              v
-              Zidovudine 2 mg/kg over 1 h, then 1 mg/kg/h
-              Continue until umbilical cord clamped, then stop
-              Never delay indicated caesarean to complete 4 h infusion
-```
-
-Flowchart 4. Neonatal prophylaxis and infant testing
-```
-            Birth: confirm intended neonatal regimen from birth plan
-                              |
-                              v
-            Start prophylaxis as soon as possible, NO LATER THAN 4 HOURS
-            Obtain maternal and infant HIV RNA PCR on day of delivery
-                              |
-                              v
-            Are all four low-risk criteria met?
-            (ART >= 10 wk; good engagement; VL in last 6 wk;
-             every VL in last 10 wk < 50 copies/mL)
-                              |
-                 +------------+------------+
-                 |                         |
-                YES                        NO
-                 |                         |
-                 v                         v
-        Zidovudine monotherapy     Zidovudine + lamivudine for 4 weeks
-        for 2 weeks                + nevirapine for 2 weeks, then stop NVP
-                 |                 (per BHIVA neonatal appendix/specialist)
-                 |                         |
-                 v                         v
-        Low-risk testing:          High-risk testing:
-        PCR at birth/24 h,         PCR at birth/24 h, 2, 6 and 12 weeks;
-        4-6 weeks, 10-12 weeks     serology later (24 months)
-                 |                         |
-                 +------------+------------+
-                              |
-                              v
-            Delivery-day maternal VL returns after start?
-              - Low-risk infant with VL > 50: urgent review; consider
-                escalating to three-drug prophylaxis
-              - Combination started and VL < 50: consider simplifying to
-                zidovudine to complete 2 weeks in total, after expert discussion
-            Positive infant PCR: urgent specialist referral; not prophylaxis failure
-```
-
-Flowchart 5. Infant feeding decision
-```
-             Discuss feeding by end of second trimester; revisit in third
-             Record decision in antenatal record and birth plan
-                              |
-                 +------------+------------+
-                 |                         |
-                 v                         v
-          Formula feeding           Breast feeding chosen
-                 |                         |
-                 v                         v
-        Removes postnatal         Confirm HIV RNA < 50, adherence
-        transmission risk;        and MDT support; exclusive BF,
-        provide practical,        no solids before 6 months;
-        financial and             lifelong ART
-        psychosocial support               |
-                 |                         v
-                 |                Monitor parent and infant HIV RNA
-                 |                monthly during BF and for 2 months
-                 |                after stopping
-                 |                         |
-                 |                Any HIV RNA >= 50 during BF?
-                 |                   YES -> stop immediately, switch to
-                 |                          formula, repeat parent and infant
-                 |                          testing, start infant PEP as advised
-                 |                   NO  -> continue plan; stop BF before or
-                 |                          soon after 6 months
-                 |                         |
-                 |                Seek advice for bilateral nipple/breast
-                 |                infection, reduced adherence, GI symptoms
-                 |                or infant oral lesions
-                 +------------+------------+
-                              |
-                              v
-             Continue maternal ART lifelong; HIV review within 4-6 weeks
-```
-
-13. COMPLICATIONS AND PROGNOSIS
+10.1 Complications and prognosis
+--------------------------------
 
 A. Vertical transmission
 [SOURCE NOTE] Transmission can occur in utero, during labour and delivery, and postnatally through breastmilk. Suppression below 50 copies/mL is associated with a very low risk of intrapartum transmission when ART is taken effectively. Breast feeding on suppressive ART is greatly safer than without suppression but is not zero risk. Formula feeding removes postnatal transmission risk.
@@ -662,7 +531,8 @@ E. Prognosis
 [SOURCE NOTE] With suppressive ART below 50 copies/mL, the risk of intrapartum transmission is very low and planned vaginal birth can be supported. Formula feeding removes postnatal transmission risk. Breast feeding is low risk but not zero. Long-term maternal health depends on lifelong ART, adherence and retention in HIV care.
 [SOURCE NOTE] The source material provides no numerical transmission rates, mortality rates, or long-term neurodevelopmental outcome data. These are stated data limitations.
 
-14. FOLLOW-UP AND COUNSELLING
+10.2 Follow-up and counselling
+------------------------------
 
 A. Maternal follow-up
 [SOURCE NOTE] Continue maternal ART lifelong after birth (Grade 1A); never stop because pregnancy ended or because birth was by caesarean.
@@ -698,7 +568,8 @@ E. Counselling and communication
 [SOURCE NOTE] Do not extrapolate U=U for sexual transmission to breast feeding.
 [SOURCE NOTE] Document the birth and neonatal-prophylaxis plan in the notes available to the delivery unit; revisit it during pregnancy and finalise by 36 weeks.
 
-15. HIGH-YIELD REVISION
+10.3 High-yield revision, rapid recall and MCQs
+-----------------------------------------------
 
 A. Twenty-five last-minute examination pearls [SOURCE NOTE]
 1. Vertical transmission occurs in utero, intrapartum and through breastmilk.
@@ -917,3 +788,181 @@ F. Frequently confused concepts [CLINICAL EXPLANATION]
 - HIV/HBV co-infection needs two HBV-active drugs; lamivudine or emtricitabine alone is insufficient.
 - Maternal tenofovir does not replace neonatal hepatitis B vaccine and HBIG.
 - Postpartum ART is lifelong; it is not stopped after delivery or caesarean.
+
+11. Management Flowchart
+==============================================================================
+
+Flowchart 1. Antenatal ART initiation and monitoring
+```
+             Confirmed maternal HIV in pregnancy
+                             |
+                             v
+            Newly diagnosed or known before conception?
+             - review current/previous ART, adherence, resistance
+             - baseline HIV RNA, CD4, renal/hepatic function
+             - HBV, HCV, STIs, TB risk; document birth plan
+                             |
+                             v
+              Start ART as soon as possible (Grade 1B)
+              - aim by 18-20 weeks; at the latest by 24 weeks
+              - preferred: dolutegravir + FTC/TDF if no renal/bone concerns
+              - alternative: dolutegravir + FTC/TAF (discuss weight gain)
+              - if already suppressed on effective ART, usually continue
+                             |
+                             v
+              Check HIV RNA about 2 weeks after start or switch
+                             |
+                   +---------+---------+
+                   |                   |
+             Undetectable?         Not undetectable
+                   |                   |
+                   v                   v
+        Test at least every 2     Repeat monthly until undetectable;
+        months, at 36 weeks and    review adherence, absorption,
+        at delivery               interactions and resistance if
+                   |              < 1 log fall at 4 weeks or
+                   |              not < 200 copies/mL
+                   |                   |
+                   +---------+---------+
+                             |
+                             v
+              Check liver function 2-4 weeks after start/switch
+              CD4 baseline first trimester; repeat if < 350 cells/mm3
+                             |
+                             v
+              Finalise birth and neonatal plan by 36 weeks
+```
+
+Flowchart 2. Viral load at about 36 weeks and mode of birth
+```
+           Latest HIV RNA (usually around 36 weeks)
+                            |
+            +---------------+---------------+----------------+
+            |               |               |                |
+            v               v               v                v
+       Below 50        50 to 399       400 or above      Unknown/untreated
+            |               |               |                |
+            v               v               v                v
+   Support planned   Plan caesarean   Caesarean       Assess urgently with
+   vaginal birth if  after individual  recommended    MDT; optimise ART;
+   no obstetric      discussion of    (Grade 1C);     manage labour/PPROM
+   contraindication  value, trend,    consider timing  by latest available
+   (Grade 1C);       ART duration,    from 38 weeks    result and clinical
+   VBAC possible     adherence and    for transmission  factors
+   if appropriate    obstetric views  prevention > 50
+            |               |               |
+            v               v               v
+   Term rupture < 50: prompt induction/augmentation, deliver within 24 h
+   Term rupture 50-399: caesarean after individualised assessment
+   Term rupture >= 400: urgent category 2 caesarean
+   PPROM: assess viral load on admission; decide with MDT
+   Preterm labour: assess viral load urgently; optimise ART if > 50
+   Give steroids, MgSO4 and GBS prophylaxis per national guidance
+   Delayed cord clamping may be supported if RNA < 50
+```
+
+Flowchart 3. Intrapartum IV zidovudine
+```
+              Is the person in labour or with ruptured membranes,
+              or admitted for planned caesarean?
+                              |
+                              v
+             Check latest HIV RNA and whether ART has been taken
+                              |
+          +-------------------+-------------------+-------------------+
+          |                   |                   |                   |
+          v                   v                   v                   v
+   Planned caesarean   Labour/rupture,     Labour/rupture,     Untreated with
+   HIV RNA > 1,000     planned vaginal     planned caesarean    unknown viral load
+          |            birth, RNA > 1,000  RNA > 1,000         in labour/rupture
+          v                   |                   |                   |
+   Start IV zidovudine        v                   v                   v
+   4 hours before CS     Give IV zidovudine  Start at presentation Give IV zidovudine
+          |              through labour and  but DO NOT delay     regardless of intended
+          |              delivery            caesarean            mode of birth
+          |                   |                   |                   |
+          +-------------------+-------------------+-------------------+
+                              |
+                              v
+              On ART with RNA 50-1,000: individualise with MDT
+                              |
+                              v
+              Zidovudine 2 mg/kg over 1 h, then 1 mg/kg/h
+              Continue until umbilical cord clamped, then stop
+              Never delay indicated caesarean to complete 4 h infusion
+```
+
+Flowchart 4. Neonatal prophylaxis and infant testing
+```
+            Birth: confirm intended neonatal regimen from birth plan
+                              |
+                              v
+            Start prophylaxis as soon as possible, NO LATER THAN 4 HOURS
+            Obtain maternal and infant HIV RNA PCR on day of delivery
+                              |
+                              v
+            Are all four low-risk criteria met?
+            (ART >= 10 wk; good engagement; VL in last 6 wk;
+             every VL in last 10 wk < 50 copies/mL)
+                              |
+                 +------------+------------+
+                 |                         |
+                YES                        NO
+                 |                         |
+                 v                         v
+        Zidovudine monotherapy     Zidovudine + lamivudine for 4 weeks
+        for 2 weeks                + nevirapine for 2 weeks, then stop NVP
+                 |                 (per BHIVA neonatal appendix/specialist)
+                 |                         |
+                 v                         v
+        Low-risk testing:          High-risk testing:
+        PCR at birth/24 h,         PCR at birth/24 h, 2, 6 and 12 weeks;
+        4-6 weeks, 10-12 weeks     serology later (24 months)
+                 |                         |
+                 +------------+------------+
+                              |
+                              v
+            Delivery-day maternal VL returns after start?
+              - Low-risk infant with VL > 50: urgent review; consider
+                escalating to three-drug prophylaxis
+              - Combination started and VL < 50: consider simplifying to
+                zidovudine to complete 2 weeks in total, after expert discussion
+            Positive infant PCR: urgent specialist referral; not prophylaxis failure
+```
+
+Flowchart 5. Infant feeding decision
+```
+             Discuss feeding by end of second trimester; revisit in third
+             Record decision in antenatal record and birth plan
+                              |
+                 +------------+------------+
+                 |                         |
+                 v                         v
+          Formula feeding           Breast feeding chosen
+                 |                         |
+                 v                         v
+        Removes postnatal         Confirm HIV RNA < 50, adherence
+        transmission risk;        and MDT support; exclusive BF,
+        provide practical,        no solids before 6 months;
+        financial and             lifelong ART
+        psychosocial support               |
+                 |                         v
+                 |                Monitor parent and infant HIV RNA
+                 |                monthly during BF and for 2 months
+                 |                after stopping
+                 |                         |
+                 |                Any HIV RNA >= 50 during BF?
+                 |                   YES -> stop immediately, switch to
+                 |                          formula, repeat parent and infant
+                 |                          testing, start infant PEP as advised
+                 |                   NO  -> continue plan; stop BF before or
+                 |                          soon after 6 months
+                 |                         |
+                 |                Seek advice for bilateral nipple/breast
+                 |                infection, reduced adherence, GI symptoms
+                 |                or infant oral lesions
+                 +------------+------------+
+                              |
+                              v
+             Continue maternal ART lifelong; HIV review within 4-6 weeks
+```

@@ -2,7 +2,7 @@ MODULE 08 — HPV Virology (E6/E7) & Prophylactic Vaccination
 
 Module ID: pg-mod-08-hpv-virology-vaccination
 Specialty: Gynaecological oncology, virology, preventive medicine and public health
-Source attribution: Handwritten clinical revision (HPV Virology & Vaccination) • Bhatla et al. 2025 FIGO • WHO 2022 position paper • WHO SAGE October 2026
+Source attribution: Handwritten clinical revision (HPV Virology & Vaccination) - Bhatla et al. 2025 FIGO - WHO 2022 position paper - WHO SAGE October 2026
 Evidence status: Corpus-derived rebuild from the existing clinical module source. Guideline attributions are reproduced from that source; independent live guideline verification has not been performed in this pass.
 
 Provenance labels used in this document:
@@ -12,8 +12,9 @@ Provenance labels used in this document:
   [UPDATE / CORRECTION]   Not used; no inconsistency was checked against a separately accessed source.
 
 ================================================================================
-01. TOPIC / INTRODUCTION
-================================================================================
+
+01. Topic / Clinical Overview
+==============================================================================
 
 [SOURCE NOTE] This module covers human papillomavirus (HPV) molecular oncology
 and primary prevention through prophylactic vaccination. It integrates:
@@ -24,8 +25,8 @@ and primary prevention through prophylactic vaccination. It integrates:
       capsid); more than 200 genotypes; species groups including Alpha-9
       (HPV16 family) and Alpha-7 (HPV18 family); carcinogenic versus low-risk
       types.
-  (B) HPV oncoprotein biology: E6–E6AP–p53 degradation and hTERT activation;
-      E7–pRB binding and E2F release; E2 restraint and integration-associated
+  (B) HPV oncoprotein biology: E6-E6AP-p53 degradation and hTERT activation;
+      E7-pRB binding and E2F release; E2 restraint and integration-associated
       disruption; p16 overexpression and p16 IHC; cooperativity of p53 loss,
       pRB inactivation and telomerase activation.
   (C) Type-specific risk and natural history: HPV16 highest per-infection
@@ -45,23 +46,23 @@ and primary prevention through prophylactic vaccination. It integrates:
       women per year.
 
 [CLINICAL EXPLANATION] Why this module matters in OB-GYN practice:
-  • Cervical cancer is almost always driven by persistent high-risk HPV
+  - Cervical cancer is almost always driven by persistent high-risk HPV
     infection, but HPV infection is extremely common and most infections
     clear (~90% within 2 years). Understanding this distinction prevents
     both false reassurance and unnecessary panic.
-  • The molecular details of E6 and E7 explain why p16 IHC and HPV testing are
+  - The molecular details of E6 and E7 explain why p16 IHC and HPV testing are
     clinically useful, why vaccines target L1, and why integration-associated
     E2 loss can increase oncogene expression.
-  • Prophylactic vaccination is a core primary-prevention intervention in
+  - Prophylactic vaccination is a core primary-prevention intervention in
     adolescent health and obstetric/gynaecological practice. Clinicians must
     answer questions about schedules, product coverage, safety, pregnancy and
     the need for continued screening accurately.
-  • Vaccination policy is date-stamped: WHO 2022 recommendations, the October
-    2026 SAGE single-dose update (girls 9–14, can be used up to age 30), and a
+  - Vaccination policy is date-stamped: WHO 2022 recommendations, the October
+    2026 SAGE single-dose update (girls 9-14, can be used up to age 30), and a
     revised consolidated WHO position paper expected in 2027. Pre-2026 exam
     questions and national labels may still reflect two- or three-dose
     schedules.
-  • The WHO 90-70-90 strategy gives a framework for cervical cancer
+  - The WHO 90-70-90 strategy gives a framework for cervical cancer
     elimination as a public-health incidence threshold, not viral eradication.
 
 Main clinical and examination objectives:
@@ -69,7 +70,7 @@ Main clinical and examination objectives:
      E5, E6, E7, L1 and L2.
   2. Identify Alpha-9 (HPV16, 31, 33, 35, 52, 58) and Alpha-7 (HPV18, 39,
      45, 59, 68) species groups and clinical associations.
-  3. Explain E6–E6AP–p53 degradation, E6–hTERT, E7–pRB–E2F release and E2
+  3. Explain E6-E6AP-p53 degradation, E6-hTERT, E7-pRB-E2F release and E2
      restraint/integration.
   4. Explain why diffuse block p16 IHC marks pRB pathway disruption.
   5. Recall type-specific risk, 16-year CIN3+ risk estimates, the ~30%
@@ -84,17 +85,17 @@ Main clinical and examination objectives:
   9. State the WHO 90-70-90 targets and the elimination threshold.
 
 Pregnancy and fertility relevance:
-  • HPV vaccines are prophylactic and not therapeutic; they do not treat
+  - HPV vaccines are prophylactic and not therapeutic; they do not treat
     existing infection, CIN, warts or cancer and do not replace screening.
-  • Pregnancy is a precaution rather than an indication for termination after
+  - Pregnancy is a precaution rather than an indication for termination after
     inadvertent administration; vaccinate opportunistically postpartum or
     per national policy.
-  • Condylomata may enlarge during pregnancy; pregnancy is a cofactor context
+  - Condylomata may enlarge during pregnancy; pregnancy is a cofactor context
     and changes the clinical appearance of lesions.
-  • Vaccine schedule policy intentionally excludes immunocompromised people
+  - Vaccine schedule policy intentionally excludes immunocompromised people
     and women living with HIV (WLHIV) from single-dose simplification; they
     remain on multi-dose pathways.
-  • Reviewed evidence does not support concerns that HPV vaccination causes
+  - Reviewed evidence does not support concerns that HPV vaccination causes
     infertility or premature ovarian insufficiency.
 
 Evidence base note: This is a corpus-derived rebuild of the existing clinical
@@ -104,9 +105,41 @@ source material and have not been independently re-verified against live guideli
 documents in this pass. SAGE October 2026 advice is date-stamped; a revised
 consolidated WHO position paper is expected in 2027.
 
-================================================================================
-02. DEFINITION
-================================================================================
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Human papillomavirus vaccines: WHO position paper, December 2022. https://www.who.int/publications/i/item/who-wer9750-645-672
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+2. Immunization, Vaccines and Biologicals. https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/human-papillomavirus-vaccines-(HPV)
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] Human papillomavirus (HPV): a small, non-enveloped, circular
 double-stranded DNA virus with an icosahedral capsid; more than 200 genotypes
@@ -115,360 +148,513 @@ disruption. Most infections are transient, but persistent carcinogenic
 infection is the central prerequisite for cervical cancer.
 
 [SOURCE NOTE] Classification terminology:
-  • Alphapapillomavirus species (Alpha groups):
-       – Alpha-9: includes HPV16 plus types 31, 33, 35, 52 and 58. HPV16 is
+  - Alphapapillomavirus species (Alpha groups):
+       - Alpha-9: includes HPV16 plus types 31, 33, 35, 52 and 58. HPV16 is
          the most potent single genotype and drives most squamous cervical
          cancer.
-       – Alpha-7: includes HPV18 plus types 39, 45, 59 and 68. HPV18 is
+       - Alpha-7: includes HPV18 plus types 39, 45, 59 and 68. HPV18 is
          disproportionately associated with cervical adenocarcinoma.
-  • Carcinogenic (high-risk) HPV types include 16, 18, 31, 33, 35, 39, 45,
-    51, 52, 56, 58, 59, 66 and 68; about 12–14 types are carcinogenic.
-  • Low-risk HPV types 6 and 11 cause most anogenital condylomata (genital
+  - Carcinogenic (high-risk) HPV types include 16, 18, 31, 33, 35, 39, 45,
+    51, 52, 56, 58, 59, 66 and 68; about 12-14 types are carcinogenic.
+  - Low-risk HPV types 6 and 11 cause most anogenital condylomata (genital
     warts) and have much weaker p53/pRb transforming activity; they are the
     classic cause of recurrent respiratory papillomatosis (RRP).
 
 [SOURCE NOTE] Natural history definitions:
-  • Transient infection: cleared by host immunity in most people (~90% of
+  - Transient infection: cleared by host immunity in most people (~90% of
     incident infections clear within 2 years).
-  • Persistent infection: repeated detection of the same carcinogenic type
-    over time (typically 6–12 months); persistence is the major risk state
+  - Persistent infection: repeated detection of the same carcinogenic type
+    over time (typically 6-12 months); persistence is the major risk state
     for high-grade precancer and cancer.
-  • Latency/reactivation: a second HPV prevalence peak in older women may
+  - Latency/reactivation: a second HPV prevalence peak in older women may
     reflect reactivation of latent infection with immunosenescence, not
     necessarily new acquisition.
-  • CIN3 progression: a historical untreated-cohort estimate of about 30%
+  - CIN3 progression: a historical untreated-cohort estimate of about 30%
     progressing to invasion over roughly 30 years; does not justify observing
     CIN3 in practice.
 
 [SOURCE NOTE] Oncoprotein definitions:
-  • E6: high-risk HPV E6 recruits E6AP (E6-associated protein), a cellular
+  - E6: high-risk HPV E6 recruits E6AP (E6-associated protein), a cellular
     ubiquitin ligase, producing ubiquitination and proteasomal degradation of
     p53; E6 also promotes transcription of hTERT (telomerase catalytic
     subunit).
-  • E7: high-risk E7 binds and functionally inactivates retinoblastoma protein
+  - E7: high-risk E7 binds and functionally inactivates retinoblastoma protein
     (pRB), releasing E2F transcription factors that drive S-phase gene
     expression.
-  • E2: viral transcriptional regulator that normally restrains E6/E7
+  - E2: viral transcriptional regulator that normally restrains E6/E7
     expression; integration may delete or disrupt E2, derepressing E6/E7.
-  • p16 overexpression: compensatory p16INK4a upregulation follows pRB pathway
+  - p16 overexpression: compensatory p16INK4a upregulation follows pRB pathway
     disruption, producing diffuse block-positive p16 immunohistochemistry in
     transforming lesions; it is a surrogate for pRB disruption, not a direct
     measure of viral load.
 
 [SOURCE NOTE] Vaccine definitions:
-  • Virus-like particle (VLP): recombinant L1 major capsid protein that
+  - Virus-like particle (VLP): recombinant L1 major capsid protein that
     self-assembles into an empty icosahedral capsid mimicking HPV surface
     structure; contains no viral genome; non-infectious and non-oncogenic,
     yet strongly immunogenic.
-  • Prophylactic vaccine: induces type-specific neutralising antibodies that
+  - Prophylactic vaccine: induces type-specific neutralising antibodies that
     block new viral entry into basal cells; does not clear existing HPV,
     regress CIN, treat genital warts or invasive cancer.
-  • Product coverage:
-       – Cervarix (bivalent): HPV 16 and 18; no wart coverage (6/11 not
+  - Product coverage:
+       - Cervarix (bivalent): HPV 16 and 18; no wart coverage (6/11 not
          included).
-       – Gardasil (quadrivalent): HPV 6, 11, 16, 18; adds prevention of most
+       - Gardasil (quadrivalent): HPV 6, 11, 16, 18; adds prevention of most
          anogenital warts.
-       – Gardasil 9 (nonavalent): HPV 6, 11, 16, 18, 31, 33, 45, 52, 58; five
+       - Gardasil 9 (nonavalent): HPV 6, 11, 16, 18, 31, 33, 45, 52, 58; five
          additional carcinogenic types beyond quadrivalent (31, 33, 45, 52,
          58).
 
 [CLINICAL EXPLANATION] Important distinctions:
-  • HPV infection ≠ CIN ≠ cervical cancer. A positive carcinogenic HPV test
+  - HPV infection != CIN != cervical cancer. A positive carcinogenic HPV test
     is a risk marker requiring programme follow-up, not a diagnosis.
-  • High-risk vs low-risk HPV: high-risk types are carcinogenic; low-risk
+  - High-risk vs low-risk HPV: high-risk types are carcinogenic; low-risk
     types 6/11 cause warts and RRP but are not the main cervical cancer types.
-  • E6 and E7 are not interchangeable: E6 targets p53 and telomerase; E7
+  - E6 and E7 are not interchangeable: E6 targets p53 and telomerase; E7
     targets pRB/E2F.
-  • Integration is common in high-grade lesions and cancers but is NOT
+  - Integration is common in high-grade lesions and cancers but is NOT
     required for every cervical cancer; some cancers retain episomal or mixed
     viral DNA.
-  • Nonavalent means nine genotypes, not nine doses.
-  • Elimination (WHO) means incidence below 4 new cervical cancer cases per
-    100,000 women per year — not eradication of HPV or cessation of screening.
+  - Nonavalent means nine genotypes, not nine doses.
+  - Elimination (WHO) means incidence below 4 new cervical cancer cases per
+    100,000 women per year - not eradication of HPV or cessation of screening.
 
-================================================================================
-03. INCIDENCE
-================================================================================
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source module does not provide a population incidence rate
 for HPV infection, cervical precancer or cervical cancer, nor age-specific or
 geographical incidence figures. No numerical incidence can therefore be quoted.
 
 [SOURCE NOTE] Source-derived distribution and natural-history figures:
-  • HPV types 16 and 18 together account for approximately 78% of cervical
+  - HPV types 16 and 18 together account for approximately 78% of cervical
     cancers in the 2025 Bhatla review, with types 31, 33, 45, 52 and 58
     adding about a further 18%.
-  • More than 200 HPV genotypes are recognised; about 12–14 are carcinogenic.
-  • Approximately 90% of incident HPV infections clear within 2 years.
-  • 16-year CIN3+ risk estimates from handwritten cohort data (note-level
+  - More than 200 HPV genotypes are recognised; about 12-14 are carcinogenic.
+  - Approximately 90% of incident HPV infections clear within 2 years.
+  - 16-year CIN3+ risk estimates from handwritten cohort data (note-level
     historical figures, not lifetime risks):
-       – About 6% with baseline HPV16;
-       – 2.0% with another carcinogenic type;
-       – 0.8% with no HPV detected.
-  • Historical untreated-cohort estimate: about 30% of CIN3 progresses to
+       - About 6% with baseline HPV16;
+       - 2.0% with another carcinogenic type;
+       - 0.8% with no HPV detected.
+  - Historical untreated-cohort estimate: about 30% of CIN3 progresses to
     invasion over roughly 30 years.
-  • These are proportions/risks in cohorts, not incidence per 100,000.
+  - These are proportions/risks in cohorts, not incidence per 100,000.
 
 [CLINICAL EXPLANATION] Distinguishing incidence from prevalence and natural
 history:
-  • Incidence measures new infections or new diagnoses per population per
+  - Incidence measures new infections or new diagnoses per population per
     unit time. HPV infection is very common soon after sexual debut, but most
     infections are transient.
-  • The 78% and ~18% figures are proportions of cervical cancers attributable
+  - The 78% and ~18% figures are proportions of cervical cancers attributable
     to HPV types, not incidence rates of infection or cancer.
-  • The 16-year CIN3+ risk estimates are cumulative risks associated with
+  - The 16-year CIN3+ risk estimates are cumulative risks associated with
     baseline HPV status; they are not annual incidence.
-  • The ~30% CIN3 progression estimate is a long-term natural-history figure
+  - The ~30% CIN3 progression estimate is a long-term natural-history figure
     from untreated historical cohorts; it does not mean CIN3 should be
     observed.
-  • Age variation: HPV prevalence is higher in young sexually active women and
+  - Age variation: HPV prevalence is higher in young sexually active women and
     shows a second, smaller peak in older women (possibly reactivation);
     cervical cancer incidence rises with age and is highest in older,
     under-screened women. No numerical age-specific incidence is provided in
     the source.
-  • Geographical differences: cervical cancer burden is generally higher
+  - Geographical differences: cervical cancer burden is generally higher
     where screening/vaccination coverage is low, but the source gives no
     country-specific incidence figures.
-  • Data limitation: no population incidence rates, age-specific rates or
+  - Data limitation: no population incidence rates, age-specific rates or
     geographical comparisons are available in the source material.
 
-================================================================================
-04. PREVALENCE
-================================================================================
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] The source module does not report population prevalence figures
 for HPV infection, specific genotypes, CIN or cervical cancer. No prevalence percentage can therefore be quoted.
 
 [SOURCE NOTE] Source statements relevant to prevalence interpretation:
-  • More than 200 HPV genotypes are recognised; about 12–14 are carcinogenic.
-  • HPV16 and 18 cause approximately 78% of cervical cancers globally; types
+  - More than 200 HPV genotypes are recognised; about 12-14 are carcinogenic.
+  - HPV16 and 18 cause approximately 78% of cervical cancers globally; types
     31, 33, 45, 52 and 58 add about 18% further (2025 Bhatla review).
-  • A second HPV prevalence peak occurs in older women; this may reflect
+  - A second HPV prevalence peak occurs in older women; this may reflect
     reactivation of latent infection with immunosenescence rather than
     necessarily new acquisition (source note-level concept; not proven for
     every positive test).
-  • Approximately 90% of incident infections clear within 2 years; about 10%
-    persist beyond 12–24 months.
-  • HPV is common and cancer is rare: infection is common and most people
+  - Approximately 90% of incident infections clear within 2 years; about 10%
+    persist beyond 12-24 months.
+  - HPV is common and cancer is rare: infection is common and most people
     clear it; only a minority develop persistent infection and high-grade
     disease.
 
 [CLINICAL EXPLANATION] High-risk vs general population:
-  • General population: transient HPV infection is common in sexually active
+  - General population: transient HPV infection is common in sexually active
     young women; cervical cancer is rare because most infections clear and
     because screening/treatment interrupts progression.
-  • High-risk groups: persistent infection with high-risk types (especially
+  - High-risk groups: persistent infection with high-risk types (especially
     HPV16/18), immunosuppression (HIV, transplant, systemic immunosuppressants)
     and lack of screening/vaccination carry a higher prevalence of HSIL and
     cancer.
-  • The second prevalence peak in older women may be due to reactivation of
+  - The second prevalence peak in older women may be due to reactivation of
     latent HPV from immunosenescence; this is not proof of new sexual
     acquisition in every case.
-  • Prevalence of a positive HPV test is much greater than prevalence of CIN3
-    or cancer — do not equate the two.
+  - Prevalence of a positive HPV test is much greater than prevalence of CIN3
+    or cancer - do not equate the two.
 
-Data limitations for Section 04:
-  • No overall, age-specific, pregnancy-specific or HIV-specific prevalence
+Data limitations for Section 4:
+  - No overall, age-specific, pregnancy-specific or HIV-specific prevalence
     data are present in the source.
-  • No genotype-specific prevalence estimates are given beyond the cancer
+  - No genotype-specific prevalence estimates are given beyond the cancer
     attribution percentages.
 
-================================================================================
-05. RISK FACTORS
-================================================================================
+05. Risk Factors
+==============================================================================
 
 [SOURCE NOTE] Risk factors and determinants of persistence/progression in the
 source module:
-  • Persistent carcinogenic HPV infection — the necessary biological state
+  - Persistent carcinogenic HPV infection - the necessary biological state
     for cervical cancer; repeated detection of the same type is the risk
     state, not a single positive test.
-  • High-risk HPV genotype — HPV16 carries the highest per-infection
+  - High-risk HPV genotype - HPV16 carries the highest per-infection
     persistence/progression risk; HPV18 is disproportionately associated with
     cervical adenocarcinoma; other carcinogenic types intermediate.
-  • Baseline HPV type and 16-year CIN3+ risk estimates: baseline HPV16 ~6%;
+  - Baseline HPV type and 16-year CIN3+ risk estimates: baseline HPV16 ~6%;
     another carcinogenic type 2.0%; no HPV detected 0.8% (note-level
     historical figures).
-  • Tobacco smoking — associated with squamous cervical and vulvar carcinoma;
+  - Tobacco smoking - associated with squamous cervical and vulvar carcinoma;
     proposed mechanisms include altered local epithelial immunity and reduced
     Langerhans cell antigen presentation. Association is stronger for
     squamous carcinoma than adenocarcinoma.
-  • Pregnancy and hormonal/reproductive factors — condylomata may enlarge in
+  - Pregnancy and hormonal/reproductive factors - condylomata may enlarge in
     pregnancy; young age at first full-term birth and high parity are
     epidemiological cofactors.
-  • Long-term oral contraceptive use — modestly increased risk that declines
+  - Long-term oral contraceptive use - modestly increased risk that declines
     after cessation; an association, not an individual deterministic cause.
-  • HIV, solid-organ transplantation and systemic immunosuppression — increase
+  - HIV, solid-organ transplantation and systemic immunosuppression - increase
     persistent HPV infection and cervical precancer risk; impaired
     cell-mediated immunity reduces viral clearance.
-  • Older age/immunosenescence — may permit reactivation of latent HPV and
+  - Older age/immunosenescence - may permit reactivation of latent HPV and
     contribute to the second prevalence peak; not proven for every positive
     test.
-  • Viral factors: E5, E6 and E7 interfere with antigen presentation and
+  - Viral factors: E5, E6 and E7 interfere with antigen presentation and
     interferon signalling, favouring persistence in the basal reservoir.
-  • Behavioural/programme factors implied by the source: lack of vaccination
+  - Behavioural/programme factors implied by the source: lack of vaccination
     before exposure, lack of screening, and not completing follow-up/
     treatment (WHO 2026/90-70-90 framework).
-  • Relative-risk caveat: a handwritten estimate of about a 16-fold risk in
+  - Relative-risk caveat: a handwritten estimate of about a 16-fold risk in
     some immunosuppressed groups lacks a specified population and endpoint;
     do not quote it as a universal multiplier.
 
 [CLINICAL EXPLANATION] Protective factors and risk modification:
-  • HPV vaccination before sexual exposure — prevents new vaccine-type
+  - HPV vaccination before sexual exposure - prevents new vaccine-type
     infection; catch-up still helps but vaccination is not therapeutic.
-  • Smoking cessation — reduces risk but does not erase prior HPV exposure or
+  - Smoking cessation - reduces risk but does not erase prior HPV exposure or
     existing lesions.
-  • Immune reconstitution (e.g. effective antiretroviral therapy in HIV) and
+  - Immune reconstitution (e.g. effective antiretroviral therapy in HIV) and
     avoidance of unnecessary immunosuppression reduce persistence risk but do
     not eliminate existing lesions.
-  • Screening and treatment of HSIL interrupt progression.
-  • Condoms reduce but do not eliminate sexual transmission.
-  • Source caveat: the 16-fold immunosuppression figure is a handwritten
+  - Screening and treatment of HSIL interrupt progression.
+  - Condoms reduce but do not eliminate sexual transmission.
+  - Source caveat: the 16-fold immunosuppression figure is a handwritten
     estimate without a defined population/endpoint; use the qualitative
-    principle — immunosuppression raises persistence and precancer risk — and
+    principle - immunosuppression raises persistence and precancer risk - and
     follow special-population guidance.
 
 Mechanisms:
-  • HPV infects basal epithelial cells via microabrasions; E6/E7 drive
+  - HPV infects basal epithelial cells via microabrasions; E6/E7 drive
     proliferation and impair cell-cycle checkpoints.
-  • Smoking impairs Langerhans cell antigen presentation and local mucosal
+  - Smoking impairs Langerhans cell antigen presentation and local mucosal
     immunity, facilitating persistence.
-  • Immunosuppression reduces T-cell-mediated clearance of HPV-infected
+  - Immunosuppression reduces T-cell-mediated clearance of HPV-infected
     keratinocytes.
-  • Pregnancy-associated hormonal and immunological changes may cause
+  - Pregnancy-associated hormonal and immunological changes may cause
     condylomata to enlarge, but pregnancy is not a cause of cervical cancer.
-  • Latent infection in basal/stem cells can reactivate with waning immunity.
+  - Latent infection in basal/stem cells can reactivate with waning immunity.
 
-================================================================================
-06. PATHOPHYSIOLOGY
-================================================================================
+06. Pathophysiology
+==============================================================================
 
 [SOURCE NOTE] HPV structure and life cycle:
-  • Virion: small, non-enveloped, icosahedral capsid surrounding a circular
+  - Virion: small, non-enveloped, icosahedral capsid surrounding a circular
     double-stranded DNA genome; no lipid envelope, so relatively resistant in
     the environment.
-  • More than 200 genotypes are recognised; the older handwritten count of
+  - More than 200 genotypes are recognised; the older handwritten count of
     about 100 fully sequenced types should not be quoted as the current total.
-  • Early genes: E1, E2, E4, E5, E6 and E7 support replication, transcription,
+  - Early genes: E1, E2, E4, E5, E6 and E7 support replication, transcription,
     epithelial differentiation, immune modulation and transformation.
-  • Late genes: L1 encodes the major capsid protein; L2 encodes the minor
+  - Late genes: L1 encodes the major capsid protein; L2 encodes the minor
     capsid protein. L1 is the antigen used in licensed prophylactic vaccines.
 
 Stepwise infection cycle (source flow):
-  1. Exposure — intimate skin-to-skin or mucosal contact delivers virions to
+  1. Exposure - intimate skin-to-skin or mucosal contact delivers virions to
      genital epithelium.
-  2. Microabrasion — small epithelial breaches expose basal keratinocytes and
+  2. Microabrasion - small epithelial breaches expose basal keratinocytes and
      basement-membrane ligands.
-  3. Basal infection — circular dsDNA genome is maintained as a low-copy
+  3. Basal infection - circular dsDNA genome is maintained as a low-copy
      episome in dividing basal cells.
-  4. Differentiation-dependent cycle — E6/E7 drive proliferation while
+  4. Differentiation-dependent cycle - E6/E7 drive proliferation while
      E1/E2/E4 replicate and package the genome in upper layers.
-  5. Outcome — immune clearance in most people, or persistence with
+  5. Outcome - immune clearance in most people, or persistence with
      progressive E6/E7 deregulation in a minority.
 
 [SOURCE NOTE] Gene functions:
-  • E1: viral DNA replication helicase and replication initiation (replication
+  - E1: viral DNA replication helicase and replication initiation (replication
     enzyme; not a transforming oncoprotein).
-  • E2: viral transcriptional regulation and replication control; restrains
+  - E2: viral transcriptional regulation and replication control; restrains
     E6/E7. Loss of E2 on integration derepresses E6/E7.
-  • E4: productive infection, epithelial differentiation and virion release;
+  - E4: productive infection, epithelial differentiation and virion release;
     expressed late in the productive cycle, not in latency.
-  • E5: growth signalling and immune modulation; contributes to immune
+  - E5: growth signalling and immune modulation; contributes to immune
     evasion; importance varies by genotype.
-  • E6: E6AP-mediated p53 degradation, hTERT activation and PDZ-protein
+  - E6: E6AP-mediated p53 degradation, hTERT activation and PDZ-protein
     effects; targets p53 and telomerase.
-  • E7: pRB binding and functional inactivation with E2F release; drives
+  - E7: pRB binding and functional inactivation with E2F release; drives
     inappropriate G1-to-S progression.
-  • L1: major capsid protein; self-assembles into virus-like particles; the
+  - L1: major capsid protein; self-assembles into virus-like particles; the
     vaccine antigen (VLPs contain no genome).
-  • L2: minor capsid protein; assists genome packaging and entry; not the
+  - L2: minor capsid protein; assists genome packaging and entry; not the
     principal antigen in licensed L1-VLP vaccines.
 
 [SOURCE NOTE] E6 and E7 oncoprotein mechanisms:
-  • E6–p53 axis: high-risk E6 recruits E6AP, a cellular ubiquitin ligase,
+  - E6-p53 axis: high-risk E6 recruits E6AP, a cellular ubiquitin ligase,
     producing ubiquitination and proteasomal degradation of p53. Cells with
     damaged DNA escape arrest, senescence and apoptosis, allowing mutations to
     accumulate.
-  • E6–hTERT axis: E6 promotes transcription of the telomerase catalytic
+  - E6-hTERT axis: E6 promotes transcription of the telomerase catalytic
     subunit gene (hTERT), raising telomerase activity and supporting
-    immortalisation. Supplementary mechanisms — c-MYC-related hTERT
-    transactivation and antagonism of BRCA-mediated hTERT repression — are
+    immortalisation. Supplementary mechanisms - c-MYC-related hTERT
+    transactivation and antagonism of BRCA-mediated hTERT repression - are
     note-level additions, not the core exam definition.
-  • E7–pRB axis: high-risk E7 binds and inactivates pRB, releasing E2F
+  - E7-pRB axis: high-risk E7 binds and inactivates pRB, releasing E2F
     transcription factors that drive S-phase genes.
-  • p16 overexpression: compensatory p16INK4a upregulation follows pRB
+  - p16 overexpression: compensatory p16INK4a upregulation follows pRB
     pathway disruption, producing diffuse block-positive p16 IHC in
     transforming lesions.
-  • E2 restraint/integration: E2 regulates viral transcription and normally
+  - E2 restraint/integration: E2 regulates viral transcription and normally
     restrains E6/E7; integration may delete or disrupt E2 and derepress both
     oncoproteins. Integration is common in high-grade lesions and cancers but
-    is not obligatory — some cancers retain episomal or mixed viral DNA.
-  • Cooperativity: p53 loss plus pRB inactivation plus telomerase activation
+    is not obligatory - some cancers retain episomal or mixed viral DNA.
+  - Cooperativity: p53 loss plus pRB inactivation plus telomerase activation
     is the minimal conceptual triad of HPV transformation.
 
 [SOURCE NOTE] Type-specific natural history and cofactors:
-  • HPV16 carries the highest per-infection risk; other carcinogenic types
+  - HPV16 carries the highest per-infection risk; other carcinogenic types
     are intermediate; HPV-negative women have the lowest risk. 16-year CIN3+
     risk estimates: ~6% baseline HPV16, 2.0% other carcinogenic type, 0.8% no
     HPV detected (historical note-level figures, not lifetime risks).
-  • Absolute viral load is not routinely useful for predicting individual
+  - Absolute viral load is not routinely useful for predicting individual
     progression, although HPV16 shows a stronger genotype-linked association.
-  • Second HPV prevalence peak in older women may reflect reactivation of
+  - Second HPV prevalence peak in older women may reflect reactivation of
     latent infection with immunosenescence, not necessarily new acquisition.
-  • Historical untreated-cohort estimate: about 30% of CIN3 progresses to
+  - Historical untreated-cohort estimate: about 30% of CIN3 progresses to
     invasion over roughly 30 years; does not justify observing CIN3 in
     practice.
-  • Screening under age 25 has limited effectiveness because transient
+  - Screening under age 25 has limited effectiveness because transient
     infection and regressive low-grade lesions are common.
-  • CIN2 is biologically heterogeneous with meaningful regression; CIN3 is a
+  - CIN2 is biologically heterogeneous with meaningful regression; CIN3 is a
     direct precursor generally treated.
-  • Genotype is not destiny: most infections with any type clear; persistence
+  - Genotype is not destiny: most infections with any type clear; persistence
     plus host factors determine the small group that progresses.
-  • HPV is necessary for nearly all cervical squamous cancers, but infection
+  - HPV is necessary for nearly all cervical squamous cancers, but infection
     is common and cancer is rare.
 
 [SOURCE NOTE] Cofactors and immune escape:
-  • Tobacco: associated with squamous cervical and vulvar carcinoma; proposed
+  - Tobacco: associated with squamous cervical and vulvar carcinoma; proposed
     mechanisms include altered local epithelial immunity and reduced
     Langerhans cell antigen presentation; association stronger for squamous
     carcinoma than adenocarcinoma and varies between studies.
-  • Pregnancy and hormones: condylomata may enlarge during pregnancy; young
+  - Pregnancy and hormones: condylomata may enlarge during pregnancy; young
     age at first full-term birth and high parity are epidemiological
     cofactors.
-  • Oral contraceptives: long-term use associated with a modestly increased
+  - Oral contraceptives: long-term use associated with a modestly increased
     risk that declines after cessation; association, not deterministic cause.
-  • HIV and transplant: increase persistent HPV infection and cervical
+  - HIV and transplant: increase persistent HPV infection and cervical
     precancer risk; impaired cell-mediated immunity reduces viral clearance.
-  • Relative-risk caveat: ~16-fold risk estimate in some immunosuppressed
+  - Relative-risk caveat: ~16-fold risk estimate in some immunosuppressed
     groups lacks a specified population/endpoint; do not quote as universal.
-  • Immune escape: E5 and E6/E7 interfere with antigen presentation and
+  - Immune escape: E5 and E6/E7 interfere with antigen presentation and
     interferon signalling, favouring persistence in the basal reservoir.
-  • Reversibility: smoking cessation and immune reconstitution reduce risk but
+  - Reversibility: smoking cessation and immune reconstitution reduce risk but
     do not erase prior HPV exposure or existing lesions.
 
 [SOURCE NOTE] Vaccine immunology (how prophylactic vaccination works):
-  • Recombinant L1 major capsid protein is expressed in a heterologous system
+  - Recombinant L1 major capsid protein is expressed in a heterologous system
     and self-assembles into empty virus-like particles (VLPs).
-  • VLPs contain no viral DNA — non-infectious and non-oncogenic.
-  • Repetitive capsid array stimulates strong B-cell and neutralising antibody
+  - VLPs contain no viral DNA - non-infectious and non-oncogenic.
+  - Repetitive capsid array stimulates strong B-cell and neutralising antibody
     responses; high titres of type-specific neutralising IgG transudate to
     the cervical epithelium and block vaccine-type viral entry into basal
     cells.
-  • Result: reduced vaccine-type persistent infection and vaccine-type CIN/
+  - Result: reduced vaccine-type persistent infection and vaccine-type CIN/
     cancer.
-  • Vaccination is prophylactic only: it does not clear existing HPV, regress
+  - Vaccination is prophylactic only: it does not clear existing HPV, regress
     CIN, or treat genital warts or invasive cancer.
 
 [CLINICAL EXPLANATION] Integration and p16:
-  • Integration of HPV DNA into host genome is a progression event that often
+  - Integration of HPV DNA into host genome is a progression event that often
     disrupts E2, removing its restraint on E6/E7. However, integration is not
     obligatory; episomal viral DNA can persist in cancers.
-  • p16 IHC block positivity reflects pRB inactivation by E7 (compensatory p16
+  - p16 IHC block positivity reflects pRB inactivation by E7 (compensatory p16
     overexpression) and is a surrogate marker, not proof of CIN3 by itself;
     histology and context remain required.
 
-================================================================================
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-================================================================================
+07. Clinical Features
+==============================================================================
+
+[CLINICAL EXPLANATION] HPV infection:
+  - Usually asymptomatic and transient; most infections clear without the
+    person ever knowing they were infected.
+  - May be detected by HPV testing as part of screening; a positive test is
+    not a disease manifestation.
+  - Low-risk HPV6/11 causes anogenital warts (condylomata acuminata) -
+    fleshy, papillomatous, cauliflower-like lesions; may be multiple,
+    recurrent; often asymptomatic or causing discharge, itching or
+    dyspareunia. Recurrent respiratory papillomatosis (RRP) is a rare
+    HPV6/11-associated condition affecting the larynx/airway.
+  - High-risk HPV may cause cervical dysplastic changes and cervical cancer,
+    but early precancer is usually asymptomatic. Symptoms of CIN/cancer:
+    postcoital bleeding, intermenstrual bleeding, postmenopausal bleeding,
+    abnormal vaginal discharge, pelvic pain, dyspareunia; advanced cancer may
+    cause ureteric obstruction, leg oedema and cachexia.
+  - Other HPV-associated cancers (anogenital/oropharyngeal) may be
+    asymptomatic until advanced.
+
+[SOURCE NOTE] Pregnancy-related features:
+  - Condylomata may enlarge during pregnancy; hormonal and immunological
+    changes are implicated.
+  - Pregnancy is not a cause of cervical cancer; cytology/HPV screening
+    intervals are managed per national programmes.
+  - Young age at first full-term birth and high parity are epidemiological
+    cofactors for cervical cancer; these are population-level risk markers,
+    not diagnoses.
+
+[CLINICAL EXPLANATION] Latency and older women:
+  - A second HPV prevalence peak in older women may reflect reactivation of
+    latent infection with immunosenescence, rather than new acquisition.
+  - Therefore a positive HPV test in an older woman is not evidence of recent
+    sexual behaviour change, and should be managed by risk/screening protocol
+    with sensitive counselling.
+
+[CLINICAL EXPLANATION] Immunosuppression/HIV:
+  - Increased risk of persistent infection, multifocal disease, higher-grade
+    lesions and recurrence.
+  - Screening intervals and thresholds may differ; follow special-population
+    guidelines. The source's 16-fold relative-risk figure has no defined
+    population/endpoint and should not be quoted as universal.
+
+[CLINICAL EXPLANATION] Differential presentation:
+  - Anogenital warts vs condylomata lata (syphilis), molluscum contagiosum,
+    skin tags, acrochordon, lichen nitidus, seborrhoeic keratosis, pigmented
+    lesions, anal skin tags/haemorrhoids, vulvar intraepithelial neoplasia,
+    squamous carcinoma.
+  - Cervical precancer/cancer symptoms overlap with benign conditions
+    (polyps, cervicitis, endometriosis, atrophy, pregnancy-related bleeding);
+    tissue diagnosis required.
+  - RRP presents with hoarseness, stridor, respiratory distress in infants;
+    rare but important complication of genital HPV6/11 transmission at birth.
+
+[CLINICAL EXPLANATION] Emergency warning signs:
+  - Airway obstruction/stridor in infant with RRP - urgent airway management.
+  - Heavy vaginal bleeding from cervical cancer - haemodynamic resuscitation
+    and urgent oncology/gynaecology referral.
+  - Anaphylaxis during vaccination (rare) - acute airway/circulatory support;
+    syncope in adolescents - position supine, observe.
+
+08. Diagnosis
+==============================================================================
+
+[CLINICAL EXPLANATION] HPV is diagnosed by molecular testing; disease
+(precancer/cancer) is diagnosed by cytology/histology/colposcopy. Don't
+confuse detection of the virus with diagnosis of a lesion.
+
+A. CLINICAL SUSPICION AND HISTORY
+  - Screening: HPV DNA test positive (genotype/risk group known per
+    programme), abnormal cervical cytology, positive p16/Ki-67 dual stain.
+  - Visible anogenital warts - clinical diagnosis by inspection; biopsy if
+    atypical, pigmented, ulcerated, fixed or treatment-resistant, or if
+    immunosuppressed.
+  - Symptoms of cervical/other HPV cancer: abnormal bleeding, discharge,
+    pelvic pain, mass.
+  - Vaccination history: product, number of doses, age at first dose,
+    immune status.
+  - Sexual history is not used to diagnose HPV; counselling should avoid
+    blame/stigma.
+  - Immunocompromise/HIV status - influences persistence and follow-up.
+
+B. EXAMINATION
+  - Speculum examination for cervical lesion, discharge, warts; vulvar/
+    perianal/anal inspection for warts.
+  - Colposcopy for abnormal cervical screening - see colposcopy module for
+    acetic acid/Lugol/TZ assessment and directed biopsy.
+  - Palpation/rectovaginal examination if cancer suspected.
+  - Do not diagnose cervical cancer from visual inspection alone; biopsy.
+
+C. DIAGNOSTIC TESTS
+  - HPV DNA testing: identifies carcinogenic types; genotyping may be no,
+    limited, extended or full; WHO 2026 risk groups 1a-1d.
+  - Cervical cytology: Pap test - screens for squamous/glandular
+    abnormalities; not a direct HPV test.
+  - p16/Ki-67 dual-stain cytology: adjunct/triage.
+  - Colposcopy with directed biopsy: histological confirmation of CIN.
+  - Anogenital wart diagnosis: clinical inspection; biopsy when diagnosis
+    uncertain or lesion atypical.
+  - RRP: laryngoscopy with biopsy by ENT.
+  - Molecular/ancillary on tissue: p16 IHC, HPV testing where indicated.
+  - No serological test is useful for diagnosing genital HPV infection in
+    practice [CLINICAL EXPLANATION].
+
+D. DIAGNOSTIC CRITERIA / CONFIRMATION
+  - HPV infection: detection of HPV DNA/RNA in a clinical specimen (usually
+    cervical screening sample).
+  - CIN: histological diagnosis on cervical biopsy (LSIL/HSIL; CIN 1/2/3).
+  - Cervical cancer: histological diagnosis on biopsy/excision.
+  - Genital warts: clinical diagnosis; biopsy if atypical.
+  - RRP: laryngoscopic visualisation and biopsy.
+  - There is no role for HPV vaccination status to diagnose infection; a
+    vaccinated person can still have infection/lesions from non-vaccine types
+    or prior infection.
+
+E. SCREENING VERSUS DIAGNOSIS
+  - Screening = HPV DNA testing (primary) +/- cytology/dual stain in
+    asymptomatic people; identifies those needing triage/colposcopy.
+  - Diagnosis = colposcopy + biopsy/histology (CIN/cancer) or clinical
+    diagnosis (warts) / laryngoscopy (RRP).
+  - A positive HPV test does not mean CIN or cancer; a normal cytology does not
+    exclude HPV infection (screening sensitivity limitations).
+  - Screening continues after vaccination because vaccines do not cover all
+    carcinogenic types, prior infection may exist and HPV-independent lesions
+    can occur.
+
+F. DIFFERENTIAL DIAGNOSIS AND DIAGNOSTIC PITFALLS
+  - Do not treat HPV positivity as cancer or CIN.
+  - Do not assume a single negative cytology/HPV test excludes precancer.
+  - Do not truncate follow-up of HPV-positive women; persistence is the risk
+    state.
+  - Do not attribute warts to high-risk HPV types - most are HPV6/11.
+  - Do not overinterpret p16 positivity alone as CIN3.
+  - Do not claim vaccination treats existing infection or lesions.
+  - Do not tell vaccinated women they can stop screening.
+  - Do not quote outdated genotype counts (~100 vs >200) or claim integration
+    is required in every cervical cancer.
+  - Do not quote the 16-fold immunosuppression relative risk as universal.
+  - Do not present the 30% untreated CIN3 progression figure as a reason to
+    observe CIN3.
+  - Do not apply the SAGE October 2026 one-dose update automatically to
+    immunocompromised patients or WLHIV.
+  - Do not diagnose CIN/cancer from colposcopic appearance or iodine/acetowhite
+    change without biopsy.
+
+G. DIAGNOSTIC APPROACH SUMMARY
+  1. Ask about vaccination history (guideline/date, age at first dose, immune
+     status), screening history and symptoms.
+  2. Examine for warts/cervical lesion.
+  3. Screen with HPV DNA (+/- cytology/dual stain) per national programme; start
+     HIV screening schedule per special-population guidance.
+  4. Triage positive HPV results by genotype/risk group, cytology and
+     programme capacity; refer for colposcopy per programme.
+  5. Biopsy/colposcopy for histological diagnosis of CIN/cancer.
+  6. Manage CIN/warts/cancer; do not vaccinate therapeutically.
+  7. Counsel that vaccination is not a treatment and screening must continue.
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 [SOURCE NOTE] HPV and vaccination have no TNM stage. The classifications used
 in this module are:
@@ -511,7 +697,7 @@ A. HPV GENOME AND GENE FUNCTIONS
 
 [SOURCE NOTE] Structure: small, non-enveloped, circular double-stranded DNA
 virus with icosahedral capsid; relatively resistant in environment (no lipid
-envelope). More than 200 genotypes recognised; about 12–14 are carcinogenic.
+envelope). More than 200 genotypes recognised; about 12-14 are carcinogenic.
 The older count of about 100 fully sequenced genotypes is outdated.
 
 B. SPECIES GROUPS AND RISK CLASSIFICATION
@@ -533,12 +719,12 @@ B. SPECIES GROUPS AND RISK CLASSIFICATION
 +----------------------+--------------------------------------------------------------+-----------------------------------------------------------------------+
 
 [SOURCE NOTE] Type contributions to cervical cancer (2025 Bhatla review):
-  • HPV16 + HPV18 together ≈78% of cervical cancers.
-  • Types 31, 33, 45, 52 and 58 add ≈18% further.
-  • HPV16 dominates squamous carcinoma; HPV18 is disproportionately linked to
+  - HPV16 + HPV18 together ~78% of cervical cancers.
+  - Types 31, 33, 45, 52 and 58 add ~18% further.
+  - HPV16 dominates squamous carcinoma; HPV18 is disproportionately linked to
     adenocarcinoma.
 
-[SOURCE NOTE] E6 vs E7 — functional comparison:
+[SOURCE NOTE] E6 vs E7 - functional comparison:
 
 +------------------------------------+--------------------------------------------------------------------+--------------------------------------------------------------------+
 | Feature                            | E6                                                                 | E7                                                                 |
@@ -555,24 +741,24 @@ B. SPECIES GROUPS AND RISK CLASSIFICATION
 +------------------------------------+--------------------------------------------------------------------+--------------------------------------------------------------------+
 
 [SOURCE NOTE] Other molecular concepts:
-  • E2 normally restrains E6/E7; integration may disrupt E2 and derepress
+  - E2 normally restrains E6/E7; integration may disrupt E2 and derepress
     E6/E7. Integration is common in high-grade lesions and cancers but not
     obligatory; some cancers retain episomal or mixed viral DNA.
-  • p16 overexpression follows pRB pathway disruption; diffuse block-positive
+  - p16 overexpression follows pRB pathway disruption; diffuse block-positive
     p16 IHC is a surrogate for transforming HPV infection, not a measure of
     viral load and not proof of CIN3 in isolation.
-  • Minimal conceptual triad of transformation: p53 loss + pRB inactivation +
+  - Minimal conceptual triad of transformation: p53 loss + pRB inactivation +
     telomerase activation.
-  • 16-year CIN3+ risk estimates (handwritten cohort note-level data, not
+  - 16-year CIN3+ risk estimates (handwritten cohort note-level data, not
     lifetime risk): baseline HPV16 ~6%; another carcinogenic type 2.0%; no HPV
     detected 0.8%.
-  • Historical untreated CIN3 progression: about 30% to invasion over ~30
+  - Historical untreated CIN3 progression: about 30% to invasion over ~30
     years (does not justify observation of CIN3).
-  • CIN2: biologically heterogeneous with meaningful regression; CIN3: direct
+  - CIN2: biologically heterogeneous with meaningful regression; CIN3: direct
     precursor generally treated (except specific situations such as
     pregnancy where treatment is deferred).
 
-C. PROPHYLACTIC VACCINE PRODUCTS — COVERAGE
+C. PROPHYLACTIC VACCINE PRODUCTS - COVERAGE
 
 +-----------------------------+-----------------------------------------------------+---------------------------------------------------------------------+
 | Vaccine                     | HPV types covered                                   | Main advantage / limitation                                         |
@@ -587,35 +773,35 @@ C. PROPHYLACTIC VACCINE PRODUCTS — COVERAGE
 +-----------------------------+-----------------------------------------------------+---------------------------------------------------------------------+
 
 [SOURCE NOTE] Vaccine platform and population impact:
-  • All licensed HPV vaccines are recombinant L1 virus-like particle (VLP)
+  - All licensed HPV vaccines are recombinant L1 virus-like particle (VLP)
     subunit vaccines; VLPs contain no viral genome, are non-infectious and
     non-oncogenic.
-  • Repetitive L1 epitopes generate high-titre type-specific neutralising
+  - Repetitive L1 epitopes generate high-titre type-specific neutralising
     IgG that blocks viral entry into basal cells.
-  • Population impact: nonavalent vaccine could prevent approximately 90% of
+  - Population impact: nonavalent vaccine could prevent approximately 90% of
     cervical cancers at population level when coverage is high and vaccination
-    precedes exposure — this is not 90% individual protection for every
+    precedes exposure - this is not 90% individual protection for every
     person.
-  • Herd effect: high coverage reduces circulating vaccine-type HPV and
+  - Herd effect: high coverage reduces circulating vaccine-type HPV and
     indirectly protects some unvaccinated people, including males in
     population programmes.
-  • Prophylactic only: vaccination does not clear existing HPV, regress CIN,
+  - Prophylactic only: vaccination does not clear existing HPV, regress CIN,
     treat genital warts or treat invasive cancer. It is not therapeutic.
-  • Product choice in national programmes depends on availability, WHO
+  - Product choice in national programmes depends on availability, WHO
     prequalification, regulatory approval, procurement and cost.
 
-D. VACCINE SCHEDULES — DATE-STAMPED RECOMMENDATIONS
+D. VACCINE SCHEDULES - DATE-STAMPED RECOMMENDATIONS
 
 +----------------------------------+---------------------------------------------------------------+---------------------------------------------------------------+
 | Source / date                    | Immunocompetent people                                        | Immunocompromised / HIV                                       |
 +----------------------------------+---------------------------------------------------------------+---------------------------------------------------------------+
-| WHO 2022 position paper          | Girls 9–14 and women 15–20 could receive one or two doses;    | At least 2 doses, and 3 where feasible; never included in     |
+| WHO 2022 position paper          | Girls 9-14 and women 15-20 could receive one or two doses;    | At least 2 doses, and 3 where feasible; never included in     |
 |                                  | women older than 21: two doses generally 6 months apart       | single-dose simplification                                    |
 +----------------------------------+---------------------------------------------------------------+---------------------------------------------------------------+
-| Bhatla 2025 FIGO summary         | Reports reduced-dose options and two doses for age 21 and     | Describes 3 doses (0, 1–2 and 6 months) at the time of        |
+| Bhatla 2025 FIGO summary         | Reports reduced-dose options and two doses for age 21 and     | Describes 3 doses (0, 1-2 and 6 months) at the time of        |
 |                                  | above                                                         | writing                                                       |
 +----------------------------------+---------------------------------------------------------------+---------------------------------------------------------------+
-| WHO SAGE October 2026            | One dose is most efficient for girls 9–14; a single dose can  | Minimum 2 doses and, where feasible, 3 doses                  |
+| WHO SAGE October 2026            | One dose is most efficient for girls 9-14; a single dose can  | Minimum 2 doses and, where feasible, 3 doses                  |
 |                                  | be used up to age 30                                          |                                                               |
 +----------------------------------+---------------------------------------------------------------+---------------------------------------------------------------+
 | Historical ACIP / label teaching| 2 doses if series started before 15th birthday; 3 doses if    | 3 doses                                                       |
@@ -623,16 +809,16 @@ D. VACCINE SCHEDULES — DATE-STAMPED RECOMMENDATIONS
 +----------------------------------+---------------------------------------------------------------+---------------------------------------------------------------+
 
 [SOURCE NOTE] Schedule rules:
-  • Dose questions require three pieces of information: guideline/date, age
+  - Dose questions require three pieces of information: guideline/date, age
     at first dose, and immune status. Without these the question is
     unanswerable.
-  • WHO 2022 offered reduced-dose options; SAGE October 2026 reinforced a
-    single dose for girls 9–14 and stated it can be used up to age 30.
-  • Immunocompromised people and people living with HIV were not included in
+  - WHO 2022 offered reduced-dose options; SAGE October 2026 reinforced a
+    single dose for girls 9-14 and stated it can be used up to age 30.
+  - Immunocompromised people and people living with HIV were not included in
     single-dose simplification and require at least 2 doses, 3 where feasible.
-  • A revised consolidated WHO position paper is expected in 2027; until then
+  - A revised consolidated WHO position paper is expected in 2027; until then
     follow current national immunisation policy.
-  • The historical ACIP pattern (2 doses if before 15th birthday, 3 if at or
+  - The historical ACIP pattern (2 doses if before 15th birthday, 3 if at or
     after 15) is useful for older exam questions but is not the current WHO
     universal rule.
 
@@ -664,256 +850,94 @@ even in vaccinated cohorts because prevalent precancer and non-vaccine-type
 disease persist. Programme success depends on coverage, recall systems,
 colposcopy access and treatment capacity.
 
-================================================================================
-08. CLINICAL FEATURES
-================================================================================
-
-[CLINICAL EXPLANATION] HPV infection:
-  • Usually asymptomatic and transient; most infections clear without the
-    person ever knowing they were infected.
-  • May be detected by HPV testing as part of screening; a positive test is
-    not a disease manifestation.
-  • Low-risk HPV6/11 causes anogenital warts (condylomata acuminata) —
-    fleshy, papillomatous, cauliflower-like lesions; may be multiple,
-    recurrent; often asymptomatic or causing discharge, itching or
-    dyspareunia. Recurrent respiratory papillomatosis (RRP) is a rare
-    HPV6/11-associated condition affecting the larynx/airway.
-  • High-risk HPV may cause cervical dysplastic changes and cervical cancer,
-    but early precancer is usually asymptomatic. Symptoms of CIN/cancer:
-    postcoital bleeding, intermenstrual bleeding, postmenopausal bleeding,
-    abnormal vaginal discharge, pelvic pain, dyspareunia; advanced cancer may
-    cause ureteric obstruction, leg oedema and cachexia.
-  • Other HPV-associated cancers (anogenital/oropharyngeal) may be
-    asymptomatic until advanced.
-
-[SOURCE NOTE] Pregnancy-related features:
-  • Condylomata may enlarge during pregnancy; hormonal and immunological
-    changes are implicated.
-  • Pregnancy is not a cause of cervical cancer; cytology/HPV screening
-    intervals are managed per national programmes.
-  • Young age at first full-term birth and high parity are epidemiological
-    cofactors for cervical cancer; these are population-level risk markers,
-    not diagnoses.
-
-[CLINICAL EXPLANATION] Latency and older women:
-  • A second HPV prevalence peak in older women may reflect reactivation of
-    latent infection with immunosenescence, rather than new acquisition.
-  • Therefore a positive HPV test in an older woman is not evidence of recent
-    sexual behaviour change, and should be managed by risk/screening protocol
-    with sensitive counselling.
-
-[CLINICAL EXPLANATION] Immunosuppression/HIV:
-  • Increased risk of persistent infection, multifocal disease, higher-grade
-    lesions and recurrence.
-  • Screening intervals and thresholds may differ; follow special-population
-    guidelines. The source's 16-fold relative-risk figure has no defined
-    population/endpoint and should not be quoted as universal.
-
-[CLINICAL EXPLANATION] Differential presentation:
-  • Anogenital warts vs condylomata lata (syphilis), molluscum contagiosum,
-    skin tags, acrochordon, lichen nitidus, seborrhoeic keratosis, pigmented
-    lesions, anal skin tags/haemorrhoids, vulvar intraepithelial neoplasia,
-    squamous carcinoma.
-  • Cervical precancer/cancer symptoms overlap with benign conditions
-    (polyps, cervicitis, endometriosis, atrophy, pregnancy-related bleeding);
-    tissue diagnosis required.
-  • RRP presents with hoarseness, stridor, respiratory distress in infants;
-    rare but important complication of genital HPV6/11 transmission at birth.
-
-[CLINICAL EXPLANATION] Emergency warning signs:
-  • Airway obstruction/stridor in infant with RRP — urgent airway management.
-  • Heavy vaginal bleeding from cervical cancer — haemodynamic resuscitation
-    and urgent oncology/gynaecology referral.
-  • Anaphylaxis during vaccination (rare) — acute airway/circulatory support;
-    syncope in adolescents — position supine, observe.
-
-================================================================================
-09. DIAGNOSIS
-================================================================================
-
-[CLINICAL EXPLANATION] HPV is diagnosed by molecular testing; disease
-(precancer/cancer) is diagnosed by cytology/histology/colposcopy. Don't
-confuse detection of the virus with diagnosis of a lesion.
-
-A. CLINICAL SUSPICION AND HISTORY
-  • Screening: HPV DNA test positive (genotype/risk group known per
-    programme), abnormal cervical cytology, positive p16/Ki-67 dual stain.
-  • Visible anogenital warts — clinical diagnosis by inspection; biopsy if
-    atypical, pigmented, ulcerated, fixed or treatment-resistant, or if
-    immunosuppressed.
-  • Symptoms of cervical/other HPV cancer: abnormal bleeding, discharge,
-    pelvic pain, mass.
-  • Vaccination history: product, number of doses, age at first dose,
-    immune status.
-  • Sexual history is not used to diagnose HPV; counselling should avoid
-    blame/stigma.
-  • Immunocompromise/HIV status — influences persistence and follow-up.
-
-B. EXAMINATION
-  • Speculum examination for cervical lesion, discharge, warts; vulvar/
-    perianal/anal inspection for warts.
-  • Colposcopy for abnormal cervical screening — see colposcopy module for
-    acetic acid/Lugol/TZ assessment and directed biopsy.
-  • Palpation/rectovaginal examination if cancer suspected.
-  • Do not diagnose cervical cancer from visual inspection alone; biopsy.
-
-C. DIAGNOSTIC TESTS
-  • HPV DNA testing: identifies carcinogenic types; genotyping may be no,
-    limited, extended or full; WHO 2026 risk groups 1a–1d.
-  • Cervical cytology: Pap test — screens for squamous/glandular
-    abnormalities; not a direct HPV test.
-  • p16/Ki-67 dual-stain cytology: adjunct/triage.
-  • Colposcopy with directed biopsy: histological confirmation of CIN.
-  • Anogenital wart diagnosis: clinical inspection; biopsy when diagnosis
-    uncertain or lesion atypical.
-  • RRP: laryngoscopy with biopsy by ENT.
-  • Molecular/ancillary on tissue: p16 IHC, HPV testing where indicated.
-  • No serological test is useful for diagnosing genital HPV infection in
-    practice [CLINICAL EXPLANATION].
-
-D. DIAGNOSTIC CRITERIA / CONFIRMATION
-  • HPV infection: detection of HPV DNA/RNA in a clinical specimen (usually
-    cervical screening sample).
-  • CIN: histological diagnosis on cervical biopsy (LSIL/HSIL; CIN 1/2/3).
-  • Cervical cancer: histological diagnosis on biopsy/excision.
-  • Genital warts: clinical diagnosis; biopsy if atypical.
-  • RRP: laryngoscopic visualisation and biopsy.
-  • There is no role for HPV vaccination status to diagnose infection; a
-    vaccinated person can still have infection/lesions from non-vaccine types
-    or prior infection.
-
-E. SCREENING VERSUS DIAGNOSIS
-  • Screening = HPV DNA testing (primary) ± cytology/dual stain in
-    asymptomatic people; identifies those needing triage/colposcopy.
-  • Diagnosis = colposcopy + biopsy/histology (CIN/cancer) or clinical
-    diagnosis (warts) / laryngoscopy (RRP).
-  • A positive HPV test does not mean CIN or cancer; a normal cytology does not
-    exclude HPV infection (screening sensitivity limitations).
-  • Screening continues after vaccination because vaccines do not cover all
-    carcinogenic types, prior infection may exist and HPV-independent lesions
-    can occur.
-
-F. DIFFERENTIAL DIAGNOSIS AND DIAGNOSTIC PITFALLS
-  • Do not treat HPV positivity as cancer or CIN.
-  • Do not assume a single negative cytology/HPV test excludes precancer.
-  • Do not truncate follow-up of HPV-positive women; persistence is the risk
-    state.
-  • Do not attribute warts to high-risk HPV types — most are HPV6/11.
-  • Do not overinterpret p16 positivity alone as CIN3.
-  • Do not claim vaccination treats existing infection or lesions.
-  • Do not tell vaccinated women they can stop screening.
-  • Do not quote outdated genotype counts (~100 vs >200) or claim integration
-    is required in every cervical cancer.
-  • Do not quote the 16-fold immunosuppression relative risk as universal.
-  • Do not present the 30% untreated CIN3 progression figure as a reason to
-    observe CIN3.
-  • Do not apply the SAGE October 2026 one-dose update automatically to
-    immunocompromised patients or WLHIV.
-  • Do not diagnose CIN/cancer from colposcopic appearance or iodine/acetowhite
-    change without biopsy.
-
-G. DIAGNOSTIC APPROACH SUMMARY
-  1. Ask about vaccination history (guideline/date, age at first dose, immune
-     status), screening history and symptoms.
-  2. Examine for warts/cervical lesion.
-  3. Screen with HPV DNA (± cytology/dual stain) per national programme; start
-     HIV screening schedule per special-population guidance.
-  4. Triage positive HPV results by genotype/risk group, cytology and
-     programme capacity; refer for colposcopy per programme.
-  5. Biopsy/colposcopy for histological diagnosis of CIN/cancer.
-  6. Manage CIN/warts/cancer; do not vaccinate therapeutically.
-  7. Counsel that vaccination is not a treatment and screening must continue.
-
-================================================================================
-10. LABORATORY / INVESTIGATIONS
-================================================================================
+09. Laboratory Investigations
+==============================================================================
 
 A. INITIAL / BASIC INVESTIGATIONS
-  • No routine blood tests diagnose HPV infection, CIN or cervical cancer.
-  • Pregnancy test before colposcopy/treatment/cervical procedures
+  - No routine blood tests diagnose HPV infection, CIN or cervical cancer.
+  - Pregnancy test before colposcopy/treatment/cervical procedures
     [CLINICAL EXPLANATION].
-  • HIV testing where status unknown or risk factors present; immunosuppression
+  - HIV testing where status unknown or risk factors present; immunosuppression
     changes follow-up [CLINICAL EXPLANATION].
-  • Full blood count if abnormal bleeding [CLINICAL EXPLANATION].
-  • The source does not specify a basic laboratory panel for HPV infection.
+  - Full blood count if abnormal bleeding [CLINICAL EXPLANATION].
+  - The source does not specify a basic laboratory panel for HPV infection.
 
-B. SPECIFIC LABORATORY TESTS — VIROLOGY AND SCREENING
-  • HPV DNA testing: detects high-risk/carcinogenic HPV genotypes; primary
+B. SPECIFIC LABORATORY TESTS - VIROLOGY AND SCREENING
+  - HPV DNA testing: detects high-risk/carcinogenic HPV genotypes; primary
     screening test. Genotyping levels: no genotyping (pooled positive/
-    negative); limited (16, 18 ±45; remaining pooled); extended (16, 18/45
+    negative); limited (16, 18 +/-45; remaining pooled); extended (16, 18/45
     separately plus risk groups); full (each type).
-  • WHO 2026 genotype groups: 1a = HPV16; 1b = HPV18/45; 1c = HPV31/33/35/52/58;
+  - WHO 2026 genotype groups: 1a = HPV16; 1b = HPV18/45; 1c = HPV31/33/35/52/58;
     1d = HPV39/51/56/59.
-  • Cervical cytology (Pap): liquid-based/conventional; Bethesda reporting
+  - Cervical cytology (Pap): liquid-based/conventional; Bethesda reporting
     (NILM, ASC-US, LSIL, ASC-H, HSIL, AGC, carcinoma).
-  • p16/Ki-67 dual-stain cytology: liquid cytology assay detecting co-expression
+  - p16/Ki-67 dual-stain cytology: liquid cytology assay detecting co-expression
     of p16 and Ki-67 in the same single cell; screening/triage biomarker.
-  • Viral load: absolute viral load is NOT routinely useful for predicting
+  - Viral load: absolute viral load is NOT routinely useful for predicting
     individual progression (source statement), although HPV16 shows stronger
     genotype-linked association.
-  • No routine serology for diagnosis.
+  - No routine serology for diagnosis.
 
 C. CONFIRMATORY TESTS
-  • Colposcopy and directed cervical biopsy; histological examination.
-  • Excisional biopsy for suspected cancer/glandular lesions.
-  • Laryngoscopy and biopsy for RRP.
-  • Biopsy of atypical/genital warts when diagnosis uncertain.
-  • p16 IHC on tissue as adjunct in equivocal CIN; not a stand-alone
+  - Colposcopy and directed cervical biopsy; histological examination.
+  - Excisional biopsy for suspected cancer/glandular lesions.
+  - Laryngoscopy and biopsy for RRP.
+  - Biopsy of atypical/genital warts when diagnosis uncertain.
+  - p16 IHC on tissue as adjunct in equivocal CIN; not a stand-alone
     diagnostic test.
 
 D. IMAGING
-  • No imaging for HPV infection or genital warts.
-  • Pelvic MRI/CT/PET for staging invasive cervical cancer; not detailed in
+  - No imaging for HPV infection or genital warts.
+  - Pelvic MRI/CT/PET for staging invasive cervical cancer; not detailed in
     this source.
-  • Colposcopy is a magnified visual examination, not radiological imaging.
-  • Obstetric ultrasound is unrelated to HPV diagnosis (used for pregnancy
+  - Colposcopy is a magnified visual examination, not radiological imaging.
+  - Obstetric ultrasound is unrelated to HPV diagnosis (used for pregnancy
     care).
 
 E. HISTOPATHOLOGY / CYTOLOGY
-  • Cytology: screening test; may show koilocytosis, ASC-US, LSIL, ASC-H,
+  - Cytology: screening test; may show koilocytosis, ASC-US, LSIL, ASC-H,
     HSIL, AGC, carcinoma.
-  • Histology (biopsy): CIN/LSIL/HSIL; invasive cancer.
-  • p16 IHC: block-positive staining = pRB pathway disruption/E7 effect;
+  - Histology (biopsy): CIN/LSIL/HSIL; invasive cancer.
+  - p16 IHC: block-positive staining = pRB pathway disruption/E7 effect;
     surrogate marker not direct measure of viral load.
-  • Warts: acanthosis, papillomatosis, koilocytosis; clinical diagnosis
+  - Warts: acanthosis, papillomatosis, koilocytosis; clinical diagnosis
     usually sufficient.
 
 F. MOLECULAR / GENETIC
-  • HPV DNA genotyping and E6/E7 oncogene biology (not routine clinical assay
+  - HPV DNA genotyping and E6/E7 oncogene biology (not routine clinical assay
     in this module).
-  • E6/E7 mechanisms: E6–E6AP–p53 degradation, E6–hTERT; E7–pRB–E2F release.
-  • p16 overexpression and p16 IHC as downstream marker.
-  • E2/integration status: research/pathology concept; integration common but
+  - E6/E7 mechanisms: E6-E6AP-p53 degradation, E6-hTERT; E7-pRB-E2F release.
+  - p16 overexpression and p16 IHC as downstream marker.
+  - E2/integration status: research/pathology concept; integration common but
     not obligatory.
-  • Viral load not routinely useful.
-  • Host genetic/immune factors and HLA may influence persistence (general
+  - Viral load not routinely useful.
+  - Host genetic/immune factors and HLA may influence persistence (general
     [CLINICAL EXPLANATION]; not detailed in source).
-  • Vaccine-type HPV detection after vaccination is possible from non-vaccine
+  - Vaccine-type HPV detection after vaccination is possible from non-vaccine
     types or prior infection; no routine vaccine failure testing.
 
 G. FETAL INVESTIGATIONS
-  • Not applicable to HPV diagnosis. In pregnancy, obstetric ultrasound/fetal
+  - Not applicable to HPV diagnosis. In pregnancy, obstetric ultrasound/fetal
     monitoring as indicated for gestational care; RRP is a neonatal/infant
     consequence of perinatal HPV6/11 transmission and is diagnosed by
     laryngoscopy in the infant, not prenatal fetal testing.
 
 H. MONITORING / FOLLOW-UP INVESTIGATIONS
-  • Screening after vaccination continues per national programme; the source
+  - Screening after vaccination continues per national programme; the source
     gives no specific interval for vaccinated women.
-  • HPV-positive women: follow triage/colposcopy programme; WHO 2026
+  - HPV-positive women: follow triage/colposcopy programme; WHO 2026
     follow-up capacity applies at every step.
-  • Women living with HIV (WLHIV): follow the relevant special-population
+  - Women living with HIV (WLHIV): follow the relevant special-population
     screening pathway; the exact start age and interval are not specified in
     this module source.
-  • After CIN treatment: post-treatment follow-up per programme (HPV-based
+  - After CIN treatment: post-treatment follow-up per programme (HPV-based
     test of cure commonly; exact interval not in source).
-  • Warts: clinical follow-up; recurrence common; biopsy if atypical.
-  • RRP: ENT surveillance; repeated procedures often needed [CLINICAL
+  - Warts: clinical follow-up; recurrence common; biopsy if atypical.
+  - RRP: ENT surveillance; repeated procedures often needed [CLINICAL
     EXPLANATION].
 
-================================================================================
-11. MANAGEMENT
-================================================================================
+10. Management
+==============================================================================
 
 [SOURCE NOTE] Management in this module has two distinct arms:
   (1) Primary prevention - prophylactic HPV vaccination before exposure, with
@@ -929,7 +953,7 @@ genital HPV infection. Management of a positive HPV test is therefore not
 surveillance according to the national programme, and treatment of confirmed
 lesions. Vaccination and screening are complementary, not alternatives.
 
-11.1 MANAGEMENT PRINCIPLES
+10.1 MANAGEMENT PRINCIPLES
   * Prevent new vaccine-type infection by vaccinating before sexual exposure;
     catch-up vaccination still provides benefit and is recommended by age and
     programme rules.
@@ -947,7 +971,7 @@ lesions. Vaccination and screening are complementary, not alternatives.
   * Public-health impact depends on coverage, recall systems, colposcopy
     access and treatment completion - not on vaccine introduction alone.
 
-11.2 PRE-VACCINATION ASSESSMENT
+10.2 PRE-VACCINATION ASSESSMENT
 [SOURCE NOTE / CLINICAL EXPLANATION] Before discussing a dose, establish the
 three facts that make a schedule question answerable:
   1. Which guideline/date is being applied (WHO 2022 position paper, October
@@ -973,7 +997,7 @@ Additional assessment:
   * Do not use HPV vaccination decisions to judge or discuss a person's sexual
     history; offer non-stigmatising counselling.
 
-11.3 PRODUCT SELECTION AND COVERAGE
+10.3 PRODUCT SELECTION AND COVERAGE
 [SOURCE NOTE] All licensed prophylactic HPV vaccines are recombinant L1
 virus-like particle (VLP) vaccines. The L1 protein self-assembles into empty
 capsids with repetitive epitopes; the VLPs contain no viral genome, are
@@ -1004,7 +1028,7 @@ neutralising IgG that blocks viral entry into basal cells.
     exposure. This is a population-level estimate, not 90% individual
     protection for every vaccinated person.
 
-11.4 VACCINATION SCHEDULES - DATE-STAMPED RULES
+10.4 VACCINATION SCHEDULES - DATE-STAMPED RULES
 [SOURCE NOTE / CURRENT GUIDELINE] Source-attributed policy is date-stamped.
 WHO 2022 allowed reduced-dose options; WHO SAGE in October 2026 reinforced a
 single dose for girls aged 9-14 and stated that a single dose can be used up to
@@ -1045,7 +1069,7 @@ being used.
     2026 SAGE advice as a completed consolidated position paper or invent its
     final wording.
 
-11.5 ADMINISTRATION, SAFETY AND AFTERCARE
+10.5 ADMINISTRATION, SAFETY AND AFTERCARE
 [SOURCE NOTE, with standard administration detail labelled]
   * Administer by the route, dose volume and schedule specified in the product
     label and national programme; this module's source specifies age/immune
@@ -1070,7 +1094,7 @@ being used.
   * Record product, dose number, date and age at first dose in the immunisation
     record to avoid missed or unnecessary additional doses.
 
-11.6 SPECIAL POPULATIONS AND SITUATIONS
+10.6 SPECIAL POPULATIONS AND SITUATIONS
   * Immunocompromised people and people living with HIV:
        - Give at least 2 doses, and 3 where feasible.
        - Do not apply the single-dose simplification automatically.
@@ -1106,7 +1130,7 @@ being used.
        - Do not vaccinate as treatment or delay referral. Refer for biopsy,
          histological confirmation and oncology management.
 
-11.7 SCREENING AFTER VACCINATION AND MANAGEMENT OF POSITIVE RESULTS
+10.7 SCREENING AFTER VACCINATION AND MANAGEMENT OF POSITIVE RESULTS
 [SOURCE NOTE]
   * Vaccinated women still require routine cervical screening according to
     national programmes. The source gives no specific shortened interval or
@@ -1127,7 +1151,7 @@ being used.
     colposcopy pathways (covered in the colposcopy module) apply follow-up
     capacity at every step.
 
-11.8 MANAGEMENT OF ESTABLISHED HPV-RELATED CONDITIONS (OVERVIEW)
+10.8 MANAGEMENT OF ESTABLISHED HPV-RELATED CONDITIONS (OVERVIEW)
 [CLINICAL EXPLANATION] This module is not a treatment manual for each lesion,
 but the following principles prevent the common error of using vaccination as
 therapy. Definitive treatment is covered in the relevant precancer, colposcopy
@@ -1162,7 +1186,7 @@ and oncology modules.
          and repeated procedures. Vaccination prevents new HPV6/11 infection
          but does not treat established RRP.
 
-11.9 PUBLIC-HEALTH MANAGEMENT: WHO 90-70-90 AND ELIMINATION
+10.9 PUBLIC-HEALTH MANAGEMENT: WHO 90-70-90 AND ELIMINATION
 [SOURCE NOTE / CURRENT GUIDELINE - WHO Global Strategy as cited in source]
 The WHO strategy defines cervical cancer elimination as a public-health
 incidence threshold, not viral eradication. All three pillars must function.
@@ -1194,7 +1218,7 @@ incidence threshold, not viral eradication. All three pillars must function.
   * Elimination (<4 new cases per 100,000 women per year) does not mean HPV or
     cervical cancer has disappeared, and screening must not be withdrawn.
 
-11.10 MANAGEMENT PITFALLS
+10.10 MANAGEMENT PITFALLS
   * Vaccinating a woman with known CIN2/3 instead of treating the lesion.
   * Telling a vaccinated woman she can stop screening.
   * Treating inadvertent vaccination in pregnancy as grounds for termination.
@@ -1212,190 +1236,8 @@ incidence threshold, not viral eradication. All three pillars must function.
   * Presenting elimination as eradication or as a reason to stop vaccination,
     screening or treatment.
 
-================================================================================
-12. MANAGEMENT FLOWCHART
-================================================================================
-
-[CLINICAL EXPLANATION] The flowcharts below translate the source rules into
-decision logic. They are programme-level tools, not a substitute for national
-policy or individual clinical assessment.
-
-12.1 VACCINATION DECISION FLOWCHART - ASK THREE QUESTIONS FIRST
-
-  +-----------------------------------------------------------------------+
-  | Person asks about HPV vaccination                                     |
-  +-----------------------------------------------------------------------+
-                                    |
-                                    v
-  +-----------------------------------------------------------------------+
-  | Is there a contraindication?                                          |
-  | Severe allergic reaction to previous dose or vaccine component?       |
-  +-----------------------------------------------------------------------+
-              | YES                                      | NO
-              v                                          v
-  +---------------------------+          +----------------------------------+
-  | Do not vaccinate;         |          | Establish the three facts:       |
-  | document allergy;         |          | (1) guideline/date               |
-  | refer per local protocol  |          | (2) age at first dose/current age|
-  +---------------------------+          | (3) immune status                |
-                                         +----------------------------------+
-                                                        |
-                                                        v
-                          +-----------------------------------------------------+
-                          | Is the person immunocompromised or living with HIV? |
-                          +-----------------------------------------------------+
-                              | YES                              | NO
-                              v                                  v
-            +----------------------------------+   +----------------------------------+
-            | Minimum 2 doses;                 |   | Age 9-14 and immunocompetent?    |
-            | give 3 where feasible;           |   +----------------------------------+
-            | never automatic single dose      |        | YES                | NO
-            +----------------------------------+        v                    v
-                                          +------------------------+  +------------------------------+
-                                          | October 2026 SAGE:     |  | Age up to 30?                |
-                                          | single dose is most    |  +------------------------------+
-                                          | efficient (WHO 2022    |     | YES               | NO
-                                          | allowed 1 or 2)        |     v                   v
-                                          +------------------------+  +------------------+  +-----------------------------+
-                                                                      | Single dose can  |  | Follow national policy;     |
-                                                                      | be used (Oct 2026|  | WHO 2022: >21 usually       |
-                                                                      | SAGE)            |  | 2 doses ~6 months apart;    |
-                                                                      +------------------+  | older ACIP teaching: 3 if   |
-                                                                                          | started at/after 15         |
-                                                                                          +-----------------------------+
-                                                        |
-                                                        v
-                          +-----------------------------------------------------+
-                          | Before/after vaccination counselling:               |
-                          | - prophylactic only; no clearance of existing HPV   |
-                          | - pregnancy precaution; inadvertent dose not grounds|
-                          |   for termination                                   |
-                          | - local reactions/syncope; seated observation       |
-                          | - infertility/POI concerns unsupported              |
-                          | - screening MUST continue after vaccination         |
-                          +-----------------------------------------------------+
-                                                        |
-                                                        v
-                          +-----------------------------------------------------+
-                          | Document product, date, dose number, age at first   |
-                          | dose and next dose/screening advice                 |
-                          +-----------------------------------------------------+
-
-  Important branch notes:
-    * If the question states only an age without guideline/date and immune
-      status, the answer is incomplete - return to the three facts.
-    * A woman with prior HPV, CIN or warts is still vaccinated if otherwise
-      eligible; her lesion is managed separately.
-    * A pregnant woman: vaccination is a precaution; do not terminate pregnancy
-      after inadvertent vaccination. Follow local policy for deferral.
-    * Pending WHO 2027 consolidated position paper, national immunisation
-      policy governs.
-
-12.2 SCREENING AND MANAGEMENT AFTER VACCINATION
-
-  +-----------------------------------------------------------------------+
-  | Vaccinated woman attends for cervical screening / asks about screening|
-  +-----------------------------------------------------------------------+
-                                    |
-                                    v
-  +-----------------------------------------------------------------------+
-  | Has she completed vaccination?                                        |
-  | (Yes/No does NOT determine need for screening)                       |
-  +-----------------------------------------------------------------------+
-                                    |
-                                    v
-  +-----------------------------------------------------------------------+
-  | Continue national cervical screening programme (HPV-based/high-       |
-  | performance test, with cytology/triage per programme)                 |
-  | Do NOT stop screening because of vaccination                          |
-  +-----------------------------------------------------------------------+
-                                    |
-                                    v
-  +-----------------------------------------------------------------------+
-  | Screening result abnormal or HPV-positive?                           |
-  +-----------------------------------------------------------------------+
-              | NO                                      | YES
-              v                                          v
-  +---------------------------+          +----------------------------------+
-  | Return to routine         |          | Triage by genotype/risk group,   |
-  | screening interval per    |          | cytology and programme pathway   |
-  | national programme        |          +----------------------------------+
-  +---------------------------+                         |
-                                                        v
-                          +-----------------------------------------------------+
-                          | Does triage indicate colposcopy/biopsy?             |
-                          +-----------------------------------------------------+
-                              | NO                               | YES
-                              v                                  v
-            +----------------------------------+   +----------------------------------+
-            | Surveillance per programme;      |   | Colposcopy with directed biopsy; |
-            | persistence/risk reassessed at   |   | histological diagnosis of CIN or |
-            | next round                       |   | cancer                           |
-            +----------------------------------+   +----------------------------------+
-                                                        |
-                                                        v
-                          +-----------------------------------------------------+
-                          | Histology: normal / CIN1 / CIN2 / CIN3 / AIS /      |
-                          | invasive cancer                                     |
-                          +-----------------------------------------------------+
-                              |                    |                    |
-                    normal/CIN1 v          CIN2/CIN3/AIS v         invasive v
-            +----------------------+   +----------------------+  +----------------------+
-            | Surveillance per     |   | Treat/stage per      |  | Refer gynaecological |
-            | programme; do not    |   | lesion and pregnancy |  | oncology; biopsy,    |
-            | treat on HPV result  |   | status; CIN3 treated |  | imaging and cancer   |
-            | alone                |   | except specific      |  | management; vaccine  |
-            +----------------------+   | situations (e.g.     |  | is not therapy       |
-                                       | pregnancy deferral)  |  +----------------------+
-                                       +----------------------+
-                                                        |
-                                                        v
-                          +-----------------------------------------------------+
-                          | Post-treatment follow-up per programme; counsel on  |
-                          | recurrence risk, screening continuation and HPV     |
-                          | vaccination for eligible people                      |
-                          +-----------------------------------------------------+
-
-12.3 PUBLIC-HEALTH ELIMINATION PATHWAY (WHO 90-70-90)
-
-  +-----------------------------------------------------------------------+
-  | National cervical cancer prevention programme                         |
-  +-----------------------------------------------------------------------+
-                                    |
-          +-------------------------+-------------------------+
-          |                         |                         |
-          v                         v                         v
-  +-------------------+   +-------------------+   +-------------------+
-  | VACCINATION       |   | SCREENING         |   | TREATMENT/CARE    |
-  | 90% of girls      |   | 70% of women      |   | 90% precancer     |
-  | fully vaccinated  |   | screened with a   |   | treated; 90%      |
-  | by age 15         |   | high-performance  |   | invasive cancer   |
-  |                   |   | test at 35 and 45 |   | managed           |
-  +-------------------+   +-------------------+   +-------------------+
-          |                         |                         |
-          +-------------------------+-------------------------+
-                                    |
-                                    v
-  +-----------------------------------------------------------------------+
-  | Coverage, recall, colposcopy access and treatment completion checked  |
-  | at every step; screen continues for decades even in vaccinated cohorts|
-  +-----------------------------------------------------------------------+
-                                    |
-                                    v
-  +-----------------------------------------------------------------------+
-  | Incidence falls below 4 new cervical cancer cases per 100,000 women   |
-  | per year = PUBLIC-HEALTH ELIMINATION (not viral eradication)          |
-  +-----------------------------------------------------------------------+
-                                    |
-                                    v
-  +-----------------------------------------------------------------------+
-  | Vaccination, screening and treatment remain active; no stopping of    |
-  | screening or withdrawal of programme because threshold is met         |
-  +-----------------------------------------------------------------------+
-
-================================================================================
-13. COMPLICATIONS AND PROGNOSIS
-================================================================================
+10.11 Complications and prognosis
+---------------------------------
 
 [CLINICAL EXPLANATION] HPV infection is extremely common and usually
 self-limited; the clinically important outcomes are persistence, precancer and
@@ -1404,7 +1246,7 @@ treatment. Prognosis therefore depends on genotype, persistence, immune status,
 lesion histology and access to screening/treatment - not on a single positive
 test.
 
-13.1 NATURAL HISTORY AND PROGNOSIS OF HPV INFECTION
+10.12 NATURAL HISTORY AND PROGNOSIS OF HPV INFECTION
 [SOURCE NOTE]
   * About 90% of incident HPV infections clear within 2 years. Most sexually
     active people are exposed to HPV at some point, yet cervical cancer is
@@ -1434,7 +1276,7 @@ test.
     Diffuse block-positive p16 is a surrogate of pRb pathway disruption, not a
     measure of viral load or a stand-alone diagnosis of CIN3.
 
-13.2 PROGNOSIS AND DURABILITY OF VACCINATION
+10.13 PROGNOSIS AND DURABILITY OF VACCINATION
 [SOURCE NOTE]
   * Licensed L1-VLP vaccines are prophylactic: they block new vaccine-type
     infection but cannot clear established infection, regress CIN, or treat
@@ -1456,7 +1298,7 @@ test.
     reactivation, and immune reconstitution/smoking cessation can reduce risk
     but does not erase prior exposure or existing lesions.
 
-13.3 VACCINE SAFETY, COMPLICATIONS AND COUNSELLING OUTCOMES
+10.14 VACCINE SAFETY, COMPLICATIONS AND COUNSELLING OUTCOMES
 [SOURCE NOTE / CLINICAL EXPLANATION]
   * Common: local injection-site pain, redness and swelling; transient
     headache or fever. These are usually self-limited.
@@ -1475,7 +1317,7 @@ test.
     and no evidence-based role for post-vaccination serology to guide clinical
     management.
 
-13.4 COMPLICATIONS OF HPV-RELATED DISEASE AND PREGNANCY
+10.15 COMPLICATIONS OF HPV-RELATED DISEASE AND PREGNANCY
 [SOURCE NOTE / CLINICAL EXPLANATION]
   * Genital warts (HPV6/11): may be multiple, recurrent and cause discharge,
     itching or dyspareunia; condylomata may enlarge during pregnancy. Biopsy is
@@ -1502,7 +1344,7 @@ test.
     this module's source and are covered in the colposcopy/precancer and
     oncology modules.
 
-13.5 PUBLIC-HEALTH PROGNOSIS AND ELIMINATION
+10.16 PUBLIC-HEALTH PROGNOSIS AND ELIMINATION
 [SOURCE NOTE]
   * WHO 90-70-90: 90% of girls fully vaccinated by age 15; 70% of women
     screened with a high-performance test at ages 35 and 45; 90% of women with
@@ -1520,7 +1362,7 @@ test.
     vaccination and screening targets will not translate into incidence
     reduction.
 
-13.6 PROGNOSTIC FACTORS - QUICK TABLE
+10.17 PROGNOSTIC FACTORS - QUICK TABLE
 
 +-------------------------------+-----------------------------------------------------------------------+-----------------------------------------------------------------------+
 | Factor                        | Direction of prognosis                                               | Clinical implication                                                  |
@@ -1550,11 +1392,10 @@ test.
 | Screening/treatment access    | Determines whether precancer is found and treated before invasion    | Strong recall, colposcopy and treatment completion are essential     |
 +-------------------------------+-----------------------------------------------------------------------+-----------------------------------------------------------------------+
 
-================================================================================
-14. FOLLOW-UP AND COUNSELLING
-================================================================================
+10.18 Follow-up and counselling
+-------------------------------
 
-14.1 FOLLOW-UP AFTER VACCINATION
+10.19 FOLLOW-UP AFTER VACCINATION
 [SOURCE NOTE / CLINICAL EXPLANATION]
   * Remain seated/observed briefly after vaccination because syncope can occur
     in adolescents.
@@ -1576,7 +1417,7 @@ test.
     patients/colleagues to follow current national immunisation policy until
     then.
 
-14.2 FOLLOW-UP AFTER A POSITIVE HPV TEST OR PRECANCER
+10.20 FOLLOW-UP AFTER A POSITIVE HPV TEST OR PRECANCER
 [SOURCE NOTE / CLINICAL EXPLANATION]
   * A positive HPV test alone is not a diagnosis. Follow the programme's triage
     pathway by genotype/risk group, cytology and capacity; refer for colposcopy
@@ -1596,7 +1437,7 @@ test.
   * Immunosuppressed/HIV-positive patients need special-population follow-up
     because of multifocal/persistent disease and recurrence risk.
 
-14.3 COUNSELLING - CORE MESSAGES AND SAMPLE EXPLANATIONS
+10.21 COUNSELLING - CORE MESSAGES AND SAMPLE EXPLANATIONS
 
 +----------------------------------------+------------------------------------------------------------------------------------------------------+
 | Patient concern / question             | Correct counselling message                                                                          |
@@ -1631,7 +1472,7 @@ test.
 | elimination is declared?"              | means <4 new cases per 100,000 women per year, not eradication.                                      |
 +----------------------------------------+------------------------------------------------------------------------------------------------------+
 
-14.4 PREVENTION AND LIFESTYLE COUNSELLING
+10.22 PREVENTION AND LIFESTYLE COUNSELLING
 [CLINICAL EXPLANATION, with source-linked points labelled]
   * HPV vaccination before sexual exposure is the most effective primary
     prevention; catch-up vaccination still provides benefit according to age
@@ -1649,7 +1490,7 @@ test.
   * Immunosuppressed patients should follow special-population guidance and
     optimise control of the underlying condition where possible.
 
-14.5 PREGNANCY, FUTURE FERTILITY AND NEONATAL CONSIDERATIONS
+10.23 PREGNANCY, FUTURE FERTILITY AND NEONATAL CONSIDERATIONS
 [SOURCE NOTE / CLINICAL EXPLANATION]
   * HPV vaccination does not treat existing HPV or CIN and does not replace
     indicated colposcopy/biopsy.
@@ -1665,7 +1506,7 @@ test.
   * Future cervical screening and contraception can be planned in the
     postpartum/post-treatment period according to national programmes.
 
-14.6 WARNING SIGNS AND WHEN TO RETURN
+10.24 WARNING SIGNS AND WHEN TO RETURN
   * Postcoital, intermenstrual or postmenopausal bleeding; persistent abnormal
     discharge; pelvic pain or dyspareunia - seek assessment, do not assume
     benign.
@@ -1678,7 +1519,7 @@ test.
   * After CIN treatment, new bleeding, discharge, pain or fever - assess for
     treatment complication/recurrence per local protocol.
 
-14.7 DOCUMENTATION AND PROGRAMME COMMUNICATION
+10.25 DOCUMENTATION AND PROGRAMME COMMUNICATION
   * Document guideline/date used, age at first dose, immune status, product,
     dose number and advice given.
   * Communicate clearly that HPV is common, often transient and not evidence of
@@ -1686,11 +1527,10 @@ test.
   * Arrange recall/screening reminders and explain that screening continues
     after vaccination and after elimination targets are met.
 
-================================================================================
-15. HIGH-YIELD REVISION
-================================================================================
+10.26 High-yield revision, rapid recall and MCQs
+------------------------------------------------
 
-15.1 NUMERICAL VALUES, CUTOFFS AND KEY FIGURES
+10.27 NUMERICAL VALUES, CUTOFFS AND KEY FIGURES
 All figures below are preserved from the module source material; where the source
 does not give a rate or interval, that limitation is stated.
 
@@ -1757,7 +1597,7 @@ does not give a rate or interval, that limitation is stated.
 | Cytology screening under age 25               | Limited effectiveness in young women                   | Transient infection and regressive low-grade lesions are common       |
 +----------------------------------------------+--------------------------------------------------------+-----------------------------------------------------------------------+
 
-15.2 CLASSIFICATION AND COMPARISON TABLES
+10.28 CLASSIFICATION AND COMPARISON TABLES
 
 A. SPECIES GROUPS, RISK AND CANCER ASSOCIATIONS
 
@@ -1859,7 +1699,7 @@ F. WHO 90-70-90 AND ELIMINATION
 | Elimination threshold         | <4 new cervical cancer cases per 100,000 women/year  | Public-health elimination, NOT viral eradication      |
 +-------------------------------+-------------------------------------------------------+-------------------------------------------------------+
 
-15.3 GOLDEN RULES AND RAPID-FIRE SOURCE PEARLS
+10.29 GOLDEN RULES AND RAPID-FIRE SOURCE PEARLS
 
 A. GOLDEN RULES BY SOURCE BLOCK
 
@@ -1939,7 +1779,7 @@ B. LAST-MINUTE SOURCE PEARLS (22 RAPID-FIRE POINTS)
      precancer treated and 90% invasive cancer managed; elimination is under 4
      per 100,000 per year.
 
-15.4 COMPLETE EXAMINER TRAPS
+10.30 COMPLETE EXAMINER TRAPS
 
 [SOURCE NOTE] Every examiner trap listed in the source material is consolidated
 below. They are the highest-yield negative marks in this module.
@@ -1991,7 +1831,7 @@ below. They are the highest-yield negative marks in this module.
  20. Treating a positive HPV test as a cancer diagnosis: positive HPV is common
      and usually transient; histological confirmation is needed for CIN/cancer.
 
-15.5 SOURCE FLASHCARDS - ACTIVE RECALL (15)
+10.31 SOURCE FLASHCARDS - ACTIVE RECALL (15)
 
 F1. Q: Describe the basic structure of HPV.
     A: A small, non-enveloped virus with a circular double-stranded DNA genome
@@ -2073,7 +1913,7 @@ F15. Q: State the WHO 90-70-90 targets and the elimination threshold.
         90% of invasive cancer managed. Elimination is under 4 new cases per
         100,000 women per year.
 
-15.6 SOURCE MCQs - VIGNETTES WITH ANSWERS AND RATIONALES (10)
+10.32 SOURCE MCQs - VIGNETTES WITH ANSWERS AND RATIONALES (10)
 
 MCQ 1
   A 27-year-old woman has a cervical biopsy showing high-grade dysplasia. Which
@@ -2205,7 +2045,7 @@ MCQ 10
   overexpression and a stronger transforming drive. Integration is common but
   not universal.
 
-15.7 MNEMONICS AND ONE-LINE DISTINCTIONS
+10.33 MNEMONICS AND ONE-LINE DISTINCTIONS
   * "E6 eats p53 and extends telomeres; E7 releases E2F from pRb."
   * "L1 = major capsid and vaccine antigen; L2 = minor capsid."
   * "2-4-9": Cervarix 2 types, Gardasil 4 types, Gardasil 9 = 9 genotypes (not
@@ -2227,7 +2067,7 @@ MCQ 10
   * "Three pillars: vaccinate, screen, treat - plus systems to complete
     follow-up."
 
-15.8 SOURCE LIMITATIONS AND EVIDENCE BOUNDARIES
+10.34 SOURCE LIMITATIONS AND EVIDENCE BOUNDARIES
   * This is a corpus-derived rebuild; independent live guideline verification
     is pending. It states guideline/date attribution present in the source and
     does not claim live web verification.
@@ -2250,3 +2090,182 @@ MCQ 10
     consolidated WHO position paper or extend single-dose simplification to
     immunocompromised people or people living with HIV.
 
+11. Management Flowchart
+==============================================================================
+
+[CLINICAL EXPLANATION] The flowcharts below translate the source rules into
+decision logic. They are programme-level tools, not a substitute for national
+policy or individual clinical assessment.
+
+11.1 VACCINATION DECISION FLOWCHART - ASK THREE QUESTIONS FIRST
+
+  +-----------------------------------------------------------------------+
+  | Person asks about HPV vaccination                                     |
+  +-----------------------------------------------------------------------+
+                                    |
+                                    v
+  +-----------------------------------------------------------------------+
+  | Is there a contraindication?                                          |
+  | Severe allergic reaction to previous dose or vaccine component?       |
+  +-----------------------------------------------------------------------+
+              | YES                                      | NO
+              v                                          v
+  +---------------------------+          +----------------------------------+
+  | Do not vaccinate;         |          | Establish the three facts:       |
+  | document allergy;         |          | (1) guideline/date               |
+  | refer per local protocol  |          | (2) age at first dose/current age|
+  +---------------------------+          | (3) immune status                |
+                                         +----------------------------------+
+                                                        |
+                                                        v
+                          +-----------------------------------------------------+
+                          | Is the person immunocompromised or living with HIV? |
+                          +-----------------------------------------------------+
+                              | YES                              | NO
+                              v                                  v
+            +----------------------------------+   +----------------------------------+
+            | Minimum 2 doses;                 |   | Age 9-14 and immunocompetent?    |
+            | give 3 where feasible;           |   +----------------------------------+
+            | never automatic single dose      |        | YES                | NO
+            +----------------------------------+        v                    v
+                                          +------------------------+  +------------------------------+
+                                          | October 2026 SAGE:     |  | Age up to 30?                |
+                                          | single dose is most    |  +------------------------------+
+                                          | efficient (WHO 2022    |     | YES               | NO
+                                          | allowed 1 or 2)        |     v                   v
+                                          +------------------------+  +------------------+  +-----------------------------+
+                                                                      | Single dose can  |  | Follow national policy;     |
+                                                                      | be used (Oct 2026|  | WHO 2022: >21 usually       |
+                                                                      | SAGE)            |  | 2 doses ~6 months apart;    |
+                                                                      +------------------+  | older ACIP teaching: 3 if   |
+                                                                                          | started at/after 15         |
+                                                                                          +-----------------------------+
+                                                        |
+                                                        v
+                          +-----------------------------------------------------+
+                          | Before/after vaccination counselling:               |
+                          | - prophylactic only; no clearance of existing HPV   |
+                          | - pregnancy precaution; inadvertent dose not grounds|
+                          |   for termination                                   |
+                          | - local reactions/syncope; seated observation       |
+                          | - infertility/POI concerns unsupported              |
+                          | - screening MUST continue after vaccination         |
+                          +-----------------------------------------------------+
+                                                        |
+                                                        v
+                          +-----------------------------------------------------+
+                          | Document product, date, dose number, age at first   |
+                          | dose and next dose/screening advice                 |
+                          +-----------------------------------------------------+
+
+  Important branch notes:
+    * If the question states only an age without guideline/date and immune
+      status, the answer is incomplete - return to the three facts.
+    * A woman with prior HPV, CIN or warts is still vaccinated if otherwise
+      eligible; her lesion is managed separately.
+    * A pregnant woman: vaccination is a precaution; do not terminate pregnancy
+      after inadvertent vaccination. Follow local policy for deferral.
+    * Pending WHO 2027 consolidated position paper, national immunisation
+      policy governs.
+
+11.2 SCREENING AND MANAGEMENT AFTER VACCINATION
+
+  +-----------------------------------------------------------------------+
+  | Vaccinated woman attends for cervical screening / asks about screening|
+  +-----------------------------------------------------------------------+
+                                    |
+                                    v
+  +-----------------------------------------------------------------------+
+  | Has she completed vaccination?                                        |
+  | (Yes/No does NOT determine need for screening)                       |
+  +-----------------------------------------------------------------------+
+                                    |
+                                    v
+  +-----------------------------------------------------------------------+
+  | Continue national cervical screening programme (HPV-based/high-       |
+  | performance test, with cytology/triage per programme)                 |
+  | Do NOT stop screening because of vaccination                          |
+  +-----------------------------------------------------------------------+
+                                    |
+                                    v
+  +-----------------------------------------------------------------------+
+  | Screening result abnormal or HPV-positive?                           |
+  +-----------------------------------------------------------------------+
+              | NO                                      | YES
+              v                                          v
+  +---------------------------+          +----------------------------------+
+  | Return to routine         |          | Triage by genotype/risk group,   |
+  | screening interval per    |          | cytology and programme pathway   |
+  | national programme        |          +----------------------------------+
+  +---------------------------+                         |
+                                                        v
+                          +-----------------------------------------------------+
+                          | Does triage indicate colposcopy/biopsy?             |
+                          +-----------------------------------------------------+
+                              | NO                               | YES
+                              v                                  v
+            +----------------------------------+   +----------------------------------+
+            | Surveillance per programme;      |   | Colposcopy with directed biopsy; |
+            | persistence/risk reassessed at   |   | histological diagnosis of CIN or |
+            | next round                       |   | cancer                           |
+            +----------------------------------+   +----------------------------------+
+                                                        |
+                                                        v
+                          +-----------------------------------------------------+
+                          | Histology: normal / CIN1 / CIN2 / CIN3 / AIS /      |
+                          | invasive cancer                                     |
+                          +-----------------------------------------------------+
+                              |                    |                    |
+                    normal/CIN1 v          CIN2/CIN3/AIS v         invasive v
+            +----------------------+   +----------------------+  +----------------------+
+            | Surveillance per     |   | Treat/stage per      |  | Refer gynaecological |
+            | programme; do not    |   | lesion and pregnancy |  | oncology; biopsy,    |
+            | treat on HPV result  |   | status; CIN3 treated |  | imaging and cancer   |
+            | alone                |   | except specific      |  | management; vaccine  |
+            +----------------------+   | situations (e.g.     |  | is not therapy       |
+                                       | pregnancy deferral)  |  +----------------------+
+                                       +----------------------+
+                                                        |
+                                                        v
+                          +-----------------------------------------------------+
+                          | Post-treatment follow-up per programme; counsel on  |
+                          | recurrence risk, screening continuation and HPV     |
+                          | vaccination for eligible people                      |
+                          +-----------------------------------------------------+
+
+11.3 PUBLIC-HEALTH ELIMINATION PATHWAY (WHO 90-70-90)
+
+  +-----------------------------------------------------------------------+
+  | National cervical cancer prevention programme                         |
+  +-----------------------------------------------------------------------+
+                                    |
+          +-------------------------+-------------------------+
+          |                         |                         |
+          v                         v                         v
+  +-------------------+   +-------------------+   +-------------------+
+  | VACCINATION       |   | SCREENING         |   | TREATMENT/CARE    |
+  | 90% of girls      |   | 70% of women      |   | 90% precancer     |
+  | fully vaccinated  |   | screened with a   |   | treated; 90%      |
+  | by age 15         |   | high-performance  |   | invasive cancer   |
+  |                   |   | test at 35 and 45 |   | managed           |
+  +-------------------+   +-------------------+   +-------------------+
+          |                         |                         |
+          +-------------------------+-------------------------+
+                                    |
+                                    v
+  +-----------------------------------------------------------------------+
+  | Coverage, recall, colposcopy access and treatment completion checked  |
+  | at every step; screen continues for decades even in vaccinated cohorts|
+  +-----------------------------------------------------------------------+
+                                    |
+                                    v
+  +-----------------------------------------------------------------------+
+  | Incidence falls below 4 new cervical cancer cases per 100,000 women   |
+  | per year = PUBLIC-HEALTH ELIMINATION (not viral eradication)          |
+  +-----------------------------------------------------------------------+
+                                    |
+                                    v
+  +-----------------------------------------------------------------------+
+  | Vaccination, screening and treatment remain active; no stopping of    |
+  | screening or withdrawal of programme because threshold is met         |
+  +-----------------------------------------------------------------------+

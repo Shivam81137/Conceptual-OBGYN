@@ -1,6 +1,6 @@
 MODULE 01 — TORCH Infections
 
-Source tag: Pavika Lal, Renu Gupta, Prativa Verma • Chapter 20: TORCH Infections
+Source tag: Pavika Lal, Renu Gupta, Prativa Verma - Chapter 20: TORCH Infections
 Document type: Standalone clinical revision module (corpus-derived rebuild)
 
 Evidence note: This document is rebuilt from the project's existing structured
@@ -12,18 +12,19 @@ explanation; [CURRENT GUIDELINE] is used only where the source material explicit
 names a guideline or update.
 
 ================================================================================
-01. TOPIC / INTRODUCTION
-================================================================================
+
+01. Topic / Clinical Overview
+==============================================================================
 
 [SOURCE NOTE] TORCH is the acronym for the common congenital fetal infections:
 Toxoplasmosis, Rubella, Cytomegalovirus (CMV), Herpes simplex virus (HSV), and
-"Other" infections — principally syphilis, varicella-zoster virus (VZV) and
+"Other" infections - principally syphilis, varicella-zoster virus (VZV) and
 parvovirus B19. These are vertically transmitted infections capable of causing
 diverse neonatal sequelae, ranging from severe cardiac and brain defects to
 long-term neurodevelopmental delay. The source module covers serology and IgG
 avidity, the 18-20-week amniotic-fluid polymerase chain reaction (PCR) gateway,
 the fetal ultrasound signature, and toxoplasmosis, syphilis, rubella, CMV, HSV,
-parvovirus B19 and VZV — with every treatment regimen, gestational cutoff and
+parvovirus B19 and VZV - with every treatment regimen, gestational cutoff and
 examiner trap. [SOURCE NOTE]
 
 [CLINICAL EXPLANATION] TORCH infections sit at the centre of obstetric
@@ -84,17 +85,51 @@ Important pregnancy, labour, postpartum and gynaecological associations:
     CMV or Toxoplasma). [SOURCE NOTE]
 
 [CURRENT GUIDELINE] The source tag for this module is Pavika Lal, Renu Gupta,
-Prativa Verma • Chapter 20: TORCH Infections. No separate society guideline
+Prativa Verma - Chapter 20: TORCH Infections. No separate society guideline
 number is attached in the source material; statements are therefore attributed to
 the module source tag. [SOURCE NOTE]
 
-================================================================================
-02. DEFINITION
-================================================================================
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Genital Herpes in Pregnancy, Management (Green-top Guideline No. 30). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/genital-herpes-in-pregnancy-management-green-top-guideline-no-30/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+2. Chickenpox in Pregnancy (Green-top Guideline No. 13). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/chickenpox-in-pregnancy-green-top-guideline-no-13/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+3. Syphilis During Pregnancy - STI Treatment Guidelines. https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] TORCH complex: the group of common congenital infections caused
 by Toxoplasma gondii, rubella virus, cytomegalovirus, herpes simplex virus
-and "Other" agents — syphilis (Treponema pallidum), varicella-zoster virus
+and "Other" agents - syphilis (Treponema pallidum), varicella-zoster virus
 and parvovirus B19.
 
 Causative organisms and organism types:
@@ -160,7 +195,7 @@ Paired serology pattern reading (2 x 2 matrix):
     Low avidity (< 30%)  --> primary infection within 3 months
     High avidity (> 60%) --> past infection or vaccination (> 3 months)
 
-[SOURCE NOTE] Key diagnostic threshold — amniotic-fluid PCR:
+[SOURCE NOTE] Key diagnostic threshold - amniotic-fluid PCR:
   - Amniotic-fluid PCR is only meaningful after 18-20 weeks of gestation
     (for toxoplasmosis and as the general TORCH gateway):
       (1) PCR turns positive only 6-8 weeks after initial maternal infection;
@@ -169,7 +204,7 @@ Paired serology pattern reading (2 x 2 matrix):
   - Interpretation: a positive PCR confirms fetal infection (but not
     necessarily fetal disease); a negative PCR does not exclude infection
     because sensitivity is never 100%.
-  - Legal window constraint: a narrow decision window — medical termination of
+  - Legal window constraint: a narrow decision window - medical termination of
     pregnancy (MTP) is legally not performed beyond 20 weeks (or beyond
     24 weeks for lethal fetal malformations), so the result must return
     inside that window to be actionable.
@@ -185,8 +220,8 @@ Organism-specific diagnostic definitions:
     septal defect [VSD]) as the classic triad, plus other features.
   - CMV: congenital CMV is confirmed within 3 weeks of birth by neonatal
     saliva or urine PCR (to distinguish congenital from natal transmission).
-  - HSV: genital herpes is classified as a first (initial) episode — primary
-    or non-primary — versus a recurrent episode; perinatal transmission is
+  - HSV: genital herpes is classified as a first (initial) episode - primary
+    or non-primary - versus a recurrent episode; perinatal transmission is
     5% congenital, 85% neonatal and 10% postnatally acquired.
   - Syphilis: early syphilis (incubation 9-90 days, average 21 days; pregnancy
     cutoff till 27 weeks), latent/secondary syphilis (after months in 25% of
@@ -216,9 +251,8 @@ Organism-specific diagnostic definitions:
     from intrapartum (natal) acquisition: neonatal saliva/urine PCR must be
     obtained within 3 weeks of birth to confirm congenital CMV.
 
-================================================================================
-03. INCIDENCE
-================================================================================
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source material does not provide a consolidated incidence figure
 for TORCH infections as a group, nor for toxoplasmosis, rubella, syphilis,
@@ -232,7 +266,7 @@ transmission risk:
       * Toxoplasmosis: transplacental transfer increases with placental
         maturation and advancing gestational age; no numerical transmission
         rate is given in the source.
-      * Rubella: transmission risk by gestation — < 12 weeks 90%, 12-16 weeks
+      * Rubella: transmission risk by gestation - < 12 weeks 90%, 12-16 weeks
         55%, > 16 weeks 45%.
       * CMV: 30-40% fetal transmission in primary maternal CMV; 1-2% in
         non-primary/reactivated CMV; gestational transmission rises from
@@ -255,9 +289,8 @@ incidence, geographical incidence comparisons beyond toxoplasmosis
 seroprevalence, or age-specific incidence. These should be verified against
 current epidemiological surveillance before citation. [SOURCE NOTE]
 
-================================================================================
-04. PREVALENCE
-================================================================================
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] Seroprevalence or population prevalence figures present in the
 source are organism-specific:
@@ -279,7 +312,7 @@ source are organism-specific:
   - Rubella: high community herd immunity (98-99%) from MMR vaccination makes
     routine antenatal screening unnecessary; no seroprevalence figure is given.
   - Syphilis: no prevalence figure is given, but prevalence is used
-    operationally to choose the screening strategy — low-prevalence areas
+    operationally to choose the screening strategy - low-prevalence areas
     (< 5%) versus high-prevalence areas (> 5%).
   - VZV: no population seroprevalence figure is given.
 
@@ -300,16 +333,15 @@ Data limitations: Overall TORCH prevalence in pregnancy is not provided in the
 source; figures are heterogeneous (seroprevalence, birth prevalence,
 transmission risk) and should not be combined.
 
-================================================================================
-05. RISK FACTORS
-================================================================================
+05. Risk Factors
+==============================================================================
 
 [SOURCE NOTE] Risk factors are organism-specific.
 
 Toxoplasmosis:
-  - Definitive host: cats and felines — sexual reproduction produces oocysts
+  - Definitive host: cats and felines - sexual reproduction produces oocysts
     passed in cat faeces, contaminating soil and water.
-  - Intermediate hosts: humans, pigs and lambs — ingest oocysts, develop
+  - Intermediate hosts: humans, pigs and lambs - ingest oocysts, develop
     parasitaemia lasting up to 10 days, then form lifelong dormant tissue
     cysts.
   - Transmission kinetics: transplacental transfer increases with placental
@@ -397,20 +429,19 @@ IgG: pre-pregnancy immunity protects the fetus and fetal infection is very
 rare; acute primary infection in pregnancy causes severe fetal outcomes
 because protective maternal IgG is absent. [SOURCE NOTE]
 
-TRAP: Examiner trap · low avidity is not always recent — Low IgG avidity can
+TRAP: Examiner trap - low avidity is not always recent - Low IgG avidity can
 persist for years in some women. A positive IgG + IgM needs a confirmatory
-second sample before committing to recent infection — never act on a single
+second sample before committing to recent infection - never act on a single
 low-avidity result alone. [SOURCE NOTE]
 
-TRAP: Examiner trap · transmission is not severity — Transplacental
+TRAP: Examiner trap - transmission is not severity - Transplacental
 transmission rises with advancing gestation for most TORCH agents, but the
 risk of severe fetal disease falls. Do not answer "worse outcome" just because
-third-trimester transmission is highest — the first trimester is the
+third-trimester transmission is highest - the first trimester is the
 teratogenic window. [SOURCE NOTE]
 
-================================================================================
-06. PATHOPHYSIOLOGY
-================================================================================
+06. Pathophysiology
+==============================================================================
 
 [CLINICAL EXPLANATION] General principles of vertical transmission:
   - Transmission occurs transplacentally when the organism crosses the
@@ -432,11 +463,11 @@ teratogenic window. [SOURCE NOTE]
   1. Preconception (2-5 weeks): pre-existing maternal IgG protects; fetal
      affection very rare.
   2. Embryogenesis (3-12 weeks): neural-tube formation and active
-     organogenesis — the MOST severe affection.
+     organogenesis - the MOST severe affection.
   3. Fetal period (after organogenesis): less severe affection, but higher
      transmission.
 
-[SOURCE NOTE] The amniotic-fluid PCR window — mechanism:
+[SOURCE NOTE] The amniotic-fluid PCR window - mechanism:
   - PCR becomes positive only 6-8 weeks after initial maternal infection.
   - Fetal urination, which excretes the pathogen into amniotic fluid, is fully
     established only by 18-20 weeks.
@@ -481,7 +512,7 @@ Syphilis:
     ulcerates into the classic chancre.
   - Latent/secondary syphilis: occurs after months in 25% of patients;
     widespread mucocutaneous papular rash with generalised lymphadenopathy.
-  - Tertiary syphilis: occurs after 20-40 years (in one-third of patients) —
+  - Tertiary syphilis: occurs after 20-40 years (in one-third of patients) -
     neurosyphilis and cardiovascular syphilis.
 
 Rubella:
@@ -548,7 +579,7 @@ Parvovirus B19:
 
 Varicella-zoster virus:
   - VZV is a herpes virus (dsDNA).
-  - Primary chickenpox in pregnancy can cause maternal pneumonia — this is the
+  - Primary chickenpox in pregnancy can cause maternal pneumonia - this is the
     maternal danger.
   - Herpes zoster (shingles) in pregnancy carries 0% risk of congenital
     varicella syndrome because maternal IgG is already present.
@@ -569,7 +600,7 @@ single finding is pathognomonic):
     and encephalitis.
   - Hydrops with fetal anaemia (MCA-PSV > 1.5 MoM) and no maternal atypical
     antibodies should prompt parvovirus B19 and TORCH screen.
-  - A normal ultrasound does not exclude infection — especially CMV, where
+  - A normal ultrasound does not exclude infection - especially CMV, where
     brain findings may evolve through the third trimester.
 
 Cranial, extracranial and placental/fluid ultrasound findings:
@@ -589,159 +620,14 @@ Cranial, extracranial and placental/fluid ultrasound findings:
   | schizencephaly)                        |                                      |                                |
   +----------------------------------------+--------------------------------------+--------------------------------+
 
-================================================================================
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-================================================================================
-
-[SOURCE NOTE] There is no single staging system for TORCH infections. The
-module uses organism-specific classifications, gestational timing categories
-and a serological matrix.
-
-A. Gestational timing of maternal infection:
-  - Preconception: pre-existing maternal IgG protects; fetal affection rare.
-  - First trimester / embryogenesis (3-12 weeks postfertilisation): most severe
-    fetal affection; fetus most vulnerable between week 3 and weeks 8-12.
-  - Fetal period (after organogenesis): less severe affection but higher
-    transmission.
-  - Amniotic-fluid PCR gateway: meaningful only after 18-20 weeks (PCR positive
-    6-8 weeks after maternal infection; fetal urination established by
-    18-20 weeks).
-
-B. Causative organism classification:
-
-  +--------------------------+------------------------------------------+--------------------------------------+
-  | Infection                | Organism                                 | Organism class                       |
-  +--------------------------+------------------------------------------+--------------------------------------+
-  | Toxoplasmosis            | Toxoplasma gondii                        | Protozoan parasite                   |
-  | Syphilis                 | Treponema pallidum                       | Spirochaete bacterium                |
-  | Varicella (chickenpox)   | Varicella-zoster virus                   | Herpes virus (dsDNA)                 |
-  | Parvovirus B19           | Parvovirus B19                           | ssDNA virus (Parvoviridae)           |
-  | Rubella                  | Rubella virus                            | ssRNA virus (Togaviridae)            |
-  | CMV                      | Cytomegalovirus                          | dsDNA virus                          |
-  | HSV                      | Herpes simplex virus types 1 and 2       | DNA virus                            |
-  +--------------------------+------------------------------------------+--------------------------------------+
-
-C. Serological classification matrix (paired IgM and IgG):
-
-  +------------------+------------------------------------+----------------------------------------------------+
-  | Serology         | Interpretation                     | Action                                             |
-  +------------------+------------------------------------+----------------------------------------------------+
-  | IgM+ / IgG-      | Recent infection (< 10 days)       | Confirm; date infection; assess fetal risk        |
-  | IgM+ / IgG+      | Recent infection (> 10 days)       | Run IgG avidity                                    |
-  | IgG+ / IgM-      | Past infection / immunity          | Reassure (check rubella immunity/vaccination)      |
-  | IgM- / IgG-      | Infection excluded / susceptible   | Prevention counselling; consider vaccination where available |
-  +------------------+------------------------------------+----------------------------------------------------+
-  | Avidity          | Low < 30% = primary within 3 months; high > 60% = past (> 3 months) or vaccination; low avidity may persist for years |
-  +------------------+------------------------------------+----------------------------------------------------+
-
-D. Rubella gestational risk classification:
-
-  +------------------+-------------------------+-------------------------------------------------------+
-  | Gestational age  | Fetal transmission risk | Congenital defect risk                                |
-  +------------------+-------------------------+-------------------------------------------------------+
-  | < 12 weeks       | 90%                     | 97%                                                   |
-  | 12-16 weeks      | 55%                     | 20%                                                   |
-  | > 16 weeks       | 45%                     | Minimal — risk of deafness only                       |
-  +------------------+-------------------------+-------------------------------------------------------+
-
-E. Syphilis stages:
-
-  +---------------------+------------------------------------------+----------------------------------------------------+
-  | Stage               | Timing / incubation                      | Clinical presentation & outcomes                   |
-  +---------------------+------------------------------------------+----------------------------------------------------+
-  | Early syphilis      | Incubation 9-90 days (avg 21 days);      | Single painless papule with regional               |
-  |                     | pregnancy cutoff: till 27 weeks          | lymphadenopathy that ulcerates into a classic      |
-  |                     |                                          | chancre                                            |
-  | Latent / secondary  | Occurs after months in 25% of patients;  | Widespread mucocutaneous papular rash with         |
-  |                     | pregnancy cutoff: 28 weeks till term     | generalised lymphadenopathy                        |
-  | Tertiary syphilis   | Occurs after 20-40 years (in 1/3 of      | Neurosyphilis; cardiovascular syphilis             |
-  |                     | patients)                                |                                                    |
-  | Adverse fetal       | Transplacental / peripartum              | Fetal anaemia, FGR, hepatosplenomegaly,            |
-  | outcomes            |                                          | intrahepatic calcification, fetal hydrops,         |
-  |                     |                                          | stillbirth                                         |
-  +---------------------+------------------------------------------+----------------------------------------------------+
-
-F. Congenital syphilis classification (neonatal case ladder):
-
-  +------------------+------------------------------------------------------------------------------------------+
-  | Category         | Definition                                                                               |
-  +------------------+------------------------------------------------------------------------------------------+
-  | Possible case    | Untreated/inadequately treated mother at delivery + positive infant RPR                  |
-  | Probable case    | Possible case + physical or long-bone X-ray signs, or RPR titre > 4x normal              |
-  | Confirmed case   | Probable case + T. pallidum on dark-field microscopy, or positive PCR of                  |
-  |                  | urine/blood/placenta/skin                                                                |
-  +------------------+------------------------------------------------------------------------------------------+
-  Neonatal risk stratification (for management):
-    No risk   = treated before the index pregnancy and no reinfection risk -> no further investigation.
-    Low risk  = normal neonatal exam + adequate treatment > 4 weeks before delivery.
-    High risk = maternal treatment < 4 weeks before delivery, a non-beta-lactam drug, or inadequate
-                treatment -> treat the neonate for congenital syphilis.
-
-G. Congenital rubella syndrome (CRS):
-  - Classic triad: sensorineural hearing loss, cataracts, congenital heart
-    disease (PDA and VSD).
-  - Other features: hepatosplenomegaly, FGR, jaundice, anaemia, rash,
-    neurodevelopmental delay and endocrinopathies.
-
-H. HSV classification:
-  - Genital herpes: initial episode (HSV-1 or HSV-2) versus recurrent episode
-    (few lesions, resolution in days, no systemic illness, high reactivation
-    tendency).
-  - Initial episode subtypes:
-      * Primary genital infection: no HSV-1 or HSV-2 antibodies; asymptomatic
-        to severe lesions with inguinal lymphadenopathy.
-      * Non-primary genital infection: pre-existing heterologous antibodies.
-  - Perinatal transmission split: 5% congenital (mostly asymptomatic, little
-    teratogenic capacity), 85% neonatal, 10% postnatally acquired (horizontal).
-  - Neonatal risk order: primary genital > first non-primary > recurrent.
-
-I. Congenital varicella syndrome and neonatal varicella risk by gestation:
-  - < 13 weeks: CVS risk 0.5%.
-  - 13-20 weeks: CVS risk 2% (highest teratogenic window).
-  - > 20 weeks: minimal CVS risk.
-  - > 36 weeks: 50% risk of fetal infection and 25% risk of clinical neonatal
-    varicella.
-  - Maternal herpes zoster (shingles): 0% risk of congenital varicella
-    syndrome.
-
-J. Parvovirus B19 versus varicella-zoster — comparison:
-
-  +------------------------+--------------------------------------------------+-----------------------------------------------------+
-  | Feature                | Parvovirus B19                                   | Varicella-zoster virus                              |
-  +------------------------+--------------------------------------------------+-----------------------------------------------------+
-  | Organism               | ssDNA virus (Parvoviridae)                       | Herpes virus (dsDNA)                                |
-  | Maternal illness       | Erythema infectiosum ("slapped cheek"),          | Chickenpox — fever and vesicular rash; pneumonia   |
-  |                        | arthralgia; often asymptomatic                   | is the maternal danger                              |
-  | Fetal target           | Blood-group P antigen on erythroid precursors,   | Congenital varicella syndrome — limb hypoplasia,    |
-  |                        | myocardium and placenta -> aplastic crisis,      | dermatomal scarring, chorioretinitis, cortical      |
-  |                        | hydrops                                          | atrophy                                             |
-  | Risk window            | Any trimester; vertical transmission 25-32%;     | < 13 weeks 0.5%; 13-20 weeks 2%; > 20 weeks         |
-  |                        | hydrops within 4-6 weeks                         | minimal; > 36 weeks 50% fetal infection / 25%       |
-  |                        |                                                  | neonatal varicella                                  |
-  | Fetal diagnosis        | Serial MCA-PSV > 1.5 MoM (95% sensitivity)       | Ultrasound for congenital varicella syndrome;       |
-  |                        |                                                  | amniotic-fluid VZV PCR                              |
-  | Intervention           | Intrauterine transfusion for MCA-PSV > 1.5 MoM   | VZIG within 10 days of exposure; oral acyclovir     |
-  |                        | or hydrops                                       | within 24 hours of rash                            |
-  | Maternal shingles       | —                                                | 0% risk of congenital varicella syndrome            |
-  +------------------------+--------------------------------------------------+-----------------------------------------------------+
-
-K. CMV gestational severity/transmission classification:
-  - Primary maternal CMV: 30-40% fetal transmission.
-  - Non-primary/reactivated CMV: 1-2% fetal transmission.
-  - Gestational transmission: ~30% in early pregnancy rising to ~47% in the
-    third trimester.
-  - Severity by gestation: severe neurological and hearing damage is almost
-    exclusively first-trimester infection.
-
-================================================================================
-08. CLINICAL FEATURES
-================================================================================
+07. Clinical Features
+==============================================================================
 
 [SOURCE NOTE] Maternal features are often mild or absent; fetal and neonatal
 features are the main sources of morbidity.
 
 Toxoplasmosis:
-  - Maternal infection: asymptomatic in ~80%; symptomatic in ~20% — fever,
+  - Maternal infection: asymptomatic in ~80%; symptomatic in ~20% - fever,
     chills, sweats, headache, myalgia, pharyngitis; hepatosplenomegaly and
     maculopapular rash.
   - Most common maternal sign: bilateral non-tender cervical lymphadenopathy.
@@ -751,7 +637,7 @@ Toxoplasmosis:
     and bilateral progressive ventricular dilatation. Poor prognostic fetal
     findings: severe ventriculomegaly, brain necrosis, gyration disorders and
     microcephaly.
-  - Neonatal infection: asymptomatic in 80%; symptomatic in 20% — two-thirds
+  - Neonatal infection: asymptomatic in 80%; symptomatic in 20% - two-thirds
     have moderate disease (intracranial calcifications, peripheral
     retinochoroiditis); one-third have disseminated disease (hydrocephalus,
     macular chorioretinitis).
@@ -760,9 +646,9 @@ Syphilis:
   - Early syphilis: a single painless papule with regional lymphadenopathy
     that ulcerates into the classic chancre; incubation 9-90 days (average
     21 days).
-  - Latent/secondary syphilis: after months in 25% of patients — widespread
+  - Latent/secondary syphilis: after months in 25% of patients - widespread
     mucocutaneous papular rash with generalised lymphadenopathy.
-  - Tertiary syphilis: after 20-40 years in one-third of patients —
+  - Tertiary syphilis: after 20-40 years in one-third of patients -
     neurosyphilis and cardiovascular syphilis.
   - Adverse fetal features: fetal anaemia, FGR, hepatosplenomegaly,
     intrahepatic calcification, fetal hydrops and stillbirth.
@@ -781,7 +667,7 @@ Rubella:
     16 weeks.
 
 CMV:
-  - Maternal: asymptomatic in 85-90%; symptomatic in 10-15% — mononucleosis-
+  - Maternal: asymptomatic in 85-90%; symptomatic in 10-15% - mononucleosis-
     like fever, malaise, cervical lymphadenopathy, or non-A/B/C hepatitis.
   - Congenital features at birth: SGA, microcephaly, jaundice,
     hepatosplenomegaly, hypotonia, "blueberry muffin" rash, chorioretinitis
@@ -819,7 +705,7 @@ Varicella-zoster virus:
     syndrome (0%).
   - Congenital varicella syndrome: limb hypoplasia, dermatomal cicatricial
     scarring, chorioretinitis and cortical atrophy.
-  - Neonatal varicella: risk after maternal rash at > 36 weeks — 50% fetal
+  - Neonatal varicella: risk after maternal rash at > 36 weeks - 50% fetal
     infection and 25% clinical neonatal varicella.
   - Emergency warning signs: maternal respiratory compromise (pneumonia);
     heavy antepartum bleeding is not a feature of TORCH; primary varicella at
@@ -849,13 +735,12 @@ Differential presentation:
   - Genital ulcer: syphilis chancre, HSV, chancroid, lymphogranuloma venereum.
   - Maternal rash: rubella, parvovirus B19, syphilis, VZV, drug eruption.
 
-================================================================================
-09. DIAGNOSIS
-================================================================================
+08. Diagnosis
+==============================================================================
 
 [SOURCE NOTE] Structured diagnostic approach:
 
-Step 1 — Clinical suspicion:
+Step 1 - Clinical suspicion:
   - Maternal exposure or symptoms: cat/meat exposure (toxoplasma); genital
     lesions or partner history (HSV); rash/arthralgia (parvovirus, rubella,
     VZV); mono-like illness (CMV); risk factors or STI symptoms (syphilis).
@@ -867,16 +752,16 @@ Step 1 — Clinical suspicion:
     hypotonia, "blueberry muffin" rash, chorioretinitis, hearing loss, skin
     vesicles, cataracts, cardiac defects.
 
-Step 2 — Maternal serology (paired virus-specific IgG and IgM):
+Step 2 - Maternal serology (paired virus-specific IgG and IgM):
   - Read as a 2 x 2 matrix (see Sections 02 and 07).
   - IgM+ / IgG- = recent infection (< 10 days).
   - IgM+ / IgG+ = recent infection (> 10 days) -> run IgG avidity.
   - High avidity (> 60%) = past infection (> 3 months) or vaccination.
   - Low avidity (< 30%) = recent infection (< 3 months), but low avidity can
-    persist for years — confirm with a second sample.
+    persist for years - confirm with a second sample.
   - Maternal serology confirms maternal infection only, never fetal infection.
 
-Step 3 — Fetal diagnosis (after 18-20 weeks):
+Step 3 - Fetal diagnosis (after 18-20 weeks):
   - Detailed fetal ultrasound.
   - Amniotic-fluid PCR: the most reliable prenatal method for toxoplasmosis
     (PPV 100%, specificity 100%); for rubella, amniocentesis for viral RNA
@@ -888,19 +773,19 @@ Step 3 — Fetal diagnosis (after 18-20 weeks):
   - Positive PCR confirms fetal infection, not necessarily disease severity.
   - Negative PCR does not exclude infection (sensitivity is never 100%).
   - Contraindication: do NOT perform amniocentesis in HIV-positive or
-    HBsAg-positive mothers — the needle can seed the fetus with maternal
+    HBsAg-positive mothers - the needle can seed the fetus with maternal
     virus.
 
-Step 4 — Neonatal diagnosis:
+Step 4 - Neonatal diagnosis:
   - Toxoplasmosis: examination by a neonatologist, retinal specialist and
     paediatric neurologist, plus neonatal IgM, IgG and IgA serology and PCR of
     blood, urine and CSF at birth.
   - CMV: confirm congenital CMV within 3 weeks of birth using neonatal saliva
     or urine PCR (to distinguish congenital from natal transmission).
-  - HSV: lesion swab is the gold standard — cell culture (sensitivity 80-90%
+  - HSV: lesion swab is the gold standard - cell culture (sensitivity 80-90%
     in primary active infection) or PCR taken from the base of the lesion with
     a nylon swab, placed in transport media and stored at 4 C.
-  - Syphilis: see Section 10 for maternal and neonatal testing.
+  - Syphilis: see Section 9 for maternal and neonatal testing.
 
 Organism-specific diagnostic pathways:
 
@@ -924,7 +809,7 @@ Syphilis (source screening pathway):
     antenatal visit, regardless of prevalence or prior pregnancy results.
   - Low-prevalence areas (< 5%): a single on-site Rapid Syphilis Test (RST) is
     preferred over Rapid Plasma Reagin (RPR).
-  - High-prevalence areas (> 5%): perform RST — if positive, administer the
+  - High-prevalence areas (> 5%): perform RST - if positive, administer the
     first treatment dose immediately, then perform RPR to guide further
     duration-based therapy.
   - Repeat screening is indicated only if at risk of reinfection, presenting
@@ -996,9 +881,151 @@ Urgent evaluation indications:
   - High-prevalence syphilis with a positive RST: treat immediately on the same
     day without waiting for RPR.
 
-================================================================================
-10. LABORATORY / INVESTIGATIONS
-================================================================================
+08.1 Classification, grading and staging
+----------------------------------------
+
+[SOURCE NOTE] There is no single staging system for TORCH infections. The
+module uses organism-specific classifications, gestational timing categories
+and a serological matrix.
+
+A. Gestational timing of maternal infection:
+  - Preconception: pre-existing maternal IgG protects; fetal affection rare.
+  - First trimester / embryogenesis (3-12 weeks postfertilisation): most severe
+    fetal affection; fetus most vulnerable between week 3 and weeks 8-12.
+  - Fetal period (after organogenesis): less severe affection but higher
+    transmission.
+  - Amniotic-fluid PCR gateway: meaningful only after 18-20 weeks (PCR positive
+    6-8 weeks after maternal infection; fetal urination established by
+    18-20 weeks).
+
+B. Causative organism classification:
+
+  +--------------------------+------------------------------------------+--------------------------------------+
+  | Infection                | Organism                                 | Organism class                       |
+  +--------------------------+------------------------------------------+--------------------------------------+
+  | Toxoplasmosis            | Toxoplasma gondii                        | Protozoan parasite                   |
+  | Syphilis                 | Treponema pallidum                       | Spirochaete bacterium                |
+  | Varicella (chickenpox)   | Varicella-zoster virus                   | Herpes virus (dsDNA)                 |
+  | Parvovirus B19           | Parvovirus B19                           | ssDNA virus (Parvoviridae)           |
+  | Rubella                  | Rubella virus                            | ssRNA virus (Togaviridae)            |
+  | CMV                      | Cytomegalovirus                          | dsDNA virus                          |
+  | HSV                      | Herpes simplex virus types 1 and 2       | DNA virus                            |
+  +--------------------------+------------------------------------------+--------------------------------------+
+
+C. Serological classification matrix (paired IgM and IgG):
+
+  +------------------+------------------------------------+----------------------------------------------------+
+  | Serology         | Interpretation                     | Action                                             |
+  +------------------+------------------------------------+----------------------------------------------------+
+  | IgM+ / IgG-      | Recent infection (< 10 days)       | Confirm; date infection; assess fetal risk        |
+  | IgM+ / IgG+      | Recent infection (> 10 days)       | Run IgG avidity                                    |
+  | IgG+ / IgM-      | Past infection / immunity          | Reassure (check rubella immunity/vaccination)      |
+  | IgM- / IgG-      | Infection excluded / susceptible   | Prevention counselling; consider vaccination where available |
+  +------------------+------------------------------------+----------------------------------------------------+
+  | Avidity          | Low < 30% = primary within 3 months; high > 60% = past (> 3 months) or vaccination; low avidity may persist for years |
+  +------------------+------------------------------------+----------------------------------------------------+
+
+D. Rubella gestational risk classification:
+
+  +------------------+-------------------------+-------------------------------------------------------+
+  | Gestational age  | Fetal transmission risk | Congenital defect risk                                |
+  +------------------+-------------------------+-------------------------------------------------------+
+  | < 12 weeks       | 90%                     | 97%                                                   |
+  | 12-16 weeks      | 55%                     | 20%                                                   |
+  | > 16 weeks       | 45%                     | Minimal - risk of deafness only                       |
+  +------------------+-------------------------+-------------------------------------------------------+
+
+E. Syphilis stages:
+
+  +---------------------+------------------------------------------+----------------------------------------------------+
+  | Stage               | Timing / incubation                      | Clinical presentation & outcomes                   |
+  +---------------------+------------------------------------------+----------------------------------------------------+
+  | Early syphilis      | Incubation 9-90 days (avg 21 days);      | Single painless papule with regional               |
+  |                     | pregnancy cutoff: till 27 weeks          | lymphadenopathy that ulcerates into a classic      |
+  |                     |                                          | chancre                                            |
+  | Latent / secondary  | Occurs after months in 25% of patients;  | Widespread mucocutaneous papular rash with         |
+  |                     | pregnancy cutoff: 28 weeks till term     | generalised lymphadenopathy                        |
+  | Tertiary syphilis   | Occurs after 20-40 years (in 1/3 of      | Neurosyphilis; cardiovascular syphilis             |
+  |                     | patients)                                |                                                    |
+  | Adverse fetal       | Transplacental / peripartum              | Fetal anaemia, FGR, hepatosplenomegaly,            |
+  | outcomes            |                                          | intrahepatic calcification, fetal hydrops,         |
+  |                     |                                          | stillbirth                                         |
+  +---------------------+------------------------------------------+----------------------------------------------------+
+
+F. Congenital syphilis classification (neonatal case ladder):
+
+  +------------------+------------------------------------------------------------------------------------------+
+  | Category         | Definition                                                                               |
+  +------------------+------------------------------------------------------------------------------------------+
+  | Possible case    | Untreated/inadequately treated mother at delivery + positive infant RPR                  |
+  | Probable case    | Possible case + physical or long-bone X-ray signs, or RPR titre > 4x normal              |
+  | Confirmed case   | Probable case + T. pallidum on dark-field microscopy, or positive PCR of                  |
+  |                  | urine/blood/placenta/skin                                                                |
+  +------------------+------------------------------------------------------------------------------------------+
+  Neonatal risk stratification (for management):
+    No risk   = treated before the index pregnancy and no reinfection risk -> no further investigation.
+    Low risk  = normal neonatal exam + adequate treatment > 4 weeks before delivery.
+    High risk = maternal treatment < 4 weeks before delivery, a non-beta-lactam drug, or inadequate
+                treatment -> treat the neonate for congenital syphilis.
+
+G. Congenital rubella syndrome (CRS):
+  - Classic triad: sensorineural hearing loss, cataracts, congenital heart
+    disease (PDA and VSD).
+  - Other features: hepatosplenomegaly, FGR, jaundice, anaemia, rash,
+    neurodevelopmental delay and endocrinopathies.
+
+H. HSV classification:
+  - Genital herpes: initial episode (HSV-1 or HSV-2) versus recurrent episode
+    (few lesions, resolution in days, no systemic illness, high reactivation
+    tendency).
+  - Initial episode subtypes:
+      * Primary genital infection: no HSV-1 or HSV-2 antibodies; asymptomatic
+        to severe lesions with inguinal lymphadenopathy.
+      * Non-primary genital infection: pre-existing heterologous antibodies.
+  - Perinatal transmission split: 5% congenital (mostly asymptomatic, little
+    teratogenic capacity), 85% neonatal, 10% postnatally acquired (horizontal).
+  - Neonatal risk order: primary genital > first non-primary > recurrent.
+
+I. Congenital varicella syndrome and neonatal varicella risk by gestation:
+  - < 13 weeks: CVS risk 0.5%.
+  - 13-20 weeks: CVS risk 2% (highest teratogenic window).
+  - > 20 weeks: minimal CVS risk.
+  - > 36 weeks: 50% risk of fetal infection and 25% risk of clinical neonatal
+    varicella.
+  - Maternal herpes zoster (shingles): 0% risk of congenital varicella
+    syndrome.
+
+J. Parvovirus B19 versus varicella-zoster - comparison:
+
+  +------------------------+--------------------------------------------------+-----------------------------------------------------+
+  | Feature                | Parvovirus B19                                   | Varicella-zoster virus                              |
+  +------------------------+--------------------------------------------------+-----------------------------------------------------+
+  | Organism               | ssDNA virus (Parvoviridae)                       | Herpes virus (dsDNA)                                |
+  | Maternal illness       | Erythema infectiosum ("slapped cheek"),          | Chickenpox - fever and vesicular rash; pneumonia   |
+  |                        | arthralgia; often asymptomatic                   | is the maternal danger                              |
+  | Fetal target           | Blood-group P antigen on erythroid precursors,   | Congenital varicella syndrome - limb hypoplasia,    |
+  |                        | myocardium and placenta -> aplastic crisis,      | dermatomal scarring, chorioretinitis, cortical      |
+  |                        | hydrops                                          | atrophy                                             |
+  | Risk window            | Any trimester; vertical transmission 25-32%;     | < 13 weeks 0.5%; 13-20 weeks 2%; > 20 weeks         |
+  |                        | hydrops within 4-6 weeks                         | minimal; > 36 weeks 50% fetal infection / 25%       |
+  |                        |                                                  | neonatal varicella                                  |
+  | Fetal diagnosis        | Serial MCA-PSV > 1.5 MoM (95% sensitivity)       | Ultrasound for congenital varicella syndrome;       |
+  |                        |                                                  | amniotic-fluid VZV PCR                              |
+  | Intervention           | Intrauterine transfusion for MCA-PSV > 1.5 MoM   | VZIG within 10 days of exposure; oral acyclovir     |
+  |                        | or hydrops                                       | within 24 hours of rash                            |
+  | Maternal shingles       | -                                                | 0% risk of congenital varicella syndrome            |
+  +------------------------+--------------------------------------------------+-----------------------------------------------------+
+
+K. CMV gestational severity/transmission classification:
+  - Primary maternal CMV: 30-40% fetal transmission.
+  - Non-primary/reactivated CMV: 1-2% fetal transmission.
+  - Gestational transmission: ~30% in early pregnancy rising to ~47% in the
+    third trimester.
+  - Severity by gestation: severe neurological and hearing damage is almost
+    exclusively first-trimester infection.
+
+09. Laboratory Investigations
+==============================================================================
 
 [SOURCE NOTE] Investigations are organised by purpose. Reference ranges or
 cutoffs are stated where given in the source.
@@ -1038,7 +1065,7 @@ B. Specific laboratory investigations:
     PCR of blood, urine and CSF at birth.
 
 C. Confirmatory investigations:
-  - Toxoplasmosis: amniotic-fluid/fetal-blood PCR at >= 18 weeks — PPV 100%,
+  - Toxoplasmosis: amniotic-fluid/fetal-blood PCR at >= 18 weeks - PPV 100%,
     specificity 100%; positive confirms fetal infection, not disease
     severity.
   - Rubella: IgG avidity or pharyngeal exudate RT-PCR to confirm positive
@@ -1054,12 +1081,12 @@ C. Confirmatory investigations:
 
 D. Imaging:
   - Fetal ultrasound: detailed anomaly scan for suspected TORCH; findings by
-    compartment (Section 06).
-  - Specific pattern clues: toxoplasmosis — intracranial calcifications with
-    hydrocephalus and bilateral progressive ventricular dilatation; CMV —
-    periventricular calcifications with microcephaly; rubella — cardiac
-    defects/cataracts; HSV — skin vesicles/encephalitis (neonatal); parvovirus
-    — hydrops with anaemia.
+    compartment (Section 6).
+  - Specific pattern clues: toxoplasmosis - intracranial calcifications with
+    hydrocephalus and bilateral progressive ventricular dilatation; CMV -
+    periventricular calcifications with microcephaly; rubella - cardiac
+    defects/cataracts; HSV - skin vesicles/encephalitis (neonatal); parvovirus
+    - hydrops with anaemia.
   - Serial MCA-PSV for parvovirus B19: > 1.5 MoM predicts severe fetal anaemia
     with 95% sensitivity; may miss mild anaemia after 33 weeks.
   - Fetal brain ultrasound/MRI in CMV: cerebral abnormality on ultrasound is
@@ -1091,7 +1118,7 @@ G. Fetal investigations:
   - Fetal brain imaging (ultrasound, MRI) in CMV.
 
 H. Monitoring / follow-up investigations:
-  - Syphilis: RPR/VDRL titres to assess treatment response — failure to achieve
+  - Syphilis: RPR/VDRL titres to assess treatment response - failure to achieve
     a fourfold drop is an indication for retreatment; neonatal review at
     3 months in low-risk pathway.
   - Toxoplasmosis: weekly complete blood count (CBC) during pyrimethamine +
@@ -1105,15 +1132,14 @@ H. Monitoring / follow-up investigations:
 Limitations: Reference ranges for antibody titres, avidity assay details and
 neonatal normal ranges are not provided in the source material.
 
-================================================================================
-11. MANAGEMENT
-================================================================================
+10. Management
+==============================================================================
 
 [SOURCE NOTE] Management is organism-specific and gestational-age-dependent.
 Exact regimens, cutoffs and contraindications from the source are preserved
 below.
 
-11.1 General principles
+10.1 General principles
   - Maternal serology alone does not justify fetal intervention; confirm fetal
     involvement where indicated and where the gestational window permits.
   - Respect the legal MTP window: beyond 20 weeks (or beyond 24 weeks for
@@ -1125,7 +1151,7 @@ below.
     cracked or bleeding).
   - Live vaccines (MMR, varicella) are contraindicated during pregnancy.
 
-11.2 Toxoplasmosis — treatment, neonatal care and prevention
+10.2 Toxoplasmosis - treatment, neonatal care and prevention
 
   Regimen by gestational age (source table):
 
@@ -1173,18 +1199,18 @@ below.
   vaccine; antenatal treatment reduces vertical transmission and severity, and
   the 18-week switch balances fetal benefit against maternal toxicity.
 
-  TRAP: Examiner trap · toxoplasmosis does not change delivery — Congenital
+  TRAP: Examiner trap - toxoplasmosis does not change delivery - Congenital
   toxoplasmosis is not an indication for caesarean delivery, nor a
-  contraindication to breastfeeding — a favourite "does it change management?"
+  contraindication to breastfeeding - a favourite "does it change management?"
   distractor. [SOURCE NOTE]
 
-  TRAP: Examiner trap · folinic acid is not folic acid — Pyrimethamine blocks
+  TRAP: Examiner trap - folinic acid is not folic acid - Pyrimethamine blocks
   dihydrofolate reductase and causes bone-marrow suppression. Rescue the
   marrow with folinic acid (two 25 mg capsules/week) and monitor a weekly CBC
-  — folic acid is not a substitute. Pyrimethamine is contraindicated in G6PD
+  - folic acid is not a substitute. Pyrimethamine is contraindicated in G6PD
   deficiency. [SOURCE NOTE]
 
-11.3 Syphilis — treatment regimens, allergy management and neonatal care
+10.3 Syphilis - treatment regimens, allergy management and neonatal care
 
   [SOURCE NOTE] Penicillin is the only drug proven to cross the placenta and
   treat the fetus. The regimen is set by stage, and the neonate is then
@@ -1198,7 +1224,7 @@ below.
   | Early syphilis, up to 27+6 weeks | Benzathine penicillin G 2.4 MU IM single dose (preferred over procaine penicillin).                  |
   | Early syphilis, 28 weeks to term | Benzathine penicillin G 2.4 MU IM on Day 1 and Day 8, with careful neonatal assessment at birth.     |
   | Penicillin allergy (early         | Desensitise first. If impossible: erythromycin 500 mg PO QID x 14 days, OR ceftriaxone 1 g IM OD    |
-  | syphilis)                        | x 10-14 days, OR azithromycin 2 g PO once — all carry treatment-failure risk and require treating  |
+  | syphilis)                        | x 10-14 days, OR azithromycin 2 g PO once - all carry treatment-failure risk and require treating  |
   |                                  | the neonate for congenital syphilis.                                                                 |
   | Late / cardiovascular /          | Benzathine penicillin G 2.4 MU IM weekly on Days 1, 8 and 15 (3 doses), preferred over procaine     |
   | gummatous                        | penicillin 1.2 MU IM OD x 20 days. Penicillin allergy: erythromycin 500 mg PO QID x 30 days.         |
@@ -1210,7 +1236,7 @@ below.
   +----------------------------------+------------------------------------------------------------------------------------------------------+
 
   Allergy principle: attempt penicillin desensitisation first. Erythromycin,
-  ceftriaxone and azithromycin treat the mother but not reliably the fetus —
+  ceftriaxone and azithromycin treat the mother but not reliably the fetus -
   the neonate must then be treated for congenital syphilis. Desensitise rather
   than substitute. [SOURCE NOTE]
 
@@ -1242,29 +1268,29 @@ below.
         Confirmed case = probable case + T. pallidum on dark-field microscopy,
                          or positive PCR of urine/blood/placenta/skin.
 
-  TRAP: Examiner trap · the 4-week rule — Maternal treatment less than 4 weeks
+  TRAP: Examiner trap - the 4-week rule - Maternal treatment less than 4 weeks
   before delivery defines a high-risk neonate regardless of how "adequate" the
-  regimen looked — treat the neonate for congenital syphilis. [SOURCE NOTE]
+  regimen looked - treat the neonate for congenital syphilis. [SOURCE NOTE]
 
-  TRAP: Examiner trap · penicillin is the only fetal drug — Penicillin is the
+  TRAP: Examiner trap - penicillin is the only fetal drug - Penicillin is the
   only drug proven to cross the placenta and treat the fetus. Erythromycin,
-  ceftriaxone and azithromycin treat the mother but not reliably the fetus —
+  ceftriaxone and azithromycin treat the mother but not reliably the fetus -
   the neonate must then be treated for congenital syphilis. Desensitise rather
   than substitute. [SOURCE NOTE]
 
-  TRAP: Examiner trap · do not wait for RPR — In high-prevalence settings the
+  TRAP: Examiner trap - do not wait for RPR - In high-prevalence settings the
   first benzathine penicillin dose is given on the same day as a positive RST,
-  before awaiting RPR — do not delay treatment for confirmatory titres. In
+  before awaiting RPR - do not delay treatment for confirmatory titres. In
   low-prevalence settings, a single on-site RST is preferred over RPR.
   [SOURCE NOTE]
 
-11.4 Rubella — management and vaccination
+10.4 Rubella - management and vaccination
 
   - Maternal infection < 12 weeks: consider termination of pregnancy without
     invasive testing, because the defect rate is 97%.
   - Maternal infection 12-20 weeks: amniocentesis for viral RNA PCR, waiting at
     least 6 weeks after maternal infection to avoid false negatives.
-  - Infection > 16 weeks: defect risk is minimal — deafness only.
+  - Infection > 16 weeks: defect risk is minimal - deafness only.
   - Confirmation before action: maternal rubella IgM has a 15-20% false-positive
     rate; confirm a positive IgG + IgM with IgG avidity or pharyngeal exudate
     RT-PCR. Never terminate on IgM alone.
@@ -1272,22 +1298,22 @@ below.
     management is counselling, fetal diagnosis and pregnancy decision-making.
     [CLINICAL EXPLANATION] Management is supportive for the mother.
   - Vaccination rules:
-      * MMR is a live-attenuated vaccine — contraindicated in pregnancy.
+      * MMR is a live-attenuated vaccine - contraindicated in pregnancy.
       * Avoid conception for 1 month after vaccination.
       * Safe during breastfeeding.
       * Give the vaccine postpartum to a non-immune woman before discharge.
 
-  TRAP: Examiner trap · a low-positive IgM is not a diagnosis — Ignore a
-  low-positive rubella IgM in isolation — the 15-20% false-positive rate means
+  TRAP: Examiner trap - a low-positive IgM is not a diagnosis - Ignore a
+  low-positive rubella IgM in isolation - the 15-20% false-positive rate means
   you confirm with IgG avidity or pharyngeal RT-PCR before acting, and never
   terminate on IgM alone. [SOURCE NOTE]
 
-  TRAP: Examiner trap · MMR is live — MMR is live-attenuated and
+  TRAP: Examiner trap - MMR is live - MMR is live-attenuated and
   contraindicated during pregnancy. Avoid conception for 1 month after
   vaccination; breastfeeding is not a contraindication. Give the vaccine
   postpartum to a non-immune woman before discharge. [SOURCE NOTE]
 
-11.5 Cytomegalovirus — management
+10.5 Cytomegalovirus - management
 
   [SOURCE NOTE] There is no routine universal antenatal screening described in
   the source. Management is stratified by fetal symptom status after confirmed
@@ -1317,18 +1343,18 @@ below.
   - No CMV vaccine is described in the source; prevention is hygiene around
     young children's saliva/urine. [CLINICAL EXPLANATION]
 
-  TRAP: Examiner trap · a normal MRI does not exclude deafness — A normal fetal
-  brain ultrasound + MRI lowers but does not abolish risk — hearing impairment
+  TRAP: Examiner trap - a normal MRI does not exclude deafness - A normal fetal
+  brain ultrasound + MRI lowers but does not abolish risk - hearing impairment
   can still occur, so neonatal hearing surveillance is mandatory. Cerebral
   abnormality on ultrasound remains the strongest prognostic marker.
   [SOURCE NOTE]
 
-  TRAP: Examiner trap · transmission versus severity again — The commonest
+  TRAP: Examiner trap - transmission versus severity again - The commonest
   exam distractor is "severe damage is most likely with third-trimester
   infection" because transmission is highest then. It is false: severe
   neuro/hearing damage is almost exclusively first-trimester. [SOURCE NOTE]
 
-11.6 Herpes simplex — maternal treatment, suppression and delivery
+10.6 Herpes simplex - maternal treatment, suppression and delivery
 
   Maternal treatment table (source):
 
@@ -1355,17 +1381,17 @@ below.
     assessment and treatment if neonatal herpes develops. [CLINICAL
     EXPLANATION] The source does not give neonatal HSV drug doses.
 
-  TRAP: Examiner trap · suppression is not treatment — Suppressive
+  TRAP: Examiner trap - suppression is not treatment - Suppressive
   acyclovir/valaciclovir starts at > 36 weeks and continues until delivery; it
   does not replace caesarean section when active genital lesions are present
   at the time of labour. [SOURCE NOTE]
 
-  TRAP: Examiner trap · the 85% neonatal route — Neonatal HSV (85%) is
+  TRAP: Examiner trap - the 85% neonatal route - Neonatal HSV (85%) is
   overwhelmingly the dominant perinatal route, and the neonatal risk order is
   primary genital > first non-primary > recurrent. Congenital HSV is only 5%
   and has little teratogenic capacity. [SOURCE NOTE]
 
-11.7 Parvovirus B19 — fetal surveillance and intrauterine transfusion
+10.7 Parvovirus B19 - fetal surveillance and intrauterine transfusion
 
   - There is no vaccine; management is intrauterine transfusion for MCA-PSV
     > 1.5 MoM or hydrops.
@@ -1381,7 +1407,7 @@ below.
     transfusion guides repeat therapy. The source does not give transfusion
     volumes or procedural details.
 
-11.8 Varicella-zoster virus — maternal, post-exposure and neonatal management
+10.8 Varicella-zoster virus - maternal, post-exposure and neonatal management
 
   - Post-exposure prophylaxis: varicella-zoster immunoglobulin (VZIG) within
     10 days of exposure in a non-immune pregnant woman.
@@ -1402,17 +1428,17 @@ below.
   - Varicella vaccine is live and contraindicated in pregnancy; VZIG is passive
     immunoprophylaxis, not a vaccine.
 
-  TRAP: Examiner trap · shingles is not chickenpox — Maternal herpes zoster
+  TRAP: Examiner trap - shingles is not chickenpox - Maternal herpes zoster
   (shingles) carries a 0% risk of congenital varicella syndrome because
   maternal IgG is already present. Only primary varicella in a non-immune
   woman carries the congenital and neonatal risk. [SOURCE NOTE]
 
-  TRAP: Examiner trap · VZIG is not a vaccine — Varicella vaccine is live and
+  TRAP: Examiner trap - VZIG is not a vaccine - Varicella vaccine is live and
   contraindicated in pregnancy. Post-exposure protection is passive: VZIG
   within 10 days. Active maternal chickenpox is treated with oral acyclovir
   within 24 hours of rash onset. [SOURCE NOTE]
 
-11.9 Delivery, intrapartum and postpartum considerations
+10.9 Delivery, intrapartum and postpartum considerations
   - Congenital toxoplasmosis: no change to timing or mode of delivery;
     breastfeeding is not contraindicated unless nipples are cracked or
     bleeding. [SOURCE NOTE]
@@ -1423,7 +1449,7 @@ below.
     VZIG and/or IV acyclovir.
   - Rubella: give MMR postpartum to non-immune women before discharge; safe in
     breastfeeding; avoid conception for 1 month.
-  - Neonatal syphilis: treat according to risk category (Section 11.3).
+  - Neonatal syphilis: treat according to risk category (Section 10.3).
   - Neonatal CMV: valganciclovir within the first 4 weeks of life for
     symptomatic neonates.
   - Neonatal toxoplasmosis: multidisciplinary examination and serology/PCR at
@@ -1431,11 +1457,673 @@ below.
   - [CLINICAL EXPLANATION] Contraception and pregnancy interval counselling
     after a pregnancy affected by a TORCH infection should account for the
     specific organism, recurrence risk and maternal immune status; see
-    Section 14.
+    Section 10.
 
-================================================================================
-12. MANAGEMENT FLOWCHART
-================================================================================
+10.10 Complications and prognosis
+---------------------------------
+
+[SOURCE NOTE] Toxoplasmosis:
+  - Fetal/neonatal: intracranial calcifications, bilateral progressive
+    ventricular dilatation, hydrocephalus, severe ventriculomegaly, brain
+    necrosis, gyration disorders, microcephaly, peripheral retinochoroiditis,
+    macular chorioretinitis, hepatosplenomegaly, jaundice, anaemia.
+  - Neonatal infection: 80% asymptomatic, 20% symptomatic; of symptomatic,
+    two-thirds moderate and one-third disseminated.
+  - Maternal severe/reactivation disease: chorioretinitis with floaters and
+    vision loss.
+  - Prognosis is worse with severe ventriculomegaly, brain necrosis, gyration
+    disorders and microcephaly.
+  - Treatment-related complications: spiramycin - GIT symptoms (nausea,
+    vomiting) and skin reactions (contraindicated in long QT syndrome);
+    pyrimethamine + sulfadiazine - skin reactions, bone-marrow suppression,
+    reversible acute kidney injury, requiring weekly CBC and hydration
+    (contraindicated in G6PD deficiency).
+
+Syphilis:
+  - Adverse fetal outcomes: fetal anaemia, FGR, hepatosplenomegaly,
+    intrahepatic calcification, fetal hydrops and stillbirth.
+  - Congenital syphilis categories: possible, probable and confirmed cases
+    (Section 8); long-bone X-ray signs and RPR titre > 4x normal indicate
+    probable disease.
+  - Treatment failure risk with non-penicillin regimens; neonates then require
+    treatment for congenital syphilis.
+  - Treatment-related: Jarisch-Herxheimer reaction is not described in the
+    source; [CLINICAL EXPLANATION] monitor for fever/uterine activity/
+    fetal distress after penicillin therapy for early syphilis and seek
+    obstetric review if concerning. Steroid cover is specified only for
+    neurosyphilis and cardiovascular syphilis (prednisolone 40-60 mg OD x 3
+    days starting 24 hours before antibiotics).
+  - Maternal tertiary disease: neurosyphilis, cardiovascular syphilis,
+    gummatous disease.
+
+Rubella:
+  - Congenital rubella syndrome triad: sensorineural hearing loss, cataracts,
+    congenital heart disease (PDA, VSD).
+  - Other features: hepatosplenomegaly, FGR, jaundice, anaemia, rash,
+    neurodevelopmental delay and endocrinopathies.
+  - Gestational prognosis: < 12 weeks 90% transmission / 97% defect risk;
+    12-16 weeks 55% / 20%; > 16 weeks 45% transmission / minimal defect risk
+    (deafness only).
+  - Maternal: mild flu-like illness, arthritis; maternal infection is usually
+    mild. [CLINICAL EXPLANATION]
+  - Vaccine-related: MMR is live and contraindicated in pregnancy; avoid
+    conception for 1 month.
+
+CMV:
+  - Most common perinatal viral infection (0.2-2.2% of live births) and most
+    common cause of non-genetic sensorineural hearing loss.
+  - Congenital features: SGA, microcephaly, jaundice, hepatosplenomegaly,
+    hypotonia, "blueberry muffin" rash, chorioretinitis and late-onset SNHL.
+  - Severe neurological and hearing damage occurs almost exclusively with
+    first-trimester infection, despite higher third-trimester transmission.
+  - Prognosis: cerebral abnormality on ultrasound is the single most important
+    prognostic indicator. A normal fetal brain ultrasound + MRI indicates
+    minimal neurodevelopmental disability risk, but does not exclude hearing
+    impairment - hence mandatory neonatal hearing surveillance.
+  - Long-term neurodevelopmental, ophthalmic and audiological sequelae may
+    require follow-up; valganciclovir within the first 4 weeks of life may
+    prevent symptom progression and improve long-term outcomes in symptomatic
+    neonates.
+  - Treatment-related toxicity from valaciclovir/valganciclovir is not detailed
+    in the source; [CLINICAL EXPLANATION] monitor blood counts and renal
+    function according to formulary guidance.
+
+HSV:
+  - Perinatal transmission: 5% congenital (mostly asymptomatic, little
+    teratogenic capacity), 85% neonatal, 10% postnatally acquired (horizontal).
+  - Neonatal risk order: primary genital > first non-primary > recurrent.
+  - Highest risk with primary infection in the third trimester, especially
+    within 6 weeks of delivery.
+  - Maternal severe/disseminated herpes: life-threatening systemic illness.
+  - Recurrent infection: few lesions, resolution in days, no systemic illness,
+    high reactivation tendency.
+  - Treatment-related: supportive care with paracetamol and topical lidocaine
+    for recurrent episodes; IV acyclovir for severe/disseminated disease.
+
+Parvovirus B19:
+  - Fetal: severe anaemia, myocarditis, hepatitis, thrombocytopenia, hydrops
+    within 4-6 weeks; hydrops with anaemia (MCA-PSV > 1.5 MoM) prompts urgent
+    evaluation and intrauterine transfusion.
+  - Maternal IgM false-negative rate 20-40%; MCA-PSV may miss mild anaemia
+    after 33 weeks.
+  - No vaccine; prognosis depends on timely detection and transfusion of severe
+    fetal anaemia.
+
+Varicella-zoster:
+  - Maternal: chickenpox with fever and vesicular rash; pneumonia is the
+    maternal danger; herpes zoster (shingles) carries 0% risk of congenital
+    varicella syndrome.
+  - Congenital varicella syndrome: limb hypoplasia, dermatomal cicatricial
+    scarring, chorioretinitis and cortical atrophy; risk < 13 weeks 0.5%,
+    13-20 weeks 2%, > 20 weeks minimal.
+  - Neonatal varicella: after > 36 weeks maternal infection, 50% fetal
+    infection and 25% clinical neonatal varicella.
+  - Vaccine is live and contraindicated in pregnancy; VZIG provides passive
+    post-exposure protection temporarily. [CLINICAL EXPLANATION]
+
+General prognostic principles:
+  - Pre-pregnancy maternal IgG protects the fetus; acute primary infection in
+    pregnancy causes severe fetal outcomes because protective maternal IgG is
+    absent.
+  - With the exception of HSV, first-trimester infection carries the worst
+    fetal outcome; late infection transmits more often but damages less.
+  - Fetal infection does not equal fetal disease; serial imaging guides
+    prognosis and decisions.
+
+Data limitations: Long-term neurodevelopmental outcome figures for each
+organism are not provided in the source beyond the statements above.
+
+10.11 Follow-up and counselling
+-------------------------------
+
+[SOURCE NOTE] Follow-up is organism-specific and is summarised here from the
+source guidance.
+
+Toxoplasmosis:
+  - Perform monthly fetal ultrasound if the fetal PCR is positive.
+  - Newborn work-up at birth: examination by neonatologist, retinal specialist
+    and paediatric neurologist; neonatal IgM, IgG and IgA serology and PCR of
+    blood, urine and CSF.
+  - Maternal treatment monitoring: weekly CBC on pyrimethamine + sulfadiazine;
+    hydration 2 L water/day to alkalinise urine.
+  - Counselling: congenital toxoplasmosis does not alter timing or mode of
+    delivery; breastfeeding not contraindicated (caution if nipples cracked or
+    bleeding). Primary prevention: cook meat to 63-74 C; refrigerate meat
+    >= 72 hours; avoid unpasteurised goat milk, bare-hand meat handling,
+    skinning animals without gloves, and cat faeces.
+  - Non-immune women: prevention advice; no universal screening - test only
+    for abnormal ultrasound findings. Repeat/confirm positive IgG + IgM;
+    remember low avidity can persist for years.
+
+Syphilis:
+  - Universal screening at the first antenatal visit; repeat only if
+    reinfection risk, STI symptoms, or HIV-positive.
+  - Monitor RPR/VDRL titre for a fourfold drop; failure of a fourfold drop or
+    inadequate prior therapy indicates retreatment.
+  - Neonatal follow-up: no-risk neonates need no further investigation;
+    low-risk neonates (normal examination + adequate treatment > 4 weeks before
+    delivery) require maternal and infant treponemal/non-treponemal IgM
+    serology, exclusion of reinfection, and review at 3 months; high-risk
+    neonates are treated for congenital syphilis.
+  - Counselling: syphilis does not confer lifelong immunity; reinfection is
+    possible; partner testing/treatment and safer sexual practices should be
+    discussed. [CLINICAL EXPLANATION]
+  - Penicillin allergy: desensitise rather than substitute; if desensitisation
+    impossible, non-penicillin regimens require neonatal treatment for
+    congenital syphilis.
+
+Rubella:
+  - Confirm positive IgG + IgM with IgG avidity or pharyngeal exudate RT-PCR
+    before action; never act on a low-positive IgM alone.
+  - Vaccination: MMR is live-attenuated and contraindicated in pregnancy;
+    avoid conception for 1 month after vaccination; safe during breastfeeding;
+    give postpartum to a non-immune woman before discharge.
+  - Counselling after infection: < 12 weeks - consider termination without
+    invasive testing (97% defect rate); 12-20 weeks - amniocentesis for viral
+    RNA PCR after >= 6 weeks from maternal infection; > 16 weeks - deafness
+    only risk; neonatal hearing assessment. [CLINICAL EXPLANATION]
+
+CMV:
+  - Confirmed fetal CMV: ultrasound every 2-4 weeks; fetal brain MRI/fetal blood
+    sampling are not compulsory.
+  - Asymptomatic fetus: conservative management; neonatal clinical,
+    neurodevelopmental, ophthalmic and laboratory evaluation; long-term
+    follow-up; consider valganciclovir.
+  - Mild-to-moderate fetus: in-utero valaciclovir may be considered; re-enter
+    ultrasound loop, escalate if severe.
+  - Severely symptomatic fetus: termination of pregnancy; fetal autopsy and
+    placental examination.
+  - Confirm congenital CMV within 3 weeks of birth by neonatal saliva/urine
+    PCR; initiate valganciclovir within the first 4 weeks of life in
+    symptomatic neonates.
+  - Neonatal hearing surveillance is mandatory even after a normal fetal brain
+    ultrasound + MRI.
+  - Prevent exposure to saliva/urine of young children (hygiene). [CLINICAL
+    EXPLANATION]
+
+HSV:
+  - Suppressive acyclovir/valaciclovir from > 36 weeks until delivery reduces
+    recurrence and caesarean need; continue suppressive therapy until
+    delivery.
+  - Caesarean section if active episode/lesions present at delivery.
+  - Type-specific serology only for a first episode of genital herpes in the
+    final weeks of pregnancy to guide mode of delivery.
+  - Counselling on lesion recognition, sexual activity and partner
+    transmission; [CLINICAL EXPLANATION] neonatal paediatric review after
+    delivery if lesions were present.
+
+Parvovirus B19:
+  - Serial MCA-PSV for fetal anaemia; > 1.5 MoM (95% sensitivity) triggers
+    intrauterine transfusion; MCA-PSV may miss mild anaemia after 33 weeks, so
+    continue surveillance as clinically indicated.
+  - There is no vaccine; counsel on hand hygiene/respiratory and droplet
+    precautions around infected children (erythema infectiosum). [CLINICAL
+    EXPLANATION]
+  - Maternal IgM false-negative rate 20-40%; pair with IgG and PCR.
+
+Varicella-zoster:
+  - Non-immune exposed pregnant woman: VZIG within 10 days of exposure.
+  - Active maternal varicella: oral acyclovir within 24 hours of rash onset;
+    monitor for maternal pneumonia.
+  - Delivery: delay 5-7 days after maternal rash onset when possible if
+    > 36 weeks; isolate mother and baby if maternal lesions active; give
+    neonatal VZIG and/or IV acyclovir.
+  - Varicella vaccine is live and contraindicated in pregnancy; postpartum
+    vaccination can be offered to non-immune women after delivery. [CLINICAL
+    EXPLANATION]
+  - Maternal shingles: 0% risk of congenital varicella syndrome; supportive
+    care.
+
+General counselling:
+  - Explain that maternal serology confirms maternal infection only and that
+    fetal infection requires amniotic-fluid or neonatal PCR.
+  - Explain the timing rules: PCR at 18-20 weeks (general/toxoplasmosis), CMV
+    after 20 weeks and >= 8 weeks after infection, rubella after >= 6 weeks
+    from maternal infection when infection is at 12-20 weeks.
+  - Explain the MTP legal window (not beyond 20 weeks; up to 24 weeks for
+    lethal malformations) and the implications for testing timing.
+  - Recurrent pregnancy loss: TORCH testing is NOT recommended because these
+    infections occur once in a lifetime and confer immunity (except syphilis,
+    and very rarely reinfection with another strain of CMV or Toxoplasma).
+  - [CLINICAL EXPLANATION] Future pregnancy counselling should verify
+    organism-specific maternal immunity, document prior fetal outcome, and
+    arrange early serology in a subsequent pregnancy where indicated. The
+    source does not provide recurrence-risk percentages or specific
+    interpregnancy interval recommendations for TORCH infections.
+
+10.12 High-yield revision, rapid recall and MCQs
+------------------------------------------------
+
+10.13 Master numbers, doses and cutoffs
+
+  Serology and timing
+  - IgM: produced within 1 week; does NOT cross the placenta; marker of recent
+    maternal infection.
+  - IgG: produced after 1 week; crosses the placenta; lifelong immunity.
+  - IgG avidity conformational change after 3 months; low < 30% = recent
+    (< 3 months); high > 60% = past (> 3 months) or vaccination.
+  - IgM+ / IgG- = recent < 10 days; IgM+ / IgG+ = recent > 10 days -> avidity;
+    IgG+ / IgM- = past; IgM-/IgG- = excluded.
+  - Amniotic-fluid PCR meaningful after 18-20 weeks: PCR positive 6-8 weeks
+    after maternal infection; fetal urination established by 18-20 weeks.
+  - MTP legally not performed beyond 20 weeks (24 weeks for lethal fetal
+    malformations).
+  - RPL: TORCH testing NOT recommended.
+
+  Toxoplasmosis
+  - Seroprevalence: 10-55% temperate; up to 80% tropical.
+  - Maternal: asymptomatic ~80%, symptomatic ~20%; commonest sign bilateral
+    non-tender cervical lymphadenopathy.
+  - Fetal US commonest findings: intracranial calcifications + bilateral
+    progressive ventricular dilatation.
+  - Neonatal: asymptomatic 80%, symptomatic 20%; of symptomatic, 2/3 moderate
+    and 1/3 disseminated.
+  - Amniotic-fluid/fetal-blood PCR: PPV 100%, specificity 100%.
+  - Spiramycin 1 g TDS (< 18 weeks); C/I long QT syndrome; no monitoring.
+  - Pyrimethamine 50 mg/day + sulfadiazine 1.5 g/day + folinic acid 25 mg
+    twice weekly + hydration 2 L water/day (>= 18 weeks); C/I G6PD deficiency;
+    weekly CBC.
+  - Prevention: cook meat 63-74 C; refrigerate >= 72 hours; avoid
+    unpasteurised goat milk, cat faeces, bare-hand meat handling, skinning
+    without gloves.
+  - No change to delivery timing/mode; breastfeeding not contraindicated.
+
+  Syphilis
+  - Incubation 9-90 days (average 21 days); early syphilis cutoff till
+    27 weeks; latent/secondary after months in 25%, cutoff 28 weeks till term;
+    tertiary after 20-40 years in 1/3.
+  - Low-prevalence (< 5%): single RST preferred over RPR; high-prevalence
+    (> 5%): RST, treat immediately if positive, then RPR.
+  - Early syphilis <= 27+6 weeks: benzathine penicillin G 2.4 MU IM single.
+  - Early syphilis 28 weeks-term: benzathine penicillin G 2.4 MU IM Day 1 and
+    Day 8.
+  - Early syphilis penicillin allergy: desensitise first; if impossible
+    erythromycin 500 mg PO QID x 14 days OR ceftriaxone 1 g IM OD x 10-14 days
+    OR azithromycin 2 g PO once; treat neonate for congenital syphilis.
+  - Late/cardiovascular/gummatous: benzathine penicillin G 2.4 MU IM weekly
+    Days 1, 8, 15 (3 doses); alternative procaine penicillin 1.2 MU IM OD x 20
+    days; allergy erythromycin 500 mg PO QID x 30 days.
+  - Neurosyphilis: procaine penicillin G 1.8-2.4 MU IM OD + probenecid 500 mg
+    PO QID x 14 days OR benzyl penicillin 10.8-14.4 g/day (1.8-2.4 g IV every
+    4 hours) x 14 days.
+  - Steroid cover for neurosyphilis/cardiovascular syphilis: prednisolone
+    40-60 mg OD x 3 days starting 24 h before antibiotics.
+  - Retreatment: inadequate prior therapy or failure of fourfold RPR/VDRL drop.
+  - High-risk neonate: maternal treatment < 4 weeks before delivery, or
+    non-beta-lactam drug, or inadequate treatment -> treat neonate.
+  - Congenital case ladder: possible (untreated mother + positive infant RPR)
+    -> probable (+ X-ray signs or RPR > 4x normal) -> confirmed (dark-field or
+    PCR).
+
+  Rubella
+  - Incubation 14 days (range 12-23 days); infectivity 7 days before to
+    7-10 days after rash.
+  - Herd immunity 98-99% from MMR; routine antenatal screening unnecessary.
+  - CRS triad: sensorineural hearing loss + cataracts + congenital heart
+    disease (PDA, VSD).
+  - < 12 weeks: 90% transmission, 97% defect; 12-16 weeks: 55% / 20%;
+    > 16 weeks: 45% / deafness only.
+  - Rubella IgM false-positive rate 15-20%; confirm IgG+IgM with avidity or
+    pharyngeal RT-PCR.
+  - < 12 weeks: consider termination without invasive testing; 12-20 weeks:
+    amniocentesis for viral RNA PCR after >= 6 weeks.
+  - MMR live: contraindicated in pregnancy; avoid conception 1 month; safe
+    breastfeeding; give postpartum before discharge.
+
+  CMV
+  - 0.2-2.2% of live births; most common perinatal viral infection and most
+    common cause of non-genetic SNHL.
+  - Maternal asymptomatic 85-90%, symptomatic 10-15%.
+  - Transmission: primary 30-40%, non-primary/reactivated 1-2%; rises ~30%
+    early to ~47% third trimester.
+  - Severe neuro/hearing damage almost exclusively first-trimester.
+  - Avidity: < 30% recent; > 60% past (> 3 months).
+  - Amniotic-fluid PCR: > 20 weeks and >= 8 weeks after maternal infection.
+  - Neonatal saliva/urine PCR within 3 weeks of birth; valganciclovir within
+    first 4 weeks of life if symptomatic.
+  - Fetal US every 2-4 weeks if confirmed fetal CMV; MRI and fetal blood
+    sampling not compulsory.
+  - Severe symptomatic fetus: termination; fetal autopsy + placental exam.
+
+  HSV
+  - Most common STI in reproductive age; seroprevalence HSV-1 60-75%, HSV-2
+    11-30%.
+  - 40% genomic similarity; incubation 2-12 days.
+  - Highest risk: primary infection in third trimester, especially within
+    6 weeks of delivery.
+  - Perinatal split: 5% congenital, 85% neonatal, 10% postnatal.
+  - Risk order: primary genital > first non-primary > recurrent.
+  - Lesion swab gold standard: culture sensitivity 80-90% in primary active
+    infection, or PCR from lesion base (nylon swab, transport media, 4 C).
+  - Acute primary: 7-10 days acyclovir 400 mg q8h or valaciclovir 500 mg-1 g
+    q12h; recurrent: 3-5 days same regimens.
+  - Suppression from > 36 weeks until delivery: acyclovir 400 mg q8h or
+    valaciclovir 500 mg q12h.
+  - Active lesions at delivery: caesarean section.
+  - Severe/disseminated: IV acyclovir 5-10 mg/kg q8h x 2-7 days then oral
+    x 10 days.
+  - Recurrent supportive: paracetamol + topical lidocaine 2% gel or 5%
+    ointment.
+
+  Parvovirus B19
+  - ssDNA Parvoviridae; targets blood-group P antigen on erythroid precursors,
+    myocardium, placenta.
+  - Vertical transmission 25-32%; hydrops within 4-6 weeks.
+  - MCA-PSV > 1.5 MoM: 95% sensitivity for severe anaemia; may miss mild
+    anaemia after 33 weeks.
+  - Maternal IgM false-negative 20-40%; pair with IgG and PCR.
+  - No vaccine; intrauterine transfusion for MCA-PSV > 1.5 MoM or hydrops.
+
+  VZV
+  - dsDNA herpes virus; chickenpox pneumonia is maternal danger; shingles 0%
+    CVS risk.
+  - CVS risk: < 13 weeks 0.5%; 13-20 weeks 2% (highest); > 20 weeks minimal.
+  - > 36 weeks: 50% fetal infection; 25% clinical neonatal varicella; delay
+    delivery 5-7 days after rash when possible.
+  - VZIG within 10 days of exposure in non-immune pregnant woman; oral
+    acyclovir within 24 h of rash onset.
+  - Neonatal: VZIG and/or IV acyclovir; isolate mother and baby if active
+    lesions.
+  - Vaccine live, contraindicated in pregnancy; VZIG is passive.
+
+10.14 Golden rules (source)
+  1. IgM+ / IgG- -> recent (< 10 days); IgM+ / IgG+ -> recent (> 10 days) ->
+     run avidity. High avidity = > 3 months or vaccination; low avidity =
+     < 3 months.
+  2. Serology proves maternal infection only; fetal infection needs
+     amniotic-fluid PCR at >= 18-20 weeks or neonatal saliva/urine PCR.
+  3. Amniocentesis for TORCH PCR is only meaningful after 18-20 weeks; TORCH
+     serology is NOT indicated in recurrent pregnancy loss.
+  4. Intracranial calcifications + ventriculomegaly are the two most common
+     cranial USG findings in fetal TORCH; hydrops + fetal anaemia
+     (MCA-PSV > 1.5 MoM) with no maternal atypical antibodies -> parvovirus
+     B19 and TORCH screen.
+  5. Bilateral non-tender cervical lymphadenopathy is the commonest maternal
+     sign of toxoplasmosis; intracranial calcifications + bilateral
+     progressive ventricular dilatation are the two commonest fetal US
+     findings.
+  6. Amniotic-fluid/fetal-blood PCR has PPV 100% and specificity 100% for
+     fetal toxoplasmosis; only the cat is the definitive host (sexual
+     reproduction), humans are intermediate hosts forming dormant tissue
+     cysts.
+  7. Spiramycin is the < 18-week drug; pyrimethamine + sulfadiazine + folinic
+     acid is the >= 18-week drug; switch to combination if PCR/USG positive,
+     back to spiramycin if both negative.
+  8. Spiramycin is contraindicated in long QT syndrome; pyrimethamine is
+     contraindicated in G6PD deficiency and needs weekly CBC.
+  9. Universal syphilis screening at the first antenatal visit, irrespective
+     of prevalence or previous results; in high-prevalence areas treat on the
+     positive RST immediately, then titrate with RPR.
+10. Syphilis is the one TORCH infection that does not confer lifelong
+      immunity - reinfection is possible.
+11. Penicillin is the only therapy proven to cross the placenta and treat
+      the fetus - desensitise rather than substitute.
+12. Neurosyphilis and cardiovascular syphilis need steroid cover:
+      prednisolone 40-60 mg OD x 3 days starting 24 h before antibiotics.
+13. Congenital syphilis ladder: possible -> probable -> confirmed.
+14. CRS transmission/defect risk: < 12 weeks 90%/97%; 12-16 weeks 55%/20%;
+      > 16 weeks 45%/deafness only.
+15. Classic CRS triad: sensorineural deafness + cataracts + congenital heart
+      disease (PDA, VSD).
+16. For 12-20-week rubella infection, wait >= 6 weeks after maternal
+      infection before amniotic-fluid RNA PCR.
+17. CMV avidity < 30% = recent primary; > 60% = past (> 3 months).
+18. Congenital CMV is confirmed within 3 weeks of birth by neonatal
+      saliva/urine PCR; start valganciclovir within the first 4 weeks of life
+      in symptomatic neonates.
+19. Amniotic-fluid PCR for CMV: after 20 weeks and >= 8 weeks after maternal
+      infection.
+20. Perinatal HSV split: 5% congenital, 85% neonatal, 10% postnatally
+      acquired; neonatal risk primary genital > first non-primary > recurrent.
+21. Suppressive acyclovir/valaciclovir from > 36 weeks until delivery
+      reduces recurrence and need for caesarean.
+22. Lesion swab is the gold standard for HSV - culture (80-90% sensitive in
+      primary active infection) or PCR from the base of the lesion.
+23. Parvovirus B19 targets blood-group antigen P on erythroid precursors;
+      severe fetal anaemia detected by MCA-PSV > 1.5 MoM (95% sensitivity) and
+      treated by intrauterine transfusion.
+24. VZV CVS risk: < 13 weeks 0.5%; 13-20 weeks 2%; > 20 weeks minimal;
+      > 36 weeks 50% fetal infection, 25% clinical neonatal varicella.
+25. VZIG within 10 days of exposure in a non-immune pregnant woman; oral
+      acyclovir within 24 h of rash onset for active varicella.
+
+10.15 Examiner traps (source) - quick list
+  - IgM versus IgG: IgM recent marker does not cross placenta; IgG protective
+    transplacental.
+  - Low avidity is not always recent; confirm with second sample.
+  - Transmission is not severity: transmission rises with gestation, severe
+    disease falls; first trimester is teratogenic window.
+  - Hydrops is not always immune: hydrops + anaemia + negative maternal
+    atypical antibody screen -> parvovirus B19 until proven otherwise.
+  - Amniocentesis in HIV or HBsAg-positive mothers is contraindicated
+    (procedural risk, not serological).
+  - Toxoplasmosis does not change delivery; folinic acid is not folic acid.
+  - Do not wait for RPR in high-prevalence settings; the 4-week rule for
+    neonatal risk.
+  - Penicillin is the only fetal drug; desensitise rather than substitute.
+  - A low-positive rubella IgM is not a diagnosis; MMR is live.
+  - A normal fetal MRI does not exclude CMV deafness; transmission versus
+    severity again.
+  - The 85% neonatal HSV route; suppression is not treatment.
+  - Shingles is not chickenpox (0% CVS risk); VZIG is not a vaccine.
+
+10.16 Key differences and frequently confused concepts
+
+  +--------------------------+--------------------------------------------+-------------------------------------------------+
+  | Concept                  | Correct interpretation                     | Common confusion                                |
+  +--------------------------+--------------------------------------------+-------------------------------------------------+
+  | IgM vs IgG               | IgM = recent (<10 days), large, no placental| IgM is not a fetal infection marker; IgG is    |
+  |                          | transfer; IgG = immunity, crosses placenta | the only one that crosses                       |
+  | Low avidity              | Recent < 3 months, but can persist years   | Not proof of recent infection without confirm.  |
+  | Maternal vs fetal        | Serology confirms mother only              | Fetal infection needs PCR/USG                   |
+  | PCR positive             | Confirms fetal infection, not severity     | Does not equal fetal disease                    |
+  | PCR negative             | Does not exclude (sensitivity < 100%)      | Not a rule-out                                  |
+  | Rubella IgM              | 15-20% false positive                      | Never terminate on IgM alone                    |
+  | CMV transmission vs      | Transmission rises to ~47% in 3rd trimester| Severe neuro/hearing damage is first trimester  |
+  | severity                 | but severe damage is first-trimester       |                                                 |
+  | VZV shingles vs          | Shingles 0% CVS risk                       | Only primary varicella in non-immune mother     |
+  | chickenpox               |                                            | carries risk                                    |
+  | Toxo delivery/breastfeed | No change in timing/mode; breastfeeding OK | Not an indication for caesarean                |
+  | Syphilis immunity        | Does not confer lifelong immunity          | Reinfection possible                            |
+  | HSV suppression          | From > 36 weeks until delivery             | Does not replace caesarean for active lesions   |
+  +--------------------------+--------------------------------------------+-------------------------------------------------+
+
+10.17 Rapid-recall flashcards (source Q&A)
+
+  Q1. Which immunoglobulin crosses the placenta - and which one marks recent
+      infection?
+  A. IgG crosses the placenta (small size) and confers lifelong immunity; IgM
+     is the recent-infection marker (< 10 days) but cannot cross the placenta
+     due to its large molecular weight.
+
+  Q2. Why is amniocentesis for TORCH PCR only possible after 18-20 weeks?
+  A. PCR turns positive only 6-8 weeks after maternal infection, and fetal
+     urination (which excretes the pathogen) is fully established only by
+     18-20 weeks. MTP is also legally not done beyond 20 weeks.
+
+  Q3. TORCH testing in recurrent pregnancy loss - recommended or not?
+  A. NOT recommended. TORCH infections occur once in a lifetime and confer
+     immunity (except syphilis, and rarely CMV/Toxoplasma strain reinfection).
+
+  Q4. Drug of choice for toxoplasmosis before and after 18 weeks?
+  A. Before 18 weeks: spiramycin 1 g TDS. At/after 18 weeks: pyrimethamine
+     50 mg/day + sulfadiazine 1.5 g/day + folinic acid 25 mg twice weekly
+     (G6PD deficiency is a contraindication).
+
+  Q5. Two most common fetal USG findings in toxoplasmosis?
+  A. Intracranial calcifications and bilateral progressive ventricular
+     dilatation.
+
+  Q6. Penicillin allergy in a pregnant woman with syphilis - what is the
+      correct step?
+  A. Attempt penicillin desensitisation first. Only if that is impossible use
+     erythromycin/ceftriaxone/azithromycin - and then treat the neonate for
+     congenital syphilis.
+
+  Q7. Rubella CRS - transmission vs defect risk at < 12 weeks, 12-16 weeks,
+      > 16 weeks?
+  A. < 12 weeks: 90% transmission / 97% defect. 12-16 weeks: 55% / 20%.
+     > 16 weeks: 45% transmission / deafness only.
+
+  Q8. Classic congenital rubella syndrome triad?
+  A. Sensorineural hearing loss, cataracts, and congenital heart disease (PDA
+     and VSD).
+
+  Q9. CMV IgG avidity cutoffs for recent vs past infection?
+  A. < 30% avidity = recent primary infection; > 60% avidity = past infection
+     (> 3 months).
+
+  Q10. When is neonatal CMV diagnosed, and what is the antiviral window?
+  A. Confirm within 3 weeks of birth by neonatal saliva/urine PCR; start
+     valganciclovir within the first 4 weeks of life in symptomatic neonates.
+
+  Q11. Perinatal HSV transmission split (congenital / neonatal / postnatal)?
+  A. 5% congenital, 85% neonatal, 10% postnatally acquired. Neonatal risk
+     order: primary genital > first non-primary > recurrent.
+
+  Q12. At what gestational age do you start HSV suppressive therapy, and why?
+  A. From > 36 weeks until delivery (acyclovir or valaciclovir) - to suppress
+     recurrence and reduce the need for caesarean section.
+
+  Q13. Parvovirus B19 - which antigen does it target, and how is severe fetal
+       anemia detected?
+  A. It targets blood-group antigen "P" on erythroid precursors (and
+     myocardium/placenta) -> inhibits erythropoiesis. Severe anemia is
+     detected by MCA-PSV > 1.5 MoM (95% sensitivity).
+
+  Q14. VZV - risk of congenital varicella syndrome by gestational age?
+  A. < 13 weeks: 0.5%. 13-20 weeks: 2% (highest teratogenic window).
+     > 20 weeks: minimal. > 36 weeks: 50% fetal infection, 25% clinical
+     neonatal varicella. Maternal shingles: 0% risk.
+
+  Q15. Syphilis screening in a high-prevalence area (> 5%) - what happens on
+       the day of a positive RST?
+  A. Give the first benzathine penicillin G 2.4 MU IM dose immediately on the
+     positive Rapid Syphilis Test, then perform RPR to guide duration-based
+     therapy. Never delay treatment for confirmatory titres.
+
+10.18 MCQs with answers and explanations (source)
+
+  MCQ 1. A 27-year-old primigravida at 12 weeks has rubella IgM-positive,
+  IgG-positive serology. She is asymptomatic and has no rash. What is the
+  next best step?
+  A. Reassure her that she is immune and needs no further testing
+  B. Perform an IgG avidity test to distinguish recent from past infection
+  C. Arrange immediate termination of pregnancy
+  D. Repeat IgM in 6 months
+  Answer: B. IgM+/IgG+ indicates infection more than 10 days ago but does not
+  by itself date it. IgG avidity resolves the dilemma: high avidity = infection
+  > 3 months ago (or vaccination), low avidity = infection < 3 months ago.
+  Rubella IgM also has a 15-20% false-positive rate, so a single result is
+  never acted on alone.
+
+  MCQ 2. Amniocentesis for fetal TORCH PCR should not be performed before
+  which gestational age?
+  A. 10-12 weeks
+  B. 14-16 weeks
+  C. 18-20 weeks
+  D. 24 weeks
+  Answer: C. PCR turns positive only 6-8 weeks after maternal infection and
+  fetal urination is established only by 18-20 weeks. MTP is also legally not
+  performed beyond 20 weeks.
+
+  MCQ 3. A woman at 22 weeks has confirmed fetal toxoplasmosis on amniotic-
+  fluid PCR and ultrasound. Which regimen is correct?
+  A. Spiramycin 1 g TDS
+  B. Pyrimethamine + sulfadiazine + folinic acid with weekly CBC
+  C. Nifurtimox for 14 days
+  D. Acyclovir 400 mg TDS
+  Answer: B. At/after 18 weeks the regimen is pyrimethamine 50 mg/day +
+  sulfadiazine 1.5 g/day + folinic acid 25 mg twice weekly, with weekly CBC
+  (bone-marrow suppression). Spiramycin is the < 18-week drug and is used only
+  when both PCR and ultrasound are negative at >= 18 weeks.
+
+  MCQ 4. A pregnant woman with early syphilis has a documented anaphylactic
+  penicillin allergy. What is the correct management?
+  A. Give erythromycin 500 mg QID for 14 days and no neonatal treatment
+  B. Attempt penicillin desensitization and treat with benzathine penicillin G
+  C. Give azithromycin 2 g once and discharge
+  D. Defer treatment until after delivery
+  Answer: B. Penicillin is the only drug proven to cross the placenta and treat
+  the fetus, so desensitization is the preferred path. If desensitization is
+  impossible, erythromycin/ceftriaxone/azithromycin treat the mother but not
+  reliably the fetus - the neonate must then be treated for congenital
+  syphilis.
+
+  MCQ 5. A neonate is born to a mother treated for early syphilis 2 weeks
+  before delivery. Which risk group and action are correct?
+  A. No risk - no further investigation
+  B. Low risk - serology and review at 3 months
+  C. High risk - treat the neonate for congenital syphilis
+  D. High risk - only observe for 1 month
+  Answer: C. Maternal treatment < 4 weeks before delivery (or a non-beta-
+  lactam drug or inadequate therapy) defines a high-risk neonate -> treat for
+  congenital syphilis. Low risk requires normal neonatal examination plus
+  adequate treatment more than 4 weeks before delivery.
+
+  MCQ 6. Primary maternal rubella infection at 10 weeks carries what
+  congenital defect risk?
+  A. 20%
+  B. 45%
+  C. 55%
+  D. 97%
+  Answer: D. < 12 weeks: 90% transmission and 97% congenital defect risk - the
+  era of maximal teratogenicity. Defect risk falls to ~20% at 12-16 weeks and
+  to deafness alone after 16 weeks.
+
+  MCQ 7. Which statement about congenital CMV is correct?
+  A. Severe damage is most likely with third-trimester infection
+  B. It is the most common cause of nongenetic sensorineural hearing loss
+  C. Universal antenatal screening is recommended
+  D. Fetal brain MRI is compulsory in all confirmed infections
+  Answer: B. CMV is the most common congenital viral infection and the most
+  common cause of nongenetic SNHL. Transmission rises with gestation, but
+  severe neuro/hearing damage is almost exclusively first-trimester.
+  Ultrasound every 2-4 weeks is mandatory; MRI and fetal blood sampling are
+  not compulsory.
+
+  MCQ 8. Which accurately describes the perinatal HSV transmission
+  distribution?
+  A. 85% congenital, 5% neonatal, 10% postnatal
+  B. 5% congenital, 85% neonatal, 10% postnatal
+  C. 50% congenital, 25% neonatal, 25% postnatal
+  D. 10% congenital, 45% neonatal, 45% postnatal
+  Answer: B. Perinatal HSV is 5% congenital (little teratogenic capacity), 85%
+  neonatal (risk order: primary > first nonprimary > recurrent), and 10%
+  postnatally acquired (horizontal).
+
+  MCQ 9. Parvovirus B19 in pregnancy - which test best detects severe fetal
+  anemia?
+  A. Maternal IgM alone
+  B. Middle cerebral artery peak systolic velocity > 1.5 MoM
+  C. Amniotic-fluid alpha-fetoprotein
+  D. Fetal scalp blood sampling
+  Answer: B. Serial MCA-PSV (> 1.5 MoM) measured during fetal inactivity
+  predicts severe fetal anemia with 95% sensitivity and is the trigger for
+  intrauterine transfusion. Maternal IgM has a 20-40% false-negative rate and
+  cannot grade fetal anemia.
+
+  MCQ 10. A non-immune pregnant woman is exposed to chickenpox at 16 weeks.
+  What is the correct post-exposure management?
+  A. Oral acyclovir within 24 hours
+  B. Varicella-zoster immunoglobulin (VZIG) within 10 days
+  C. Varicella vaccine immediately
+  D. No prophylaxis; observe only
+  Answer: B. VZIG is given within 10 days of exposure to non-immune pregnant
+  women; the vaccine is live and contraindicated in pregnancy. Active maternal
+  varicella is treated with oral acyclovir within 24 hours of rash onset. At
+  13-20 weeks the congenital varicella syndrome risk is 2%, the highest
+  teratogenic window.
+
+10.19 One-line summary
+  TORCH is a serology-driven, gestation-timed fetal infection pathway: paired
+  IgM/IgG plus avidity dates maternal infection, 18-20-week amniotic-fluid PCR
+  confirms fetal infection, fetal ultrasound defines severity, and each
+  organism has its own maternal/fetal/neonatal regimen with strict
+  contraindications and time windows.
+
+11. Management Flowchart
+==============================================================================
 
 [FLOWCHART 1] Maternal serology and the fetal diagnostic gateway
 
@@ -1581,7 +2269,7 @@ below.
                  +--------------+---------------+
                                 |
                                 v
-              [Stage-based regimen (see Section 11.3 table)]
+              [Stage-based regimen (see Section 10.3 table)]
                                 |
                  +--------------+---------------+
                  |                              |
@@ -1599,670 +2287,3 @@ below.
         | review at      |        | confirmed                     |
         | 3 months       |        +-------------------------------+
         +----------------+
-
-================================================================================
-13. COMPLICATIONS AND PROGNOSIS
-================================================================================
-
-[SOURCE NOTE] Toxoplasmosis:
-  - Fetal/neonatal: intracranial calcifications, bilateral progressive
-    ventricular dilatation, hydrocephalus, severe ventriculomegaly, brain
-    necrosis, gyration disorders, microcephaly, peripheral retinochoroiditis,
-    macular chorioretinitis, hepatosplenomegaly, jaundice, anaemia.
-  - Neonatal infection: 80% asymptomatic, 20% symptomatic; of symptomatic,
-    two-thirds moderate and one-third disseminated.
-  - Maternal severe/reactivation disease: chorioretinitis with floaters and
-    vision loss.
-  - Prognosis is worse with severe ventriculomegaly, brain necrosis, gyration
-    disorders and microcephaly.
-  - Treatment-related complications: spiramycin — GIT symptoms (nausea,
-    vomiting) and skin reactions (contraindicated in long QT syndrome);
-    pyrimethamine + sulfadiazine — skin reactions, bone-marrow suppression,
-    reversible acute kidney injury, requiring weekly CBC and hydration
-    (contraindicated in G6PD deficiency).
-
-Syphilis:
-  - Adverse fetal outcomes: fetal anaemia, FGR, hepatosplenomegaly,
-    intrahepatic calcification, fetal hydrops and stillbirth.
-  - Congenital syphilis categories: possible, probable and confirmed cases
-    (Section 07); long-bone X-ray signs and RPR titre > 4x normal indicate
-    probable disease.
-  - Treatment failure risk with non-penicillin regimens; neonates then require
-    treatment for congenital syphilis.
-  - Treatment-related: Jarisch-Herxheimer reaction is not described in the
-    source; [CLINICAL EXPLANATION] monitor for fever/uterine activity/
-    fetal distress after penicillin therapy for early syphilis and seek
-    obstetric review if concerning. Steroid cover is specified only for
-    neurosyphilis and cardiovascular syphilis (prednisolone 40-60 mg OD x 3
-    days starting 24 hours before antibiotics).
-  - Maternal tertiary disease: neurosyphilis, cardiovascular syphilis,
-    gummatous disease.
-
-Rubella:
-  - Congenital rubella syndrome triad: sensorineural hearing loss, cataracts,
-    congenital heart disease (PDA, VSD).
-  - Other features: hepatosplenomegaly, FGR, jaundice, anaemia, rash,
-    neurodevelopmental delay and endocrinopathies.
-  - Gestational prognosis: < 12 weeks 90% transmission / 97% defect risk;
-    12-16 weeks 55% / 20%; > 16 weeks 45% transmission / minimal defect risk
-    (deafness only).
-  - Maternal: mild flu-like illness, arthritis; maternal infection is usually
-    mild. [CLINICAL EXPLANATION]
-  - Vaccine-related: MMR is live and contraindicated in pregnancy; avoid
-    conception for 1 month.
-
-CMV:
-  - Most common perinatal viral infection (0.2-2.2% of live births) and most
-    common cause of non-genetic sensorineural hearing loss.
-  - Congenital features: SGA, microcephaly, jaundice, hepatosplenomegaly,
-    hypotonia, "blueberry muffin" rash, chorioretinitis and late-onset SNHL.
-  - Severe neurological and hearing damage occurs almost exclusively with
-    first-trimester infection, despite higher third-trimester transmission.
-  - Prognosis: cerebral abnormality on ultrasound is the single most important
-    prognostic indicator. A normal fetal brain ultrasound + MRI indicates
-    minimal neurodevelopmental disability risk, but does not exclude hearing
-    impairment — hence mandatory neonatal hearing surveillance.
-  - Long-term neurodevelopmental, ophthalmic and audiological sequelae may
-    require follow-up; valganciclovir within the first 4 weeks of life may
-    prevent symptom progression and improve long-term outcomes in symptomatic
-    neonates.
-  - Treatment-related toxicity from valaciclovir/valganciclovir is not detailed
-    in the source; [CLINICAL EXPLANATION] monitor blood counts and renal
-    function according to formulary guidance.
-
-HSV:
-  - Perinatal transmission: 5% congenital (mostly asymptomatic, little
-    teratogenic capacity), 85% neonatal, 10% postnatally acquired (horizontal).
-  - Neonatal risk order: primary genital > first non-primary > recurrent.
-  - Highest risk with primary infection in the third trimester, especially
-    within 6 weeks of delivery.
-  - Maternal severe/disseminated herpes: life-threatening systemic illness.
-  - Recurrent infection: few lesions, resolution in days, no systemic illness,
-    high reactivation tendency.
-  - Treatment-related: supportive care with paracetamol and topical lidocaine
-    for recurrent episodes; IV acyclovir for severe/disseminated disease.
-
-Parvovirus B19:
-  - Fetal: severe anaemia, myocarditis, hepatitis, thrombocytopenia, hydrops
-    within 4-6 weeks; hydrops with anaemia (MCA-PSV > 1.5 MoM) prompts urgent
-    evaluation and intrauterine transfusion.
-  - Maternal IgM false-negative rate 20-40%; MCA-PSV may miss mild anaemia
-    after 33 weeks.
-  - No vaccine; prognosis depends on timely detection and transfusion of severe
-    fetal anaemia.
-
-Varicella-zoster:
-  - Maternal: chickenpox with fever and vesicular rash; pneumonia is the
-    maternal danger; herpes zoster (shingles) carries 0% risk of congenital
-    varicella syndrome.
-  - Congenital varicella syndrome: limb hypoplasia, dermatomal cicatricial
-    scarring, chorioretinitis and cortical atrophy; risk < 13 weeks 0.5%,
-    13-20 weeks 2%, > 20 weeks minimal.
-  - Neonatal varicella: after > 36 weeks maternal infection, 50% fetal
-    infection and 25% clinical neonatal varicella.
-  - Vaccine is live and contraindicated in pregnancy; VZIG provides passive
-    post-exposure protection temporarily. [CLINICAL EXPLANATION]
-
-General prognostic principles:
-  - Pre-pregnancy maternal IgG protects the fetus; acute primary infection in
-    pregnancy causes severe fetal outcomes because protective maternal IgG is
-    absent.
-  - With the exception of HSV, first-trimester infection carries the worst
-    fetal outcome; late infection transmits more often but damages less.
-  - Fetal infection does not equal fetal disease; serial imaging guides
-    prognosis and decisions.
-
-Data limitations: Long-term neurodevelopmental outcome figures for each
-organism are not provided in the source beyond the statements above.
-
-================================================================================
-14. FOLLOW-UP AND COUNSELLING
-================================================================================
-
-[SOURCE NOTE] Follow-up is organism-specific and is summarised here from the
-source guidance.
-
-Toxoplasmosis:
-  - Perform monthly fetal ultrasound if the fetal PCR is positive.
-  - Newborn work-up at birth: examination by neonatologist, retinal specialist
-    and paediatric neurologist; neonatal IgM, IgG and IgA serology and PCR of
-    blood, urine and CSF.
-  - Maternal treatment monitoring: weekly CBC on pyrimethamine + sulfadiazine;
-    hydration 2 L water/day to alkalinise urine.
-  - Counselling: congenital toxoplasmosis does not alter timing or mode of
-    delivery; breastfeeding not contraindicated (caution if nipples cracked or
-    bleeding). Primary prevention: cook meat to 63-74 C; refrigerate meat
-    >= 72 hours; avoid unpasteurised goat milk, bare-hand meat handling,
-    skinning animals without gloves, and cat faeces.
-  - Non-immune women: prevention advice; no universal screening — test only
-    for abnormal ultrasound findings. Repeat/confirm positive IgG + IgM;
-    remember low avidity can persist for years.
-
-Syphilis:
-  - Universal screening at the first antenatal visit; repeat only if
-    reinfection risk, STI symptoms, or HIV-positive.
-  - Monitor RPR/VDRL titre for a fourfold drop; failure of a fourfold drop or
-    inadequate prior therapy indicates retreatment.
-  - Neonatal follow-up: no-risk neonates need no further investigation;
-    low-risk neonates (normal examination + adequate treatment > 4 weeks before
-    delivery) require maternal and infant treponemal/non-treponemal IgM
-    serology, exclusion of reinfection, and review at 3 months; high-risk
-    neonates are treated for congenital syphilis.
-  - Counselling: syphilis does not confer lifelong immunity; reinfection is
-    possible; partner testing/treatment and safer sexual practices should be
-    discussed. [CLINICAL EXPLANATION]
-  - Penicillin allergy: desensitise rather than substitute; if desensitisation
-    impossible, non-penicillin regimens require neonatal treatment for
-    congenital syphilis.
-
-Rubella:
-  - Confirm positive IgG + IgM with IgG avidity or pharyngeal exudate RT-PCR
-    before action; never act on a low-positive IgM alone.
-  - Vaccination: MMR is live-attenuated and contraindicated in pregnancy;
-    avoid conception for 1 month after vaccination; safe during breastfeeding;
-    give postpartum to a non-immune woman before discharge.
-  - Counselling after infection: < 12 weeks — consider termination without
-    invasive testing (97% defect rate); 12-20 weeks — amniocentesis for viral
-    RNA PCR after >= 6 weeks from maternal infection; > 16 weeks — deafness
-    only risk; neonatal hearing assessment. [CLINICAL EXPLANATION]
-
-CMV:
-  - Confirmed fetal CMV: ultrasound every 2-4 weeks; fetal brain MRI/fetal blood
-    sampling are not compulsory.
-  - Asymptomatic fetus: conservative management; neonatal clinical,
-    neurodevelopmental, ophthalmic and laboratory evaluation; long-term
-    follow-up; consider valganciclovir.
-  - Mild-to-moderate fetus: in-utero valaciclovir may be considered; re-enter
-    ultrasound loop, escalate if severe.
-  - Severely symptomatic fetus: termination of pregnancy; fetal autopsy and
-    placental examination.
-  - Confirm congenital CMV within 3 weeks of birth by neonatal saliva/urine
-    PCR; initiate valganciclovir within the first 4 weeks of life in
-    symptomatic neonates.
-  - Neonatal hearing surveillance is mandatory even after a normal fetal brain
-    ultrasound + MRI.
-  - Prevent exposure to saliva/urine of young children (hygiene). [CLINICAL
-    EXPLANATION]
-
-HSV:
-  - Suppressive acyclovir/valaciclovir from > 36 weeks until delivery reduces
-    recurrence and caesarean need; continue suppressive therapy until
-    delivery.
-  - Caesarean section if active episode/lesions present at delivery.
-  - Type-specific serology only for a first episode of genital herpes in the
-    final weeks of pregnancy to guide mode of delivery.
-  - Counselling on lesion recognition, sexual activity and partner
-    transmission; [CLINICAL EXPLANATION] neonatal paediatric review after
-    delivery if lesions were present.
-
-Parvovirus B19:
-  - Serial MCA-PSV for fetal anaemia; > 1.5 MoM (95% sensitivity) triggers
-    intrauterine transfusion; MCA-PSV may miss mild anaemia after 33 weeks, so
-    continue surveillance as clinically indicated.
-  - There is no vaccine; counsel on hand hygiene/respiratory and droplet
-    precautions around infected children (erythema infectiosum). [CLINICAL
-    EXPLANATION]
-  - Maternal IgM false-negative rate 20-40%; pair with IgG and PCR.
-
-Varicella-zoster:
-  - Non-immune exposed pregnant woman: VZIG within 10 days of exposure.
-  - Active maternal varicella: oral acyclovir within 24 hours of rash onset;
-    monitor for maternal pneumonia.
-  - Delivery: delay 5-7 days after maternal rash onset when possible if
-    > 36 weeks; isolate mother and baby if maternal lesions active; give
-    neonatal VZIG and/or IV acyclovir.
-  - Varicella vaccine is live and contraindicated in pregnancy; postpartum
-    vaccination can be offered to non-immune women after delivery. [CLINICAL
-    EXPLANATION]
-  - Maternal shingles: 0% risk of congenital varicella syndrome; supportive
-    care.
-
-General counselling:
-  - Explain that maternal serology confirms maternal infection only and that
-    fetal infection requires amniotic-fluid or neonatal PCR.
-  - Explain the timing rules: PCR at 18-20 weeks (general/toxoplasmosis), CMV
-    after 20 weeks and >= 8 weeks after infection, rubella after >= 6 weeks
-    from maternal infection when infection is at 12-20 weeks.
-  - Explain the MTP legal window (not beyond 20 weeks; up to 24 weeks for
-    lethal malformations) and the implications for testing timing.
-  - Recurrent pregnancy loss: TORCH testing is NOT recommended because these
-    infections occur once in a lifetime and confer immunity (except syphilis,
-    and very rarely reinfection with another strain of CMV or Toxoplasma).
-  - [CLINICAL EXPLANATION] Future pregnancy counselling should verify
-    organism-specific maternal immunity, document prior fetal outcome, and
-    arrange early serology in a subsequent pregnancy where indicated. The
-    source does not provide recurrence-risk percentages or specific
-    interpregnancy interval recommendations for TORCH infections.
-
-================================================================================
-15. HIGH-YIELD REVISION
-================================================================================
-
-15.1 Master numbers, doses and cutoffs
-
-  Serology and timing
-  - IgM: produced within 1 week; does NOT cross the placenta; marker of recent
-    maternal infection.
-  - IgG: produced after 1 week; crosses the placenta; lifelong immunity.
-  - IgG avidity conformational change after 3 months; low < 30% = recent
-    (< 3 months); high > 60% = past (> 3 months) or vaccination.
-  - IgM+ / IgG- = recent < 10 days; IgM+ / IgG+ = recent > 10 days -> avidity;
-    IgG+ / IgM- = past; IgM-/IgG- = excluded.
-  - Amniotic-fluid PCR meaningful after 18-20 weeks: PCR positive 6-8 weeks
-    after maternal infection; fetal urination established by 18-20 weeks.
-  - MTP legally not performed beyond 20 weeks (24 weeks for lethal fetal
-    malformations).
-  - RPL: TORCH testing NOT recommended.
-
-  Toxoplasmosis
-  - Seroprevalence: 10-55% temperate; up to 80% tropical.
-  - Maternal: asymptomatic ~80%, symptomatic ~20%; commonest sign bilateral
-    non-tender cervical lymphadenopathy.
-  - Fetal US commonest findings: intracranial calcifications + bilateral
-    progressive ventricular dilatation.
-  - Neonatal: asymptomatic 80%, symptomatic 20%; of symptomatic, 2/3 moderate
-    and 1/3 disseminated.
-  - Amniotic-fluid/fetal-blood PCR: PPV 100%, specificity 100%.
-  - Spiramycin 1 g TDS (< 18 weeks); C/I long QT syndrome; no monitoring.
-  - Pyrimethamine 50 mg/day + sulfadiazine 1.5 g/day + folinic acid 25 mg
-    twice weekly + hydration 2 L water/day (>= 18 weeks); C/I G6PD deficiency;
-    weekly CBC.
-  - Prevention: cook meat 63-74 C; refrigerate >= 72 hours; avoid
-    unpasteurised goat milk, cat faeces, bare-hand meat handling, skinning
-    without gloves.
-  - No change to delivery timing/mode; breastfeeding not contraindicated.
-
-  Syphilis
-  - Incubation 9-90 days (average 21 days); early syphilis cutoff till
-    27 weeks; latent/secondary after months in 25%, cutoff 28 weeks till term;
-    tertiary after 20-40 years in 1/3.
-  - Low-prevalence (< 5%): single RST preferred over RPR; high-prevalence
-    (> 5%): RST, treat immediately if positive, then RPR.
-  - Early syphilis <= 27+6 weeks: benzathine penicillin G 2.4 MU IM single.
-  - Early syphilis 28 weeks-term: benzathine penicillin G 2.4 MU IM Day 1 and
-    Day 8.
-  - Early syphilis penicillin allergy: desensitise first; if impossible
-    erythromycin 500 mg PO QID x 14 days OR ceftriaxone 1 g IM OD x 10-14 days
-    OR azithromycin 2 g PO once; treat neonate for congenital syphilis.
-  - Late/cardiovascular/gummatous: benzathine penicillin G 2.4 MU IM weekly
-    Days 1, 8, 15 (3 doses); alternative procaine penicillin 1.2 MU IM OD x 20
-    days; allergy erythromycin 500 mg PO QID x 30 days.
-  - Neurosyphilis: procaine penicillin G 1.8-2.4 MU IM OD + probenecid 500 mg
-    PO QID x 14 days OR benzyl penicillin 10.8-14.4 g/day (1.8-2.4 g IV every
-    4 hours) x 14 days.
-  - Steroid cover for neurosyphilis/cardiovascular syphilis: prednisolone
-    40-60 mg OD x 3 days starting 24 h before antibiotics.
-  - Retreatment: inadequate prior therapy or failure of fourfold RPR/VDRL drop.
-  - High-risk neonate: maternal treatment < 4 weeks before delivery, or
-    non-beta-lactam drug, or inadequate treatment -> treat neonate.
-  - Congenital case ladder: possible (untreated mother + positive infant RPR)
-    -> probable (+ X-ray signs or RPR > 4x normal) -> confirmed (dark-field or
-    PCR).
-
-  Rubella
-  - Incubation 14 days (range 12-23 days); infectivity 7 days before to
-    7-10 days after rash.
-  - Herd immunity 98-99% from MMR; routine antenatal screening unnecessary.
-  - CRS triad: sensorineural hearing loss + cataracts + congenital heart
-    disease (PDA, VSD).
-  - < 12 weeks: 90% transmission, 97% defect; 12-16 weeks: 55% / 20%;
-    > 16 weeks: 45% / deafness only.
-  - Rubella IgM false-positive rate 15-20%; confirm IgG+IgM with avidity or
-    pharyngeal RT-PCR.
-  - < 12 weeks: consider termination without invasive testing; 12-20 weeks:
-    amniocentesis for viral RNA PCR after >= 6 weeks.
-  - MMR live: contraindicated in pregnancy; avoid conception 1 month; safe
-    breastfeeding; give postpartum before discharge.
-
-  CMV
-  - 0.2-2.2% of live births; most common perinatal viral infection and most
-    common cause of non-genetic SNHL.
-  - Maternal asymptomatic 85-90%, symptomatic 10-15%.
-  - Transmission: primary 30-40%, non-primary/reactivated 1-2%; rises ~30%
-    early to ~47% third trimester.
-  - Severe neuro/hearing damage almost exclusively first-trimester.
-  - Avidity: < 30% recent; > 60% past (> 3 months).
-  - Amniotic-fluid PCR: > 20 weeks and >= 8 weeks after maternal infection.
-  - Neonatal saliva/urine PCR within 3 weeks of birth; valganciclovir within
-    first 4 weeks of life if symptomatic.
-  - Fetal US every 2-4 weeks if confirmed fetal CMV; MRI and fetal blood
-    sampling not compulsory.
-  - Severe symptomatic fetus: termination; fetal autopsy + placental exam.
-
-  HSV
-  - Most common STI in reproductive age; seroprevalence HSV-1 60-75%, HSV-2
-    11-30%.
-  - 40% genomic similarity; incubation 2-12 days.
-  - Highest risk: primary infection in third trimester, especially within
-    6 weeks of delivery.
-  - Perinatal split: 5% congenital, 85% neonatal, 10% postnatal.
-  - Risk order: primary genital > first non-primary > recurrent.
-  - Lesion swab gold standard: culture sensitivity 80-90% in primary active
-    infection, or PCR from lesion base (nylon swab, transport media, 4 C).
-  - Acute primary: 7-10 days acyclovir 400 mg q8h or valaciclovir 500 mg-1 g
-    q12h; recurrent: 3-5 days same regimens.
-  - Suppression from > 36 weeks until delivery: acyclovir 400 mg q8h or
-    valaciclovir 500 mg q12h.
-  - Active lesions at delivery: caesarean section.
-  - Severe/disseminated: IV acyclovir 5-10 mg/kg q8h x 2-7 days then oral
-    x 10 days.
-  - Recurrent supportive: paracetamol + topical lidocaine 2% gel or 5%
-    ointment.
-
-  Parvovirus B19
-  - ssDNA Parvoviridae; targets blood-group P antigen on erythroid precursors,
-    myocardium, placenta.
-  - Vertical transmission 25-32%; hydrops within 4-6 weeks.
-  - MCA-PSV > 1.5 MoM: 95% sensitivity for severe anaemia; may miss mild
-    anaemia after 33 weeks.
-  - Maternal IgM false-negative 20-40%; pair with IgG and PCR.
-  - No vaccine; intrauterine transfusion for MCA-PSV > 1.5 MoM or hydrops.
-
-  VZV
-  - dsDNA herpes virus; chickenpox pneumonia is maternal danger; shingles 0%
-    CVS risk.
-  - CVS risk: < 13 weeks 0.5%; 13-20 weeks 2% (highest); > 20 weeks minimal.
-  - > 36 weeks: 50% fetal infection; 25% clinical neonatal varicella; delay
-    delivery 5-7 days after rash when possible.
-  - VZIG within 10 days of exposure in non-immune pregnant woman; oral
-    acyclovir within 24 h of rash onset.
-  - Neonatal: VZIG and/or IV acyclovir; isolate mother and baby if active
-    lesions.
-  - Vaccine live, contraindicated in pregnancy; VZIG is passive.
-
-15.2 Golden rules (source)
-  1. IgM+ / IgG- -> recent (< 10 days); IgM+ / IgG+ -> recent (> 10 days) ->
-     run avidity. High avidity = > 3 months or vaccination; low avidity =
-     < 3 months.
-  2. Serology proves maternal infection only; fetal infection needs
-     amniotic-fluid PCR at >= 18-20 weeks or neonatal saliva/urine PCR.
-  3. Amniocentesis for TORCH PCR is only meaningful after 18-20 weeks; TORCH
-     serology is NOT indicated in recurrent pregnancy loss.
-  4. Intracranial calcifications + ventriculomegaly are the two most common
-     cranial USG findings in fetal TORCH; hydrops + fetal anaemia
-     (MCA-PSV > 1.5 MoM) with no maternal atypical antibodies -> parvovirus
-     B19 and TORCH screen.
-  5. Bilateral non-tender cervical lymphadenopathy is the commonest maternal
-     sign of toxoplasmosis; intracranial calcifications + bilateral
-     progressive ventricular dilatation are the two commonest fetal US
-     findings.
-  6. Amniotic-fluid/fetal-blood PCR has PPV 100% and specificity 100% for
-     fetal toxoplasmosis; only the cat is the definitive host (sexual
-     reproduction), humans are intermediate hosts forming dormant tissue
-     cysts.
-  7. Spiramycin is the < 18-week drug; pyrimethamine + sulfadiazine + folinic
-     acid is the >= 18-week drug; switch to combination if PCR/USG positive,
-     back to spiramycin if both negative.
-  8. Spiramycin is contraindicated in long QT syndrome; pyrimethamine is
-     contraindicated in G6PD deficiency and needs weekly CBC.
-  9. Universal syphilis screening at the first antenatal visit, irrespective
-     of prevalence or previous results; in high-prevalence areas treat on the
-     positive RST immediately, then titrate with RPR.
-10. Syphilis is the one TORCH infection that does not confer lifelong
-      immunity — reinfection is possible.
-11. Penicillin is the only therapy proven to cross the placenta and treat
-      the fetus — desensitise rather than substitute.
-12. Neurosyphilis and cardiovascular syphilis need steroid cover:
-      prednisolone 40-60 mg OD x 3 days starting 24 h before antibiotics.
-13. Congenital syphilis ladder: possible -> probable -> confirmed.
-14. CRS transmission/defect risk: < 12 weeks 90%/97%; 12-16 weeks 55%/20%;
-      > 16 weeks 45%/deafness only.
-15. Classic CRS triad: sensorineural deafness + cataracts + congenital heart
-      disease (PDA, VSD).
-16. For 12-20-week rubella infection, wait >= 6 weeks after maternal
-      infection before amniotic-fluid RNA PCR.
-17. CMV avidity < 30% = recent primary; > 60% = past (> 3 months).
-18. Congenital CMV is confirmed within 3 weeks of birth by neonatal
-      saliva/urine PCR; start valganciclovir within the first 4 weeks of life
-      in symptomatic neonates.
-19. Amniotic-fluid PCR for CMV: after 20 weeks and >= 8 weeks after maternal
-      infection.
-20. Perinatal HSV split: 5% congenital, 85% neonatal, 10% postnatally
-      acquired; neonatal risk primary genital > first non-primary > recurrent.
-21. Suppressive acyclovir/valaciclovir from > 36 weeks until delivery
-      reduces recurrence and need for caesarean.
-22. Lesion swab is the gold standard for HSV — culture (80-90% sensitive in
-      primary active infection) or PCR from the base of the lesion.
-23. Parvovirus B19 targets blood-group antigen P on erythroid precursors;
-      severe fetal anaemia detected by MCA-PSV > 1.5 MoM (95% sensitivity) and
-      treated by intrauterine transfusion.
-24. VZV CVS risk: < 13 weeks 0.5%; 13-20 weeks 2%; > 20 weeks minimal;
-      > 36 weeks 50% fetal infection, 25% clinical neonatal varicella.
-25. VZIG within 10 days of exposure in a non-immune pregnant woman; oral
-      acyclovir within 24 h of rash onset for active varicella.
-
-15.3 Examiner traps (source) — quick list
-  - IgM versus IgG: IgM recent marker does not cross placenta; IgG protective
-    transplacental.
-  - Low avidity is not always recent; confirm with second sample.
-  - Transmission is not severity: transmission rises with gestation, severe
-    disease falls; first trimester is teratogenic window.
-  - Hydrops is not always immune: hydrops + anaemia + negative maternal
-    atypical antibody screen -> parvovirus B19 until proven otherwise.
-  - Amniocentesis in HIV or HBsAg-positive mothers is contraindicated
-    (procedural risk, not serological).
-  - Toxoplasmosis does not change delivery; folinic acid is not folic acid.
-  - Do not wait for RPR in high-prevalence settings; the 4-week rule for
-    neonatal risk.
-  - Penicillin is the only fetal drug; desensitise rather than substitute.
-  - A low-positive rubella IgM is not a diagnosis; MMR is live.
-  - A normal fetal MRI does not exclude CMV deafness; transmission versus
-    severity again.
-  - The 85% neonatal HSV route; suppression is not treatment.
-  - Shingles is not chickenpox (0% CVS risk); VZIG is not a vaccine.
-
-15.4 Key differences and frequently confused concepts
-
-  +--------------------------+--------------------------------------------+-------------------------------------------------+
-  | Concept                  | Correct interpretation                     | Common confusion                                |
-  +--------------------------+--------------------------------------------+-------------------------------------------------+
-  | IgM vs IgG               | IgM = recent (<10 days), large, no placental| IgM is not a fetal infection marker; IgG is    |
-  |                          | transfer; IgG = immunity, crosses placenta | the only one that crosses                       |
-  | Low avidity              | Recent < 3 months, but can persist years   | Not proof of recent infection without confirm.  |
-  | Maternal vs fetal        | Serology confirms mother only              | Fetal infection needs PCR/USG                   |
-  | PCR positive             | Confirms fetal infection, not severity     | Does not equal fetal disease                    |
-  | PCR negative             | Does not exclude (sensitivity < 100%)      | Not a rule-out                                  |
-  | Rubella IgM              | 15-20% false positive                      | Never terminate on IgM alone                    |
-  | CMV transmission vs      | Transmission rises to ~47% in 3rd trimester| Severe neuro/hearing damage is first trimester  |
-  | severity                 | but severe damage is first-trimester       |                                                 |
-  | VZV shingles vs          | Shingles 0% CVS risk                       | Only primary varicella in non-immune mother     |
-  | chickenpox               |                                            | carries risk                                    |
-  | Toxo delivery/breastfeed | No change in timing/mode; breastfeeding OK | Not an indication for caesarean                |
-  | Syphilis immunity        | Does not confer lifelong immunity          | Reinfection possible                            |
-  | HSV suppression          | From > 36 weeks until delivery             | Does not replace caesarean for active lesions   |
-  +--------------------------+--------------------------------------------+-------------------------------------------------+
-
-15.5 Rapid-recall flashcards (source Q&A)
-
-  Q1. Which immunoglobulin crosses the placenta — and which one marks recent
-      infection?
-  A. IgG crosses the placenta (small size) and confers lifelong immunity; IgM
-     is the recent-infection marker (< 10 days) but cannot cross the placenta
-     due to its large molecular weight.
-
-  Q2. Why is amniocentesis for TORCH PCR only possible after 18-20 weeks?
-  A. PCR turns positive only 6-8 weeks after maternal infection, and fetal
-     urination (which excretes the pathogen) is fully established only by
-     18-20 weeks. MTP is also legally not done beyond 20 weeks.
-
-  Q3. TORCH testing in recurrent pregnancy loss — recommended or not?
-  A. NOT recommended. TORCH infections occur once in a lifetime and confer
-     immunity (except syphilis, and rarely CMV/Toxoplasma strain reinfection).
-
-  Q4. Drug of choice for toxoplasmosis before and after 18 weeks?
-  A. Before 18 weeks: spiramycin 1 g TDS. At/after 18 weeks: pyrimethamine
-     50 mg/day + sulfadiazine 1.5 g/day + folinic acid 25 mg twice weekly
-     (G6PD deficiency is a contraindication).
-
-  Q5. Two most common fetal USG findings in toxoplasmosis?
-  A. Intracranial calcifications and bilateral progressive ventricular
-     dilatation.
-
-  Q6. Penicillin allergy in a pregnant woman with syphilis — what is the
-      correct step?
-  A. Attempt penicillin desensitisation first. Only if that is impossible use
-     erythromycin/ceftriaxone/azithromycin — and then treat the neonate for
-     congenital syphilis.
-
-  Q7. Rubella CRS — transmission vs defect risk at < 12 weeks, 12-16 weeks,
-      > 16 weeks?
-  A. < 12 weeks: 90% transmission / 97% defect. 12-16 weeks: 55% / 20%.
-     > 16 weeks: 45% transmission / deafness only.
-
-  Q8. Classic congenital rubella syndrome triad?
-  A. Sensorineural hearing loss, cataracts, and congenital heart disease (PDA
-     and VSD).
-
-  Q9. CMV IgG avidity cutoffs for recent vs past infection?
-  A. < 30% avidity = recent primary infection; > 60% avidity = past infection
-     (> 3 months).
-
-  Q10. When is neonatal CMV diagnosed, and what is the antiviral window?
-  A. Confirm within 3 weeks of birth by neonatal saliva/urine PCR; start
-     valganciclovir within the first 4 weeks of life in symptomatic neonates.
-
-  Q11. Perinatal HSV transmission split (congenital / neonatal / postnatal)?
-  A. 5% congenital, 85% neonatal, 10% postnatally acquired. Neonatal risk
-     order: primary genital > first non-primary > recurrent.
-
-  Q12. At what gestational age do you start HSV suppressive therapy, and why?
-  A. From > 36 weeks until delivery (acyclovir or valaciclovir) — to suppress
-     recurrence and reduce the need for caesarean section.
-
-  Q13. Parvovirus B19 — which antigen does it target, and how is severe fetal
-       anemia detected?
-  A. It targets blood-group antigen "P" on erythroid precursors (and
-     myocardium/placenta) -> inhibits erythropoiesis. Severe anemia is
-     detected by MCA-PSV > 1.5 MoM (95% sensitivity).
-
-  Q14. VZV — risk of congenital varicella syndrome by gestational age?
-  A. < 13 weeks: 0.5%. 13-20 weeks: 2% (highest teratogenic window).
-     > 20 weeks: minimal. > 36 weeks: 50% fetal infection, 25% clinical
-     neonatal varicella. Maternal shingles: 0% risk.
-
-  Q15. Syphilis screening in a high-prevalence area (> 5%) — what happens on
-       the day of a positive RST?
-  A. Give the first benzathine penicillin G 2.4 MU IM dose immediately on the
-     positive Rapid Syphilis Test, then perform RPR to guide duration-based
-     therapy. Never delay treatment for confirmatory titres.
-
-15.6 MCQs with answers and explanations (source)
-
-  MCQ 1. A 27-year-old primigravida at 12 weeks has rubella IgM-positive,
-  IgG-positive serology. She is asymptomatic and has no rash. What is the
-  next best step?
-  A. Reassure her that she is immune and needs no further testing
-  B. Perform an IgG avidity test to distinguish recent from past infection
-  C. Arrange immediate termination of pregnancy
-  D. Repeat IgM in 6 months
-  Answer: B. IgM+/IgG+ indicates infection more than 10 days ago but does not
-  by itself date it. IgG avidity resolves the dilemma: high avidity = infection
-  > 3 months ago (or vaccination), low avidity = infection < 3 months ago.
-  Rubella IgM also has a 15-20% false-positive rate, so a single result is
-  never acted on alone.
-
-  MCQ 2. Amniocentesis for fetal TORCH PCR should not be performed before
-  which gestational age?
-  A. 10-12 weeks
-  B. 14-16 weeks
-  C. 18-20 weeks
-  D. 24 weeks
-  Answer: C. PCR turns positive only 6-8 weeks after maternal infection and
-  fetal urination is established only by 18-20 weeks. MTP is also legally not
-  performed beyond 20 weeks.
-
-  MCQ 3. A woman at 22 weeks has confirmed fetal toxoplasmosis on amniotic-
-  fluid PCR and ultrasound. Which regimen is correct?
-  A. Spiramycin 1 g TDS
-  B. Pyrimethamine + sulfadiazine + folinic acid with weekly CBC
-  C. Nifurtimox for 14 days
-  D. Acyclovir 400 mg TDS
-  Answer: B. At/after 18 weeks the regimen is pyrimethamine 50 mg/day +
-  sulfadiazine 1.5 g/day + folinic acid 25 mg twice weekly, with weekly CBC
-  (bone-marrow suppression). Spiramycin is the < 18-week drug and is used only
-  when both PCR and ultrasound are negative at >= 18 weeks.
-
-  MCQ 4. A pregnant woman with early syphilis has a documented anaphylactic
-  penicillin allergy. What is the correct management?
-  A. Give erythromycin 500 mg QID for 14 days and no neonatal treatment
-  B. Attempt penicillin desensitization and treat with benzathine penicillin G
-  C. Give azithromycin 2 g once and discharge
-  D. Defer treatment until after delivery
-  Answer: B. Penicillin is the only drug proven to cross the placenta and treat
-  the fetus, so desensitization is the preferred path. If desensitization is
-  impossible, erythromycin/ceftriaxone/azithromycin treat the mother but not
-  reliably the fetus — the neonate must then be treated for congenital
-  syphilis.
-
-  MCQ 5. A neonate is born to a mother treated for early syphilis 2 weeks
-  before delivery. Which risk group and action are correct?
-  A. No risk — no further investigation
-  B. Low risk — serology and review at 3 months
-  C. High risk — treat the neonate for congenital syphilis
-  D. High risk — only observe for 1 month
-  Answer: C. Maternal treatment < 4 weeks before delivery (or a non-beta-
-  lactam drug or inadequate therapy) defines a high-risk neonate -> treat for
-  congenital syphilis. Low risk requires normal neonatal examination plus
-  adequate treatment more than 4 weeks before delivery.
-
-  MCQ 6. Primary maternal rubella infection at 10 weeks carries what
-  congenital defect risk?
-  A. 20%
-  B. 45%
-  C. 55%
-  D. 97%
-  Answer: D. < 12 weeks: 90% transmission and 97% congenital defect risk — the
-  era of maximal teratogenicity. Defect risk falls to ~20% at 12-16 weeks and
-  to deafness alone after 16 weeks.
-
-  MCQ 7. Which statement about congenital CMV is correct?
-  A. Severe damage is most likely with third-trimester infection
-  B. It is the most common cause of nongenetic sensorineural hearing loss
-  C. Universal antenatal screening is recommended
-  D. Fetal brain MRI is compulsory in all confirmed infections
-  Answer: B. CMV is the most common congenital viral infection and the most
-  common cause of nongenetic SNHL. Transmission rises with gestation, but
-  severe neuro/hearing damage is almost exclusively first-trimester.
-  Ultrasound every 2-4 weeks is mandatory; MRI and fetal blood sampling are
-  not compulsory.
-
-  MCQ 8. Which accurately describes the perinatal HSV transmission
-  distribution?
-  A. 85% congenital, 5% neonatal, 10% postnatal
-  B. 5% congenital, 85% neonatal, 10% postnatal
-  C. 50% congenital, 25% neonatal, 25% postnatal
-  D. 10% congenital, 45% neonatal, 45% postnatal
-  Answer: B. Perinatal HSV is 5% congenital (little teratogenic capacity), 85%
-  neonatal (risk order: primary > first nonprimary > recurrent), and 10%
-  postnatally acquired (horizontal).
-
-  MCQ 9. Parvovirus B19 in pregnancy — which test best detects severe fetal
-  anemia?
-  A. Maternal IgM alone
-  B. Middle cerebral artery peak systolic velocity > 1.5 MoM
-  C. Amniotic-fluid alpha-fetoprotein
-  D. Fetal scalp blood sampling
-  Answer: B. Serial MCA-PSV (> 1.5 MoM) measured during fetal inactivity
-  predicts severe fetal anemia with 95% sensitivity and is the trigger for
-  intrauterine transfusion. Maternal IgM has a 20-40% false-negative rate and
-  cannot grade fetal anemia.
-
-  MCQ 10. A non-immune pregnant woman is exposed to chickenpox at 16 weeks.
-  What is the correct post-exposure management?
-  A. Oral acyclovir within 24 hours
-  B. Varicella-zoster immunoglobulin (VZIG) within 10 days
-  C. Varicella vaccine immediately
-  D. No prophylaxis; observe only
-  Answer: B. VZIG is given within 10 days of exposure to non-immune pregnant
-  women; the vaccine is live and contraindicated in pregnancy. Active maternal
-  varicella is treated with oral acyclovir within 24 hours of rash onset. At
-  13-20 weeks the congenital varicella syndrome risk is 2%, the highest
-  teratogenic window.
-
-15.7 One-line summary
-  TORCH is a serology-driven, gestation-timed fetal infection pathway: paired
-  IgM/IgG plus avidity dates maternal infection, 18-20-week amniotic-fluid PCR
-  confirms fetal infection, fetal ultrasound defines severity, and each
-  organism has its own maternal/fetal/neonatal regimen with strict
-  contraindications and time windows.
-

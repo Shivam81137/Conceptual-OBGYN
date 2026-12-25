@@ -1,18 +1,18 @@
 MODULE 14 — Ovarian Hyperstimulation Syndrome (OHSS): RCOG GTG 5
 
-RCOG Green-top Guideline No. 5 (2026) and ASRM 2023 prevention guidance — standalone corpus-derived clinical revision module
+RCOG Green-top Guideline No. 5 (2026) and ASRM 2023 prevention guidance - standalone corpus-derived clinical revision module
 
+01. Topic / Clinical Overview
+==============================================================================
 
-01. TOPIC / INTRODUCTION
-
-Ovarian hyperstimulation syndrome (OHSS) is a potentially serious iatrogenic complication of ovarian stimulation used in assisted reproduction. It is not simply a description of enlarged ovaries; it is a systemic capillary-leak syndrome triggered by ovarian stimulation and exposure to human chorionic gonadotrophin (hCG), in which vasoactive mediators — above all vascular endothelial growth factor (VEGF) — increase endothelial permeability and shift fluid out of the intravascular space into third spaces. [SOURCE NOTE]
+Ovarian hyperstimulation syndrome (OHSS) is a potentially serious iatrogenic complication of ovarian stimulation used in assisted reproduction. It is not simply a description of enlarged ovaries; it is a systemic capillary-leak syndrome triggered by ovarian stimulation and exposure to human chorionic gonadotrophin (hCG), in which vasoactive mediators - above all vascular endothelial growth factor (VEGF) - increase endothelial permeability and shift fluid out of the intravascular space into third spaces. [SOURCE NOTE]
 
 The module follows RCOG Green-top Guideline No. 5, 2026, and incorporates ASRM 2023 prevention guidance. The source is the handwritten clinical revision pages on which the module was built. [SOURCE NOTE] [CURRENT GUIDELINE]
 
 Why OHSS matters in OB-GYN and reproductive medicine practice:
 - It is iatrogenic and therefore partly preventable through stimulation protocol choice, trigger strategy and embryo transfer planning. [SOURCE NOTE]
 - Mild disease is common and usually self-limiting, but severity can progress rapidly over hours to days, and critical disease can involve thrombosis, acute respiratory distress syndrome (ARDS), anuria and organ failure. [SOURCE NOTE]
-- The central physiological paradox — total-body fluid overload with intravascular depletion — explains both the clinical signs (ascites, oedema, effusions) and the laboratory findings (haemoconcentration, oliguria, electrolyte disturbance) and dictates management (avoid diuretics, avoid NSAIDs, replace volume cautiously, drain third spaces when indicated). [SOURCE NOTE]
+- The central physiological paradox - total-body fluid overload with intravascular depletion - explains both the clinical signs (ascites, oedema, effusions) and the laboratory findings (haemoconcentration, oliguria, electrolyte disturbance) and dictates management (avoid diuretics, avoid NSAIDs, replace volume cautiously, drain third spaces when indicated). [SOURCE NOTE]
 - OHSS can be confused with surgical emergencies (ovarian torsion, ruptured cyst, ectopic pregnancy, pelvic infection, appendicitis) and medical emergencies (pulmonary embolism, cardiac failure). Severe pain or breathlessness must never be attributed to OHSS without excluding these mimics. [SOURCE NOTE]
 - Early versus late OHSS has different drivers, time course, counselling and thromboprophylaxis implications. [SOURCE NOTE]
 
@@ -25,10 +25,41 @@ Main clinical objectives:
 6. Manage pain, fluids, nausea, third-space symptoms and thrombosis risk safely (avoid NSAIDs, no routine diuretics, no routine albumin, paracentesis for specific indications, LMWH thromboprophylaxis when indicated).
 7. Prevent OHSS in high-risk cycles using an antagonist protocol, individualised gonadotrophin dosing, a gonadotrophin-releasing hormone (GnRH) agonist trigger, cabergoline around the trigger and a freeze-all strategy. [SOURCE NOTE]
 
-Evidence base and rebuild note: this is a corpus-derived rebuild based on the module source tag "Handwritten clinical revision (pp. 45-56) • RCOG Green-top Guideline No. 5, 2026 • ASRM 2023 prevention guidance". Facts preserved from the source material are marked [SOURCE NOTE]; added established explanatory prose is marked [CLINICAL EXPLANATION]; guideline attribution appears as [CURRENT GUIDELINE] where explicitly present in the source material. Independent live verification against the published guidelines has not been performed in this pass and is pending.
+Evidence base and rebuild note: this is a corpus-derived rebuild based on the module source tag "Handwritten clinical revision (pp. 45-56) - RCOG Green-top Guideline No. 5, 2026 - ASRM 2023 prevention guidance". Facts preserved from the source material are marked [SOURCE NOTE]; added established explanatory prose is marked [CLINICAL EXPLANATION]; guideline attribution appears as [CURRENT GUIDELINE] where explicitly present in the source material. Independent live verification against the published guidelines has not been performed in this pass and is pending.
 
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
 
-02. DEFINITION
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. The Management of Ovarian Hyperstimulation Syndrome (Green-top Guideline No. 5). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-management-of-ovarian-hyperstimulation-syndrome-green-top-guideline-no-5/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 OHSS: an iatrogenic systemic capillary-leak syndrome triggered by ovarian stimulation and hCG exposure. It is characterised by increased endothelial permeability with fluid shift into third spaces (peritoneal ascites, pleural effusion and, rarely, pericardial effusion), intravascular volume depletion, haemoconcentration, oliguria and a prothrombotic state. It is not merely ovarian enlargement. [SOURCE NOTE]
 
@@ -46,8 +77,8 @@ Terminology distinctions:
 - OHSS versus a surgical emergency: torsion, ruptured cyst, ectopic pregnancy, pelvic infection and appendicitis can coexist or mimic OHSS and must be excluded before escalating the OHSS label. [SOURCE NOTE]
 - OHSS versus other causes of ascites or breathlessness: cardiac failure, pulmonary embolism and renal disease are in the differential. [SOURCE NOTE]
 
-
-03. INCIDENCE
+03. Incidence
+==============================================================================
 
 Data limitation: the source material for this module does not provide an incidence figure for OHSS overall, for early versus late OHSS, or by severity grade. No numerical incidence can therefore be quoted. [SOURCE NOTE]
 
@@ -55,10 +86,10 @@ What the source supports qualitatively:
 - OHSS is an iatrogenic complication of ovarian stimulation; its occurrence depends on patient risk factors (polycystic ovary syndrome, high antral follicle count or anti-Mullerian hormone, previous OHSS, predicted excessive response) and on the stimulation protocol, trigger and transfer strategy used. [SOURCE NOTE]
 - Mild OHSS is described as usually self-limiting, and most mild and many moderate cases can be managed at home, implying that mild/moderate disease represents the bulk of clinical workload; severe and critical disease are less frequent but carry major morbidity. [SOURCE NOTE] [CLINICAL EXPLANATION]
 
-Incidence versus prevalence: incidence would describe new OHSS episodes per stimulation cycle or per pregnancy, whereas prevalence would describe the proportion of women in a population with OHSS at a point in time. Neither is quantified in the source; prevention strategies in Section 11 are therefore based on risk stratification rather than on absolute incidence figures. [CLINICAL EXPLANATION]
+Incidence versus prevalence: incidence would describe new OHSS episodes per stimulation cycle or per pregnancy, whereas prevalence would describe the proportion of women in a population with OHSS at a point in time. Neither is quantified in the source; prevention strategies in Section 10 are therefore based on risk stratification rather than on absolute incidence figures. [CLINICAL EXPLANATION]
 
-
-04. PREVALENCE
+04. Prevalence
+==============================================================================
 
 Data limitation: no prevalence figure is given in the source material for OHSS in general, in in-vitro fertilisation (IVF) populations, or in high-risk groups such as women with polycystic ovary syndrome. [SOURCE NOTE]
 
@@ -69,8 +100,8 @@ What is known from the source:
 
 High-risk versus general fertility population: high-risk women (polycystic ovary syndrome, high antral follicle count or anti-Mullerian hormone, previous OHSS) have a higher likelihood of excessive response and should receive structured prevention. No numeric absolute risk is provided in the source. [SOURCE NOTE]
 
-
-05. RISK FACTORS
+05. Risk Factors
+==============================================================================
 
 A. Patient and ovarian-response factors (source)
 - Polycystic ovary syndrome (PCOS). [SOURCE NOTE]
@@ -111,8 +142,8 @@ Mechanisms linking risk factors:
 - An hCG trigger has a longer half-life and more sustained gonadotrophin-receptor activation than a GnRH-agonist trigger in an antagonist cycle, producing greater and more prolonged VEGF release. [CLINICAL EXPLANATION]
 - Fresh transfer in a high-response cycle adds pregnancy-derived hCG, driving late OHSS and prolonging the course. [SOURCE NOTE] [CLINICAL EXPLANATION]
 
-
-06. PATHOPHYSIOLOGY
+06. Pathophysiology
+==============================================================================
 
 A. Central mechanism: VEGF-driven capillary leak
 - OHSS is an iatrogenic systemic capillary-leak syndrome triggered by ovarian stimulation and hCG exposure, not merely ovarian enlargement. [SOURCE NOTE]
@@ -150,8 +181,99 @@ G. Links between findings and complications
 - Intravascular depletion -> reduced renal perfusion -> oliguria -> anuria and renal impairment. [SOURCE NOTE]
 - Electrolyte and osmotic shifts -> sodium under 135, osmolality under 282, potassium over 5.0. [SOURCE NOTE]
 
+07. Clinical Features
+==============================================================================
 
-07. CLASSIFICATION / TYPES / GRADING / STAGING
+A. Typical symptoms
+- Abdominal pain or discomfort, bloating and abdominal distension. [SOURCE NOTE]
+- Nausea with or without vomiting. [SOURCE NOTE]
+- Reduced urine output. [SOURCE NOTE]
+- Breathlessness or difficulty lying flat when pleural effusion or abdominal distension is significant. [SOURCE NOTE] [CLINICAL EXPLANATION]
+
+B. Typical signs
+- Enlarged ovaries on examination or ultrasound. [SOURCE NOTE]
+- Ultrasound or clinical ascites; hydrothorax or pleural effusions; tense ascites in critical disease. [SOURCE NOTE]
+- Signs of intravascular depletion: tachycardia, hypotension, reduced perfusion, oliguria. [SOURCE NOTE] [CLINICAL EXPLANATION]
+- Oedema and weight gain or increased girth from fluid shift. [SOURCE NOTE] [CLINICAL EXPLANATION]
+- Calf asymmetry or tenderness, chest pain or haemoptysis suggesting thrombosis. [SOURCE NOTE]
+
+C. Early versus late presentation
+- Early OHSS: symptoms begin within 7 days of the hCG trigger and often settle over a shorter course. [SOURCE NOTE]
+- Late OHSS: symptoms generally begin 10 or more days after the trigger, often more prolonged and more severe, and pregnancy test is essential. [SOURCE NOTE]
+- A patient with a positive pregnancy test and late presentation should be counselled that symptoms may persist for weeks until the pregnancy stabilises. [SOURCE NOTE]
+
+D. Severe and critical features (red flags)
+- Tense ascites or pleural effusions, breathlessness, inability to lie flat. [SOURCE NOTE]
+- Oliguria (under 300 mL/day or 30 mL/hour) or anuria. [SOURCE NOTE]
+- Haematocrit over 0.45 (severe) or over 0.55 (critical); white cell count over 25,000 (critical). [SOURCE NOTE]
+- Sodium under 135 mmol/L, osmolality under 282 mOsm/kg, potassium over 5.0 mmol/L, albumin under 35 g/L. [SOURCE NOTE]
+- Thrombosis (deep vein thrombosis or pulmonary embolism) or ARDS. [SOURCE NOTE]
+- Severe pain: always exclude torsion, ruptured cyst, ectopic pregnancy and pelvic infection before escalating the OHSS label. [SOURCE NOTE]
+- Neurological symptoms or syncope suggesting thromboembolism or hypovolaemia. [CLINICAL EXPLANATION]
+
+E. Atypical and mimic presentations
+- Sudden unilateral severe pain: ovarian torsion or ruptured haemorrhagic cyst. [SOURCE NOTE]
+- Fever, tenderness, discharge: pelvic inflammatory disease or abscess. [SOURCE NOTE]
+- Right lower quadrant pain, anorexia: appendicitis. [SOURCE NOTE]
+- Breathlessness with chest pain: pulmonary embolism, pleural effusion, ARDS or cardiac failure. [SOURCE NOTE]
+- Vomiting and dehydration without marked ascites: may still be significant OHSS with inadequate intake. [SOURCE NOTE]
+
+F. Why findings occur
+- Ascites and effusions occur because VEGF increases capillary permeability and fluid moves into third spaces. [SOURCE NOTE]
+- Oliguria occurs because intravascular depletion reduces renal perfusion. [SOURCE NOTE]
+- Thrombosis occurs because haemoconcentration raises blood viscosity and predisposes to venous and arterial thrombosis. [SOURCE NOTE]
+- Breathlessness occurs because ascites and pleural effusion restrict diaphragmatic excursion. [SOURCE NOTE]
+
+08. Diagnosis
+==============================================================================
+
+A. Clinical suspicion
+- Any woman who has undergone ovarian stimulation and hCG trigger, particularly within 7 days (early) or 10 or more days (late) of the trigger, presenting with abdominal pain, bloating, distension, nausea, vomiting, reduced urine output or breathlessness. [SOURCE NOTE]
+- The exact trigger date and type, stimulation protocol, follicle and oocyte numbers, transfer status and possibility of pregnancy are key history items. [SOURCE NOTE]
+- Risk history: previous OHSS, polycystic ovary syndrome and high ovarian reserve. [SOURCE NOTE]
+
+B. History
+- Trigger date and type; stimulation protocol and gonadotrophin dose; follicle and oocyte numbers; fresh versus frozen transfer; pregnancy possibility. [SOURCE NOTE]
+- Symptoms: pain, distension, nausea, vomiting, breathlessness, urine output, leg swelling, chest pain and syncope. [SOURCE NOTE]
+
+C. Examination
+- Pulse, blood pressure, respiratory rate, oxygen saturation, hydration, girth and clinical ascites. [SOURCE NOTE]
+- Thrombosis screen: calf asymmetry or tenderness, plus chest pain or haemoptysis. [SOURCE NOTE]
+- Focused assessment for surgical mimics (tenderness, peritonism, mass). [CLINICAL EXPLANATION]
+
+D. Diagnostic criteria
+- There is no single diagnostic test. Diagnosis is based on the stimulation/hCG history plus compatible symptoms and signs, supported by ultrasound evidence of enlarged ovaries and ascites and laboratory evidence of haemoconcentration or organ dysfunction. [SOURCE NOTE] [CLINICAL EXPLANATION]
+- Severity is assigned using the RCOG/HFEA criteria in Section 8. [SOURCE NOTE]
+- Pregnancy test is essential whenever late OHSS is suspected. [SOURCE NOTE]
+
+E. First-line investigations
+- Full blood count with haematocrit; urea and electrolytes, creatinine, sodium, potassium, osmolality; liver function with albumin. [SOURCE NOTE]
+- Urinalysis and measured urine output. [SOURCE NOTE]
+- Pelvic and abdominal ultrasound for ovarian size, ascites and free fluid. [SOURCE NOTE]
+
+F. Additional investigations as indicated
+- Coagulation profile, C-reactive protein (CRP) for monitoring, and hCG or pregnancy test where pregnancy status matters. [SOURCE NOTE]
+- Ovarian Doppler when torsion is suspected; limb vein Doppler when deep vein thrombosis is suspected. [SOURCE NOTE]
+- Chest radiograph or thoracic ultrasound for pleural effusion; arterial blood gas if respiratory compromise. [SOURCE NOTE]
+- CT pulmonary angiography (CTPA) or ventilation-perfusion imaging when pulmonary embolism is suspected. [SOURCE NOTE]
+- Electrocardiogram (ECG) or cardiac assessment when cardiac cause of breathlessness is suspected. [SOURCE NOTE]
+
+G. Differential diagnosis
+- Surgical: ovarian torsion, ruptured haemorrhagic cyst, ectopic pregnancy, pelvic inflammatory disease or abscess, appendicitis, bowel pathology. [SOURCE NOTE]
+- Medical: urinary or renal disease, pulmonary embolism, cardiac causes of breathlessness. [SOURCE NOTE]
+- The source specifically warns that severe pain requires exclusion of torsion, ruptured cyst, ectopic pregnancy, infection and appendicitis, and that escalating analgesia for OHSS without imaging can miss a surgical emergency. [SOURCE NOTE]
+
+H. Diagnostic pitfalls
+- Grading severity from ovarian size: ovarian size is supportive only; severe and critical grades are defined by haematocrit, sodium, osmolality, potassium, albumin, urine output and organ complications such as thrombosis or ARDS. [SOURCE NOTE]
+- Calling every OHSS pregnancy-driven: early OHSS reflects the exogenous hCG trigger; late OHSS (generally 10 or more days after trigger) is driven by endogenous hCG from pregnancy. [SOURCE NOTE]
+- Treating every severe pelvic pain as worsening OHSS: excludes torsion, rupture, ectopic, infection and appendicitis first. [SOURCE NOTE]
+- Using D-dimer alone to exclude pulmonary embolism: do not use D-dimer as a stand-alone rule-out test in pregnancy or OHSS; interpret it within a diagnostic pathway. [SOURCE NOTE]
+- Forgetting a pregnancy test in the differential of pelvic pain. [SOURCE NOTE]
+- Missing oliguria because the patient looks comfortable. [SOURCE NOTE]
+- Using 0.55 rather than 0.45 as the severe haematocrit cutoff. [SOURCE NOTE]
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 Two classifications are used together in this module: (1) timing-based classification (early versus late OHSS), and (2) the RCOG/HFEA severity classification (mild, moderate, severe, critical). They describe different aspects and should not be mixed.
 
@@ -194,104 +316,13 @@ Key thresholds:
 - No single laboratory value replaces the overall clinical assessment. [SOURCE NOTE]
 
 C. Clinical setting classification
-- Outpatient-manageable disease versus inpatient disease: see Section 11 for explicit criteria (mild, or moderate with stable observations; severe/critical or any organ complication requires admission). [SOURCE NOTE]
+- Outpatient-manageable disease versus inpatient disease: see Section 10 for explicit criteria (mild, or moderate with stable observations; severe/critical or any organ complication requires admission). [SOURCE NOTE]
 
 D. Prevention risk stratification
 - High-risk cycles are identified by polycystic ovary syndrome, high antral follicle count or anti-Mullerian hormone, previous OHSS and predicted excessive response. These women should receive a structured prevention strategy. [SOURCE NOTE]
 
-
-08. CLINICAL FEATURES
-
-A. Typical symptoms
-- Abdominal pain or discomfort, bloating and abdominal distension. [SOURCE NOTE]
-- Nausea with or without vomiting. [SOURCE NOTE]
-- Reduced urine output. [SOURCE NOTE]
-- Breathlessness or difficulty lying flat when pleural effusion or abdominal distension is significant. [SOURCE NOTE] [CLINICAL EXPLANATION]
-
-B. Typical signs
-- Enlarged ovaries on examination or ultrasound. [SOURCE NOTE]
-- Ultrasound or clinical ascites; hydrothorax or pleural effusions; tense ascites in critical disease. [SOURCE NOTE]
-- Signs of intravascular depletion: tachycardia, hypotension, reduced perfusion, oliguria. [SOURCE NOTE] [CLINICAL EXPLANATION]
-- Oedema and weight gain or increased girth from fluid shift. [SOURCE NOTE] [CLINICAL EXPLANATION]
-- Calf asymmetry or tenderness, chest pain or haemoptysis suggesting thrombosis. [SOURCE NOTE]
-
-C. Early versus late presentation
-- Early OHSS: symptoms begin within 7 days of the hCG trigger and often settle over a shorter course. [SOURCE NOTE]
-- Late OHSS: symptoms generally begin 10 or more days after the trigger, often more prolonged and more severe, and pregnancy test is essential. [SOURCE NOTE]
-- A patient with a positive pregnancy test and late presentation should be counselled that symptoms may persist for weeks until the pregnancy stabilises. [SOURCE NOTE]
-
-D. Severe and critical features (red flags)
-- Tense ascites or pleural effusions, breathlessness, inability to lie flat. [SOURCE NOTE]
-- Oliguria (under 300 mL/day or 30 mL/hour) or anuria. [SOURCE NOTE]
-- Haematocrit over 0.45 (severe) or over 0.55 (critical); white cell count over 25,000 (critical). [SOURCE NOTE]
-- Sodium under 135 mmol/L, osmolality under 282 mOsm/kg, potassium over 5.0 mmol/L, albumin under 35 g/L. [SOURCE NOTE]
-- Thrombosis (deep vein thrombosis or pulmonary embolism) or ARDS. [SOURCE NOTE]
-- Severe pain: always exclude torsion, ruptured cyst, ectopic pregnancy and pelvic infection before escalating the OHSS label. [SOURCE NOTE]
-- Neurological symptoms or syncope suggesting thromboembolism or hypovolaemia. [CLINICAL EXPLANATION]
-
-E. Atypical and mimic presentations
-- Sudden unilateral severe pain: ovarian torsion or ruptured haemorrhagic cyst. [SOURCE NOTE]
-- Fever, tenderness, discharge: pelvic inflammatory disease or abscess. [SOURCE NOTE]
-- Right lower quadrant pain, anorexia: appendicitis. [SOURCE NOTE]
-- Breathlessness with chest pain: pulmonary embolism, pleural effusion, ARDS or cardiac failure. [SOURCE NOTE]
-- Vomiting and dehydration without marked ascites: may still be significant OHSS with inadequate intake. [SOURCE NOTE]
-
-F. Why findings occur
-- Ascites and effusions occur because VEGF increases capillary permeability and fluid moves into third spaces. [SOURCE NOTE]
-- Oliguria occurs because intravascular depletion reduces renal perfusion. [SOURCE NOTE]
-- Thrombosis occurs because haemoconcentration raises blood viscosity and predisposes to venous and arterial thrombosis. [SOURCE NOTE]
-- Breathlessness occurs because ascites and pleural effusion restrict diaphragmatic excursion. [SOURCE NOTE]
-
-
-09. DIAGNOSIS
-
-A. Clinical suspicion
-- Any woman who has undergone ovarian stimulation and hCG trigger, particularly within 7 days (early) or 10 or more days (late) of the trigger, presenting with abdominal pain, bloating, distension, nausea, vomiting, reduced urine output or breathlessness. [SOURCE NOTE]
-- The exact trigger date and type, stimulation protocol, follicle and oocyte numbers, transfer status and possibility of pregnancy are key history items. [SOURCE NOTE]
-- Risk history: previous OHSS, polycystic ovary syndrome and high ovarian reserve. [SOURCE NOTE]
-
-B. History
-- Trigger date and type; stimulation protocol and gonadotrophin dose; follicle and oocyte numbers; fresh versus frozen transfer; pregnancy possibility. [SOURCE NOTE]
-- Symptoms: pain, distension, nausea, vomiting, breathlessness, urine output, leg swelling, chest pain and syncope. [SOURCE NOTE]
-
-C. Examination
-- Pulse, blood pressure, respiratory rate, oxygen saturation, hydration, girth and clinical ascites. [SOURCE NOTE]
-- Thrombosis screen: calf asymmetry or tenderness, plus chest pain or haemoptysis. [SOURCE NOTE]
-- Focused assessment for surgical mimics (tenderness, peritonism, mass). [CLINICAL EXPLANATION]
-
-D. Diagnostic criteria
-- There is no single diagnostic test. Diagnosis is based on the stimulation/hCG history plus compatible symptoms and signs, supported by ultrasound evidence of enlarged ovaries and ascites and laboratory evidence of haemoconcentration or organ dysfunction. [SOURCE NOTE] [CLINICAL EXPLANATION]
-- Severity is assigned using the RCOG/HFEA criteria in Section 07. [SOURCE NOTE]
-- Pregnancy test is essential whenever late OHSS is suspected. [SOURCE NOTE]
-
-E. First-line investigations
-- Full blood count with haematocrit; urea and electrolytes, creatinine, sodium, potassium, osmolality; liver function with albumin. [SOURCE NOTE]
-- Urinalysis and measured urine output. [SOURCE NOTE]
-- Pelvic and abdominal ultrasound for ovarian size, ascites and free fluid. [SOURCE NOTE]
-
-F. Additional investigations as indicated
-- Coagulation profile, C-reactive protein (CRP) for monitoring, and hCG or pregnancy test where pregnancy status matters. [SOURCE NOTE]
-- Ovarian Doppler when torsion is suspected; limb vein Doppler when deep vein thrombosis is suspected. [SOURCE NOTE]
-- Chest radiograph or thoracic ultrasound for pleural effusion; arterial blood gas if respiratory compromise. [SOURCE NOTE]
-- CT pulmonary angiography (CTPA) or ventilation-perfusion imaging when pulmonary embolism is suspected. [SOURCE NOTE]
-- Electrocardiogram (ECG) or cardiac assessment when cardiac cause of breathlessness is suspected. [SOURCE NOTE]
-
-G. Differential diagnosis
-- Surgical: ovarian torsion, ruptured haemorrhagic cyst, ectopic pregnancy, pelvic inflammatory disease or abscess, appendicitis, bowel pathology. [SOURCE NOTE]
-- Medical: urinary or renal disease, pulmonary embolism, cardiac causes of breathlessness. [SOURCE NOTE]
-- The source specifically warns that severe pain requires exclusion of torsion, ruptured cyst, ectopic pregnancy, infection and appendicitis, and that escalating analgesia for OHSS without imaging can miss a surgical emergency. [SOURCE NOTE]
-
-H. Diagnostic pitfalls
-- Grading severity from ovarian size: ovarian size is supportive only; severe and critical grades are defined by haematocrit, sodium, osmolality, potassium, albumin, urine output and organ complications such as thrombosis or ARDS. [SOURCE NOTE]
-- Calling every OHSS pregnancy-driven: early OHSS reflects the exogenous hCG trigger; late OHSS (generally 10 or more days after trigger) is driven by endogenous hCG from pregnancy. [SOURCE NOTE]
-- Treating every severe pelvic pain as worsening OHSS: excludes torsion, rupture, ectopic, infection and appendicitis first. [SOURCE NOTE]
-- Using D-dimer alone to exclude pulmonary embolism: do not use D-dimer as a stand-alone rule-out test in pregnancy or OHSS; interpret it within a diagnostic pathway. [SOURCE NOTE]
-- Forgetting a pregnancy test in the differential of pelvic pain. [SOURCE NOTE]
-- Missing oliguria because the patient looks comfortable. [SOURCE NOTE]
-- Using 0.55 rather than 0.45 as the severe haematocrit cutoff. [SOURCE NOTE]
-
-
-10. LABORATORY / INVESTIGATIONS
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial and bedside assessment
 - Observations: pulse, blood pressure, respiratory rate, oxygen saturation, temperature. [SOURCE NOTE]
@@ -336,8 +367,8 @@ H. Monitoring tests
 - Repeat assessment is essential because deterioration can be abrupt. [SOURCE NOTE]
 - In outpatients, the ability to measure and record urine output or fluid balance where feasible is part of suitability for home care. [SOURCE NOTE]
 
-
-11. MANAGEMENT
+10. Management
+==============================================================================
 
 Management is stratified by severity, setting (outpatient versus inpatient), pregnancy status and thrombosis risk. Most mild and many moderate cases can be managed at home provided pain is controlled, oral intake is adequate, observations are stable and reliable follow-up is guaranteed. Everything else belongs in hospital. [SOURCE NOTE]
 
@@ -434,163 +465,8 @@ L. Management of OHSS in pregnancy
 - Use LMWH thromboprophylaxis through the first trimester under RCOG 2026, with duration individualised. [SOURCE NOTE]
 - Warn that warfarin is inappropriate in early pregnancy; LMWH is the prophylactic agent used. [SOURCE NOTE] [CLINICAL EXPLANATION]
 
-
-12. MANAGEMENT FLOWCHART
-
-Pathway 1 — Diagnosis, severity grading and setting
-
-+----------------------------------------------------------------------+
-| Woman with ovarian stimulation and hCG trigger presents with         |
-| abdominal pain, bloating, nausea/vomiting, distension, reduced      |
-| urine output or breathlessness                                       |
-+----------------------------------+-----------------------------------+
-                                   |
-                                   v
-+----------------------------------------------------------------------+
-| Record trigger date/type, follicle/oocyte count, transfer status,    |
-| pregnancy possibility. Examine pulse, BP, perfusion, girth, ascites, |
-| chest, calves. Send FBC/haematocrit, U&E, creatinine, Na, K,         |
-| osmolality, LFT/albumin, coagulation, CRP, urinalysis; measure      |
-| urine output. Do pelvic/abdominal ultrasound.                         |
-+----------------------------------+-----------------------------------+
-                                   |
-                                   v
-                 +-----------------+------------------+
-                 | Severe pain or acute deterioration?|
-                 +----+--------------------------+----+
-                      | YES                      | NO
-                      v                          v
-   +-----------------------------------+   +-----------------------------------+
-   | Exclude torsion, ruptured cyst,   |   | Assign severity (RCOG/HFEA):      |
-   | ectopic, infection, appendicitis  |   | Mild / Moderate / Severe / Critical|
-   | with urgent assessment/imaging    |   +-----------------+-----------------+
-   +-----------------------------------+                     |
-                                                             v
-                                      +----------------------------------------------+
-                                      | Severity features present?                   |
-                                      | Hct >0.45, Na <135, osm <282, K >5.0,        |
-                                      | albumin <35, oliguria <300 mL/day or         |
-                                      | <30 mL/h; critical: Hct >0.55, WCC >25,000,  |
-                                      | anuria, thrombosis, ARDS, tense effusions    |
-                                      +----------------------+-----------------------+
-                                                             |
-                         +-----------------------------------+-----------------------------------+
-                         | Severe / critical / organ complication                            |
-                         v                                                                   v
-        +-----------------------------------------+                       +------------------------------------+
-        | ADMIT: inpatient supportive care,       |                       | Mild, or moderate with stable      |
-        | serial Hct/electrolytes/renal/urine,    |                       | observations, controlled pain,     |
-        | VTE prophylaxis, consider paracentesis, |                       | adequate oral intake, reliable     |
-        | critical care if organ failure          |                       | follow-up?                         |
-        +-----------------------------------------+                       +----------------+-------------------+
-                                                                                           | YES            | NO
-                                                                                           v                v
-                                                                     +-------------------------------+  +---------------------------+
-                                                                     | OUTPATIENT: paracetamol,      |  | ADMIT for supportive care |
-                                                                     | antiemetics, drink to thirst, |  | and monitoring            |
-                                                                     | written return advice, review |  +---------------------------+
-                                                                     | every 2-3 days; admit if      |
-                                                                     | pain uncontrolled, vomiting,  |
-                                                                     | worsening markers/complications|
-                                                                     +-------------------------------+
-
-Pathway 2 — Inpatient management and escalation
-
-+----------------------------------------------------------------------+
-| ADMITTED OHSS                                                       |
-+----------------------------------+-----------------------------------+
-                                   |
-                                   v
-+----------------------------------+-----------------------------------+
-| Supportive care: paracetamol first, opioids if needed, antiemetics;  |
-| AVOID NSAIDs. Encourage oral fluids to thirst; cautious IV crystalloid|
-| only for genuine intravascular depletion/dehydration.                |
-+----------------------------------+-----------------------------------+
-                                   |
-                                   v
-                 +-----------------+-------------------+
-                 | Assess thrombosis risk (severity,   |
-                 | pregnancy, mobility, BMI,           |
-                 | thrombophilia, admission)           |
-                 +-----------------+-------------------+
-                                   |
-                                   v
-                 +-----------------+-------------------+
-                 | Prophylaxis indicated?              |
-                 +----+--------------------------+-----+
-                      | YES                      | NO
-                      v                          v
-   +-----------------------------------+   +---------------------------+
-   | Mechanical stockings +/- LMWH if  |   | Monitor and reassess       |
-   | not contraindicated (moderate/    |   +---------------------------+
-   | severe, admitted, high risk);     |
-   | if pregnant, LMWH through 1st     |
-   | trimester (RCOG 2026)             |
-   +-----------------------------------+
-                      |
-                      v
-+----------------------------------------------------------------------+
-| Reassess symptoms, Hct, Na, K, osmolality, albumin, renal function,  |
-| urine output.                                                        |
-+----------------------------------+-----------------------------------+
-                                   |
-      +----------------------------+-----------------------------+
-      | Third-space pressure/respiratory/renal problem?            |
-      v                                                            v
-+-------------------------------------------+   +---------------------------------------------+
-| Paracentesis indicated?                    |   | Continue supportive care; reassess frequently|
-| - severe distension or pain                |   | because severity can escalate rapidly       |
-| - respiratory compromise                   |   +---------------------------------------------+
-| - persistent oliguria despite volume       |
-|   replacement                               |
-| -> US-guided transabdominal drainage;      |
-| reassess symptoms, urine output, fluid     |
-| balance, Hct; colloid/volume support if     |
-| large volume drained or depletion           |
-+-------------------------+-------------------+
-                          |
-                          v
-+----------------------------------------------------------------------+
-| Deterioration / critical OHSS / organ failure?                       |
-| NO  -> continue supportive care and monitoring                       |
-| YES -> critical care involvement; treat thrombosis/ARDS/renal failure|
-+----------------------------------------------------------------------+
-
-Pathway 3 — Prevention in high-risk cycles
-
-+----------------------------------------------------------------------+
-| Woman planning ovarian stimulation with risk factors: PCOS, high     |
-| AFC/AMH, previous OHSS, predicted excessive response                 |
-+----------------------------------+-----------------------------------+
-                                   |
-                                   v
-+----------------------------------------------------------------------+
-| Use GnRH-antagonist protocol (not long GnRH-agonist protocol)        |
-| Individualise gonadotrophin starting dose to predicted response      |
-+----------------------------------+-----------------------------------+
-                                   |
-                                   v
-+----------------------------------------------------------------------+
-| Predicted excessive response / high-risk cycle?                      |
-+----------------+---------------------------------+-------------------+
-                 | YES                             | NO
-                 v                                 v
-+-----------------------------------+   +-----------------------------------+
-| GnRH-agonist trigger where        |   | Standard protocol with ongoing    |
-| appropriate; cabergoline around   |   | monitoring of response            |
-| the trigger; freeze-all and plan  |   +-----------------------------------+
-| interval frozen embryo replacement|
-+----------------+------------------+
-                 |
-                 v
-+----------------------------------------------------------------------+
-| If early OHSS develops before transfer: cancel fresh transfer,       |
-| freeze-all; do not give hCG trigger redundantly; document plan      |
-+----------------------------------------------------------------------+
-Note: reduced-dose hCG alone, routine albumin prophylaxis and routine coasting are not reliable prevention strategies. [SOURCE NOTE]
-
-
-13. COMPLICATIONS AND PROGNOSIS
+10.1 Complications and prognosis
+--------------------------------
 
 A. Maternal complications
 - Thromboembolism: venous and arterial thrombosis secondary to haemoconcentration and raised viscosity; can present as deep vein thrombosis or pulmonary embolism. [SOURCE NOTE]
@@ -628,8 +504,8 @@ E. Prevention of complications
 - Avoid NSAIDs, routine diuretics and routine albumin. [SOURCE NOTE]
 - Structured prevention in high-risk stimulation cycles. [SOURCE NOTE]
 
-
-14. FOLLOW-UP AND COUNSELLING
+10.2 Follow-up and counselling
+------------------------------
 
 A. Outpatient follow-up schedule
 - Review every 2 to 3 days in stable outpatient cases, more frequently if worsening. [SOURCE NOTE]
@@ -671,8 +547,8 @@ F. Pregnancy-associated OHSS
 G. Long-term outcomes
 - The source does not provide long-term follow-up data after OHSS; recurrence risk in future stimulated cycles is addressed through prevention. [CLINICAL EXPLANATION]
 
-
-15. HIGH-YIELD REVISION
+10.3 High-yield revision, rapid recall and MCQs
+-----------------------------------------------
 
 A. Core numerical facts
 
@@ -914,3 +790,158 @@ F. Rapid-recall MCQs (from source)
 
 G. One-line summary
 OHSS is a VEGF-driven capillary-leak syndrome with third spacing and intravascular depletion; early (within 7 days, trigger-driven) differs from late (10 or more days, pregnancy-driven); severity is graded by symptoms, haematocrit, electrolytes, renal function and urine output rather than ovarian size; outpatient care requires safety-netting and review every 2 to 3 days; inpatient care uses paracetamol/opioids, avoids NSAIDs, fluids to thirst, cautious crystalloid, selective paracentesis and risk-based LMWH through the first trimester in pregnancy; prevention uses an antagonist protocol, individualised gonadotrophin dose, agonist trigger, cabergoline and freeze-all. [SOURCE NOTE]
+
+11. Management Flowchart
+==============================================================================
+
+Pathway 1 - Diagnosis, severity grading and setting
+
++----------------------------------------------------------------------+
+| Woman with ovarian stimulation and hCG trigger presents with         |
+| abdominal pain, bloating, nausea/vomiting, distension, reduced      |
+| urine output or breathlessness                                       |
++----------------------------------+-----------------------------------+
+                                   |
+                                   v
++----------------------------------------------------------------------+
+| Record trigger date/type, follicle/oocyte count, transfer status,    |
+| pregnancy possibility. Examine pulse, BP, perfusion, girth, ascites, |
+| chest, calves. Send FBC/haematocrit, U&E, creatinine, Na, K,         |
+| osmolality, LFT/albumin, coagulation, CRP, urinalysis; measure      |
+| urine output. Do pelvic/abdominal ultrasound.                         |
++----------------------------------+-----------------------------------+
+                                   |
+                                   v
+                 +-----------------+------------------+
+                 | Severe pain or acute deterioration?|
+                 +----+--------------------------+----+
+                      | YES                      | NO
+                      v                          v
+   +-----------------------------------+   +-----------------------------------+
+   | Exclude torsion, ruptured cyst,   |   | Assign severity (RCOG/HFEA):      |
+   | ectopic, infection, appendicitis  |   | Mild / Moderate / Severe / Critical|
+   | with urgent assessment/imaging    |   +-----------------+-----------------+
+   +-----------------------------------+                     |
+                                                             v
+                                      +----------------------------------------------+
+                                      | Severity features present?                   |
+                                      | Hct >0.45, Na <135, osm <282, K >5.0,        |
+                                      | albumin <35, oliguria <300 mL/day or         |
+                                      | <30 mL/h; critical: Hct >0.55, WCC >25,000,  |
+                                      | anuria, thrombosis, ARDS, tense effusions    |
+                                      +----------------------+-----------------------+
+                                                             |
+                         +-----------------------------------+-----------------------------------+
+                         | Severe / critical / organ complication                            |
+                         v                                                                   v
+        +-----------------------------------------+                       +------------------------------------+
+        | ADMIT: inpatient supportive care,       |                       | Mild, or moderate with stable      |
+        | serial Hct/electrolytes/renal/urine,    |                       | observations, controlled pain,     |
+        | VTE prophylaxis, consider paracentesis, |                       | adequate oral intake, reliable     |
+        | critical care if organ failure          |                       | follow-up?                         |
+        +-----------------------------------------+                       +----------------+-------------------+
+                                                                                           | YES            | NO
+                                                                                           v                v
+                                                                     +-------------------------------+  +---------------------------+
+                                                                     | OUTPATIENT: paracetamol,      |  | ADMIT for supportive care |
+                                                                     | antiemetics, drink to thirst, |  | and monitoring            |
+                                                                     | written return advice, review |  +---------------------------+
+                                                                     | every 2-3 days; admit if      |
+                                                                     | pain uncontrolled, vomiting,  |
+                                                                     | worsening markers/complications|
+                                                                     +-------------------------------+
+
+Pathway 2 - Inpatient management and escalation
+
++----------------------------------------------------------------------+
+| ADMITTED OHSS                                                       |
++----------------------------------+-----------------------------------+
+                                   |
+                                   v
++----------------------------------+-----------------------------------+
+| Supportive care: paracetamol first, opioids if needed, antiemetics;  |
+| AVOID NSAIDs. Encourage oral fluids to thirst; cautious IV crystalloid|
+| only for genuine intravascular depletion/dehydration.                |
++----------------------------------+-----------------------------------+
+                                   |
+                                   v
+                 +-----------------+-------------------+
+                 | Assess thrombosis risk (severity,   |
+                 | pregnancy, mobility, BMI,           |
+                 | thrombophilia, admission)           |
+                 +-----------------+-------------------+
+                                   |
+                                   v
+                 +-----------------+-------------------+
+                 | Prophylaxis indicated?              |
+                 +----+--------------------------+-----+
+                      | YES                      | NO
+                      v                          v
+   +-----------------------------------+   +---------------------------+
+   | Mechanical stockings +/- LMWH if  |   | Monitor and reassess       |
+   | not contraindicated (moderate/    |   +---------------------------+
+   | severe, admitted, high risk);     |
+   | if pregnant, LMWH through 1st     |
+   | trimester (RCOG 2026)             |
+   +-----------------------------------+
+                      |
+                      v
++----------------------------------------------------------------------+
+| Reassess symptoms, Hct, Na, K, osmolality, albumin, renal function,  |
+| urine output.                                                        |
++----------------------------------+-----------------------------------+
+                                   |
+      +----------------------------+-----------------------------+
+      | Third-space pressure/respiratory/renal problem?            |
+      v                                                            v
++-------------------------------------------+   +---------------------------------------------+
+| Paracentesis indicated?                    |   | Continue supportive care; reassess frequently|
+| - severe distension or pain                |   | because severity can escalate rapidly       |
+| - respiratory compromise                   |   +---------------------------------------------+
+| - persistent oliguria despite volume       |
+|   replacement                               |
+| -> US-guided transabdominal drainage;      |
+| reassess symptoms, urine output, fluid     |
+| balance, Hct; colloid/volume support if     |
+| large volume drained or depletion           |
++-------------------------+-------------------+
+                          |
+                          v
++----------------------------------------------------------------------+
+| Deterioration / critical OHSS / organ failure?                       |
+| NO  -> continue supportive care and monitoring                       |
+| YES -> critical care involvement; treat thrombosis/ARDS/renal failure|
++----------------------------------------------------------------------+
+
+Pathway 3 - Prevention in high-risk cycles
+
++----------------------------------------------------------------------+
+| Woman planning ovarian stimulation with risk factors: PCOS, high     |
+| AFC/AMH, previous OHSS, predicted excessive response                 |
++----------------------------------+-----------------------------------+
+                                   |
+                                   v
++----------------------------------------------------------------------+
+| Use GnRH-antagonist protocol (not long GnRH-agonist protocol)        |
+| Individualise gonadotrophin starting dose to predicted response      |
++----------------------------------+-----------------------------------+
+                                   |
+                                   v
++----------------------------------------------------------------------+
+| Predicted excessive response / high-risk cycle?                      |
++----------------+---------------------------------+-------------------+
+                 | YES                             | NO
+                 v                                 v
++-----------------------------------+   +-----------------------------------+
+| GnRH-agonist trigger where        |   | Standard protocol with ongoing    |
+| appropriate; cabergoline around   |   | monitoring of response            |
+| the trigger; freeze-all and plan  |   +-----------------------------------+
+| interval frozen embryo replacement|
++----------------+------------------+
+                 |
+                 v
++----------------------------------------------------------------------+
+| If early OHSS develops before transfer: cancel fresh transfer,       |
+| freeze-all; do not give hCG trigger redundantly; document plan      |
++----------------------------------------------------------------------+
+Note: reduced-dose hCG alone, routine albumin prophylaxis and routine coasting are not reliable prevention strategies. [SOURCE NOTE]

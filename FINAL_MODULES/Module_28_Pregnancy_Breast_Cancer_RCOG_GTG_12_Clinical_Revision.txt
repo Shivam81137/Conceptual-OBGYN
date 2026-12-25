@@ -1,11 +1,12 @@
 MODULE 28 — Pregnancy & Breast Cancer: RCOG GTG 12
 Clinical Revision Module (Corpus-Derived Rebuild)
-Source tag: Handwritten high-risk obstetric / oncology revision (obygn pdf, pp. 28-36) • RCOG Green-top Guideline No. 12 (2025 revision)
+Source tag: Handwritten high-risk obstetric / oncology revision (obygn pdf, pp. 28-36) - RCOG Green-top Guideline No. 12 (2025 revision)
 Weightage: Very High Yield
 
 ====================================================================
-01. TOPIC / INTRODUCTION
-====================================================================
+
+01. Topic / Clinical Overview
+==============================================================================
 
 This module covers pregnancy-associated breast cancer (PABC), following RCOG Green-top Guideline No. 12, including the 2025 revision, as represented in the source notes. [SOURCE NOTE] Pregnancy-associated breast cancer refers to breast cancer diagnosed during pregnancy or in the postpartum period, with definitions varying across studies. [SOURCE NOTE] Physiological breast enlargement, nodularity and tenderness can delay recognition, so a persistent or suspicious lump must not be dismissed as a normal pregnancy change. [SOURCE NOTE]
 
@@ -31,9 +32,39 @@ Important associations across pregnancy, birth and postpartum:
 
 Evidence base and sourcing: this is a corpus-derived rebuild from the handwritten high-risk obstetric/oncology revision notes (obygn pdf, pp. 28-36) with RCOG Green-top Guideline No. 12 (2025 revision) as source tag. [SOURCE NOTE] Facts from the source material are labelled [SOURCE NOTE]; added textbook explanation is labelled [CLINICAL EXPLANATION]. Independent live guideline verification is pending. [CLINICAL EXPLANATION]
 
-====================================================================
-02. DEFINITION
-====================================================================
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Pregnancy and Breast Cancer (Green-top Guideline No. 12). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/pregnancy-and-breast-cancer-green-top-guideline-no-12/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 Pregnancy-associated breast cancer (PABC): breast cancer diagnosed during pregnancy or in the postpartum period, with definitions varying across studies. [SOURCE NOTE]
 
@@ -49,9 +80,8 @@ Distinctions:
 - Planned caesarean vs vaginal birth: caesarean is not mandatory for breast cancer; vaginal birth is generally possible unless an obstetric or oncological indication exists. [SOURCE NOTE]
 - Historical "2-year wait" before conception vs current individualised counselling; the 2-year figure is historical/individualised counselling shorthand, not a universal current rule. [SOURCE NOTE]
 
-====================================================================
-03. INCIDENCE
-====================================================================
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source material provides no numerical incidence for pregnancy-associated breast cancer, pregnancy-associated breast cancer by trimester, or postpartum diagnosis. No incidence rate can be quoted from this source material; definitions vary across studies, which affects any comparison. [SOURCE NOTE]
 
@@ -59,9 +89,8 @@ What is known qualitatively: breast cancer can be diagnosed during pregnancy or 
 
 Incidence vs prevalence distinction: the source material gives neither incidence nor prevalence data. [CLINICAL EXPLANATION]
 
-====================================================================
-04. PREVALENCE
-======================================================================
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] The source material provides no prevalence figure, overall or in any subgroup (e.g. by trimester, stage or receptor subtype). This limitation is explicit.
 
@@ -69,9 +98,8 @@ What can be stated: pregnancy-associated breast cancer is a recognised clinical 
 
 Do not confuse prevalence with prognosis or stage distribution; no such statistics are supplied. [CLINICAL EXPLANATION]
 
-====================================================================
-05. RISK FACTORS
-====================================================================
+05. Risk Factors
+==============================================================================
 
 [SOURCE NOTE] The source material does not list specific risk factors (age, BRCA status, family history, parity, breastfeeding) for pregnancy-associated breast cancer. No risk-factor statistics are supplied.
 
@@ -86,9 +114,8 @@ Protective factors: none stated in the source. [SOURCE NOTE]
 
 Mechanistic explanation of diagnostic risk: [CLINICAL EXPLANATION] Hormonally driven lobular and ductal hyperplasia, increased vascularity and milk changes increase breast density and nodularity, making small masses harder to palpate and imaging more difficult; tenderness may be attributed to pregnancy. The source emphasises not dismissing a persistent lump.
 
-====================================================================
-06. PATHOPHYSIOLOGY
-====================================================================
+06. Pathophysiology
+==============================================================================
 
 [SOURCE NOTE] The source does not describe molecular or cellular pathophysiology of breast cancer itself; it focuses on clinical recognition and treatment principles. Added standard framing is labelled [CLINICAL EXPLANATION].
 
@@ -105,9 +132,67 @@ Disease progression link: delay in diagnosis or treatment can allow tumour progr
 
 Pregnancy after treatment: observational data have not consistently shown that pregnancy after treated early breast cancer worsens recurrence risk, but individual risk differs; cardiac function may need assessment after anthracycline or trastuzumab. [SOURCE NOTE]
 
-====================================================================
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-====================================================================
+07. Clinical Features
+==============================================================================
+
+Presentation features: [SOURCE NOTE]
+- Persistent or suspicious breast lump; the notes use a 7-day concern trigger (persisting beyond a short interval).
+- Nipple retraction.
+- Skin change.
+- Bloody nipple discharge.
+- Axillary mass.
+- Inflammatory change of the breast.
+
+Pregnancy-related background features that can mask disease: breast enlargement, nodularity and tenderness. [SOURCE NOTE]
+
+Axillary/nodal features: axillary mass; clinically node-negative vs node-positive status determines sentinel node biopsy/axillary management. [SOURCE NOTE]
+
+Advanced/systemic features: the source does not list metastatic symptoms, but staging is tailored to symptoms and stage. [SOURCE NOTE]
+
+Emergency/urgent warning signs: a persistent or suspicious lump must not be dismissed; prompt evaluation is required. [SOURCE NOTE] Inflammatory change and skin/nipple changes also require assessment.
+
+Maternal/fetal considerations: diagnosis during any trimester or postpartum; treatment must balance maternal disease control with fetal safety. [SOURCE NOTE]
+
+Differential presentation: [SOURCE NOTE]
+- Physiological breast changes of pregnancy (enlargement, nodularity, tenderness) vs pathological lump.
+- FNA alone may be insufficient and miss receptor status; core biopsy is needed.
+- Not every breast change in pregnancy is benign, and not every lump is cancer; persistent/suspicious features require imaging and biopsy.
+
+Why findings occur: [CLINICAL EXPLANATION] Tumour infiltration causes a firm mass, skin tethering/change, nipple retraction and axillary nodal spread; pregnancy hormones increase breast volume and nodularity, obscuring these signs.
+
+08. Diagnosis
+==============================================================================
+
+Diagnostic approach: [SOURCE NOTE]
+1. Take a focused history and examine both breasts and axillae.
+2. Recognize a persistent or suspicious lump; do not attribute it to pregnancy.
+3. Arrange breast ultrasound as first-line imaging.
+4. Use mammography when needed for extent or a specific diagnostic question after specialist review, with dose optimisation.
+5. Avoid gadolinium MRI unless a compelling specialist indication exists.
+6. Perform core needle biopsy for histology and receptor status (ER, PR, HER2).
+7. Tailor staging investigations to symptoms and stage.
+8. Coordinate with radiology and maternal-fetal medicine.
+
+Diagnostic criteria/confirmation: histology from core needle biopsy, with ER/PR/HER2 receptor testing. [SOURCE NOTE]
+
+Screening vs confirmatory: there is no routine screening programme specific to pregnancy described; assessment is symptom/lump-driven. [SOURCE NOTE] Ultrasound is first-line imaging and guides biopsy; core biopsy is the confirmatory test. [SOURCE NOTE]
+
+Differential diagnosis and pitfalls: [SOURCE NOTE]
+- Reassuring a pregnant woman that a lump is "just hormonal" or physiological.
+- Attributing every breast lump to pregnancy changes.
+- Delaying diagnosis until after delivery.
+- Choosing mammography as first test for every palpable lump (ultrasound is first-line).
+- Using FNA alone and missing receptor status.
+- Requesting gadolinium MRI routinely (crosses placenta).
+- Withholding essential staging when maternal benefit outweighs fetal risk.
+- Failing to coordinate the multidisciplinary team.
+
+Urgent evaluation indications: persistent lump beyond the 7-day concern trigger; nipple retraction, skin change, bloody discharge, axillary mass or inflammatory change. [SOURCE NOTE]
+
+Diagnostic algorithm: see Section 11.
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 [SOURCE NOTE] The source does not reproduce a full TNM or histological grading table; it specifies the staging and receptor framework used for treatment planning. Do not invent staging criteria not in the source.
 
@@ -163,70 +248,8 @@ E. Sentinel node technique classification (source)
 
 F. Staging: tailor investigations to symptoms and stage; avoid ionising radiation when a suitable alternative exists, but do not withhold essential staging when maternal benefit outweighs fetal risk. [SOURCE NOTE] No numeric stage table is given in the source; full TNM staging criteria are therefore a data limitation. [SOURCE NOTE]
 
-====================================================================
-08. CLINICAL FEATURES
-====================================================================
-
-Presentation features: [SOURCE NOTE]
-- Persistent or suspicious breast lump; the notes use a 7-day concern trigger (persisting beyond a short interval).
-- Nipple retraction.
-- Skin change.
-- Bloody nipple discharge.
-- Axillary mass.
-- Inflammatory change of the breast.
-
-Pregnancy-related background features that can mask disease: breast enlargement, nodularity and tenderness. [SOURCE NOTE]
-
-Axillary/nodal features: axillary mass; clinically node-negative vs node-positive status determines sentinel node biopsy/axillary management. [SOURCE NOTE]
-
-Advanced/systemic features: the source does not list metastatic symptoms, but staging is tailored to symptoms and stage. [SOURCE NOTE]
-
-Emergency/urgent warning signs: a persistent or suspicious lump must not be dismissed; prompt evaluation is required. [SOURCE NOTE] Inflammatory change and skin/nipple changes also require assessment.
-
-Maternal/fetal considerations: diagnosis during any trimester or postpartum; treatment must balance maternal disease control with fetal safety. [SOURCE NOTE]
-
-Differential presentation: [SOURCE NOTE]
-- Physiological breast changes of pregnancy (enlargement, nodularity, tenderness) vs pathological lump.
-- FNA alone may be insufficient and miss receptor status; core biopsy is needed.
-- Not every breast change in pregnancy is benign, and not every lump is cancer; persistent/suspicious features require imaging and biopsy.
-
-Why findings occur: [CLINICAL EXPLANATION] Tumour infiltration causes a firm mass, skin tethering/change, nipple retraction and axillary nodal spread; pregnancy hormones increase breast volume and nodularity, obscuring these signs.
-
-====================================================================
-09. DIAGNOSIS
-====================================================================
-
-Diagnostic approach: [SOURCE NOTE]
-1. Take a focused history and examine both breasts and axillae.
-2. Recognize a persistent or suspicious lump; do not attribute it to pregnancy.
-3. Arrange breast ultrasound as first-line imaging.
-4. Use mammography when needed for extent or a specific diagnostic question after specialist review, with dose optimisation.
-5. Avoid gadolinium MRI unless a compelling specialist indication exists.
-6. Perform core needle biopsy for histology and receptor status (ER, PR, HER2).
-7. Tailor staging investigations to symptoms and stage.
-8. Coordinate with radiology and maternal-fetal medicine.
-
-Diagnostic criteria/confirmation: histology from core needle biopsy, with ER/PR/HER2 receptor testing. [SOURCE NOTE]
-
-Screening vs confirmatory: there is no routine screening programme specific to pregnancy described; assessment is symptom/lump-driven. [SOURCE NOTE] Ultrasound is first-line imaging and guides biopsy; core biopsy is the confirmatory test. [SOURCE NOTE]
-
-Differential diagnosis and pitfalls: [SOURCE NOTE]
-- Reassuring a pregnant woman that a lump is "just hormonal" or physiological.
-- Attributing every breast lump to pregnancy changes.
-- Delaying diagnosis until after delivery.
-- Choosing mammography as first test for every palpable lump (ultrasound is first-line).
-- Using FNA alone and missing receptor status.
-- Requesting gadolinium MRI routinely (crosses placenta).
-- Withholding essential staging when maternal benefit outweighs fetal risk.
-- Failing to coordinate the multidisciplinary team.
-
-Urgent evaluation indications: persistent lump beyond the 7-day concern trigger; nipple retraction, skin change, bloody discharge, axillary mass or inflammatory change. [SOURCE NOTE]
-
-Diagnostic algorithm: see Section 12.
-
-====================================================================
-10. LABORATORY / INVESTIGATIONS
-====================================================================
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial
 - Focused history and bilateral breast/axillary examination. [SOURCE NOTE]
@@ -266,14 +289,13 @@ H. Monitoring/follow-up
 
 Interpretation/limitations: mammography has very low fetal exposure because the fetus is outside the primary beam, but it is not the first-line test for a palpable lump in pregnancy. [SOURCE NOTE] Gadolinium MRI is avoided because gadolinium crosses the placenta. [SOURCE NOTE] Ultrasound may be technically limited by breast density/enlargement. [CLINICAL EXPLANATION]
 
-====================================================================
-11. MANAGEMENT
-====================================================================
+10. Management
+==============================================================================
 
-11.1 Principles and multidisciplinary team
+10.1 Principles and multidisciplinary team
 [SOURCE NOTE] Treat the mother effectively without avoidable delay while minimising fetal exposure. Decisions guided by gestation, tumour biology, stage and maternal preference. Coordinate breast surgery, medical oncology, obstetrics, radiology, pathology, anaesthesia, neonatology and fertility services.
 
-11.2 Surgery during pregnancy
+10.2 Surgery during pregnancy
 [SOURCE NOTE]
 - Breast surgery can be undertaken in any trimester when clinically required and should not automatically be postponed until delivery.
 - Breast-conserving surgery: an option in selected patients when postoperative radiotherapy can be appropriately scheduled.
@@ -283,14 +305,14 @@ Interpretation/limitations: mammography has very low fetal exposure because the 
 - Fetal assessment before and after surgery according to gestation and local policy; intraoperative monitoring may be considered when viable and feasible.
 - Plan multidisciplinary management and monitoring for preterm labour.
 
-11.3 Sentinel lymph node biopsy
+10.3 Sentinel lymph node biopsy
 [SOURCE NOTE] For clinically node-negative early breast cancer, sentinel lymph node biopsy is an important staging option.
 - Technetium-99m (99mTc) radiocolloid can be used in selected patients following specialist assessment and dose optimisation.
 - Blue dyes (isosulfan/Patent Blue and methylene blue) are generally avoided in pregnancy because of maternal/fetal safety concerns and potential adverse reactions.
 - Exam point: 99mTc without blue dye.
 - Axillary management depends on clinical nodal status, tumour subtype and current breast surgery guidance.
 
-11.4 Chemotherapy
+10.4 Chemotherapy
 [SOURCE NOTE]
 - First trimester: cytotoxic chemotherapy is contraindicated because organogenesis occurs and the risk of miscarriage and major malformations is higher.
 - Deferral: if chemotherapy is required, treatment is usually deferred until the second trimester if oncologically acceptable.
@@ -303,7 +325,7 @@ Interpretation/limitations: mammography has very low fetal exposure because the 
 - Nadir: do not schedule birth during expected maternal nadir.
 - Fetal risks: growth restriction, prematurity, transient neonatal myelosuppression, infection and regimen-specific effects; long-term child follow-up is important where available.
 
-11.5 Radiotherapy
+10.5 Radiotherapy
 [SOURCE NOTE]
 - Generally deferred until after delivery because the fetus may receive scattered radiation; fetal dose depends on field, distance, technique and gestation.
 - Exam shorthand: "RT postpartum".
@@ -311,7 +333,7 @@ Interpretation/limitations: mammography has very low fetal exposure because the 
 - Do not assume every breast radiotherapy plan is safe in pregnancy.
 - Balance: treatment delay must be weighed against tumour recurrence risk and sequencing.
 
-11.6 Endocrine and HER2-directed therapy
+10.6 Endocrine and HER2-directed therapy
 [SOURCE NOTE]
 - Tamoxifen: contraindicated during pregnancy because of potential fetal harm.
 - Aromatase inhibitors: contraindicated during pregnancy.
@@ -323,14 +345,14 @@ Interpretation/limitations: mammography has very low fetal exposure because the 
 - Postpartum: resume when indicated by tumour biology and treatment plan.
 - Breastfeeding: generally not advised while receiving trastuzumab or cytotoxic/targeted anticancer drugs.
 
-11.7 Breastfeeding
+10.7 Breastfeeding
 [SOURCE NOTE]
 - Breastfeeding may be possible from the unaffected breast if the mother is not receiving contraindicated systemic anticancer therapy and there are no other clinical restrictions.
 - Cytotoxic chemotherapy, tamoxifen, trastuzumab and many targeted agents are incompatible with breastfeeding during treatment.
 - After breast surgery/radiotherapy, breastfeeding from the affected breast may be limited by milk production, anatomy or pain.
 - Discuss infant feeding plans early and provide lactation support without pressure.
 
-11.8 Delivery and postpartum care
+10.8 Delivery and postpartum care
 [SOURCE NOTE]
 - Timing: coordinate to avoid a chemotherapy nadir and allow maternal recovery.
 - Mode: vaginal birth is generally possible unless there is an obstetric or maternal oncological indication for caesarean.
@@ -338,7 +360,7 @@ Interpretation/limitations: mammography has very low fetal exposure because the 
 - Postpartum review: systemic therapy, radiotherapy, endocrine therapy, fertility preservation and contraception.
 - Neonate: after antenatal chemotherapy, plan assessment of blood counts and clinical wellbeing as appropriate.
 
-11.9 Future pregnancy after breast cancer
+10.9 Future pregnancy after breast cancer
 [SOURCE NOTE]
 - Historical note: the handwritten notes cite a minimum 2-year wait before conception; treat this as historical and individualised counselling shorthand, not a universal current rule.
 - Current principle: timing depends on subtype, stage, recurrence risk, treatment completed, endocrine therapy interruption risks, age, ovarian reserve and fertility goals.
@@ -349,9 +371,198 @@ Interpretation/limitations: mammography has very low fetal exposure because the 
 - Obstetric follow-up: consider high-risk care after systemic treatment.
 - Cardiac: assess cardiac function where prior anthracycline or trastuzumab exposure warrants it.
 
-====================================================================
-12. MANAGEMENT FLOWCHART
-====================================================================
+10.10 Complications and prognosis
+---------------------------------
+
+Maternal complications: [SOURCE NOTE]
+- Diagnostic delay and tumour progression when a lump is dismissed as physiological or surgery is postponed.
+- Psychological impact of cancer in pregnancy.
+- Treatment interruption or modification due to pregnancy.
+- Endocrine therapy interruption issues for future pregnancy.
+- Cardiac effects after anthracycline or trastuzumab requiring assessment.
+- Possible reduced milk production/breastfeeding difficulty after surgery or radiotherapy (anatomy, pain, milk production).
+
+Fetal/neonatal complications: [SOURCE NOTE]
+- First-trimester cytotoxic chemotherapy: higher risk of miscarriage and major malformations because of organogenesis.
+- Later chemotherapy: growth restriction, prematurity, transient neonatal myelosuppression, infection and regimen-specific effects.
+- Delivery during maternal nadir: neonatal myelosuppression risk.
+- Radiotherapy: scattered fetal radiation; dose depends on field, distance, technique, gestation.
+- Tamoxifen/aromatase inhibitors: potential fetal harm; contraindicated.
+- Trastuzumab: oligohydramnios/anhydramnios and fetal renal effects.
+- Blue dyes for sentinel node: maternal/fetal safety concerns and adverse reactions (generally avoided).
+- Gadolinium MRI: crosses the placenta (generally avoided).
+
+Treatment/surgical complications: [SOURCE NOTE]
+- Anaesthetic risks (positioning, aspiration, airway, VTE).
+- Preterm labour risk around surgery.
+- Breast surgery may limit breastfeeding from the affected breast.
+
+Prognosis: [SOURCE NOTE]
+- Prognosis depends on stage, tumour biology, treatment completion and gestation at diagnosis; the source does not give survival figures (data limitation).
+- Pregnancy after treated early breast cancer has not consistently been shown to worsen recurrence risk in observational data, but individual risk differs. [SOURCE NOTE]
+- Many aspects of fetal outcome depend on avoiding first-trimester chemotherapy, stopping chemotherapy before delivery and avoiding birth during the nadir. [SOURCE NOTE]
+
+Prevention/management of key complications: prompt diagnosis; multidisciplinary planning; appropriate imaging/biopsy; surgery in any trimester; 99mTc without blue dye; defer chemo until second trimester if needed; anthracycline-based regimens; stop chemo at ~35 weeks or 2 weeks before delivery; RT postpartum; avoid tamoxifen/AI/trastuzumab in pregnancy; neonatal blood count assessment; fertility preservation and cardiac follow-up. [SOURCE NOTE]
+
+Recurrence/future pregnancy: no fixed 2-year rule; individualised. [SOURCE NOTE]
+
+10.11 Follow-up and counselling
+-------------------------------
+
+Postpartum and oncological follow-up: [SOURCE NOTE]
+- Review systemic therapy, radiotherapy, endocrine therapy, fertility preservation and contraception.
+- Resume HER2-directed therapy postpartum when indicated.
+- Defer/commence endocrine therapy postpartum when indicated; use reliable contraception during treatment (and follow tamoxifen washout advice, about 2 months before conception per some guidance).
+- Neonatal blood counts and clinical wellbeing after antenatal chemotherapy; long-term child follow-up where available.
+- Assess cardiac function after anthracycline or trastuzumab exposure when indicated.
+
+Breastfeeding counselling: [SOURCE NOTE]
+- Breastfeeding from the unaffected breast may be possible if no contraindicated systemic therapy and no other restrictions.
+- Cytotoxic chemotherapy, tamoxifen, trastuzumab and many targeted agents are incompatible during treatment.
+- After surgery/radiotherapy, feeding from the affected breast may be limited by milk production, anatomy or pain.
+- Discuss infant feeding early; provide lactation support without pressure.
+
+Future pregnancy counselling: [SOURCE NOTE]
+- Timing depends on subtype, stage, recurrence risk, treatment completed, endocrine therapy interruption risks, age, ovarian reserve and fertility goals.
+- No single mandatory 2-year interval; the 2-year figure is historical/individualised shorthand.
+- Interrupting endocrine therapy to attempt pregnancy requires specialist discussion about duration received and restart timing.
+- Discuss fertility preservation before gonadotoxic therapy.
+- Consider high-risk obstetric care after systemic treatment.
+- Cardiac assessment if prior anthracycline or trastuzumab.
+
+Return/warning advice: persistent breast lump or new breast/axillary symptoms require prompt assessment; the source uses a 7-day concern trigger. [SOURCE NOTE]
+
+10.12 High-yield revision, rapid recall and MCQs
+------------------------------------------------
+
+10.13 Key numbers and rules
+- Persistent lump concern trigger: 7 days in source notes. [SOURCE NOTE]
+- Chemotherapy stop: generally not beyond about 35 weeks or within 2 weeks of anticipated delivery, whichever comes first (regimen-dependent). [SOURCE NOTE]
+- Tamoxifen washout: some guidance recommends stopping approximately 2 months before conception. [SOURCE NOTE]
+- Historical minimum wait before conception after breast cancer: 2 years, not a universal current rule. [SOURCE NOTE]
+- Sentinel node: 99mTc radiocolloid without blue dye. [SOURCE NOTE]
+- Surgery possible in any trimester. [SOURCE NOTE]
+- First-trimester cytotoxic chemotherapy contraindicated. [SOURCE NOTE]
+- Anthracyclines have longest established pregnancy experience. [SOURCE NOTE]
+
+10.14 Quick comparison tables
+
+Table: Investigation choices in pregnancy
++-----------------------------+---------------------------------------------------------------+
+| Investigation               | Role/answer                                                   |
++-----------------------------+---------------------------------------------------------------+
+| Breast ultrasound           | First-line for palpable lesion; guides biopsy                |
+| Mammography                 | Extent or specific diagnostic question after specialist      |
+|                             | review; dose optimisation; fetal exposure very low           |
+| MRI gadolinium              | Generally avoided (crosses placenta) unless compelling        |
+|                             | specialist indication                                        |
+| Core needle biopsy          | Diagnosis + ER/PR/HER2; can be done in pregnancy              |
+| FNA alone                   | Often insufficient for diagnosis and receptor status          |
+| 99mTc radiocolloid          | Sentinel node in selected patients with dose optimisation     |
+| Blue dyes (isosulfan/       | Generally avoided in pregnancy                                |
+| Patent Blue, methylene blue)|                                                               |
++-----------------------------+---------------------------------------------------------------+
+
+Table: Drugs in pregnancy and breastfeeding
++-----------------------------+---------------------------------------+-----------------------------------------+
+| Agent/class                 | Pregnancy                             | Breastfeeding                           |
++-----------------------------+---------------------------------------+-----------------------------------------+
+| Cytotoxic chemotherapy      | Contraindicated 1st trimester;        | Incompatible during treatment           |
+|                             | selected use 2nd/3rd trimester        |                                         |
+| Anthracyclines              | Longest established experience        | Incompatible during treatment           |
+| Taxanes/carboplatin         | Selected cases per specialist protocol| Incompatible during treatment           |
+| Tamoxifen                   | Contraindicated (potential fetal harm)| Incompatible during treatment           |
+| Aromatase inhibitors        | Contraindicated                       | Generally avoided                       |
+| Trastuzumab                 | Not recommended (oligohydramnios/     | Incompatible/generally not advised      |
+|                             | anhydramnios, fetal renal effects)    | during treatment                        |
+| Other anti-HER2 agents      | Generally avoided except exceptional  | Generally avoided                       |
+|                             | life-threatening specialist discussion|                                         |
+| Radiotherapy                | Generally deferred postpartum;        | Affects milk production/anatomy/pain    |
+|                             | exceptional dosimetry only            |                                         |
++-----------------------------+---------------------------------------+-----------------------------------------+
+
+10.15 Golden rules (source)
+1. A persistent breast lump in pregnancy requires prompt evaluation; do not dismiss it as physiological. [SOURCE NOTE]
+2. Physiological breast changes can delay diagnosis; treat the mother effectively without avoidable delay. [SOURCE NOTE]
+3. Ultrasound is usually first-line imaging; mammography is used when indicated with dose optimisation. [SOURCE NOTE]
+4. Gadolinium MRI is generally avoided in pregnancy because it crosses the placenta. [SOURCE NOTE]
+5. Core needle biopsy establishes diagnosis and receptor status; FNA alone may be insufficient. [SOURCE NOTE]
+6. Breast surgery can be performed in any trimester when required; do not automatically postpone until delivery. [SOURCE NOTE]
+7. Sentinel node mapping may use 99mTc radiocolloid; blue dye is generally avoided. [SOURCE NOTE]
+8. Cytotoxic chemotherapy is contraindicated in the first trimester; defer to second trimester if oncologically acceptable. [SOURCE NOTE]
+9. Anthracyclines have the longest established pregnancy experience; taxanes/carboplatin in selected cases per specialist protocols. [SOURCE NOTE]
+10. Use actual body weight for chemotherapy dosing rather than empiric reduction solely for pregnancy. [SOURCE NOTE]
+11. Stop chemotherapy generally beyond about 35 weeks or within 2 weeks of anticipated delivery, whichever comes first; avoid delivering during the maternal nadir. [SOURCE NOTE]
+12. Radiotherapy is generally deferred until after delivery ("RT postpartum"); exceptional antenatal treatment requires specialist dosimetry and medical physics input. [SOURCE NOTE]
+13. Tamoxifen and aromatase inhibitors are contraindicated in pregnancy; defer until after delivery when indicated and use reliable contraception. [SOURCE NOTE]
+14. Trastuzumab is not recommended in pregnancy because of oligohydramnios/anhydramnios and fetal renal effects. [SOURCE NOTE]
+15. Breastfeeding is generally incompatible with active cytotoxic, endocrine or HER2-targeted therapy; breastfeeding from the unaffected breast may be possible if no contraindicated therapy. [SOURCE NOTE]
+16. Vaginal birth is generally possible unless an obstetric or oncological indication for caesarean; avoid unnecessary preterm delivery solely to accelerate postpartum therapy. [SOURCE NOTE]
+17. Assess neonatal blood counts and wellbeing after antenatal chemotherapy. [SOURCE NOTE]
+18. A fixed 2-year wait to conceive is not a universal current rule; individualise with oncology and fertility teams. [SOURCE NOTE]
+19. Discuss fertility preservation before gonadotoxic therapy; assess cardiac function after anthracycline or trastuzumab when indicated. [SOURCE NOTE]
+20. Tamoxifen has a prolonged elimination period; some guidance recommends stopping about 2 months before conception. [SOURCE NOTE]
+
+10.16 Examiner traps (source)
+- Reassuring a pregnant woman that a lump is "just hormonal"; attributing every lump to pregnancy; delaying diagnosis until after delivery; failing to coordinate MDT.
+- Choosing mammography as first test for every palpable lump; using FNA alone and missing receptor status; requesting gadolinium MRI routinely; withholding essential staging when maternal benefit outweighs fetal risk.
+- Postponing all breast surgery until after delivery; assuming surgery is contraindicated in first trimester; ignoring aspiration and VTE risk under anaesthesia; failing to plan fetal assessment around surgery.
+- Using blue dye for sentinel node mapping; forgetting dose optimisation; assuming sentinel node biopsy is absolutely contraindicated; ignoring axillary nodal status.
+- Giving cytotoxic chemotherapy in the first trimester; reducing chemotherapy dose empirically just because pregnant; continuing chemotherapy up to delivery; scheduling delivery during the expected nadir.
+- Assuming breast radiotherapy is always safe in pregnancy; treating "RT postpartum" as optional; ignoring recurrence risk when delaying treatment; failing to involve medical physics in exceptional cases.
+- Continuing trastuzumab through pregnancy; prescribing tamoxifen in pregnancy; forgetting contraception during endocrine therapy; missing trastuzumab amniotic fluid risk.
+- Assuming breastfeeding is always contraindicated after breast cancer; allowing breastfeeding during cytotoxic chemotherapy; ignoring reduced milk production after radiotherapy; pressuring the mother about infant feeding.
+- Delivering early just to start radiotherapy or endocrine therapy; delivering during maternal nadir; assuming caesarean is mandatory after breast cancer treatment; forgetting neonatal blood count assessment after antenatal chemotherapy.
+- Quoting a mandatory 2-year wait for every survivor; forbidding pregnancy for exactly 2 years; ignoring specialist advice before interrupting endocrine therapy; missing cardiac follow-up after anthracycline or trastuzumab.
+
+10.17 Rapid-recall flashcards
+Q1. What is pregnancy-associated breast cancer?
+A. Breast cancer diagnosed during pregnancy or in the postpartum period, with definitions varying across studies. Physiological breast changes can delay recognition, so a persistent lump must be assessed.
+Q2. First-line imaging for a palpable breast lump in pregnancy?
+A. Breast ultrasound, which assesses the lesion and guides biopsy. Mammography is reserved for extent or a specific diagnostic question after specialist review, with dose optimisation.
+Q3. Why is gadolinium MRI generally avoided in pregnancy?
+A. Gadolinium crosses the placenta; MRI with gadolinium is generally avoided unless a compelling specialist indication exists.
+Q4. Appropriate biopsy technique for a breast lump in pregnancy?
+A. Core needle biopsy; provides histology and ER, PR and HER2 status; FNA alone may be insufficient.
+Q5. When can breast surgery be performed in pregnancy?
+A. Any trimester when clinically required; should not automatically be postponed until delivery.
+Q6. Which tracer and dye are used for sentinel node biopsy in pregnancy?
+A. Technetium-99m radiocolloid in selected patients after specialist assessment and dose optimisation; blue dyes are generally avoided.
+Q7. Why is cytotoxic chemotherapy contraindicated in the first trimester?
+A. Organogenesis occurs and risk of miscarriage and major fetal malformations is higher; if chemotherapy is required it is usually deferred until the second trimester if oncologically acceptable.
+Q8. Which chemotherapy regimens have the longest established pregnancy experience?
+A. Anthracycline-based regimens; taxanes and carboplatin may be considered in selected cases under current specialist protocols.
+Q9. When should chemotherapy stop before delivery?
+A. Generally not beyond about 35 weeks or within 2 weeks of anticipated delivery, whichever comes first, depending on regimen and circumstances, to allow maternal and fetal bone marrow recovery.
+Q10. When is radiotherapy usually given?
+A. Generally deferred until after delivery because of scattered fetal radiation; exceptional antenatal treatment requires specialist dosimetry and medical physics input.
+Q11. Why are tamoxifen and aromatase inhibitors avoided in pregnancy?
+A. Contraindicated because of potential fetal harm; endocrine therapy deferred until after delivery when indicated, with reliable contraception during treatment.
+Q12. Main fetal risk of trastuzumab in pregnancy?
+A. Oligohydramnios/anhydramnios and fetal renal effects; not recommended during pregnancy and resumed postpartum when indicated.
+Q13. When is breastfeeding possible after breast cancer in pregnancy?
+A. May be possible from the unaffected breast if no contraindicated systemic therapy and no other restrictions. Cytotoxic chemotherapy, tamoxifen, trastuzumab and many targeted agents are incompatible during treatment.
+Q14. How should delivery be timed after antenatal chemotherapy?
+A. Avoid the expected maternal nadir and allow maternal and fetal bone marrow recovery; coordinate with oncology and obstetrics; vaginal birth generally possible unless otherwise indicated.
+Q15. Is a fixed 2-year wait mandatory before pregnancy after breast cancer?
+A. No. The 2-year figure is historical/individualised counselling shorthand. Timing depends on subtype, stage, recurrence risk, treatment, endocrine interruption, age and fertility goals, with specialist input.
+
+10.18 Rapid-recall MCQs
+1. Woman at 24 weeks with persistent breast lump: most appropriate first imaging? B. Breast ultrasound.
+2. Preferred sentinel lymph node technique in pregnancy? A. 99mTc radiocolloid without blue dye.
+3. Breast cancer diagnosed at 9 weeks, needs chemotherapy: correct approach? B. Defer until second trimester if oncologically acceptable.
+4. Which chemotherapy class has longest established experience in pregnancy? A. Anthracyclines.
+5. Last chemotherapy cycle at 34 weeks: main reason to avoid further cycle at 36 weeks? B. To allow maternal and fetal bone marrow recovery before delivery.
+6. When is radiotherapy usually delivered? C. After delivery.
+7. Which drug is contraindicated because of oligohydramnios and fetal renal effects? B. Trastuzumab.
+8. Woman on tamoxifen wishes to conceive: appropriate advice? B. Follow specialist washout advice; some guidance recommends stopping about 2 months before conception.
+9. Which statement about breastfeeding during anticancer treatment is correct? B. Breastfeeding is generally incompatible with cytotoxic, endocrine or HER2-targeted therapy.
+10. Survivor asks how long to wait before conceiving: best response? B. No single mandatory interval; timing is individualised with oncology and fertility input.
+
+End of Module 28.
+
+11. Management Flowchart
+==============================================================================
 
 Pathway A: Diagnosis and staging of a breast lump in pregnancy
 [SOURCE NOTE logic]
@@ -509,196 +720,3 @@ Pathway C: Delivery timing and postpartum care
 | high-risk obstetric follow-up and cardiac assessment after    |
 | anthracycline or trastuzumab where indicated                  |
 +--------------------------------------------------------------+
-
-====================================================================
-13. COMPLICATIONS AND PROGNOSIS
-====================================================================
-
-Maternal complications: [SOURCE NOTE]
-- Diagnostic delay and tumour progression when a lump is dismissed as physiological or surgery is postponed.
-- Psychological impact of cancer in pregnancy.
-- Treatment interruption or modification due to pregnancy.
-- Endocrine therapy interruption issues for future pregnancy.
-- Cardiac effects after anthracycline or trastuzumab requiring assessment.
-- Possible reduced milk production/breastfeeding difficulty after surgery or radiotherapy (anatomy, pain, milk production).
-
-Fetal/neonatal complications: [SOURCE NOTE]
-- First-trimester cytotoxic chemotherapy: higher risk of miscarriage and major malformations because of organogenesis.
-- Later chemotherapy: growth restriction, prematurity, transient neonatal myelosuppression, infection and regimen-specific effects.
-- Delivery during maternal nadir: neonatal myelosuppression risk.
-- Radiotherapy: scattered fetal radiation; dose depends on field, distance, technique, gestation.
-- Tamoxifen/aromatase inhibitors: potential fetal harm; contraindicated.
-- Trastuzumab: oligohydramnios/anhydramnios and fetal renal effects.
-- Blue dyes for sentinel node: maternal/fetal safety concerns and adverse reactions (generally avoided).
-- Gadolinium MRI: crosses the placenta (generally avoided).
-
-Treatment/surgical complications: [SOURCE NOTE]
-- Anaesthetic risks (positioning, aspiration, airway, VTE).
-- Preterm labour risk around surgery.
-- Breast surgery may limit breastfeeding from the affected breast.
-
-Prognosis: [SOURCE NOTE]
-- Prognosis depends on stage, tumour biology, treatment completion and gestation at diagnosis; the source does not give survival figures (data limitation).
-- Pregnancy after treated early breast cancer has not consistently been shown to worsen recurrence risk in observational data, but individual risk differs. [SOURCE NOTE]
-- Many aspects of fetal outcome depend on avoiding first-trimester chemotherapy, stopping chemotherapy before delivery and avoiding birth during the nadir. [SOURCE NOTE]
-
-Prevention/management of key complications: prompt diagnosis; multidisciplinary planning; appropriate imaging/biopsy; surgery in any trimester; 99mTc without blue dye; defer chemo until second trimester if needed; anthracycline-based regimens; stop chemo at ~35 weeks or 2 weeks before delivery; RT postpartum; avoid tamoxifen/AI/trastuzumab in pregnancy; neonatal blood count assessment; fertility preservation and cardiac follow-up. [SOURCE NOTE]
-
-Recurrence/future pregnancy: no fixed 2-year rule; individualised. [SOURCE NOTE]
-
-====================================================================
-14. FOLLOW-UP AND COUNSELLING
-====================================================================
-
-Postpartum and oncological follow-up: [SOURCE NOTE]
-- Review systemic therapy, radiotherapy, endocrine therapy, fertility preservation and contraception.
-- Resume HER2-directed therapy postpartum when indicated.
-- Defer/commence endocrine therapy postpartum when indicated; use reliable contraception during treatment (and follow tamoxifen washout advice, about 2 months before conception per some guidance).
-- Neonatal blood counts and clinical wellbeing after antenatal chemotherapy; long-term child follow-up where available.
-- Assess cardiac function after anthracycline or trastuzumab exposure when indicated.
-
-Breastfeeding counselling: [SOURCE NOTE]
-- Breastfeeding from the unaffected breast may be possible if no contraindicated systemic therapy and no other restrictions.
-- Cytotoxic chemotherapy, tamoxifen, trastuzumab and many targeted agents are incompatible during treatment.
-- After surgery/radiotherapy, feeding from the affected breast may be limited by milk production, anatomy or pain.
-- Discuss infant feeding early; provide lactation support without pressure.
-
-Future pregnancy counselling: [SOURCE NOTE]
-- Timing depends on subtype, stage, recurrence risk, treatment completed, endocrine therapy interruption risks, age, ovarian reserve and fertility goals.
-- No single mandatory 2-year interval; the 2-year figure is historical/individualised shorthand.
-- Interrupting endocrine therapy to attempt pregnancy requires specialist discussion about duration received and restart timing.
-- Discuss fertility preservation before gonadotoxic therapy.
-- Consider high-risk obstetric care after systemic treatment.
-- Cardiac assessment if prior anthracycline or trastuzumab.
-
-Return/warning advice: persistent breast lump or new breast/axillary symptoms require prompt assessment; the source uses a 7-day concern trigger. [SOURCE NOTE]
-
-====================================================================
-15. HIGH-YIELD REVISION
-====================================================================
-
-15.1 Key numbers and rules
-- Persistent lump concern trigger: 7 days in source notes. [SOURCE NOTE]
-- Chemotherapy stop: generally not beyond about 35 weeks or within 2 weeks of anticipated delivery, whichever comes first (regimen-dependent). [SOURCE NOTE]
-- Tamoxifen washout: some guidance recommends stopping approximately 2 months before conception. [SOURCE NOTE]
-- Historical minimum wait before conception after breast cancer: 2 years, not a universal current rule. [SOURCE NOTE]
-- Sentinel node: 99mTc radiocolloid without blue dye. [SOURCE NOTE]
-- Surgery possible in any trimester. [SOURCE NOTE]
-- First-trimester cytotoxic chemotherapy contraindicated. [SOURCE NOTE]
-- Anthracyclines have longest established pregnancy experience. [SOURCE NOTE]
-
-15.2 Quick comparison tables
-
-Table: Investigation choices in pregnancy
-+-----------------------------+---------------------------------------------------------------+
-| Investigation               | Role/answer                                                   |
-+-----------------------------+---------------------------------------------------------------+
-| Breast ultrasound           | First-line for palpable lesion; guides biopsy                |
-| Mammography                 | Extent or specific diagnostic question after specialist      |
-|                             | review; dose optimisation; fetal exposure very low           |
-| MRI gadolinium              | Generally avoided (crosses placenta) unless compelling        |
-|                             | specialist indication                                        |
-| Core needle biopsy          | Diagnosis + ER/PR/HER2; can be done in pregnancy              |
-| FNA alone                   | Often insufficient for diagnosis and receptor status          |
-| 99mTc radiocolloid          | Sentinel node in selected patients with dose optimisation     |
-| Blue dyes (isosulfan/       | Generally avoided in pregnancy                                |
-| Patent Blue, methylene blue)|                                                               |
-+-----------------------------+---------------------------------------------------------------+
-
-Table: Drugs in pregnancy and breastfeeding
-+-----------------------------+---------------------------------------+-----------------------------------------+
-| Agent/class                 | Pregnancy                             | Breastfeeding                           |
-+-----------------------------+---------------------------------------+-----------------------------------------+
-| Cytotoxic chemotherapy      | Contraindicated 1st trimester;        | Incompatible during treatment           |
-|                             | selected use 2nd/3rd trimester        |                                         |
-| Anthracyclines              | Longest established experience        | Incompatible during treatment           |
-| Taxanes/carboplatin         | Selected cases per specialist protocol| Incompatible during treatment           |
-| Tamoxifen                   | Contraindicated (potential fetal harm)| Incompatible during treatment           |
-| Aromatase inhibitors        | Contraindicated                       | Generally avoided                       |
-| Trastuzumab                 | Not recommended (oligohydramnios/     | Incompatible/generally not advised      |
-|                             | anhydramnios, fetal renal effects)    | during treatment                        |
-| Other anti-HER2 agents      | Generally avoided except exceptional  | Generally avoided                       |
-|                             | life-threatening specialist discussion|                                         |
-| Radiotherapy                | Generally deferred postpartum;        | Affects milk production/anatomy/pain    |
-|                             | exceptional dosimetry only            |                                         |
-+-----------------------------+---------------------------------------+-----------------------------------------+
-
-15.3 Golden rules (source)
-1. A persistent breast lump in pregnancy requires prompt evaluation; do not dismiss it as physiological. [SOURCE NOTE]
-2. Physiological breast changes can delay diagnosis; treat the mother effectively without avoidable delay. [SOURCE NOTE]
-3. Ultrasound is usually first-line imaging; mammography is used when indicated with dose optimisation. [SOURCE NOTE]
-4. Gadolinium MRI is generally avoided in pregnancy because it crosses the placenta. [SOURCE NOTE]
-5. Core needle biopsy establishes diagnosis and receptor status; FNA alone may be insufficient. [SOURCE NOTE]
-6. Breast surgery can be performed in any trimester when required; do not automatically postpone until delivery. [SOURCE NOTE]
-7. Sentinel node mapping may use 99mTc radiocolloid; blue dye is generally avoided. [SOURCE NOTE]
-8. Cytotoxic chemotherapy is contraindicated in the first trimester; defer to second trimester if oncologically acceptable. [SOURCE NOTE]
-9. Anthracyclines have the longest established pregnancy experience; taxanes/carboplatin in selected cases per specialist protocols. [SOURCE NOTE]
-10. Use actual body weight for chemotherapy dosing rather than empiric reduction solely for pregnancy. [SOURCE NOTE]
-11. Stop chemotherapy generally beyond about 35 weeks or within 2 weeks of anticipated delivery, whichever comes first; avoid delivering during the maternal nadir. [SOURCE NOTE]
-12. Radiotherapy is generally deferred until after delivery ("RT postpartum"); exceptional antenatal treatment requires specialist dosimetry and medical physics input. [SOURCE NOTE]
-13. Tamoxifen and aromatase inhibitors are contraindicated in pregnancy; defer until after delivery when indicated and use reliable contraception. [SOURCE NOTE]
-14. Trastuzumab is not recommended in pregnancy because of oligohydramnios/anhydramnios and fetal renal effects. [SOURCE NOTE]
-15. Breastfeeding is generally incompatible with active cytotoxic, endocrine or HER2-targeted therapy; breastfeeding from the unaffected breast may be possible if no contraindicated therapy. [SOURCE NOTE]
-16. Vaginal birth is generally possible unless an obstetric or oncological indication for caesarean; avoid unnecessary preterm delivery solely to accelerate postpartum therapy. [SOURCE NOTE]
-17. Assess neonatal blood counts and wellbeing after antenatal chemotherapy. [SOURCE NOTE]
-18. A fixed 2-year wait to conceive is not a universal current rule; individualise with oncology and fertility teams. [SOURCE NOTE]
-19. Discuss fertility preservation before gonadotoxic therapy; assess cardiac function after anthracycline or trastuzumab when indicated. [SOURCE NOTE]
-20. Tamoxifen has a prolonged elimination period; some guidance recommends stopping about 2 months before conception. [SOURCE NOTE]
-
-15.4 Examiner traps (source)
-- Reassuring a pregnant woman that a lump is "just hormonal"; attributing every lump to pregnancy; delaying diagnosis until after delivery; failing to coordinate MDT.
-- Choosing mammography as first test for every palpable lump; using FNA alone and missing receptor status; requesting gadolinium MRI routinely; withholding essential staging when maternal benefit outweighs fetal risk.
-- Postponing all breast surgery until after delivery; assuming surgery is contraindicated in first trimester; ignoring aspiration and VTE risk under anaesthesia; failing to plan fetal assessment around surgery.
-- Using blue dye for sentinel node mapping; forgetting dose optimisation; assuming sentinel node biopsy is absolutely contraindicated; ignoring axillary nodal status.
-- Giving cytotoxic chemotherapy in the first trimester; reducing chemotherapy dose empirically just because pregnant; continuing chemotherapy up to delivery; scheduling delivery during the expected nadir.
-- Assuming breast radiotherapy is always safe in pregnancy; treating "RT postpartum" as optional; ignoring recurrence risk when delaying treatment; failing to involve medical physics in exceptional cases.
-- Continuing trastuzumab through pregnancy; prescribing tamoxifen in pregnancy; forgetting contraception during endocrine therapy; missing trastuzumab amniotic fluid risk.
-- Assuming breastfeeding is always contraindicated after breast cancer; allowing breastfeeding during cytotoxic chemotherapy; ignoring reduced milk production after radiotherapy; pressuring the mother about infant feeding.
-- Delivering early just to start radiotherapy or endocrine therapy; delivering during maternal nadir; assuming caesarean is mandatory after breast cancer treatment; forgetting neonatal blood count assessment after antenatal chemotherapy.
-- Quoting a mandatory 2-year wait for every survivor; forbidding pregnancy for exactly 2 years; ignoring specialist advice before interrupting endocrine therapy; missing cardiac follow-up after anthracycline or trastuzumab.
-
-15.5 Rapid-recall flashcards
-Q1. What is pregnancy-associated breast cancer?
-A. Breast cancer diagnosed during pregnancy or in the postpartum period, with definitions varying across studies. Physiological breast changes can delay recognition, so a persistent lump must be assessed.
-Q2. First-line imaging for a palpable breast lump in pregnancy?
-A. Breast ultrasound, which assesses the lesion and guides biopsy. Mammography is reserved for extent or a specific diagnostic question after specialist review, with dose optimisation.
-Q3. Why is gadolinium MRI generally avoided in pregnancy?
-A. Gadolinium crosses the placenta; MRI with gadolinium is generally avoided unless a compelling specialist indication exists.
-Q4. Appropriate biopsy technique for a breast lump in pregnancy?
-A. Core needle biopsy; provides histology and ER, PR and HER2 status; FNA alone may be insufficient.
-Q5. When can breast surgery be performed in pregnancy?
-A. Any trimester when clinically required; should not automatically be postponed until delivery.
-Q6. Which tracer and dye are used for sentinel node biopsy in pregnancy?
-A. Technetium-99m radiocolloid in selected patients after specialist assessment and dose optimisation; blue dyes are generally avoided.
-Q7. Why is cytotoxic chemotherapy contraindicated in the first trimester?
-A. Organogenesis occurs and risk of miscarriage and major fetal malformations is higher; if chemotherapy is required it is usually deferred until the second trimester if oncologically acceptable.
-Q8. Which chemotherapy regimens have the longest established pregnancy experience?
-A. Anthracycline-based regimens; taxanes and carboplatin may be considered in selected cases under current specialist protocols.
-Q9. When should chemotherapy stop before delivery?
-A. Generally not beyond about 35 weeks or within 2 weeks of anticipated delivery, whichever comes first, depending on regimen and circumstances, to allow maternal and fetal bone marrow recovery.
-Q10. When is radiotherapy usually given?
-A. Generally deferred until after delivery because of scattered fetal radiation; exceptional antenatal treatment requires specialist dosimetry and medical physics input.
-Q11. Why are tamoxifen and aromatase inhibitors avoided in pregnancy?
-A. Contraindicated because of potential fetal harm; endocrine therapy deferred until after delivery when indicated, with reliable contraception during treatment.
-Q12. Main fetal risk of trastuzumab in pregnancy?
-A. Oligohydramnios/anhydramnios and fetal renal effects; not recommended during pregnancy and resumed postpartum when indicated.
-Q13. When is breastfeeding possible after breast cancer in pregnancy?
-A. May be possible from the unaffected breast if no contraindicated systemic therapy and no other restrictions. Cytotoxic chemotherapy, tamoxifen, trastuzumab and many targeted agents are incompatible during treatment.
-Q14. How should delivery be timed after antenatal chemotherapy?
-A. Avoid the expected maternal nadir and allow maternal and fetal bone marrow recovery; coordinate with oncology and obstetrics; vaginal birth generally possible unless otherwise indicated.
-Q15. Is a fixed 2-year wait mandatory before pregnancy after breast cancer?
-A. No. The 2-year figure is historical/individualised counselling shorthand. Timing depends on subtype, stage, recurrence risk, treatment, endocrine interruption, age and fertility goals, with specialist input.
-
-15.6 Rapid-recall MCQs
-1. Woman at 24 weeks with persistent breast lump: most appropriate first imaging? B. Breast ultrasound.
-2. Preferred sentinel lymph node technique in pregnancy? A. 99mTc radiocolloid without blue dye.
-3. Breast cancer diagnosed at 9 weeks, needs chemotherapy: correct approach? B. Defer until second trimester if oncologically acceptable.
-4. Which chemotherapy class has longest established experience in pregnancy? A. Anthracyclines.
-5. Last chemotherapy cycle at 34 weeks: main reason to avoid further cycle at 36 weeks? B. To allow maternal and fetal bone marrow recovery before delivery.
-6. When is radiotherapy usually delivered? C. After delivery.
-7. Which drug is contraindicated because of oligohydramnios and fetal renal effects? B. Trastuzumab.
-8. Woman on tamoxifen wishes to conceive: appropriate advice? B. Follow specialist washout advice; some guidance recommends stopping about 2 months before conception.
-9. Which statement about breastfeeding during anticancer treatment is correct? B. Breastfeeding is generally incompatible with cytotoxic, endocrine or HER2-targeted therapy.
-10. Survivor asks how long to wait before conceiving: best response? B. No single mandatory interval; timing is individualised with oncology and fertility input.
-
-End of Module 28.

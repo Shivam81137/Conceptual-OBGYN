@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 07 — Transformation Zone Anatomy &amp; Diagnostic Colposcopy</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 07 — Transformation Zone Anatomy &amp; Diagnostic Colposcopy</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 07 — Transformation Zone Anatomy &amp; Diagnostic Colposcopy</h1>
+  <p>Module ID: pg-mod-07-transformation-zone-colposcopy</p>
+<p>Specialty: Gynaecological oncology, colposcopy and cervical pathology</p>
+<p>Source attribution: Handwritten clinical revision (TZ Anatomy &amp; Diagnostic Colposcopy) - WHO 2026 HPV Genotyping Guideline - Bhatla et al. 2025 FIGO - IFCPC/IARC - ASCCP 2019/2023</p>
+<p>Evidence status: Corpus-derived rebuild from the existing clinical module source. Guideline attributions are reproduced from that source; independent live guideline verification has not been performed in this pass.</p>
+<p>Provenance labels used in this document:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Facts, numbers, classifications and recommendations preserved from the existing module source material.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added explanatory or organisational prose describing established clinical concepts.</p>
+<p><span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Attributions explicitly present in the source material; not independently re-verified in this pass.</p>
+<p><span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Not used; no inconsistency was checked against a separately accessed source.</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> This module covers cervical transformation-zone (TZ) anatomy and diagnostic colposcopy. The transformation zone is the dynamic strip of cervix between the original and new squamocolumnar junctions (SCJ). Understanding how it forms explains why almost all cervical precancers arise here, why its position changes with age and hormonal state, and why colposcopic visibility determines management. The module integrates:</p>
+<p>(A) Anatomy and physiology: original SCJ, new SCJ, transformation zone, ectropion/ectopy, squamous metaplasia, reserve cells, and age-related recession of the SCJ into the endocervical canal. (B) The 2011 IFCPC transformation-zone classification into Types 1, 2 and 3 and the full IFCPC colposcopic reporting framework (adequacy, SCJ visibility, normal and abnormal findings, Grade 1/minor vs Grade 2/major changes, and features suspicious for invasion). (C) Risk-based colposcopy using the 2019 ASCCP immediate CIN3+ risk thresholds and targeted biopsy/endocervical curettage (ECC) principles. (D) Colposcopic technique: acetic acid 3-5%, green filter, Lugol iodine (Schiller test), and systematic inspection of the entire transformation zone and upper lesion margin. (E) Semi-quantitative colposcopic scoring: the Reid Colposcopic Index (RCI, 4 parameters, 0-8) and the Swede score (5 parameters including lesion size, 0-10), plus features suspicious for invasive cancer. (F) The WHO 2026 HPV genotyping risk groups (1a-1d) and follow-up-capacity framework as they apply to colposcopy referral and programme pathways.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Why this module matters in OB-GYN practice:</p>
+<ul class="clinical-list"><li>Colposcopy is the bridge between an abnormal cervical screening test and histological diagnosis/treatment. Correct technique and structured reporting reduce missed cancer and unnecessary excision.</li><li>The SCJ and transformation zone change across the life course: ectropion is prominent in adolescence, pregnancy and combined oral contraceptive use, whereas after menopause the SCJ recedes into the canal, making the TZ less visible and colposcopy more likely to be inadequate (Type 3 TZ).</li><li>Misinterpreting normal immature metaplasia as dysplasia, or over-relying on iodine non-uptake or a colposcopic score, leads to overdiagnosis and overtreatment. Conversely, attributing a normal ectocervical appearance to a negative examination when the SCJ is not fully seen can miss endocervical disease.</li><li>Risk-based colposcopy integrates current and prior HPV/cytology and biopsy results, rather than reacting to a single cytology label.</li><li>Recognition of invasion-suspicious features (atypical/fragile vessels, ulceration, necrosis, exophytic growth, contact bleeding) is critical: these mandate biopsy and referral, never ablation.</li></ul>
+<p>Main clinical and examination objectives:</p>
+<ol class="clinical-list"><li>Differentiate the original SCJ, new SCJ and transformation zone, and explain ectropion and squamous metaplasia.</li><li>Classify a TZ as IFCPC Type 1, 2 or 3 by visibility of its upper limit, and record adequacy, SCJ visibility and TZ type separately.</li><li>Apply the 2019 ASCCP immediate CIN3+ risk thresholds: &gt;=4% colposcopy, 25% to &lt;60% expedited treatment or colposcopy/biopsy, &gt;=60% expedited treatment preferred, and the &lt;4% low-risk 5-year risk bands.</li><li>Describe correct colposcopic technique: 3-5% acetic acid reassessed after about one minute, green filter before acetic acid, Lugol iodine, and sampling of all acetowhite areas.</li><li>State the IFCPC Grade 1/minor and Grade 2/major features and features suspicious for invasion.</li><li>Calculate the Reid Colposcopic Index and the Swede score from their criteria, and state their limits (adjuncts, not histological diagnoses).</li><li>Identify when endocervical curettage is recommended and when it is unacceptable (pregnancy).</li><li>Apply ablation eligibility rules and recognise contraindications to ablation (Type 3 TZ, suspected invasion, &gt;75% ectocervix/vaginal extension).</li><li>Recall WHO 2026 genotype groups and the 60% follow-up-capacity rule, and avoid treating genotype groups as histological diagnoses.</li></ol>
+<p>Pregnancy and fertility relevance:</p>
+<ul class="clinical-list"><li>Pregnancy commonly produces prominent ectropion (eversion) with red, granular columnar epithelium; this is physiological, not a sign of malignancy.</li><li>Colposcopy in pregnancy is adapted: the lower genital tract is inspected, directed biopsy is performed when indicated, and endocervical curettage is unacceptable in pregnancy because of risk to membranes/placenta and pregnancy loss. Expedited treatment is never used in pregnancy.</li><li>Fertility-sparing conservative management depends on accurate colposcopic localisation and exclusion of invasion; overcalling/undercalling affects obstetric counselling.</li></ul>
+<p>Evidence base note: This is a corpus-derived rebuild of the existing clinical module source. <span class="badge badge-teal">[CURRENT GUIDELINE]</span> attributions (WHO 2026 HPV Genotyping Guideline; Bhatla et al. 2025 FIGO; IFCPC/IARC; ASCCP 2019/2023) are reproduced as stated in the source material and have not been independently re-verified against live guideline documents in this pass.</p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors. (J Low Genit Tract Dis, 2020). Europe PMC PMID 32243307; DOI 10.1097/lgt.0000000000000525. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A32243307&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li><li>Explanation and Use of the Colposcopy Terminology of the IFCPC (International Federation for Cervical Pathology and Colposcopy) Rio 2011. (Geburtshilfe Frauenheilkd, 2013). Europe PMC PMID 24771940; DOI 10.1055/s-0033-1350824. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A24771940&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li><li>WHO guideline for screening and treatment of cervical pre-cancer lesions for cervical cancer prevention: Use of human papillomavirus (HPV) DNA genotyping (MED, 2026). Europe PMC PMID 42166609; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42166609&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Anatomical definitions:</p>
+<ul class="clinical-list"><li>Original squamocolumnar junction (SCJ): the developmental junction formed in fetal life between ectocervical stratified squamous epithelium and endocervical columnar epithelium. It is a relatively stable anatomical landmark marking the outer boundary of the transformation zone.</li><li>New SCJ: the advancing border between newly formed metaplastic squamous epithelium and residual columnar epithelium. Its position is not fixed; it moves with squamous metaplasia and hormonal state.</li><li>Transformation zone (TZ): the region between the original and new SCJ where squamous metaplasia is active and most cervical precancers and the great majority of cervical cancers arise. It is the target of colposcopy.</li><li>Ectropion (ectopy): oestrogen-driven eversion of columnar epithelium onto the ectocervix, seen at puberty, pregnancy and with oral-contraceptive use; it appears red and granular.</li><li>Reserve cells: subcolumnar cells that proliferate and differentiate into immature squamous metaplasia and then mature under acid exposure.</li><li>Squamous metaplasia: replacement of columnar epithelium by stratified squamous epithelium through reserve-cell proliferation and maturation.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> IFCPC transformation-zone classification (2011 nomenclature):</p>
+<ul class="clinical-list"><li>Type 1 TZ: entirely ectocervical; the whole TZ and SCJ are visible, with no endocervical component.</li><li>Type 2 TZ: has a partial or complete endocervical component, but the entire TZ and SCJ remain fully visible with the colposcope.</li><li>Type 3 TZ: has an endocervical component whose upper limit is not fully visible; disease may extend beyond the visual field. The classification grades the TZ by whether its upper limit can be seen, not simply by whether it lies in the canal.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> IFCPC reporting definitions:</p>
+<ul class="clinical-list"><li>Adequacy: examination is adequate or inadequate; if inadequate, state why (bleeding, inflammation, scarring, atrophy, stenosis or other).</li><li>SCJ visibility: complete, partial or not visible - recorded separately from TZ type.</li><li>Abnormal findings: lesion site by clock-face position, quadrants involved, percentage of cervix covered, and relationship to the TZ (inside/outside).</li><li>Grade 1/minor: thin acetowhite epithelium, fine mosaic, fine punctation, irregular or geographic borders.</li><li>Grade 2/major: dense acetowhite epithelium, coarse mosaic or punctation, sharp borders, inner border sign, ridge sign, cuffed gland openings.</li><li>Suspicious for invasion: atypical/fragile vessels, irregular or exophytic surface, ulceration, necrosis, gross tumour.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Colposcopy and risk definitions:</p>
+<ul class="clinical-list"><li>Colposcopy: magnified diagnostic examination of the cervix (and lower genital tract) triggered by an abnormal screening test or clinically suspected lesion. Modern practice is risk-based, combining current and prior results to estimate immediate CIN3+ risk.</li><li>ASCCP 2019 colposcopy threshold: immediate CIN3+ risk &gt;=4% meets the action threshold for colposcopy.</li><li>Expedited treatment: treatment without prior colposcopic biopsy, reserved for selected non-pregnant patients aged &gt;=25 years with immediate CIN3+ risk 25% to &lt;60% (acceptable alongside colposcopy/biopsy) or &gt;=60% (preferred after counselling).</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Scoring definitions:</p>
+<ul class="clinical-list"><li>Reid Colposcopic Index (RCI): four colposcopic criteria - margin/surface, colour, vessels, iodine uptake - each scored 0, 1 or 2, total 0-8; higher scores estimate higher probability of high-grade disease. Teaching bands 0-2 low grade, 3-5 intermediate, 6-8 high grade (published tables vary slightly). Lesion size is NOT a Reid parameter.</li><li>Swede score: five parameters - acetowhite density, margin/surface, vessels, lesion size, iodine - each scored 0, 1 or 2, total 0-10. IARC teaching bands: 0-4 normal/CIN1, 5-6 CIN2/CIN3, 7-10 CIN3/suspected cancer. Adds lesion size to the Reid concept and uses a different vascular convention (absent vessels score 1; coarse/atypical vessels score 2).</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Important distinctions:</p>
+<ul class="clinical-list"><li>The SCJ is a junction; the TZ is the area between the original and new SCJ. A report that says only &quot;SCJ visible&quot; has not described the transformation zone.</li><li>Type 2 and Type 3 both have an endocervical component; the difference is whether the entire TZ and SCJ upper limit are fully visible. Visibility, not location alone, defines the type.</li><li>A normal-looking ectocervix does not exclude endocervical disease when the SCJ is not fully visible or the screening history is high risk.</li><li>Iodine non-uptake (yellow/mustard) is NOT synonymous with CIN: columnar epithelium, immature metaplasia, atrophy and inflammation are also iodine-negative.</li><li>A colposcopic score or visual impression is an adjunct; histology from a directed biopsy is required for diagnosis and never replaced by RCI or Swede score.</li></ul>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source module does not provide incidence rates for transformation-zone types, colposcopic abnormalities, CIN or cervical cancer. No population incidence or age-specific incidence figures are available in the source, and no figures can therefore be quoted.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Source-grounded frequency/risk statements that are sometimes confused with incidence:</p>
+<ul class="clinical-list"><li>Most cervical precancers and the great majority of cervical cancers arise in the transformation zone.</li><li>After menopause, the new SCJ commonly recedes into the endocervical canal, so the TZ becomes progressively less visible; Type 3 TZ is the commonest reason a colposcopic examination is inadequate in a postmenopausal woman.</li><li>Type 3 TZ is a common clinical scenario in older women because of age-related SCJ recession.</li><li>WHO 2026 genotype risk groups rank HPV types by risk (Group 1a HPV 16 highest; Group 1b HPV 18/45 high; Group 1c intermediate-high; Group 1d lower relative risk among carcinogenic types), but the source gives no prevalence/incidence of these groups.</li><li>The source gives no incidence of inadequate colposcopy, Type 1/2/3 TZ distribution, or complication rates of colposcopic procedures.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Distinguishing incidence from prevalence and examining age/geographical variation:</p>
+<ul class="clinical-list"><li>Incidence = new cases per population per unit time. The proportion of colposcopies that show a particular TZ type is a cross-sectional distribution, not an incidence.</li><li>Age variation: ectropion and Type 1/2 TZ are more common in younger, oestrogenised women (puberty, pregnancy, combined oral contraceptive use); Type 3 TZ is more common after menopause due to SCJ recession.</li><li>Pregnancy: ectropion is physiological and prominent; colposcopic appearances may be more pronounced. Deciduosis may mimic lesions.</li><li>Geographical/programme variation: colposcopy referral rates depend on screening test, HPV prevalence and programme capacity; the source gives no geographical incidence figures.</li><li>Data limitation: Section 3 contains no numerical incidence data because none are present in the source material.</li></ul>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source module does not report the prevalence of Type 1/2/3 transformation zones, abnormal colposcopic findings, CIN or HPV genotypes. No prevalence percentage can therefore be quoted.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> What can be stated from the source:</p>
+<ul class="clinical-list"><li>The transformation zone is the site of most cervical precancers and the great majority of cervical cancers - a qualitative anatomical statement, not a prevalence estimate.</li><li>Type 3 TZ is described as the commonest reason for inadequate colposcopy in postmenopausal women (source statement, no percentage given).</li><li>WHO 2026 risk groups describe genotype hierarchy (1a highest risk; 1b 18/45; 1c 31/33/35/52/58; 1d 39/51/56/59) without prevalence figures.</li><li>The ASCCP risk bands are individual patient risk estimates from current and prior results, not population prevalence.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> High-risk vs general populations:</p>
+<ul class="clinical-list"><li>General screening population: many colposcopies are performed for minor abnormalities; most do not show high-grade disease, and a completely normal colposcopic impression with a fully visualised SCJ in a low-risk patient carries a very low immediate CIN3+ risk.</li><li>High-risk groups: HPV 16/18 positivity, high-grade cytology (HSIL, ASC-H, AGC), persistent abnormalities, prior precancer/treatment, immunosuppression (including HIV) and postmenopausal women with a non-visible SCJ have higher yield of high-grade disease and/or inadequate examination.</li><li>In pregnancy, ectropion/deciduosis are common physiological findings and must not be overinterpreted as dysplasia.</li><li>Data limitation: no prevalence data are available in the source for any of these groups.</li></ul>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Risk factors and risk-modifying factors identified in the source module:</p>
+<p>For HPV-related cervical precancer/cancer (why women are referred to colposcopy and why lesions occur in the TZ):</p>
+<ul class="clinical-list"><li>Persistent high-risk HPV infection - the central cause; lesions arise predominantly in the transformation zone where active squamous metaplasia and immature reserve cells are exposed to HPV through microabrasions.</li><li>High-risk HPV genotypes: HPV 16/18 are specifically mentioned in the ASCCP lowest-risk definition (no HPV16/18) and WHO 2026 genotype risk groups; HPV16 is Group 1a (highest risk), HPV18/45 Group 1b.</li><li>High-grade cytology (HSIL, ASC-H, ASC-US/HPV16+) - influences colposcopy threshold and the need for endocervical sampling; AGC and suspected cancer follow dedicated pathways.</li><li>Prior treatment for CIN - listed as an indication for endocervical curettage; also a risk factor for recurrent disease/inadequate colposcopy (scarring).</li><li>Immunosuppression / HIV - listed among special populations that follow dedicated pathways; higher risk of persistent HPV and high-grade disease.</li><li>Pregnancy - physiological ectropion and deciduosis; special pathway; expedited treatment never used; ECC unacceptable.</li><li>Age &lt;25 - special population; lower specificity of colposcopy because immature metaplasia is common and HPV/lesions often regress.</li><li>Smoking and other cofactors are established generally but not enumerated in this source module <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>.</li></ul>
+<p>For inadequate colposcopy / Type 3 TZ:</p>
+<ul class="clinical-list"><li>Postmenopausal age and SCJ recession into the endocervical canal - the commonest reason for inadequate colposcopy in postmenopausal women.</li><li>Atrophy, scarring (including post-treatment), bleeding, inflammation and cervical stenosis - reasons for inadequacy listed in the IFCPC report.</li><li>Endocervical location of the SCJ/TZ - a Type 3 TZ has an upper limit not fully visible.</li></ul>
+<p>For high-grade colposcopic findings / risk of invasion:</p>
+<ul class="clinical-list"><li>Severe colposcopic abnormalities (Grade 2/major features: dense acetowhite, coarse mosaic/punctation, sharp borders, inner border/ridge sign, cuffed gland openings).</li><li>Features suspicious for invasion: atypical/fragile vessels, contact bleeding, irregular/exophytic surface, ulceration, necrosis, gross tumour.</li><li>High-grade referral cytology/HPV16/18, especially when the ectocervical impression is modest - may signal occult endocervical disease.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Protective/modifying factors:</p>
+<ul class="clinical-list"><li>A completely normal colposcopic impression with a fully visualised SCJ and low-risk cytology/no HPV16/18 defines the lowest-risk group in which random biopsy is not recommended.</li><li>HPV vaccination before exposure reduces HPV16/18 disease; screening and treatment reduce invasive cancer. The source does not detail vaccination schedules in this module.</li><li>Adequate colposcopy (fully visualised TZ) is itself a quality determinant: the unvisualised upper margin is what drives Type 3 TZ risk.</li></ul>
+<p>Mechanisms:</p>
+<ul class="clinical-list"><li>Oestrogen causes ectropion (eversion of columnar epithelium) at puberty, pregnancy and with combined oral contraceptives, exposing columnar/immature metaplastic cells to vaginal acid. Acid stress stimulates reserve-cell proliferation and squamous metaplasia, creating the new SCJ and the TZ. Active metaplasia and microabrasions allow HPV access to dividing basal/ reserve cells, explaining the predilection for the TZ.</li><li>After menopause, declining oestrogen causes the SCJ to recede into the canal; the TZ may become largely endocervical and invisible, making colposcopy inadequate and requiring endocervical assessment/excision.</li></ul>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Stepwise formation of the transformation zone:</p>
+<ol class="clinical-list"><li>Original SCJ - developmental junction between ectocervical stratified squamous and endocervical columnar epithelium, formed in fetal life; a relatively stable landmark.</li><li>Ectropion - oestrogen at puberty, pregnancy and oral-contraceptive use everts columnar epithelium onto the ectocervix (red, granular).</li><li>Acid stress - vaginal acidity triggers reserve-cell proliferation beneath the columnar layer.</li><li>Squamous metaplasia - reserve cells mature into stratified squamous epithelium, creating the new SCJ at its advancing edge.</li><li>Transformation zone - the tissue between the original and new SCJ; the target of colposcopy and HPV-driven neoplasia.</li></ol>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Age-related changes:</p>
+<ul class="clinical-list"><li>After menopause the new SCJ commonly recedes into the endocervical canal, so the TZ becomes progressively less visible.</li><li>Immature metaplasia is biologically active and visually difficult to distinguish from dysplasia; it may acetowhiten and remain iodine-negative.</li><li>An unseen upper TZ margin is not a completely visualised TZ and may require endocervical assessment or excisional evaluation.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Why the TZ is HPV-susceptible:</p>
+<ul class="clinical-list"><li>Microabrasions expose the basal and reserve-cell compartment, allowing high-risk HPV access to dividing cells.</li><li>Immature squamous metaplasia is visually and biologically active; HPV infection of these cells can lead to transforming high-grade disease (HSIL/CIN 2-3). Most cervical precancers arise in the TZ.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Mechanisms of colposcopic appearances:</p>
+<ul class="clinical-list"><li>Acetic acid 3-5%: reversible protein coagulation and altered light scattering in cells with increased nuclear density produce acetowhitening. High-grade lesions show dense, opaque, rapidly appearing, well-demarcated, persistent whitening; low-grade changes are thin, translucent, faint or poorly demarcated.</li><li>Green filter: used before acetic acid to accentuate the vascular pattern and improve recognition of punctation and mosaic.</li><li>Lugol iodine (Schiller test): iodine binds glycogen in mature squamous epithelium, producing mahogany-brown staining. Iodine-negative epithelium (yellow/mustard) includes columnar epithelium, immature metaplasia, atrophy, inflammation and dysplasia.</li><li>Grade 1 vs Grade 2 features and the Reid/Swede criteria translate visual appearances into graded estimates of high-grade disease; none is histologically diagnostic alone.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Risk-based colposcopy pathophysiology/epidemiology:</p>
+<ul class="clinical-list"><li>Current and prior results are combined to estimate immediate CIN3+ risk; the estimate - not a cytology label alone - determines colposcopy, expedited treatment, biopsy or surveillance.</li><li>Negative colposcopic impression does not neutralise high-risk HPV/cytology history; endocervical disease may be invisible when SCJ is not fully visualised.</li><li>Special populations (pregnancy, age &lt;25, immunosuppression, prior treatment, glandular abnormality, suspected cancer) follow dedicated pathways; never use expedited treatment in pregnancy.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Linking visual findings to histology:</p>
+<ul class="clinical-list"><li>Dense, persistent acetowhitening with coarse punctation/mosaic and sharp borders reflects high nuclear density, disorganised maturation and angiogenic stromal changes characteristic of HSIL (CIN 2/3).</li><li>Fine punctation/mosaic, thin acetowhitening and geographic/indistinct margins are more typical of metaplasia or low-grade lesions but still require biopsy/risk assessment.</li><li>Atypical vessels (wide, irregular, non-tapering, corkscrew), ulceration, necrosis and exophytic growth reflect invasion with stromal destruction/ neoangiogenesis - these override any score and mandate biopsy/referral.</li><li>Lugol iodine is an anatomical contrast method, not a molecular test: glycogen-rich mature squamous cells stain brown; glycogen-poor or immature/neoplastic epithelium does not.</li><li>Why immature metaplasia is a pitfall: active metaplastic cells have high nuclear turnover and may acetowhiten/be iodine-negative; only histology (and sometimes p16 IHC in ambiguous cases) distinguishes it from dysplasia.</li></ul>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Indications and presentations leading to colposcopy:</p>
+<ul class="clinical-list"><li>Abnormal cervical screening: high-risk HPV positivity (especially HPV 16/18), abnormal cytology (ASC-US, LSIL, ASC-H, HSIL, AGC, carcinoma), persistent HPV/cytology abnormality, or a positive p16/Ki-67 dual-stain cytology result.</li><li>Symptoms: postcoital bleeding, intermenstrual bleeding, postmenopausal bleeding, abnormal vaginal discharge, contact bleeding - these require examination and investigation but are non-specific for CIN.</li><li>Visible suspicious cervical lesion on speculum examination - urgent colposcopy/biopsy and referral for suspected cancer.</li><li>Follow-up after treatment of CIN: colposcopy may be indicated for post-treatment assessment.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Colposcopic findings vary with physiology and age:</p>
+<ul class="clinical-list"><li>Normal findings: mature squamous epithelium (smooth, pink), atrophic squamous epithelium (pale, thin, fragile), columnar/ectopy (red, granular, villous), metaplastic squamous epithelium (appears as a transformation zone), Nabothian cysts (mucus-filled retention cysts), crypt openings, and deciduosis in pregnancy.</li><li>Ectropion/ectopy: red granular appearance on the ectocervix due to oestrogen-driven columnar eversion; common at puberty, pregnancy and with combined oral contraceptives. It is physiological, not dysplasia.</li><li>Immature metaplasia: may acetowhiten and be iodine-negative and can visually mimic dysplasia; biopsy is needed when concerning features or high risk.</li><li>Acetowhite change: high-grade lesions show dense, opaque, rapidly appearing, well-demarcated, persistent whitening; low-grade changes are thin, translucent, faint or poorly demarcated.</li><li>Vascular patterns: punctation and mosaic, fine in low-grade/metaplasia; coarse with dilated vessels and wide intercapillary distance in high-grade disease; atypical/fragile vessels raise invasion concern.</li><li>Iodine uptake: mature glycogenated squamous epithelium stains mahogany-brown; columnar epithelium, immature metaplasia, atrophy, inflammation and dysplasia remain yellow/mustard (iodine-negative).</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Features suspicious for invasive cancer:</p>
+<ul class="clinical-list"><li>Atypical or fragile vessels.</li><li>Irregular or exophytic surface.</li><li>Ulceration.</li><li>Necrosis.</li><li>Gross tumour.</li><li>Contact bleeding (source lists contact bleeding as an invasion red flag in the Swede score discussion). These findings override any colposcopic score and mandate directed biopsy and specialist referral; ablation is inappropriate.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Age- and population-specific presentation:</p>
+<ul class="clinical-list"><li>Younger women (&lt;25 years): higher prevalence of transient HPV and immature metaplasia; colposcopy less specific; conservative management.</li><li>Pregnant women: prominent ectropion and deciduosis; colposcopy is safe but ECC is unacceptable and treatment is deferred unless invasion is suspected.</li><li>Postmenopausal women: SCJ recedes; atrophy; Type 3 TZ common; colposcopy often inadequate, requiring endocervical assessment/excision by risk.</li><li>Immunosuppressed/HIV-positive women: higher risk of extensive or multifocal disease and recurrence; dedicated pathways.</li><li>Women with prior treatment: scarring/stenosis may obscure the TZ; ECC recommended when indicated.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Emergency warning signs:</p>
+<ul class="clinical-list"><li>Heavy vaginal bleeding with haemodynamic instability.</li><li>Severe pain/fever with suspected pelvic infection or pyometra.</li><li>Visible necrotic/exophytic cervical mass with bleeding - urgent biopsy and oncology referral.</li><li>In pregnancy, any suspicious lesion requires careful directed biopsy to exclude invasive cancer; do not delay cancer diagnosis.</li></ul>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Diagnosis in colposcopy is based on structured visual assessment plus histological sampling. No visual impression or score is a substitute for biopsy.</p>
+<h3>A. WHEN TO PERFORM COLPOSCOPY (INDICATIONS)</h3>
+<ul class="clinical-list"><li>Immediate CIN3+ risk &gt;=4% by ASCCP 2019 risk estimates (current + prior results).</li><li>HPV-positive screening result with abnormal cytology or high-risk genotype (e.g. HPV16/18) per programme algorithm.</li><li>Persistent HPV/cytology abnormality.</li><li>Positive p16/Ki-67 dual-stain cytology (triage).</li><li>Symptoms/signs suggestive of cervical neoplasia (postcoital bleeding, suspicious visible lesion).</li><li>Follow-up after treatment of HSIL per programme.</li><li>WHO 2026 genotype risk groups: Group 1a/1b/1c priority for treatment/colposcopy; Group 1d triage per capacity.</li></ul>
+<h3>B. HISTORY</h3>
+<ul class="clinical-list"><li>Screening history: HPV genotype, cytology results, prior biopsies, prior treatment (LLETZ/LEEP/ablation), prior colposcopy.</li><li>Symptoms: postcoital/intermenstrual/postmenopausal bleeding, discharge, pelvic pain.</li><li>Obstetric status: pregnancy, fertility wishes, parity.</li><li>Immunosuppression/HIV status, smoking history, vaccination status.</li><li>Allergies and anticoagulants.</li></ul>
+<h3>C. EXAMINATION</h3>
+<ul class="clinical-list"><li>General and abdominal examination; assess for anaemia, cachexia, distant disease if cancer suspected.</li><li>Speculum examination: inspect cervix, vaginal fornices and lower genital tract for lesion, ulceration, bleeding, discharge; note clock position.</li><li>Bimanual/rectovaginal examination if invasive cancer suspected.</li><li>During colposcopy: clear mucus/blood with saline; inspect whole lower genital tract including vagina; identify SCJ and TZ.</li></ul>
+<h3>D. COLPOSCOPIC EXAMINATION SEQUENCE</h3>
+<ol class="clinical-list"><li>Prepare - review indication, HPV genotype, cytology and history; obtain consent; prepare speculum and equipment.</li><li>Inspect - clear mucus/blood with saline; examine cervix, fornices and visible lower genital tract.</li><li>Assess - record adequacy, SCJ visibility and TZ type; apply green filter to study vascular pattern (punctation/mosaic).</li><li>Apply acetic acid 3-5% (freshly prepared) to the cervix; reassess after approximately one minute; note density, margin, persistence and extent of acetowhitening; inspect the entire TZ and upper lesion margin.</li><li>Apply Lugol iodine (Schiller test); record mahogany-brown uptake vs yellow/patchy non-uptake; remember non-uptake is nonspecific.</li><li>Sample - map the lesion (clock-face, quadrants, percentage of cervix, inside/outside TZ); perform directed biopsies from acetowhite areas; take ECC when indicated and not pregnant.</li></ol>
+<h3>E. BIOPSY AND SAMPLING RULES</h3>
+<ul class="clinical-list"><li>Targeted biopsy: at least 2 and up to 4 directed biopsies from all acetowhite areas in patients not in the lowest-risk group.</li><li>Lowest-risk group (less than HSIL cytology, no HPV16/18, completely normal colposcopic impression, fully visualised SCJ): random biopsy not recommended.</li><li>Sample the most severe-looking area(s); if multiple lesions, sample each or the most abnormal.</li><li>If colposcopy is inadequate (Type 3 TZ) or there is suspicion of glandular disease/invasion, endocervical assessment or excisional evaluation may be required.</li><li>If colposcopic impression is normal but risk is high/SCJ not fully visualised, do not discharge based on visual appearance alone.</li><li>Endocervical curettage (ECC) indications <span class="badge badge-slate">[SOURCE NOTE]</span>:</li><li>High-grade cytology (HSIL, ASC-H, AGC/carcinoma) or HPV16/18;</li><li>Positive p16/Ki-67 dual stain;</li><li>Prior precancer treatment;</li><li>CIN2 observation;</li><li>Unvisualised SCJ. ECC is preferred at age &gt;=40 years and is unacceptable in pregnancy.</li><li>Directed biopsy may be considered in pregnancy when indicated; ECC must not be done.</li><li>If suspected invasive cancer: biopsy/diagnostic excision and urgent gynaecological oncology referral; do not ablate.</li></ul>
+<h3>F. DIAGNOSTIC SCORING - USE AND LIMITS</h3>
+<ul class="clinical-list"><li>Reid Colposcopic Index (4 parameters; 0-8) and Swede score (5 parameters including lesion size; 0-10) can be recorded to standardise assessment and guide biopsy site.</li><li>Neither score establishes histological diagnosis or justifies treatment without biopsy/risk context.</li><li>A high score raises suspicion for CIN2/3; a low score does not override high-risk history (unvisualised TZ, high-grade cytology, HPV16/18, suspected invasion).</li></ul>
+<h3>G. DIFFERENTIAL DIAGNOSIS AND DIAGNOSTIC PITFALLS</h3>
+<ul class="clinical-list"><li>Immature squamous metaplasia - may acetowhiten and be iodine-negative; should not be labelled dysplasia on visual appearance alone.</li><li>Atrophy - pale, fragile, iodine-negative; may acetowhiten; common in postmenopausal women.</li><li>Inflammation/cervicitis - erythema, discharge, acetowhitening; re-examine after treatment if needed.</li><li>Cervical ectropion - normal physiological columnar epithelium, red and granular; not CIN.</li><li>Nabothian cysts and crypt openings - normal variants.</li><li>Condyloma, polyp, endometriosis, deciduosis in pregnancy - miscellaneous findings.</li><li>Invasive carcinoma - must be excluded with biopsy when suspicious features present.</li><li>Glandular abnormality (AGC/AIS) - dedicated pathway; colposcopy may be less revealing; endocervical sampling/excision required; ECC preferred age &gt;=40, not in pregnancy.</li><li>Diagnostic pitfalls:</li><li>Calling a Type 2 TZ a Type 3 (Type 2 remains fully visible).</li><li>Using SCJ visibility and TZ type as if they were the same report element.</li><li>Diagnosing CIN from iodine-negative area alone.</li><li>Believing a high RCI or Swede score replaces biopsy.</li><li>Adding lesion size to classic Reid index instead of Swede score.</li><li>Ablating a lesion with atypical vessels, ulceration, necrosis or exophytic growth.</li><li>Omitting ECC when high-grade cytology or HPV16/18 coexists with a modest ectocervical impression.</li><li>Performing ECC during pregnancy - unacceptable.</li><li>Letting a negative colposcopic impression neutralise a high-risk HPV/cytology history.</li><li>Treating WHO genotype groups as individual histological diagnoses rather than programme pathways.</li><li>Omitting examination adequacy from the report.</li><li>Recording only the lesion and not its clock position, quadrants and relationship to TZ.</li><li>Labelling metaplasia or atrophy as CIN because it acetowhitens.</li></ul>
+<h3>H. DIAGNOSTIC APPROACH SUMMARY</h3>
+<ol class="clinical-list"><li>Identify indication and calculate immediate CIN3+ risk.</li><li>Confirm not pregnant when considering expedited treatment/ECC.</li><li>Perform systematic colposcopy: adequacy, SCJ visibility, TZ type, green filter, acetic acid 3-5% (assess at ~1 minute), Lugol iodine.</li><li>Map lesion and grade features (Grade 1/minor vs Grade 2/major vs suspicious invasion).</li><li>If not lowest risk: at least 2, up to 4 targeted biopsies from all acetowhite areas; ECC for indications listed above; avoid ECC in pregnancy.</li><li>If lowest risk: no random biopsy; manage per 5-year risk/ surveillance.</li><li>Histology decides diagnosis and grade; refer suspected invasion for biopsy/excision and gynaecological oncology.</li><li>Document all findings, scoring if used, and plan.</li></ol>
+<h3>08.1 Classification, grading and staging</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Colposcopy has no TNM/FIGO stage. Its classifications are descriptive and semi-quantitative. Five frameworks appear in this module and must not be mixed: (1) Anatomical landmarks (original SCJ, new SCJ, TZ). (2) IFCPC 2011 TZ Types 1, 2 and 3. (3) IFCPC colposcopic findings grading (normal; Grade 1/minor; Grade 2/major; suspicious for invasion; miscellaneous) plus adequacy and SCJ visibility. (4) Semi-quantitative scores: Reid Colposcopic Index (4 criteria, 0-8) and Swede score (5 criteria including lesion size, 0-10). (5) ASCCP 2019 immediate CIN3+ risk bands and WHO 2026 HPV genotyping risk groups - programme/risk-management categories, not histological grades.</p>
+<h3>A. ANATOMICAL LANDMARKS</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+-------------------------------------------------------------+----------------------------------------------------------------------+
+| Landmark             | Definition                                                  | Behaviour and clinical relevance                                     |
++----------------------+-------------------------------------------------------------+----------------------------------------------------------------------+
+| Original SCJ         | Developmental junction between original ectocervical        | Relatively stable anatomical landmark; marks the outer boundary of  |
+|                      | squamous and endocervical columnar epithelium (formed in    | the TZ.                                                              |
+|                      | fetal life)                                                 |                                                                      |
++----------------------+-------------------------------------------------------------+----------------------------------------------------------------------+
+| New SCJ              | Junction between metaplastic squamous epithelium and        | Moves with squamous metaplasia and hormonal state; recedes into the |
+|                      | residual columnar epithelium                                | canal with age/menopause.                                            |
++----------------------+-------------------------------------------------------------+----------------------------------------------------------------------+
+| Transformation zone  | Region between the original and new SCJ                     | Site of most cervical precancers and the great majority of cervical |
+| (TZ)                 |                                                             | cancers; target of colposcopy.                                       |
++----------------------+-------------------------------------------------------------+----------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Golden rule: original SCJ = original squamocolumnar boundary; new SCJ = advancing metaplastic front; the TZ is the tissue between them. The SCJ is the inner margin of the TZ, not a synonym for it - reports must state both SCJ visibility and TZ type.</p>
+<h3>B. IFCPC TRANSFORMATION-ZONE CLASSIFICATION (2011)</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+---------------------------------------------+----------------------------------------+---------------------------------------------------------------------+
+| IFCPC TZ type        | Location                                    | Visibility of upper limit              | Clinical implication                                                |
++----------------------+---------------------------------------------+----------------------------------------+---------------------------------------------------------------------+
+| Type 1               | Entirely ectocervical                       | Fully visible; no endocervical          | Whole TZ assessable; directed biopsy and, if other criteria met,   |
+|                      |                                             | component                              | ablation may be appropriate.                                        |
++----------------------+---------------------------------------------+----------------------------------------+---------------------------------------------------------------------+
+| Type 2               | Partial or complete endocervical component  | Fully visible with the colposcope       | Endocervical extension assessable; ablation possible only if       |
+|                      |                                             |                                        | entirely seen and non-invasive.                                     |
++----------------------+---------------------------------------------+----------------------------------------+---------------------------------------------------------------------+
+| Type 3               | Partial or complete endocervical component  | Upper limit not fully visible           | Occult canal disease possible; endocervical assessment or excision  |
+|                      |                                             |                                        | by risk; ablation usually inappropriate.                            |
++----------------------+---------------------------------------------+----------------------------------------+---------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Key rules:</p>
+<ul class="clinical-list"><li>The classification grades the TZ by whether its upper limit can be seen, not simply by whether it lies in the canal.</li><li>Type 2 is endocervical but fully visible; Type 3 is endocervical and NOT fully visible. Visibility, not location alone, defines the type.</li><li>Type 3 TZ is the commonest reason a colposcopic examination is inadequate in a postmenopausal woman.</li><li>Reporting variables - examination adequacy, SCJ visibility (complete, partial or not visible) and TZ type - are recorded separately.</li><li>Standardised TZ typing reduces inconsistent descriptions between colposcopists and improves audit.</li></ul>
+<h3>C. IFCPC COLPOSCOPIC REPORTING FRAMEWORK</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> General assessment:</p>
+<ul class="clinical-list"><li>State whether examination is adequate or inadequate.</li><li>If inadequate, state why - bleeding, inflammation, scarring, atrophy, stenosis or other cause.</li><li>An inadequate examination is a distinct finding, not a normal one.</li></ul>
+<p>SCJ and TZ:</p>
+<ul class="clinical-list"><li>SCJ visibility: complete, partial or not visible.</li><li>TZ type: 1, 2 or 3.</li></ul>
+<p>Normal findings:</p>
+<ul class="clinical-list"><li>Mature squamous epithelium, atrophic squamous epithelium, columnar/ ectopy, metaplastic squamous epithelium, Nabothian cysts, crypt openings, deciduosis in pregnancy.</li></ul>
+<p>Abnormal findings:</p>
+<ul class="clinical-list"><li>Record clock-face position, quadrants involved, percentage of cervix covered, and whether the lesion lies inside or outside the TZ.</li></ul>
+<p>Grade 1 / minor findings:</p>
+<ul class="clinical-list"><li>Thin acetowhite epithelium, fine mosaic, fine punctation, irregular or geographic borders.</li></ul>
+<p>Grade 2 / major findings:</p>
+<ul class="clinical-list"><li>Dense acetowhite epithelium, coarse mosaic or punctation, sharp borders, inner border sign, ridge sign, cuffed gland openings.</li></ul>
+<p>Suspicious for invasion:</p>
+<ul class="clinical-list"><li>Atypical or fragile vessels, irregular or exophytic surface, ulceration, necrosis, gross tumour.</li></ul>
+<p>Miscellaneous findings:</p>
+<ul class="clinical-list"><li>Condyloma, polyp, inflammation, stenosis, congenital anomaly, post-treatment change, endometriosis.</li></ul>
+<p>Photography:</p>
+<ul class="clinical-list"><li>Digital images aid comparison and audit but require consent, secure storage and privacy safeguards.</li></ul>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+-----------------------------------------------------------------------------------------------+---------------------------------------------------------------------+
+| Category             | Colposcopic features                                                                          | Interpretation                                                      |
++----------------------+-----------------------------------------------------------------------------------------------+---------------------------------------------------------------------+
+| Grade 1 / minor      | Thin or translucent acetowhite epithelium; fine mosaic/punctation; irregular/geographic border| Lower probability of high-grade disease; biopsy decision still      |
+|                      |                                                                                               | depends on overall risk.                                            |
++----------------------+-----------------------------------------------------------------------------------------------+---------------------------------------------------------------------+
+| Grade 2 / major      | Dense opaque acetowhite; coarse mosaic/punctation; sharp border; inner border or ridge sign;  | Higher suspicion for HSIL/CIN2+; directed biopsy required.          |
+|                      | cuffed gland openings                                                                         |                                                                     |
++----------------------+-----------------------------------------------------------------------------------------------+---------------------------------------------------------------------+
+| Suspicious invasion  | Atypical/fragile vessels; irregular or exophytic surface; ulceration; necrosis; gross tumour | Biopsy and cancer-pathway referral; ablation is inappropriate.      |
++----------------------+-----------------------------------------------------------------------------------------------+---------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Golden rule: Grade 1 is thin, fine and geographic; Grade 2 is dense, coarse and sharply bordered - the descriptors move together. Atypia of vessels, ulceration, necrosis or an exophytic mass overrides any colposcopic score and mandates biopsy and referral.</p>
+<h3>D. REID COLPOSCOPIC INDEX (RCI) - FOUR PARAMETERS, 0-8</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Four criteria - margin/surface, colour, vessels and iodine uptake - each scored 0, 1 or 2, giving a total from 0 to 8 that estimates the probability of high-grade disease.</p>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+----------------------------------------------------------------------+--------------------------------------------------------------+-------------------------------------------------------------------------------+
+| RCI criterion        | 0 points                                                             | 1 point                                                      | 2 points                                                                      |
++----------------------+----------------------------------------------------------------------+--------------------------------------------------------------+-------------------------------------------------------------------------------+
+| Margin / surface     | Condylomatous/micropapillary, indistinct or geographic border        | Regular lesion with smooth, clearly defined outline          | Rolled/peeling edge or sharp internal border                                  |
++----------------------+----------------------------------------------------------------------+--------------------------------------------------------------+-------------------------------------------------------------------------------+
+| Colour               | Shiny snow-white, faint or transient whitening                       | Intermediate off-white or grey-white                         | Dull, dense, oyster-grey, opaque persistent white                             |
++----------------------+----------------------------------------------------------------------+--------------------------------------------------------------+-------------------------------------------------------------------------------+
+| Vessels              | Fine regular vessels, fine punctation or mosaic                      | No clearly visible surface vessels                           | Coarse punctation/mosaic, dilated vessels, wide intercapillary distance      |
++----------------------+----------------------------------------------------------------------+--------------------------------------------------------------+-------------------------------------------------------------------------------+
+| Iodine uptake        | Uniform mahogany-brown or clearly low-grade non-uptake               | Partial, patchy or variegated uptake                         | Distinct mustard-yellow non-uptake with other high-grade features             |
++----------------------+----------------------------------------------------------------------+--------------------------------------------------------------+-------------------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Interpretation and rules:</p>
+<ul class="clinical-list"><li>Total 0-8; teaching bands are 0-2 low grade, 3-5 intermediate, 6-8 high grade, though published tables vary slightly.</li><li>Lesion size is NOT a Reid parameter; adding it is what distinguishes the Swede score from the classic Reid index.</li><li>A higher score raises the probability of CIN2/3 and helps choose which area to biopsy, but histology remains decisive.</li><li>A low RCI must not overrule a high-risk history (unvisualised TZ, high-grade glandular result, HPV16/18 positivity or lesion suspicious for invasion); the score is an aid, not a verdict.</li></ul>
+<h3>E. SWEDE SCORE - FIVE PARAMETERS, 0-10</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The Swede score extends the Reid concept by adding lesion size, producing a five-parameter, 0-10 scale. Designed for training and standardised communication; most useful for deciding which lesion to biopsy - never for deciding treatment on its own.</p>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+--------------------------------------------------------------+--------------------------------------------------------------+--------------------------------------------------------------+
+| Swede parameter      | 0 points                                                     | 1 point                                                      | 2 points                                                     |
++----------------------+--------------------------------------------------------------+--------------------------------------------------------------+--------------------------------------------------------------+
+| Acetowhite density   | None/transparent                                             | Thin milky or shady                                          | Distinct dense opaque stearin-like white                     |
++----------------------+--------------------------------------------------------------+--------------------------------------------------------------+--------------------------------------------------------------+
+| Margin / surface     | No clear or diffuse margin                                   | Sharp but irregular, jagged or geographic with satellites    | Sharp even border with surface-level difference or cuffing   |
++----------------------+--------------------------------------------------------------+--------------------------------------------------------------+--------------------------------------------------------------+
+| Vessels              | Fine regular vessels                                         | Vessels absent/not visible                                   | Coarse or atypical vessels                                   |
++----------------------+--------------------------------------------------------------+--------------------------------------------------------------+--------------------------------------------------------------+
+| Lesion size          | &lt;5 mm                                                        | 5-15 mm or about two quadrants                               | &gt;15 mm, three to four quadrants, or undefined endocervical extent |
++----------------------+--------------------------------------------------------------+--------------------------------------------------------------+--------------------------------------------------------------+
+| Iodine               | Brown staining                                               | Faint or patchy yellow                                       | Distinct yellow non-staining area                            |
++----------------------+--------------------------------------------------------------+--------------------------------------------------------------+--------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Interpretation and rules:</p>
+<ul class="clinical-list"><li>Total 0-10; IARC teaching bands: 0-4 normal/CIN1; 5-6 CIN2/CIN3; 7-10 CIN3/suspected cancer.</li><li>Swede adds lesion size and uses a different vascular convention: absent vessels score 1, coarse/atypical vessels score 2.</li><li>Decision limits: age, HPV/cytology risk, TZ visibility, pregnancy, lesion location and suspicion of invasion remain essential alongside the score.</li><li>Invasion red flags: atypical/fragile vessels, contact bleeding, irregular or exophytic surface, ulceration, necrosis, gross tumour - require biopsy and referral.</li><li>A high Swede score (e.g. 7-10) raises suspicion of CIN3/cancer but cannot confirm it; suspicious invasion still requires directed biopsy and specialist referral, not ablation.</li></ul>
+<h3>F. REID INDEX VS SWEDE SCORE - COMPARISON</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------------+-------------------------------------------------------+---------------------------------------------------------------+
+| Feature                    | Reid Colposcopic Index                                | Swede score                                                   |
++----------------------------+-------------------------------------------------------+---------------------------------------------------------------+
+| Criteria                   | Margin/surface, colour, vessels, iodine              | Acetowhite density, margin/surface, vessels, lesion size,     |
+|                            |                                                       | iodine                                                        |
++----------------------------+-------------------------------------------------------+---------------------------------------------------------------+
+| Number of parameters       | 4                                                     | 5                                                             |
++----------------------------+-------------------------------------------------------+---------------------------------------------------------------+
+| Maximum score              | 8                                                     | 10                                                            |
++----------------------------+-------------------------------------------------------+---------------------------------------------------------------+
+| Lesion size                | Not included                                          | Included (0 = &lt;5 mm; 1 = 5-15 mm; 2 = &gt;15 mm or undefined     |
+|                            |                                                       | endocervical extent)                                          |
++----------------------------+-------------------------------------------------------+---------------------------------------------------------------+
+| Teaching bands             | 0-2 low grade; 3-5 intermediate; 6-8 high grade       | 0-4 normal/CIN1; 5-6 CIN2/CIN3; 7-10 CIN3/suspected cancer   |
++----------------------------+-------------------------------------------------------+---------------------------------------------------------------+
+| Vascular convention        | 0 = fine regular; 1 = no clearly visible surface       | 0 = fine regular; 1 = absent/not visible; 2 = coarse or       |
+|                            | vessels; 2 = coarse punctation/mosaic with dilated     | atypical vessels                                              |
+|                            | vessels and wide intercapillary distance               |                                                               |
++----------------------------+-------------------------------------------------------+---------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Golden rules: RCI = margin + colour + vessels + iodine; four parameters each 0-2, maximum 8; lesion size is not included. Swede = Reid + lesion size, with five parameters and maximum 10; in the IARC Swede table, absent vessels score 1 and coarse/atypical vessels score 2 - a different convention from Reid. Neither score is a histological diagnosis or a treatment justification on its own.</p>
+<h3>G. ASCCP 2019 IMMEDIATE CIN3+ RISK THRESHOLDS</h3>
+<pre class="diagram" aria-label="Clinical diagram">+---------------------------+-----------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| Immediate CIN3+ risk      | ASCCP action                                        | Comment                                                                                              |
++---------------------------+-----------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| &lt;4%                       | No colposcopy threshold; use 5-year CIN3+ risk      | 1-year surveillance if 5-year risk &gt;=0.55%; 3-year if 0.15-&lt;0.55%; routine 5-year screening if       |
+|                           |                                                      | &lt;0.15%.                                                                                              |
++---------------------------+-----------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 4% to &lt;25%                | Colposcopy with biopsy                              | Standard diagnostic band; sample all acetowhite areas.                                               |
++---------------------------+-----------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 25% to &lt;60%               | Expedited treatment OR colposcopy/biopsy            | Either acceptable in selected non-pregnant patients aged &gt;=25 years.                                 |
++---------------------------+-----------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| &gt;=60%                      | Expedited treatment preferred                       | After counselling; not during pregnancy.                                                             |
++---------------------------+-----------------------------------------------------+------------------------------------------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Risk-based colposcopy rules:</p>
+<ul class="clinical-list"><li>Current and prior results (HPV/cytology, histology, treatment history) are combined to estimate immediate CIN3+ risk. The estimate - not a cytology label alone - selects colposcopy, biopsy, treatment or surveillance.</li><li>Colposcopy threshold: immediate CIN3+ risk &gt;=4%.</li><li>Expedited-treatment window: 25% to &lt;60% immediate risk makes treatment or colposcopy/biopsy acceptable; &gt;=60% makes expedited treatment preferred.</li><li>Low-risk branch (immediate risk &lt;4%) is managed by 5-year CIN3+ risk: 1-year surveillance at &gt;=0.55%; 3-year at 0.15-0.55%; routine 5-year screening below 0.15%.</li><li>Targeted biopsy: take at least 2 and up to 4 directed biopsies from all acetowhite areas when the patient is not in the lowest-risk group.</li><li>Lowest-risk group: less than HSIL cytology, no HPV16/18, a completely normal colposcopic impression and a fully visualised SCJ; random biopsy is not recommended.</li><li>Negative impression: a normal-looking ectocervix does not exclude endocervical disease when the SCJ is not fully visible or the screening history is high risk.</li><li>Special populations: pregnancy, age &lt;25, immunosuppression, prior treatment, glandular abnormality and suspected cancer follow dedicated pathways; never use expedited treatment in pregnancy.</li><li>Documentation: record adequacy, SCJ visibility, TZ type, lesion site and extent, impression and the sampling performed.</li></ul>
+<h3>H. WHO 2026 HPV GENOTYPING RISK GROUPS (CONTEXT FOR COLPOSCOPY REFERRAL)</h3>
+<pre class="diagram" aria-label="Clinical diagram">+------------------+------------------------------------------------+---------------------------------------------------------------------+
+| Group            | HPV types                                      | Clinical management concept                                         |
++------------------+------------------------------------------------+---------------------------------------------------------------------+
+| Group 1a         | HPV 16                                         | Highest risk; priority for immediate treatment/colposcopy.          |
++------------------+------------------------------------------------+---------------------------------------------------------------------+
+| Group 1b         | HPV 18, HPV 45                                 | High risk; strong association with adenocarcinoma (HPV 18/45).      |
++------------------+------------------------------------------------+---------------------------------------------------------------------+
+| Group 1c         | HPV 31, 33, 35, 52, 58                        | Intermediate-high risk; treat or triage based on capacity.          |
++------------------+------------------------------------------------+---------------------------------------------------------------------+
+| Group 1d         | HPV 39, 51, 56, 59                             | Lower relative risk among carcinogenic types; candidate for triage |
+|                  |                                                | or return to routine screening.                                     |
++------------------+------------------------------------------------+---------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> WHO 2026 operational rules:</p>
+<ul class="clinical-list"><li>High follow-up capacity: &gt;=60% completion at every step of the care continuum (screening follow-up, triage/treatment, post-treatment follow-up).</li><li>Low follow-up capacity: &lt;60% completion at any step (&gt;=40% loss to follow-up).</li><li>High capacity + adequate ablation: extended or limited genotyping to risk-stratify treatment (treat 1a/1b/1c; triage 1d).</li><li>Low capacity: simpler screen-and-treat (treat all carcinogenic HPV-positive women, or treat 1a/1b directly) to minimise loss to follow-up.</li><li>WLHIV: start primary HPV DNA screening at age 25, every 3-5 years; extended genotyping is NOT specifically recommended for WLHIV because evidence is unassessed.</li><li>WHO genotype groups are programme risk categories, not individual histological diagnoses.</li></ul>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<h3>A. INITIAL / BASIC INVESTIGATIONS</h3>
+<ul class="clinical-list"><li>Pregnancy test before colposcopy, expedited treatment or ECC <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>.</li><li>HIV test where status unknown/risk factors present; immunosuppression changes risk and pathway <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>.</li><li>Full blood count if abnormal bleeding/anaemia <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>.</li><li>The source module does not specify a laboratory panel; colposcopy is a visual examination.</li></ul>
+<h3>B. SPECIFIC LABORATORY TESTS - SCREENING / TRIAGE</h3>
+<ul class="clinical-list"><li>HPV DNA testing with genotyping: no genotyping, limited (16/18 +/-45), extended (16, 18/45 separately plus risk groups), or full (each type individually).</li><li>WHO 2026 risk groups: 1a = 16; 1b = 18/45; 1c = 31/33/35/52/58; 1d = 39/51/56/59.</li><li>Cytology (Pap): Bethesda categories - NILM, ASC-US, LSIL, ASC-H, HSIL, AGC, carcinoma; source explicitly mentions HSIL, ASC-H, ASC-US/HPV16+ as high-risk cytology.</li><li>p16/Ki-67 dual-stain cytology - liquid cytology triage assay detecting co-expression of p16 and Ki-67 in same single cell; positive result indicates deregulated cell cycle and is an indication for colposcopy/ endocervical assessment per programme.</li></ul>
+<h3>C. CONFIRMATORY TESTS - COLPOSCOPY AND HISTOLOGY</h3>
+<ul class="clinical-list"><li>Colposcopy with directed biopsy is the principal diagnostic procedure.</li><li>Histological examination of biopsy (or excisional specimen) establishes diagnosis and grade (LSIL/HSIL with CIN qualifier under LAST 2012).</li><li>p16 IHC on tissue may be used by pathologists for equivocal CIN 2/mimics (see dedicated module); it is not part of the colposcopic examination.</li><li>Endocervical curettage (ECC) - cellular/histological sample of the endocervical canal; recommended for high-grade cytology, HPV16/18, positive p16/Ki-67 dual stain, prior treatment, CIN2 observation and unvisualised SCJ; preferred at age &gt;=40 years; unacceptable in pregnancy.</li></ul>
+<h3>D. IMAGING</h3>
+<ul class="clinical-list"><li>No routine imaging for colposcopy or CIN.</li><li>Pelvic MRI and CT/PET are used if invasive cervical cancer is suspected/ diagnosed, for local staging and distant metastases - not detailed in the source.</li><li>Colposcopic photography is a visual record, not imaging in the radiological sense; requires consent, secure storage and privacy safeguards.</li></ul>
+<h3>E. HISTOPATHOLOGY / CYTOLOGY</h3>
+<ul class="clinical-list"><li>H&amp;E biopsy report: LAST 2012 terminology (LSIL vs HSIL) with CIN grade qualifier if included; note biopsy site and adequacy.</li><li>Excisional specimens: assess transformation zone, margins, degree of abnormality and occult invasion.</li><li>p16 IHC (when indicated): block-positive pattern supports HSIL only if H&amp;E morphology compatible; never upgrade unequivocal CIN 1 based on p16.</li><li>Cytology is a screening/triage test; histology is diagnostic.</li></ul>
+<h3>F. MOLECULAR / GENETIC</h3>
+<ul class="clinical-list"><li>HPV DNA genotyping (WHO 2026) - identifies genotype/risk group; used for screening/triage and programme management; does not localise or grade a lesion.</li><li>p16/Ki-67 dual-stain cytology - protein biomarker of cell-cycle deregulation; distinct from tissue p16 IHC.</li><li>Host methylation biomarkers are discussed in the cervical precancer epigenetics module; not part of routine colposcopy in this module.</li><li>No germline genetic testing is indicated for colposcopy unless a hereditary syndrome is suspected (not in this source).</li></ul>
+<h3>G. FETAL INVESTIGATIONS</h3>
+<ul class="clinical-list"><li>Not applicable to colposcopy in non-pregnant women. In pregnancy, obstetric assessment is determined by gestational age and indications (e.g. fetal heart rate/ultrasound when clinically indicated); colposcopy does not require fetal monitoring. ECC is unacceptable in pregnancy.</li></ul>
+<h3>H. MONITORING / FOLLOW-UP INVESTIGATIONS</h3>
+<ul class="clinical-list"><li>Follow-up after colposcopy/biopsy depends on histology and risk:</li><li>Lowest-risk/normal colposcopy: 5-year CIN3+ risk-based surveillance (1-year if 5-year risk &gt;=0.55%; 3-year if 0.15-&lt;0.55%; routine 5-year screening if &lt;0.15%).</li><li>LSIL/CIN 1 or observation of CIN 2: HPV/cytology surveillance per programme; source does not give exact intervals.</li><li>Post-treatment: HPV-based test of cure per national programme (WHO 2026 includes post-treatment follow-up in capacity definition).</li><li>Repeat colposcopy if symptoms persist, cytology/HPV remains abnormal or invasion suspected.</li><li>WHO 2026 follow-up capacity measured at every step; &gt;=60% completion required for high capacity.</li></ul>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<h3>10.1 GENERAL PRINCIPLES OF COLPOSCOPY-ASSESSED MANAGEMENT</h3>
+<ul class="clinical-list"><li>Colposcopy is a diagnostic examination; treatment decisions follow histological confirmation (directed biopsy or excisional specimen) unless expedited treatment is used in a strictly selected non-pregnant patient aged &gt;=25 years with high immediate CIN3+ risk.</li><li>Management is risk-based: integrate current HPV genotype/cytology, prior screening/histology/treatment, age, pregnancy status, immune status, fertility wishes and colposcopic findings.</li><li>Never ablate a lesion suspicious for invasion (atypical/fragile vessels, ulceration, necrosis, exophytic growth, contact bleeding, gross tumour) or when the TZ/lesion is not fully visible.</li><li>Document findings with the IFCPC framework: adequacy, SCJ visibility, TZ type 1/2/3, lesion site/extent and relationship to TZ, grade (minor vs major), suspicion of invasion, sampling performed.</li><li>Treat according to histology and programme eligibility; avoid over-treatment of low-grade/metaplastic changes.</li></ul>
+<h3>10.2 MANAGEMENT BY ASCCP 2019 IMMEDIATE CIN3+ RISK</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Immediate CIN3+ risk &lt;4%: no colposcopy threshold met; manage by 5-year CIN3+ risk:</li><li>5-year risk &gt;=0.55% -&gt; 1-year surveillance;</li><li>5-year risk 0.15% to &lt;0.55% -&gt; 3-year surveillance;</li><li>5-year risk &lt;0.15% -&gt; routine 5-year screening.</li><li>Immediate CIN3+ risk 4% to &lt;25%: colposcopy with directed biopsy; sample all acetowhite areas (at least 2, up to 4 directed biopsies unless in the lowest-risk group).</li><li>Immediate CIN3+ risk 25% to &lt;60%: expedited treatment OR colposcopy with biopsy are both acceptable in selected non-pregnant patients aged &gt;=25 years after shared decision-making.</li><li>Immediate CIN3+ risk &gt;=60%: expedited treatment is preferred after counselling; never in pregnancy.</li><li>Lowest-risk group (&lt;HSIL cytology, no HPV16/18, completely normal colposcopic impression, fully visualised SCJ): random biopsy is not recommended; follow surveillance based on risk.</li><li>A negative colposcopic impression does not neutralise high-risk HPV/ cytology history or an unvisualised SCJ.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> What &quot;expedited treatment&quot; means in practice:</p>
+<ul class="clinical-list"><li>Immediate excisional/ablative treatment without preceding colposcopic biopsy, reserved for the highest-risk non-pregnant patients (immediate risk 25-&lt;60% acceptable; &gt;=60% preferred) where the probability of HSIL is high enough that delaying treatment for colposcopy is less safe. It still requires visual eligibility for ablation if ablation is chosen, and histological examination of excised tissue to exclude cancer. In pregnancy, expedited treatment is never used.</li></ul>
+<h3>10.3 MANAGEMENT BY IFCPC TRANSFORMATION-ZONE TYPE</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Type 1 TZ (entirely ectocervical, fully visible): full visual assessment usually permits directed biopsy and, if eligible, ablation.</li><li>Type 2 TZ (endocervical component but fully visible): endocervical extension can be assessed colposcopically; ablation may still be possible if the entire TZ/lesion is fully seen and non-invasive.</li><li>Type 3 TZ (endocervical component whose upper limit is not fully visible): an unvisualised upper margin may hide disease and usually precludes ablation; endocervical sampling or excision is required by risk. Type 3 is the commonest reason for inadequate colposcopy in postmenopausal women.</li></ul>
+<h3>10.4 MANAGEMENT BY COLPOSCOPIC IMPRESSION / GRADE</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Grade 1/minor (thin translucent acetowhite, fine mosaic/punctation, irregular/geographic borders): lower probability of high-grade disease; biopsy decision depends on overall risk. Do not treat on appearance alone.</li><li>Grade 2/major (dense opaque acetowhite, coarse mosaic/punctation, sharp borders, inner border sign, ridge sign, cuffed gland openings): higher suspicion for HSIL/CIN2+; directed biopsy required.</li><li>Suspicious for invasion (atypical/fragile vessels, irregular/exophytic surface, ulceration, necrosis, gross tumour): biopsy and cancer-pathway referral; ablation is inappropriate. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> After biopsy:</li><li>Normal/inflammation/immature metaplasia -&gt; manage cause and surveillance per risk; do not label as dysplasia.</li><li>LSIL/CIN 1 -&gt; observation unless high-risk features; avoid ablation.</li><li>HSIL/CIN 2 or CIN 3 -&gt; treatment per eligibility: ablation (thermal ablation/cryotherapy) only if fully eligible; otherwise LLETZ/LEEP or cone biopsy/excision or referral to gynaecological oncology. Excision provides histology and excludes invasion.</li><li>AIS/glandular abnormality -&gt; dedicated pathway; excision (cold-knife conization/LLETZ) for diagnosis and margins; ECC may be needed (avoid in pregnancy).</li></ul>
+<h3>10.5 ABLATION ELIGIBILITY / CONTRAINDICATIONS (COLPOSCOPIC CRITERIA)</h3>
+<p>[SOURCE NOTE from the related cervical precancer source; consistent with this module's principle that ablation is contraindicated for suspected invasion and for Type 3 TZ.] Ablation (thermal ablation or cryotherapy) eligible only if ALL of:</p>
+<ul class="clinical-list"><li>Entire transformation zone and upper limit of lesion fully visible;</li><li>Type 1 or Type 2 TZ (no endocervical extension beyond reach);</li><li>No suspicion of invasive or microinvasive carcinoma;</li><li>Lesion covers &lt;75% of the ectocervix and does not extend onto the vagina. If ineligible: LLETZ/LEEP or cone biopsy or referral to gynaecological oncology. Suspected invasive cancer must NEVER be ablated. Type 3 TZ is an absolute contraindication to ablation. Documentation before ablation: negative pregnancy test (where relevant), satisfactory colposcopy, histology confirming eligible lesion, informed consent.</li></ul>
+<h3>10.6 SAMPLING - TARGETED BIOPSY AND ENDOCERVICAL CURETTAGE</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Targeted biopsies: at least 2 and up to 4 directed biopsies from all acetowhite areas when the patient is not in the lowest-risk group.</li><li>Random biopsy is not recommended in the lowest-risk group.</li><li>Endocervical curettage (ECC) recommended for:</li><li>High-grade cytology (HSIL/ASC-H/AGC/carcinoma);</li><li>HPV16/18 positivity;</li><li>Positive p16/Ki-67 dual stain;</li><li>Prior precancer treatment;</li><li>CIN2 observation;</li><li>Unvisualised SCJ.</li><li>ECC is preferred at age &gt;=40 years.</li><li>ECC is unacceptable in pregnancy (risk to membranes/placenta and pregnancy loss); colposcopy-directed biopsy may still be considered when indicated.</li><li>ECC when high-grade cytology or HPV16/18 coexists with a modest ectocervical impression should not be omitted - occult canal disease is possible. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> ECC technique/notes: use a Kevorkian curette/endocervical curette to sample the endocervical canal circumferentially from the internal os outward; collect specimen separately, label and send in fixative. Complications: bleeding, pain/cramping, rare infection or perforation. Avoid in pregnancy. Endocervical sampling may also be done with an endocervical brush/cytobrush for cytology depending on local protocol.</li></ul>
+<h3>10.7 WHEN TO REFER TO GYNAECOLOGICAL ONCOLOGY</h3>
+<h3>[SOURCE NOTE/CLINICAL EXPLANATION]</h3>
+<ul class="clinical-list"><li>Suspicion of invasive or microinvasive carcinoma (atypical/fragile vessels, ulceration, necrosis, exophytic/gross tumour, contact bleeding, unvisualised upper margin with suspicious features).</li><li>Glandular abnormalities/suspected adenocarcinoma in situ or adenocarcinoma.</li><li>Histologically confirmed high-grade lesion not amenable to local treatment or with positive margins requiring further management.</li><li>Type 3 TZ where disease extends beyond visible field or ablation is contraindicated.</li><li>Immunosuppressed/HIV-positive patients with complex or recurrent disease.</li><li>Diagnostic excision/biopsy and staging; never ablate suspected cancer.</li></ul>
+<h3>10.8 SPECIAL POPULATIONS</h3>
+<ul class="clinical-list"><li>Pregnancy:</li><li>Dedicated pathway; never expedited treatment.</li><li>ECC is unacceptable.</li><li>Colposcopy with directed biopsy when needed to exclude invasion; treatment of CIN deferred until postpartum unless invasive cancer confirmed.</li><li>Ectropion and deciduosis are physiological; do not misinterpret.</li><li>Age &lt;25 years:</li><li>Dedicated pathway; lower threshold for observing minor changes; colposcopy may be less specific due to immature metaplasia; avoid expedited treatment.</li><li>Immunosuppression/HIV:</li><li>Dedicated pathway; higher risk of multifocal disease, persistence and recurrence; WHO 2026 WLHIV screening starts at age 25 every 3-5 years; extended genotyping not specifically recommended for WLHIV.</li><li>Prior treatment for CIN:</li><li>Scarring/stenosis may make colposcopy inadequate; ECC recommended if indicated; assess for residual/recurrent disease.</li><li>Glandular abnormality (AGC/AIS):</li><li>Dedicated pathway; endocervical assessment/excision; ECC may be required (not in pregnancy).</li><li>Suspected cancer:</li><li>Urgent biopsy/referral; avoid ablation; staging as indicated.</li><li>Postmenopausal women:</li><li>Atrophy, SCJ recession and Type 3 TZ common; consider endocervical sampling/excision; ECC preferred at age &gt;=40; topical oestrogen may improve visibility of atrophic epithelium [CLINICAL EXPLANATION, not source-specified].</li></ul>
+<h3>10.9 WHO 2026 GENOTYPING-BASED COLPOSCOPY PATHWAYS</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Determine follow-up capacity: high = &gt;=60% completion at EVERY step (screening follow-up, triage/treatment, post-treatment follow-up); low = &lt;60% at any step.</li><li>High-capacity and adequate ablation: extended or limited genotyping to risk-stratify treatment: treat Groups 1a/1b/1c and triage Group 1d (e.g. colposcopy/biopsy or return to routine screening per programme).</li><li>Low-capacity: simpler screen-and-treat strategies (treat all carcinogenic HPV-positive women or treat 1a/1b directly) to minimise loss to follow-up before colposcopy/treatment.</li><li>Women living with HIV: start primary HPV DNA screening at age 25 every 3-5 years; extended genotyping is NOT specifically recommended for WLHIV.</li><li>WHO genotype groups are programme pathways, not histological diagnoses.</li></ul>
+<h3>10.10 DOCUMENTATION AND COMMUNICATION</h3>
+<ul class="clinical-list"><li>Record: indication, consent, pregnancy status; adequacy (and reason if inadequate); SCJ visibility (complete/partial/not visible); TZ type (1/2/3); normal/abnormal findings; lesion clock-face position, quadrants, percentage of ectocervix, inside/outside TZ; Grade 1/minor vs Grade 2/major vs suspicious invasion; RCI and/or Swede score if used; biopsies and ECC performed; colposcopic impression; management plan and follow-up interval.</li><li>Give the patient written information about results, follow-up and warning symptoms.</li><li>Communicate with the screening programme to prevent loss to follow-up (WHO 2026 capacity).</li></ul>
+<h3>10.11 Complications and prognosis</h3>
+<h3>10.12 COMPLICATIONS OF COLPOSCOPY AND COLPOSCOPIC SAMPLING</h3>
+<p>[CLINICAL EXPLANATION; source does not list complication rates]</p>
+<ul class="clinical-list"><li>Discomfort, pelvic cramping, anxiety/embarrassment; vasovagal reaction.</li><li>Acetic acid: transient burning/stinging, irritation; allergic reaction is rare but possible.</li><li>Lugol iodine: stinging, brown staining of discharge/clothing/skin; iodine allergy/hypersensitivity is a contraindication.</li><li>Cervical biopsy: bleeding (usually minor; may require cautery/pressure), infection, pain; persistent bleeding is uncommon.</li><li>Endocervical curettage (ECC): cramping/pain, bleeding, infection, rarely cervical laceration, uterine perforation or Asherman/adhesions; in pregnancy it risks injury to membranes/placenta and pregnancy loss - hence unacceptable in pregnancy.</li><li>Iatrogenic infection, rarely toxic shock after instrumentation (rare).</li></ul>
+<h3>10.13 COMPLICATIONS OF MISSED OR INCORRECT DIAGNOSIS</h3>
+<ul class="clinical-list"><li>False-negative colposcopy: invasive or high-grade disease missed when the SCJ is not fully visualised (Type 3 TZ), lesion is endocervical, or impression is normal despite high-risk history.</li><li>Under-sampling: taking too few biopsies or missing acetowhite areas.</li><li>Overdiagnosis/overtreatment: labelling immature metaplasia, atrophy, inflammation or p16-positive CIN 1 as HSIL -&gt; unnecessary excision and obstetric harm.</li><li>Delayed cancer diagnosis if suspicious invasion features are not biopsied or ablation is performed on an invasive lesion - catastrophic.</li><li>Inadequate documentation leads to loss to follow-up and repeat investigations.</li></ul>
+<h3>10.14 COMPLICATIONS OF TREATMENT DECIDED AT COLPOSCOPY</h3>
+<h3><span class="badge badge-grey">[CLINICAL EXPLANATION]</span></h3>
+<ul class="clinical-list"><li>Ablation (thermal/cryotherapy): bleeding, discharge, pain, infection, cervical stenosis, incomplete ablation, missed endocervical disease, recurrence; contraindicated in Type 3 TZ/suspected invasion.</li><li>Excision (LLETZ/LEEP, cone): bleeding, infection, pain, cervical stenosis, cervical shortening, dysmenorrhoea/haematometra, preterm birth/PPROM risk in future pregnancy, positive margins/residual disease.</li><li>Referral delay or inappropriate ablation of suspected cancer: progression of invasive disease, loss of fertility, death.</li><li>Psychological: anxiety from abnormal results, fear of cancer/infertility.</li></ul>
+<h3>10.15 PROGNOSIS / OUTCOMES OF COLPOSCOPICALLY ASSESSED LESIONS</h3>
+<h3>[SOURCE NOTE/CLINICAL EXPLANATION]</h3>
+<ul class="clinical-list"><li>The colposcopic impression and scoring are not diagnoses; prognosis is determined by histology (LSIL/CIN 1 vs HSIL/CIN 2/3), HPV genotype, immune status and treatment completeness.</li><li>Adequate colposcopy with fully visualised SCJ and low-risk features has very low immediate CIN3+ risk; high-grade features require biopsy/ treatment.</li><li>Type 3 TZ carries risk of occult endocervical disease; prognosis depends on endocervical sampling/excision.</li><li>Pregnancy does not worsen CIN short-term; deferred treatment is safe when invasive cancer is excluded.</li><li>The source does not provide survival/recurrence percentages; no figures can therefore be quoted.</li><li>High-risk features (atypical vessels, ulceration, necrosis, exophytic growth) indicate possible invasive cancer and mandate urgent referral; prognosis depends on stage and treatment.</li></ul>
+<h3>10.16 PREVENTION OF COMPLICATIONS</h3>
+<ul class="clinical-list"><li>Ensure adequate colposcopy: clear mucus/blood, use green filter, inspect entire TZ and upper margin.</li><li>Use acetic acid 3-5% and assess after ~1 minute; do not rely on iodine alone.</li><li>Take 2-4 targeted biopsies from all acetowhite areas when not lowest risk; use ECC appropriately (not in pregnancy).</li><li>Suspected invasion -&gt; biopsy/referral, never ablation.</li><li>Document risk-based plan and follow-up; use screening recall systems to prevent loss to follow-up.</li><li>Share decision-making; avoid overtreatment in low-risk/young women and pregnancy.</li></ul>
+<h3>10.17 Follow-up and counselling</h3>
+<h3>10.18 FOLLOW-UP AFTER COLPOSCOPY</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>If immediate CIN3+ risk &lt;4%, use 5-year CIN3+ risk for surveillance:</li><li>&gt;=0.55%: 1-year surveillance;</li><li>0.15% to &lt;0.55%: 3-year surveillance;</li><li>&lt;0.15%: routine 5-year screening.</li><li>Lowest-risk group (less than HSIL cytology, no HPV16/18, completely normal colposcopy, fully visualised SCJ): random biopsy not recommended; continue surveillance based on risk.</li><li>Post-treatment follow-up is part of WHO 2026 follow-up-capacity definition; HPV-based test of cure per national programme is standard [CLINICAL EXPLANATION; exact interval not in source].</li><li>Repeat colposcopy if: persistent HPV abnormality, abnormal cytology, symptoms (postcoital/postmenopausal bleeding), inadequate initial examination, or suspicion of recurrent/residual disease.</li><li>ECC indications and pregnancy restriction: ECC preferred at age &gt;=40, unacceptable in pregnancy. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> After histology:</li><li>Normal/inflammation/metaplasia: manage underlying cause; routine screening per programme.</li><li>CIN 1/LSIL: observation with HPV/cytology follow-up; avoid treatment unless persistent/high-risk.</li><li>HSIL treated: follow-up for residual/recurrent disease and review margins/histology from excision.</li><li>Suspected/referred cancer: oncology follow-up and staging.</li></ul>
+<h3>10.19 COUNSELLING BEFORE AND DURING COLPOSCOPY</h3>
+<ul class="clinical-list"><li>Explain purpose: magnified examination of cervix after an abnormal screen/ symptom; not a diagnosis by itself.</li><li>Explain sequence: speculum, acetic acid (white areas), iodine (brown vs yellow), possible biopsies and ECC.</li><li>Warn about mild cramping, light bleeding/discharge after biopsy; when to seek help (heavy bleeding, fever, severe pain).</li><li>Explain that acetic acid/Lugol appearances are not diagnostic; biopsy is needed for diagnosis.</li><li>Discuss privacy/consent for photography; chaperone; respectful, trauma-informed care.</li></ul>
+<h3>10.20 COUNSELLING ON FINDINGS AND MANAGEMENT</h3>
+<ul class="clinical-list"><li>Normal colposcopy does not mean no risk if SCJ unseen/high-risk HPV - explain need for follow-up or ECC/excision.</li><li>Type 1/2 TZ vs Type 3 TZ: explain why Type 3 may need endocervical sampling or a cone/excision rather than ablation.</li><li>Grade 1 vs Grade 2 vs suspicious invasion: explain the meaning and next steps without overstating.</li><li>Immature metaplasia/ectropion are normal physiological findings, not cancer.</li><li>ECC is not performed in pregnancy; explain alternative (colposcopy with directed biopsy when indicated, postpartum assessment).</li><li>Treatment decisions: ablation vs excision; fertility and preterm-birth implications of excision; suspected cancer referral.</li><li>HPV positivity is common; most infections clear; persistence is the risk state. Vaccination prevents new infections but does not treat existing lesions; screening remains essential after vaccination.</li><li>HIV/immunosuppression: explain need for regular screening/follow-up (WLHIV primary HPV DNA screening from age 25 every 3-5 years).</li><li>Document and give written plan with follow-up dates and warning signs.</li></ul>
+<h3>10.21 WARNING SIGNS AFTER COLPOSCOPY/BIOPSY</h3>
+<ul class="clinical-list"><li>Heavy vaginal bleeding (soaking pads, clots) or bleeding beyond expected light spotting.</li><li>Fever, severe pelvic pain, foul discharge (infection).</li><li>Dizziness/fainting, worsening pain.</li><li>Any persistent postcoital/postmenopausal bleeding or new symptoms before scheduled follow-up.</li></ul>
+<h3>10.22 COUNSELLING ON WHO 2026 GENOTYPING AND PROGRAMME CAPACITY</h3>
+<ul class="clinical-list"><li>Explain genotype risk differences (1a highest; 1b high; 1c intermediate- high; 1d lower relative risk) in plain language.</li><li>Explain that group assignment is not a diagnosis; the programme uses it to prioritise care and follow-up.</li><li>Emphasise completing the full pathway: screening follow-up, triage/treatment and post-treatment follow-up - the 60% rule reflects how loss to follow-up undermines effectiveness.</li><li>For WLHIV, explain screening starts at age 25 every 3-5 years; extended genotyping is not specifically recommended due to unassessed evidence.</li></ul>
+<h3>10.23 High-yield revision, rapid recall and MCQs</h3>
+<h3>10.24 NUMERICAL VALUES AND CUTOFFS - RAPID TABLE</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------------------------------------+--------------------------------------------------------------------+
+| Item                                                      | Value / detail                                                     |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Acetic acid concentration                                 | 3-5%, freshly prepared; reassess after ~1 minute                   |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| High-grade acetowhitening                                 | Dense, opaque, rapidly appearing, well-demarcated, persistent      |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Low-grade acetowhitening                                  | Thin, translucent, faint, poorly demarcated                        |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Lugol iodine (Schiller)                                   | Binds glycogen in mature squamous epithelium -&gt; mahogany-brown      |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Iodine-negative epithelium                                | Columnar, immature metaplasia, atrophy, inflammation, dysplasia    |
+|                                                           | (yellow/mustard); NOT specific for CIN                            |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| ASCCP 2019 colposcopy threshold                           | Immediate CIN3+ risk &gt;=4%                                           |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Expedited treatment acceptable                            | Immediate CIN3+ risk 25% to &lt;60% (selected non-pregnant, age &gt;=25)  |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Expedited treatment preferred                             | Immediate CIN3+ risk &gt;=60% (after counselling; NEVER in pregnancy)  |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Low-risk 5-year bands (if immediate risk &lt;4%)             | &gt;=0.55% -&gt; 1-year surveillance; 0.15-&lt;0.55% -&gt; 3-year; &lt;0.15% -&gt;       |
+|                                                           | routine 5-year screening                                           |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Targeted biopsies                                         | At least 2 and up to 4 directed biopsies from all acetowhite areas |
+|                                                           | when not in lowest-risk group                                      |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Lowest-risk group                                         | &lt;HSIL cytology, no HPV16/18, completely normal colposcopic         |
+|                                                           | impression, fully visualised SCJ; random biopsy not recommended   |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| ECC indications                                           | High-grade cytology (HSIL/ASC-H/AGC/carcinoma), HPV16/18, positive |
+|                                                           | p16/Ki-67 dual stain, prior treatment, CIN2 observation,           |
+|                                                           | unvisualised SCJ                                                   |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| ECC age preference / pregnancy rule                      | Preferred age &gt;=40 years; unacceptable in pregnancy                 |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Reid Colposcopic Index                                    | 4 parameters (margin/surface, colour, vessels, iodine), each 0-2,  |
+|                                                           | total 0-8; bands 0-2 low, 3-5 intermediate, 6-8 high               |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Swede score                                               | 5 parameters (acetowhite density, margin/surface, vessels, size,   |
+|                                                           | iodine), each 0-2, total 0-10; IARC bands 0-4 normal/CIN1, 5-6     |
+|                                                           | CIN2/CIN3, 7-10 CIN3/suspected cancer                              |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Swede lesion size scoring                                 | 0 = &lt;5 mm; 1 = 5-15 mm or about 2 quadrants; 2 = &gt;15 mm, 3-4       |
+|                                                           | quadrants, or undefined endocervical extent                        |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| WHO 2026 genotype groups                                  | 1a = 16; 1b = 18/45; 1c = 31/33/35/52/58; 1d = 39/51/56/59         |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| High follow-up capacity                                   | &gt;=60% completion at EVERY step (screening follow-up, triage/       |
+|                                                           | treatment, post-treatment follow-up)                               |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Low follow-up capacity                                    | &lt;60% completion at ANY step (&gt;=40% loss to follow-up)               |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| WLHIV screening                                           | Start age 25, every 3-5 years; extended genotyping not            |
+|                                                           | specifically recommended                                          |
++-----------------------------------------------------------+--------------------------------------------------------------------+
+| Ablation lesion limit (context)                           | Lesion &lt;75% ectocervix, no vaginal extension, fully visible TZ,    |
+|                                                           | Type 1/2, no invasion suspicion                                    |
++-----------------------------------------------------------+--------------------------------------------------------------------+</pre>
+<h3>10.25 CLASSIFICATION QUICK COMPARISON</h3>
+<h3>A. IFCPC TZ types:</h3>
+<ul class="clinical-list"><li>Type 1 = entirely ectocervical, fully visible.</li><li>Type 2 = endocervical component but fully visible.</li><li>Type 3 = endocervical component, upper limit NOT fully visible.</li></ul>
+<h3>B. IFCPC report components:</h3>
+<ul class="clinical-list"><li>Adequacy (adequate/inadequate + reason).</li><li>SCJ visibility (complete/partial/not visible) - separate from TZ type.</li><li>TZ type (1/2/3).</li><li>Normal findings vs abnormal findings (clock, quadrants, percentage, inside/outside TZ) vs Grade 1/minor vs Grade 2/major vs suspicious invasion vs miscellaneous.</li></ul>
+<h3>C. Grade 1 vs Grade 2:</h3>
+<ul class="clinical-list"><li>Grade 1/minor: thin acetowhite, fine mosaic/punctation, irregular/ geographic borders.</li><li>Grade 2/major: dense acetowhite, coarse mosaic/punctation, sharp borders, inner border sign, ridge sign, cuffed gland openings.</li><li>Invasion suspicion: atypical/fragile vessels, irregular/exophytic surface, ulceration, necrosis, gross tumour.</li></ul>
+<h3>D. Reid vs Swede:</h3>
+<ul class="clinical-list"><li>Reid: 4 criteria (margin/surface, colour, vessels, iodine), 0-8; bands 0-2/3-5/6-8; no lesion size.</li><li>Swede: 5 criteria (acetowhite density, margin/surface, vessels, lesion size, iodine), 0-10; IARC bands 0-4/5-6/7-10; absent vessels = 1, coarse/ atypical vessels = 2.</li></ul>
+<h3>E. ASCCP risk bands:</h3>
+<ul class="clinical-list"><li>&lt;4% -&gt; no colposcopy threshold; 5-year risk bands.</li><li>4-&lt;25% -&gt; colposcopy + biopsy.</li><li>25-&lt;60% -&gt; expedited treatment OR colposcopy/biopsy acceptable.</li><li>&gt;=60% -&gt; expedited treatment preferred.</li></ul>
+<h3>F. WHO 2026 genotypes:</h3>
+<ul class="clinical-list"><li>1a 16; 1b 18/45; 1c 31/33/35/52/58; 1d 39/51/56/59.</li></ul>
+<h3>10.26 GOLDEN RULES - CONSOLIDATED FROM SOURCE</h3>
+<ol class="clinical-list"><li>Original SCJ = original squamocolumnar boundary; new SCJ = advancing metaplastic front; the TZ is the tissue between them.</li><li>The SCJ is the inner margin of the TZ, not a synonym for it - report both SCJ visibility and TZ type.</li><li>Most cervical precancers arise in the transformation zone around the SCJ.</li><li>Ectropion is oestrogen-driven eversion of columnar epithelium at puberty, pregnancy and with combined oral contraceptives.</li><li>Reserve cells beneath columnar epithelium proliferate into immature metaplasia and mature into squamous epithelium under acid exposure.</li><li>With age and menopause the new SCJ commonly recedes into the endocervical canal, making Type 3 TZ more likely.</li><li>Type 1 TZ is entirely ectocervical and fully visible.</li><li>Type 2 TZ has an endocervical component but is fully visible; Type 3 has an endocervical component whose upper limit is not fully visible.</li><li>Type 2 is endocervical but fully visible; Type 3 is endocervical and not fully visible - visibility, not location alone, defines the type.</li><li>Type 3 TZ is the commonest reason a colposcopic examination is inadequate in a postmenopausal woman.</li><li>Acetic acid 3-5% is applied and assessed after about one minute.</li><li>Dense, opaque and persistent acetowhite change is more concerning for HSIL than faint, translucent, poorly demarcated whitening.</li><li>Mature glycogenated squamous epithelium stains mahogany-brown with Lugol iodine; iodine-negative areas are not specific for CIN (metaplasia, atrophy, columnar epithelium and inflammation also fail to stain).</li><li>IFCPC Grade 1/minor = thin acetowhite, fine mosaic/punctation, geographic borders; Grade 2/major = dense acetowhite, coarse mosaic/punctation, sharp borders, inner border/ridge sign, cuffed gland openings.</li><li>Atypical vessels, contact bleeding, ulceration, necrosis and exophytic growth suggest invasion and mandate biopsy and referral; ablation is inappropriate.</li><li>ASCCP 2019 colposcopy threshold = immediate CIN3+ risk &gt;=4%, calculated from current plus prior results.</li><li>ASCCP targeted biopsy = at least 2 and up to 4 biopsies from acetowhite areas in patients not at lowest risk.</li><li>Lowest-risk group (&lt;HSIL cytology, no HPV16/18, completely normal colposcopy, fully visualised SCJ): random biopsy is not recommended.</li><li>A negative colposcopic impression does not neutralise a high-risk HPV/ cytology history or an unvisualised SCJ.</li><li>ECC recommended for high-grade cytology, HPV16/18, positive p16/Ki-67 dual stain, prior treatment, CIN2 observation and unvisualised SCJ; preferred at age &gt;=40; unacceptable in pregnancy.</li><li>Never use expedited treatment in pregnancy; special populations (pregnancy, age &lt;25, immunosuppression, prior treatment, glandular abnormality, suspected cancer) follow dedicated pathways.</li><li>Reid Colposcopic Index = margin/surface + colour + vessels + iodine; four parameters, max 8; lesion size not included.</li><li>Swede score = acetowhite density + margin/surface + vessels + lesion size + iodine; five parameters, max 10. In Swede, absent vessels score 1 and coarse/atypical vessels score 2.</li><li>High RCI/Swede score supports suspicion of high-grade disease but cannot establish CIN2/CIN3 without histology; a low score cannot override a high-risk history.</li><li>WHO 2026 groups: 1a = HPV16; 1b = HPV18/45; 1c = HPV31/33/35/52/58; 1d = HPV39/51/56/59.</li><li>High programme follow-up capacity = &gt;=60% completion at EVERY step of the care continuum.</li><li>In high capacity with adequate ablation: extended/limited genotyping to treat 1a/1b/1c and triage 1d; in low capacity: treat all carcinogenic HPV-positive or treat 1a/1b directly.</li><li>WLHIV start primary HPV DNA screening at age 25 every 3-5 years; extended genotyping is not specifically recommended for WLHIV.</li></ol>
+<h3>10.27 EXAMINER TRAPS - COMPLETE SOURCE LIST</h3>
+<ol class="clinical-list"><li>Calling a Type 2 TZ a Type 3 - Type 2 remains fully visible.</li><li>Using SCJ visibility and TZ type as if they were the same report element.</li><li>Diagnosing CIN from an iodine-negative area alone.</li><li>Believing a high RCI or Swede score replaces biopsy.</li><li>Adding lesion size to the classic Reid index instead of the Swede score.</li><li>Ablating a lesion with atypical vessels, ulceration, necrosis or exophytic growth.</li><li>Omitting ECC when high-grade cytology or HPV16/18 coexists with a modest ectocervical impression.</li><li>Performing ECC during pregnancy - it is unacceptable.</li><li>Letting a negative colposcopic impression neutralise a high-risk HPV/ cytology history.</li><li>Treating WHO genotype groups as individual histological diagnoses rather than programme pathways.</li><li>Using SCJ and TZ interchangeably.</li><li>Assuming the new SCJ is fixed.</li><li>Treating immature metaplasia as dysplasia on visual appearance alone.</li><li>Equating SCJ visibility with TZ type.</li><li>Assuming a Type 2 TZ automatically requires excision.</li><li>Treating a low-grade cytology label as low risk without integrating HPV genotype and prior history.</li><li>Applying U.S. ASCCP thresholds as stand-alone rules to every national programme.</li><li>Omitting examination adequacy from the report.</li><li>Recording only the lesion and not its clock position, quadrants and relationship to the TZ.</li><li>Labelling metaplasia or atrophy as CIN because it acetowhitens.</li><li>Overusing p16 IHC or misreading it as proof of CIN 3 (see related pathology module).</li><li>Confusing the 60% rule at one step with overall capacity - it must be &gt;=60% at EVERY step.</li><li>Assuming a negative colposcopy justifies no follow-up when the SCJ is unvisualised.</li></ol>
+<h3>10.28 RAPID-RECALL FLASHCARDS (SOURCE) - Q&amp;A</h3>
+<ol class="clinical-list"><li>Q: Differentiate the original SCJ from the new SCJ. A: Original SCJ = developmental junction between ectocervical squamous and endocervical columnar epithelium. New SCJ = advancing border between metaplastic squamous and residual columnar epithelium. The TZ lies between them.</li></ol>
+<ol class="clinical-list"><li>Q: What is the cervical transformation zone and why is it important? A: The area between the original and new SCJ. Squamous metaplasia occurs here, so most cervical precancers and the great majority of cervical cancers arise in or near this zone.</li></ol>
+<ol class="clinical-list"><li>Q: What defines an IFCPC Type 1 transformation zone? A: An entirely ectocervical TZ with the whole TZ and SCJ visible, and no endocervical component.</li></ol>
+<ol class="clinical-list"><li>Q: What defines an IFCPC Type 2 transformation zone? A: The TZ has an endocervical component, but the entire TZ and SCJ are still fully visible with the colposcope.</li></ol>
+<ol class="clinical-list"><li>Q: What defines an IFCPC Type 3 transformation zone? A: The TZ extends into the endocervical canal and its upper limit is not fully visible; occult endocervical disease may escape ectocervical inspection.</li></ol>
+<ol class="clinical-list"><li>Q: What happens to the SCJ and TZ with increasing age and menopause? A: The new SCJ commonly recedes into the endocervical canal after menopause, making a Type 3 TZ more likely and endocervical assessment more often necessary.</li></ol>
+<ol class="clinical-list"><li>Q: What concentration of acetic acid is used in colposcopy and when is the response assessed? A: Apply 3-5% acetic acid and reassess after about one minute. Dense, opaque, persistent acetowhitening is more concerning for high-grade disease than faint, translucent whitening.</li></ol>
+<ol class="clinical-list"><li>Q: Why does normal mature squamous epithelium stain brown with Lugol iodine? A: Mature glycogen-rich squamous epithelium takes up iodine and stains mahogany-brown. Columnar, immature metaplastic, atrophic or dysplastic epithelium may stay yellow; non-uptake is not specific for CIN.</li></ol>
+<ol class="clinical-list"><li>Q: Name the IFCPC major (Grade 2) colposcopic features. A: Dense acetowhite epithelium, coarse mosaic/punctation, sharp borders, inner border or ridge sign and cuffed gland openings. Atypical vessels, ulceration, necrosis and exophytic growth suggest invasion.</li></ol>
+<ol class="clinical-list"><li>Q: What immediate CIN3+ risk triggers colposcopy in the 2019 ASCCP framework? A: An immediate CIN3+ risk of at least 4%. Risk integrates the current result with prior HPV/cytology, histology and treatment history - not a cytology label alone.</li></ol>
+<ol class="clinical-list"><li>Q: How many targeted biopsies are recommended from acetowhite areas when the patient is not at lowest risk? A: At least 2 and up to 4 targeted biopsies from all acetowhite areas to improve CIN2+ detection. Random biopsies are not advised in the narrow lowest-risk group.</li></ol>
+<ol class="clinical-list"><li>Q: List the key ASCCP indications for endocervical curettage at colposcopy. A: HSIL/ASC-H/AGC/carcinoma cytology, HPV16/18, positive p16/Ki-67 dual stain, prior precancer treatment, CIN2 observation and an unvisualised SCJ. Preferred at age &gt;=40; unacceptable in pregnancy.</li></ol>
+<ol class="clinical-list"><li>Q: What are the four parameters and maximum score of the Reid Colposcopic Index? A: Margin/surface, colour, vessels and iodine uptake; each scores 0-2, total 0-8. Higher scores suggest higher-grade disease, but the index never replaces directed biopsy.</li></ol>
+<ol class="clinical-list"><li>Q: What distinguishes the Swede score from the Reid index? A: Five parameters - acetowhite density, margin/surface, vessels, lesion size and iodine uptake - each 0-2, total 0-10. Lesion size is the feature absent from the Reid index.</li></ol>
+<ol class="clinical-list"><li>Q: Recall the WHO 2026 extended HPV genotype groups. A: 1a = HPV16; 1b = HPV18/45; 1c = HPV31/33/35/52/58; 1d = HPV39/51/56/59. Pathways depend on programme follow-up and treatment capacity.</li></ol>
+<h3>10.29 CLINICAL VIGNETTE MCQs (SOURCE) - QUESTIONS, ANSWERS AND RATIONALES</h3>
+<p>MCQ 1. A 24-year-old woman undergoes colposcopy for persistent high-risk HPV. The entire transformation zone is seen on the ectocervix and no portion extends into the canal. Which IFCPC transformation-zone type is present?</p>
+<h3>A. Type 1</h3>
+<h3>B. Type 2</h3>
+<h3>C. Type 3</h3>
+<h3>D. Unsatisfactory by definition</h3>
+<p>Answer: A. Type 1 is entirely ectocervical and fully visible. Type 2 has an endocervical component but remains fully visible. Type 3 has an endocervical component with an unseen upper limit.</p>
+<p>MCQ 2. A 39-year-old patient has an endocervical component of the transformation zone. The entire SCJ and upper margin are visible with an endocervical speculum. What is the transformation-zone type?</p>
+<h3>A. Type 1</h3>
+<h3>B. Type 2</h3>
+<h3>C. Type 3</h3>
+<h3>D. Cannot be classified if any part is endocervical</h3>
+<p>Answer: B. Type 2 is partly or fully endocervical but completely visible. Endocervical location alone does not make the TZ Type 3; Type 3 requires an upper limit that is not fully visualised.</p>
+<p>MCQ 3. A 56-year-old postmenopausal woman has an SCJ that has receded into the canal and cannot be completely visualised. Which statement is most accurate?</p>
+<h3>A. This is a Type 1 TZ because the ectocervix is visible</h3>
+<h3>B. This is a Type 2 TZ because every endocervical TZ is Type 2</h3>
+<h3>C. This is a Type 3 TZ; endocervical disease may not be fully assessed</h3>
+<p>visually</p>
+<h3>D. The SCJ is unrelated to TZ classification</h3>
+<p>Answer: C. Type 3 describes an endocervical TZ whose upper limit is not fully visible. The SCJ commonly recedes into the canal with age and menopause, so endocervical assessment may be indicated by risk.</p>
+<p>MCQ 4. During colposcopy, a lesion becomes dense, opaque white and remains acetowhite after one minute. Which interpretation is most appropriate?</p>
+<h3>A. This is diagnostic of invasive carcinoma</h3>
+<h3>B. It excludes CIN3</h3>
+<h3>C. Acetowhitening is unrelated to nuclear density</h3>
+<h3>D. It is more suspicious for high-grade disease than a faint, transient</h3>
+<p>translucent patch Answer: D. Dense, opaque and persistent whitening reflects increased nuclear density and is more concerning for high-grade lesions. It is not diagnostic by itself; directed biopsy is required according to risk.</p>
+<p>MCQ 5. A yellow, iodine-negative area is seen after Lugol iodine application. Which statement is correct?</p>
+<h3>A. Iodine-negative staining can occur in dysplasia, immature metaplasia,</h3>
+<p>columnar epithelium and atrophy</p>
+<h3>B. All iodine-negative areas are CIN2+</h3>
+<h3>C. Mature glycogenated squamous epithelium is iodine-negative</h3>
+<h3>D. Iodine staining alone determines histological grade</h3>
+<p>Answer: A. Mature glycogen-rich squamous epithelium stains brown. Other epithelial types or abnormal epithelium may remain yellow, so non-uptake is nonspecific and must be correlated with the rest of the colposcopic examination.</p>
+<p>MCQ 6. A nonpregnant 32-year-old patient has an estimated immediate CIN3+ risk of 5% based on her current test and screening history. Under the 2019 ASCCP framework, which action threshold has been reached?</p>
+<h3>A. Routine 5-year screening</h3>
+<h3>B. 3-year surveillance</h3>
+<h3>C. Colposcopy with biopsy</h3>
+<h3>D. Immediate hysterectomy</h3>
+<p>Answer: C. Immediate CIN3+ risk &gt;=4% reaches the ASCCP colposcopy threshold. A risk of 5% is below the 25% band where expedited treatment becomes acceptable, and far below the &gt;=60% preferred threshold.</p>
+<p>MCQ 7. A 44-year-old patient is referred for colposcopy with HSIL cytology. The SCJ is not completely visible. She is not pregnant. Which additional assessment is recommended by ASCCP ECC guidance?</p>
+<h3>A. No sampling because the ectocervix looks normal</h3>
+<h3>B. Endocervical curettage</h3>
+<h3>C. Repeat cytology only after five years</h3>
+<h3>D. Ablation without histology</h3>
+<p>Answer: B. ECC is recommended for high-grade cytology and when the SCJ is not fully visualised; it is also preferred at age &gt;=40 years. The canal may harbour disease not visible ectocervically.</p>
+<p>MCQ 8. A pregnant patient with abnormal cytology undergoes colposcopy. Which statement regarding ECC is correct?</p>
+<h3>A. ECC is mandatory in every pregnant patient</h3>
+<h3>B. ECC is acceptable if acetic acid is not used</h3>
+<h3>C. ECC is required before any directed biopsy</h3>
+<h3>D. ECC is unacceptable in pregnancy</h3>
+<p>Answer: D. ASCCP ECC guidance states that ECC is unacceptable in pregnancy because of potential injury to membranes or placenta and pregnancy loss. Colposcopy-directed biopsy may still be considered when indicated.</p>
+<p>MCQ 9. A trainee calculates a score using acetowhite density, margin/surface, vessels, lesion size and iodine uptake. Which scoring system is being used?</p>
+<h3>A. Reid Colposcopic Index</h3>
+<h3>B. Swede score</h3>
+<h3>C. FIGO staging</h3>
+<h3>D. Bethesda cytology score</h3>
+<p>Answer: B. The Swede score has five parameters and includes lesion size. The classic Reid index has four parameters - margin/surface, colour, vessels and iodine uptake - with a total of 0-8.</p>
+<p>MCQ 10. A woman with HPV-positive screening has a large irregular exophytic cervical lesion with atypical vessels and contact bleeding. The upper margin cannot be visualised. What is the most appropriate next step?</p>
+<h3>A. Perform thermal ablation immediately</h3>
+<h3>B. Assign a low Swede score because the upper margin is not visible</h3>
+<h3>C. Obtain directed biopsy and refer for evaluation of possible invasive</h3>
+<p>cancer</p>
+<h3>D. Repeat HPV testing after five years</h3>
+<p>Answer: C. Atypical vessels, exophytic growth, contact bleeding and an unvisualised upper margin raise concern for invasion. Ablation is inappropriate when invasion is suspected; biopsy and specialist referral are required.</p>
+<h3>10.30 MNEMONICS AND LAST-MINUTE PEARLS</h3>
+<ul class="clinical-list"><li>&quot;Original SCJ = outer boundary; new SCJ = advancing front; TZ = everything between.&quot;</li><li>IFCPC TZ: &quot;Type 1 ecto only; Type 2 endo but seen; Type 3 endo and unseen.&quot;</li><li>Colposcopy sequence: &quot;Inspect -&gt; TZ/SCJ -&gt; green filter -&gt; acetic (wait 1 minute) -&gt; Lugol -&gt; biopsy/ECC.&quot;</li><li>Acetic: &quot;3-5%, one minute; dense + opaque + persistent = high-grade concern.&quot;</li><li>Lugol: &quot;Glycogen = mahogany brown; yellow = non-specific.&quot;</li><li>Grade 1 = &quot;thin, fine, geographic&quot;; Grade 2 = &quot;dense, coarse, sharp, inner border/ridge, cuffed glands.&quot;</li><li>Invasion red flags: &quot;Atypical vessels, ulcer, necrosis, exophytic, contact bleeding.&quot;</li><li>ASCCP 2019: &quot;4% = colposcopy; 25-&lt;60% = either expedited or colposcopy; &gt;=60% = expedited preferred; never pregnant.&quot;</li><li>Biopsy: &quot;2-4 targeted biopsies from acetowhite areas; lowest risk = no random biopsy.&quot;</li><li>ECC: &quot;High-grade cytology, HPV16/18, dual-stain positive, prior treatment, CIN2 observation, unseen SCJ; &gt;=40 preferred; never pregnancy.&quot;</li><li>Reid: &quot;4 x 0-2 = 0-8; no size.&quot; Swede: &quot;Reid + size = 5 x 0-2 = 0-10; absent vessels = 1, coarse/atypical = 2.&quot;</li><li>WHO 2026: &quot;1a=16, 1b=18/45, 1c=31/33/35/52/58, 1d=39/51/56/59; 60% every step = high capacity.&quot;</li></ul>
+<h3>[END OF MODULE 07]</h3>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<h4>PATHWAY 1 - RISK-BASED COLPOSCOPY DECISION (ASCCP 2019)</h4>
+<pre class="diagram" aria-label="Clinical diagram">+---------------------------------------------------------------------+
+| Current result + prior history: estimate immediate CIN3+ risk       |
++---------------------------------+-----------------------------------+
+                                  |
+                                  v
++---------------------------------------------------------------------+
+| Immediate CIN3+ risk &gt;=4%?                                          |
++------------------+--------------------------------+-----------------+
+                   | NO                             | YES
+                   v                                v
++-----------------------------------+   +----------------------------------------------+
+| No colposcopy threshold.          |   | Immediate CIN3+ risk:                        |
+| Use 5-year CIN3+ risk:            |   +------------------+------------------+--------+
+| - &gt;=0.55% --&gt; 1-year surveillance |                      |                  |
+| - 0.15 to &lt;0.55% --&gt; 3-year       |         4% to &lt;25%   25% to &lt;60%       &gt;=60%
+| - &lt;0.15% --&gt; routine 5-yr screen  |              |             |                  |
++-----------------------------------+              v             v                  v
+                                       +-----------------+ +------------------+ +-----------------------+
+                                       | Colposcopy with | | Expedited        | | Expedited treatment   |
+                                       | directed biopsy | | treatment OR     | | PREFERRED after       |
+                                       | (sample all     | | colposcopy/biopsy| | counselling (selected |
+                                       | acetowhite)     | | both acceptable  | | non-pregnant, age&gt;=25)|
+                                       |                 | | (selected non-   | | NEVER in pregnancy    |
+                                       |                 | | pregnant, age&gt;=25)| +-----------------------+
+                                       +--------+--------+ +--------+---------+
+                                                |                   |
+                                                +---------+---------+
+                                                          |
+                                                          v
+                                       +----------------------------------------------+
+                                       | Lowest-risk group? (&lt;HSIL cytology, no       |
+                                       | HPV16/18, completely normal colposcopy,      |
+                                       | fully visualised SCJ)                        |
+                                       +------------------+---------------------------+
+                                                          |
+                                       YES --&gt; no random biopsy; surveillance by risk
+                                       NO  --&gt; at least 2 and up to 4 targeted biopsies
+                                               from all acetowhite areas; ECC if indicated
+                                               (high-grade cytology, HPV16/18, positive
+                                               dual stain, prior treatment, CIN2 obs.,
+                                               unvisualised SCJ; preferred age&gt;=40;
+                                               UNACCEPTABLE in pregnancy)
+                                                |
+                                                v
+                                       +----------------------------------------------+
+                                       | Histology -&gt; manage (LSIL observe; HSIL      |
+                                       | treat/excise; suspected invasion -&gt; refer).  |
+                                       +----------------------------------------------+</pre>
+<h4>PATHWAY 2 - COLPOSCOPY EXAMINATION, IFCPC REPORTING AND MANAGEMENT</h4>
+<pre class="diagram" aria-label="Clinical diagram">+---------------------------------------------------------------------+
+| Referral for colposcopy (abnormal screen/symptoms/suspected lesion) |
++---------------------------------+-----------------------------------+
+                                  |
+                                  v
++---------------------------------------------------------------------+
+| PREPARE: review HPV genotype, cytology, history; consent;           |
+| speculum examination; exclude pregnancy where relevant              |
++---------------------------------+-----------------------------------+
+                                  |
+                                  v
++---------------------------------------------------------------------+
+| INSPECT: clear mucus/blood with saline; cervix, fornices, lower     |
+| genital tract                                                       |
++---------------------------------+-----------------------------------+
+                                  |
+                                  v
++---------------------------------------------------------------------+
+| ASSESS: adequacy (adequate/inadequate + reason); SCJ visibility     |
+| (complete/partial/not visible); TZ type 1/2/3; green filter for      |
+| vessels (punctation/mosaic)                                         |
++---------------------------------+-----------------------------------+
+                                  |
+                                  v
++---------------------------------------------------------------------+
+| ACETIC ACID 3-5% freshly prepared; reassess after ~1 minute          |
+| Dense, opaque, rapid, well-demarcated, persistent = concerning      |
+| Thin, translucent, faint, poorly demarcated = less concerning       |
+| Inspect ENTIRE TZ and upper lesion margin                           |
++---------------------------------+-----------------------------------+
+                                  |
+                                  v
++---------------------------------------------------------------------+
+| LUGOL IODINE (Schiller): mahogany-brown = glycogenated mature        |
+| squamous; yellow/mustard = columnar, immature metaplasia, atrophy,   |
+| inflammation or dysplasia. Iodine non-uptake is NOT diagnostic       |
++---------------------------------+-----------------------------------+
+                                  |
+                                  v
++---------------------------------------------------------------------+
+| GRADE IMPRESSION:                                                    |
+| Grade 1/minor: thin acetowhite, fine mosaic/punctation, geographic   |
+| Grade 2/major: dense acetowhite, coarse mosaic/punctation, sharp     |
+|   border, inner border/ridge sign, cuffed gland openings             |
+| Suspicious invasion: atypical/fragile vessels, irregular/exophytic   |
+|   surface, ulceration, necrosis, gross tumour                       |
+| Optional scoring: RCI (4 criteria, 0-8) or Swede (5 incl. size, 0-10)|
++---------------------------------+-----------------------------------+
+                                  |
+                 +----------------+-----------------+
+                 |                                  |
+                 v                                  v
++-----------------------------------+   +-----------------------------------------------+
+| NOT suspicious for invasion       |   | SUSPICIOUS FOR INVASION / gross tumour /      |
+| Map lesion (clock, quadrants, %   |   | atypical vessels / ulceration / necrosis      |
+| cervix, inside/outside TZ);       |   | --&gt; DIRECTED BIOPSY + urgent gynaecological   |
+| targeted biopsies (&gt;=2 up to 4    |   | oncology referral; NEVER ablate.               |
+| from acetowhite areas unless      |   +-----------------------------------------------+
+| lowest risk); ECC if indicated    |                   |
++-----------------+-----------------+                   |
+                  |                                     |
+                  v                                     |
++-----------------------------------+                   |
+| IF INELIGIBLE FOR ABLATION:       |                   |
+| Type 3 TZ / upper limit not seen /|                   |
+| &gt;75% ectocervix or vaginal extent /|                  |
+| suspected invasion --&gt; LLETZ/LEEP, |                   |
+| cone biopsy or referral.           |                   |
+| If fully eligible (Type 1/2, whole |                   |
+| TZ + lesion seen, &lt;75%, no invasive|                   |
+| suspicion): ablation or excision   |                   |
+| per histology/programme.           |                   |
++-----------------+-----------------+                   |
+                  |                                     |
+                  +------------------+------------------+
+                                     |
+                                     v
++---------------------------------------------------------------------+
+| DOCUMENT: adequacy, SCJ visibility, TZ type, lesion site/extent,    |
+| grade, score if used, biopsies/ECC, impression, plan; follow-up     |
+| per histology/risk/programme; arrange results and recall.           |
++---------------------------------------------------------------------+</pre>
+<h4>PATHWAY 3 - WHO 2026 HPV GENOTYPING AND CAPACITY-BASED COLPOSCOPY PATHWAY</h4>
+<pre class="diagram" aria-label="Clinical diagram">+---------------------------------------------------------------------+
+| HPV DNA screening positive                                         |
++---------------------------------+-----------------------------------+
+                                  |
+                                  v
++---------------------------------------------------------------------+
+| Woman living with HIV?                                              |
++------------------+--------------------------------+-----------------+
+                   | YES                            | NO
+                   v                                v
++-----------------------------------+   +----------------------------------------------+
+| Start screening age 25 every      |   | Programme follow-up capacity:                 |
+| 3-5 years; extended genotyping    |   | &gt;=60% completion at EVERY step?               |
+| NOT specifically recommended;     |   +------------------+---------------------------+
+| manage per programme.             |                      |                           |
++-----------------------------------+                    YES                          NO
+                                                          v                            v
+                                          +-----------------------------+  +-------------------------------+
+                                          | HIGH capacity + adequate    |  | LOW capacity: simpler         |
+                                          | ablation: extended/limited  |  | screen-and-treat: treat all   |
+                                          | genotyping:                |  | carcinogenic HPV-positive or  |
+                                          | - Group 1a: HPV16           |  | treat 1a/1b directly;         |
+                                          | - Group 1b: HPV18/45        |  | minimise loss to follow-up.   |
+                                          | - Group 1c: 31/33/35/52/58  |  +-------------------------------+
+                                          | - Group 1d: 39/51/56/59     |
+                                          | Treat 1a/1b/1c; triage 1d   |
+                                          | (colposcopy/biopsy or       |
+                                          | return to routine screening |
+                                          | per programme).             |
+                                          +-----------------------------+
+                                                          |
+                                                          v
+                                          +-----------------------------------------------+
+                                          | Colposcopy per Pathway 2; directed biopsy;    |
+                                          | ECC when indicated and not pregnant; exclude |
+                                          | invasion; treat HSIL by eligibility; document|
+                                          | and ensure post-treatment follow-up.          |
+                                          +-----------------------------------------------+</pre>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_07_Transformation_Zone_Anatomy_Diagnostic_Colposcopy_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

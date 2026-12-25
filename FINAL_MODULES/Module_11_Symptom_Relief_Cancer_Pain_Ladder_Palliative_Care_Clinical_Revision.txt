@@ -3,12 +3,13 @@ MODULE 11 — Symptom Relief, Cancer Pain Ladder & Palliative Care
 Module ID: pg-mod-11-symptom-relief-palliative-care
 Short title: Symptom Relief & Palliative Care
 Weightage: Very High Yield
-Source tag: Handwritten clinical revision (pp. 110-120) • ESGO/ESTRO/ESP cervical cancer • ESGO resource-stratified 2025 • ASCO/ESMO cancer pain
+Source tag: Handwritten clinical revision (pp. 110-120) - ESGO/ESTRO/ESP cervical cancer - ESGO resource-stratified 2025 - ASCO/ESMO cancer pain
 Rebuild status: Corpus-derived clinical revision. Facts marked [SOURCE NOTE] are preserved from the existing module source material. Prose marked [CLINICAL EXPLANATION] is added organisational or established textbook explanation. Attributions marked [CURRENT GUIDELINE] or [RESEARCH EVIDENCE] reflect guidance named in the source material and have NOT been independently re-verified against live publications in this pass.
 
 ================================================================================
-01. TOPIC / INTRODUCTION
-================================================================================
+
+01. Topic / Clinical Overview
+==============================================================================
 
 This module covers symptom relief and palliative care in gynaecological oncology: the early integrated palliative care model, multidimensional pain and symptom assessment (ESAS-r, POS/IPOS, ECS-CP), the analgesic ladder, oral morphine initiation and titration, breakthrough dosing, opioid selection in renal impairment, opioid-induced constipation and PAMORAs, opioid-induced hyperalgesia versus tolerance, cancer-related neuropathic pain, malignant psoas syndrome, and non-pain palliation (bleeding, obstruction, lymphoedema, fistulae, renal failure, cachexia and fatigue).
 
@@ -39,9 +40,41 @@ Associations across gynaecological practice:
 
 Evidence base and limitation statement: the source is a handwritten clinical revision (pp. 110-120) attributed to ESGO/ESTRO/ESP cervical cancer guidance, ESGO resource-stratified 2025 guidance and ASCO/ESMO cancer pain guidance. The source material explicitly flags several figures as handwritten/source-note estimates (e.g., oxycodone range, tramadol/tapentadol ranges, a non-reproducible corticosteroid dose annotation not carried forward, CRNP ~40% prevalence estimate). These are preserved with caveats, not as universal prescriptions. This is a corpus-derived rebuild; no live guideline verification was performed. No numerical incidence figures are available in the source material.
 
-================================================================================
-02. DEFINITION
-================================================================================
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. WHO Guidelines for the Pharmacological and Radiotherapeutic Management of Cancer Pain in Adults and Adolescents (MED, 2018). Europe PMC PMID 30776210; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30776210&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+2. Management of cancer pain in adult patients: ESMO Clinical Practice Guidelines. (Ann Oncol, 2018). Europe PMC PMID 30052758; DOI 10.1093/annonc/mdy152. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30052758&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+Items not independently verified in this pass (pending):
+- Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 Palliative care [SOURCE NOTE]: an approach that relieves symptoms, preserves function and quality of life, supports psychological, social and spiritual needs, and helps patients and families make informed decisions. It is appropriate from diagnosis of advanced or incurable disease and can continue during active chemotherapy, radiotherapy or maintenance treatment; it is not limited to the final days of life or to stopping anticancer treatment.
 
@@ -68,33 +101,31 @@ PAMORAs: peripherally acting mu-opioid receptor antagonists (methylnaltrexone, n
 Malignant bowel obstruction (MBO): obstruction due to advanced malignancy, managed with symptom-oriented multidisciplinary care and individualised decisions. [SOURCE NOTE]
 
 Terms to distinguish:
-- Palliative care ≠ terminal/end-of-life care; palliative care can be concurrent with active treatment. [SOURCE NOTE]
-- ESAS-r (symptom intensity) ≠ POS/IPOS (multidimensional palliative outcomes) ≠ ECS-CP (pain complexity classification). [SOURCE NOTE]
-- Tolerance ≠ OIH ≠ withdrawal ≠ neurotoxicity ≠ disease progression. [SOURCE NOTE]
-- PAMORA ≠ laxative; PAMORA is escalation for OIC persisting despite appropriate laxatives, after excluding obstruction. [SOURCE NOTE]
+- Palliative care != terminal/end-of-life care; palliative care can be concurrent with active treatment. [SOURCE NOTE]
+- ESAS-r (symptom intensity) != POS/IPOS (multidimensional palliative outcomes) != ECS-CP (pain complexity classification). [SOURCE NOTE]
+- Tolerance != OIH != withdrawal != neurotoxicity != disease progression. [SOURCE NOTE]
+- PAMORA != laxative; PAMORA is escalation for OIC persisting despite appropriate laxatives, after excluding obstruction. [SOURCE NOTE]
 
-================================================================================
-03. INCIDENCE
-================================================================================
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source material provides no numerical incidence figures for advanced gynaecological cancer, cancer pain, neuropathic pain, opioid-induced constipation, OIH, malignant bowel obstruction or malignant psoas syndrome. No incidence rate is therefore quoted.
 
 Qualitative statements supported by the source:
 - [SOURCE NOTE] Advanced cervical cancer produces burdensome symptoms including pain (including neuropathic pelvic pain), lower-limb lymphoedema, malignant intestinal obstruction, vaginal bleeding, malodorous discharge, obstructive renal failure, fistulae, cachexia and fatigue.
-- [SOURCE NOTE] Cancer-related neuropathic pain is a recognised major contributor; the handwritten notes quote around 40% prevalence (see Section 04), not incidence.
+- [SOURCE NOTE] Cancer-related neuropathic pain is a recognised major contributor; the handwritten notes quote around 40% prevalence (see Section 4), not incidence.
 - [SOURCE NOTE] Malignant psoas syndrome is rare.
 - [SOURCE NOTE] Opioid-induced constipation persists throughout opioid treatment rather than settling with time; prevention is expected.
 - [SOURCE NOTE] Cancer pain is common enough that a structured assessment and analgesic ladder are core components of palliative care.
 
 [CLINICAL EXPLANATION] Incidence of pain and palliative care needs varies with cancer type, stage, site of metastases/invasion, treatment received and setting (outpatient vs inpatient hospice). No source-derived numbers are available for these variations.
 
-Incidence versus prevalence: incidence = new cases over a period; prevalence = existing proportion at a point in time. The source provides neither numerically for these conditions (only a prevalence estimate for CRNP, Section 04).
+Incidence versus prevalence: incidence = new cases over a period; prevalence = existing proportion at a point in time. The source provides neither numerically for these conditions (only a prevalence estimate for CRNP, Section 4).
 
 Data limitation: numerical incidence cannot be quoted from this module; local audit or registry data are required.
 
-================================================================================
-04. PREVALENCE
-================================================================================
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] One prevalence-type estimate is present in the source material:
 - Cancer-related neuropathic pain (CRNP): handwritten notes quote around 40 percent. This is a source-note estimate that varies with cancer type, stage, definition and assessment method. It should not be quoted as a universal figure.
@@ -111,9 +142,8 @@ Qualitative notes:
 
 Data limitation: only the single handwritten CRNP estimate (~40%) is available, with the caveats above; all other prevalence figures are absent.
 
-================================================================================
-05. RISK FACTORS
-================================================================================
+05. Risk Factors
+==============================================================================
 
 A. Risk factors for severe/complex cancer pain and palliative care needs
 - [SOURCE NOTE] Advanced or incurable gynaecological cancer, especially advanced cervical cancer.
@@ -153,9 +183,8 @@ D. Protective / modifying factors
 - [SOURCE NOTE] Goals-of-care discussions aligning interventions with prognosis, performance status and patient values.
 - [SOURCE NOTE] Resource-stratified guidance: where specialist palliative team unavailable, involve pain teams, social services and other professionals; virtual consultation and training encouraged.
 
-================================================================================
-06. PATHOPHYSIOLOGY
-================================================================================
+06. Pathophysiology
+==============================================================================
 
 1. nociceptive versus neuropathic pain
 - Nociceptive pain arises from tissue injury/inflammation: somatic (bone, muscle, soft tissue) and visceral (pelvic organs, capsule, bowel obstruction). Paracetamol/NSAIDs and opioids are effective; corticosteroids may help selected inflammatory/oedematous/psoas-related pain.
@@ -206,12 +235,95 @@ D. Protective / modifying factors
 - Obstructive renal failure: ureteric compression -> hydronephrosis, uraemia, pruritus, dyspnoea, delirium, worsened pain. [SOURCE NOTE]
 - Vaginal bleeding: tumour necrosis/erosion; options depend on severity/resources. [SOURCE NOTE]
 - Malodour: necrotic tumour. [SOURCE NOTE]
-- Delirium: multifactorial — opioid toxicity, infection, dehydration, hypoxia, renal failure, electrolyte abnormalities, drug interactions, disease progression. [SOURCE NOTE]
+- Delirium: multifactorial - opioid toxicity, infection, dehydration, hypoxia, renal failure, electrolyte abnormalities, drug interactions, disease progression. [SOURCE NOTE]
 - Cachexia/fatigue: multifactorial; nutritional support where useful, symptom control, energy conservation. [SOURCE NOTE]
 
-================================================================================
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-================================================================================
+07. Clinical Features
+==============================================================================
+
+A. Pain presentation
+- Mechanism: nociceptive (somatic/visceral), neuropathic or mixed; site, radiation, onset, duration, triggers, breakthrough episodes, functional impact, prior treatment and adverse effects. [SOURCE NOTE]
+- Neuropathic clues: burning, electric-shock or shooting pain, tingling, numbness, dysaesthesia, allodynia, hyperalgesia, dermatomal or plexus distribution, coexisting weakness or sensory loss. [SOURCE NOTE]
+- Incident pain: transient moderate-to-severe flare precipitated by movement, defaecation, urination or procedure (e.g., dressing changes), over controlled background pain. [SOURCE NOTE]
+- Malignant psoas syndrome: deep ipsilateral back, flank, lower abdominal, groin or thigh pain; painful fixed flexion of the hip or inability to extend it; pain worse with passive hip extension; impaired gait; ipsilateral proximal lumbosacral/lumbar plexopathy with sensory disturbance or weakness. [SOURCE NOTE]
+- OIH: pain becoming more diffuse or spreading beyond original territory; sensitivity to light touch; despite dose escalation. [SOURCE NOTE]
+- Withdrawal: pain plus autonomic/behavioural features after abrupt reduction/interruption. [SOURCE NOTE]
+
+B. Non-pain symptoms
+- Lower-limb lymphoedema: swelling, skin changes, infection risk; may be chronic and not fully reversible. [SOURCE NOTE]
+- Malignant bowel obstruction: abdominal distension, pain, vomiting, constipation/no bowel movement; may mimic opioid constipation; assess for obstruction, ileus, ascites, progression. [SOURCE NOTE]
+- Vaginal bleeding: from necrotic tumour; can be minor/intermittent or major haemorrhage. [SOURCE NOTE]
+- Malodorous vaginal discharge: necrotic tumour. [SOURCE NOTE]
+- Obstructive renal failure: hydronephrosis, uraemia, pruritus, dyspnoea, delirium, worsened pain. [SOURCE NOTE]
+- Fistulae: vesicovaginal (urinary leakage) or rectovaginal (faecal leakage); skin/wound problems. [SOURCE NOTE]
+- Cachexia, fatigue, anorexia; poor performance status in last days; breathlessness, cough, abdominal distension. [SOURCE NOTE]
+- Delirium: altered mental status, multifactorial (opioid toxicity, infection, dehydration, hypoxia, renal failure, electrolyte abnormalities, drug interactions, disease progression). [SOURCE NOTE]
+
+C. Emergency/warning features requiring urgent assessment [SOURCE NOTE / CLINICAL EXPLANATION]
+- New back pain with neurological signs; suspected cord compression (red flag requiring urgent assessment rather than tool completion alone).
+- Fracture, obstruction, infection or metabolic crisis.
+- Heavy vaginal haemorrhage (major haemorrhage) - urgent multidisciplinary management and comfort-focused measures consistent with goals.
+- Suspected mechanical bowel obstruction/perforation (distended painful abdomen, vomiting, no bowel movement, fever).
+- Clinically significant opioid-induced respiratory or CNS depression (naloxone emergency reversal; reversal can precipitate acute pain and withdrawal).
+- Severe sedation, confusion, hallucinations, myoclonus, delirium, seizures (opioid neurotoxicity or other cause).
+- Acute urinary obstruction/renal failure (anuria, confusion, uraemia).
+
+D. Differential presentation
+- Constipation vs malignant bowel obstruction vs ileus vs ascites vs progression. [SOURCE NOTE]
+- Rising pain: tolerance vs OIH vs withdrawal vs neurotoxicity vs disease progression vs new complication (metastasis, fracture, infection, obstruction, cord/plexus compression). [SOURCE NOTE]
+- Delirium: opioid toxicity vs infection vs dehydration vs hypoxia vs renal failure vs electrolytes vs drug interactions vs progression. [SOURCE NOTE]
+- Malignant psoas syndrome vs simple musculoskeletal back pain/sacroiliac dysfunction/trochanteric bursitis/lumbar disc prolapse. [SOURCE NOTE]
+- Fentanyl patch causing delayed toxicity/respiratory depression (especially opioid-naive or rapidly titrated). [SOURCE NOTE]
+- Nausea/vomiting: constipation, gastric stasis, bowel obstruction, medication effect, metabolic disturbance, progressive cancer. [SOURCE NOTE]
+
+08. Diagnosis
+==============================================================================
+
+A. Clinical suspicion and history
+- Recognise advanced/incurable disease early; do not wait for anticancer treatment to stop before integrating palliative care. [SOURCE NOTE]
+- Pain history: mechanism, intensity, site, radiation, onset, duration, triggers, breakthrough episodes, functional effect, previous treatment and adverse effects. [SOURCE NOTE]
+- Add emotional, social, cognitive and spiritual context. [SOURCE NOTE]
+- Bowel history: baseline bowel habit, stool consistency, straining, abdominal pain, nausea, vomiting, last bowel movement; review constipating drugs, hydration, mobility, intake and metabolic causes. [SOURCE NOTE]
+- Medication review: missed doses, absorption, interactions, recent opioid reductions, rescue use, adherence, over-the-counter/herbal products. [SOURCE NOTE]
+- Assess ECS-CP domains; screen for red flags. [SOURCE NOTE]
+
+B. Examination
+- General examination, performance status, hydration, cognition, nutrition.
+- Abdominal examination: distension, tenderness, guarding, bowel sounds, faecal loading, ascites.
+- Pelvic examination when indicated; skin/wound assessment for lymphoedema, fistulae, pressure areas.
+- Neurological examination when neuropathic pain, back pain or suspected cord compression: power, sensation, reflexes, gait, hip extension in suspected psoas syndrome.
+- Examination for procedural sites/dressing changes to identify incident pain triggers. [CLINICAL EXPLANATION]
+
+C. Diagnostic criteria / assessment tools
+- No single diagnostic test for pain; use structured history + examination + tools.
+- ESAS-r: nine symptoms rated 0-10 by patient (or documented proxy). [SOURCE NOTE]
+- POS/IPOS: multidimensional outcome including physical, emotional, spiritual, information and support needs. [SOURCE NOTE]
+- ECS-CP: categorical N-I-P-A-C profile to classify pain complexity and predict difficulty achieving analgesia. [SOURCE NOTE]
+- Reassess at defined interval using the same tools to show improvement, stability or deterioration. [SOURCE NOTE]
+- Red flags (new back pain with neurological signs, cord compression, fracture, obstruction, infection, metabolic crisis) require urgent assessment rather than tool completion alone. [SOURCE NOTE]
+
+D. Confirmatory / targeted investigations
+- Imaging (CT/MRI) where indicated to diagnose psoas invasion, disease progression, cord compression, fracture or obstruction. [SOURCE NOTE: CT/MRI/pathology shows psoas invasion; source red flags include cord compression/fracture/obstruction/infection.]
+- Pathology where feasible for recurrence/second primary confirmation; biopsy when it will change management. [CLINICAL EXPLANATION]
+- Laboratory assessment for reversible causes: renal function (uraemia, drug dosing), electrolytes, calcium, glucose, full blood count, infection screen; [SOURCE NOTE: delirium causes include infection, dehydration, hypoxia, renal failure, electrolyte abnormalities]; [CLINICAL EXPLANATION] guided by clinical picture.
+- ECG where methadone initiation/QT risk or cardiac history. [SOURCE NOTE: ECG where appropriate].
+- Assessment for mechanical bowel obstruction (clinical, imaging, surgical review in selected patients). [SOURCE NOTE]
+
+E. Diagnostic pitfalls
+- Equating palliative care with terminal care or stopping treatment. [SOURCE NOTE]
+- Confusing ESAS-r, POS/IPOS and ECS-CP; calling ECS-CP a pain score out of 10 or 40. [SOURCE NOTE]
+- Forgetting ESAS-r has nine symptoms, not ten; recording proxy without documenting it. [SOURCE NOTE]
+- Labeling a distended painful abdomen as opioid constipation without excluding obstruction/ileus/progression. [SOURCE NOTE]
+- Calling every rising opioid requirement OIH. [SOURCE NOTE]
+- Treating malignant psoas syndrome as simple musculoskeletal back pain. [SOURCE NOTE]
+- Treating delirium as pure opioid toxicity without looking for infection, dehydration or uraemia. [SOURCE NOTE]
+- Using naloxone for routine drowsiness rather than significant respiratory/CNS depression. [SOURCE NOTE]
+- Decompressing every obstruction/hydronephrosis without goals-of-care discussion. [SOURCE NOTE]
+
+F. Diagnostic algorithm -> see Section 11, Pathway 1.
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 No cancer staging system is the focus of this module. The relevant classifications are clinical assessment tools, pain mechanisms/opioid categories and symptom-management categories.
 
@@ -259,10 +371,10 @@ B. Analgesic ladder classification
 +------------------------------------+--------------------------------------------+----------------------------------------------------------------------+
 | Step                               | Typical agent                              | Teaching point                                                       |
 +------------------------------------+--------------------------------------------+----------------------------------------------------------------------+
-| Step 1 — mild pain                 | Paracetamol, NSAID                         | Continue at higher steps when beneficial and safe (renal, gastric, cardiovascular, bleeding risk) |
-| Step 2 — mild to moderate          | Codeine                                    | Weak opioid prodrug; CYP2D6 variability alters response             |
-| Step 3 — moderate to severe        | Oral immediate-release morphine            | Standard first-choice strong opioid when oral route suitable        |
-| Step 4 — refractory/neuropathic    | Opioid plus adjuvant, block or radiotherapy | Reassess mechanism before escalating opioid                         |
+| Step 1 - mild pain                 | Paracetamol, NSAID                         | Continue at higher steps when beneficial and safe (renal, gastric, cardiovascular, bleeding risk) |
+| Step 2 - mild to moderate          | Codeine                                    | Weak opioid prodrug; CYP2D6 variability alters response             |
+| Step 3 - moderate to severe        | Oral immediate-release morphine            | Standard first-choice strong opioid when oral route suitable        |
+| Step 4 - refractory/neuropathic    | Opioid plus adjuvant, block or radiotherapy | Reassess mechanism before escalating opioid                         |
 | Stable background                  | Extended-release morphine                  | Convert only after 24-hour requirement stable; keep immediate-release rescue |
 | Route failure                      | Subcutaneous morphine                      | Preferred over intramuscular injection in palliative care           |
 +------------------------------------+--------------------------------------------+----------------------------------------------------------------------+
@@ -326,98 +438,11 @@ F. Non-pain palliative problems (domain classification)
 | Psychosocial                       | Anxiety, depression, isolation, spiritual distress                       | Counselling, social work, family support, spiritual care per preference |
 +------------------------------------+-------------------------------------------------------------------------+-----------------------------------------------------------+
 
-================================================================================
-08. CLINICAL FEATURES
-================================================================================
-
-A. Pain presentation
-- Mechanism: nociceptive (somatic/visceral), neuropathic or mixed; site, radiation, onset, duration, triggers, breakthrough episodes, functional impact, prior treatment and adverse effects. [SOURCE NOTE]
-- Neuropathic clues: burning, electric-shock or shooting pain, tingling, numbness, dysaesthesia, allodynia, hyperalgesia, dermatomal or plexus distribution, coexisting weakness or sensory loss. [SOURCE NOTE]
-- Incident pain: transient moderate-to-severe flare precipitated by movement, defaecation, urination or procedure (e.g., dressing changes), over controlled background pain. [SOURCE NOTE]
-- Malignant psoas syndrome: deep ipsilateral back, flank, lower abdominal, groin or thigh pain; painful fixed flexion of the hip or inability to extend it; pain worse with passive hip extension; impaired gait; ipsilateral proximal lumbosacral/lumbar plexopathy with sensory disturbance or weakness. [SOURCE NOTE]
-- OIH: pain becoming more diffuse or spreading beyond original territory; sensitivity to light touch; despite dose escalation. [SOURCE NOTE]
-- Withdrawal: pain plus autonomic/behavioural features after abrupt reduction/interruption. [SOURCE NOTE]
-
-B. Non-pain symptoms
-- Lower-limb lymphoedema: swelling, skin changes, infection risk; may be chronic and not fully reversible. [SOURCE NOTE]
-- Malignant bowel obstruction: abdominal distension, pain, vomiting, constipation/no bowel movement; may mimic opioid constipation; assess for obstruction, ileus, ascites, progression. [SOURCE NOTE]
-- Vaginal bleeding: from necrotic tumour; can be minor/intermittent or major haemorrhage. [SOURCE NOTE]
-- Malodorous vaginal discharge: necrotic tumour. [SOURCE NOTE]
-- Obstructive renal failure: hydronephrosis, uraemia, pruritus, dyspnoea, delirium, worsened pain. [SOURCE NOTE]
-- Fistulae: vesicovaginal (urinary leakage) or rectovaginal (faecal leakage); skin/wound problems. [SOURCE NOTE]
-- Cachexia, fatigue, anorexia; poor performance status in last days; breathlessness, cough, abdominal distension. [SOURCE NOTE]
-- Delirium: altered mental status, multifactorial (opioid toxicity, infection, dehydration, hypoxia, renal failure, electrolyte abnormalities, drug interactions, disease progression). [SOURCE NOTE]
-
-C. Emergency/warning features requiring urgent assessment [SOURCE NOTE / CLINICAL EXPLANATION]
-- New back pain with neurological signs; suspected cord compression (red flag requiring urgent assessment rather than tool completion alone).
-- Fracture, obstruction, infection or metabolic crisis.
-- Heavy vaginal haemorrhage (major haemorrhage) — urgent multidisciplinary management and comfort-focused measures consistent with goals.
-- Suspected mechanical bowel obstruction/perforation (distended painful abdomen, vomiting, no bowel movement, fever).
-- Clinically significant opioid-induced respiratory or CNS depression (naloxone emergency reversal; reversal can precipitate acute pain and withdrawal).
-- Severe sedation, confusion, hallucinations, myoclonus, delirium, seizures (opioid neurotoxicity or other cause).
-- Acute urinary obstruction/renal failure (anuria, confusion, uraemia).
-
-D. Differential presentation
-- Constipation vs malignant bowel obstruction vs ileus vs ascites vs progression. [SOURCE NOTE]
-- Rising pain: tolerance vs OIH vs withdrawal vs neurotoxicity vs disease progression vs new complication (metastasis, fracture, infection, obstruction, cord/plexus compression). [SOURCE NOTE]
-- Delirium: opioid toxicity vs infection vs dehydration vs hypoxia vs renal failure vs electrolytes vs drug interactions vs progression. [SOURCE NOTE]
-- Malignant psoas syndrome vs simple musculoskeletal back pain/sacroiliac dysfunction/trochanteric bursitis/lumbar disc prolapse. [SOURCE NOTE]
-- Fentanyl patch causing delayed toxicity/respiratory depression (especially opioid-naive or rapidly titrated). [SOURCE NOTE]
-- Nausea/vomiting: constipation, gastric stasis, bowel obstruction, medication effect, metabolic disturbance, progressive cancer. [SOURCE NOTE]
-
-================================================================================
-09. DIAGNOSIS
-================================================================================
-
-A. Clinical suspicion and history
-- Recognise advanced/incurable disease early; do not wait for anticancer treatment to stop before integrating palliative care. [SOURCE NOTE]
-- Pain history: mechanism, intensity, site, radiation, onset, duration, triggers, breakthrough episodes, functional effect, previous treatment and adverse effects. [SOURCE NOTE]
-- Add emotional, social, cognitive and spiritual context. [SOURCE NOTE]
-- Bowel history: baseline bowel habit, stool consistency, straining, abdominal pain, nausea, vomiting, last bowel movement; review constipating drugs, hydration, mobility, intake and metabolic causes. [SOURCE NOTE]
-- Medication review: missed doses, absorption, interactions, recent opioid reductions, rescue use, adherence, over-the-counter/herbal products. [SOURCE NOTE]
-- Assess ECS-CP domains; screen for red flags. [SOURCE NOTE]
-
-B. Examination
-- General examination, performance status, hydration, cognition, nutrition.
-- Abdominal examination: distension, tenderness, guarding, bowel sounds, faecal loading, ascites.
-- Pelvic examination when indicated; skin/wound assessment for lymphoedema, fistulae, pressure areas.
-- Neurological examination when neuropathic pain, back pain or suspected cord compression: power, sensation, reflexes, gait, hip extension in suspected psoas syndrome.
-- Examination for procedural sites/dressing changes to identify incident pain triggers. [CLINICAL EXPLANATION]
-
-C. Diagnostic criteria / assessment tools
-- No single diagnostic test for pain; use structured history + examination + tools.
-- ESAS-r: nine symptoms rated 0-10 by patient (or documented proxy). [SOURCE NOTE]
-- POS/IPOS: multidimensional outcome including physical, emotional, spiritual, information and support needs. [SOURCE NOTE]
-- ECS-CP: categorical N-I-P-A-C profile to classify pain complexity and predict difficulty achieving analgesia. [SOURCE NOTE]
-- Reassess at defined interval using the same tools to show improvement, stability or deterioration. [SOURCE NOTE]
-- Red flags (new back pain with neurological signs, cord compression, fracture, obstruction, infection, metabolic crisis) require urgent assessment rather than tool completion alone. [SOURCE NOTE]
-
-D. Confirmatory / targeted investigations
-- Imaging (CT/MRI) where indicated to diagnose psoas invasion, disease progression, cord compression, fracture or obstruction. [SOURCE NOTE: CT/MRI/pathology shows psoas invasion; source red flags include cord compression/fracture/obstruction/infection.]
-- Pathology where feasible for recurrence/second primary confirmation; biopsy when it will change management. [CLINICAL EXPLANATION]
-- Laboratory assessment for reversible causes: renal function (uraemia, drug dosing), electrolytes, calcium, glucose, full blood count, infection screen; [SOURCE NOTE: delirium causes include infection, dehydration, hypoxia, renal failure, electrolyte abnormalities]; [CLINICAL EXPLANATION] guided by clinical picture.
-- ECG where methadone initiation/QT risk or cardiac history. [SOURCE NOTE: ECG where appropriate].
-- Assessment for mechanical bowel obstruction (clinical, imaging, surgical review in selected patients). [SOURCE NOTE]
-
-E. Diagnostic pitfalls
-- Equating palliative care with terminal care or stopping treatment. [SOURCE NOTE]
-- Confusing ESAS-r, POS/IPOS and ECS-CP; calling ECS-CP a pain score out of 10 or 40. [SOURCE NOTE]
-- Forgetting ESAS-r has nine symptoms, not ten; recording proxy without documenting it. [SOURCE NOTE]
-- Labeling a distended painful abdomen as opioid constipation without excluding obstruction/ileus/progression. [SOURCE NOTE]
-- Calling every rising opioid requirement OIH. [SOURCE NOTE]
-- Treating malignant psoas syndrome as simple musculoskeletal back pain. [SOURCE NOTE]
-- Treating delirium as pure opioid toxicity without looking for infection, dehydration or uraemia. [SOURCE NOTE]
-- Using naloxone for routine drowsiness rather than significant respiratory/CNS depression. [SOURCE NOTE]
-- Decompressing every obstruction/hydronephrosis without goals-of-care discussion. [SOURCE NOTE]
-
-F. Diagnostic algorithm → see Section 12, Pathway 1.
-
-================================================================================
-10. LABORATORY / INVESTIGATIONS
-================================================================================
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial investigations
-- Structured pain and symptom assessment (ESAS-r, POS/IPOS, ECS-CP) — these are clinical instruments, not laboratory tests. [SOURCE NOTE]
+- Structured pain and symptom assessment (ESAS-r, POS/IPOS, ECS-CP) - these are clinical instruments, not laboratory tests. [SOURCE NOTE]
 - Bowel assessment and medication review.
 - Baseline renal/hepatic function before opioid selection and dosing; [SOURCE NOTE] renal impairment guides avoidance of morphine/meperidine/codeine/tramadol and caution with oxycodone/hydromorphone; hepatic function must be checked (especially mixed-mechanism opioids).
 - Blood glucose, electrolytes, calcium, full blood count, infection markers where delirium, weakness, nausea or failure to thrive; [CLINICAL EXPLANATION / SOURCE NOTE for delirium causes].
@@ -457,9 +482,8 @@ H. Monitoring investigations
 - Monitor bowel function/response to laxatives/PAMORAs; renal function for dosing adjustments and PAMORA product-specific adjustments. [SOURCE NOTE]
 - Reassess disease and complications when pain changes or red flags appear. [SOURCE NOTE]
 
-================================================================================
-11. MANAGEMENT
-================================================================================
+10. Management
+==============================================================================
 
 A. Early integrated palliative care model
 - [SOURCE NOTE] ESGO/ESTRO/ESP cervical-cancer guideline states early palliative care should be integrated with oncological treatment for advanced cervical cancer. Do not wait for anticancer treatment to stop.
@@ -597,231 +621,8 @@ J. Goals of care / last days
 - Balance procedural burden against anticipated meaningful benefit; avoid interventions without goals discussion (e.g., nephrostomy, stenting, surgery, parenteral nutrition).
 - Shift explicitly to comfort when terminal phase recognised. [SOURCE NOTE]
 
-================================================================================
-12. MANAGEMENT FLOWCHART
-================================================================================
-
-Pathway 1 — Integrating palliative care and assessing the patient
-[SOURCE NOTE / CONSISTENT WITH SECTION 11]
-
-            +-----------------------------------------------+
-            | Advanced or incurable gynaecological cancer   |
-            | Do NOT wait for anticancer treatment to stop |
-            +-----------------------+-----------------------+
-                                    |
-                                    v
-            +-----------------------------------------------+
-            | Integrate palliative care alongside surgery,  |
-            | chemotherapy, radiotherapy or maintenance     |
-            +-----------------------+-----------------------+
-                                    |
-                                    v
-            +-----------------------------------------------+
-            | Assess with tools + history/examination       |
-            | ESAS-r (9 symptoms, 0-10)                     |
-            | POS/IPOS (multidimensional outcomes)          |
-            | ECS-CP (N-I-P-A-C complexity profile)         |
-            +-----------------------+-----------------------+
-                                    |
-                                    v
-            +-----------------------------------------------+
-            | RED FLAGS? New back pain + neuro signs,       |
-            | cord compression, fracture, obstruction,      |
-            | infection, metabolic crisis?                  |
-            +-----------------------+-----------------------+
-                                    |
-                        +-----------+-----------+
-                        | YES                   | NO
-                        v                       v
-            +--------------------------+   +---------------------------+
-            | Urgent assessment and    |   | Build multidisciplinary    |
-            | targeted investigation   |   | symptom plan with patient |
-            | (not tool completion     |   | and family                |
-            | alone)                   |   +-------------+-------------+
-            +--------------------------+                 |
-                                                         v
-                                          Deliver least burdensome effective
-                                          intervention; reassess benefit with
-                                          same tools at defined interval
-                                                         |
-                                          +--------------+--------------+
-                                          |                             |
-                                          v                             v
-                               Reassess: improvement/           Terminal phase recognised?
-                               stability/deterioration          YES -> shift goals explicitly
-                               -> adjust plan                   to comfort; document goals
-
-Pathway 2 — Analgesic ladder and opioid initiation/titration
-[SOURCE NOTE / CONSISTENT WITH SECTION 11]
-
-   PAIN ASSESSMENT (mechanism, intensity, site, triggers, function, prior treatment, adverse effects)
-                                    |
-                                    v
-   Step 1: paracetamol or NSAID for mild pain (if renal/gastric/cardiovascular/bleeding risk allows)
-            + targeted co-analgesic when indicated
-              (corticosteroid for inflammatory/oedematous/psoas pain under specialist direction;
-               neuropathic agent for nerve pain)
-                                    |
-                                    v
-   Step 2: weak opioid (e.g., codeine) for mild-to-moderate pain
-            (CYP2D6 variability; avoid in significant renal impairment when alternatives exist)
-                                    |
-                                    v
-   Step 3: strong opioid for moderate-to-severe pain
-            -> ORAL IMMEDIATE-RELEASE MORPHINE (first choice if oral route suitable)
-            -> Start low, reassess early, titrate to effect and adverse effects
-            -> Do NOT start modified-release while pain unstable
-                                    |
-                                    v
-   Is 24-hour requirement stable?
-        | NO                                              | YES
-        v                                                 v
-   Continue IR morphine with rescue;             Convert to extended-release background
-   reassess cause/mechanism;                     + keep immediate-release rescue dose
-   consider adjuvant/radiotherapy/block          (rescue per named guideline:
-        |                                          notes 1/6-1/10; ESMO 10-15%;
-        |                                          ASCO 5-20% of daily morphine-equivalent)
-        v
-   Breakthrough/incident pain?
-        -> Give immediate-release rescue dose before predictable trigger
-        -> Reassess analgesia, sedation, respiration, bowel function, rescue count
-        -> Frequent rescue -> recalculate baseline and re-examine mechanism
-                                    |
-                                    v
-   Refractory pain / unacceptable adverse effects
-        -> Rotate opioid (renal/hepatic function, route, swallowing, tolerance)
-        -> Add neuropathic adjuvant (gabapentin/pregabalin/duloxetine/TCA)
-        -> Consider palliative radiotherapy, nerve/plexus block, spinal analgesia
-        -> Refer specialist palliative/pain care early
-
-Pathway 3 — Choosing an opioid in renal impairment
-[SOURCE NOTE / CONSISTENT WITH SECTION 11]
-
-   Significant renal impairment + strong opioid needed?
-                    |
-                    v
-   Avoid WHEN ALTERNATIVES EXIST:
-      morphine (M3G/M6G accumulation -> neurotoxicity)
-      meperidine/pethidine (normeperidine -> neuroexcitation/seizures)
-      codeine (CYP2D6 prodrug, metabolite accumulation)
-      tramadol (active metabolite, seizure/serotonin risk)
-                    |
-                    v
-   Consider alternatives WITH monitoring:
-      FENTANYL: no clinically important active renally cleared metabolite;
-                transdermal patch ONLY for opioid-tolerant stable patients,
-                NEVER opioid-naive or rapid titration;
-                transmucosal only for breakthrough in opioid-tolerant, product-specific
-      OXYCODONE / HYDROMORPHONE: still require careful titration and monitoring
-      METHADONE: specialist only; long/variable half-life, QT risk, ECG
-                    |
-                    v
-   Reassess pain, sedation, respiration, bowel function and renal function regularly
-
-Pathway 4 — Opioid-induced constipation and PAMORAs
-[SOURCE NOTE / CONSISTENT WITH SECTION 11]
-
-   Patient on regular opioid with abdominal distension/constipation
-                    |
-                    v
-   Baseline bowel history: stool frequency/consistency, straining, pain,
-   nausea/vomiting, last bowel movement; review constipating drugs,
-   hydration, mobility, intake, metabolic causes
-                    |
-                    v
-   RED FLAGS? Distension + vomiting + absolute constipation, acute abdomen,
-   suspected mechanical bowel obstruction, ileus, ascites, progression?
-        | YES                                              | NO
-        v                                                 v
-   Assess/exclude obstruction (imaging/surgical review);     Start/continue prophylaxis when
-   do NOT give PAMORA if obstruction known/suspected        regular opioid begins:
-                                                             stimulant (senna) +/- stool softener
-                                                             + osmotic (PEG) per local protocol
-                                                                      |
-                                                                      v
-                                                         Optimise laxatives; target soft formed
-                                                         stool without straining
-                                                                      |
-                                                         OIC persists despite adequate regimen
-                                                         and obstruction excluded?
-                                                              | YES                | NO
-                                                              v                    v
-                                                         Consider PAMORA       Continue/
-                                                         (methylnaltrexone SC, reassess
-                                                          naloxegol oral,      regularly
-                                                          naldemedine oral)
-                                                              |
-                                                         Check product info (dose, route,
-                                                         renal adjustment, interactions);
-                                                         avoid in obstruction; caution if
-                                                         bowel-wall integrity compromised
-
-   Naloxone: ONLY for clinically significant opioid-induced respiratory/CNS depression,
-   NOT routine drowsiness/constipation. Reversal may precipitate pain and withdrawal.
-
-Pathway 5 — Rising pain on opioids: tolerance, OIH, withdrawal, progression
-[SOURCE NOTE / CONSISTENT WITH SECTION 11]
-
-   Pain worsening despite escalating opioid
-                    |
-                    v
-   Reassess disease: new metastasis, fracture, infection, obstruction,
-   cord/plexus compression
-                    |
-                    v
-   Review medication: missed doses, absorption, interactions, recent reductions,
-   rescue use, adherence
-                    |
-                    v
-   Characterise pattern:
-     - Less analgesia same dose -> TOLERANCE
-     - Paradoxical diffuse increased sensitivity, pain outside original area,
-       escalation worsens -> OIH
-     - Pain + autonomic/behavioural features after abrupt reduction -> WITHDRAWAL
-     - Sedation, confusion, hallucinations, myoclonus, delirium, seizures -> NEUROTOXICITY
-     - New/changed pain with tumour change -> DISEASE PROGRESSION
-     - Burning/shooting + sensory signs -> NEUROPATHIC COMPONENT
-                    |
-                    v
-   Targeted response:
-     Treat cause; optimise/rotate opioid; add neuropathic adjuvant;
-     cautious opioid reduction/rotation/NMDA-modulating strategy (methadone/ketamine)
-     for suspected OIH with specialist input; AVOID abrupt discontinuation in
-     physically dependent patient; palliative radiotherapy/block for focal disease
-                    |
-                    v
-   Refer specialist palliative/pain care early for refractory/complex presentations
-
-Pathway 6 — Non-pain palliation
-[SOURCE NOTE / CONSISTENT WITH SECTION 11]
-
-   Identify dominant problem: bleeding / obstruction / lymphoedema / fistula /
-   renal failure / malodour / cachexia/fatigue / psychosocial distress
-                    |
-                    v
-   Assess goals, prognosis and performance status; what does the patient value?
-                    |
-                    v
-   Choose least burdensome effective option; involve MDT
-   (palliative medicine, radiation oncology, interventional radiology, nursing, allied health)
-                    |
-                    v
-   Deliver and reassess; continue only if meaningful benefit
-
-   Specific branches:
-     Vaginal bleeding -> palliative RT / tranexamic acid / packing / selective embolisation
-     Malignant bowel obstruction -> antiemetic/antisecretory/analgesic/individualised bowel
-        strategy; surgery only for selected patients; parenteral nutrition/fluids not automatic
-     Obstructive renal failure -> stent or nephrostomy ONLY after goals assessment,
-        weighing procedural burden/complications against anticipated benefit
-     Lymphoedema -> skin care, infection prevention, compression, manual lymphatic drainage
-     Malodorous discharge -> vaginal hygiene/irrigation; selected topical antimicrobials
-     Fistula/cachexia/fatigue -> wound/skin care, nutritional support where useful,
-        psychological/social/spiritual support
-
-================================================================================
-13. COMPLICATIONS AND PROGNOSIS
-================================================================================
+10.1 Complications and prognosis
+--------------------------------
 
 A. Disease-related complications
 - [SOURCE NOTE] Advanced cervical cancer: pain including neuropathic pelvic pain, lower-limb lymphoedema, malignant intestinal obstruction, vaginal bleeding, malodorous discharge, obstructive renal failure, fistulae, cachexia and fatigue.
@@ -857,11 +658,10 @@ C. Prognosis
 - [SOURCE NOTE] Malignant psoas syndrome is often refractory to routine analgesia and requires multimodal care.
 - [SOURCE NOTE] Quality marker: CT within 30 days of death is a possible marker of burdensome end-of-life care, context-dependent, not a stand-alone quality metric.
 
-Data limitation: no numerical prognosis, survival or complication rates are given in the source material except the source-note CRNP estimate (~40%, Section 04). Do not invent figures.
+Data limitation: no numerical prognosis, survival or complication rates are given in the source material except the source-note CRNP estimate (~40%, Section 4). Do not invent figures.
 
-================================================================================
-14. FOLLOW-UP AND COUNSELLING
-================================================================================
+10.2 Follow-up and counselling
+------------------------------
 
 A. Reassessment schedule and monitoring
 - [SOURCE NOTE] Reassess pain and symptoms at a defined interval using the same tools (ESAS-r, POS/IPOS, ECS-CP) to show improvement, stability or deterioration.
@@ -888,7 +688,7 @@ C. Counselling patients and families
 - [SOURCE NOTE] Fentanyl patch: explain delayed onset/offset; not for rapid pain control; avoid heat exposure (general patch advice); keep patch safe from children/pets. [CLINICAL EXPLANATION]
 - [SOURCE NOTE] Breakthrough dosing: explain rescue dose and when to use it; report frequent rescue needs.
 - [SOURCE NOTE] Bowel regimen: explain constipation prevention and the difference between OIC and obstruction; report vomiting, distension, no bowel movement.
-- [SOURCE NOTE] Warn about red flags: new back pain with weakness/numbness, inability to pass urine, severe abdominal pain/vomiting, heavy bleeding, fever — seek urgent care.
+- [SOURCE NOTE] Warn about red flags: new back pain with weakness/numbness, inability to pass urine, severe abdominal pain/vomiting, heavy bleeding, fever - seek urgent care.
 - [SOURCE NOTE] Goals of care and transition to last days: discuss poor performance status, anorexia, breathlessness, cough, abdominal distension; document preferences; discuss that parenteral nutrition/fluids are not automatically beneficial at end of life and that procedures (stents, surgery) are matched to goals.
 - [SOURCE NOTE] Caregiver support: social work, nursing, spiritual care; bereavement support as relevant. [CLINICAL EXPLANATION]
 
@@ -896,9 +696,8 @@ D. Recurrence prevention / quality improvement
 - Not a recurrence-prevention module; however avoid unnecessary investigations/interventions that add burden; use CT within 30 days of death as a context-dependent quality marker. [SOURCE NOTE]
 - Ensure early palliative care integration; involve pain teams/social services where specialist palliative unavailable. [SOURCE NOTE]
 
-================================================================================
-15. HIGH-YIELD REVISION
-================================================================================
+10.3 High-yield revision, rapid recall and MCQs
+-----------------------------------------------
 
 A. Numerical values and assessment cutoffs
 - ESAS-r: 9 symptoms, each 0-10; 0 = none, 10 = worst; self-report (proxy documented as such).
@@ -910,8 +709,8 @@ A. Numerical values and assessment cutoffs
 - Breakthrough/rescue: handwritten notes ~1/6-1/10 of total 24-hour opioid dose; ESMO 10-15% of total daily dose; ASCO 5-20% of daily morphine-equivalent dose.
 - Parenteral morphine: broadly 1/2 to 1/3 of oral dose as rough teaching concept; exact conversion requires local tables/clinical context.
 - CRNP prevalence: handwritten ~40% (source-note estimate varying by cancer type, stage, definition, assessment).
-- Mixed-mechanism note ranges: tramadol 300-400 mg/day; tapentadol 500-600 mg/day — historical source-note figures, NOT endorsed maxima.
-- Quality marker: CT within 30 days of death — possible marker of burdensome end-of-life care, context-dependent, not stand-alone.
+- Mixed-mechanism note ranges: tramadol 300-400 mg/day; tapentadol 500-600 mg/day - historical source-note figures, NOT endorsed maxima.
+- Quality marker: CT within 30 days of death - possible marker of burdensome end-of-life care, context-dependent, not stand-alone.
 - Corticosteroid dose annotation: handwritten, not reproducible; not carried forward.
 
 B. Key differences and frequently confused concepts
@@ -1011,6 +810,225 @@ F. Non-pain palliation quick table
 | Fistula/cachexia/fatigue           | Multidisciplinary symptom control, wound/skin care, nutrition where useful, psychological/social/spiritual support |
 +------------------------------------+---------------------------------------------------------------------------------------------+
 
-================================================================================
 END OF MODULE 11
-================================================================================
+
+11. Management Flowchart
+==============================================================================
+
+Pathway 1 - Integrating palliative care and assessing the patient
+[SOURCE NOTE / CONSISTENT WITH SECTION 11]
+
+            +-----------------------------------------------+
+            | Advanced or incurable gynaecological cancer   |
+            | Do NOT wait for anticancer treatment to stop |
+            +-----------------------+-----------------------+
+                                    |
+                                    v
+            +-----------------------------------------------+
+            | Integrate palliative care alongside surgery,  |
+            | chemotherapy, radiotherapy or maintenance     |
+            +-----------------------+-----------------------+
+                                    |
+                                    v
+            +-----------------------------------------------+
+            | Assess with tools + history/examination       |
+            | ESAS-r (9 symptoms, 0-10)                     |
+            | POS/IPOS (multidimensional outcomes)          |
+            | ECS-CP (N-I-P-A-C complexity profile)         |
+            +-----------------------+-----------------------+
+                                    |
+                                    v
+            +-----------------------------------------------+
+            | RED FLAGS? New back pain + neuro signs,       |
+            | cord compression, fracture, obstruction,      |
+            | infection, metabolic crisis?                  |
+            +-----------------------+-----------------------+
+                                    |
+                        +-----------+-----------+
+                        | YES                   | NO
+                        v                       v
+            +--------------------------+   +---------------------------+
+            | Urgent assessment and    |   | Build multidisciplinary    |
+            | targeted investigation   |   | symptom plan with patient |
+            | (not tool completion     |   | and family                |
+            | alone)                   |   +-------------+-------------+
+            +--------------------------+                 |
+                                                         v
+                                          Deliver least burdensome effective
+                                          intervention; reassess benefit with
+                                          same tools at defined interval
+                                                         |
+                                          +--------------+--------------+
+                                          |                             |
+                                          v                             v
+                               Reassess: improvement/           Terminal phase recognised?
+                               stability/deterioration          YES -> shift goals explicitly
+                               -> adjust plan                   to comfort; document goals
+
+Pathway 2 - Analgesic ladder and opioid initiation/titration
+[SOURCE NOTE / CONSISTENT WITH SECTION 11]
+
+   PAIN ASSESSMENT (mechanism, intensity, site, triggers, function, prior treatment, adverse effects)
+                                    |
+                                    v
+   Step 1: paracetamol or NSAID for mild pain (if renal/gastric/cardiovascular/bleeding risk allows)
+            + targeted co-analgesic when indicated
+              (corticosteroid for inflammatory/oedematous/psoas pain under specialist direction;
+               neuropathic agent for nerve pain)
+                                    |
+                                    v
+   Step 2: weak opioid (e.g., codeine) for mild-to-moderate pain
+            (CYP2D6 variability; avoid in significant renal impairment when alternatives exist)
+                                    |
+                                    v
+   Step 3: strong opioid for moderate-to-severe pain
+            -> ORAL IMMEDIATE-RELEASE MORPHINE (first choice if oral route suitable)
+            -> Start low, reassess early, titrate to effect and adverse effects
+            -> Do NOT start modified-release while pain unstable
+                                    |
+                                    v
+   Is 24-hour requirement stable?
+        | NO                                              | YES
+        v                                                 v
+   Continue IR morphine with rescue;             Convert to extended-release background
+   reassess cause/mechanism;                     + keep immediate-release rescue dose
+   consider adjuvant/radiotherapy/block          (rescue per named guideline:
+        |                                          notes 1/6-1/10; ESMO 10-15%;
+        |                                          ASCO 5-20% of daily morphine-equivalent)
+        v
+   Breakthrough/incident pain?
+        -> Give immediate-release rescue dose before predictable trigger
+        -> Reassess analgesia, sedation, respiration, bowel function, rescue count
+        -> Frequent rescue -> recalculate baseline and re-examine mechanism
+                                    |
+                                    v
+   Refractory pain / unacceptable adverse effects
+        -> Rotate opioid (renal/hepatic function, route, swallowing, tolerance)
+        -> Add neuropathic adjuvant (gabapentin/pregabalin/duloxetine/TCA)
+        -> Consider palliative radiotherapy, nerve/plexus block, spinal analgesia
+        -> Refer specialist palliative/pain care early
+
+Pathway 3 - Choosing an opioid in renal impairment
+[SOURCE NOTE / CONSISTENT WITH SECTION 11]
+
+   Significant renal impairment + strong opioid needed?
+                    |
+                    v
+   Avoid WHEN ALTERNATIVES EXIST:
+      morphine (M3G/M6G accumulation -> neurotoxicity)
+      meperidine/pethidine (normeperidine -> neuroexcitation/seizures)
+      codeine (CYP2D6 prodrug, metabolite accumulation)
+      tramadol (active metabolite, seizure/serotonin risk)
+                    |
+                    v
+   Consider alternatives WITH monitoring:
+      FENTANYL: no clinically important active renally cleared metabolite;
+                transdermal patch ONLY for opioid-tolerant stable patients,
+                NEVER opioid-naive or rapid titration;
+                transmucosal only for breakthrough in opioid-tolerant, product-specific
+      OXYCODONE / HYDROMORPHONE: still require careful titration and monitoring
+      METHADONE: specialist only; long/variable half-life, QT risk, ECG
+                    |
+                    v
+   Reassess pain, sedation, respiration, bowel function and renal function regularly
+
+Pathway 4 - Opioid-induced constipation and PAMORAs
+[SOURCE NOTE / CONSISTENT WITH SECTION 11]
+
+   Patient on regular opioid with abdominal distension/constipation
+                    |
+                    v
+   Baseline bowel history: stool frequency/consistency, straining, pain,
+   nausea/vomiting, last bowel movement; review constipating drugs,
+   hydration, mobility, intake, metabolic causes
+                    |
+                    v
+   RED FLAGS? Distension + vomiting + absolute constipation, acute abdomen,
+   suspected mechanical bowel obstruction, ileus, ascites, progression?
+        | YES                                              | NO
+        v                                                 v
+   Assess/exclude obstruction (imaging/surgical review);     Start/continue prophylaxis when
+   do NOT give PAMORA if obstruction known/suspected        regular opioid begins:
+                                                             stimulant (senna) +/- stool softener
+                                                             + osmotic (PEG) per local protocol
+                                                                      |
+                                                                      v
+                                                         Optimise laxatives; target soft formed
+                                                         stool without straining
+                                                                      |
+                                                         OIC persists despite adequate regimen
+                                                         and obstruction excluded?
+                                                              | YES                | NO
+                                                              v                    v
+                                                         Consider PAMORA       Continue/
+                                                         (methylnaltrexone SC, reassess
+                                                          naloxegol oral,      regularly
+                                                          naldemedine oral)
+                                                              |
+                                                         Check product info (dose, route,
+                                                         renal adjustment, interactions);
+                                                         avoid in obstruction; caution if
+                                                         bowel-wall integrity compromised
+
+   Naloxone: ONLY for clinically significant opioid-induced respiratory/CNS depression,
+   NOT routine drowsiness/constipation. Reversal may precipitate pain and withdrawal.
+
+Pathway 5 - Rising pain on opioids: tolerance, OIH, withdrawal, progression
+[SOURCE NOTE / CONSISTENT WITH SECTION 11]
+
+   Pain worsening despite escalating opioid
+                    |
+                    v
+   Reassess disease: new metastasis, fracture, infection, obstruction,
+   cord/plexus compression
+                    |
+                    v
+   Review medication: missed doses, absorption, interactions, recent reductions,
+   rescue use, adherence
+                    |
+                    v
+   Characterise pattern:
+     - Less analgesia same dose -> TOLERANCE
+     - Paradoxical diffuse increased sensitivity, pain outside original area,
+       escalation worsens -> OIH
+     - Pain + autonomic/behavioural features after abrupt reduction -> WITHDRAWAL
+     - Sedation, confusion, hallucinations, myoclonus, delirium, seizures -> NEUROTOXICITY
+     - New/changed pain with tumour change -> DISEASE PROGRESSION
+     - Burning/shooting + sensory signs -> NEUROPATHIC COMPONENT
+                    |
+                    v
+   Targeted response:
+     Treat cause; optimise/rotate opioid; add neuropathic adjuvant;
+     cautious opioid reduction/rotation/NMDA-modulating strategy (methadone/ketamine)
+     for suspected OIH with specialist input; AVOID abrupt discontinuation in
+     physically dependent patient; palliative radiotherapy/block for focal disease
+                    |
+                    v
+   Refer specialist palliative/pain care early for refractory/complex presentations
+
+Pathway 6 - Non-pain palliation
+[SOURCE NOTE / CONSISTENT WITH SECTION 11]
+
+   Identify dominant problem: bleeding / obstruction / lymphoedema / fistula /
+   renal failure / malodour / cachexia/fatigue / psychosocial distress
+                    |
+                    v
+   Assess goals, prognosis and performance status; what does the patient value?
+                    |
+                    v
+   Choose least burdensome effective option; involve MDT
+   (palliative medicine, radiation oncology, interventional radiology, nursing, allied health)
+                    |
+                    v
+   Deliver and reassess; continue only if meaningful benefit
+
+   Specific branches:
+     Vaginal bleeding -> palliative RT / tranexamic acid / packing / selective embolisation
+     Malignant bowel obstruction -> antiemetic/antisecretory/analgesic/individualised bowel
+        strategy; surgery only for selected patients; parenteral nutrition/fluids not automatic
+     Obstructive renal failure -> stent or nephrostomy ONLY after goals assessment,
+        weighing procedural burden/complications against anticipated benefit
+     Lymphoedema -> skin care, infection prevention, compression, manual lymphatic drainage
+     Malodorous discharge -> vaginal hygiene/irrigation; selected topical antimicrobials
+     Fistula/cachexia/fatigue -> wound/skin care, nutritional support where useful,
+        psychological/social/spiritual support

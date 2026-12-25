@@ -6,7 +6,8 @@ Annotation key:
 [SOURCE NOTE] = fact preserved from the existing module source material (StatPearls 2025 review as represented there).
 [CLINICAL EXPLANATION] = added explanatory or organisational prose of established clinical concepts.
 
-01. TOPIC / INTRODUCTION
+01. Topic / Clinical Overview
+==============================================================================
 
 [SOURCE NOTE] This module covers normal labor: its physiology, evaluation and management, following the StatPearls review "Normal Labor: Physiology, Evaluation, and Management" (NBK544290, 2025). It is core obstetrics and is very high-yield for postgraduate examinations.
 
@@ -27,7 +28,39 @@ Annotation key:
 
 [CLINICAL EXPLANATION] Source evidence base: this document is a corpus-derived rebuild of the existing clinical module based on StatPearls (NBK544290, 2025) and incorporates guideline comparisons (ACOG, NICE, WHO, SOGC, ACNM) as they appear in the source material. It does not claim independent live guideline re-verification. Where source guidelines differ (for example, early versus delayed pushing), both positions are presented.
 
-02. DEFINITION
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Normal Labor: Physiology, Evaluation, and Management (MED, 2025). Europe PMC PMID 31335010; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A31335010&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+Items not independently verified in this pass (pending):
+- Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] True labor is defined clinically by regular, clinically significant contractions accompanied by objective cervical dilatation and/or effacement. False labor (Braxton Hicks contractions) produces painful contractions without cervical dilatation or effacement. The onset of labor is often identified retrospectively and may not be a single moment.
 
@@ -66,7 +99,8 @@ Annotation key:
 - Prolonged second stage thresholds depend on parity and are modified by epidural use and clinical context; arrest can be diagnosed earlier if there is no rotation or descent.
 - Normal third stage is 5-30 minutes; >30 minutes requires evaluation for retained placenta or accreta.
 
-03. INCIDENCE
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source material does not provide an incidence rate (new events per population-time) for spontaneous labor onset. It reports epidemiologic data on timing of delivery in a London cohort of more than 122,000 nulliparous women: median delivery was 39 weeks in Black and Asian women and 40 weeks in white European women; preterm birth before 37 weeks occurred in 8%, 7% and 5% respectively. It also reports outcomes in a cohort of 606 nulliparas: 74% spontaneous vaginal delivery, 11% operative vaginal delivery, 15% caesarean delivery.
 [CLINICAL EXPLANATION] The London figures are proportions/medians, not incidence rates, and the 606-nullipara figures are outcome proportions in a cohort rather than population incidence. True incidence of labor onset or of specific labor abnormalities is not stated in the source; this is a data limitation.
@@ -77,12 +111,14 @@ Annotation key:
 - Epidural analgesia lengthens the second stage.
 [CLINICAL EXPLANATION] Geographical variation in labor onset and outcomes exists, but the source provides no global incidence figures. The London cohort data should not be extrapolated as a worldwide rate.
 
-04. PREVALENCE
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] The source material does not report prevalence of normal labor or of specific labor stages in a population. The closest epidemiological data are the London nulliparous cohort (preterm birth <37 weeks in 8% of Black, 7% of Asian and 5% of white European women; median delivery 39 vs 40 weeks) and the 606-nullipara outcome distribution (74% spontaneous vaginal, 11% operative vaginal, 15% caesarean).
 [CLINICAL EXPLANATION] These figures describe selected cohorts and are not overall prevalence of normal labor, nor prevalence of dystocia. The source provides no prevalence data by parity, region or setting; state this as a limitation. Do not confuse prevalence with the cumulative incidence of an outcome during a cohort follow-up, or with recurrence risks.
 
-05. RISK FACTORS
+05. Risk Factors
+==============================================================================
 
 [CLINICAL EXPLANATION] The source does not present a formal list of risk factors for normal labor (normal labor is the physiological outcome). It presents the determinants of labor and factors that influence its course. These are the "3 Ps" and their components:
 
@@ -102,12 +138,13 @@ D. Parity and epidural
 [SOURCE NOTE] Nulliparous women have a longer active second stage and longer latent phase than multiparas. Multiparas dilate faster after 6 cm; before 6 cm both dilate at similar rates. Epidural lengthens the second stage (Zhang mean 1.1 vs 0.6 hours in nulliparas; 95th percentile 3.6 vs 2.8 hours). ACOG prolonged second-stage thresholds are >3 hours nulliparous versus >2 hours multiparous.
 
 E. Fetal and maternal factors in the source's epidemiology
-[SOURCE NOTE] Gestational age and ethnicity affect timing of delivery (London cohort median 39 vs 40 weeks; preterm 5-8%). [CLINICAL EXPLANATION] Other clinical modifiers (oxytocin use, amniotomy, maternal position, hydration, support, pushing timing) are management factors addressed in Section 11 rather than risk factors for normal labor.
+[SOURCE NOTE] Gestational age and ethnicity affect timing of delivery (London cohort median 39 vs 40 weeks; preterm 5-8%). [CLINICAL EXPLANATION] Other clinical modifiers (oxytocin use, amniotomy, maternal position, hydration, support, pushing timing) are management factors addressed in Section 10 rather than risk factors for normal labor.
 
 F. Protective factors
 [SOURCE NOTE] Continuous one-to-one support, freedom of position, hydration, adequate analgesia, avoiding unnecessary interventions (amniotomy, shaving, enema, routine episiotomy, continuous IV fluids) and upright/free birth positions are supportive of normal labor. Antenatal education, birth plans and relaxation reduce anxiety. [CLINICAL EXPLANATION] These are care practices that promote physiological labor rather than preventive treatments.
 
-06. PATHOPHYSIOLOGY
+06. Pathophysiology
+==============================================================================
 
 [SOURCE NOTE] Proposed triggers of labor:
 - Intrauterine inflammation.
@@ -141,7 +178,104 @@ F. Protective factors
 
 [CLINICAL EXPLANATION] Fetal adaptation: the fetal head moulds to the pelvis; caput succedaneum and moulding are documented during labour. Uterine contractions transiently reduce placental perfusion, so intrapartum monitoring assesses fetal tolerance.
 
-07. CLASSIFICATION / TYPES / GRADING / STAGING
+07. Clinical Features
+==============================================================================
+
+[SOURCE NOTE] Features of true versus false labor:
+- True labor: regular, clinically significant contractions, objectively producing cervical dilatation and/or effacement.
+- False labor (Braxton Hicks): irregular, painful contractions with no cervical dilatation or effacement.
+- The onset of labor is often identified retrospectively; Braxton Hicks contractions occur throughout pregnancy and should not be labelled true labor.
+
+[SOURCE NOTE] Pre-labor signs:
+- Lightening: change in abdominal shape with fetal descent into the pelvis; may bring leg oedema and urinary frequency.
+- Bloody show/mucus plug: loss occurs as the cervix effaces, often before true labor, especially in nulliparas; it may precede labour by days.
+- Membrane rupture: may occur before or during labor; pooling of fluid in the posterior vagina.
+
+[SOURCE NOTE] Established active labor:
+- Regular contractions every 2-5 minutes requiring focused attention.
+- Documented cervical dilatation and effacement; descent of the presenting part.
+- Thick meconium-stained fluid is associated with more fetal distress.
+
+[SOURCE NOTE] Warning signs on arrival (ACOG):
+- Vaginal bleeding.
+- Acute abdominal pain.
+- Fever >=38 degrees C.
+- Abnormal maternal vital signs.
+- Abnormal fetal heart rate (FHR).
+
+[SOURCE NOTE] Third-stage signs of placental separation:
+- Gush of blood.
+- Lengthening of the umbilical cord.
+- Globular uterine fundus.
+- Placenta usually expelled within 5-30 minutes.
+
+[CLINICAL EXPLANATION] Atypical and emergency features:
+- Abnormal labor: slow progress, arrest, inadequate contractions, caput/moulding, meconium, abnormal FHR.
+- Shoulder dystocia: difficulty delivering the shoulders after the head; signs include the "turtle sign" (retraction of the fetal head against the perineum) and failure of restitution; risk of brachial plexus injury, clavicle fracture and hypoxia.
+- Uterine rupture: sudden severe pain, vaginal bleeding, loss of station and fetal distress; the source lists sudden pain and bleeding, loss of station and fetal distress.
+- Amniotic fluid embolism (AFE): acute cardiopulmonary collapse and coagulopathy during labor or postpartum.
+- Cord prolapse: sudden fetal bradycardia or variable decelerations after membrane rupture; a loop of cord may be felt or seen; urgent delivery is required.
+- Placenta accreta spectrum: suspected when the placenta is not delivered after 30 minutes or there is abnormal adherence; the source links prolonged third stage with accreta.
+- Postpartum haemorrhage: excessive bleeding after delivery; uterine atony is the commonest cause in the broader obstetric literature (the source in Module 33 cites atony as the commonest cause of PPH).
+
+[CLINICAL EXPLANATION] Why findings occur: contractions cause cervical stretching and prostaglandin release, producing painful cramps; cervical effacement disrupts cervical capillaries causing bloody show; fetal descent relieves diaphragmatic pressure (lightening) but presses on the bladder and pelvic veins; compression of the vena cava in the supine position causes aortocaval compression and hypotension.
+
+08. Diagnosis
+==============================================================================
+
+[SOURCE NOTE] Diagnostic approach in the source: the clinician determines whether the woman is in true labor, reviews the prenatal record and examines with a sterile speculum before digital examination, after excluding placenta praevia (by chart or ultrasound) and prelabor rupture of membranes.
+
+Step-by-step evaluation:
+1. Vital signs and FHR; CTG for a period.
+2. Review prenatal record, comorbidities and group B streptococcus (GBS) status.
+3. History: contractions (onset, frequency, duration, severity), fluid leakage, bleeding, fetal movements, last oral intake.
+4. Sterile speculum examination for membrane rupture and liquor colour.
+5. Exclude placenta praevia, then perform a sterile digital examination.
+6. Abdominal examination: lie, presentation, position and size (Leopold manoeuvres).
+7. Assess admission criteria; investigate if warning signs are present.
+
+[SOURCE NOTE] Tests during evaluation:
+- Membrane rupture: pooling in posterior vagina; if unclear, use ferning, pH or amniotic fluid protein tests.
+- Fetal monitoring: CTG or intermittent auscultation.
+- Bedside ultrasound as needed.
+- Admission tests: complete blood count (CBC), type and screen; HIV, hepatitis B and C and syphilis in high-risk women (or all women in some regions).
+- GBS status from the prenatal record.
+
+[SOURCE NOTE] Admission criteria:
+- Regular strong contractions.
+- 4-5 cm dilatation with documented change.
+- Effacement >=80%.
+- Ruptured membranes with contractions.
+
+[SOURCE NOTE] Differential diagnosis of labor-like presentation:
+- Early latent labor.
+- Braxton Hicks contractions (false labor).
+- Pre-labor (premature) rupture of membranes (PROM).
+- Placental abruption.
+- Uterine rupture.
+- Urinary tract infection.
+- Vaginitis.
+- Nephrolithiasis.
+- Gastrointestinal causes.
+
+[SOURCE NOTE] Diagnostic pitfalls:
+- Digital examination before excluding placenta praevia: sterile speculum assessment comes first; digital examination is done only after placenta praevia and prelabor rupture of membranes have been ruled out.
+- Calling Braxton Hicks contractions true labor.
+- Forgetting that lightening and bloody show can precede labor by days.
+- Admitting every woman with early contractions (early admission in latent phase increases intervention rates).
+- Forgetting GBS status on chart review.
+- Using 4 cm and Friedman timings for modern ACOG active phase: ACOG uses 6 cm and prolonged latent phase >16 hours regardless of parity.
+- Diagnosing active-phase arrest before 6 cm.
+- Ignoring epidural when judging second-stage length.
+- Missing rupture, abruptio or urgent fetal compromise when warning signs are present.
+
+[SOURCE NOTE] Urgent evaluation indications: the ACOG warning signs (vaginal bleeding, acute abdominal pain, fever >=38 degrees C, abnormal maternal vital signs, abnormal FHR) require immediate evaluation rather than routine admission triage. [CLINICAL EXPLANATION] Also urgent: cord prolapse, suspected uterine rupture, seizure, severe hypertension, postpartum haemorrhage, maternal collapse, or non-reassuring fetal status.
+
+Diagnostic algorithm (text):
+Pregnant woman reports contractions/fluid/bleeding -> triage vitals + FHR/CTG -> history and prenatal record -> sterile speculum (membranes, liquor, bleeding, exclude praevia) -> if no praevia, digital exam (dilatation, effacement, station, position) -> true labor? YES (regular contractions + cervical change) -> admit if criteria met; NO -> consider false labor/other differential -> investigate warning signs.
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 [SOURCE NOTE] Labor classification in the source comprises:
 A. True labor versus false labor.
@@ -216,101 +350,8 @@ TABLE 4. Fetal orientation and station (source)
 
 [CLINICAL EXPLANATION] Management implications: the 6 cm active-phase threshold and the strict criteria for arrest prevent premature caesarean for dystocia; prolonged latent phase is managed supportively (most women stop contracting or progress with oxytocin or amniotomy), not by caesarean. Second-stage limits depend on parity and epidural; arrest may be diagnosed earlier when there is no rotation or descent. Third-stage duration >30 minutes prompts active management and evaluation for retained placenta or accreta.
 
-08. CLINICAL FEATURES
-
-[SOURCE NOTE] Features of true versus false labor:
-- True labor: regular, clinically significant contractions, objectively producing cervical dilatation and/or effacement.
-- False labor (Braxton Hicks): irregular, painful contractions with no cervical dilatation or effacement.
-- The onset of labor is often identified retrospectively; Braxton Hicks contractions occur throughout pregnancy and should not be labelled true labor.
-
-[SOURCE NOTE] Pre-labor signs:
-- Lightening: change in abdominal shape with fetal descent into the pelvis; may bring leg oedema and urinary frequency.
-- Bloody show/mucus plug: loss occurs as the cervix effaces, often before true labor, especially in nulliparas; it may precede labour by days.
-- Membrane rupture: may occur before or during labor; pooling of fluid in the posterior vagina.
-
-[SOURCE NOTE] Established active labor:
-- Regular contractions every 2-5 minutes requiring focused attention.
-- Documented cervical dilatation and effacement; descent of the presenting part.
-- Thick meconium-stained fluid is associated with more fetal distress.
-
-[SOURCE NOTE] Warning signs on arrival (ACOG):
-- Vaginal bleeding.
-- Acute abdominal pain.
-- Fever >=38 degrees C.
-- Abnormal maternal vital signs.
-- Abnormal fetal heart rate (FHR).
-
-[SOURCE NOTE] Third-stage signs of placental separation:
-- Gush of blood.
-- Lengthening of the umbilical cord.
-- Globular uterine fundus.
-- Placenta usually expelled within 5-30 minutes.
-
-[CLINICAL EXPLANATION] Atypical and emergency features:
-- Abnormal labor: slow progress, arrest, inadequate contractions, caput/moulding, meconium, abnormal FHR.
-- Shoulder dystocia: difficulty delivering the shoulders after the head; signs include the "turtle sign" (retraction of the fetal head against the perineum) and failure of restitution; risk of brachial plexus injury, clavicle fracture and hypoxia.
-- Uterine rupture: sudden severe pain, vaginal bleeding, loss of station and fetal distress; the source lists sudden pain and bleeding, loss of station and fetal distress.
-- Amniotic fluid embolism (AFE): acute cardiopulmonary collapse and coagulopathy during labor or postpartum.
-- Cord prolapse: sudden fetal bradycardia or variable decelerations after membrane rupture; a loop of cord may be felt or seen; urgent delivery is required.
-- Placenta accreta spectrum: suspected when the placenta is not delivered after 30 minutes or there is abnormal adherence; the source links prolonged third stage with accreta.
-- Postpartum haemorrhage: excessive bleeding after delivery; uterine atony is the commonest cause in the broader obstetric literature (the source in Module 33 cites atony as the commonest cause of PPH).
-
-[CLINICAL EXPLANATION] Why findings occur: contractions cause cervical stretching and prostaglandin release, producing painful cramps; cervical effacement disrupts cervical capillaries causing bloody show; fetal descent relieves diaphragmatic pressure (lightening) but presses on the bladder and pelvic veins; compression of the vena cava in the supine position causes aortocaval compression and hypotension.
-
-09. DIAGNOSIS
-
-[SOURCE NOTE] Diagnostic approach in the source: the clinician determines whether the woman is in true labor, reviews the prenatal record and examines with a sterile speculum before digital examination, after excluding placenta praevia (by chart or ultrasound) and prelabor rupture of membranes.
-
-Step-by-step evaluation:
-1. Vital signs and FHR; CTG for a period.
-2. Review prenatal record, comorbidities and group B streptococcus (GBS) status.
-3. History: contractions (onset, frequency, duration, severity), fluid leakage, bleeding, fetal movements, last oral intake.
-4. Sterile speculum examination for membrane rupture and liquor colour.
-5. Exclude placenta praevia, then perform a sterile digital examination.
-6. Abdominal examination: lie, presentation, position and size (Leopold manoeuvres).
-7. Assess admission criteria; investigate if warning signs are present.
-
-[SOURCE NOTE] Tests during evaluation:
-- Membrane rupture: pooling in posterior vagina; if unclear, use ferning, pH or amniotic fluid protein tests.
-- Fetal monitoring: CTG or intermittent auscultation.
-- Bedside ultrasound as needed.
-- Admission tests: complete blood count (CBC), type and screen; HIV, hepatitis B and C and syphilis in high-risk women (or all women in some regions).
-- GBS status from the prenatal record.
-
-[SOURCE NOTE] Admission criteria:
-- Regular strong contractions.
-- 4-5 cm dilatation with documented change.
-- Effacement >=80%.
-- Ruptured membranes with contractions.
-
-[SOURCE NOTE] Differential diagnosis of labor-like presentation:
-- Early latent labor.
-- Braxton Hicks contractions (false labor).
-- Pre-labor (premature) rupture of membranes (PROM).
-- Placental abruption.
-- Uterine rupture.
-- Urinary tract infection.
-- Vaginitis.
-- Nephrolithiasis.
-- Gastrointestinal causes.
-
-[SOURCE NOTE] Diagnostic pitfalls:
-- Digital examination before excluding placenta praevia: sterile speculum assessment comes first; digital examination is done only after placenta praevia and prelabor rupture of membranes have been ruled out.
-- Calling Braxton Hicks contractions true labor.
-- Forgetting that lightening and bloody show can precede labor by days.
-- Admitting every woman with early contractions (early admission in latent phase increases intervention rates).
-- Forgetting GBS status on chart review.
-- Using 4 cm and Friedman timings for modern ACOG active phase: ACOG uses 6 cm and prolonged latent phase >16 hours regardless of parity.
-- Diagnosing active-phase arrest before 6 cm.
-- Ignoring epidural when judging second-stage length.
-- Missing rupture, abruptio or urgent fetal compromise when warning signs are present.
-
-[SOURCE NOTE] Urgent evaluation indications: the ACOG warning signs (vaginal bleeding, acute abdominal pain, fever >=38 degrees C, abnormal maternal vital signs, abnormal FHR) require immediate evaluation rather than routine admission triage. [CLINICAL EXPLANATION] Also urgent: cord prolapse, suspected uterine rupture, seizure, severe hypertension, postpartum haemorrhage, maternal collapse, or non-reassuring fetal status.
-
-Diagnostic algorithm (text):
-Pregnant woman reports contractions/fluid/bleeding -> triage vitals + FHR/CTG -> history and prenatal record -> sterile speculum (membranes, liquor, bleeding, exclude praevia) -> if no praevia, digital exam (dilatation, effacement, station, position) -> true labor? YES (regular contractions + cervical change) -> admit if criteria met; NO -> consider false labor/other differential -> investigate warning signs.
-
-10. LABORATORY / INVESTIGATIONS
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial (on admission/evaluation)
 [SOURCE NOTE]
@@ -362,9 +403,10 @@ H. Monitoring and follow-up investigations
 - Bladder emptying encouraged; avoid unnecessary catheterisation.
 - Postpartum monitoring in the fourth stage (first 1-3 hours) for bleeding, vitals and uterine tone.
 
-11. MANAGEMENT
+10. Management
+==============================================================================
 
-11.1 Supporting normal labor in the first stage
+10.1 Supporting normal labor in the first stage
 [SOURCE NOTE]
 - Provide continuous one-to-one support (NICE advises against leaving women in established labor alone except briefly or by request).
 - Stay home, rest, eat and drink early in the latent phase; admit at membrane rupture or 4-6 cm as criteria dictate; avoid unnecessary admission in early latent labor.
@@ -380,14 +422,14 @@ H. Monitoring and follow-up investigations
 
 [CLINICAL EXPLANATION] These supportive measures reduce stress and catecholamine release, optimise uterine perfusion and maternal hydration, and make normal labor more likely to progress without intervention.
 
-11.2 Analgesia and comfort
+10.2 Analgesia and comfort
 [SOURCE NOTE]
 - Pharmacological options: intravenous opioids, nitrous oxide (Entonox) and neuraxial analgesia (epidural/spinal).
 - Non-pharmacological options: hydrotherapy, breathing techniques, massage, warm packs, hypnosis and sterile water injections.
 - Neuraxial analgesia may lengthen the second stage; when neuraxial anaesthesia is used, choose the most comfortable position (but avoid supine).
 - [CLINICAL EXPLANATION] Discuss benefits and risks of each method; epidural does not increase caesarean rate in modern practice, but may increase the need for instrumental delivery and length of second stage (source notes epidural lengthens the second stage). Monitor maternal blood pressure, motor block and bladder emptying with neuraxial analgesia.
 
-11.3 GBS prophylaxis and intrapartum antibiotics
+10.3 GBS prophylaxis and intrapartum antibiotics
 [SOURCE NOTE] Intrapartum GBS prophylaxis is indicated for:
 - Positive rectovaginal GBS culture within 5 weeks.
 - GBS bacteriuria in this pregnancy.
@@ -396,7 +438,7 @@ H. Monitoring and follow-up investigations
 - Intrapartum fever >=38.0 degrees C.
 [CLINICAL EXPLANATION] Penicillin is the standard agent where indicated; the source does not specify the antibiotic regimen. Document GBS status on admission and review penicillin allergy history.
 
-11.4 Management of the first-stage abnormalities
+10.4 Management of the first-stage abnormalities
 [SOURCE NOTE] Prolonged latent phase (ACOG >16 hours regardless of parity):
 - Most women will stop contracting or progress with oxytocin or amniotomy.
 - Caesarean delivery is not appropriate for prolonged latent phase alone.
@@ -408,7 +450,7 @@ Active phase:
 - Active-phase arrest: ruptured membranes, >=6 cm, no change for >=4 hours with adequate contractions (>=200 MVU on IUPC) OR >=6 hours with inadequate contractions despite oxytocin. [CLINICAL EXPLANATION] Management options for arrest include reassessment of position/presentation, oxytocin if inadequate contractions, amniotomy if membranes intact, maternal position changes and operative delivery if arrest persists; the source gives the diagnostic criteria rather than a detailed arrest protocol, so follow local protocols.
 [SOURCE NOTE] Note that if membranes are intact, the arrest criteria require ruptured membranes; amniotomy may be part of management in appropriate cases.
 
-11.5 Management of the second stage
+10.5 Management of the second stage
 [SOURCE NOTE]
 - Passive second stage: 1-2 hours of laboring down if used.
 - Zhang mean second stage: nulliparous 0.6 hours without epidural and 1.1 hours with epidural; multiparous 0.1-0.2 hours without and 0.3-0.4 hours with epidural. Zhang 95th percentile: nulliparous 2.8 hours (no epidural) and 3.6 hours (epidural); multiparous 1.1-1.3 hours (no epidural) and 1.6-2.0 hours (epidural).
@@ -419,7 +461,7 @@ Active phase:
 - Perineal care: warm compresses, perineal massage and hands-on guarding; no routine episiotomy.
 - [CLINICAL EXPLANATION] Monitor FHR, maternal effort, descent and position; avoid prolonged breath-holding (Valsalva) pushing where possible; prepare for operative delivery if non-reassuring fetal status or prolonged second stage with no progress.
 
-11.6 Management of the third stage and cord
+10.6 Management of the third stage and cord
 [SOURCE NOTE]
 - Signs of placental separation: gush of blood, cord lengthening, globular fundus.
 - Active management: use a uterotonic, typically oxytocin, to reduce PPH. Give it from delivery of the anterior shoulder or after delivery of the baby/placenta; never before the anterior shoulder because it may worsen shoulder dystocia.
@@ -433,14 +475,14 @@ Active phase:
 - Fourth stage: first 1-3 hours for bonding, early breastfeeding and monitoring.
 [CLINICAL EXPLANATION] If the placenta is not delivered by 30 minutes, consider active management steps (bladder emptying, controlled cord traction, uterine massage, oxytocin) and manual removal if retained; suspect accreta if there is abnormal adherence or heavy bleeding. The source does not give a full retained-placenta protocol; follow local PPH guidelines. Avoid umbilical cord traction without uterine counter-traction (controlled cord traction); check for signs of separation first.
 
-11.7 Care of the perineum and prevention of OASIS
+10.7 Care of the perineum and prevention of OASIS
 [SOURCE NOTE]
 - Warm compresses, perineal massage and hands-on guarding.
 - No routine episiotomy.
 - Upright positions have no clear cut reduction in OASIS.
 [CLINICAL EXPLANATION] These measures reduce perineal trauma and pain. If episiotomy is required (for example, fetal compromise or difficult operative delivery), use a mediolateral incision where appropriate; the source does not specify technique.
 
-11.8 Team care and emergency preparedness
+10.8 Team care and emergency preparedness
 [SOURCE NOTE]
 - Team members include midwives, obstetricians, anaesthetists, nurses and pharmacists.
 - In a Canadian cohort of 1,238 women, interprofessional care reduced the caesarean rate and hospital stay.
@@ -448,7 +490,270 @@ Active phase:
 - Emergency readiness: recognise uterine rupture (sudden pain, bleeding, loss of station, fetal distress), AFE (acute cardiopulmonary collapse, coagulopathy), shoulder dystocia and cord prolapse; call for help and follow local emergency protocols.
 [CLINICAL EXPLANATION] Simulation and team training improve management of rare emergencies; document timing of events and drugs clearly.
 
-12. MANAGEMENT FLOWCHART
+10.9 Complications and prognosis
+--------------------------------
+
+[SOURCE NOTE] Prognosis in the source's cohort of 606 nulliparas:
++------------------------------------+------------------+
+| Outcome                            | Rate             |
++------------------------------------+------------------+
+| Spontaneous vaginal delivery       | 74%              |
+| Operative vaginal delivery         | 11%              |
+| Caesarean delivery                 | 15%              |
++------------------------------------+------------------+
+Most healthy women with an uncomplicated term pregnancy who begin labor spontaneously deliver vaginally.
+
+[SOURCE NOTE] Stage-specific complications:
+- First stage: arrest, fetal distress, infection, placental abruption, cord prolapse.
+- Second stage: shoulder dystocia, lacerations, fractures, nerve palsies, scalp haematoma.
+- Third stage: postpartum haemorrhage, retained placenta, uterine inversion, cord avulsion, placenta accreta.
+- Any stage: haemorrhage, uterine rupture, amniotic fluid embolism.
+
+[SOURCE NOTE] Specific complications:
+- Uterine rupture: sudden pain and bleeding, loss of station, fetal distress.
+- Amniotic fluid embolism: acute cardiopulmonary collapse and coagulopathy.
+- Rupture of membranes: increases risk of abruption (rapid decompression) and cord prolapse; prolonged rupture increases infection risk.
+- Shoulder dystocia: associated with oxytocin given before the anterior shoulder (which may worsen an unrecognised shoulder dystocia); the source does not give incidence.
+- Prolonged third stage (>30 minutes): PPH risk; may suggest placenta accreta spectrum.
+- Retained placenta and uterine atony: common causes of PPH (the source notes PPH as a third-stage complication; Module 33 notes atony is the commonest cause of PPH).
+- Perineal trauma/OASIS: associated with operative vaginal birth; upright birth positions show no clear cut reduction in OASIS; routine episiotomy is not recommended.
+- Chorioamnionitis: associated with early pushing less often (9.1% vs 6.6%); risk increases with frequent vaginal examinations after membrane rupture.
+- Neonatal: low cord pH (2.7% vs 1.3% in the early pushing trial), suspected neonatal sepsis (3.2% vs 4.4%), NICU admission, birth trauma, hypoxic-ischaemic encephalopathy.
+- Umbilical nonseverance: no benefit and linked to severe neonatal infection.
+- Delayed cord clamping at 120 seconds: polycythaemia and longer phototherapy in a 2023 RCT.
+
+[CLINICAL EXPLANATION] Maternal and fetal outcomes depend on timely recognition and management. Regular monitoring, avoiding unnecessary interventions, and team-based care reduce caesarean rates and hospital stay (Canadian cohort of 1,238 women). Preterm birth and its sequelae are covered in Module 34; PPH and anemia in Module 33.
+
+[SOURCE NOTE] Treatment-related caveats:
+- Oxytocin before the anterior shoulder may worsen shoulder dystocia.
+- Early pushing shortens second stage by 46 minutes but increases pushing time by 27.5 minutes and has mixed effects on chorioamnionitis, cord pH, PPH and suspected sepsis.
+- 120-second DCC is associated with polycythaemia and longer phototherapy compared with 30-60 seconds.
+- Routine interventions (amniotomy, continuous IV fluids, chlorhexidine vaginal cleansing, perineal shaving, enemas, antispasmodics and routine episiotomy) are not recommended.
+- Water immersion above 37.5 degrees C is unsafe (NICE NG235).
+
+10.10 Follow-up and counselling
+-------------------------------
+
+[SOURCE NOTE] Antenatal and intrapartum counselling:
+- Antenatal education, birth plans and relaxation techniques reduce anxiety.
+- Explain the difference between true and false labor; advise when to attend (regular strong contractions, rupture of membranes, reduced fetal movements, vaginal bleeding, severe pain, fever, other warning signs).
+- Discuss the option of staying home in early latent labor with rest, food and drink; admission is individualised (rupture of membranes or 4-6 cm with contractions).
+- Discuss analgesia options (non-pharmacological, nitrous oxide, opioids, neuraxial) and their effects (epidural may lengthen second stage).
+- Discuss birth positions, mobility, oral intake and hydration; water immersion may be offered in first stage at <=37.5 degrees C with hourly checks.
+- Discuss pushing timing and the differences between guideline recommendations; support informed choice.
+- Discuss third-stage management, uterotonic (oxytocin) timing and delayed cord clamping (30-60 seconds; contraindications in monochorionic twins, maternal haemodynamic instability, cord avulsion, abruption).
+- Explain the warning signs of complications and the plan for emergency response; give clear postnatal advice on bleeding, fever, pain, urinary retention and feeding.
+
+[CLINICAL EXPLANATION] Postpartum follow-up (first 1-3 hours, fourth stage):
+- Monitor vital signs, uterine tone, bleeding and bladder emptying; encourage early breastfeeding and bonding.
+- Check the perineum for lacerations and repair if needed; ensure haemostasis.
+- Monitor the newborn (colour, tone, respiratory effort, feeding); check cord status after DCC.
+- Document labour and delivery events, blood loss, third-stage duration and any complications; complete neonatal records.
+- Longer-term: debrief after complicated labor, plan contraception and interpregnancy interval (18-24 months per WHO in Modules 34-35), and refer for physiotherapy if pelvic floor or perineal trauma symptoms persist.
+- [CLINICAL EXPLANATION] The source does not specify a routine postpartum visit schedule; local obstetric protocols apply (commonly 6 weeks postpartum).
+
+[CLINICAL EXPLANATION] Future pregnancy counselling after a complicated labor: discuss recurrence risk, mode of birth (for example, previous caesarean or shoulder dystocia), previous prolonged labor or operative delivery, and birth options; document the labor record and obtain prior operative notes where relevant.
+
+10.11 High-yield revision, rapid recall and MCQs
+------------------------------------------------
+
+10.12 Rapid-fire source pearls
+1. Seven cardinal movements: engagement, flexion, descent, internal rotation, extension, external rotation (restitution), expulsion.
+2. Active phase starts at 6 cm (ACOG/Zhang).
+3. Prolonged latent phase is >16 hours (ACOG); do not perform a caesarean for it.
+4. Active phase: 95% dilate 1-2 cm/hour.
+5. Active-phase arrest: >=6 cm, ruptured membranes, no change for >=4 hours with adequate contractions or >=6 hours with inadequate contractions despite oxytocin.
+6. Adequate contractions = >=200 Montevideo units on IUPC.
+7. Prolonged second stage: >3 hours nulliparous, >2 hours multiparous (ACOG, pushing).
+8. Placental separation: gush of blood, cord lengthening, globular fundus.
+9. Third stage normally 5-30 minutes; >30 minutes raises PPH risk and suggests accreta.
+  10. Intermittent auscultation: every 30 minutes active first stage, every 15 minutes second stage.
+  11. Vaginal examination every 2-4 hours unless concern.
+  12. Water immersion maximum 37.5 degrees C (NICE NG235).
+  13. Oxytocin never before the anterior shoulder.
+  14. DCC 30-60 seconds is safe and effective; avoid in monochorionic twins, maternal haemodynamic instability and disrupted placental circulation (abruption, cord avulsion).
+  15. No routine amniotomy, enema, shaving, continuous IV fluids or episiotomy.
+
+10.13 Examiner traps
+- Using 4 cm and Friedman timings for modern active phase: ACOG uses 6 cm and prolonged latent phase >16 hours regardless of parity.
+- Diagnosing active-phase arrest before 6 cm.
+- Performing a caesarean for prolonged latent phase alone.
+- Routine continuous CTG in low-risk labor: it does not reduce perinatal death vs intermittent auscultation in low-risk women (Cochrane 2017, >37,000 women).
+- Digital examination before excluding placenta praevia.
+- Forgetting that GBS status must be checked on chart review.
+- Routine amniotomy, enema, shaving, continuous IV fluids, chlorhexidine vaginal cleansing, antispasmodics or routine episiotomy.
+- Keeping the woman supine (aortocaval compression).
+- Giving oxytocin before the anterior shoulder (may worsen shoulder dystocia).
+- Applying DCC in monochorionic twins or abruption.
+- Ignoring accreta in a prolonged third stage.
+- Listing restitution and external rotation as different steps: StatPearls lists external rotation, also called restitution, as a single cardinal movement (seven in total).
+- Using mechanical reasoning incorrectly: extension comes after internal rotation, not before.
+- Attributing sudden collapse in labor to anxiety: consider uterine rupture or AFE.
+
+10.14 Key numbers table
++--------------------------------------------------+--------------------------------------------------------+
+| Parameter                                        | Value / definition                                     |
++--------------------------------------------------+--------------------------------------------------------+
+| Proposed labor triggers                          | Inflammation, vascular malperfusion, overdistension,   |
+|                                                  | maternal/fetal stress, breakdown of tolerance          |
+| Leukocyte migration into membranes               | ~1-2 weeks before delivery                             |
+| Cardinal movements                               | Engagement, flexion, descent, internal rotation,       |
+|                                                  | extension, external rotation (restitution), expulsion  |
+| Obstetric conjugate                             | ~11.5-12 cm gynecoid pelvis                           |
+| Transverse diameter of inlet                     | ~13 cm                                                 |
+| Friedman latent phase                            | Up to 20 h nulliparous; 14 h multiparous               |
+| ACOG prolonged latent phase                      | >16 h any parity                                       |
+| ACOG failed induction allowance                  | 12-18 h oxytocin after membrane rupture                |
+| Active phase starts                              | 6 cm                                                   |
+| Active-phase dilatation rate                     | 1-2 cm/h in 95%                                        |
+| UK active-phase rule                             | Amniotomy if <2 cm in 4 h; oxytocin if no progress     |
+| Active-phase arrest                              | >=6 cm, ruptured membranes, >=4 h adequate or >=6 h    |
+|                                                  | inadequate contractions despite oxytocin               |
+| Adequate contractions                            | >=200 Montevideo units (IUPC)                          |
+| Passive second stage                             | 1-2 h laboring down if used                            |
+| Zhang second-stage mean                          | Nullip 0.6 h (no epidural)/1.1 h (epidural);           |
+|                                                  | multip 0.1-0.2 h (no)/0.3-0.4 h (with)                |
+| Zhang 95th percentile                            | Nullip 2.8 h (no)/3.6 h (with); multip 1.1-1.3 h /     |
+|                                                  | 1.6-2.0 h                                              |
+| ACOG prolonged second stage                      | >3 h nulliparous; >2 h multiparous (pushing)           |
+| Third stage normal                               | 5-30 minutes; >30 min PPH/assess accreta               |
+| Fourth stage                                     | First 1-3 hours                                        |
+| Active labor contraction frequency               | Every 2-5 minutes                                      |
+| Station                                          | 0 at ischial spines; -1 to -5 above; +1 to +5 below    |
+| Effacement                                       | % of remaining length; uneffaced ~4 cm                 |
+| Admission criteria                               | Strong regular contractions; 4-5 cm with change;       |
+|                                                  | effacement >=80%; ROM with contractions                |
+| ACOG warning signs                               | Bleeding, acute abdominal pain, fever >=38 C, abnormal |
+|                                                  | maternal vitals, abnormal FHR                          |
+| IA frequency                                     | >=every 30 min active first stage; >=every 15 min      |
+|                                                  | second stage                                           |
+| Vaginal exams                                    | Every 2-4 hours unless concern                         |
+| Water immersion max                              | 37.5 degrees C with hourly checks                      |
+| Sterile water injection                          | 0.5 mL subcutaneously at 4 points around rhombus of    |
+|                                                  | Michaelis                                              |
+| GBS prophylaxis                                  | Positive rectovaginal culture within 5 weeks; GBS      |
+|                                                  | bacteriuria; <37 weeks; ROM >=18 h; fever >=38.0 C     |
+| Early pushing effect                             | -46 min second stage; +27.5 min pushing                |
+| Chorioamnionitis (early vs delayed pushing)      | 9.1% vs 6.6%                                           |
+| Low cord pH (early vs delayed pushing)           | 2.7% vs 1.3%                                           |
+| 2018 trial PPH (early vs delayed)                | 2.3% vs 4.0%                                           |
+| Suspected neonatal sepsis (early vs delayed)     | 3.2% vs 4.4%                                           |
+| DCC timing                                       | 30-60 s safe/effective; 120 s more polycythaemia/      |
+|                                                  | phototherapy (2023 RCT)                                |
+| DCC benefits                                     | Higher haematocrit/iron at 3-6 months; lower preterm   |
+|                                                  | mortality                                              |
+| Cord blood flow                                  | Stops within 5-10 min; 75% transfusable blood in 1 min |
+| Cord blood flow stop                             | 5-10 minutes                                           |
+| Birth position effect                           | Free sacral movement shortens labor ~20-30 min vs      |
+|                                                  | supine                                                 |
+| Peanut ball                                     | 2019 meta-analysis: no reduction in labor length or CS |
+| Catheterisation                                  | 2020 RCT: indwelling vs intermittent no difference     |
+| Exercise / upright position                     | Upright reduces second stage, abnormal FHR, operative  |
+|                                                  | delivery; no clear cut in CS/OASIS/NICU               |
+| Outcome cohort (606 nulliparas)                  | 74% SVD; 11% operative vaginal; 15% caesarean          |
+| Team care cohort                                 | 1,238 women; interprofessional care reduced CS and     |
+|                                                  | hospital stay                                          |
++--------------------------------------------------+--------------------------------------------------------+
+
+10.15 Landmark evidence and guideline comparisons (as in source)
+- Friedman (1950s) described the sigmoid dilatation curve; Zhang (2005-2007 data) showed slower dilatation before 6 cm and no abrupt latent-active transition; ACOG uses 6 cm as active phase.
+- Cochrane 2017 (>37,000 women): continuous CTG does not reduce perinatal death vs intermittent auscultation in low-risk women.
+- 2018 trial on early pushing: less PPH (2.3% vs 4.0%) and suspected neonatal sepsis (3.2% vs 4.4%).
+- 2019 meta-analysis: peanut ball reduces pain/improves satisfaction but not labor length or caesarean.
+- 2020 RCT: indwelling vs intermittent catheterisation no difference.
+- 2023 RCT: 120-second DCC linked to polycythaemia and longer phototherapy.
+- Evidence on early versus delayed pushing (source): early pushing shortens the second stage by about 46 minutes, adds 27.5 minutes of pushing, and is associated with less chorioamnionitis and low cord pH.
+- Guideline differences: ACOG early pushing; NICE informed choice; WHO and SOGC delay until urge; ACOG uses 6 cm; NICE water immersion max 37.5 degrees C; WHO 2018 recommends intermittent auscultation for healthy women in spontaneous labor; WHO recommends intermittent auscultation in low-risk labor.
+
+10.16 Rapid-recall flashcards (source Q&A)
+Q1. List the cardinal movements of labor.
+A. Engagement, flexion, descent, internal rotation, extension, external rotation (restitution), expulsion.
+
+Q2. What are the 3 Ps of labor?
+A. Power (contractions, maternal effort), passenger (fetus), passage (maternal pelvis). Passage is assessed on admission; power and passenger throughout.
+
+Q3. When does the active phase start per Zhang/ACOG?
+A. At 6 cm of dilatation. Before 6 cm nulliparas and multiparas dilate at similar rates; after 6 cm multiparas dilate faster. 95% dilate 1-2 cm/h.
+
+Q4. Define a prolonged latent phase (ACOG).
+A. More than 16 hours regardless of parity. Most stop contracting or progress with oxytocin/amniotomy; caesarean is not appropriate.
+
+Q5. Define active-phase arrest.
+A. Ruptured membranes, >=6 cm, no cervical change for >=4 hours with adequate contractions or >=6 hours with inadequate contractions despite oxytocin.
+
+Q6. What counts as adequate contractions?
+A. >=200 Montevideo units measured by an intrauterine pressure catheter.
+
+Q7. ACOG definition of prolonged second stage?
+A. >3 hours of pushing in nulliparas and >2 hours in multiparas; individualise, and arrest may be diagnosed earlier if there is no rotation or descent.
+
+Q8. Signs of placental separation?
+A. Gush of blood, lengthening of the umbilical cord, globular uterine fundus. Spontaneous expulsion usually 5-30 minutes.
+
+Q9. Criteria for admission in labor?
+A. Regular strong contractions, 4-5 cm with documented change, effacement >=80%, or ruptured membranes with contractions.
+
+Q10. Warning signs on arrival (ACOG)?
+A. Vaginal bleeding, acute abdominal pain, fever >=38 degrees C, abnormal maternal vitals, abnormal FHR.
+
+Q11. Intermittent auscultation frequency in low-risk labor?
+A. Before, during and after a contraction at least every 30 minutes in active first stage and every 15 minutes in second stage.
+
+Q12. Which interventions are not routine in normal labor?
+A. Amniotomy, continuous IV fluids, chlorhexidine vaginal cleansing, perineal shaving, enemas, antispasmodics and episiotomy.
+
+Q13. When is intrapartum GBS prophylaxis indicated?
+A. Positive rectovaginal culture within 5 weeks, GBS bacteriuria this pregnancy, <37 weeks, ROM >=18 hours, intrapartum fever >=38.0 degrees C.
+
+Q14. Delayed cord clamping: timing and contraindications?
+A. 30-60 seconds safe; 120 seconds raised polycythaemia and phototherapy in a 2023 RCT. Avoid in monochorionic twins, maternal instability, cord avulsion or abruption.
+
+Q15. Guideline positions on pushing timing?
+A. ACOG recommends early pushing; NICE advises informed choice; WHO and SOGC favour waiting for the urge. Early pushing shortens the second stage by ~46 minutes.
+
+10.17 MCQs (source)
+1. According to ACOG, the active phase of labor begins at:
+A. 3 cm  B. 4 cm  C. 6 cm  D. 8 cm
+Answer C. ACOG supports Zhang curves: rapid dilation begins at about 6 cm.
+
+2. A nulliparous woman has had an 18-hour latent phase with spontaneous contractions and reassuring fetal status. What is the best management?
+A. Immediate caesarean  B. Oxytocin or amniotomy and continue labor  C. Forceps delivery  D. Do nothing and discharge
+Answer B. Prolonged latent phase is >16 hours; it is not an indication for caesarean. Most women progress with oxytocin or amniotomy or stop contracting.
+
+3. Which finding defines active-phase arrest?
+A. 5 cm with no change for 2 hours  B. >=6 cm, ruptured membranes, no change for >=4 hours with adequate contractions  C. Latent phase of 12 hours  D. Pushing for 1 hour
+Answer B. Arrest requires >=6 cm with ruptured membranes and no change for >=4 hours (adequate contractions) or >=6 hours (inadequate despite oxytocin).
+
+4. Adequate uterine contractions are defined as at least:
+A. 50 MVU  B. 100 MVU  C. 200 MVU  D. 400 MVU
+Answer C. >=200 Montevideo units by intrauterine pressure catheter.
+
+5. A multiparous woman has pushed for 2 hours 20 minutes without delivery. How is this classified by ACOG?
+A. Normal  B. Prolonged second stage  C. Third-stage delay  D. Latent phase
+Answer B. Prolonged second stage is >2 hours pushing in multiparas and >3 hours in nulliparas, individualised to the clinical context.
+
+6. Which is NOT a sign of placental separation?
+A. Gush of blood  B. Cord lengthening  C. Globular fundus  D. Fall in fetal heart rate
+Answer D. The three signs are a gush of blood, cord lengthening and a globular fundus.
+
+7. In a low-risk woman in spontaneous labor, which monitoring is reasonable and recommended by WHO?
+A. Continuous CTG mandatory  B. Intermittent auscultation  C. Fetal scalp lactate in all  D. No fetal monitoring
+Answer B. Continuous CTG does not reduce perinatal death in low-risk women; intermittent auscultation is recommended.
+
+8. When should oxytocin for active management of the third stage NOT be given?
+A. After the placenta  B. After delivery of the baby  C. Before delivery of the anterior shoulder  D. With delayed cord clamping
+Answer C. Giving oxytocin before the anterior shoulder may worsen shoulder dystocia.
+
+9. Delayed cord clamping is contraindicated in which situation?
+A. Term singleton  B. Preterm neonate  C. Monochorionic twins  D. Anaemia in mother
+Answer C. DCC is contraindicated in monochorionic twin gestations, maternal haemodynamic instability and disrupted placental circulation such as abruption or cord avulsion.
+
+  10. Which of the following is NOT recommended routinely in normal labor?
+A. Free maternal mobility  B. Water immersion in first stage  C. Routine amniotomy  D. One-to-one support
+Answer C. Routine amniotomy, enemas, shaving, continuous IV fluids and routine episiotomy are not recommended.
+
+11. Management Flowchart
+==============================================================================
 
 CHART A. Triage and admission for suspected labor
 ```
@@ -631,262 +936,3 @@ Any GBS prophylaxis indication?
   (penicillin standard where          (e.g., fever, prolonged ROM)
    indicated; check allergy history)
 ```
-
-13. COMPLICATIONS AND PROGNOSIS
-
-[SOURCE NOTE] Prognosis in the source's cohort of 606 nulliparas:
-+------------------------------------+------------------+
-| Outcome                            | Rate             |
-+------------------------------------+------------------+
-| Spontaneous vaginal delivery       | 74%              |
-| Operative vaginal delivery         | 11%              |
-| Caesarean delivery                 | 15%              |
-+------------------------------------+------------------+
-Most healthy women with an uncomplicated term pregnancy who begin labor spontaneously deliver vaginally.
-
-[SOURCE NOTE] Stage-specific complications:
-- First stage: arrest, fetal distress, infection, placental abruption, cord prolapse.
-- Second stage: shoulder dystocia, lacerations, fractures, nerve palsies, scalp haematoma.
-- Third stage: postpartum haemorrhage, retained placenta, uterine inversion, cord avulsion, placenta accreta.
-- Any stage: haemorrhage, uterine rupture, amniotic fluid embolism.
-
-[SOURCE NOTE] Specific complications:
-- Uterine rupture: sudden pain and bleeding, loss of station, fetal distress.
-- Amniotic fluid embolism: acute cardiopulmonary collapse and coagulopathy.
-- Rupture of membranes: increases risk of abruption (rapid decompression) and cord prolapse; prolonged rupture increases infection risk.
-- Shoulder dystocia: associated with oxytocin given before the anterior shoulder (which may worsen an unrecognised shoulder dystocia); the source does not give incidence.
-- Prolonged third stage (>30 minutes): PPH risk; may suggest placenta accreta spectrum.
-- Retained placenta and uterine atony: common causes of PPH (the source notes PPH as a third-stage complication; Module 33 notes atony is the commonest cause of PPH).
-- Perineal trauma/OASIS: associated with operative vaginal birth; upright birth positions show no clear cut reduction in OASIS; routine episiotomy is not recommended.
-- Chorioamnionitis: associated with early pushing less often (9.1% vs 6.6%); risk increases with frequent vaginal examinations after membrane rupture.
-- Neonatal: low cord pH (2.7% vs 1.3% in the early pushing trial), suspected neonatal sepsis (3.2% vs 4.4%), NICU admission, birth trauma, hypoxic-ischaemic encephalopathy.
-- Umbilical nonseverance: no benefit and linked to severe neonatal infection.
-- Delayed cord clamping at 120 seconds: polycythaemia and longer phototherapy in a 2023 RCT.
-
-[CLINICAL EXPLANATION] Maternal and fetal outcomes depend on timely recognition and management. Regular monitoring, avoiding unnecessary interventions, and team-based care reduce caesarean rates and hospital stay (Canadian cohort of 1,238 women). Preterm birth and its sequelae are covered in Module 34; PPH and anemia in Module 33.
-
-[SOURCE NOTE] Treatment-related caveats:
-- Oxytocin before the anterior shoulder may worsen shoulder dystocia.
-- Early pushing shortens second stage by 46 minutes but increases pushing time by 27.5 minutes and has mixed effects on chorioamnionitis, cord pH, PPH and suspected sepsis.
-- 120-second DCC is associated with polycythaemia and longer phototherapy compared with 30-60 seconds.
-- Routine interventions (amniotomy, continuous IV fluids, chlorhexidine vaginal cleansing, perineal shaving, enemas, antispasmodics and routine episiotomy) are not recommended.
-- Water immersion above 37.5 degrees C is unsafe (NICE NG235).
-
-14. FOLLOW-UP AND COUNSELLING
-
-[SOURCE NOTE] Antenatal and intrapartum counselling:
-- Antenatal education, birth plans and relaxation techniques reduce anxiety.
-- Explain the difference between true and false labor; advise when to attend (regular strong contractions, rupture of membranes, reduced fetal movements, vaginal bleeding, severe pain, fever, other warning signs).
-- Discuss the option of staying home in early latent labor with rest, food and drink; admission is individualised (rupture of membranes or 4-6 cm with contractions).
-- Discuss analgesia options (non-pharmacological, nitrous oxide, opioids, neuraxial) and their effects (epidural may lengthen second stage).
-- Discuss birth positions, mobility, oral intake and hydration; water immersion may be offered in first stage at <=37.5 degrees C with hourly checks.
-- Discuss pushing timing and the differences between guideline recommendations; support informed choice.
-- Discuss third-stage management, uterotonic (oxytocin) timing and delayed cord clamping (30-60 seconds; contraindications in monochorionic twins, maternal haemodynamic instability, cord avulsion, abruption).
-- Explain the warning signs of complications and the plan for emergency response; give clear postnatal advice on bleeding, fever, pain, urinary retention and feeding.
-
-[CLINICAL EXPLANATION] Postpartum follow-up (first 1-3 hours, fourth stage):
-- Monitor vital signs, uterine tone, bleeding and bladder emptying; encourage early breastfeeding and bonding.
-- Check the perineum for lacerations and repair if needed; ensure haemostasis.
-- Monitor the newborn (colour, tone, respiratory effort, feeding); check cord status after DCC.
-- Document labour and delivery events, blood loss, third-stage duration and any complications; complete neonatal records.
-- Longer-term: debrief after complicated labor, plan contraception and interpregnancy interval (18-24 months per WHO in Modules 34-35), and refer for physiotherapy if pelvic floor or perineal trauma symptoms persist.
-- [CLINICAL EXPLANATION] The source does not specify a routine postpartum visit schedule; local obstetric protocols apply (commonly 6 weeks postpartum).
-
-[CLINICAL EXPLANATION] Future pregnancy counselling after a complicated labor: discuss recurrence risk, mode of birth (for example, previous caesarean or shoulder dystocia), previous prolonged labor or operative delivery, and birth options; document the labor record and obtain prior operative notes where relevant.
-
-15. HIGH-YIELD REVISION
-
-15.1 Rapid-fire source pearls
-1. Seven cardinal movements: engagement, flexion, descent, internal rotation, extension, external rotation (restitution), expulsion.
-2. Active phase starts at 6 cm (ACOG/Zhang).
-3. Prolonged latent phase is >16 hours (ACOG); do not perform a caesarean for it.
-4. Active phase: 95% dilate 1-2 cm/hour.
-5. Active-phase arrest: >=6 cm, ruptured membranes, no change for >=4 hours with adequate contractions or >=6 hours with inadequate contractions despite oxytocin.
-6. Adequate contractions = >=200 Montevideo units on IUPC.
-7. Prolonged second stage: >3 hours nulliparous, >2 hours multiparous (ACOG, pushing).
-8. Placental separation: gush of blood, cord lengthening, globular fundus.
-9. Third stage normally 5-30 minutes; >30 minutes raises PPH risk and suggests accreta.
-  10. Intermittent auscultation: every 30 minutes active first stage, every 15 minutes second stage.
-  11. Vaginal examination every 2-4 hours unless concern.
-  12. Water immersion maximum 37.5 degrees C (NICE NG235).
-  13. Oxytocin never before the anterior shoulder.
-  14. DCC 30-60 seconds is safe and effective; avoid in monochorionic twins, maternal haemodynamic instability and disrupted placental circulation (abruption, cord avulsion).
-  15. No routine amniotomy, enema, shaving, continuous IV fluids or episiotomy.
-
-15.2 Examiner traps
-- Using 4 cm and Friedman timings for modern active phase: ACOG uses 6 cm and prolonged latent phase >16 hours regardless of parity.
-- Diagnosing active-phase arrest before 6 cm.
-- Performing a caesarean for prolonged latent phase alone.
-- Routine continuous CTG in low-risk labor: it does not reduce perinatal death vs intermittent auscultation in low-risk women (Cochrane 2017, >37,000 women).
-- Digital examination before excluding placenta praevia.
-- Forgetting that GBS status must be checked on chart review.
-- Routine amniotomy, enema, shaving, continuous IV fluids, chlorhexidine vaginal cleansing, antispasmodics or routine episiotomy.
-- Keeping the woman supine (aortocaval compression).
-- Giving oxytocin before the anterior shoulder (may worsen shoulder dystocia).
-- Applying DCC in monochorionic twins or abruption.
-- Ignoring accreta in a prolonged third stage.
-- Listing restitution and external rotation as different steps: StatPearls lists external rotation, also called restitution, as a single cardinal movement (seven in total).
-- Using mechanical reasoning incorrectly: extension comes after internal rotation, not before.
-- Attributing sudden collapse in labor to anxiety: consider uterine rupture or AFE.
-
-15.3 Key numbers table
-+--------------------------------------------------+--------------------------------------------------------+
-| Parameter                                        | Value / definition                                     |
-+--------------------------------------------------+--------------------------------------------------------+
-| Proposed labor triggers                          | Inflammation, vascular malperfusion, overdistension,   |
-|                                                  | maternal/fetal stress, breakdown of tolerance          |
-| Leukocyte migration into membranes               | ~1-2 weeks before delivery                             |
-| Cardinal movements                               | Engagement, flexion, descent, internal rotation,       |
-|                                                  | extension, external rotation (restitution), expulsion  |
-| Obstetric conjugate                             | ~11.5-12 cm gynecoid pelvis                           |
-| Transverse diameter of inlet                     | ~13 cm                                                 |
-| Friedman latent phase                            | Up to 20 h nulliparous; 14 h multiparous               |
-| ACOG prolonged latent phase                      | >16 h any parity                                       |
-| ACOG failed induction allowance                  | 12-18 h oxytocin after membrane rupture                |
-| Active phase starts                              | 6 cm                                                   |
-| Active-phase dilatation rate                     | 1-2 cm/h in 95%                                        |
-| UK active-phase rule                             | Amniotomy if <2 cm in 4 h; oxytocin if no progress     |
-| Active-phase arrest                              | >=6 cm, ruptured membranes, >=4 h adequate or >=6 h    |
-|                                                  | inadequate contractions despite oxytocin               |
-| Adequate contractions                            | >=200 Montevideo units (IUPC)                          |
-| Passive second stage                             | 1-2 h laboring down if used                            |
-| Zhang second-stage mean                          | Nullip 0.6 h (no epidural)/1.1 h (epidural);           |
-|                                                  | multip 0.1-0.2 h (no)/0.3-0.4 h (with)                |
-| Zhang 95th percentile                            | Nullip 2.8 h (no)/3.6 h (with); multip 1.1-1.3 h /     |
-|                                                  | 1.6-2.0 h                                              |
-| ACOG prolonged second stage                      | >3 h nulliparous; >2 h multiparous (pushing)           |
-| Third stage normal                               | 5-30 minutes; >30 min PPH/assess accreta               |
-| Fourth stage                                     | First 1-3 hours                                        |
-| Active labor contraction frequency               | Every 2-5 minutes                                      |
-| Station                                          | 0 at ischial spines; -1 to -5 above; +1 to +5 below    |
-| Effacement                                       | % of remaining length; uneffaced ~4 cm                 |
-| Admission criteria                               | Strong regular contractions; 4-5 cm with change;       |
-|                                                  | effacement >=80%; ROM with contractions                |
-| ACOG warning signs                               | Bleeding, acute abdominal pain, fever >=38 C, abnormal |
-|                                                  | maternal vitals, abnormal FHR                          |
-| IA frequency                                     | >=every 30 min active first stage; >=every 15 min      |
-|                                                  | second stage                                           |
-| Vaginal exams                                    | Every 2-4 hours unless concern                         |
-| Water immersion max                              | 37.5 degrees C with hourly checks                      |
-| Sterile water injection                          | 0.5 mL subcutaneously at 4 points around rhombus of    |
-|                                                  | Michaelis                                              |
-| GBS prophylaxis                                  | Positive rectovaginal culture within 5 weeks; GBS      |
-|                                                  | bacteriuria; <37 weeks; ROM >=18 h; fever >=38.0 C     |
-| Early pushing effect                             | -46 min second stage; +27.5 min pushing                |
-| Chorioamnionitis (early vs delayed pushing)      | 9.1% vs 6.6%                                           |
-| Low cord pH (early vs delayed pushing)           | 2.7% vs 1.3%                                           |
-| 2018 trial PPH (early vs delayed)                | 2.3% vs 4.0%                                           |
-| Suspected neonatal sepsis (early vs delayed)     | 3.2% vs 4.4%                                           |
-| DCC timing                                       | 30-60 s safe/effective; 120 s more polycythaemia/      |
-|                                                  | phototherapy (2023 RCT)                                |
-| DCC benefits                                     | Higher haematocrit/iron at 3-6 months; lower preterm   |
-|                                                  | mortality                                              |
-| Cord blood flow                                  | Stops within 5-10 min; 75% transfusable blood in 1 min |
-| Cord blood flow stop                             | 5-10 minutes                                           |
-| Birth position effect                           | Free sacral movement shortens labor ~20-30 min vs      |
-|                                                  | supine                                                 |
-| Peanut ball                                     | 2019 meta-analysis: no reduction in labor length or CS |
-| Catheterisation                                  | 2020 RCT: indwelling vs intermittent no difference     |
-| Exercise / upright position                     | Upright reduces second stage, abnormal FHR, operative  |
-|                                                  | delivery; no clear cut in CS/OASIS/NICU               |
-| Outcome cohort (606 nulliparas)                  | 74% SVD; 11% operative vaginal; 15% caesarean          |
-| Team care cohort                                 | 1,238 women; interprofessional care reduced CS and     |
-|                                                  | hospital stay                                          |
-+--------------------------------------------------+--------------------------------------------------------+
-
-15.4 Landmark evidence and guideline comparisons (as in source)
-- Friedman (1950s) described the sigmoid dilatation curve; Zhang (2005-2007 data) showed slower dilatation before 6 cm and no abrupt latent-active transition; ACOG uses 6 cm as active phase.
-- Cochrane 2017 (>37,000 women): continuous CTG does not reduce perinatal death vs intermittent auscultation in low-risk women.
-- 2018 trial on early pushing: less PPH (2.3% vs 4.0%) and suspected neonatal sepsis (3.2% vs 4.4%).
-- 2019 meta-analysis: peanut ball reduces pain/improves satisfaction but not labor length or caesarean.
-- 2020 RCT: indwelling vs intermittent catheterisation no difference.
-- 2023 RCT: 120-second DCC linked to polycythaemia and longer phototherapy.
-- Evidence on early versus delayed pushing (source): early pushing shortens the second stage by about 46 minutes, adds 27.5 minutes of pushing, and is associated with less chorioamnionitis and low cord pH.
-- Guideline differences: ACOG early pushing; NICE informed choice; WHO and SOGC delay until urge; ACOG uses 6 cm; NICE water immersion max 37.5 degrees C; WHO 2018 recommends intermittent auscultation for healthy women in spontaneous labor; WHO recommends intermittent auscultation in low-risk labor.
-
-15.5 Rapid-recall flashcards (source Q&A)
-Q1. List the cardinal movements of labor.
-A. Engagement, flexion, descent, internal rotation, extension, external rotation (restitution), expulsion.
-
-Q2. What are the 3 Ps of labor?
-A. Power (contractions, maternal effort), passenger (fetus), passage (maternal pelvis). Passage is assessed on admission; power and passenger throughout.
-
-Q3. When does the active phase start per Zhang/ACOG?
-A. At 6 cm of dilatation. Before 6 cm nulliparas and multiparas dilate at similar rates; after 6 cm multiparas dilate faster. 95% dilate 1-2 cm/h.
-
-Q4. Define a prolonged latent phase (ACOG).
-A. More than 16 hours regardless of parity. Most stop contracting or progress with oxytocin/amniotomy; caesarean is not appropriate.
-
-Q5. Define active-phase arrest.
-A. Ruptured membranes, >=6 cm, no cervical change for >=4 hours with adequate contractions or >=6 hours with inadequate contractions despite oxytocin.
-
-Q6. What counts as adequate contractions?
-A. >=200 Montevideo units measured by an intrauterine pressure catheter.
-
-Q7. ACOG definition of prolonged second stage?
-A. >3 hours of pushing in nulliparas and >2 hours in multiparas; individualise, and arrest may be diagnosed earlier if there is no rotation or descent.
-
-Q8. Signs of placental separation?
-A. Gush of blood, lengthening of the umbilical cord, globular uterine fundus. Spontaneous expulsion usually 5-30 minutes.
-
-Q9. Criteria for admission in labor?
-A. Regular strong contractions, 4-5 cm with documented change, effacement >=80%, or ruptured membranes with contractions.
-
-Q10. Warning signs on arrival (ACOG)?
-A. Vaginal bleeding, acute abdominal pain, fever >=38 degrees C, abnormal maternal vitals, abnormal FHR.
-
-Q11. Intermittent auscultation frequency in low-risk labor?
-A. Before, during and after a contraction at least every 30 minutes in active first stage and every 15 minutes in second stage.
-
-Q12. Which interventions are not routine in normal labor?
-A. Amniotomy, continuous IV fluids, chlorhexidine vaginal cleansing, perineal shaving, enemas, antispasmodics and episiotomy.
-
-Q13. When is intrapartum GBS prophylaxis indicated?
-A. Positive rectovaginal culture within 5 weeks, GBS bacteriuria this pregnancy, <37 weeks, ROM >=18 hours, intrapartum fever >=38.0 degrees C.
-
-Q14. Delayed cord clamping: timing and contraindications?
-A. 30-60 seconds safe; 120 seconds raised polycythaemia and phototherapy in a 2023 RCT. Avoid in monochorionic twins, maternal instability, cord avulsion or abruption.
-
-Q15. Guideline positions on pushing timing?
-A. ACOG recommends early pushing; NICE advises informed choice; WHO and SOGC favour waiting for the urge. Early pushing shortens the second stage by ~46 minutes.
-
-15.6 MCQs (source)
-1. According to ACOG, the active phase of labor begins at:
-A. 3 cm  B. 4 cm  C. 6 cm  D. 8 cm
-Answer C. ACOG supports Zhang curves: rapid dilation begins at about 6 cm.
-
-2. A nulliparous woman has had an 18-hour latent phase with spontaneous contractions and reassuring fetal status. What is the best management?
-A. Immediate caesarean  B. Oxytocin or amniotomy and continue labor  C. Forceps delivery  D. Do nothing and discharge
-Answer B. Prolonged latent phase is >16 hours; it is not an indication for caesarean. Most women progress with oxytocin or amniotomy or stop contracting.
-
-3. Which finding defines active-phase arrest?
-A. 5 cm with no change for 2 hours  B. >=6 cm, ruptured membranes, no change for >=4 hours with adequate contractions  C. Latent phase of 12 hours  D. Pushing for 1 hour
-Answer B. Arrest requires >=6 cm with ruptured membranes and no change for >=4 hours (adequate contractions) or >=6 hours (inadequate despite oxytocin).
-
-4. Adequate uterine contractions are defined as at least:
-A. 50 MVU  B. 100 MVU  C. 200 MVU  D. 400 MVU
-Answer C. >=200 Montevideo units by intrauterine pressure catheter.
-
-5. A multiparous woman has pushed for 2 hours 20 minutes without delivery. How is this classified by ACOG?
-A. Normal  B. Prolonged second stage  C. Third-stage delay  D. Latent phase
-Answer B. Prolonged second stage is >2 hours pushing in multiparas and >3 hours in nulliparas, individualised to the clinical context.
-
-6. Which is NOT a sign of placental separation?
-A. Gush of blood  B. Cord lengthening  C. Globular fundus  D. Fall in fetal heart rate
-Answer D. The three signs are a gush of blood, cord lengthening and a globular fundus.
-
-7. In a low-risk woman in spontaneous labor, which monitoring is reasonable and recommended by WHO?
-A. Continuous CTG mandatory  B. Intermittent auscultation  C. Fetal scalp lactate in all  D. No fetal monitoring
-Answer B. Continuous CTG does not reduce perinatal death in low-risk women; intermittent auscultation is recommended.
-
-8. When should oxytocin for active management of the third stage NOT be given?
-A. After the placenta  B. After delivery of the baby  C. Before delivery of the anterior shoulder  D. With delayed cord clamping
-Answer C. Giving oxytocin before the anterior shoulder may worsen shoulder dystocia.
-
-9. Delayed cord clamping is contraindicated in which situation?
-A. Term singleton  B. Preterm neonate  C. Monochorionic twins  D. Anaemia in mother
-Answer C. DCC is contraindicated in monochorionic twin gestations, maternal haemodynamic instability and disrupted placental circulation such as abruption or cord avulsion.
-
-  10. Which of the following is NOT recommended routinely in normal labor?
-A. Free maternal mobility  B. Water immersion in first stage  C. Routine amniotomy  D. One-to-one support
-Answer C. Routine amniotomy, enemas, shaving, continuous IV fluids and routine episiotomy are not recommended.

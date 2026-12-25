@@ -5,7 +5,8 @@ Clinical specialty: Obstetrics and maternal-fetal medicine
 Source foundation: SOGC Clinical Practice Guideline No. 441 (JOGC 2023): abstract, statements and recommendations. This is a corpus-derived rebuild of the existing module source material; independent live verification against the published guideline is pending.
 Source weighting in the module corpus: Very High Yield.
 
-01. TOPIC / INTRODUCTION
+01. Topic / Clinical Overview
+==============================================================================
 
 [SOURCE NOTE] Antenatal fetal health surveillance (FHS) is the structured obstetric process of identifying pregnancies at increased risk of fetal decompensation and applying appropriate fetal assessment so that timely intervention can prevent perinatal morbidity and mortality. A fetus can be assessed only indirectly, through maternal perception of fetal movements, fetal heart rate (FHR) patterns and sonography. The clinical task is to distinguish fetuses that are well from those in gradual decline before asphyxia or stillbirth occurs. [SOURCE NOTE]
 
@@ -17,7 +18,39 @@ Source weighting in the module corpus: Very High Yield.
 
 [CLINICAL EXPLANATION] The evidence base is the existing SOGC No. 441 source material as reproduced in the module source material. Statements are graded by strength (strong or conditional) and quality (high, moderate or low). This document preserves the source's numbers, grades, statements and traps; it does not claim access to, or live verification of, the full published guideline. [CLINICAL EXPLANATION]
 
-02. DEFINITION
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Guideline No. 441: Antenatal Fetal Health Surveillance. (J Obstet Gynaecol Can, 2023). Europe PMC PMID 37661122; DOI 10.1016/j.jogc.2023.05.020. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37661122&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+Items not independently verified in this pass (pending):
+- Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] Antenatal fetal health surveillance is the combination of ongoing perinatal risk assessment and risk-directed fetal testing during pregnancy. The SOGC 441 source describes FHS as a process that identifies perinatal risk factors, applies basic and/or advanced testing, detects fetal decompensation early, supports adaptation or expedited delivery, and continuously weighs benefit against the harms of false-positive results. [SOURCE NOTE]
 
@@ -31,7 +64,8 @@ Source weighting in the module corpus: Very High Yield.
 
 [CLINICAL EXPLANATION] Similar terms should not be confused. Maternal perception of movement is a basic, technology-free, longitudinal assessment; the NST is an external electronic fetal monitoring test interpreted by trained staff; sonography assesses amniotic fluid, estimated fetal weight (EFW), BPP or modified BPP (mBPP), and Doppler. The BPP includes an NST plus sonographic components, whereas the mBPP uses the NST plus amniotic fluid assessment. FHS is a screening and surveillance process, not a diagnostic test that guarantees fetal well-being. [CLINICAL EXPLANATION]
 
-03. INCIDENCE
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The module source does not report the population incidence of antenatal FHS use, abnormal NST/BPP results, or reduced fetal movement presentations, and it does not provide an incidence denominator for these events. This is a source data limitation and no figure can therefore be quoted. The only population-level outcome figure in the source is the stillbirth rate of about 7-8 per 1000 pregnancies using the Canadian definition, which the guideline notes has not significantly declined over 30 years despite widespread FHS. [SOURCE NOTE]
 
@@ -39,13 +73,15 @@ Source weighting in the module corpus: Very High Yield.
 
 [CLINICAL EXPLANATION] Incidence and prevalence are different concepts. Incidence would describe new events (for example, new presentations with reduced fetal movements or new abnormal test results) over a defined period; the source supplies no such event rates. The stillbirth figure is a population outcome rate and should not be presented as the incidence of fetal compromise or of abnormal surveillance. [CLINICAL EXPLANATION]
 
-04. PREVALENCE
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] No prevalence estimates are provided in the SOGC 441 source material. In particular, there are no source data on the proportion of pregnant individuals who receive non-routine FHS, the prevalence of risk factors in the population, or the prevalence of false-positive NST, BPP or Doppler findings. These are explicit data limitations; no external figure should be attached to this module. [SOURCE NOTE]
 
 [CLINICAL EXPLANATION] What is known from the source is the intended population breadth: the guideline applies to pregnant individuals with or without maternal, fetal or pregnancy-associated risk factors. Risk factors may be multiple and may change during pregnancy, so prevalence is dynamic. The guideline's concern about a high false-positive rate is a qualitative statement in the source, not a prevalence estimate. [CLINICAL EXPLANATION]
 
-05. RISK FACTORS
+05. Risk Factors
+==============================================================================
 
 [SOURCE NOTE] The SOGC 441 framework requires review and documentation of perinatal risk factors across four domains at the initial visit, followed by updating throughout pregnancy: prior pregnancy factors, fetal factors, maternal factors and familial factors. Pregnancies may have multiple risk factors, producing a complex estimate of risk. Ongoing early identification allows an individualised plan. Risk factors should trigger additional testing, interventions such as delivery, or transfer to specialised centres or providers. [SOURCE NOTE]
 
@@ -60,7 +96,8 @@ Source weighting in the module corpus: Very High Yield.
 
 [SOURCE NOTE] The source does not list specific protective factors. It does emphasise that testing itself carries risk of false-positive results, so the absence of a clear risk factor argues against non-routine testing rather than for it. [SOURCE NOTE]
 
-06. PATHOPHYSIOLOGY
+06. Pathophysiology
+==============================================================================
 
 [SOURCE NOTE] Fetal health surveillance rests on the principle that progressive fetal compromise produces detectable changes in fetal movement, FHR regulation, behaviour, amniotic fluid volume, growth and placental vascular resistance. The NST infers oxygenation from neurological and cardiovascular reflex responses: external electronic fetal monitoring records FHR, and fetal movements normally produce FHR accelerations that tend to be absent in progressive compromise often associated with hypoxia. Variability reflects autonomic function; loss of variability most often reflects a fetal sleep cycle but may indicate compromise. [SOURCE NOTE]
 
@@ -75,7 +112,74 @@ Source weighting in the module corpus: Very High Yield.
 
 [SOURCE NOTE] The source does not describe a molecular or genetic mechanism for antenatal FHS findings. The relevant mechanisms are physiological: fetal movement, FHR autonomic regulation, amniotic fluid balance and placental vascular function. [SOURCE NOTE]
 
-07. CLASSIFICATION / TYPES / GRADING / STAGING
+DIAGRAM: Pathophysiological sequence of fetal compromise
+
+  Placental insufficiency / reduced fetal reserve
+                     |
+                     v
+  Loss of fetal compensation
+     |             |               |              |
+     v             v               v              v
+  Reduced fetal   Non-reassuring  Abnormal       Abnormal
+  movements       NST / BPP      fluid/growth    Dopplers
+     |             |               |              |
+     +-------------+-------+-------+--------------+
+                           |
+                           v
+          Interpret with the whole clinical picture
+          and escalate according to local protocol
+
+07. Clinical Features
+==============================================================================
+
+[SOURCE NOTE] There are no maternal symptoms caused by FHS itself; the clinical features are the presenting concerns and the findings of risk assessment and testing. The key maternal symptom in the source is reduced fetal movements. A change in the usual movement pattern is important from 26 weeks onward, and the source advises immediate presentation regardless of the counting method used. [SOURCE NOTE]
+
+[SOURCE NOTE] Routine visit findings that warrant attention are:
+- Fetal heart tones and uterine size as part of regular prenatal assessment.
+- A symphysis-fundal height that is at least 3 cm behind gestational age or below the 10th percentile by INTERGROWTH-21st.
+- Any maternal concern or new risk factor identified during the visit. [SOURCE NOTE]
+
+[SOURCE NOTE] Test-based features of possible fetal compromise are a non-reassuring NST, loss of FHR variability (which may reflect a fetal sleep cycle but may also indicate compromise), an abnormal BPP or mBPP, abnormal amniotic fluid assessment, a small or abnormally growing fetus, and abnormal Doppler findings. These are assessment findings rather than symptoms; they must be interpreted with the whole clinical picture. [SOURCE NOTE]
+
+[CLINICAL EXPLANATION] Warning features that require urgent obstetric assessment include perceived reduced fetal movements, any concern about a change in fetal activity, and an abnormal fetal test in a pregnancy with an identified risk factor. Because FHS tests assess only one time point, a previously reassuring result does not guarantee continued well-being; new symptoms or new risk factors need reassessment. The guideline specifically warns against waiting until the next day or relying on a counting technique being "normal" when movements are reduced. [CLINICAL EXPLANATION]
+
+[CLINICAL EXPLANATION] Atypical or misleading presentations include a fetus that is sleep-cycling during an NST (loss of variability that recovers), a low-risk pregnancy in which non-routine testing is performed without an indication and yields a false-positive result, and a high-risk pregnancy in which a single normal test provides false reassurance. The differential of an abnormal finding includes true fetal compromise, physiological sleep, technical factors and the inherent false-positive rate of testing. [CLINICAL EXPLANATION]
+
+08. Diagnosis
+==============================================================================
+
+[SOURCE NOTE] There is no diagnostic "case definition" for abnormal antenatal FHS. The structured diagnostic approach is:
+1. At the first visit, review and document prior-pregnancy, fetal, maternal and familial risk factors, and repeat/update this at each prenatal visit.
+2. Advise the patient on local resources and the need for transfer of care based on risk, and agree a plan of care and surveillance.
+3. At each regular visit, assess fetal heart tones, uterine size, pregnancy concerns and risk factors, and document the plan and discussion.
+4. Measure SFH; an abnormally low SFH is at least 3 cm behind gestational age or below the 10th percentile by INTERGROWTH-21st.
+5. Advise regular fetal movement monitoring from 26 weeks. If movements are reduced, the patient should present immediately to the care provider or obstetrical unit regardless of the counting technique.
+6. Use NST, BPP/mBPP and Doppler only with a clear indication or finding associated with increased risk of fetal hypoxaemia.
+7. Ensure NST is administered and interpreted by appropriately trained health professionals and interpreted within the whole clinical picture.
+8. When sonographic BPP is performed, use a single deepest pocket of at least 2 cm x 1 cm as the amniotic fluid criterion.
+9. When a finding is abnormal or the clinical picture changes, escalate according to local protocol, communicate and document clearly, and use shared decision-making about further testing, transfer or delivery. [SOURCE NOTE]
+
+[SOURCE NOTE] The guideline recommends that local protocols be developed to communicate and document changes in fetal status and escalation of care (strong, moderate), and that interprofessional communication and documentation be clear and use accepted, defined terminology (high). It also recommends regional protocols for testing, consultation, transfer of care and communication. [SOURCE NOTE]
+
+[CLINICAL EXPLANATION] Screening versus confirmatory testing: risk-factor review, SFH and maternal movement monitoring are basic surveillance/screening steps; NST, BPP/mBPP and Doppler are non-routine assessment tools applied to selected pregnancies. None is a definitive diagnostic test for all causes of fetal compromise, and a normal result at one time point does not exclude subsequent deterioration. [CLINICAL EXPLANATION]
+
+[SOURCE NOTE] Diagnostic pitfalls and differential considerations emphasised by the source are:
+- Assuming surveillance guarantees fetal well-being; modalities assess a single time point and may have poor predictive value for ongoing well-being.
+- Ignoring the high false-positive rate and the harms of unnecessary intervention, anxiety, premature or operative birth and resource use.
+- Using a single early risk assessment; risk factors must be documented at the first visit and updated throughout pregnancy.
+- Failing to document the plan of care at routine visits.
+- Quoting superseded Guideline No. 197a instead of the current No. 441.
+- Waiting until the next day or relying on a particular movement-counting technique when movements are reduced.
+- Performing routine NST, BPP or Doppler in low-risk pregnancies without a risk factor.
+- Interpreting the NST without the whole clinical picture.
+- Using a 2 cm vertical pocket alone without the 1 cm width for the BPP fluid criterion.
+- Using amniotic fluid index (AFI) or other criteria instead of the SDP for the BPP fluid component in SOGC 441.
+- Treating FHS as purely technical; safety depends on communication, documentation and escalation pathways as much as on the tests. [SOURCE NOTE]
+
+[SOURCE NOTE] Urgent evaluation is indicated for reduced fetal movements, which require immediate presentation. The source does not specify a single mandatory test for every reduced-movement presentation; it says assessment (for example, NST or sonography) should follow the local protocol. [SOURCE NOTE]
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 [SOURCE NOTE] The SOGC 441 source does not present a numerical staging or grading system for fetal compromise. It classifies surveillance by risk and by modality. The relevant categories are:
 - Basic/routine surveillance: review and document risk factors at the initial visit and update them; routine prenatal visits with fetal heart tones, uterine size, review of concerns and risk factors, plan of care and discussion; SFH measurement; and advice on regular fetal movement monitoring from 26 weeks.
@@ -176,54 +280,8 @@ Table 37-6. Key messages (source)
 | 3           | Regional protocols for testing, consultation, transfer of care and communication |
 +-------------+----------------------------------------------------------------------------------+
 
-08. CLINICAL FEATURES
-
-[SOURCE NOTE] There are no maternal symptoms caused by FHS itself; the clinical features are the presenting concerns and the findings of risk assessment and testing. The key maternal symptom in the source is reduced fetal movements. A change in the usual movement pattern is important from 26 weeks onward, and the source advises immediate presentation regardless of the counting method used. [SOURCE NOTE]
-
-[SOURCE NOTE] Routine visit findings that warrant attention are:
-- Fetal heart tones and uterine size as part of regular prenatal assessment.
-- A symphysis-fundal height that is at least 3 cm behind gestational age or below the 10th percentile by INTERGROWTH-21st.
-- Any maternal concern or new risk factor identified during the visit. [SOURCE NOTE]
-
-[SOURCE NOTE] Test-based features of possible fetal compromise are a non-reassuring NST, loss of FHR variability (which may reflect a fetal sleep cycle but may also indicate compromise), an abnormal BPP or mBPP, abnormal amniotic fluid assessment, a small or abnormally growing fetus, and abnormal Doppler findings. These are assessment findings rather than symptoms; they must be interpreted with the whole clinical picture. [SOURCE NOTE]
-
-[CLINICAL EXPLANATION] Warning features that require urgent obstetric assessment include perceived reduced fetal movements, any concern about a change in fetal activity, and an abnormal fetal test in a pregnancy with an identified risk factor. Because FHS tests assess only one time point, a previously reassuring result does not guarantee continued well-being; new symptoms or new risk factors need reassessment. The guideline specifically warns against waiting until the next day or relying on a counting technique being "normal" when movements are reduced. [CLINICAL EXPLANATION]
-
-[CLINICAL EXPLANATION] Atypical or misleading presentations include a fetus that is sleep-cycling during an NST (loss of variability that recovers), a low-risk pregnancy in which non-routine testing is performed without an indication and yields a false-positive result, and a high-risk pregnancy in which a single normal test provides false reassurance. The differential of an abnormal finding includes true fetal compromise, physiological sleep, technical factors and the inherent false-positive rate of testing. [CLINICAL EXPLANATION]
-
-09. DIAGNOSIS
-
-[SOURCE NOTE] There is no diagnostic "case definition" for abnormal antenatal FHS. The structured diagnostic approach is:
-1. At the first visit, review and document prior-pregnancy, fetal, maternal and familial risk factors, and repeat/update this at each prenatal visit.
-2. Advise the patient on local resources and the need for transfer of care based on risk, and agree a plan of care and surveillance.
-3. At each regular visit, assess fetal heart tones, uterine size, pregnancy concerns and risk factors, and document the plan and discussion.
-4. Measure SFH; an abnormally low SFH is at least 3 cm behind gestational age or below the 10th percentile by INTERGROWTH-21st.
-5. Advise regular fetal movement monitoring from 26 weeks. If movements are reduced, the patient should present immediately to the care provider or obstetrical unit regardless of the counting technique.
-6. Use NST, BPP/mBPP and Doppler only with a clear indication or finding associated with increased risk of fetal hypoxaemia.
-7. Ensure NST is administered and interpreted by appropriately trained health professionals and interpreted within the whole clinical picture.
-8. When sonographic BPP is performed, use a single deepest pocket of at least 2 cm x 1 cm as the amniotic fluid criterion.
-9. When a finding is abnormal or the clinical picture changes, escalate according to local protocol, communicate and document clearly, and use shared decision-making about further testing, transfer or delivery. [SOURCE NOTE]
-
-[SOURCE NOTE] The guideline recommends that local protocols be developed to communicate and document changes in fetal status and escalation of care (strong, moderate), and that interprofessional communication and documentation be clear and use accepted, defined terminology (high). It also recommends regional protocols for testing, consultation, transfer of care and communication. [SOURCE NOTE]
-
-[CLINICAL EXPLANATION] Screening versus confirmatory testing: risk-factor review, SFH and maternal movement monitoring are basic surveillance/screening steps; NST, BPP/mBPP and Doppler are non-routine assessment tools applied to selected pregnancies. None is a definitive diagnostic test for all causes of fetal compromise, and a normal result at one time point does not exclude subsequent deterioration. [CLINICAL EXPLANATION]
-
-[SOURCE NOTE] Diagnostic pitfalls and differential considerations emphasised by the source are:
-- Assuming surveillance guarantees fetal well-being; modalities assess a single time point and may have poor predictive value for ongoing well-being.
-- Ignoring the high false-positive rate and the harms of unnecessary intervention, anxiety, premature or operative birth and resource use.
-- Using a single early risk assessment; risk factors must be documented at the first visit and updated throughout pregnancy.
-- Failing to document the plan of care at routine visits.
-- Quoting superseded Guideline No. 197a instead of the current No. 441.
-- Waiting until the next day or relying on a particular movement-counting technique when movements are reduced.
-- Performing routine NST, BPP or Doppler in low-risk pregnancies without a risk factor.
-- Interpreting the NST without the whole clinical picture.
-- Using a 2 cm vertical pocket alone without the 1 cm width for the BPP fluid criterion.
-- Using amniotic fluid index (AFI) or other criteria instead of the SDP for the BPP fluid component in SOGC 441.
-- Treating FHS as purely technical; safety depends on communication, documentation and escalation pathways as much as on the tests. [SOURCE NOTE]
-
-[SOURCE NOTE] Urgent evaluation is indicated for reduced fetal movements, which require immediate presentation. The source does not specify a single mandatory test for every reduced-movement presentation; it says assessment (for example, NST or sonography) should follow the local protocol. [SOURCE NOTE]
-
-10. LABORATORY / INVESTIGATIONS
+09. Laboratory Investigations
+==============================================================================
 
 [SOURCE NOTE] The SOGC 441 source does not describe maternal laboratory tests, histopathology, cytogenetics or molecular diagnostics as part of antenatal FHS. Organisation of the available investigations is therefore as follows.
 
@@ -262,7 +320,26 @@ H. Monitoring / follow-up
 
 [CLINICAL EXPLANATION] Tests should be selected to answer a specific clinical question, not as a fixed package. Interpretation must account for gestational age, maternal and fetal context, the single-time-point nature of the tests and the potential for false-positive results. Sonography and NST results should be communicated using agreed terminology and documented so that subsequent providers can act on them. [CLINICAL EXPLANATION]
 
-11. MANAGEMENT
+DIAGRAM: Investigation and surveillance sequence
+
+  Risk assessment at booking and at every visit
+                      |
+                      v
+  Abnormal SFH, reduced fetal movements, or new risk?
+          | YES                               | NO
+          v                                   v
+  Individualised FHS plan              Continue routine
+  (NST, BPP/mBPP, Doppler, ultrasound) prenatal care; reassess
+          |                            risk at each visit
+          v
+  Non-reassuring test result? -- YES --> Obstetric review / escalation
+          |
+         NO
+          v
+  Continue risk-based surveillance; document and communicate plan
+
+10. Management
+==============================================================================
 
 [SOURCE NOTE] There is no pharmacologic therapy in SOGC 441 for fetal health surveillance; management is risk-based assessment, surveillance, communication, escalation and timely obstetric intervention. The source gives no drug doses, routes or durations. [SOURCE NOTE]
 
@@ -306,97 +383,8 @@ F. Emergency management of reduced fetal movements
 
 [CLINICAL EXPLANATION] Maternal and fetal safety requires balancing the benefit of detecting decompensation against the harm of false-positive testing. Overtesting low-risk pregnancies can produce unnecessary anxiety, premature or operative birth and resource use. Conversely, a single reassuring test should not discourage reassessment when movements decrease or a new risk factor appears. Clear escalation pathways, defined terminology and documentation are safety interventions in their own right. [CLINICAL EXPLANATION]
 
-12. MANAGEMENT FLOWCHART
-
-[SOURCE NOTE] The flowcharts below render the guideline logic from the source material. They preserve the risk-first approach, the non-routine test rule, the SFH threshold, the movement-monitoring rule and the SDP criterion. They do not add delivery thresholds that are absent from SOGC 441.
-
-Flowchart 37-1. Risk-based antenatal fetal health surveillance
-
-+-------------------------------------------------------------------+
-| Pregnant individual attends prenatal care                         |
-+-------------------------------------------------------------------+
-                                  |
-                                  v
-+-------------------------------------------------------------------+
-| Review and document prior-pregnancy, fetal, maternal and familial |
-| risk factors at the first visit                                    |
-+-------------------------------------------------------------------+
-                                  |
-                                  v
-                    +-----------------------------+
-                    | Any perinatal risk factor   |
-                    | identified?                 |
-                    +-----------------------------+
-                       | YES                 | NO
-                       v                     v
-+--------------------------------+   +----------------------------------+
-| Advise on local resources and  |   | Continue routine prenatal care;  |
-| need for transfer of care if   |   | FHT, uterine size, concerns,     |
-| indicated; make individualised |   | plan of care and discussion;     |
-| plan                           |   | update risk factors each visit;  |
-|                                |   | advise movement monitoring from  |
-|                                |   | 26 weeks                         |
-+--------------------------------+   +----------------------------------+
-                       |                     |
-                       v                     |
-+--------------------------------+           |
-| Use non-routine modalities      |           |
-| (NST, BPP/mBPP, Doppler) only   |           |
-| with a clear indication or      |           |
-| increased risk of hypoxaemia;   |           |
-| NST by trained staff; BPP fluid |           |
-| criterion SDP >= 2 cm x 1 cm    |           |
-+--------------------------------+           |
-                       |                     |
-                       v                     |
-          +--------------------------+       |
-          | Abnormal finding or new  |<------+
-          | clinical concern?        |
-          +--------------------------+
-              | YES            | NO
-              v                v
-+----------------------+   +--------------------------------------+
-| Escalate per local   |   | Continue surveillance per local      |
-| protocol; communicate|   | protocol; reassess risk at each visit|
-| and document; shared |   +--------------------------------------+
-| decision; consider   |
-| delivery or transfer |
-+----------------------+
-
-Flowchart 37-2. Reduced fetal movements from 26 weeks
-
-+-------------------------------------------------------------------+
-| Pregnant individual notices reduced fetal movements (any method)  |
-+-------------------------------------------------------------------+
-                                  |
-                                  v
-+-------------------------------------------------------------------+
-| Present immediately to care provider or obstetrical unit          |
-| (strong recommendation; do not wait; technique does not matter)   |
-+-------------------------------------------------------------------+
-                                  |
-                                  v
-+-------------------------------------------------------------------+
-| Urgent clinical assessment per local protocol (e.g. history,      |
-| maternal/fetal assessment, NST and/or sonography)                 |
-+-------------------------------------------------------------------+
-                                  |
-                                  v
-                    +-----------------------------+
-                    | Assessment reassuring and   |
-                    | clinical picture benign?    |
-                    +-----------------------------+
-                       | YES                 | NO
-                       v                     v
-+--------------------------------+   +--------------------------------+
-| Document, provide safety-net   |   | Escalate; investigate and      |
-| advice, continue individualised|   | manage cause; consider further |
-| surveillance and follow-up     |   | testing, transfer or delivery  |
-+--------------------------------+   +--------------------------------+
-
-[CLINICAL EXPLANATION] The flowcharts deliberately leave the choice of specific tests and delivery decisions to the local protocol and the whole clinical picture because SOGC 441 does not provide universal test-frequency or delivery thresholds in the source. Any local protocol must still include the source's core rules: trained NST interpretation, SDP of at least 2 cm x 1 cm for the BPP fluid component, and non-routine testing only with an indication. [CLINICAL EXPLANATION]
-
-13. COMPLICATIONS AND PROGNOSIS
+10.1 Complications and prognosis
+--------------------------------
 
 [SOURCE NOTE] The principal harms of FHS identified by SOGC 441 are:
 - High false-positive rate leading to unnecessary intervention.
@@ -419,7 +407,8 @@ Flowchart 37-2. Reduced fetal movements from 26 weeks
 - For ongoing concern despite a normal test: reassess risk and repeat or escalate according to local protocol rather than relying on a single time-point result.
 - For an abnormal finding: communicate and document clearly, escalate promptly and consider transfer or delivery with the patient. [CLINICAL EXPLANATION]
 
-14. FOLLOW-UP AND COUNSELLING
+10.2 Follow-up and counselling
+------------------------------
 
 [SOURCE NOTE] Follow-up and counselling recommendations in SOGC 441 are:
 - Document risk factors at the first prenatal visit and update them throughout pregnancy; risk assessment is dynamic, not a one-time exercise.
@@ -434,7 +423,8 @@ Flowchart 37-2. Reduced fetal movements from 26 weeks
 
 [CLINICAL EXPLANATION] Counselling should be individualised. A patient with a prior adverse pregnancy outcome or a new risk factor needs a clear explanation of why additional testing is advised, what the test can and cannot show, and what will happen if the result is abnormal. A low-risk patient should be reassured that routine care and movement awareness are appropriate, and that non-routine testing is not automatically required. Documentation of these discussions is part of safe care. [CLINICAL EXPLANATION]
 
-15. HIGH-YIELD REVISION
+10.3 High-yield revision, rapid recall and MCQs
+-----------------------------------------------
 
 [SOURCE NOTE] Unless otherwise marked, all items in this section are preserved or adapted from the module source material (SOGC 441 clinical notes, golden rules, examiner traps, 15 flashcards and 10 MCQs).
 
@@ -579,3 +569,94 @@ Answer: B. SOGC Key Message 2.
 10. Which guideline did SOGC No. 441 replace?
 A. No. 197a (2007)  B. No. 400 (2019)  C. No. 62 (1997)  D. No. 300 (2014)
 Answer: A. No. 441 supersedes No. 197a, published in September 2007.
+
+11. Management Flowchart
+==============================================================================
+
+[SOURCE NOTE] The flowcharts below render the guideline logic from the source material. They preserve the risk-first approach, the non-routine test rule, the SFH threshold, the movement-monitoring rule and the SDP criterion. They do not add delivery thresholds that are absent from SOGC 441.
+
+Flowchart 37-1. Risk-based antenatal fetal health surveillance
+
++-------------------------------------------------------------------+
+| Pregnant individual attends prenatal care                         |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Review and document prior-pregnancy, fetal, maternal and familial |
+| risk factors at the first visit                                    |
++-------------------------------------------------------------------+
+                                  |
+                                  v
+                    +-----------------------------+
+                    | Any perinatal risk factor   |
+                    | identified?                 |
+                    +-----------------------------+
+                       | YES                 | NO
+                       v                     v
++--------------------------------+   +----------------------------------+
+| Advise on local resources and  |   | Continue routine prenatal care;  |
+| need for transfer of care if   |   | FHT, uterine size, concerns,     |
+| indicated; make individualised |   | plan of care and discussion;     |
+| plan                           |   | update risk factors each visit;  |
+|                                |   | advise movement monitoring from  |
+|                                |   | 26 weeks                         |
++--------------------------------+   +----------------------------------+
+                       |                     |
+                       v                     |
++--------------------------------+           |
+| Use non-routine modalities      |           |
+| (NST, BPP/mBPP, Doppler) only   |           |
+| with a clear indication or      |           |
+| increased risk of hypoxaemia;   |           |
+| NST by trained staff; BPP fluid |           |
+| criterion SDP >= 2 cm x 1 cm    |           |
++--------------------------------+           |
+                       |                     |
+                       v                     |
+          +--------------------------+       |
+          | Abnormal finding or new  |<------+
+          | clinical concern?        |
+          +--------------------------+
+              | YES            | NO
+              v                v
++----------------------+   +--------------------------------------+
+| Escalate per local   |   | Continue surveillance per local      |
+| protocol; communicate|   | protocol; reassess risk at each visit|
+| and document; shared |   +--------------------------------------+
+| decision; consider   |
+| delivery or transfer |
++----------------------+
+
+Flowchart 37-2. Reduced fetal movements from 26 weeks
+
++-------------------------------------------------------------------+
+| Pregnant individual notices reduced fetal movements (any method)  |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Present immediately to care provider or obstetrical unit          |
+| (strong recommendation; do not wait; technique does not matter)   |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Urgent clinical assessment per local protocol (e.g. history,      |
+| maternal/fetal assessment, NST and/or sonography)                 |
++-------------------------------------------------------------------+
+                                  |
+                                  v
+                    +-----------------------------+
+                    | Assessment reassuring and   |
+                    | clinical picture benign?    |
+                    +-----------------------------+
+                       | YES                 | NO
+                       v                     v
++--------------------------------+   +--------------------------------+
+| Document, provide safety-net   |   | Escalate; investigate and      |
+| advice, continue individualised|   | manage cause; consider further |
+| surveillance and follow-up     |   | testing, transfer or delivery  |
++--------------------------------+   +--------------------------------+
+
+[CLINICAL EXPLANATION] The flowcharts deliberately leave the choice of specific tests and delivery decisions to the local protocol and the whole clinical picture because SOGC 441 does not provide universal test-frequency or delivery thresholds in the source. Any local protocol must still include the source's core rules: trained NST interpretation, SDP of at least 2 cm x 1 cm for the BPP fluid component, and non-routine testing only with an indication. [CLINICAL EXPLANATION]

@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 38 — Antenatal Fetal Surveillance (StatPearls)</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 38 — Antenatal Fetal Surveillance (StatPearls)</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 38 — Antenatal Fetal Surveillance (StatPearls)</h1>
+  <p>Short title: Fetal Surveillance (StatPearls)</p>
+<p>Clinical specialty: Obstetrics and maternal-fetal medicine</p>
+<p>Source foundation: StatPearls: Antenatal Fetal Surveillance (NBK537123), a review following ACOG guidance. This is a corpus-derived rebuild of the existing module source material; independent live verification against the published source is pending.</p>
+<p>Source weighting in the module corpus: Very High Yield.</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The primary objective of antenatal fetal surveillance is to reduce the risk of stillbirth. Hypoxaemia and acidaemia alter fetal heart rate (FHR) patterns, fetal activity and tone; hypoxaemia redistributes blood flow, reduces renal perfusion and may cause oligohydramnios. The source describes the available techniques as FHR patterns (cardiotocography, CTG), real-time ultrasound, umbilical artery Doppler and maternal perception of fetal movement. A key limitation is that sudden events such as abruption or cord accidents are unpredictable and are not reliably prevented by testing. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The StatPearls review, following ACOG guidance, gives the following framework:</p>
+<ul class="clinical-list"><li>ACOG threshold: surveillance is considered for conditions with stillbirth incidence greater than 0.8 per 1000 and a relative risk or odds ratio greater than 2.0.</li><li>Default start: if no gestational-age-adjusted data are available, consider 32, 36 or 39 weeks.</li><li>Usual start: 32 0/7 weeks is reasonable for most pregnancies because the non-stress test (NST) is reactive in most fetuses by then.</li><li>Frequency: weekly for chronic high-risk conditions; twice weekly or more for conditions with potential rapid deterioration or abnormal findings.</li><li>Transient conditions: repeated testing is unnecessary for resolving problems such as decreased fetal movement.</li><li>Context: treat maternal diabetes or fever and repeat testing, as findings often improve.</li><li>Normal results: reassuring because of low false-negative rates, but a normal test may miss acute distress. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Surveillance is individualised using cumulative stillbirth risk from maternal, fetal and obstetric factors; shared decision-making balances benefit against false positives and cost. Testing is not useful for evolving abruption or cord prolapse, which need urgent evaluation and may need delivery. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Antenatal fetal surveillance matters in OB-GYN practice because it identifies fetuses at risk of hypoxaemia before metabolic acidosis progresses to death, while avoiding unnecessary intervention in pregnancies at low risk. The main clinical objectives are to identify the indication, select the appropriate modality, choose a start point and frequency, interpret results in clinical context, correct reversible maternal factors, and escalate to delivery or further testing when the pattern is non-reassuring. Because the source is a StatPearls review of ACOG guidance, the recommendations are presented as that source states them; this rebuild does not imply live re-verification of the original article. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>Antenatal Fetal Surveillance (MED, 2026). Europe PMC PMID 30725808; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30725808&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Antenatal fetal surveillance is the use of fetal monitoring techniques during pregnancy to detect hypoxaemia and acidaemia before they progress to metabolic acidosis and death, with the aim of reducing stillbirth. The principal modalities are:</p>
+<ul class="clinical-list"><li>Maternal perception of fetal movement / kick counts: a simple longitudinal assessment of fetal activity.</li><li>Non-stress test (NST): external cardiotocography assessing FHR accelerations in relation to fetal movement over at least 20 minutes.</li><li>Contraction stress test (CST): evaluates FHR response to contractions; late decelerations suggest compromised oxygenation.</li><li>Biophysical profile (BPP): combines an NST with four sonographic parameters; each component scores 2 or 0, maximum 10.</li><li>Modified BPP (mBPP): NST plus amniotic fluid volume assessment (deepest vertical pocket greater than 2 cm).</li><li>Umbilical artery Doppler: assesses placental vascular resistance; reserved for suspected growth restriction, not normally grown fetuses.</li><li>Middle cerebral artery (MCA) Doppler: reduced pulsatility index reflects brain-sparing vasodilatation in hypoxaemia; the Society for Maternal-Fetal Medicine (SMFM) does not suggest adding it routinely because of lack of outcome evidence. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Thresholds and time criteria in this source:</p>
+<ul class="clinical-list"><li>Fetal movement: standard kick-count protocol is to lie on the side and count until 10 distinct movements within 2 hours (usually reached in about 21 minutes). A qualitative decrease in movement is more predictive than a fixed count.</li><li>NST duration: at least 20 minutes, and up to 40 minutes to account for fetal sleep cycles.</li><li>Reactive NST at term: two accelerations, each at least 15 beats per minute (bpm) above baseline and lasting at least 15 seconds. At 24-32 weeks, use an acceleration criterion of at least 10 bpm.</li><li>Moderate variability: amplitude 6-25 bpm.</li><li>CST adequate contraction pattern: at least 3 contractions in 10 minutes, each lasting at least 40 seconds.</li><li>Positive CST: late decelerations after at least 50% of contractions.</li><li>BPP score: 8-10 normal; 6 equivocal; 4 or less abnormal.</li><li>Modified BPP: NST plus deepest vertical pocket greater than 2 cm; if either component is abnormal, the test is abnormal and prompts full BPP or CST. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Surveillance is not the same as diagnosis of a maternal disease. It is a functional assessment of the fetus, interpreted against gestational age, maternal condition and the clinical picture. A &quot;reactive&quot; or &quot;normal&quot; result is reassuring at that time point, but does not exclude acute events such as abruption, cord prolapse or other sudden deterioration. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source does not report the incidence of antenatal surveillance use, abnormal NST/CST/BPP results or stillbirth in the general population. It gives an ACOG threshold for offering surveillance - a condition with stillbirth incidence greater than 0.8 per 1000 and relative risk or odds ratio greater than 2.0 - but this is a threshold for intervention, not an incidence estimate for the population. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source reports no incidence denominators for maternal indications, fetal indications or obstetric indications. Any statement that a particular test is overused or underused in practice would require data not present in this source. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Incidence is distinct from the threshold itself: a stillbirth incidence of 0.8 per 1000 is the level above which the source says surveillance should be considered, not the measured incidence in a clinic population. When counselling, avoid converting a threshold into a quoted local rate. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> No prevalence estimates are provided in this source material for surveillance utilisation, high-risk conditions, false-positive results or abnormal test findings. The source provides the ACOG risk threshold (&gt;0.8 per 1000 and RR/OR &gt;2.0) and notes that testing is individualised, but it does not state what proportion of pregnant individuals meet an indication or receive testing. This is a data limitation; no figure can therefore be quoted. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The clinical prevalence of indications varies with the population and case mix. In a general low-risk antenatal population, many listed maternal, fetal and obstetric conditions will be absent; in a maternal-fetal medicine or high-risk referral population, multiple indications may coexist. The source's cumulative-risk approach implies that prevalence and risk should be reassessed for each patient rather than assumed from a single clinic-level rate. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The indications for surveillance are maternal, fetal and obstetric. They are individualised using cumulative stillbirth risk, and shared decision-making balances benefit against false positives and cost. The source lists the following.</p>
+<pre class="diagram" aria-label="Clinical diagram">+-----------+------------------------------------------------------------------------------------------------------------+
+| Domain    | Indications in the source                                                                                  |
++-----------+------------------------------------------------------------------------------------------------------------+
+| Maternal  | Chronic hypertension; gestational hypertension/preeclampsia; diabetes; systemic lupus erythematosus (SLE); |
+|           | antiphospholipid syndrome (APS); sickle cell disease; renal disease; thyroid disease; substance abuse;     |
+|           | in vitro fertilisation (IVF); age at least 35 years; obesity.                                              |
+| Fetal     | Growth restriction; multiple gestation; anomalies; decreased fetal movement.                               |
+| Obstetric | Previous adverse outcome (preterm delivery for preeclampsia or fetal growth restriction, FGR); previous    |
+|           | stillbirth; cholestasis; post-term pregnancy; abnormal serum markers; chronic abruption; vasa previa;      |
+|           | velamentous cord; polyhydramnios; single umbilical artery; oligohydramnios.                                |
++-----------+------------------------------------------------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Relative contraindications and caveats:</p>
+<ul class="clinical-list"><li>Starting surveillance before 32 weeks is a relative contraindication because of the high rate of nonreactive NST in preterm fetuses.</li><li>CST should be avoided when labor or vaginal delivery is contraindicated; frequent contractions or prolonged decelerations can prompt unnecessary delivery. The source's examples include placenta praevia and previous classical caesarean section.</li><li>Surveillance is not useful for evolving abruption or cord prolapse; these require urgent evaluation and may require delivery. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Organising the same indications by modifiable and non-modifiable factors helps counselling:</p>
+<ul class="clinical-list"><li>Non-modifiable or historical factors: age at least 35 years, prior stillbirth, previous preterm delivery for preeclampsia or FGR, previous adverse pregnancy outcome, SLE, APS, sickle cell disease, renal disease, thyroid disease, multiple gestation, fetal anomalies, chronic abruption, vasa previa, velamentous cord and single umbilical artery.</li><li>Modifiable or potentially controllable maternal factors: chronic hypertension, gestational hypertension/preeclampsia, diabetes, obesity, substance abuse and maternal fever (the source specifically says to treat maternal diabetes or fever and repeat testing because findings often improve).</li><li>Iatrogenic or treatment-related factors: IVF as a maternal indication; and the harms of testing itself, including false-positive results leading to unnecessary intervention and iatrogenic preterm birth.</li><li>Acute obstetric events: evolving abruption and cord prolapse are not reliably predicted by surveillance and require urgent clinical evaluation.</li><li>Protective factors are not listed in the source. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The mechanism linking these factors to stillbirth risk differs. Chronic maternal vascular disease, diabetes, autoimmune disease and renal disease can impair placental perfusion and fetal growth; fetal growth restriction and oligohydramnios may reflect placental insufficiency; cholestasis and post-term pregnancy are associated with increased fetal risk; vasa previa and velamentous cord are grouped under obstetric risk because of the possibility of acute fetal compromise. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source's physiological rationale is that hypoxaemia and acidaemia alter FHR patterns, activity and tone. Hypoxaemia redistributes blood flow, reduces renal perfusion and may cause oligohydramnios. The NST assesses the FHR response to fetal movement; reduced maternal perception of movement often precedes fetal demise by days. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The BPP is based on the observation that fetal behaviours are lost in a characteristic order as compromise progresses: fetal breathing is lost first, then body movement, then tone. The amniotic fluid component correlates with lower pH than short-term markers such as the NST or breathing. There is a linear relationship between BPP score and cord pH: scores of 8-10 are associated with normal cord pH, and a score of 0 corresponds to a mean pH of 7.07. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The modified BPP rationale is that the NST reflects short-term acid-base status, while amniotic fluid volume reflects long-term placental function. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The CST evaluates an abnormal NST by assessing FHR response to contractions. A late deceleration is a decrease after a contraction lasting at least 30 seconds, with delayed onset and a nadir after the contraction peak; late decelerations suggest compromised oxygenation. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source's Doppler sequence is: in a normal placenta, umbilical vascular resistance falls with gestation; in placental insufficiency, impedance rises; this progresses to absent end-diastolic flow (AEDF) and then reversed end-diastolic flow (REDF), which are associated with increased perinatal mortality and morbidity. A low MCA pulsatility index reflects brain-sparing vasodilatation due to hypoxaemia. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Stepwise clinical translation:</p>
+<ol class="clinical-list"><li>Placental insufficiency or another cause of hypoxia reduces fetal oxygen delivery.</li><li>The fetus redistributes blood flow to the brain, heart and adrenal glands; renal perfusion falls and urine output may decrease, producing oligohydramnios.</li><li>Neurological and cardiac reflexes alter FHR: accelerations become less frequent, variability may change, and late decelerations appear with contractions.</li><li>Fetal activity decreases in a sequence (breathing, movement, tone), and the BPP score falls.</li><li>If the process continues, acidaemia and asphyxia lead to stillbirth. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ol>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Not every abnormal test means acidosis. Preterm immaturity, fetal sleep, maternal medications (narcotics, phenobarbital, magnesium sulfate, beta-blockers such as propranolol), smoking and maternal metabolic derangement (diabetes or fever) can reduce reactivity or alter findings. This is why the source says to extend the NST, use vibroacoustic stimulation, treat maternal factors, and confirm with a CST or BPP rather than acting on a single nonreactive tracing. Sudden events such as abruption or cord accidents can cause fetal death without a preceding abnormal surveillance test. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Antenatal fetal surveillance is usually triggered by a maternal, fetal or obstetric indication rather than by a symptom. The key symptom is decreased fetal movement; reduced maternal perception of movement often precedes fetal demise by days, and a qualitative overall decrease is more predictive than a fixed kick count. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Typical findings that may trigger or emerge from testing include:</p>
+<ul class="clinical-list"><li>A nonreactive NST; this is common before 32 weeks and in the presence of fetal sleep or sedating drugs.</li><li>Late decelerations after contractions on a CST.</li><li>A low BPP score (6, 4, 2 or 0), or an abnormal modified BPP.</li><li>Oligohydramnios, including isolated oligohydramnios, which needs further evaluation including for premature rupture of membranes (PROM).</li><li>Abnormal umbilical artery Doppler with rising S/D ratio, RI or PI, or AEDF/REDF. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Maternal conditions can alter the clinical picture: maternal diabetes or fever may produce abnormal findings that often improve when the maternal condition is treated. Tobacco smoking decreases FHR accelerations, and narcotics, phenobarbital, magnesium sulfate and beta-blockers such as propranolol reduce reactivity. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Warning signs that require urgent obstetric assessment include a sustained decrease in fetal movements and clinical features suggestive of evolving abruption or cord prolapse. These acute events may not be preceded by an abnormal surveillance test, so a previously normal NST or BPP does not exclude them. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Atypical or misleading presentations include:</p>
+<ul class="clinical-list"><li>A preterm fetus with a nonreactive NST due to immaturity rather than hypoxia; up to 50% of fetuses are nonreactive from 24 weeks, and 15% at 28-32 weeks.</li><li>A fetus with a nonreactive NST due to sleep or maternal drugs; extend to 40 minutes, use vibroacoustic stimulation, and consider CST or BPP.</li><li>Isolated oligohydramnios that is mistaken for a normal BPP; it requires evaluation for PROM and management as described in Section 10. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The &quot;diagnosis&quot; in antenatal fetal surveillance is the identification of a pregnancy at increased stillbirth risk and the recognition of a non-reassuring fetal assessment. The source's diagnostic approach is:</p>
+<ol class="clinical-list"><li>Identify an indication using maternal, fetal and obstetric factors (Section 5) and the ACOG threshold of stillbirth incidence greater than 0.8 per 1000 with relative risk or odds ratio greater than 2.0.</li><li>Decide on modality, start time and frequency through shared decision-making.</li><li>Start surveillance at about 32 0/7 weeks for most pregnancies; adjust the start to the indication. If gestational-age-adjusted data are unavailable, consider 32, 36 or 39 weeks.</li><li>Test weekly for chronic high-risk conditions; test twice weekly or more for potential rapid deterioration or abnormal findings.</li><li>Interpret results in clinical context and correct maternal factors such as diabetes or fever before repeating.</li><li>Escalate to CST or BPP for a nonreactive NST; use the CST classification or BPP score to guide delivery.</li><li>Do not repeat testing for transient, resolving indications such as decreased fetal movement once the episode has resolved. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ol>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Specific diagnostic criteria:</p>
+<ul class="clinical-list"><li>Reactive NST: two accelerations of at least 15 bpm for at least 15 seconds above baseline at term; use at least 10 bpm for 24-32 weeks.</li><li>Nonreactive NST: does not meet the reactivity criteria; this is not equivalent to fetal acidosis.</li><li>Positive CST: late decelerations after at least 50% of contractions; negative is reassuring.</li><li>BPP: 8-10 normal; 6 equivocal; 4 or less abnormal; the score guides management as in Table 38-3.</li><li>mBPP: either NST or amniotic fluid component abnormal makes the test abnormal.</li><li>Umbilical artery Doppler: abnormal if impedance is raised with AEDF or REDF; used for suspected FGR, not normally grown fetuses. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Screening versus confirmatory testing:</p>
+<ul class="clinical-list"><li>Kick counts and scheduled NST/BPP are surveillance/screening tools in a high-risk pregnancy.</li><li>A nonreactive NST is followed by vibroacoustic stimulation, extension of the test, and then CST or BPP as a confirmatory assessment.</li><li>An abnormal mBPP prompts a full BPP or CST.</li><li>The BPP score is a graded assessment, not a stand-alone diagnosis; action also depends on gestational age and the clinical picture. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Diagnostic pitfalls and differential considerations explicitly highlighted in the source:</p>
+<ul class="clinical-list"><li>A nonreactive NST does not equal fetal acidosis; preterm fetuses, fetal sleep and sedating drugs commonly cause nonreactivity. Extend, stimulate, then use CST or BPP.</li><li>Do not use the 15 bpm criterion at 26 weeks; use at least 10 bpm for 24-32 weeks.</li><li>Do not ignore maternal drugs when interpreting the NST.</li><li>Do not confuse positive and negative CST results: a negative CST is reassuring; positive means late decelerations in at least 50% of contractions.</li><li>Do not perform CST when labor or vaginal delivery is contraindicated, such as placenta praevia or previous classical caesarean section.</li><li>Do not treat isolated oligohydramnios as a normal BPP; evaluate for PROM and manage according to the source's thresholds.</li><li>Do not repeat a BPP of 2 if delivery is not being planned.</li><li>Remember that the amniotic fluid component correlates most with acidaemia.</li><li>Do not call every nonreactive NST abnormal in a preterm fetus.</li><li>Do not do routine Doppler in normally grown fetuses.</li><li>Surveillance cannot predict abruption or cord accidents. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Urgent evaluation is required for evolving abruption or cord prolapse, for which surveillance is not useful and delivery may be needed. A CST should not be ordered in placenta praevia or after classical caesarean because contractions could provoke hemorrhage or uterine rupture and lead to unnecessary delivery. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>08.1 Classification, grading and staging</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source does not describe a single staging system for &quot;fetal surveillance abnormality&quot;. It classifies surveillance by indication domain (maternal, fetal, obstetric), by modality, by NST reactivity, by CST result and by BPP score. These classification systems must not be mixed. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Table 38-1. Modalities and their roles</p>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------+--------------------------------------------------------------------------------------------+
+| Modality                 | Role and source-stated detail                                                              |
++--------------------------+--------------------------------------------------------------------------------------------+
+| Kick counts              | Maternal perception of fetal movement; 10 movements in 2 hours is the standard protocol.   |
+|                          | Qualitative decrease is more predictive than a fixed number.                               |
+| NST                      | External CTG of FHR in relation to movement; at least 20 minutes, up to 40 minutes.        |
+|                          | Reactive: two accelerations at least 15 bpm for at least 15 seconds (at least 10 bpm at    |
+|                          | 24-32 weeks).                                                                              |
+| CST                      | FHR response to contractions to evaluate an abnormal NST; requires adequate contractions.  |
+| BPP                      | NST plus four ultrasound parameters (breathing, movement, tone, amniotic fluid), each 2/0. |
+| Modified BPP             | NST plus amniotic fluid volume (deepest vertical pocket greater than 2 cm).                |
+| Umbilical artery Doppler | Placental vascular resistance in suspected FGR; AEDF and REDF are ominous.                 |
+| MCA Doppler              | Brain-sparing (low pulsatility index); not routinely added per SMFM.                       |
++--------------------------+--------------------------------------------------------------------------------------------+</pre>
+<p>Table 38-2. Contraction stress test classification</p>
+<pre class="diagram" aria-label="Clinical diagram">+----------------+--------------------------------------------------------------------------------+
+| CST result     | Finding                                                                        |
++----------------+--------------------------------------------------------------------------------+
+| Negative       | No late or variable decelerations.                                             |
+| Positive       | Late decelerations after at least 50% of contractions.                         |
+| Suspicious     | Intermittent late decelerations or prolonged variable decelerations.           |
+| Equivocal      | Decelerations more often than every 2 minutes or lasting more than 90 seconds. |
+| Unsatisfactory | Fewer than 3 contractions in 10 minutes or inadequate tracing.                 |
++----------------+--------------------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> An adequate CST pattern is at least 3 contractions in 10 minutes, each lasting at least 40 seconds. Nipple stimulation or intravenous oxytocin may be used to induce contractions if spontaneous contractions are inadequate. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Table 38-3. Biophysical profile scoring and actions</p>
+<pre class="diagram" aria-label="Clinical diagram">+-----------+---------------------------------+-------------------------------------------------------------------+
+| BPP score | Meaning                         | Action in the source                                              |
++-----------+---------------------------------+-------------------------------------------------------------------+
+| 8-10      | Normal; normal cord pH          | Routine follow-up                                                 |
+| 6         | Equivocal                       | Consider delivery at 37 0/7 weeks or more; if less than 37 weeks, |
+|           |                                 | repeat within 24 hours                                            |
+| 4         | Abnormal                        | Delivery recommended at 32 weeks or more; extended monitoring may |
+|           |                                 | be considered before 32 weeks                                     |
+| 2         | Abnormal                        | Delivery recommended in most; do not repeat if delivery is not    |
+|           |                                 | being considered                                                  |
+| 0         | Severe; mean cord pH about 7.07 | Urgent delivery                                                   |
++-----------+---------------------------------+-------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> BPP component definitions:</p>
+<ul class="clinical-list"><li>NST: reactive.</li><li>Fetal breathing: at least one episode lasting at least 30 seconds within 30 minutes.</li><li>Gross body movement: at least 3 movements within 30 minutes.</li><li>Fetal tone: at least one extension-flexion movement.</li><li>Amniotic fluid: single deepest vertical pocket greater than 2 cm. Each component scores 2 or 0, giving a maximum of 10. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The modified BPP combines the NST with amniotic fluid volume (deepest vertical pocket greater than 2 cm). If either component is abnormal, the mBPP is abnormal and prompts a full BPP or CST. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Umbilical artery Doppler indices are the systolic/diastolic (S/D) ratio, resistance index (RI) and pulsatility index (PI). Abnormal waveforms progress from rising resistance to AEDF and REDF. MCA Doppler low pulsatility index indicates brain-sparing. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Different guideline families use slightly different amniotic fluid criteria. This StatPearls source specifies a deepest vertical pocket greater than 2 cm for the BPP and mBPP. SOGC 441 uses a single deepest pocket of at least 2 cm x 1 cm for the BPP fluid component. Keep the criterion linked to the guideline being applied and do not mix thresholds within one assessment. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source does not describe maternal laboratory, histopathological, cytological or molecular tests as part of antenatal fetal surveillance. The investigations are functional and sonographic, with maternal assessment to identify and treat conditions that alter fetal findings. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<h3>A. Initial assessment</h3>
+<ul class="clinical-list"><li>History and clinical assessment to identify a maternal, fetal or obstetric indication.</li><li>Confirm gestational age and assess whether the pregnancy is at least 32 weeks (the usual start); consider 32, 36 or 39 weeks if no gestational-age-adjusted data are available.</li><li>Assess maternal conditions such as diabetes or fever that may affect testing and should be treated before repeating.</li><li>Decide on modality, start and frequency through shared decision-making. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Specific laboratory tests</h3>
+<ul class="clinical-list"><li>No specific laboratory assay is listed in the source as a fetal surveillance test.</li><li>Maternal glucose control in diabetes and treatment of fever are part of clinical optimisation; no numerical laboratory threshold is given in the source. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Confirmatory / function testing</h3>
+<ul class="clinical-list"><li>NST: first-line functional test in many high-risk pregnancies.</li><li>Vibroacoustic stimulation: artificial larynx placed on the abdomen for 1-2 seconds; may be repeated up to 3 times for up to 3 seconds if no acceleration occurs, to elicit FHR accelerations during the NST.</li><li>CST: used to evaluate an abnormal NST; requires at least 3 contractions in 10 minutes, each at least 40 seconds. Nipple stimulation or intravenous oxytocin can induce contractions if spontaneous contractions are inadequate. Interpretation uses the five-category CST classification in Table 38-2.</li><li>Full BPP or CST for an abnormal mBPP. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Imaging</h3>
+<ul class="clinical-list"><li>Real-time ultrasound for BPP components: fetal breathing, gross body movement, fetal tone and amniotic fluid volume (single deepest vertical pocket greater than 2 cm).</li><li>Amniotic fluid assessment for mBPP and for suspected oligohydramnios.</li><li>Umbilical artery Doppler with S/D ratio, RI and PI in suspected FGR; AEDF and REDF are abnormal and ominous.</li><li>MCA Doppler: low pulsatility index suggests brain-sparing vasodilatation; SMFM does not recommend routine addition because of lack of outcome evidence.</li><li>Ultrasound safety: apply the ALARA (as low as reasonably achievable) principle and monitor the thermal index. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Histopathology / cytology</h3>
+<ul class="clinical-list"><li>Not part of the source's antenatal surveillance investigations. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Molecular / genetic testing</h3>
+<ul class="clinical-list"><li>Not part of the source's antenatal surveillance investigations. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>G. Fetal investigations</h3>
+<ul class="clinical-list"><li>Kick counts: 10 distinct movements in 2 hours with the patient lying on the side (usually about 21 minutes), or counting for 1 hour three times per week against a baseline.</li><li>NST: minimum 20 minutes, extended to 40 minutes; reactive criteria as in Section 8.</li><li>BPP: components as in Section 8; each 2 or 0, maximum 10.</li><li>Umbilical artery Doppler: used in suspected FGR; not valuable in normally grown fetuses.</li><li>MCA Doppler: not routinely added. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>H. Monitoring / follow-up testing</h3>
+<ul class="clinical-list"><li>Weekly testing for chronic high-risk conditions; twice weekly or more for rapid deterioration or abnormal findings.</li><li>Do not repeat tests for resolving transient indications such as decreased fetal movement.</li><li>Treat maternal diabetes or fever and repeat because findings often improve.</li><li>For BPP 6 at less than 37 weeks, repeat within 24 hours; for BPP 6 at 37 0/7 weeks or more, consider delivery.</li><li>For BPP 4 at 32 weeks or more, deliver; before 32 weeks, extended monitoring may be considered.</li><li>For isolated oligohydramnios at 36 0/7 weeks or more without rupture, deliver; before 36 weeks, weigh deterioration risk against prematurity and use serial amniotic fluid volume, NST and growth assessment. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Test limitations should be explained to the patient: a normal NST/BPP has a low false-negative rate but assesses only one time point; false positives can lead to unnecessary evaluation and iatrogenic preterm birth; and ultrasound should be performed using ALARA with attention to the thermal index. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source gives no drug doses, routes or schedules for treatment of fetal compromise. Intravenous oxytocin is mentioned only as a means of inducing contractions during CST when spontaneous contractions are inadequate; no dose is specified. Management is organised around risk-based surveillance, test selection, interpretation, maternal optimisation, escalation and delivery timing. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<h3>A. General principles and eligibility</h3>
+<ul class="clinical-list"><li>Offer surveillance to pregnancies with a maternal, fetal or obstetric indication and cumulative stillbirth risk above the ACOG threshold (&gt;0.8 per 1000 and RR/OR &gt;2.0).</li><li>Use shared decision-making about modality, start and frequency.</li><li>Start at about 32 0/7 weeks by default; consider 32, 36 or 39 weeks if no gestational-age-adjusted data exist. Before 32 weeks, weigh the high rate of nonreactive NST due to immaturity.</li><li>Test weekly for chronic high-risk conditions; twice weekly or more for conditions that may deteriorate rapidly or when findings are abnormal.</li><li>Do not repeat testing for transient conditions such as resolved decreased fetal movement.</li><li>Treat maternal diabetes or fever and repeat; findings often improve. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Kick counts (maternal fetal movement assessment)</h3>
+<ul class="clinical-list"><li>Protocol 1: lie on the side and count until 10 distinct movements in 2 hours; this usually takes about 21 minutes.</li><li>Protocol 2: count for 1 hour three times per week against the patient's baseline.</li><li>A qualitative decrease in movement is more predictive than a fixed count.</li><li>If the pattern is not reassuring, proceed to NST, CST, BPP or mBPP.</li><li>Evidence note: five randomised controlled trials including more than 450,000 fetuses showed no difference in perinatal outcome, with slight increases in preterm birth, induction and caesarean birth. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Non-stress test</h3>
+<ul class="clinical-list"><li>Equipment: external fetal monitor (cardiotocograph) records FHR and contractions; vibroacoustic stimulator (artificial larynx) may be used.</li><li>Position: left lateral or semi-Fowler; studies conflict, and patient preference counts. Avoid supine position because of aortocaval compression.</li><li>Duration: at least 20 minutes; up to 40 minutes for fetal sleep cycles.</li><li>Reactive at term: two accelerations at least 15 bpm above baseline for at least 15 seconds.</li><li>Moderate variability: amplitude 6-25 bpm.</li><li>Preterm: nonreactive rate up to 50% from 24 weeks, 15% at 28-32 weeks; use at least 10 bpm for 24-32 weeks.</li><li>Vibroacoustic stimulation: artificial larynx on the abdomen for 1-2 seconds; repeat up to 3 times for up to 3 seconds.</li><li>Drugs reducing reactivity: narcotics, phenobarbital, magnesium sulfate, beta-blockers such as propranolol; smoking decreases accelerations.</li><li>Variable decelerations: less than 30 seconds and non-recurring generally need no intervention; repetitive (3 within 20 minutes) or prolonged (at least 1 minute) need further testing such as BPP. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Contraction stress test</h3>
+<ul class="clinical-list"><li>Indication: evaluation of an abnormal NST by assessing FHR response to contractions.</li><li>Equipment: external CTG; intravenous oxytocin if spontaneous contractions are inadequate; nipple stimulation is also described.</li><li>Position: lateral recumbent (ACOG).</li><li>Adequate pattern: at least 3 contractions in 10 minutes, each lasting at least 40 seconds.</li><li>Late deceleration: decrease after a contraction lasting at least 30 seconds, with delayed onset and nadir after the contraction peak.</li><li>Interpretation: negative (no late or variable decelerations); positive (late decelerations after at least 50% of contractions); suspicious (intermittent late or prolonged variable decelerations); equivocal (decelerations more often than every 2 minutes or lasting more than 90 seconds); unsatisfactory (fewer than 3 contractions in 10 minutes or inadequate tracing).</li><li>Contraindications/cautions: avoid when labor or vaginal delivery is contraindicated; examples include placenta praevia and previous classical caesarean section. Frequent contractions or prolonged decelerations can prompt unnecessary delivery. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Biophysical profile and modified BPP</h3>
+<ul class="clinical-list"><li>BPP components: NST plus fetal breathing (at least one episode of at least 30 seconds in 30 minutes), gross body movement (at least 3 movements in 30 minutes), fetal tone (at least one extension-flexion movement) and amniotic fluid (single deepest vertical pocket greater than 2 cm); each scores 2 or 0, maximum 10.</li><li>Behaviour loss order: fetal breathing, then body movement, then tone.</li><li>Score interpretation and actions:</li><li>8 or 10: normal well-being; routine follow-up.</li><li>6: equivocal; consider delivery at 37 0/7 weeks or more; if less than 37 weeks, repeat within 24 hours.</li><li>4: abnormal; delivery recommended at 32 weeks or more; extended monitoring may be considered before 32 weeks.</li><li>2: abnormal; delivery recommended in most; do not repeat if delivery is not being considered.</li><li>0: severe, mean cord pH about 7.07; urgent delivery.</li><li>Amniotic fluid component correlates with lower pH than short-term markers such as NST or breathing.</li><li>Modified BPP: NST plus amniotic fluid volume (deepest vertical pocket greater than 2 cm); either abnormal means the mBPP is abnormal and prompts full BPP or CST.</li><li>Rationale: NST reflects short-term acid-base status; amniotic fluid reflects long-term placental function.</li><li>Isolated oligohydramnios: needs further evaluation including for PROM. If persistent without rupture, deliver at 36 0/7 weeks or more. Before 36 weeks, weigh the risk of deterioration against prematurity and use serial amniotic fluid volume assessment, NST and fetal growth assessment. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Umbilical artery and MCA Doppler</h3>
+<ul class="clinical-list"><li>Indication: suspected fetal growth restriction; not clinically valuable in normally grown fetuses.</li><li>Indices: S/D ratio, RI and PI.</li><li>Findings: rising impedance in placental insufficiency; AEDF and REDF indicate increased perinatal mortality and morbidity.</li><li>MCA Doppler: reduced pulsatility index reflects brain-sparing vasodilatation; SMFM does not suggest adding it routinely for lack of outcome evidence.</li><li>Safety: ALARA principle; watch the thermal index. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>G. Delivery and escalation</h3>
+<ul class="clinical-list"><li>BPP 8-10: routine follow-up.</li><li>BPP 6: consider delivery at 37 0/7 weeks or more; repeat within 24 hours if less than 37 weeks.</li><li>BPP 4: deliver at 32 weeks or more; extended monitoring if less than 32 weeks.</li><li>BPP 2: delivery in most; do not repeat if delivery is not being considered.</li><li>BPP 0: urgent delivery.</li><li>Isolated oligohydramnios without rupture: deliver at 36 0/7 weeks or more if persistent; individualise before 36 weeks.</li><li>Positive CST: late decelerations in at least 50% of contractions; escalate per clinical context.</li><li>Acute abruption or cord prolapse: surveillance is not useful; urgent evaluation and possible delivery. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>H. Maternal and fetal safety</h3>
+<ul class="clinical-list"><li>False positives can cause unnecessary evaluation and iatrogenic preterm birth; false negatives can fail to prompt assessment.</li><li>Other harms include anxiety, cost, and possible survival of fetuses with permanent neurological impairment.</li><li>Use ALARA for ultrasound exposure.</li><li>Testing before 32 weeks is relatively contraindicated because of the high nonreactive NST rate.</li><li>Avoid CST when vaginal delivery is contraindicated.</li><li>Treat maternal factors (diabetes, fever) and repeat before concluding that the fetus is compromised. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Management should be individualised to gestational age, the nature of the indication, the severity of the abnormal finding, maternal condition and neonatal resources. The thresholds above are management triggers from the source, not a substitute for clinical judgement in a specific case. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>10.1 Complications and prognosis</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Complications and harms of surveillance identified in the source are:</p>
+<ul class="clinical-list"><li>False-positive results leading to unnecessary evaluation and iatrogenic preterm birth.</li><li>False-negative results failing to prompt assessment.</li><li>Maternal anxiety and cost.</li><li>Possible survival of fetuses with permanent neurological impairment.</li><li>Ultrasound exposure risk, addressed by the ALARA principle and monitoring the thermal index.</li><li>Nonreactive NST before 32 weeks due to immaturity, leading to over-investigation if surveillance is started too early by default.</li><li>CST-related risks when labor or vaginal delivery is contraindicated: frequent contractions or prolonged decelerations can prompt unnecessary delivery. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Prognostic information in the source:</p>
+<ul class="clinical-list"><li>A normal NST/BPP has a low false-negative rate and is reassuring, but may miss acute distress.</li><li>BPP scores of 8-10 are associated with normal cord pH; a score of 0 has a mean cord pH of about 7.07.</li><li>The amniotic fluid component correlates more with acidaemia than short-term markers.</li><li>AEDF and REDF on umbilical artery Doppler indicate increased perinatal mortality and morbidity.</li><li>Sudden events such as abruption or cord accidents are unpredictable and not reliably prevented by surveillance.</li><li>Kick-count trials showed no difference in perinatal outcome, with slight increases in preterm birth, induction and caesarean birth. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Prognosis therefore depends on the underlying maternal, fetal or obstetric condition and on the timeliness of escalation. Prevention and mitigation of testing-related complications include:</p>
+<ul class="clinical-list"><li>Confirm a nonreactive NST with extension, vibroacoustic stimulation, CST or BPP before intervening.</li><li>Correct maternal diabetes or fever and repeat testing.</li><li>Avoid routine surveillance before 32 weeks unless the indication justifies it.</li><li>Avoid CST where vaginal delivery is contraindicated.</li><li>Use ALARA for ultrasound.</li><li>Individualise delivery thresholds, especially before 32 weeks and for isolated oligohydramnios before 36 weeks. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>10.2 Follow-up and counselling</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source's follow-up framework:</p>
+<ul class="clinical-list"><li>Start at about 32 0/7 weeks for most pregnancies; consider 32, 36 or 39 weeks if no gestational-age-adjusted data exist; adjust the start to the indication.</li><li>Weekly testing for chronic high-risk conditions; twice weekly or more for potential rapid deterioration or abnormal findings.</li><li>Do not repeat testing for transient, resolving problems such as decreased fetal movement.</li><li>Treat maternal diabetes or fever and repeat because findings often improve.</li><li>For BPP 6 before 37 weeks, repeat within 24 hours; at 37 0/7 weeks or more, consider delivery.</li><li>For BPP 4 before 32 weeks, consider extended monitoring; at 32 weeks or more, delivery is recommended.</li><li>For isolated oligohydramnios before 36 weeks, use serial amniotic fluid volume, NST and growth assessment; at 36 0/7 weeks or more, deliver if persistent without rupture.</li><li>Use shared decision-making to balance benefit against false positives and cost. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Counselling points in the source:</p>
+<ul class="clinical-list"><li>The aim is stillbirth prevention, but surveillance cannot prevent every stillbirth, particularly acute abruption or cord accidents.</li><li>A normal result is reassuring but does not guarantee fetal well-being until the next test.</li><li>Nonreactive NSTs are common in preterm fetuses and with sedating drugs or fetal sleep; further testing may be needed.</li><li>False-positive results can lead to unnecessary intervention; false-negative results can delay assessment.</li><li>Kick-count protocols and their limitations should be explained; a qualitative decrease in movement matters more than a fixed count.</li><li>Ultrasound exposure should follow ALARA. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Follow-up should include a clear documented plan for the next test, the parameters that would trigger earlier review (for example decreased fetal movement or a new maternal condition) and the delivery plan. Because the source does not specify postpartum surveillance for this topic, no postpartum schedule is specified. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>10.3 High-yield revision, rapid recall and MCQs</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Unless otherwise marked, all items in this section are preserved or adapted from the module source material (StatPearls clinical notes, golden rules, examiner traps, 15 flashcards and 10 MCQs).</p>
+<h3>A. Fifteen last-minute pearls (source)</h3>
+<ol class="clinical-list"><li>Aim: reduce stillbirth.</li><li>Start usually at 32 weeks; weekly frequency.</li><li>ACOG indication: stillbirth greater than 0.8 per 1000 and RR greater than 2.0.</li><li>Kick count: 10 movements in 2 hours.</li><li>Reactive NST: two accelerations at least 15 bpm for at least 15 seconds; preterm 24-32 weeks at least 10 bpm.</li><li>NST duration at least 20 minutes, up to 40 minutes.</li><li>Vibroacoustic stimulation: 1-2 seconds, up to 3 times for up to 3 seconds.</li><li>CST adequate: 3 contractions in 10 minutes, each at least 40 seconds.</li><li>Positive CST: late decelerations in at least 50% of contractions.</li><li>BPP: 5 components x 2 = 10; 8-10 normal; 6 equivocal; 4 or less abnormal.</li><li>Modified BPP: NST plus DVP greater than 2 cm.</li><li>BPP 6: consider delivery at 37 weeks or more; repeat within 24 hours if less than 37 weeks.</li><li>BPP 4: deliver at 32 weeks or more.</li><li>AEDF and REDF increase perinatal mortality.</li><li>Surveillance cannot predict abruption or cord accidents.</li></ol>
+<h3>B. Numbers and thresholds to memorise</h3>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------+------------------------------------------------------+
+| Item                                     | Value / rule                                         |
++------------------------------------------+------------------------------------------------------+
+| ACOG surveillance threshold              | Stillbirth &gt;0.8 per 1000 and RR or OR &gt;2.0           |
+| Default start if no GA-adjusted data     | Consider 32, 36 or 39 weeks                          |
+| Usual start                              | 32 0/7 weeks                                         |
+| Chronic high-risk frequency              | Weekly                                               |
+| Rapid deterioration / abnormal findings  | Twice weekly or more                                 |
+| Kick-count protocol                      | 10 movements in 2 hours; usually about 21 minutes    |
+| Alternative kick protocol                | 1 hour three times per week against baseline         |
+| NST duration                             | At least 20 minutes; up to 40 minutes                |
+| Reactive NST at term                     | 2 accelerations &gt;=15 bpm for &gt;=15 seconds            |
+| Preterm acceleration criterion           | &gt;=10 bpm at 24-32 weeks                              |
+| Nonreactivity rates                      | Up to 50% from 24 weeks; 15% at 28-32 weeks          |
+| Moderate variability                     | 6-25 bpm                                             |
+| Vibroacoustic stimulation                | 1-2 s on abdomen; repeat up to 3 times for up to 3 s |
+| CST adequate pattern                     | &gt;=3 contractions per 10 minutes, each &gt;=40 seconds   |
+| Positive CST                             | Late decelerations after &gt;=50% of contractions       |
+| Late deceleration                        | Decrease after contraction, &gt;=30 s, delayed onset/   |
+|                                          | nadir after peak                                     |
+| BPP score categories                     | 8-10 normal; 6 equivocal; 4 or less abnormal         |
+| BPP score 0                              | Mean cord pH about 7.07; urgent delivery             |
+| BPP 6 action                             | &gt;=37 0/7: consider delivery; &lt;37: repeat in 24 hours |
+| BPP 4 action                             | Deliver &gt;=32 weeks; extended monitoring if &lt;32       |
+| Isolated oligohydramnios without rupture | Deliver &gt;=36 0/7 if persistent                       |
+| mBPP                                     | NST + DVP &gt;2 cm                                      |
+| Doppler used in                          | Suspected FGR, not normal growth                     |
++------------------------------------------+------------------------------------------------------+</pre>
+<h3>C. Source examiner traps</h3>
+<ul class="clinical-list"><li>Testing before 32 weeks by default: nonreactive NSTs are common due to immaturity.</li><li>Expecting surveillance to prevent abruption or cord accidents.</li><li>Repeating tests for resolving indications such as decreased fetal movement.</li><li>Using CST when labor or vaginal delivery is contraindicated (for example placenta praevia or previous classical caesarean).</li><li>Calling every nonreactive NST abnormal in preterm fetuses.</li><li>Ignoring maternal sedatives, narcotics, magnesium sulfate, phenobarbital, propranolol and smoking.</li><li>Using the 15 bpm criterion at 26 weeks.</li><li>Confusing positive with negative CST.</li><li>Treating isolated oligohydramnios as a normal BPP.</li><li>Repeating a BPP of 2 when delivery is not being considered.</li><li>Forgetting that the amniotic fluid component correlates most with acidaemia.</li><li>Doing routine Doppler in normally grown fetuses.</li><li>Using a supine NST position instead of left lateral or semi-Fowler (aortocaval compression).</li><li>Forgetting ALARA for ultrasound.</li></ul>
+<h3>D. Source flashcards (concise Q&amp;A)</h3>
+<p>Q1. What is the primary aim of antenatal fetal surveillance?</p>
+<h3>A. To reduce the risk of stillbirth by detecting fetal hypoxaemia/acidaemia before metabolic acidosis progresses to death.</h3>
+<p>Q2. What are the ACOG thresholds for starting surveillance? A. Stillbirth incidence greater than 0.8 per 1000 and relative risk or odds ratio greater than 2.0 compared with unaffected pregnancies. Without gestational-age-adjusted data, consider 32, 36 or 39 weeks.</p>
+<p>Q3. When do most patients start testing and how often?</p>
+<h3>A. About 32 0/7 weeks; weekly for chronic high-risk conditions; twice weekly or more if rapid deterioration is possible or findings are abnormal.</h3>
+<p>Q4. What is the standard kick-count protocol? A. Lie on the side and count to 10 distinct movements within 2 hours (usually about 21 minutes). A qualitative decrease in movement is more predictive than a fixed number.</p>
+<p>Q5. Define a reactive NST. A. Two FHR accelerations, each at least 15 bpm above baseline lasting at least 15 seconds (at least 10 bpm criterion for 24-32 weeks), within a minimum 20-minute test (up to 40 minutes).</p>
+<p>Q6. How is vibroacoustic stimulation performed?</p>
+<h3>A. Artificial larynx on the abdomen for 1-2 seconds; repeat up to 3 times for up to 3 seconds if no acceleration.</h3>
+<p>Q7. Which drugs reduce FHR reactivity?</p>
+<h3>A. CNS depressants: narcotics, phenobarbital, magnesium sulfate and beta-blockers such as propranolol; smoking reduces accelerations.</h3>
+<p>Q8. What is an adequate contraction pattern for CST?</p>
+<h3>A. At least 3 contractions in 10 minutes, each lasting at least 40 seconds.</h3>
+<p>Q9. List the ACOG CST interpretations. A. Negative: no late/variable decelerations. Positive: late decelerations after at least 50% of contractions. Suspicious: intermittent late or prolonged variable decelerations. Equivocal: decelerations more often than every 2 minutes or lasting more than 90 seconds. Unsatisfactory: fewer than 3 contractions in 10 minutes or poor tracing.</p>
+<p>Q10. What are the components of the biophysical profile? A. Reactive NST, fetal breathing (at least one episode of at least 30 seconds in 30 minutes), body movements (at least 3 in 30 minutes), tone (at least one extension-flexion) and amniotic fluid (DVP greater than 2 cm). Each scores 2 or 0.</p>
+<p>Q11. What are the BPP scores and management? A. 8-10 normal; 6 equivocal (deliver at 37 weeks or more, repeat in 24 hours if less than 37 weeks); 4 deliver at 32 weeks or more (monitor if less than 32 weeks); 2 deliver in most.</p>
+<p>Q12. What is a modified BPP?</p>
+<h3>A. NST plus amniotic fluid volume (DVP greater than 2 cm). If either is abnormal, it prompts full BPP or CST.</h3>
+<p>Q13. How should isolated oligohydramnios be managed? A. Evaluate including for PROM; persistent oligohydramnios without rupture leads to delivery at 36 0/7 weeks or more; before 36 weeks balance deterioration risk against prematurity with serial AFV, NST and growth assessment.</p>
+<p>Q14. What does umbilical artery Doppler show in placental insufficiency? A. Rising S/D ratio, RI and PI with gestation, progressing to absent then reversed end-diastolic flow, linked to increased perinatal mortality; used in suspected FGR, not normal growth.</p>
+<p>Q15. What are the harms and limits of surveillance? A. False positives (iatrogenic preterm birth), false negatives, maternal anxiety and cost; it cannot predict abruption or cord accidents. Use ultrasound under ALARA.</p>
+<h3>E. Source MCQs with answers</h3>
+<ol class="clinical-list"><li>A 34-week woman has a reactive NST. Which finding defines this?</li></ol>
+<h3>A. One acceleration of 10 bpm for 10 seconds  B. Two accelerations at least 15 bpm lasting at least 15 seconds  C. Baseline of 100 bpm  D. No variability</h3>
+<p>Answer: B. Reactive NST = two accelerations at least 15 bpm above baseline for at least 15 seconds.</p>
+<ol class="clinical-list"><li>At 28 weeks, which acceleration criterion is accepted for predicting well-being on NST?</li></ol>
+<h3>A. At least 5 bpm  B. At least 10 bpm  C. At least 25 bpm  D. At least 30 bpm</h3>
+<p>Answer: B. For 24-32 weeks a lower threshold of at least 10 bpm is used because nonreactivity is common in preterm fetuses.</p>
+<ol class="clinical-list"><li>A CST shows late decelerations after 60% of adequate contractions. The result is:</li></ol>
+<h3>A. Negative  B. Positive  C. Equivocal  D. Unsatisfactory</h3>
+<p>Answer: B. Positive CST: late decelerations after at least 50% of contractions.</p>
+<ol class="clinical-list"><li>Which is an adequate contraction pattern for CST?</li></ol>
+<h3>A. 1 contraction in 10 min  B. 2 in 10 min of 20 seconds  C. 3 in 10 min of at least 40 seconds  D. 5 in 10 min of 10 seconds</h3>
+<p>Answer: C. At least 3 contractions within 10 minutes, each at least 40 seconds.</p>
+<ol class="clinical-list"><li>Which parameter is NOT part of the biophysical profile?</li></ol>
+<h3>A. Fetal tone  B. Fetal breathing movements  C. Amniotic fluid volume  D. Placental grade</h3>
+<p>Answer: D. BPP components are NST, breathing, movements, tone and amniotic fluid volume.</p>
+<ol class="clinical-list"><li>A BPP of 4/10 at 35 weeks. What is recommended?</li></ol>
+<h3>A. Repeat in 1 week  B. Delivery  C. Kick counts only  D. Reassure</h3>
+<p>Answer: B. For a score of 4, delivery is recommended at 32 weeks or more; extended monitoring may be considered before 32 weeks.</p>
+<ol class="clinical-list"><li>A BPP of 6/10 at 34 weeks is best managed by:</li></ol>
+<h3>A. Immediate delivery  B. Repeat BPP within 24 hours  C. No action  D. Caesarean section</h3>
+<p>Answer: B. Equivocal BPP: consider delivery at 37 weeks or more; below 37 weeks repeat within 24 hours.</p>
+<ol class="clinical-list"><li>A modified BPP consists of:</li></ol>
+<h3>A. NST and fetal tone  B. NST and amniotic fluid volume  C. CST and Doppler  D. Fetal breathing and tone</h3>
+<p>Answer: B. mBPP = NST (short-term acid-base status) plus amniotic fluid volume (long-term placental function).</p>
+<ol class="clinical-list"><li>Which drug can reduce FHR reactivity on NST?</li></ol>
+<h3>A. Folate-free diet  B. Magnesium sulfate  C. Folic acid  D. Iron</h3>
+<p>Answer: B. CNS depressants including narcotics, phenobarbital, magnesium sulfate and propranolol reduce reactivity.</p>
+<ol class="clinical-list"><li>Umbilical artery Doppler is most appropriately used in:</li></ol>
+<h3>A. Normally grown fetus at 28 weeks  B. Suspected fetal growth restriction  C. All low-risk pregnancies  D. Acute abruption</h3>
+<p>Answer: B. It assesses placental resistance in suspected growth impairment; AEDF and REDF indicate higher perinatal mortality. It is not valuable in normal growth or acute events.</p>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The flowcharts below render the logic of this StatPearls/ACOG source. They preserve the ACOG risk threshold, the default start at 32 weeks, frequency, kick-count and NST criteria, CST and BPP classifications, and the source's delivery thresholds.</p>
+<h4>Flowchart 38-1. Starting and scheduling antenatal fetal surveillance</h4>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------------------------------------+
+| Pregnant individual with a maternal, fetal or obstetric condition |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Assess cumulative stillbirth risk: condition with stillbirth      |
+| incidence &gt;0.8 per 1000 and RR/OR &gt;2.0?                           |
++-------------------------------------------------------------------+
+                | YES                                  | NO
+                v                                      v
++--------------------------------------+   +-----------------------------------------+
+| Shared decision on modality, start   |   | Routine antenatal care; no routine     |
+| and frequency; start about 32 0/7    |   | non-routine surveillance unless the     |
+| weeks (consider 32, 36 or 39 weeks   |   | clinical picture changes                |
+| if no GA-adjusted data)               |   +-----------------------------------------+
++--------------------------------------+
+                |
+                v
++-------------------------------------------------------------------+
+| Choose test and schedule: weekly for chronic high-risk conditions; |
+| twice weekly or more for rapid deterioration or abnormal findings  |
++-------------------------------------------------------------------+
+                |
+                v
++-------------------------------------------------------------------+
+| Treat reversible maternal factors (e.g. diabetes, fever) and       |
+| repeat if findings may improve                                     |
++-------------------------------------------------------------------+
+                |
+                v
++-------------------------------------------------------------------+
+| Abnormal result?                                                   |
++-------------------------------------------------------------------+
+        | YES                                      | NO
+        v                                          v
++-----------------------------------+   +------------------------------------------+
+| Escalate: NST -&gt; CST or BPP;      |   | Continue scheduled surveillance;         |
+| BPP score or CST result guides    |   | do not repeat for resolved transient     |
+| delivery timing (Flowchart 38-2)  |   | indications such as decreased movement   |
++-----------------------------------+   +------------------------------------------+</pre>
+<h4>Flowchart 38-2. Nonreactive NST and abnormal BPP pathway</h4>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------------------------------------+
+| NST performed: minimum 20 minutes, may extend to 40 minutes       |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Reactive? Two accelerations &gt;=15 bpm for &gt;=15 seconds             |
+| (use &gt;=10 bpm criterion at 24-32 weeks)                           |
++-------------------------------------------------------------------+
+          | YES                                  | NO
+          v                                      v
++---------------------------+   +-----------------------------------------------+
+| Reassuring at this time;  |   | Extend tracing to 40 minutes and/or use       |
+| continue surveillance per |   | vibroacoustic stimulation (1-2 s, up to 3      |
+| schedule                  |   | times for up to 3 s)                          |
++---------------------------+   +-----------------------------------------------+
+                                              |
+                                              v
+                               +-----------------------------------------------+
+                               | Reactive after stimulation/extension?         |
+                               +-----------------------------------------------+
+                                   | YES                    | NO
+                                   v                        v
+                    +---------------------------+   +--------------------------------+
+                    | Reassuring; continue      |   | Proceed to CST or BPP          |
+                    | surveillance              |   +--------------------------------+
+                    +---------------------------+                 |
+                                                                  v
+                                             +--------------------------------------+
+                                             | CST result / BPP score               |
+                                             +--------------------------------------+
+                                               | CST: negative -&gt; reassuring          |
+                                               | CST: positive (late decels &gt;=50%)    |
+                                               |      -&gt; escalate / consider delivery |
+                                               | CST: suspicious, equivocal,          |
+                                               |      unsatisfactory -&gt; repeat or     |
+                                               |      further testing per protocol    |
+                                               | BPP: 8-10 -&gt; routine follow-up       |
+                                               | BPP: 6 -&gt; &gt;=37 0/7 consider delivery;|
+                                               |      &lt;37 repeat within 24 h          |
+                                               | BPP: 4 -&gt; deliver &gt;=32 wk; &lt;32 wk    |
+                                               |      extended monitoring may be used |
+                                               | BPP: 2 -&gt; deliver in most            |
+                                               | BPP: 0 -&gt; urgent delivery            |
+                                               +--------------------------------------+</pre>
+<h4>Flowchart 38-3. Modified BPP and isolated oligohydramnios</h4>
+<h3>A. Modified BPP pathway</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------------------------------------+
+| Modified BPP: NST + amniotic fluid volume (DVP &gt;2 cm)             |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Either component abnormal?                                         |
++-------------------------------------------------------------------+
+          | YES                                      | NO
+          v                                          v
++-----------------------------------+   +------------------------------------------+
+| Abnormal mBPP; obtain full BPP    |   | Reassuring; continue surveillance        |
+| or CST and manage per Flowchart   |   | according to schedule                    |
+| 38-2                              |   +------------------------------------------+
++-----------------------------------+</pre>
+<h3>B. Isolated oligohydramnios without rupture</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------------------------------------+
+| Isolated oligohydramnios (DVP &lt;=2 cm)                             |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Evaluate for PROM and other causes                                 |
++-------------------------------------------------------------------+
+                | PERSISTENT WITHOUT RUPTURE
+                v
++-------------------------------------------------------------------+
+| Gestational age &gt;=36 0/7 weeks?                                    |
++-------------------------------------------------------------------+
+        | YES                                      | NO
+        v                                          v
++---------------------------+   +-----------------------------------------------+
+| Deliver at &gt;=36 0/7 weeks |   | Weigh deterioration risk vs prematurity;      |
+| if persistent without     |   | serial AFV, NST and growth assessment         |
+| rupture                   |   +-----------------------------------------------+
++---------------------------+</pre>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The flowcharts reflect the source's logic but do not replace bedside judgement. For example, a positive CST or a low BPP must be interpreted with maternal status, gestational age, the trend of serial tests, and neonatal care capacity; the source explicitly says that a nonreactive NST in a preterm fetus is common and should not be equated with acidosis. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_38_Antenatal_Fetal_Surveillance_StatPearls_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

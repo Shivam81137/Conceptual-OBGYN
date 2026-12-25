@@ -1,0 +1,1098 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 22 — Gynae-Oncology Complications, PK/PD &amp; Modern RT</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 22 — Gynae-Oncology Complications, PK/PD &amp; Modern RT</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 22 — Gynae-Oncology Complications, PK/PD &amp; Modern RT</h1>
+  <p>Track context: PG gynaecological-oncology revision (NEET_PG style), very high yield.</p>
+<p>Source tag: Handwritten gynaecological oncology revision (cancer pdf, pp. 132-136); ERAS principles; Calvert dosing; modern radiotherapy platforms. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Rebuild basis: Corpus-derived rebuild of the existing structured module source material. No source PDF was opened in this pass and no live guideline verification was performed; independent verification against current ERAS/oncology/radiotherapy guidance remains pending. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> This module is a complete PG revision of gynaecological oncology supportive and perioperative care, clinical pharmacology and modern radiotherapy. It integrates five practical domains:</p>
+<ol class="clinical-list"><li>Surgical complications of major pelvic gynaecological oncology procedures: major vascular injury, lymphocele, chylous ascites, pelvic abscess and postoperative infection, nerve injury, bowel injury and ureteric injury.</li><li>Urinary diversion: the Bricker ileal conduit.</li><li>Enhanced Recovery After Surgery (ERAS) and preoperative fasting.</li><li>The Glasgow Prognostic Score (GPS) and modified Glasgow Prognostic Score (mGPS).</li><li>Pharmacokinetics (PK), pharmacodynamics (PD), the Calvert carboplatin dosing formula and modern radiotherapy platforms (IMRT, SIB, IGRT, adaptive RT, SBRT/SABR and MR-Linac).</li></ol>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Why this matters in gynaecological oncology practice:</p>
+<ul class="clinical-list"><li>Pelvic lymphadenectomy, radical hysterectomy, debulking surgery and retroperitoneal dissection place major vessels, ureters, bowel and nerves at risk. Immediate recognition and controlled action change outcome.</li><li>Recognising a lymphocele, chylous leak or pelvic abscess and choosing the correct step in the pathway avoids both dangerous under-treatment and unnecessary intervention.</li><li>Carboplatin is dosed to a target area under the curve (AUC) using renal clearance; dosing by body surface area (BSA) or an unvalidated creatinine estimate can cause severe under- or overexposure.</li><li>Modern radiotherapy techniques shape dose, verify position, adapt to anatomical change and deliver highly precise high-dose treatment in selected settings, but do not replace planning, immobilisation and organ-at-risk constraints.</li><li>ERAS is a coordinated perioperative pathway, not merely shorter fasting; appropriate patient selection and aspiration-risk assessment are essential.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Main learning objectives:</p>
+<ul class="clinical-list"><li>State the immediate response to a major pelvic vascular injury: announce, call for help, direct pressure, no blind clamping, controlled proximal/distal exposure, haemorrhage protocol, definitive repair, reassess associated structures.</li><li>Classify and manage lymphocele, chylous ascites and pelvic abscess stepwise.</li><li>Recognise nerve, bowel and ureteric injury, including delayed presentations.</li><li>Describe the construction, continence status and complications of a Bricker ileal conduit.</li><li>State ERAS fasting intervals and the exceptions; explain why ERAS is more than fasting.</li><li>Calculate and interpret conventional GPS and mGPS correctly.</li><li>Define PK/PD terms and apply the Calvert formula: carboplatin dose (mg) = target AUC x (GFR + 25).</li><li>Distinguish IMRT, SIB, IGRT, adaptive RT, SBRT and MR-Linac.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Pregnancy, labour and postpartum relevance: these topics are mainly gynaecological-oncology and perioperative. Pregnancy is not the focus of the source material; however, pregnancy is listed as a circumstance in which standard fasting rules may need individualisation for aspiration risk, and renal/hepatic changes in pregnancy could in principle affect drug handling. The source provides no pregnancy-specific dosing or complication protocols; peripartum and pregnancy management must follow specialist obstetric and oncology guidance.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Evidence base: handwritten gynaecological oncology revision with ERAS principles, Calvert dosing and modern radiotherapy platforms. This is a corpus-derived rebuild; live verification of current guideline versions is pending.</p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>Guidelines for perioperative care in gynecologic/oncology: Enhanced Recovery After Surgery (ERAS) Society recommendations-2019 update. (Int J Gynecol Cancer, 2019). Europe PMC PMID 30877144; DOI 10.1136/ijgc-2019-000356. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30877144&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Definitions and key concepts:</p>
+<h3>A. Major pelvic vascular injury</h3>
+<p>Injury to the external and common iliac arteries and veins, internal iliac vessels, inferior vena cava (IVC) or aorta during gynaecological oncology surgery. Mechanisms: direct laceration (scissors, energy devices, needles, traction), avulsion (small branch torn during nodal dissection), thermal injury (may not bleed immediately; delayed necrosis or thrombosis) and compression/clamp injury (especially with anatomy distorted by tumour, adhesions or prior surgery).</p>
+<h3>B. Lymphocele</h3>
+<p>A collection of lymphatic fluid in a potential space after lymphatic channels are divided during nodal surgery. Common after pelvic and para-aortic lymphadenectomy; many are asymptomatic and resolve without intervention.</p>
+<h3>C. Chylous ascites and chylous leak</h3>
+<p>Accumulation of lipid-rich lymph in the peritoneal cavity, often due to injury or disruption of lymphatic channels around the para-aortic or pelvic vessels. Milky or opalescent drain fluid/ascites, especially after enteral fat intake, is the clue. Ascitic or drain-fluid triglyceride above approximately 200 mg/dL is a commonly used diagnostic threshold.</p>
+<h3>D. Pelvic abscess and postoperative infection</h3>
+<p>A pelvic/abdominal infected fluid collection that may follow hysterectomy, bowel surgery, lymphadenectomy, tumour debulking or an infected lymphocele. Sepsis may be present without a dramatic local examination finding.</p>
+<h3>E. Nerve injury</h3>
+<p>Injury to the genitofemoral, ilioinguinal and iliohypogastric nerves by traction, transection, thermal injury, suture entrapment or scar. Symptoms include burning pain, dysaesthesia, numbness or radiating pain over the groin, labia, suprapubic region or upper medial thigh, depending on the nerve.</p>
+<h3>F. Bowel and ureteric injury</h3>
+<p>Bowel injury may affect rectum/sigmoid (pelvic sidewall, posterior cul-de-sac, deep endometriosis/tumour dissection) or small bowel (adhesiolysis or trocar entry); thermal injury may declare late. Ureteric injury types are transection, ligation, devascularisation or thermal damage; risk is increased by radical hysterectomy, lymphadenectomy, distorted anatomy, previous pelvic surgery and extensive endometriosis.</p>
+<h3>G. Bricker ileal conduit</h3>
+<p>A non-continent (incontinent) urinary diversion commonly used after cystectomy or selected pelvic exenteration. A short distal ileal segment (commonly around 15-20 cm, taken proximal to the ileocaecal valve; source notes cite approximately 15 cm from the valve) is isolated; bowel continuity is restored by an ileo-ileal anastomosis; ureters are implanted into the segment; the distal end is brought to the abdominal wall as a stoma; urine drains continuously into an external appliance. There is no voluntary continence.</p>
+<h3>H. ERAS (Enhanced Recovery After Surgery)</h3>
+<p>A coordinated perioperative pathway that reduces surgical stress, complications and length of stay. It includes preoperative counselling, nutrition optimisation, multimodal analgesia, minimally invasive surgery where appropriate, normothermia, early mobilisation, early feeding and avoidance of unnecessary tubes/drains; it is not simply short fasting.</p>
+<h3>I. Glasgow Prognostic Score (GPS) and modified GPS (mGPS)</h3>
+<p>Inflammation-based prognostic scores using C-reactive protein (CRP) and serum albumin. Conventional GPS:</p>
+<ul class="clinical-list"><li>Score 0: CRP 10 mg/L or lower and albumin at least 35 g/L.</li><li>Score 1: one of the two abnormalities present.</li><li>Score 2: CRP above 10 mg/L and albumin below 35 g/L. Modified GPS (mGPS):</li><li>Score 0: CRP 10 mg/L or lower, irrespective of albumin.</li><li>Score 1: CRP above 10 mg/L and albumin at least 35 g/L.</li><li>Score 2: CRP above 10 mg/L and albumin below 35 g/L. Key difference: isolated low albumin with normal CRP is conventional GPS 1 but mGPS 0.</li></ul>
+<h3>J. Pharmacokinetics and pharmacodynamics</h3>
+<p>Pharmacokinetics (PK) describes what the body does to a drug: absorption, distribution, metabolism and excretion. Pharmacodynamics (PD) describes what the drug does to the body: target interaction, dose-response, efficacy and toxicity.</p>
+<p>K. Calvert formula Carboplatin dose (mg) = target AUC x (GFR + 25), where GFR is glomerular filtration rate in mL/min by an accepted measured or estimated method, and the 25 represents non-renal clearance. The dose is expressed in mg, not mg/m2.</p>
+<p>L. Modern radiotherapy terms</p>
+<ul class="clinical-list"><li>IMRT: intensity-modulated radiotherapy; multiple beamlets with varying intensity shape dose around the target while reducing dose to organs at risk (OARs).</li><li>SIB: simultaneous integrated boost; a higher dose per fraction to a selected subvolume while a lower dose is delivered to the broader target during the same fractions, planned into the IMRT/VMAT dose distribution rather than a separate sequential boost.</li><li>IGRT: image-guided radiotherapy; imaging at or near each session verifies patient setup and target position.</li><li>Adaptive RT: re-planning or modifying treatment when anatomy changes (tumour regression, bladder/rectal filling, weight loss, organ movement), online during the session or offline between sessions.</li><li>SBRT/SABR: stereotactic body radiotherapy/ablative radiotherapy; high dose per fraction in a small number of fractions with high geometric precision, requiring immobilisation, image guidance and motion management.</li><li>MR-Linac: integrated magnetic resonance imaging and linear accelerator, providing high soft-tissue contrast, online visualisation and support for online adaptive replanning and gating/tracking in selected cases.</li></ul>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material does not report incidence figures, rates or denominators for any complication, score or technique in this module. No numerical incidence can be quoted from this source material.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Qualitative statements supported by the source:</p>
+<ul class="clinical-list"><li>Lymphocele is described as common after pelvic and para-aortic lymphadenectomy; many are asymptomatic and resolve without intervention.</li><li>Chylous ascites is a recognised consequence of disruption of lymphatic channels around para-aortic or pelvic vessels.</li><li>Pelvic abscess may follow hysterectomy, bowel surgery, lymphadenectomy, tumour debulking or an infected lymphocele.</li><li>Major vascular, ureteric and bowel injuries are recognised hazards of radical pelvic surgery, particularly with distorted anatomy, adhesions, prior surgery, extensive endometriosis or deep tumour dissection.</li><li>No incidence proportion is given for vascular injury, lymphocele, chylous ascites, abscess, nerve injury, bowel injury, ureteric injury, Bricker complications, aspiration events or radiation toxicity.</li></ul>
+<p>Data limitation: incidence is the number of new events in a defined population over time. The source provides no event rates by procedure or patient group. Any numerical incidence must come from a current registry, trial or guideline.</p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material does not provide prevalence figures for any entity in this module. No percentages are given for:</p>
+<ul class="clinical-list"><li>asymptomatic versus symptomatic lymphoceles after lymphadenectomy;</li><li>chylous ascites after para-aortic/pelvic dissection;</li><li>pelvic abscess after specific gynaecological oncology operations;</li><li>genitofemoral, ilioinguinal or iliohypogastric neuropathy after pelvic surgery;</li><li>ureteric or bowel injury rates;</li><li>metabolic acidosis or stricture after Bricker conduit;</li><li>elevated GPS/mGPS scores in gynaecological cancer cohorts;</li><li>use of IMRT, SIB, IGRT, SBRT or MR-Linac.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Prevalence is the proportion of a population with a condition at a given time or period; it is not the same as incidence. The source gives only qualitative frequency descriptions (for example, lymphoceles are common after nodal surgery and many are asymptomatic). It does not provide high-risk versus general population prevalence, and no figures should be inferred. Data limitation noted.</p>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Risk factors identified in the source:</p>
+<h3>A. Major pelvic vascular injury</h3>
+<ul class="clinical-list"><li>Pelvic lymphadenectomy, radical hysterectomy, debulking surgery and retroperitoneal dissection.</li><li>Structures at risk: external and common iliac arteries and veins, internal iliac vessels, inferior vena cava and aorta.</li><li>Mechanisms: direct laceration (scissors, energy devices, needles, traction), avulsion of a small branch during nodal dissection, thermal injury (which may not bleed immediately and can cause delayed necrosis or thrombosis), compression/clamp injury.</li><li>Distorted anatomy from tumour, adhesions or prior surgery.</li></ul>
+<h3>B. Lymphocele</h3>
+<ul class="clinical-list"><li>Pelvic or para-aortic lymphadenectomy with division of lymphatic channels.</li><li>Consequences and risk of symptoms: large size or infection; ureteric compression causing hydronephrosis; iliac vein compression causing unilateral leg swelling or contributing to thrombosis.</li></ul>
+<h3>C. Chylous ascites/leak</h3>
+<ul class="clinical-list"><li>Injury or disruption of lymphatic channels around the para-aortic or pelvic vessels.</li><li>High-output drain; enteral fat intake makes the fluid milky/opalescent.</li><li>Persistence risks nutritional depletion, protein loss, lymphocyte loss and electrolyte disturbance.</li></ul>
+<h3>D. Pelvic abscess and postoperative infection</h3>
+<ul class="clinical-list"><li>Hysterectomy, bowel surgery, lymphadenectomy, tumour debulking or an infected lymphocele.</li><li>Possible sources: urine, bowel, wound and vaginal cuff.</li><li>Sepsis can occur without dramatic local findings.</li></ul>
+<h3>E. Nerve injury</h3>
+<ul class="clinical-list"><li>Lower abdominal incisions, fascial sutures, port sites, scar tissue or postoperative fibrosis; traction, transection, thermal injury, suture entrapment or scar.</li><li>Nerves at risk: genitofemoral, ilioinguinal and iliohypogastric.</li></ul>
+<h3>F. Bowel injury</h3>
+<ul class="clinical-list"><li>Rectum and sigmoid in pelvic sidewall, posterior cul-de-sac and deep endometriosis/tumour dissection.</li><li>Small bowel during adhesiolysis or trocar entry.</li><li>Thermal injury may present late.</li></ul>
+<h3>G. Ureteric injury</h3>
+<ul class="clinical-list"><li>Radical hysterectomy, lymphadenectomy, distorted anatomy, previous pelvic surgery and extensive endometriosis.</li><li>Injury types: transection, ligation, devascularisation, thermal damage.</li></ul>
+<h3>H. Bricker conduit complications</h3>
+<ul class="clinical-list"><li>Major pelvic cancer surgery (cystectomy or selected pelvic exenteration).</li><li>Early risks: urine leak, ileus, bowel anastomotic leak, wound infection, stoma ischaemia/retraction, ureteroileal leak.</li><li>Late risks: ureteroenteric stricture, hydronephrosis, recurrent infection, stones, parastomal hernia, stomal stenosis, renal function decline and metabolic acidosis (due to bowel contact with urine).</li></ul>
+<h3>I. ERAS fasting/aspiration risk</h3>
+<ul class="clinical-list"><li>Exceptions to routine fasting: delayed gastric emptying, bowel obstruction, significant reflux/aspiration risk, pregnancy in some circumstances, emergency surgery and other high-risk conditions.</li><li>Carbohydrate drinks require assessment of diabetes, gastroparesis and aspiration risk.</li><li>High aspiration risk overrides the standard fasting schedule.</li></ul>
+<h3>J. GPS/mGPS</h3>
+<ul class="clinical-list"><li>GPS reflects systemic inflammation and nutritional/inflammatory burden in some oncology settings. The source does not list specific disease or patient risk factors for an elevated score.</li></ul>
+<p>K. Carboplatin exposure and toxicity</p>
+<ul class="clinical-list"><li>Exposure strongly related to renal clearance; renal/hepatic dysfunction can alter exposure.</li><li>Myelosuppression and peripheral neuropathy (notably taxanes and platinum), mucositis, nausea and organ-specific toxicity.</li><li>Targeted agents: immune-mediated, infusion-related, target-related or off-target toxicities.</li></ul>
+<p>L. Radiotherapy toxicity/anatomy</p>
+<ul class="clinical-list"><li>OARs at risk: bowel, bladder, rectum, kidneys and bone marrow.</li><li>Anatomy changes during treatment: tumour regression, bladder/rectal filling, weight loss, organ movement.</li><li>SBRT is for selected oligometastatic, recurrent or small-volume targets; not every pelvic tumour or OAR geometry is suitable.</li><li>MR-Linac does not remove the need for planning and OAR constraints.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Protective factors/established framing: careful anatomical identification, good planning/immobilisation, avoidance of blind clamping or blind energy, using an accepted GFR method and institutional dose rules are safety measures rather than epidemiological protective factors. The source does not list protective factors.</p>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Mechanisms described in the source:</p>
+<h3>A. Vascular injury</h3>
+<ul class="clinical-list"><li>Direct laceration divides vessel wall and causes immediate bleeding; avulsion tears a branch; thermal energy may cause vessel wall damage with delayed necrosis or thrombosis; compression/clamp injury may cause thrombosis, intimal injury or delayed bleeding.</li><li>IVC injury can cause rapid, life-threatening haemorrhage; pressure and controlled exposure are essential.</li><li>External iliac vein injury can cause major blood loss and postoperative venous thrombosis or limb swelling.</li><li>Arterial injury can cause limb ischaemia, pseudoaneurysm or delayed haemorrhage.</li><li>Not every postoperative vascular event is an intraoperative laceration: pseudoaneurysm, thrombosis and venous thromboembolism need separate evaluation.</li></ul>
+<h3>B. Lymphocele</h3>
+<ul class="clinical-list"><li>Lymphatic fluid accumulates in a potential space after lymphatic channels are divided during nodal surgery.</li><li>If large or under pressure, it can compress the ureter (hydronephrosis) or iliac vein (unilateral leg swelling, thrombosis).</li><li>Infection produces fever, leukocytosis and rim enhancement or inflammatory change on imaging.</li><li>Differential includes haematoma, urinoma, abscess, tumour recurrence or seroma.</li></ul>
+<h3>C. Chylous ascites</h3>
+<ul class="clinical-list"><li>Lipid-rich lymph leaks into the peritoneal cavity after disruption of para-aortic/pelvic lymphatics.</li><li>Milky/opalescent fluid, especially after enteral fat intake.</li><li>Persistent high-output leak causes abdominal distension, pain, poor oral intake and nutritional depletion with protein loss, lymphocyte loss and electrolyte disturbance.</li><li>Medium-chain triglycerides (MCTs) are absorbed predominantly into the portal circulation rather than intestinal lymphatics, which is the rationale for a low-fat MCT diet.</li><li>Cloudy fluid may instead reflect infection, urine, pus or enteric leak; these mimics must be excluded.</li></ul>
+<h3>D. Pelvic abscess/sepsis</h3>
+<ul class="clinical-list"><li>Infected collection with inflammatory response; sepsis may occur without dramatic local findings.</li><li>Sources may be urinary, bowel, wound or vaginal cuff, or an infected lymphocele; ongoing contamination requires source control.</li></ul>
+<h3>E. Nerve, bowel and ureteric injury</h3>
+<ul class="clinical-list"><li>Nerve traction/transection/thermal injury/suture entrapment/scar produces neuropathic pain, dysaesthesia, numbness or radiating pain in the nerve distribution; focal trigger point or Tinel-like reproduction may occur.</li><li>Bowel thermal injury may declare late; recognised injury requires repair to resection/diversion depending on site, extent, tissue quality, contamination and patient condition.</li><li>Ureteric injury (transection, ligation, devascularisation or thermal damage) can cause delayed flank pain, fever, urinoma, ileus, rising creatinine or watery vaginal leakage; looks like infection unless suspected.</li></ul>
+<h3>F. Bricker ileal conduit</h3>
+<ul class="clinical-list"><li>Isolate a short distal ileal segment (commonly 15-20 cm; source notes ~15 cm from ileocaecal valve), restore continuity with ileo-ileal anastomosis, implant ureters and bring the distal end to the abdominal wall as a stoma; urine drains continuously into an external appliance because there is no voluntary continence.</li><li>Bowel contact with urine causes metabolic acidosis (a late consequence).</li><li>Early complications: urine leak, ileus, bowel anastomotic leak, wound infection, stoma ischaemia/retraction, ureteroileal leak.</li><li>Late complications: ureteroenteric stricture, hydronephrosis, recurrent infection, stones, parastomal hernia, stomal stenosis, renal function decline, metabolic acidosis.</li></ul>
+<h3>G. ERAS and fasting physiology</h3>
+<ul class="clinical-list"><li>ERAS reduces surgical stress, complications and length of stay through coordinated perioperative care: counselling, nutrition optimisation, multimodal analgesia, minimally invasive surgery where appropriate, normothermia, early mobilisation, early feeding and avoidance of unnecessary tubes/drains.</li><li>Fasting intervals: clear fluids generally allowed until 2 hours before anaesthesia in appropriately selected adults; light meal or non-human milk generally at least 6 hours; fatty/fried/meat-containing meal may require 8 hours or longer.</li><li>Delayed gastric emptying, bowel obstruction, significant reflux/aspiration risk, pregnancy in some circumstances, emergency surgery and other high-risk conditions require individualised fasting.</li><li>Carbohydrate drinks may be used in selected ERAS pathways with assessment of diabetes, gastroparesis and aspiration risk.</li><li>Normothermia: active warming and temperature monitoring; the notes use an operating-room temperature of at least about 21 degrees C as a practical reminder (this is not a patient temperature target).</li></ul>
+<h3>H. Glasgow Prognostic Score</h3>
+<ul class="clinical-list"><li>Uses CRP and albumin as markers of systemic inflammation and nutritional/inflammatory burden in some oncology settings.</li><li>CRP threshold 10 mg/L and albumin threshold 35 g/L define the scores.</li><li>Low albumin alone gives conventional GPS 1 but mGPS 0 when CRP is not elevated because mGPS ignores albumin when CRP is &lt;=10 mg/L.</li><li>It is a prognostic marker, not a stand-alone diagnostic test, and does not replace tumour staging.</li></ul>
+<h3>I. Pharmacokinetics/pharmacodynamics and carboplatin</h3>
+<ul class="clinical-list"><li>PK: absorption, distribution, metabolism, excretion; Cmax, Tmax, AUC, clearance, half-life, volume of distribution.</li><li>Carboplatin exposure is strongly related to renal clearance and myelosuppression; therefore dose is calculated to a target AUC using GFR: dose (mg) = target AUC x (GFR + 25). The 25 represents non-renal clearance.</li><li>AUC is systemic exposure over time (area under the plasma concentration-time curve), not peak concentration (Cmax); two patients with the same target AUC can receive different milligram doses because their renal clearances differ.</li><li>Do not dose by arbitrary BSA or an unverified creatinine estimate; use the accepted GFR method, dose cap policy and renal-function rules of the institution.</li><li>Targeted agents (monoclonal antibodies and small-molecule agents) have different PK profiles; their toxicities may be immune-mediated, infusion-related, target-related or off-target; not all adverse effects are dose-independent, and renal/hepatic dysfunction can alter exposure.</li><li>Cytotoxic toxicity: peripheral neuropathy (notably taxanes and platinum), myelosuppression, mucositis, nausea and organ-specific toxicity.</li></ul>
+<h3>J. Modern radiotherapy mechanisms</h3>
+<ul class="clinical-list"><li>IMRT: multiple beamlets of varying intensity shape dose around the target while reducing dose to OARs (bowel, bladder, rectum, kidneys, bone marrow); can reduce toxicity compared with less conformal techniques in suitable settings.</li><li>SIB: different dose per fraction to selected subvolume within the same fractions, planned into the IMRT/VMAT dose distribution, rather than a separate sequential boost.</li><li>IGRT: imaging at or near each treatment session verifies setup and target position (cone-beam CT, kV imaging, ultrasound or other systems); reduces geometric uncertainty but does not eliminate the need for good planning and immobilisation.</li><li>Adaptive RT: re-planning/modification when anatomy changes (tumour regression, bladder/rectal filling, weight loss, organ movement), online during the session or offline between sessions.</li><li>SBRT/SABR: high dose per fraction in a small number of fractions with high geometric precision; requires careful immobilisation, image guidance and motion management; selected oligometastatic, recurrent or small-volume targets.</li><li>MR-Linac: MRI integrated with a linear accelerator; high soft-tissue contrast, online visualisation of target and nearby OARs; supports online adaptive replanning and gating/tracking in selected cases. It is specialised and does not make every treatment automatically more effective; planning and OAR constraints still apply.</li></ul>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Presentations described in the source:</p>
+<h3>A. Major vascular injury</h3>
+<ul class="clinical-list"><li>Sudden profuse bleeding during lymphadenectomy, radical hysterectomy, debulking or retroperitoneal dissection.</li><li>Thermal injury may not bleed immediately; can present delayed with necrosis or thrombosis.</li><li>IVC injury: rapid, life-threatening haemorrhage.</li><li>External iliac vein injury: major blood loss; postoperative venous thrombosis or limb swelling.</li><li>Arterial injury: limb ischaemia, pseudoaneurysm or delayed haemorrhage.</li><li>Postoperative events such as pseudoaneurysm, thrombosis and venous thromboembolism may not be direct intraoperative lacerations.</li></ul>
+<h3>B. Lymphocele</h3>
+<ul class="clinical-list"><li>Often detected incidentally on ultrasound or CT.</li><li>Symptoms if large or infected: pelvic pressure, pain, fever or urinary symptoms.</li><li>Ureteric compression may cause hydronephrosis.</li><li>Iliac vein compression may cause unilateral leg swelling or contribute to thrombosis.</li><li>Infection: fever, leukocytosis and rim enhancement or inflammatory change on imaging.</li><li>Differential: haematoma, urinoma, abscess, tumour recurrence or seroma.</li></ul>
+<h3>C. Chylous ascites/leak</h3>
+<ul class="clinical-list"><li>Milky or opalescent drain fluid or ascites, especially after enteral fat intake.</li><li>Abdominal distension, pain, poor oral intake or prolonged high-output drain.</li><li>Persistent cases: nutritional depletion, protein loss, lymphocyte loss and electrolyte disturbance.</li><li>Cloudy fluid can also be infection, urine, pus or enteric leak.</li></ul>
+<h3>D. Pelvic abscess/sepsis</h3>
+<ul class="clinical-list"><li>Fever, pelvic or abdominal pain, tachycardia, malaise, ileus, purulent discharge or wound infection.</li><li>Sepsis may be present without a dramatic local examination finding.</li><li>Possible sources: urine, bowel, wound and vaginal cuff.</li></ul>
+<h3>E. Nerve, bowel and ureteric injury</h3>
+<ul class="clinical-list"><li>Nerve: burning pain, dysaesthesia, numbness or radiating pain over groin, labia, suprapubic region or upper medial thigh, depending on nerve.</li><li>Bowel: enteric contents, unexpected ileus or sepsis; thermal injury may present late.</li><li>Ureter: postoperative flank pain, fever, urinoma, ileus, rising creatinine or watery vaginal leakage. A watery vaginal leak after pelvic surgery is a ureteric injury until proved otherwise.</li></ul>
+<h3>F. Bricker ileal conduit</h3>
+<ul class="clinical-list"><li>Continuous urine drainage into an external appliance; no voluntary continence; patient does not void normally per urethra.</li><li>Early complications: urine leak, ileus, bowel anastomotic leak, wound infection, stoma ischaemia/retraction and ureteroileal leak.</li><li>Late complications: ureteroenteric stricture, hydronephrosis, recurrent infection, stones, parastomal hernia, stomal stenosis, renal function decline and metabolic acidosis.</li><li>Red flags: fever, flank pain, reduced conduit output or rising creatinine suggest obstruction or leak; evaluate promptly.</li></ul>
+<h3>G. ERAS and fasting</h3>
+<ul class="clinical-list"><li>ERAS is not a clinical syndrome; it is a perioperative pathway. Relevant clinical risk features are delayed gastric emptying, bowel obstruction, significant reflux/aspiration risk, pregnancy in some circumstances, emergency surgery, diabetes, gastroparesis and other high-risk conditions that alter fasting/aspiration risk.</li></ul>
+<h3>H. GPS/mGPS</h3>
+<ul class="clinical-list"><li>No specific symptoms; an inflammation-based prognostic score derived from CRP and albumin.</li></ul>
+<h3>I. PK/PD and carboplatin toxicity</h3>
+<ul class="clinical-list"><li>Cytotoxic toxicity: peripheral neuropathy (notably taxanes and platinum), myelosuppression, mucositis, nausea and organ-specific toxicity.</li><li>Targeted agents: immune-mediated, infusion-related, target-related or off-target toxicities.</li><li>Renal/hepatic dysfunction can alter exposure.</li></ul>
+<h3>J. Radiotherapy toxicity</h3>
+<ul class="clinical-list"><li>Organs at risk include bowel, bladder, rectum, kidneys and bone marrow; IMRT can reduce toxicity compared with less conformal techniques in suitable settings.</li><li>SBRT is selected for oligometastatic, recurrent or small-volume targets; not every pelvic tumour is suitable.</li><li>Anatomy can change during treatment (tumour regression, bladder/rectal filling, weight loss, organ movement), which may require adaptive replanning.</li></ul>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Diagnosis and recognition are clinical and procedure-specific:</p>
+<h3>A. Major vascular injury</h3>
+<ul class="clinical-list"><li>Immediate recognition during surgery: abrupt bleeding, hemodynamic instability, or delayed signs of thermal/compression injury.</li><li>Do not diagnose by blind probing or clamping; anatomical exposure and direct visualisation are needed to identify the vessel and size/type of injury.</li><li>Reassess distal perfusion, venous return, haemostasis, and associated ureteric or bowel injury.</li></ul>
+<h3>B. Lymphocele</h3>
+<ul class="clinical-list"><li>History of pelvic/para-aortic lymphadenectomy; incidental finding or symptoms.</li><li>Ultrasound or CT defines size, site, relation to ureter/vessels and features of infection.</li><li>Check renal function if ureteric compression is possible.</li><li>Differential: haematoma, urinoma, abscess, tumour recurrence, seroma.</li><li>Infected collection: cultures and imaging features (fever, leukocytosis, rim enhancement/inflammatory change).</li></ul>
+<h3>C. Chylous ascites</h3>
+<ul class="clinical-list"><li>Milky/opalescent drain fluid or ascites, especially after enteral fat.</li><li>Ascitic or drain-fluid triglyceride above approximately 200 mg/dL is a commonly used diagnostic threshold; interpret with laboratory method and clinical picture; chylomicrons may be used where confirmation is needed.</li><li>Exclude infection, urine, pus and enteric leak (dangerous mimics).</li></ul>
+<h3>D. Pelvic abscess and postoperative infection</h3>
+<ul class="clinical-list"><li>Immediate assessment of haemodynamic status and sepsis criteria.</li><li>Laboratory: complete blood count (CBC), renal/liver profile, CRP, lactate if indicated, and blood cultures in suspected sepsis.</li><li>CT abdomen/pelvis to identify collection, gas, bowel leak or urinary leak.</li><li>Consider sources: urine, bowel, wound and vaginal cuff.</li><li>Obtain cultures for tailored therapy.</li></ul>
+<h3>E. Nerve, bowel and ureteric injury</h3>
+<ul class="clinical-list"><li>Nerve: patient history (lower abdominal incision, port site, caesarean or pelvic surgery), pain mapping, sensory change, examination of incision/abdominal wall/scar, focal trigger point or Tinel-like reproduction; a local anaesthetic block can support the diagnosis when a clear nerve distribution is suspected. Differential: hernia, hip/spinal disease, pelvic floor pain, visceral pain.</li><li>Bowel: recognise intraoperatively when possible; evaluate thermal injuries carefully because damage may be delayed; look for enteric contents, unexpected ileus, sepsis.</li><li>Ureter: suspect with delayed flank pain, fever, urinoma, ileus, rising creatinine or watery vaginal leakage. Investigate with CT urogram, cystoscopy/retrograde studies and specialist urology input.</li></ul>
+<h3>F. Bricker ileal conduit</h3>
+<ul class="clinical-list"><li>Diagnosis of the diversion is by surgical history/anatomy.</li><li>Assess urine output, renal function, electrolytes and stoma viability; evaluate complications clinically and with imaging/laboratory tests as indicated.</li><li>Red flags: fever, flank pain, reduced conduit output, rising creatinine.</li></ul>
+<h3>G. ERAS/preoperative fasting assessment</h3>
+<ul class="clinical-list"><li>Assess aspiration risk, delayed gastric emptying, bowel obstruction, reflux, pregnancy status, emergency surgery, diabetes, gastroparesis and other high-risk conditions before applying routine fasting or carbohydrate drinks.</li><li>Follow local anaesthetic department policy.</li></ul>
+<h3>H. GPS/mGPS</h3>
+<ul class="clinical-list"><li>Measure CRP and serum albumin; apply the chosen version (conventional or modified) exactly.</li><li>Not a stand-alone diagnostic test; does not replace tumour staging.</li></ul>
+<h3>I. PK/PD and Calvert dosing</h3>
+<ul class="clinical-list"><li>Define PK parameters and PD effects; for carboplatin choose target AUC according to regimen and clinical context; use an accepted measured or estimated GFR in mL/min; apply the institution's GFR method, dose cap and renal-function rules.</li><li>Do not substitute an unverified creatinine estimate or manually apply an arbitrary BSA dose.</li><li>Two patients with different renal clearances receive different milligram doses for the same target AUC.</li></ul>
+<h3>J. Modern radiotherapy</h3>
+<ul class="clinical-list"><li>Select technique based on target, OAR geometry, motion, intent and platform availability.</li><li>IGRT verifies setup/target position; adaptive RT responds to anatomical change; SBRT requires immobilisation, image guidance and motion management; MR-Linac provides MRI guidance and online adaptation in selected cases.</li><li>Planning and OAR constraints remain mandatory for every platform.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Screening versus confirmatory: none of these topics involves population screening. Major vascular injury and bowel/ureteric injury are diagnosed at surgery or by targeted postoperative investigation; lymphocele, chylous ascites and abscess are diagnosed by imaging and fluid analysis; GPS is a prognostic score, not a diagnostic test; PK/PD is used to prescribe and monitor systemic therapy.</p>
+<h3>08.1 Classification, grading and staging</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> This module spans several distinct topic areas, each with its own categories rather than one unified classification.</p>
+<h3>A. Vascular injury mechanisms</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------+----------------------------------------------------------------------+
+| Mechanism                     | Key feature                                                          |
++-------------------------------+----------------------------------------------------------------------+
+| Direct laceration             | Scissors, energy devices, needles or traction                        |
++-------------------------------+----------------------------------------------------------------------+
+| Avulsion                      | Small branch torn during nodal dissection                            |
++-------------------------------+----------------------------------------------------------------------+
+| Thermal injury                | May not bleed immediately; delayed necrosis or thrombosis            |
++-------------------------------+----------------------------------------------------------------------+
+| Compression/clamp injury      | Especially with distorted anatomy from tumour, adhesions or prior    |
+|                               | surgery                                                              |
++-------------------------------+----------------------------------------------------------------------+</pre>
+<p>Vessels at risk: external and common iliac arteries and veins, internal iliac vessels, inferior vena cava, aorta.</p>
+<h3>B. Lymphocele management categories (not a formal staging system)</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------------------+--------------------------------------------------------------+
+| Scenario                                | Management                                                   |
++-----------------------------------------+--------------------------------------------------------------+
+| Small, asymptomatic                     | Observe with clinical follow-up                              |
++-----------------------------------------+--------------------------------------------------------------+
+| Large, symptomatic or compressive       | Image-guided drainage                                        |
++-----------------------------------------+--------------------------------------------------------------+
+| Persistent or recurrent                 | Sclerotherapy, lymphatic embolisation or surgical fenestration|
++-----------------------------------------+--------------------------------------------------------------+
+| Infected                                 | Cultures, antibiotics and drainage when indicated            |
++-----------------------------------------+--------------------------------------------------------------+
+| Uncertain diagnosis                     | Exclude haematoma, urinoma, abscess, recurrence and seroma   |
++-----------------------------------------+--------------------------------------------------------------+</pre>
+<h3>C. Chylous ascites stepwise categories</h3>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------+---------------------------------------------------------------------------------+
+| Step                     | Intervention                                                                    |
++--------------------------+---------------------------------------------------------------------------------+
+| Confirm                  | Milky fluid plus triglyceride above about 200 mg/dL                             |
++--------------------------+---------------------------------------------------------------------------------+
+| Exclude                  | Infection, urine, pus and enteric leak                                          |
++--------------------------+---------------------------------------------------------------------------------+
+| Monitor                  | Output, weight, electrolytes, albumin, lymphocytes, nutrition                   |
++--------------------------+---------------------------------------------------------------------------------+
+| Diet                     | Low-fat with medium-chain triglycerides (MCTs)                                  |
++--------------------------+---------------------------------------------------------------------------------+
+| Escalate                 | Dietitian, enteral nutrition or total parenteral nutrition (TPN) for high output|
++--------------------------+---------------------------------------------------------------------------------+
+| Refractory               | Octreotide, lymphangiography with embolisation or operative ligation            |
++--------------------------+---------------------------------------------------------------------------------+</pre>
+<h3>D. Pelvic abscess: collection size bands as a memory aid (not universal rules)</h3>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------+--------------------------------------------------------------+
+| Collection size (memory aid)   | Typical consideration                                        |
++--------------------------------+--------------------------------------------------------------+
+| Below 2 cm                     | Antibiotics alone may sometimes suffice                      |
++--------------------------------+--------------------------------------------------------------+
+| About 2-7 cm                   | Antibiotics plus image-guided drainage may be considered     |
++--------------------------------+--------------------------------------------------------------+
+| Above 7 cm                     | Drainage or operative consideration often needed             |
++--------------------------------+--------------------------------------------------------------+
+| Any size with sepsis or leak   | Source control is the priority; size alone does not decide   |
++--------------------------------+--------------------------------------------------------------+</pre>
+<p>Caveat: clinical stability, accessibility, multiloculation, sepsis, anatomy and response determine management. Sepsis or a bowel/urinary leak needs source control irrespective of size.</p>
+<h3>E. Nerve, bowel and ureter injury categories</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------------------+--------------------------------------------------------------+
+| Structure                               | Injury clue / key action                                      |
++-----------------------------------------+--------------------------------------------------------------+
+| Ilioinguinal / iliohypogastric nerve    | Groin/labial/suprapubic burning or dysaesthesia; map, consider|
+|                                         | block, specialist referral                                    |
++-----------------------------------------+--------------------------------------------------------------+
+| Genitofemoral nerve                     | Upper medial thigh/groin pain; anatomical assessment and      |
+|                                         | neuropathic care                                              |
++-----------------------------------------+--------------------------------------------------------------+
+| Bowel                                   | Enteric contents, unexpected ileus, sepsis; repair or         |
+|                                         | resection/diversion; do not miss thermal injury               |
++-----------------------------------------+--------------------------------------------------------------+
+| Ureter                                  | Flank pain, fever, urinoma, watery vaginal leak, rising       |
+|                                         | creatinine; CT urogram and urology involvement                |
++-----------------------------------------+--------------------------------------------------------------+</pre>
+<p>Ureteric injury types: transection, ligation, devascularisation, thermal damage. Bowel injury: repair to resection/diversion depending on site, extent, tissue quality, contamination and patient condition.</p>
+<h3>F. Bricker ileal conduit: incontinent urinary diversion</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+--------------------------------------------------------------------+
+| Aspect               | Detail                                                              |
++----------------------+--------------------------------------------------------------------+
+| Bowel segment        | Distal ileum, about 15-20 cm, roughly 15 cm from ileocaecal valve   |
++----------------------+--------------------------------------------------------------------+
+| Continuity           | Ileo-ileal anastomosis                                              |
++----------------------+--------------------------------------------------------------------+
+| Ureters              | Implanted into the isolated ileal segment                           |
++----------------------+--------------------------------------------------------------------+
+| Continence           | None; external appliance                                            |
++----------------------+--------------------------------------------------------------------+
+| Early complications  | Leak, ileus, anastomotic leak, stoma ischaemia, wound infection,    |
+|                      | ureteroileal leak                                                   |
++----------------------+--------------------------------------------------------------------+
+| Late complications   | Stricture, stones, infection, hernia, stomal stenosis, renal decline,|
+|                      | metabolic acidosis                                                  |
++----------------------+--------------------------------------------------------------------+</pre>
+<h3>G. ERAS fasting categories (appropriate elective adults)</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------------------------------+------------------------------------------------------+
+| Intake                                       | Typical minimum fasting interval                      |
++----------------------------------------------+------------------------------------------------------+
+| Clear fluids                                 | Until 2 hours before anaesthesia                      |
++----------------------------------------------+------------------------------------------------------+
+| Light meal or non-human milk                 | At least 6 hours                                      |
++----------------------------------------------+------------------------------------------------------+
+| Fatty, fried or meat-containing meal         | 8 hours or longer                                     |
++----------------------------------------------+------------------------------------------------------+
+| High aspiration risk                         | Individualised; local anaesthetic guidance            |
++----------------------------------------------+------------------------------------------------------+</pre>
+<p>Exceptions: delayed gastric emptying, bowel obstruction, significant reflux/aspiration risk, pregnancy in some circumstances, emergency surgery and other high-risk conditions. Local anaesthetic department policy governs the exact schedule.</p>
+<h3>H. Glasgow Prognostic Score and modified GPS</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------+-----------------------------------------------------+----------------------------------------------------+
+| Score     | Conventional GPS                                    | Modified GPS (mGPS)                               |
++-----------+-----------------------------------------------------+----------------------------------------------------+
+| 0         | CRP 10 mg/L or lower AND albumin at least 35 g/L    | CRP 10 mg/L or lower, irrespective of albumin      |
++-----------+-----------------------------------------------------+----------------------------------------------------+
+| 1         | One abnormality present                             | CRP above 10 mg/L AND albumin at least 35 g/L      |
++-----------+-----------------------------------------------------+----------------------------------------------------+
+| 2         | CRP above 10 mg/L AND albumin below 35 g/L          | CRP above 10 mg/L AND albumin below 35 g/L         |
++-----------+-----------------------------------------------------+----------------------------------------------------+</pre>
+<p>Cutoffs: CRP 10 mg/L; albumin 35 g/L. The two versions handle isolated low albumin differently: conventional GPS 1 versus mGPS 0. Check which version is asked. GPS is not a stand-alone diagnostic test and does not replace staging.</p>
+<h3>I. Pharmacokinetic terms, treatment terms and Calvert dosing</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------+--------------------------------------------------------------------------+
+| Term                          | Meaning                                                                  |
++-------------------------------+--------------------------------------------------------------------------+
+| Cmax                          | Maximum plasma concentration                                             |
++-------------------------------+--------------------------------------------------------------------------+
+| Tmax                          | Time to reach Cmax                                                       |
++-------------------------------+--------------------------------------------------------------------------+
+| AUC                           | Area under the plasma concentration-time curve (systemic exposure)       |
++-------------------------------+--------------------------------------------------------------------------+
+| Clearance                     | Volume of plasma cleared of drug per unit time                           |
++-------------------------------+--------------------------------------------------------------------------+
+| Half-life                     | Time for plasma concentration to fall by 50% during the elimination phase|
++-------------------------------+--------------------------------------------------------------------------+
+| Volume of distribution       | Theoretical volume relating amount of drug in the body to plasma          |
+|                               | concentration                                                            |
++-------------------------------+--------------------------------------------------------------------------+
+| Calvert dose                  | Target AUC x (GFR + 25), expressed in mg                                |
++-------------------------------+--------------------------------------------------------------------------+</pre>
+<p>Treatment terms: induction (initial treatment to reduce tumour burden before the next planned phase); neoadjuvant (systemic treatment before definitive local therapy, often surgery, to shrink or downstage); adjuvant (after definitive local therapy to reduce recurrence risk from microscopic residual disease); consolidation (additional treatment after initial response/remission to deepen or prolong disease control); intensification (escalation of treatment intensity in a defined protocol; meaning varies by disease and regimen); concurrent chemoradiation (systemic agent given during radiotherapy to radiosensitise tumour cells and improve local control when evidence supports it). Note: use an accepted GFR method, dose cap policy and renal-function rules; do not substitute an unverified creatinine estimate or arbitrary BSA dose.</p>
+<h3>J. Modern radiotherapy techniques</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+-------------------------------------------+--------------------------------------------------------------+
+| Technique            | Core idea                                 | Key exam point                                               |
++----------------------+-------------------------------------------+--------------------------------------------------------------+
+| IMRT                 | Intensity-modulated beamlets shape dose  | Target coverage with lower organ-at-risk dose                |
++----------------------+-------------------------------------------+--------------------------------------------------------------+
+| SIB                  | Different dose per fraction to subvolumes | Boost in the same fractions, not sequential                  |
++----------------------+-------------------------------------------+--------------------------------------------------------------+
+| IGRT                 | Imaging at treatment to verify position   | Reduces geometric uncertainty; planning still matters        |
++----------------------+-------------------------------------------+--------------------------------------------------------------+
+| Adaptive RT          | Re-plan when anatomy changes              | Online or offline adaptation                                 |
++----------------------+-------------------------------------------+--------------------------------------------------------------+
+| SBRT/SABR            | High dose per fraction, few fractions     | Precision, immobilisation and motion management              |
++----------------------+-------------------------------------------+--------------------------------------------------------------+
+| MR-Linac             | MRI plus linear accelerator               | Soft-tissue guidance and online adaptation                   |
++----------------------+-------------------------------------------+--------------------------------------------------------------+</pre>
+<p>K. Staging <span class="badge badge-slate">[SOURCE NOTE]</span> No formal cancer staging classification is presented in this module; GPS is explicitly not a substitute for staging. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> For oncological staging use the current disease-specific FIGO/AJCC system, not this supportive-care module.</p>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material is a revision text rather than a laboratory manual; it lists selected tests and principles. No reference ranges other than the stated thresholds are given.</p>
+<h3>A. Initial assessment</h3>
+<ul class="clinical-list"><li>Vascular injury: immediate haemodynamic assessment; activate major haemorrhage protocol with large-bore access, blood products, coagulation support, warming and calcium monitoring according to local protocol.</li><li>Pelvic abscess: haemodynamic status and sepsis criteria; CBC, renal/liver profile, CRP, lactate if indicated, blood cultures.</li><li>Chylous ascites: drain output, weight, electrolytes, albumin, lymphocyte count and nutritional status.</li><li>Lymphocele: renal function if ureteric compression is possible.</li><li>Postoperative fever/sepsis: blood cultures and fluid cultures before/alongside antibiotics.</li><li>Carboplatin: renal function (GFR by accepted method) before dosing.</li><li>GPS: CRP and serum albumin.</li></ul>
+<h3>B. Specific laboratory tests</h3>
+<ul class="clinical-list"><li>Chylous fluid: triglyceride above approximately 200 mg/dL in ascitic or drain fluid is the commonly used diagnostic threshold; interpret in context; chylomicrons where confirmation needed. Fluid creatinine equal to serum suggests urinoma; bilirubin above serum suggests biliary leak (as in the MCQ explanation). <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Infection: cultures from collection/drain/blood; CBC, CRP, lactate if indicated.</li><li>GPS/mGPS: CRP cutoff 10 mg/L; albumin cutoff 35 g/L.</li><li>Carboplatin dosing: accepted measured/estimated GFR in mL/min; do not use an unverified creatinine estimate.</li><li>Electrolytes, albumin, lymphocyte count for persistent chylous leak; renal function and electrolytes for Bricker conduit; monitor for metabolic acidosis.</li></ul>
+<h3>C. Confirmatory investigations</h3>
+<ul class="clinical-list"><li>Lymphocele: ultrasound or CT defines size, site, relation to ureter/vessels and infection features; exclusion of haematoma, urinoma, abscess, recurrence and seroma.</li><li>Chylous ascites: fluid triglyceride plus exclusion of infection, urine, pus and enteric leak.</li><li>Pelvic abscess: CT abdomen/pelvis identifies collection, gas, bowel leak or urinary leak; cultures guide therapy.</li><li>Ureteric injury: CT urogram, cystoscopy/retrograde studies; urology specialist input.</li><li>Nerve entrapment: local anaesthetic nerve block can support the diagnosis when a clear nerve distribution is suspected.</li><li>Fluoroscopic/lymphangiographic evaluation is mentioned in the source only in the context of lymphangiography with embolisation for refractory chylous leak.</li></ul>
+<h3>D. Imaging</h3>
+<ul class="clinical-list"><li>Ultrasound/CT for lymphocele.</li><li>CT abdomen/pelvis for pelvic abscess, bowel leak or urinary leak.</li><li>CT urogram for suspected ureteric injury.</li><li>Radiotherapy planning imaging and IGRT (cone-beam CT, kV imaging, ultrasound or other systems according to machine and site) verify setup and target position; MR-Linac uses MRI for high soft-tissue contrast and online visualisation.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Imaging cannot replace clinical assessment or cultures/biochemistry; not every postoperative fluid collection is a lymphocele or abscess.</li></ul>
+<h3>E. Histopathology/cytology</h3>
+<ul class="clinical-list"><li>Not applicable to the complications and PK/RT topics in this module. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> No biopsy is described in the source for lymphocele, chylous ascites or abscess; fluid culture and biochemistry are used. Tissue diagnosis may be needed when recurrence is suspected, but this is not detailed in the source.</li></ul>
+<h3>F. Molecular/genetic testing</h3>
+<ul class="clinical-list"><li>Not applicable; no molecular or genetic tests are described in this module.</li></ul>
+<h3>G. Fetal investigations</h3>
+<ul class="clinical-list"><li>Not applicable. This is a gynaecological-oncology and perioperative module; no fetal monitoring is described.</li></ul>
+<h3>H. Monitoring/follow-up investigations</h3>
+<ul class="clinical-list"><li>Chylous leak: drain output, weight, electrolytes, albumin, lymphocyte count, nutritional status; consider TPN and specialist dietetic input for high output.</li><li>Lymphocele: clinical follow-up; renal function if ureteric compression; imaging if symptoms progress.</li><li>Pelvic abscess: response to antibiotics/drainage; cultures; repeat imaging if not improving.</li><li>Bricker conduit: urine output, renal function, electrolytes and stoma viability; monitor for metabolic acidosis.</li><li>Carboplatin: monitor myelosuppression, peripheral neuropathy, mucositis, nausea; not detailed in source beyond toxicity list.</li><li>GPS/mGPS: repeat CRP/albumin if prognostic re-assessment is intended; not specified in source.</li><li>Radiotherapy: monitor OAR toxicity and anatomy change (adaptive RT can be triggered by anatomical change); no schedule specified.</li></ul>
+<p>Data limitations: the source gives no reference ranges, imaging protocols, culture techniques or monitoring intervals.</p>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<h3>10.1 MAJOR PELVIC VASCULAR INJURY</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Sequence:</p>
+<ol class="clinical-list"><li>Announce the injury and call for senior surgical, anaesthetic and vascular assistance early (do not wait until after prolonged attempts at local control).</li><li>Apply direct pressure with a swab or atraumatic vascular sponge.</li><li>Avoid blind clamping: ureter, artery, vein and nerve may lie close together in the retroperitoneum; blind clamping can convert a repairable venous injury into a ureteric, arterial or nerve catastrophe.</li><li>Maintain exposure and obtain proximal and distal vascular control under direct vision when appropriate.</li><li>Activate major haemorrhage protocol where indicated: large-bore access, blood products, coagulation support, warming and calcium monitoring according to local protocol.</li><li>Identify the vessel and the size/type of injury; repair options include vascular suturing, patch repair or grafting by an experienced vascular surgeon.</li><li>Reassess distal perfusion, venous return, haemostasis and the possibility of associated ureteric or bowel injury.</li><li>Document the event and arrange surveillance for thrombosis, bleeding, limb ischaemia or venous obstruction.</li><li>IVC injury: pressure and controlled exposure are essential because of rapid life-threatening haemorrhage.</li><li>Delayed events (pseudoaneurysm, thrombosis, venous thromboembolism) require separate evaluation; not every postoperative vascular event is an intraoperative laceration.</li></ol>
+<h3>10.2 LYMPHOCELE</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Stepwise:</p>
+<ul class="clinical-list"><li>Small asymptomatic: observation and clinical follow-up.</li><li>Symptomatic or compressive: image-guided drainage may be appropriate.</li><li>Persistent or recurrent: catheter drainage with sclerotherapy, lymphatic embolisation or surgical fenestration in selected cases.</li><li>Infected: obtain cultures, give appropriate antibiotics and drain when clinically indicated.</li><li>Check renal function if ureteric compression is possible; image with ultrasound or CT to define size, site and relation to ureter/vessels and features of infection.</li><li>Exclude haematoma, urinoma, abscess, tumour recurrence and seroma.</li><li>Do not drain every postoperative fluid collection or every incidental small lymphocele.</li></ul>
+<h3>10.3 CHYLOUS ASCITES / CHYLOUS LEAK</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Stepwise:</p>
+<ol class="clinical-list"><li>Confirm: milky/opalescent fluid, especially after enteral fat; fluid triglyceride above approximately 200 mg/dL supports the diagnosis. Interpret with laboratory method and clinical picture; chylomicrons may be used where confirmation is needed.</li><li>Exclude dangerous mimics: infection, urine, pus and enteric leak.</li><li>Monitor output, weight, electrolytes, albumin, lymphocyte count and nutritional status.</li><li>Start a low-fat diet with medium-chain triglycerides (MCTs), because MCTs are absorbed predominantly into the portal circulation rather than intestinal lymphatics.</li><li>High-output or persistent leak: specialist dietetic input, an enteral nutrition strategy and sometimes total parenteral nutrition (TPN).</li><li>Octreotide may be considered in selected persistent cases; evidence and protocols vary.</li><li>Refractory leak: consider lymphangiography with embolisation or operative ligation of the leaking channel.</li><li>Caveats: the triglyceride threshold is a diagnostic clue, not an intervention threshold; do not delay resuscitation or nutritional support while waiting for a number in a clinically unwell patient; do not use a normal-fat diet for a chylous leak.</li></ol>
+<h3>10.4 PELVIC ABSCESS AND POSTOPERATIVE INFECTION</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Priorities:</p>
+<ol class="clinical-list"><li>Assess haemodynamic status and sepsis criteria immediately.</li><li>Send CBC, renal/liver profile, CRP, lactate if indicated and blood cultures.</li><li>Image with CT to identify collection, gas, bowel leak or urinary leak.</li><li>Start empiric intravenous (IV) antibiotics promptly in sepsis, then tailor to culture results, local resistance and source.</li><li>Source control is essential when there is a drainable collection, bowel leak, infected prosthesis or ongoing contamination.</li><li>Percutaneous drainage is often preferred for accessible collections.</li><li>Surgery is considered when percutaneous drainage is unsuitable or unsuccessful, there is generalised peritonitis, bowel injury/leak, necrotic tissue or uncontrolled sepsis.</li><li>Collection size as a memory aid only: below 2 cm may sometimes be treated with antibiotics alone; about 2-7 cm may be considered for antibiotics plus image-guided drainage; above 7 cm often requires drainage or operative consideration. Any size with sepsis or leak needs source control; size alone does not decide.</li><li>Do not delay antibiotics while waiting for imaging; do not treat a drainable abscess with antibiotics alone; consider urine, bowel, wound and vaginal cuff sources.</li></ol>
+<h3>10.5 NERVE, BOWEL AND URETERIC COMPLICATIONS</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Nerve injury:</p>
+<ul class="clinical-list"><li>Prevention: anatomical identification, careful dissection and avoiding blind energy application near the pelvic sidewall.</li><li>Persistent neuropathic pain: examination, pain mapping, consider nerve block or specialist referral.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Analgesia can be guided by neuropathic pain principles; the source does not give specific drug doses.</li></ul>
+<p>Bowel injury:</p>
+<ul class="clinical-list"><li>Recognise intraoperatively when possible; inspect carefully because thermal injury may declare late.</li><li>Management ranges from primary repair to resection/diversion depending on site, extent, tissue quality, contamination and patient condition.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Seek senior surgical involvement; the source does not specify operative techniques.</li></ul>
+<p>Ureteric injury:</p>
+<ul class="clinical-list"><li>Prevention: identify the ureter before ligation or division, especially in distorted anatomy; be aware of transection, ligation, devascularisation and thermal damage.</li><li>Suspect delayed injury with postoperative flank pain, fever, urinoma, ileus, rising creatinine or watery vaginal leakage; do not attribute all such presentations to urinary infection alone.</li><li>Investigate with CT urogram, cystoscopy/retrograde studies and specialist urology input.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Definitive management (stenting, repair or diversion) depends on injury type and is directed by urology/gynaecological oncology; the source does not give a specific algorithm.</li></ul>
+<h3>10.6 BRICKER ILEAL CONDUIT</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Construction principles:</p>
+<ol class="clinical-list"><li>Isolate a short segment of distal ileum, commonly around 15-20 cm; the notes cite approximately 15 cm from the ileocaecal valve (taken proximal to the valve); exact length/position determined by anatomy and surgical plan.</li><li>Restore bowel continuity with an ileo-ileal anastomosis.</li><li>Implant the ureters into the isolated ileal segment.</li><li>Bring the distal end to the abdominal wall as a stoma.</li><li>Fit an external appliance; there is no voluntary continence; urine drains continuously. Postoperative care:</li></ol>
+<ul class="clinical-list"><li>Monitor urine output, renal function, electrolytes and stoma viability.</li><li>Stoma nurse education and appliance fitting are essential.</li><li>Evaluate fever, flank pain, reduced conduit output or rising creatinine promptly (suggests obstruction or leak).</li><li>Monitor for early (leak, ileus, anastomotic leak, wound infection, stoma ischaemia/retraction, ureteroileal leak) and late (ureteroenteric stricture, hydronephrosis, recurrent infection, stones, parastomal hernia, stomal stenosis, renal function decline, metabolic acidosis) complications.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Manage metabolic acidosis and renal function decline in consultation with renal/urology services; the source does not give specific bicarbonate dosing.</li></ul>
+<h3>10.7 ERAS AND PREOPERATIVE FASTING</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> ERAS pathway elements:</p>
+<ul class="clinical-list"><li>Preoperative counselling, nutrition optimisation, multimodal analgesia, minimally invasive surgery where appropriate, normothermia, early mobilisation, early feeding and avoidance of unnecessary tubes/drains.</li><li>Fasting (appropriately selected elective adults): clear fluids generally until 2 hours before anaesthesia; light meal or non-human milk generally at least 6 hours; fatty/fried/meat-containing meal may require 8 hours or longer.</li><li>Local anaesthetic department policy governs exact schedule.</li><li>Exceptions: delayed gastric emptying, bowel obstruction, significant reflux/aspiration risk, pregnancy in some circumstances, emergency surgery and other high-risk conditions - individualise.</li><li>Carbohydrate drinks: may be used in selected ERAS pathways, but assess diabetes, gastroparesis and aspiration risk.</li><li>Normothermia: active warming and temperature monitoring; operating-room temperature of at least about 21 degrees C is a practical reminder in the notes.</li><li>ERAS is not just shorter fasting; it includes fluid management, opioid-sparing analgesia, hypothermia prevention, mobilisation and nutrition.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Clear-fluid fasting should never be applied blindly to a patient with bowel obstruction or high aspiration risk; involve anaesthesia.</li></ul>
+<h3>10.8 GLASGOW PROGNOSTIC SCORE (GPS) AND mGPS</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Measurement and interpretation:</p>
+<ul class="clinical-list"><li>Measure CRP and serum albumin.</li><li>Apply the conventional GPS or mGPS exactly as asked:</li><li>Conventional: score 0 = CRP &lt;=10 mg/L and albumin &gt;=35 g/L; score 1 = one abnormality; score 2 = CRP &gt;10 mg/L and albumin &lt;35 g/L.</li><li>mGPS: score 0 = CRP &lt;=10 mg/L irrespective of albumin; score 1 = CRP &gt;10 mg/L and albumin &gt;=35 g/L; score 2 = CRP &gt;10 mg/L and albumin &lt;35 g/L.</li><li>Key trap: isolated low albumin with normal CRP is conventional GPS 1 but mGPS 0.</li><li>GPS is a marker of systemic inflammation and nutritional/inflammatory burden and a prognostic score in some oncology settings; it is not a stand-alone diagnosis and does not replace tumour staging.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The source gives no GPS-directed treatment; management remains oncological and nutritional as clinically indicated.</li></ul>
+<h3>10.9 PHARMACOKINETICS, PHARMACODYNAMICS AND CARBOPLATIN DOSING</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Principles:</p>
+<ul class="clinical-list"><li>Define PK (Cmax, Tmax, AUC, clearance, half-life, volume of distribution) and PD (target interaction, dose-response, efficacy, toxicity).</li><li>Carboplatin: choose target AUC according to regimen/clinical context; use accepted measured or estimated GFR in mL/min; calculate dose in mg = target AUC x (GFR + 25).</li><li>The 25 represents non-renal clearance. The dose is in mg, not mg/m2.</li><li>Apply institutional GFR method, dose cap policy and renal-function rules; do not substitute an unverified creatinine estimate or manually apply an arbitrary BSA dose.</li><li>Worked example (from source MCQ): target AUC 5, GFR 60 mL/min -&gt; dose = 5 x (60 + 25) = 5 x 85 = 425 mg.</li><li>AUC is exposure over time, not Cmax; two patients can receive different mg doses for the same target AUC because renal clearance differs.</li><li>Targeted agents (monoclonal antibodies and small-molecule agents) have different PK profiles; toxicities may be immune-mediated, infusion-related, target-related or off-target; not all adverse effects are dose-independent; renal/hepatic dysfunction can alter exposure.</li><li>Treatment terms: induction, neoadjuvant, adjuvant, consolidation, intensification, concurrent chemoradiation (given during radiotherapy to radiosensitise tumour cells and improve local control when evidence supports it).</li><li>Cytotoxic toxicity: peripheral neuropathy (taxanes, platinum), myelosuppression, mucositis, nausea and organ-specific toxicity.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Before each cycle, review renal function using the accepted method, blood counts and toxicity; dose delays/reductions follow institutional protocols (not specified in the source).</li></ul>
+<h3>10.10 MODERN RADIOTHERAPY</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Techniques and management role:</p>
+<ul class="clinical-list"><li>IMRT: multiple beamlets of varying intensity shape dose around the target and reduce dose to OARs (bowel, bladder, rectum, kidneys, bone marrow); can reduce toxicity compared with less conformal techniques in suitable settings.</li><li>SIB: higher dose per fraction to a selected subvolume while lower dose to broader target in the same fractions; planned into the IMRT/VMAT dose distribution, not a separate sequential boost.</li><li>IGRT: imaging at or near each treatment session verifies patient setup and target position using cone-beam CT, kV imaging, ultrasound or other systems; reduces geometric uncertainty but does not eliminate the need for good planning and immobilisation.</li><li>Adaptive RT: re-plan or modify treatment when anatomy changes (tumour regression, bladder/rectal filling, weight loss, organ movement); online during the session or offline between sessions.</li><li>SBRT/SABR: high dose per fraction in a small number of fractions with high geometric precision; requires careful immobilisation, image guidance and motion management; used for selected oligometastatic, recurrent or small-volume targets; not appropriate for every pelvic tumour or organ-at-risk geometry.</li><li>MR-Linac: MRI plus linear accelerator; high soft-tissue contrast and online visualisation of target and nearby organs; supports online adaptive replanning and gating/tracking in selected cases; specialised platform; does not make every treatment automatically more effective, and planning/OAR constraints still apply.</li><li>All techniques depend on good planning, immobilisation and OAR constraints.</li></ul>
+<h3>10.11 EMERGENCY, ESCALATION AND REFERRAL</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Major vascular injury: announce and call for senior surgical, anaesthetic and vascular help early; activate major haemorrhage protocol.</li><li>Pelvic abscess with sepsis: start empiric IV antibiotics promptly; source control (image-guided drainage or surgery) for drainable collection, leak or uncontrolled sepsis.</li><li>Chylous leak with high output or malnutrition: escalate to dietitian, enteral nutrition/TPN, and consider octreotide/lymphangiography/operative ligation if persistent; do not delay resuscitation.</li><li>Ureteric injury: involve urology; investigate promptly.</li><li>Nerve entrapment: consider local anaesthetic block, physiotherapy/neuropathic medication, specialist pain/peripheral nerve referral if refractory.</li><li>SBRT and MR-Linac: require specialist radiotherapy planning and selection; not universal.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> There are no maternal/fetal drug safety recommendations in this source; pregnancy is specifically listed as a circumstance that may require individualised fasting/aspiration-risk assessment.</li></ul>
+<h3>10.12 Complications and prognosis</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Complications and prognostic issues by topic:</p>
+<h3>A. Major vascular injury</h3>
+<ul class="clinical-list"><li>Immediate: life-threatening haemorrhage, especially IVC injury; haemodynamic instability.</li><li>External iliac vein: major blood loss, postoperative venous thrombosis or limb swelling.</li><li>Arterial: limb ischaemia, pseudoaneurysm, delayed haemorrhage.</li><li>Iatrogenic from blind clamping: ureteric, arterial or nerve injury.</li><li>Delayed: pseudoaneurysm, thrombosis, venous thromboembolism, limb ischaemia, venous obstruction.</li><li>Prognosis depends on prompt control, vessel injured, associated injuries and definitive vascular repair by an experienced vascular surgeon. No survival figures are given in the source.</li></ul>
+<h3>B. Lymphocele</h3>
+<ul class="clinical-list"><li>Most are asymptomatic and resolve without intervention.</li><li>Symptomatic/compressive: hydronephrosis from ureteric compression; unilateral leg swelling or thrombosis from iliac vein compression; pelvic pain/pressure.</li><li>Infected: fever, leukocytosis, abscess formation; requires cultures, antibiotics and drainage.</li><li>Persistent/recurrent collections may need sclerotherapy, lymphatic embolisation or surgical fenestration.</li><li>The differential (haematoma, urinoma, abscess, recurrence, seroma) must be excluded because management differs.</li></ul>
+<h3>C. Chylous ascites/chylous leak</h3>
+<ul class="clinical-list"><li>Persistent high-output leak causes abdominal distension, pain, poor oral intake, nutritional depletion, protein loss, lymphocyte depletion and electrolyte disturbance.</li><li>Refractory cases may require TPN, octreotide, lymphangiography with embolisation or operative ligation.</li><li>Iatrogenic harm if resuscitation/nutrition is delayed while awaiting a triglyceride result, if a chylous leak is treated with a normal-fat diet, or if an enteric/urinary leak is missed because fluid looked milky.</li></ul>
+<h3>D. Pelvic abscess and postoperative infection</h3>
+<ul class="clinical-list"><li>Sepsis, generalised peritonitis, bowel injury/leak, urinary leak, necrotic tissue and uncontrolled sepsis may require surgery.</li><li>Inadequate source control (antibiotics alone for a drainable collection) risks persistent sepsis and recurrence.</li><li>Immunocompromised or recently operated patients may have sepsis without dramatic local signs.</li><li>Prognosis depends on early antibiotics, source control and host factors; no mortality figures are provided.</li></ul>
+<h3>E. Nerve, bowel and ureteric injury</h3>
+<ul class="clinical-list"><li>Nerve: burning pain, dysaesthesia, numbness, radiating pain, persistent neuropathic pain; may require block or specialist referral.</li><li>Bowel: recognised/unrecognised injury, delayed thermal injury, enteric leak, peritonitis, ileus, sepsis; repair to resection/diversion based on severity.</li><li>Ureter: transection, ligation, devascularisation or thermal damage can lead to urinoma, hydronephrosis, renal impairment/delayed diagnosis; a watery vaginal leak after pelvic surgery is a ureteric injury until proved otherwise.</li></ul>
+<h3>F. Bricker ileal conduit</h3>
+<ul class="clinical-list"><li>Early: urine leak, ileus, bowel anastomotic leak, wound infection, stoma ischaemia/retraction, ureteroileal leak.</li><li>Late: ureteroenteric stricture, hydronephrosis, recurrent infection, stones, parastomal hernia, stomal stenosis, renal function decline, metabolic acidosis.</li><li>The conduit is incontinent; patients need lifelong appliance care, stoma education and renal/electrolyte/metabolic surveillance.</li></ul>
+<h3>G. ERAS</h3>
+<ul class="clinical-list"><li>Potential harm if routine fasting or clear fluids are applied to a patient with bowel obstruction, delayed gastric emptying or high aspiration risk; aspiration risk overrides the standard schedule.</li><li>When correctly applied, ERAS reduces surgical stress, complications and length of stay.</li></ul>
+<h3>H. GPS/mGPS</h3>
+<ul class="clinical-list"><li>Elevated scores reflect greater systemic inflammation/nutritional burden and are prognostic in some oncology settings; the source does not give hazard ratios or survival estimates.</li><li>Misclassification can occur if the wrong version is used (isolated low albumin with normal CRP).</li></ul>
+<h3>I. Carboplatin and systemic therapy</h3>
+<ul class="clinical-list"><li>Under- or overexposure from arbitrary BSA dosing or unvalidated creatinine estimates can cause severe myelosuppression or subtherapeutic exposure.</li><li>Cytotoxic toxicities: peripheral neuropathy (taxanes, platinum), myelosuppression, mucositis, nausea, organ-specific toxicity.</li><li>Targeted agents: immune-mediated, infusion-related, target-related and off-target toxicities.</li><li>Renal/hepatic dysfunction alters exposure.</li></ul>
+<h3>J. Radiotherapy</h3>
+<ul class="clinical-list"><li>OAR toxicity involving bowel, bladder, rectum, kidneys and bone marrow; IMRT can reduce toxicity compared with less conformal techniques in suitable settings.</li><li>SBRT requires high precision; inappropriate selection can expose large volumes or critical OARs to high dose per fraction.</li><li>IGRT reduces geometric uncertainty but does not eliminate the need for planning and immobilisation.</li><li>MR-Linac is not automatically superior; planning and OAR constraints still apply.</li></ul>
+<p>Data limitation: the source provides no complication rates, mortality, recurrence or survival statistics.</p>
+<h3>10.13 Follow-up and counselling</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Follow-up and counselling points per topic:</p>
+<h3>A. Vascular injury</h3>
+<ul class="clinical-list"><li>Document the event; arrange surveillance for thrombosis, bleeding, limb ischaemia or venous obstruction.</li><li>Reassess distal perfusion and associated ureteric/bowel injury.</li><li>Delayed pseudoaneurysm, thrombosis and venous thromboembolism require separate evaluation.</li></ul>
+<h3>B. Lymphocele</h3>
+<ul class="clinical-list"><li>Small asymptomatic: observation with clinical follow-up.</li><li>After drainage: monitor for persistence/recurrence; infected collections need culture-directed antibiotics and drainage.</li><li>Check renal function if ureteric compression is possible; be alert to hydronephrosis and leg swelling/thrombosis.</li></ul>
+<h3>C. Chylous ascites</h3>
+<ul class="clinical-list"><li>Monitor drain output, weight, electrolytes, albumin, lymphocyte count and nutritional status.</li><li>Continue low-fat MCT diet; specialist dietetic input for high-output/persistent cases; TPN sometimes needed.</li><li>Reassess for refractory leak (lymphangiography/embolisation/operative ligation).</li><li>Warn not to delay resuscitation for a triglyceride result.</li></ul>
+<h3>D. Pelvic abscess</h3>
+<ul class="clinical-list"><li>Tailor antibiotics to cultures, local resistance and source; ensure source control.</li><li>Reassess clinical response; consider repeat imaging if persistent sepsis.</li><li>Beware overlooked bowel or urinary leak.</li></ul>
+<h3>E. Nerve, bowel and ureteric injury</h3>
+<ul class="clinical-list"><li>Nerve: avoid blind energy near the pelvic sidewall; assess persistent neuropathic pain, map pain, consider nerve block and specialist referral.</li><li>Bowel: recognise intraoperatively, inspect for thermal injury; follow postoperative recovery; investigate unexpected ileus/sepsis.</li><li>Ureter: if watery vaginal leak, flank pain, fever, urinoma, ileus or rising creatinine, investigate promptly (CT urogram, cystoscopy/retrograde, urology input).</li></ul>
+<h3>F. Bricker ileal conduit</h3>
+<ul class="clinical-list"><li>Lifelong monitoring of urine output, renal function, electrolytes and stoma viability; watch for metabolic acidosis.</li><li>Stoma nurse education and appliance fitting are essential before discharge.</li><li>Red flags: fever, flank pain, reduced conduit output or rising creatinine require prompt evaluation for obstruction or leak.</li><li>Counsel that there is no voluntary continence and urine drains continuously into an external appliance.</li></ul>
+<h3>G. ERAS</h3>
+<ul class="clinical-list"><li>Preoperative counselling, nutrition optimisation, carbohydrate drinks only after assessing diabetes/gastroparesis/aspiration risk.</li><li>Postoperative early mobilisation and early feeding; avoid unnecessary tubes/drains.</li><li>Follow local anaesthetic fasting policy; individualise for high-risk patients.</li></ul>
+<h3>H. GPS/mGPS</h3>
+<ul class="clinical-list"><li>No specific follow-up schedule is given; if used, clearly state which version is being applied and repeat CRP/albumin consistently.</li><li>Explain that GPS is a prognostic/inflammatory marker, not a diagnosis or a substitute for staging.</li></ul>
+<h3>I. Carboplatin/PK-PD</h3>
+<ul class="clinical-list"><li>Use institutional GFR method, dose caps and renal-function rules before each dose.</li><li>Monitor for myelosuppression, neuropathy, mucositis, nausea and organ toxicity; involve renal/pharmacy teams when renal or hepatic dysfunction is present.</li><li>Counsel patients on neuropathy symptoms, fever/infection risk and hydration; targeted agents have distinct immune/infusion toxicities.</li></ul>
+<h3>J. Modern radiotherapy</h3>
+<ul class="clinical-list"><li>Planning, immobilisation and OAR constraints remain essential; IGRT verifies position; adaptive RT may be triggered by anatomical change.</li><li>SBRT is reserved for selected targets; counsel about high dose per fraction and precision requirements.</li><li>MR-Linac adds MRI guidance and online adaptation in selected cases; do not promise automatic superiority.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The source does not provide a fixed follow-up interval or duration for any of these entities. Postoperative and oncological surveillance intervals should be set by local protocols and current disease-specific guidelines. No contraception, pregnancy or fertility counselling is specified in this source; patients with a Bricker conduit or after major gynae-oncology surgery need individualised psychosexual, stoma and fertility counselling where relevant.</p>
+<h3>10.14 High-yield revision, rapid recall and MCQs</h3>
+<h3>10.15 Must-know values and formulas</h3>
+<ul class="clinical-list"><li>Lymphocele: common after pelvic/para-aortic lymphadenectomy; small asymptomatic = observe.</li><li>Chylous ascites: fluid triglyceride above approximately 200 mg/dL; milky/opalescent fluid; MCTs absorbed into portal circulation; octreotide selected persistent cases; refractory -&gt; lymphangiography/embolisation or operative ligation.</li><li>Pelvic abscess size bands (memory aid only): &lt;2 cm antibiotics alone may sometimes suffice; 2-7 cm antibiotics + image-guided drainage may be considered; &gt;7 cm drainage or operative consideration often needed; any size with sepsis/leak needs source control.</li><li>Bricker conduit: distal ileum 15-20 cm, roughly 15 cm from ileocaecal valve; ileo-ileal anastomosis; ureters implanted; incontinent stoma; late metabolic acidosis.</li><li>ERAS fasting in suitable elective adults: clear fluids until 2 hours before anaesthesia; light meal or non-human milk at least 6 hours; fatty/fried/meat meal 8 hours or longer. OR temperature reminder &gt;= about 21 degrees C.</li><li>GPS: CRP cutoff 10 mg/L; albumin cutoff 35 g/L. Low albumin alone = conventional GPS 1, mGPS 0.</li><li>Calvert: carboplatin dose (mg) = target AUC x (GFR + 25). The 25 = non-renal clearance. Dose in mg, not mg/m2. Example AUC 5, GFR 60 -&gt; 425 mg.</li><li>AUC = exposure over time; not Cmax.</li><li>RT: SIB = same fractions, not sequential boost; IGRT verifies position; adaptive RT re-plans; SBRT = high dose/fraction, few fractions; MR-Linac = MRI + linac, online adaptation in selected cases.</li></ul>
+<h3>10.16 Quick comparison tables</h3>
+<h3>Table 15A: Vascular injury management sequence</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+--------------------------------------------------------------------+
+| Step                 | Action                                                             |
++----------------------+--------------------------------------------------------------------+
+| Call for help        | Senior surgeon, anaesthetist and vascular surgeon early            |
+| Temporary control    | Direct pressure with swab or atraumatic vascular sponge            |
+| Exposure             | Proximal and distal control under direct vision                    |
+| Resuscitation        | Major haemorrhage protocol, blood products, warming, calcium       |
+| Definitive repair    | Suture, patch or graft by an experienced vascular surgeon          |
+| Reassess             | Distal perfusion, haemostasis, ureter and bowel                    |
++----------------------+--------------------------------------------------------------------+</pre>
+<h3>Table 15B: Lymphocele, chylous, abscess at a glance</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------------+----------------------------------------+---------------------------------------------+
+| Entity                            | Diagnostic clue                        | Key management principle                    |
++-----------------------------------+----------------------------------------+---------------------------------------------+
+| Lymphocele                        | Fluid after nodal surgery; US/CT       | Observe if small/asymptomatic; drain if     |
+|                                   |                                        | symptomatic/compressive; cultures if infected|
++-----------------------------------+----------------------------------------+---------------------------------------------+
+| Chylous ascites                   | Milky fluid; TG &gt;~200 mg/dL            | MCT low-fat diet; escalate nutrition;       |
+|                                   |                                        | octreotide/lymphangiography if refractory   |
++-----------------------------------+----------------------------------------+---------------------------------------------+
+| Pelvic abscess                    | Fever, sepsis, CT collection           | Empiric IV antibiotics + source control     |
++-----------------------------------+----------------------------------------+---------------------------------------------+</pre>
+<h3>Table 15C: GPS vs mGPS</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------+--------------------------------------------+--------------------------------------------+
+| Clinical scenario             | Conventional GPS                           | mGPS                                        |
++-------------------------------+--------------------------------------------+--------------------------------------------+
+| CRP &lt;=10, albumin &gt;=35        | 0                                          | 0                                           |
+| CRP &lt;=10, albumin &lt;35         | 1                                          | 0                                           |
+| CRP &gt;10, albumin &gt;=35         | 1                                          | 1                                           |
+| CRP &gt;10, albumin &lt;35          | 2                                          | 2                                           |
++-------------------------------+--------------------------------------------+--------------------------------------------+</pre>
+<h3>Table 15D: RT techniques</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+--------------------------------------+-----------------------------------------------+
+| Technique            | What it does                         | What it does NOT do                           |
++----------------------+--------------------------------------+-----------------------------------------------+
+| IMRT                 | Modulates beamlet intensity to shape | Does not replace IGRT/adaptive replanning     |
+|                      | dose and spare OARs                  |                                               |
+| SIB                  | Higher dose/fraction to subvolume in | Not a separate sequential boost               |
+|                      | same fractions                       |                                               |
+| IGRT                 | Verifies setup/target position       | Not a re-planning technique                   |
+| Adaptive RT          | Re-plans when anatomy changes        | Not the same as IGRT                          |
+| SBRT/SABR            | High dose/fraction, few fractions    | Not for every pelvic tumour                   |
+| MR-Linac             | MRI guidance + online adaptation     | Not automatically superior; OAR constraints   |
+|                      |                                      | still apply                                   |
++----------------------+--------------------------------------+-----------------------------------------------+</pre>
+<h3>10.17 Golden rules and pearls (all)</h3>
+<ol class="clinical-list"><li>Major bleeding: direct pressure, call for vascular help, controlled exposure and proximal/distal control.</li><li>Avoid blind clamping in the retroperitoneum.</li><li>IVC injury can cause rapid life-threatening haemorrhage.</li><li>Lymphocele: postoperative lymphatic collection; treat only if symptomatic, compressive, infected or persistent.</li><li>A lymphocele can cause hydronephrosis or iliac vein compression.</li><li>Chylous ascites: milky fluid; triglyceride above about 200 mg/dL is a diagnostic clue.</li><li>MCTs are absorbed into the portal circulation, bypassing intestinal lymphatics.</li><li>The triglyceride threshold is not an intervention threshold.</li><li>Pelvic abscess: antibiotics plus source control; size alone does not dictate management.</li><li>The 2 cm and 7 cm abscess bands are memory aids, not universal rules.</li><li>A watery vaginal leak after pelvic surgery suggests ureteric injury.</li><li>Thermal bowel injury may present late.</li><li>Bricker conduit: isolated distal ileal segment with ileo-ileal continuity and a stoma appliance.</li><li>The Bricker conduit is incontinent and can cause metabolic acidosis.</li><li>ERAS fasting: clear fluids 2 hours, light meal 6 hours in suitable elective patients.</li><li>ERAS is a whole pathway, not merely short fasting.</li><li>GPS and mGPS use CRP and albumin but handle isolated low albumin differently.</li><li>Low albumin alone: GPS 1, mGPS 0.</li><li>Carboplatin dose (mg) = target AUC x (GFR + 25).</li><li>The Calvert dose is in mg, not mg/m2.</li><li>IMRT modulates dose intensity around the target.</li><li>SIB boosts a subvolume in the same fractions.</li><li>IGRT verifies position; adaptive RT changes the plan.</li><li>SBRT is precise high-dose treatment; MR-Linac adds MRI guidance.</li></ol>
+<h3>10.18 Examiner traps (all)</h3>
+<ul class="clinical-list"><li>Blind clamping in a pelvic haematoma.</li><li>Draining every asymptomatic lymphocele; missing hydronephrosis from ureteric compression; treating an infected collection without cultures or drainage.</li><li>Treating cloudy drain fluid as chylous without excluding leak or infection; waiting for triglyceride before resuscitating; using normal-fat diet; missing enteric/urinary leak.</li><li>Using abscess size as the sole management criterion; delaying antibiotics for imaging; treating a drainable abscess with antibiotics alone.</li><li>Missing a ureteric injury after a watery vaginal leak; attributing flank pain and fever to infection alone.</li><li>Calling the Bricker conduit continent or claiming normal voiding.</li><li>Using blind energy near the pelvic sidewall; ignoring delayed thermal bowel injury.</li><li>Applying routine fasting rules to an obstructed or high-risk patient; calling ERAS merely a short fast.</li><li>Mixing conventional GPS with mGPS; giving mGPS 1 for isolated low albumin with normal CRP; using GPS as a substitute for staging.</li><li>Dosing carboplatin in mg/m2 or by unvalidated creatinine estimate; confusing AUC with Cmax.</li><li>Confusing SIB with a sequential boost; treating IGRT as adaptive replanning; offering SBRT to every pelvic tumour; assuming MR-Linac guarantees better outcomes or removes OAR constraints.</li></ul>
+<h3>10.19 Rapid-recall flashcards (source)</h3>
+<ol class="clinical-list"><li>Q: Immediate first step in a major pelvic vascular injury? A: Announce injury, call for senior surgical/anaesthetic/vascular help, apply direct pressure with swab or atraumatic vascular sponge; avoid blind clamping.</li><li>Q: Why is blind clamping dangerous in the retroperitoneum? A: Ureter, iliac artery, iliac vein and nerves lie close together; blind clamping can cause ureteric, arterial or venous injury. Obtain controlled proximal/distal exposure.</li><li>Q: When does a lymphocele need intervention? A: When symptomatic, enlarging, compressive, infected or persistent; small asymptomatic collections are observed.</li><li>Q: What fluid triglyceride supports chylous ascites? A: Above approximately 200 mg/dL (interpret with laboratory method and clinical picture); a clue, not an intervention threshold.</li><li>Q: Why MCTs in chylous ascites? A: Absorbed predominantly into portal circulation rather than intestinal lymphatics, reducing chylous flow.</li><li>Q: Management priorities in pelvic abscess? A: Prompt empiric IV antibiotics in sepsis, then culture-directed therapy, plus source control by image-guided drainage or surgery for drainable collection, leak or uncontrolled sepsis.</li><li>Q: Which nerves are injured after lower pelvic surgery and what symptoms? A: Genitofemoral, ilioinguinal and iliohypogastric; burning pain, dysaesthesia, numbness or radiating pain over groin, labia, suprapubic area or upper medial thigh.</li><li>Q: Basic construction of a Bricker ileal conduit? A: 15-20 cm distal ileal segment isolated, bowel continuity restored by ileo-ileal anastomosis, ureters implanted, distal end forms incontinent stoma.</li><li>Q: Typical ERAS fasting intervals for elective adults? A: Clear fluids until 2 h before anaesthesia; light meal/non-human milk at least 6 h; fatty/fried/meat meals 8 h or longer; individualise high-risk patients.</li><li>Q: How does conventional GPS differ from mGPS when CRP is normal and albumin low? A: Conventional GPS scores 1 (one abnormality); mGPS scores 0 because albumin is ignored when CRP &lt;=10 mg/L.</li><li>Q: Write the Calvert formula. A: Carboplatin dose (mg) = target AUC x (GFR + 25); use accepted GFR method and institutional rules; dose in mg not mg/m2.</li><li>Q: What does AUC represent and how does it differ from Cmax? A: AUC is the area under the concentration-time curve (systemic exposure over time); Cmax is maximum plasma concentration.</li><li>Q: Difference between IMRT and SIB? A: IMRT uses multiple beamlets of varying intensity to shape dose; SIB delivers higher dose per fraction to a selected subvolume within the same IMRT/VMAT fractions, not as a sequential boost.</li><li>Q: What does IGRT do and not do? A: Verifies patient setup and target position at/near each treatment (cone-beam CT, kV, ultrasound or other); reduces geometric uncertainty but does not replace good planning and immobilisation.</li><li>Q: Role of SBRT and MR-Linac? A: SBRT delivers high dose per fraction in few fractions with high precision for selected oligometastatic, recurrent or small-volume targets. MR-Linac adds MRI guidance and online adaptive replanning in selected cases.</li></ol>
+<h3>10.20 MCQs with answers (source)</h3>
+<ol class="clinical-list"><li>Sudden profuse retroperitoneal bleed during pelvic lymphadenectomy. Immediate action? B. Apply direct pressure, call for senior and vascular help, obtain controlled proximal/distal exposure. (Blind clamping risks ureteric/arterial/nerve injury.)</li><li>5 cm pelvic collection after lymphadenectomy, afebrile, asymptomatic, normal renal function. Initial management? B. Observation with clinical follow-up. (Intervene only if symptomatic, enlarging, compressive, infected or persistent.)</li><li>Postoperative drain produces milky fluid. Best supportive finding? A. Fluid triglyceride above about 200 mg/dL. (Fluid creatinine equal to serum suggests urinoma; bilirubin suggests biliary leak.)</li><li>Septic patient with 4 cm pelvic abscess. Best management principle? B. Antibiotics plus source control, with image-guided drainage if accessible. (2 cm/7 cm bands are memory aids.)</li><li>True of Bricker ileal conduit? B. Isolated distal ileal segment with ureters implanted and external stoma appliance. (No voluntary continence; not sigmoid; not permanent nephrostomies.)</li><li>Standard ERAS clear-fluid fasting interval in elective adult with no aspiration risk? A. 2 hours.</li><li>CRP 5 mg/L, albumin 30 g/L. Conventional GPS and mGPS? B. GPS 1, mGPS 0.</li><li>Calvert dose for target AUC 5, GFR 60 mL/min? B. 425 mg. (5 x 85 = 425 mg.)</li><li>Technique delivering higher dose per fraction to selected subvolume during same treatment fractions? B. Simultaneous integrated boost (SIB).</li><li>True about MR-Linac? B. Integrates MRI with a linear accelerator and can support online adaptive replanning. (Does not eliminate OAR constraints; not brachytherapy; uses imaging.)</li></ol>
+<h3>10.21 Data limitations of this rebuild</h3>
+<ul class="clinical-list"><li>The source does not give incidence, prevalence, complication rates, survival data, drug doses other than the Calvert formula/target AUC concept, or follow-up intervals; no figures can therefore be quoted.</li><li>The source is a handwritten revision text; current ERAS, antibiotic, oncology and radiotherapy guidelines should be verified independently before clinical use.</li></ul>
+<h3>END OF MODULE 22</h3>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<h4>Flowchart 1: Major pelvic vascular injury</h4>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------------------------------+
+| Sudden major pelvic haemorrhage during gynae-oncology surgery    |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| ANNOUNCE injury; CALL senior surgeon, anaesthetist and vascular  |
+| surgeon EARLY                                                    |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| APPLY DIRECT PRESSURE with swab or atraumatic vascular sponge    |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Do NOT clamp blindly in the retroperitoneum (ureter, artery,     |
+| vein and nerve lie close together)                               |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Maintain exposure; obtain controlled PROXIMAL and DISTAL         |
+| vascular control under direct vision                             |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Haemodynamically unstable / ongoing major bleeding?              |
++-----------------+-------------------------------+-----------------+
+                  | YES                           | NO
+                  v                               v
++-----------------------------------+   +-------------------------------------+
+| Activate MASSIVE HAEMORRHAGE      |   | Identify vessel and size/type of    |
+| PROTOCOL: large-bore access,      |   | injury; controlled repair           |
+| blood products, coagulation       |   +------------------+------------------+
+| support, warming, calcium         |                      |
+| monitoring per local protocol     |                      |
++-----------------+-----------------+                      |
+                  |                                        |
+                  +------------------+---------------------+
+                                     |
+                                     v
++------------------------------------------------------------------+
+| DEFINITIVE REPAIR by experienced vascular surgeon: suture, patch |
+| repair or graft                                                  |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| REASSESS distal perfusion, venous return, haemostasis AND check  |
+| for associated ureteric or bowel injury                          |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Document; surveillance for thrombosis, bleeding, limb ischaemia  |
+| or venous obstruction. Delayed pseudoaneurysm/thrombosis/VTE     |
+| needs separate evaluation.                                       |
++------------------------------------------------------------------+</pre>
+<h4>Flowchart 2: Postoperative pelvic fluid collection / lymphocele</h4>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------------------------------+
+| Fluid collection after pelvic or para-aortic lymphadenectomy     |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Ultrasound or CT: size, site, relation to ureter/vessels, signs  |
+| of infection; check renal function if ureteric compression       |
+| possible; exclude haematoma, urinoma, abscess, recurrence, seroma|
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Small AND asymptomatic?                                          |
++-----------------+-------------------------------+-----------------+
+                  | YES                           | NO
+                  v                               v
++-----------------------------------+   +-------------------------------------+
+| OBSERVE with clinical follow-up   |   | Symptomatic / enlarging / compressive|
++-----------------------------------+   +------------------+------------------+
+                                                       |
+                          +----------------------------+----------------------------+
+                          |                                                         |
+                          v                                                         v
+                +---------------------------+                  +------------------------------+
+                | Infected? (fever,         |                  | Image-guided percutaneous    |
+                | leukocytosis, rim          |                  | drainage                     |
+                | enhancement/inflammatory)  |                  +--------------+---------------+
+                +-------------+-------------+                                 |
+                              | YES                                             v
+                              v                                 +------------------------------+
+                +---------------------------+                   | Persistent or recurrent?      |
+                | Cultures; appropriate     |                   +------+------------------+----+
+                | antibiotics; drain when   |                          | YES              | NO
+                | clinically indicated      |                          v                  v
+                +---------------------------+              +--------------------------+  +------------------+
+                                                             | Catheter drainage with   |  | Continue follow-up|
+                                                             | sclerotherapy, lymphatic |  | and reassess     |
+                                                             | embolisation or surgical |  +------------------+
+                                                             | fenestration (selected)  |
+                                                             +--------------------------+</pre>
+<h4>Flowchart 3: Chylous ascites / chylous leak</h4>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------------------------------+
+| Milky or opalescent drain fluid / ascites (especially after      |
+| enteral fat)                                                     |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Confirm: fluid triglyceride above about 200 mg/dL (interpret with|
+| laboratory method and clinical picture; chylomicrons if needed)  |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Exclude mimics: infection, urine, pus, enteric leak              |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Monitor output, weight, electrolytes, albumin, lymphocyte count  |
+| and nutritional status                                           |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Start LOW-FAT diet with MEDIUM-CHAIN TRIGLYCERIDES (MCTs; absorbed|
+| into portal circulation, bypassing intestinal lymphatics)        |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| High-output or persistent leak?                                  |
++-----------------+-------------------------------+-----------------+
+                  | NO                            | YES
+                  v                               v
++-----------------------------------+   +-------------------------------------+
+| Continue monitoring and diet;     |   | Specialist dietetic input; enteral  |
+| do not delay resuscitation while  |   | nutrition strategy; sometimes TPN   |
+| awaiting a number                 |   +------------------+------------------+
++-----------------------------------+                      |
+                                                           v
+                                             +------------------------------+
+                                             | Still persistent/refractory? |
+                                             +------+---------------+-------+
+                                                    | YES           | NO
+                                                    v               v
+                                    +--------------------------+  +------------------+
+                                    | Consider octreotide in   |  | Continue diet and|
+                                    | selected persistent cases|  | monitoring       |
+                                    | (evidence/protocols vary)|  +------------------+
+                                    +-------------+------------+
+                                                  |
+                                                  v
+                                    +--------------------------+
+                                    | Refractory leak:         |
+                                    | lymphangiography with    |
+                                    | embolisation OR operative|
+                                    | ligation of leaking      |
+                                    | channel                  |
+                                    +--------------------------+</pre>
+<h4>Flowchart 4: Pelvic abscess / postoperative sepsis</h4>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------------------------------+
+| Suspected pelvic abscess / postoperative sepsis                   |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Immediate haemodynamic assessment and sepsis criteria             |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| CBC, renal/liver profile, CRP, lactate if indicated, blood       |
+| cultures; CT abdomen/pelvis for collection, gas, bowel/urinary   |
+| leak; consider sources: urine, bowel, wound, vaginal cuff        |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Sepsis? -&gt; start EMPIRIC IV ANTIBIOTICS PROMPTLY (do not delay    |
+| for imaging); tailor to cultures, local resistance and source    |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Drainable collection, bowel leak, infected prosthesis or ongoing |
+| contamination?                                                   |
++-----------------+-------------------------------+-----------------+
+                  | YES                           | NO
+                  v                               v
++-----------------------------------+   +-------------------------------------+
+| SOURCE CONTROL needed:            |   | Antibiotics according to cultures   |
+| accessible collection -&gt; image-   |   | and source; reassess clinically     |
+| guided percutaneous drainage;     |   +-------------------------------------+
+| surgery if drainage unsuitable/   |
+| unsuccessful, generalised         |
+| peritonitis, bowel injury/leak,   |
+| necrotic tissue or uncontrolled   |
+| sepsis                            |
++-----------------+-----------------+
+                  |
+                  v
++------------------------------------------------------------------+
+| Size is only a memory aid: &lt;2 cm antibiotics alone may sometimes  |
+| suffice; 2-7 cm antibiotics + image-guided drainage may be       |
+| considered; &gt;7 cm often needs drainage/operative consideration.  |
+| Any size with sepsis or leak still needs SOURCE CONTROL.         |
++------------------------------------------------------------------+</pre>
+<h4>Flowchart 5: Suspected ureteric injury after pelvic surgery</h4>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------------------------------+
+| Postoperative flank pain, fever, urinoma, ileus, rising          |
+| creatinine, or watery vaginal leakage                            |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Treat as URETERIC INJURY until proved otherwise; do not dismiss  |
+| as simple urinary infection                                      |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| CT urogram; cystoscopy/retrograde studies; specialist UROLOGY    |
+| input                                                            |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Confirm type/location (transection, ligation, devascularisation, |
+| thermal damage) and manage with urology/gynae-oncology team      |
++------------------------------------------------------------------+</pre>
+<h4>Flowchart 6: Carboplatin Calvert dosing</h4>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------------------------------+
+| Plan carboplatin: choose target AUC for regimen and clinical     |
+| context                                                          |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Obtain accepted measured or estimated GFR (mL/min) using the     |
+| institution's validated method; apply renal-function rules/dose  |
+| cap policy                                                       |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Is the GFR estimate validated/accepted for dosing?               |
++-----------------+-------------------------------+-----------------+
+                  | YES                           | NO
+                  v                               v
++-----------------------------------+   +-------------------------------------+
+| Calculate: dose (mg) = target AUC |   | Do NOT dose using an unverified     |
+| x (GFR + 25)                      |   | creatinine estimate or arbitrary    |
+| The 25 = non-renal clearance      |   | BSA-based dose; resolve renal       |
+| Example: AUC 5, GFR 60 -&gt;          |   | assessment with institution rules   |
+| 5 x 85 = 425 mg                   |   +-------------------------------------+
++-----------------+-----------------+
+                  |
+                  v
++------------------------------------------------------------------+
+| Dose is in mg (not mg/m2). AUC = exposure over time, not Cmax.    |
+| Monitor toxicity (myelosuppression, neuropathy, mucositis,       |
+| nausea) and renal function per local protocol.                   |
++------------------------------------------------------------------+</pre>
+<h4>Flowchart 7: Selecting modern radiotherapy concepts</h4>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------------------------------+
+| Radiotherapy planning question                                   |
++-----------------------------+------------------------------------+
+                              |
+        +---------------------+----------------------+----------------------+
+        |                     |                      |                      |
+        v                     v                      v                      v
++---------------+   +------------------+   +------------------+   +-------------------+
+| Shape dose to |   | Boost a          |   | Verify position  |   | Anatomy changes   |
+| target while  |   | subvolume in     |   | at/near each     |   | during course     |
+| sparing OARs  |   | same fractions   |   | session          |   | (regression,      |
+| -&gt; IMRT       |   | -&gt; SIB (not      |   | -&gt; IGRT          |   | filling, weight)  |
+|               |   | sequential       |   | (does not replace|   | -&gt; Adaptive RT    |
+|               |   | boost)           |   | planning/immob.) |   | (online/offline)  |
++---------------+   +------------------+   +------------------+   +-------------------+</pre>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------------------------------+
+| Selected oligometastatic / recurrent / small-volume target with  |
+| need for high dose per fraction, few fractions, high precision?  |
++-----------------+-------------------------------+-----------------+
+                  | YES                           | NO
+                  v                               v
++-----------------------------------+   +-------------------------------------+
+| SBRT/SABR: requires careful       |   | Use technique appropriate to target |
+| immobilisation, image guidance,   |   | and OAR geometry; consider MR-Linac |
+| motion management                 |   | (MRI + linac; soft-tissue contrast, |
+|                                   |   | online adaptive replanning/gating/  |
+|                                   |   | tracking in selected cases)         |
++-----------------------------------+   +------------------+------------------+
+                                                           |
+                                                           v
++------------------------------------------------------------------+
+| MR-Linac is specialised and does not make every treatment more   |
+| effective; planning, immobilisation and OAR constraints still    |
+| apply. SBRT is not for every pelvic tumour.                      |
++------------------------------------------------------------------+</pre>
+<h4>Flowchart 8: GPS versus mGPS scoring</h4>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------------------------------------------+
+| Measure CRP and serum albumin                                    |
++-----------------------------+------------------------------------+
+                              |
+                              v
++------------------------------------------------------------------+
+| Which score is asked?                                            |
++-----------------+-------------------------------+-----------------+
+                  | CONVENTIONAL GPS              | MODIFIED GPS
+                  v                               v
++-----------------------------------+   +-------------------------------------+
+| CRP &lt;=10 mg/L AND albumin &gt;=35 g/L|   | CRP &lt;=10 mg/L irrespective of       |
+| -&gt; Score 0                        |   | albumin -&gt; Score 0                  |
+| One abnormality present           |   | CRP &gt;10 mg/L AND albumin &gt;=35 g/L   |
+| -&gt; Score 1                        |   | -&gt; Score 1                          |
+| CRP &gt;10 mg/L AND albumin &lt;35 g/L  |   | CRP &gt;10 mg/L AND albumin &lt;35 g/L    |
+| -&gt; Score 2                        |   | -&gt; Score 2                          |
+| Low albumin alone with normal CRP |   | Low albumin alone with normal CRP   |
+| -&gt; Score 1                        |   | -&gt; Score 0                          |
++-----------------------------------+   +-------------------------------------+</pre>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_22_Gynae_Oncology_Complications_PK_PD_Modern_RT_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

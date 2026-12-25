@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 39 — Normal and Abnormal Puberty (Endotext)</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 39 — Normal and Abnormal Puberty (Endotext)</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 39 — Normal and Abnormal Puberty (Endotext)</h1>
+  <p>Short title: Normal &amp; Abnormal Puberty</p>
+<p>Clinical specialty: Paediatric endocrinology, adolescent gynaecology, reproductive endocrinology</p>
+<p>Source foundation: Endotext: Normal and Abnormal Puberty (NBK279024). This is a corpus-derived rebuild of the existing module source material; independent live verification against the published chapter is pending.</p>
+<p>Source weighting in the module corpus: Very High Yield.</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Puberty is the transition from childhood to reproductive maturity. Two dissociated processes govern it: gonadarche, the reactivation of the hypothalamic gonadotropin-releasing hormone (GnRH) pulse generator that has been quiescent since late infancy, and adrenarche, the maturation of the adrenal zona reticularis. The two are dissociated: absence of adrenarche does not prevent gonadarche or fertility. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Gonadarche is driven by pulsatile GnRH, which stimulates pituitary luteinising hormone (LH) and follicle-stimulating hormone (FSH). Gonadal sex steroids then produce the physical changes of puberty: oestrogen drives breast development, vaginal cornification and uterine growth; testosterone drives penile enlargement. Adrenarche usually starts before the first visible gonadarche sign and produces adrenal androgens (C19 steroids) that do not bind the androgen receptor directly; 11-ketotestosterone is almost as potent as testosterone. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source covers normal puberty (gonadarche, adrenarche, Tanner staging, the hypothalamic-pituitary-gonadal [HPG] axis, the KNDy neuron GnRH pulse generator, MKRN3, mini-puberty, secular trends and endocrine-disrupting chemicals), central precocious puberty (CPP), peripheral (gonadotropin-independent) precocious puberty (PPP), premature thelarche and premature adrenarche, delayed puberty, and the diagnostic evaluation of both precocious and delayed puberty. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Normal and abnormal puberty is core to adolescent gynaecology and reproductive endocrinology because the timing and sequence of pubertal development determine adult height, bone health, menstrual function and fertility, and because early or late maturation has major psychosocial effects. The clinical objectives are to recognise normal variants, distinguish central from peripheral precocious puberty, identify serious central nervous system (CNS) or gonadal pathology, diagnose delayed puberty correctly, and select therapy that preserves growth and reproductive potential. Genetic and syndromic associations link puberty disorders to conditions seen across obstetrics and gynaecology, including Turner syndrome, primary ovarian insufficiency (POI), polycystic ovary syndrome (PCOS)-like features and disorders of sex development (DSD). <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The evidence base is the Endotext chapter as preserved in the module source material. This is a corpus-derived rebuild: it preserves the source's figures, thresholds, gene names, drugs and traps, and adds established explanatory framing. It does not claim that the published chapter or other guidelines were independently re-verified in this pass. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>Normal and Abnormal Puberty (MED, 2000). Europe PMC PMID 25905253; DOI not listed in the record. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A25905253&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Normal puberty is the reactivation of the HPG axis (gonadarche) together with adrenarche, producing the physical and behavioural changes of adolescence. Onset is marked by Tanner stage 2: breast budding in girls and testicular enlargement in boys. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Key definitions and timing thresholds from the source:</p>
+<ul class="clinical-list"><li>Thelarche: breast development, the first sign of gonadarche in girls, usually the breast bud at Tanner B2, sometimes unilateral with tenderness.</li><li>Pubarche: pubic hair development, which can reflect adrenarche and can occur without gonadarche.</li><li>Adrenarche: maturation of the adrenal zona reticularis with rising dehydroepiandrosterone (DHEA), dehydroepiandrosterone sulfate (DHEAS) and androstenedione; normally around 6-8 years.</li><li>Menarche: first menstrual bleeding, about 2-2.5 years after breast onset in the source's normal timeline.</li><li>Spermaturia: sperm in urine, occurring from genital stage 3 in boys.</li><li>Mini-puberty: transient postnatal HPG activation in infancy.</li><li>Precocious puberty: onset of secondary sexual characteristics before 8 years in girls and before 9 years in boys.</li><li>Central precocious puberty (CPP): gonadotropin-dependent precocious puberty, with early isosexual, normally sequenced development, accelerated growth, advanced bone age and pubertal LH/FSH.</li><li>Peripheral precocious puberty (PPP): gonadotropin-independent precocious puberty caused by excess endogenous or exogenous sex steroids or ectopic gonadotropin; development is often incomplete, atypically sequenced, and fertility is not attained. Gonadotropins are suppressed.</li><li>Premature thelarche: isolated breast development, unilateral or bilateral, in healthy girls 12-24 months of age, self-limited, with normal growth velocity and no pubic or axillary hair.</li><li>Premature adrenarche: pubic or axillary hair, apocrine odour and acne before 8 years in girls or 9 years in boys, without breast development or testicular enlargement; a diagnosis of exclusion.</li><li>Delayed puberty: absence of gonadarche at an age more than 2 standard deviations above the mean. In girls: no breast development by 13 years, no menarche by 15 years, or more than 3 years from thelarche to menarche. In boys: testicular volume less than 4 mL by 14 years.</li><li>Constitutional delay of growth and puberty (CDGP): the commonest self-limited cause of delayed puberty, with delayed bone age and usually a family history.</li><li>Congenital hypogonadotropic hypogonadism (CHH): defective hypothalamic GnRH secretion causing low gonadotropins and delayed or absent puberty; Kallmann syndrome is CHH with anosmia or hyposmia.</li><li>Hypergonadotropic hypogonadism: primary gonadal failure with elevated LH/FSH. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Onset of testicular enlargement is defined as volume of at least 4 mL and length of at least 2.5 cm; adult testicular volume is about 20-25 mL. The Prader orchidometer has volumes from 1 to 25 mL. Tanner stage 2 marks the onset of puberty in both sexes. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Some sources define delayed puberty in girls as more than 4 years between thelarche and menarche; this Endotext module specifies more than 3 years. The threshold used in this module is therefore: no breast development by 13 years, no menarche by 15 years, or more than 3 years from thelarche to menarche. Recognise that other criteria exist, and state which criterion is being applied. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Similar conditions that must not be confused:</p>
+<ul class="clinical-list"><li>Premature thelarche versus CPP: the former is isolated breast tissue with prepubertal growth, bone age, gonadotropins and no pubic hair; the latter has progressive, sequenced puberty with advanced bone age and pubertal gonadotropins.</li><li>Premature adrenarche versus CPP: pubic hair and body odour can occur from adrenal androgens alone; breast/testicular enlargement, growth acceleration and pubertal gonadotropins distinguish CPP.</li><li>Lipomastia versus true thelarche: in obesity, palpation is needed to feel the subareolar breast bud and separate it from adipose tissue (the &quot;donut sign&quot;).</li><li>Peripheral versus central precocious puberty: peripheral disease has suppressed gonadotropins and often atypical or incomplete development; central disease has pubertal gonadotropins and a pubertal response to GnRH stimulation. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> This source material does not provide population incidence rates for CPP, PPP, premature thelarche, premature adrenarche or delayed puberty. It provides case-mix proportions and genetic frequencies, which are summarised under Section 4, rather than true incidence. No incidence figure can therefore be quoted. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Related population observations in the source:</p>
+<ul class="clinical-list"><li>Secular trends show earlier thelarche with little change in menarche age.</li><li>Body mass index (BMI) is inversely related to pubertal timing.</li><li>Heritability of menarche timing is greater than 50%.</li><li>Delayed puberty is more common in boys.</li><li>Endocrine-disrupting chemicals (EDCs) include phthalates, phenols, organochlorines and others, but the evidence for human puberty effects is inconclusive. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Incidence means new cases arising in a population over a defined period. If an epidemiological question asks for the incidence of a pubertal disorder, the correct evidence-based answer from this source is that it is not reported; case-mix proportions (for example, the proportion of delayed-puberty cases caused by CDGP) must not be quoted as incidence. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source's frequencies and case-mix proportions are:</p>
+<ul class="clinical-list"><li>CDGP is the commonest cause of delayed puberty, accounting for about 70% of boys and 32% of girls with delayed puberty; a family history is present in 50-75%.</li><li>CPP is idiopathic in 69-98% of girls; organic lesions are found in 40-100% of boys with CPP.</li><li>Paternal loss-of-function of MKRN3 accounts for 33-46% of familial CPP.</li><li>In girls with CPP, intracranial lesions are found in about 25% of those with onset before 6 years versus about 3% of those with onset after 6 years.</li><li>Turner syndrome is reported as 1 in 2500.</li><li>Klinefelter syndrome (47,XXY) is reported as 1 in 667.</li><li>Premature thelarche characteristically presents in girls 12-24 months of age.</li><li>Isolated premature menarche is associated with a functioning follicular cyst; pelvic ultrasound is often normal later.</li><li>In McCune-Albright syndrome (MAS), blood polymerase chain reaction (PCR) may miss the mosaic variant (only 20-30% of lymphocytes), whereas tissue testing detects it in more than 80% (a diagnostic sensitivity statement, not a population prevalence).</li><li>A testicular volume of 1.1 mL or less has 100% sensitivity and 91% specificity for CHH-like hypogonadism.</li><li>In one series/statement relevant to brain lesions, cranial irradiation above 30 Gy is associated with acquired hypogonadotropic hypogonadism. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source gives no general-population prevalence for CPP, PPP, premature thelarche, premature adrenarche or delayed puberty, and no high-risk versus general-population prevalence estimates. These are explicit data limitations. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Proportions among affected patients (such as the percentage of CPP cases that are idiopathic) describe case mix, not prevalence in the general population. Similarly, the 1 in 2500 and 1 in 667 figures are syndrome frequencies and should be quoted with their condition, not as the prevalence of all puberty disorders. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source identifies the following risk factors, grouped by mechanism.</p>
+<h3>A. Genetic and familial factors</h3>
+<ul class="clinical-list"><li>MKRN3 loss-of-function (paternally expressed imprinted gene at 15q11.2) is the commonest genetic cause of familial CPP; reported in 33-46% of familial CPP.</li><li>KISS1 and KISS1R gain-of-function variants can cause CPP.</li><li>DLK1 variants (Temple syndrome) are associated with CPP.</li><li>Syndromes associated with hypothalamic hamartoma: Pallister-Hall syndrome and oral-facial-digital (OFD) syndromes I and VI.</li><li>Neurofibromatosis type 1 (NF1) can be associated with optic glioma and CPP.</li><li>MAS: post-zygotic mosaic GNAS1 activating variants (Arg201His/Cys).</li><li>Testotoxicosis: autosomal dominant activating LHCGR variant on 2p21, affecting boys only.</li><li>Non-classic congenital adrenal hyperplasia (NCAH): 21-hydroxylase deficiency due to CYP21A2 variants.</li><li>Adrenocortical tumours: Li-Fraumeni syndrome (TP53), Beckwith-Wiedemann syndrome, multiple endocrine neoplasia type 1 (MEN1), Carney complex.</li><li>Ovarian tumours: juvenile granulosa cell tumour with AKT1 duplications and without FOXL2; Peutz-Jeghers syndrome (STK11) with sex cord tumours with annular tubules; Sertoli-Leydig tumours with DICER1 variants.</li><li>Primary ovarian insufficiency: FMR1 premutation (55-200 CGG repeats), STAG3 and other genes; galactosaemia.</li><li>CHH and Kallmann syndrome: ANOS1 (X-linked), FGFR1, FGF8, PROK2, KISS1R, GNRH, GNRHR, TAC3 and more than 50 genes overall; CHARGE syndrome (CHD7); Prader-Willi, Bardet-Biedl and Noonan syndromes. Kallmann syndrome can include renal agenesis, deafness, synkinesia and cleft lip/palate; FGFR1 variants can cause clefting and dental agenesis.</li><li>Family history of CDGP in 50-75%; paternal inheritance of MKRN3-related CPP; male-limited inheritance of testotoxicosis. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Age and sex factors</h3>
+<ul class="clinical-list"><li>Girls with CPP are mostly idiopathic; boys with CPP have organic lesions in 40-100%.</li><li>CNS lesions are more likely in girls with CPP onset before 6 years (25% versus 3% after 6 years).</li><li>CNS risk in girls is higher with age below 6 years, absence of pubic hair, and oestradiol above 30 pg/mL.</li><li>Delayed puberty is more common in boys.</li><li>Premature thelarche typically presents at 12-24 months.</li><li>Klinefelter syndrome can be associated with anterior mediastinal tumours, which may secrete hCG. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. CNS and acquired hypothalamic-pituitary factors</h3>
+<ul class="clinical-list"><li>Hypothalamic hamartoma of the tuber cinereum (commonest CNS lesion in very young children; may cause gelastic seizures; does not secrete human chorionic gonadotropin [hCG]).</li><li>Other CNS lesions: astrocytoma, ependymoma, pinealoma, NF1 optic glioma, spina bifida/meningomyelocele, septo-optic dysplasia.</li><li>Cranial irradiation, head trauma.</li><li>Acquired hypogonadotropic hypogonadism: craniopharyngioma, germinoma, cranial radiotherapy above 30 Gy, surgery, hypophysitis, Langerhans cell histiocytosis, hyperprolactinaemia.</li><li>Cranial irradiation can also be associated with growth hormone (GH) deficiency; this should be checked. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Systemic, endocrine and metabolic factors</h3>
+<ul class="clinical-list"><li>Primary hypothyroidism (Van Wyk-Grumbach syndrome) can cause precocious puberty.</li><li>Prolonged sex steroid excess (MAS, congenital adrenal hyperplasia [CAH], adrenal tumours) can cause secondary CPP after advanced bone age.</li><li>Functional hypogonadotropic hypogonadism: energy deficit, intense exercise, eating disorder, coeliac disease/inflammatory bowel disease (IBD), cystic fibrosis (CF), renal disease, hypothyroidism, hypercortisolism, iron deposition; leptin-mediated.</li><li>Obesity, lipomastia and metabolic associations with premature adrenarche. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Exogenous and iatrogenic factors</h3>
+<ul class="clinical-list"><li>Oestrogen creams, phytoestrogens, lavender and tea tree oil; androgen gels; EDCs.</li><li>Transdermal testosterone in the household is a specific history clue to exogenous exposure.</li><li>Cranial radiation/surgery and chemotherapy or radiation causing gonadal failure.</li><li>Cystectomy or oophorectomy in MAS should be avoided; tamoxifen carries endometrial risk. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Protective factors</h3>
+<ul class="clinical-list"><li>The source does not list protective factors for precocious or delayed puberty. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The mechanism linking these factors is increased or premature sex steroid exposure, impaired GnRH secretion or migration, primary gonadal damage, or exogenous hormone exposure. Genetic variants that activate the LH receptor or Gs-alpha signalling produce gonadotropin-independent steroidogenesis; loss of the MKRN3 brake permits premature GnRH pulse generator activity; and CNS lesions can interrupt or stimulate the HPG axis. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Normal HPG axis:</p>
+<ul class="clinical-list"><li>GnRH is a decapeptide; each GnRH pulse stimulates an LH pulse. LH and FSH share an alpha subunit and differ in their beta subunits.</li><li>GnRH neurons originate in the olfactory placode and migrate to the hypothalamus; this is the basis of Kallmann syndrome. There are about 2000 GnRH neurons in adults.</li><li>KNDy neurons in the infundibular (arcuate) nucleus co-express kisspeptin, neurokinin B (NKB) and dynorphin and act as the GnRH pulse generator. Kisspeptin and NKB stimulate GnRH release; dynorphin is inhibitory. Kisspeptin acts through KISS1R.</li><li>GnRH pulse frequency is about 1 per 90-120 minutes in men, about 1 per hour in women during the follicular phase, and about 1 per 180 minutes in the luteal phase.</li><li>LH drives Leydig cell testosterone production and, in females, thecal androstenedione production; FSH drives seminiferous tubule function and, in females, granulosa cell aromatase conversion of androstenedione to oestradiol (the two-cell, two-gonadotropin model).</li><li>Inhibin B comes from Sertoli and granulosa cells and provides negative feedback on FSH; insulin-like factor 3 (INSL3) comes from Leydig cells.</li><li>Energy status: leptin is permissive for puberty; mTOR promotes and AMPK represses puberty via Kiss1 neurons. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Central braking and reactivation:</p>
+<ul class="clinical-list"><li>MKRN3 is a paternally expressed imprinted gene at 15q11.2 encoding an E3 ubiquitin ligase. Its levels fall during puberty; loss-of-function removes a brake on GnRH release and causes familial CPP. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Mini-puberty:</p>
+<ul class="clinical-list"><li>Transient postnatal HPG activation occurs after birth. In boys, LH peaks at 2-10 weeks and testosterone peaks at about 1 month. In girls, FSH is higher for up to 2-4 years. This is useful for diagnosing DSD and micropenis associated with CHH; infants with Turner syndrome have elevated FSH. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Normal pubertal physical changes:</p>
+<ul class="clinical-list"><li>Gonadarche: oestrogen drives breast development, vaginal cornification and uterine growth; testosterone drives penile enlargement.</li><li>Adrenarche: DHEA, DHEAS, androstenedione and 11-oxyandrogens rise; 11-ketotestosterone is almost as potent as testosterone; pubic and axillary hair, apocrine odour and acne develop.</li><li>Girls: the first sign is the breast bud (Tanner B2), sometimes unilateral and tender; lipomastia can mimic it (the &quot;donut sign&quot; in obesity). Growth spurt occurs with breast onset, and only 4-6 cm of growth remains after menarche. Leukorrhoea occurs 6-12 months before menarche; menarche is about 2-2.5 years after breast onset. First-year cycles are anovulatory; by 3 years after menarche most cycles are 21-35 days. Peak height velocity occurs between breast stages 2 and 3.</li><li>Boys: the first sign is testicular volume increase; onset is volume at least 4 mL and length at least 2.5 cm. Peak height velocity occurs between testicular stages 3 and 4. Spermaturia occurs from genital stage 3. Stage 2 pubic hair appears 12-20 months after genital stage 2; terminal hair appears about 3 years after pubic hair. Voice break and larynx enlargement occur later. Pubertal gynaecomastia occurs in about 50% of boys, is transient, and is most prominent in mid-puberty when the oestradiol-to-testosterone ratio is higher. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Pathophysiology of specific abnormal conditions:</p>
+<ul class="clinical-list"><li>CPP: premature reactivation of the HPG pulse generator produces gonadotropin-dependent, isosexual, normally sequenced puberty with accelerated growth and advanced bone age. Hypothalamic hamartomas and other CNS lesions may cause it, as may genetic activation of KISS1/KISS1R, loss of MKRN3, or DLK1 abnormalities. Secondary CPP can follow prolonged sex steroid excess from MAS, CAH or adrenal tumours once bone age is advanced.</li><li>Non-progressive CPP: prepubertal basal gonadotropins with minimal GnRH response; observation is appropriate.</li><li>MAS: post-zygotic mosaic GNAS1 Arg201His/Cys activating variants produce constitutive Gs-alpha activation and cyclic AMP excess, causing gonadotropin-independent precocious puberty, café-au-lait macules with irregular borders (&quot;coast of Maine&quot;), polyostotic fibrous dysplasia and other endocrinopathies (thyrotoxicosis, GH excess, Cushing syndrome). Ovarian oestrogen-secreting cysts cause recurrent bleeding, which may precede breast development. FGF23 excess causes phosphate wasting.</li><li>Testotoxicosis (familial male-limited precocious puberty, FMPP): autosomal dominant activating LHCGR variants cause constitutive Leydig cell testosterone production independent of LH. Boys aged 2-6 years present with symmetric testicular enlargement that is smaller than expected for the testosterone level, high testosterone and suppressed gonadotropins. Girls are unaffected because the activating LH receptor variant does not drive ovarian oestrogen production without FSH. Secondary CPP may develop, requiring addition of a GnRH analogue.</li><li>hCG-secreting tumours: hCG acts on the LH receptor to stimulate Leydig cell testosterone production, so boys virilise but have small testes because there is no FSH-induced seminiferous tubule growth. Girls do not develop isosexual precocity because they lack FSH-driven granulosa cell aromatase activity and therefore cannot make oestradiol. Tumours include CNS germ cell tumours, hepatoblastoma and mediastinal tumours (the latter in Klinefelter syndrome).</li><li>Van Wyk-Grumbach syndrome: primary hypothyroidism causes breast development, vaginal bleeding, galactorrhoea, absence of pubic hair, delayed bone age and an enlarged pituitary. TSH cross-reacts with the FSH receptor; levothyroxine reverses the syndrome.</li><li>CAH: 21-hydroxylase deficiency (CYP21A2) causes androgen excess with premature pubarche, advanced bone age and clitoromegaly.</li><li>Adrenocortical tumours: rare, peak before 4 years; associated with Li-Fraumeni (TP53), Beckwith-Wiedemann, MEN1 and Carney complex.</li><li>Ovarian tumours: juvenile granulosa cell tumour (AKT1 duplications, no FOXL2) produces very high oestradiol with low gonadotropins; Peutz-Jeghers syndrome (STK11) is associated with sex cord tumours with annular tubules; Sertoli-Leydig tumours with DICER1.</li><li>Leydig cell tumours in boys: asymmetric testes, high testosterone and low gonadotropins; testis-sparing surgery is used.</li><li>Isolated premature menarche: a functioning follicular cyst; ultrasound is often normal later; abuse, foreign body, infection, MAS and hypothyroidism must be excluded.</li><li>Delayed puberty: CDGP is a self-limited variant with delayed bone age; CHH is defective GnRH secretion; hypergonadotropic hypogonadism is gonadal failure; acquired and functional hypogonadotropic forms result from hypothalamic-pituitary disease, energy deficit, systemic illness or endocrine disorders. In Kallmann syndrome, failure of GnRH neuron migration causes anosmia/hyposmia and absent hypothalamic GnRH neurons. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Bone age is a central physiological readout: sex steroids accelerate epiphyseal maturation. In CPP and most peripheral precocity, bone age is advanced relative to chronological age, which can shorten final adult height if the epiphyses fuse early. The important exception is primary hypothyroidism (Van Wyk-Grumbach), where bone age is delayed despite precocious sexual features. In delayed puberty, bone age is delayed. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h4>DIAGRAM: The hypothalamic-pituitary-gonadal (HPG) axis</h4>
+<pre class="diagram" aria-label="Clinical diagram">  KNDy neurons (infundibular/arcuate nucleus)
+     kisspeptin + neurokinin B (stimulate) / dynorphin (inhibit)
+                            |
+                            v
+  Hypothalamus: pulsatile GnRH
+     (men ~1 pulse/90-120 min; women ~1/hour follicular, ~1/180 min luteal)
+                            |
+                            v
+  Anterior pituitary: LH and FSH
+          |                              |
+          v                              v
+  LH: theca cell androgens /     FSH: granulosa aromatase and
+      Leydig cell testosterone        Sertoli cell function
+          |                              |
+          +--------------+---------------+
+                         v
+  Oestradiol / testosterone; inhibin B feeds back negatively on FSH
+                         |
+                         v
+  Secondary sexual characteristics, growth spurt, gametogenesis</pre>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Normal puberty:</p>
+<ul class="clinical-list"><li>Girls: breast bud (Tanner B2) is the first sign, sometimes unilateral with tenderness. Leukorrhoea appears 6-12 months before menarche. Menarche occurs about 2-2.5 years after breast onset. First-year cycles are anovulatory; by 3 years after menarche most cycles are 21-35 days. The growth spurt occurs with breast onset; only 4-6 cm of growth remains after menarche.</li><li>Boys: testicular volume at least 4 mL and length at least 2.5 cm marks onset. Spermaturia occurs from genital stage 3. Stage 2 pubic hair appears 12-20 months after genital stage 2; terminal hair appears about 3 years after pubic hair. Voice break and larynx enlargement occur. Pubertal gynaecomastia occurs in about 50% of boys and is transient.</li><li>Peak height velocity: girls between breast stages 2 and 3; boys between testicular stages 3 and 4. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Central precocious puberty:</p>
+<ul class="clinical-list"><li>Early isosexual development in a normal sequence, accelerated growth, advanced bone age and pubertal LH/FSH.</li><li>Hypothalamic hamartoma (tuber cinereum) is the commonest CNS lesion in very young children and may cause gelastic seizures; it does not secrete hCG. Medical treatment is usual; it is also associated with Pallister-Hall and OFD I/VI syndromes.</li><li>Other CNS lesions: astrocytoma, ependymoma, pinealoma, NF1 optic glioma, spina bifida/meningomyelocele, septo-optic dysplasia, cranial irradiation (check GH deficiency), head trauma.</li><li>Girls with onset before 6 years, absent pubic hair and oestradiol above 30 pg/mL are at higher risk of a CNS lesion. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Peripheral precocious puberty:</p>
+<ul class="clinical-list"><li>Often incomplete and atypically sequenced; fertility is not attained; gonadotropins are suppressed.</li><li>MAS: café-au-lait macules with irregular &quot;coast of Maine&quot; borders, polyostotic fibrous dysplasia, precocious puberty; vaginal bleeding may precede breast development because of recurrent oestrogen-secreting ovarian cysts. Other endocrinopathies include thyrotoxicosis, GH excess and Cushing syndrome. Boys have Leydig/Sertoli hyperplasia and testicular volume that does not reflect pubertal status. FGF23 excess can cause phosphate wasting.</li><li>Testotoxicosis: boys 2-6 years with symmetric testicular enlargement smaller than expected for the testosterone level; high testosterone with suppressed gonadotropins; girls unaffected.</li><li>hCG-secreting tumours: boys virilise with small testes; girls do not develop precocity. Tumours include CNS germ cell tumours, hepatoblastoma and mediastinal tumours in Klinefelter syndrome.</li><li>Van Wyk-Grumbach: breast development, vaginal bleeding, galactorrhoea, no pubic hair, delayed bone age and an enlarged pituitary.</li><li>CAH: premature pubarche, advanced bone age and clitoromegaly.</li><li>Adrenocortical tumours: rare, peak before 4 years.</li><li>Ovarian tumours: juvenile granulosa cell tumour causes very high oestradiol with low gonadotropins; Peutz-Jeghers syndrome has mucocutaneous pigmentation and annular tubule sex cord tumours; Sertoli-Leydig tumours occur with DICER1.</li><li>Leydig cell tumour: asymmetric testes, high testosterone and low gonadotropins.</li><li>Isolated premature menarche: functioning follicular cyst; ultrasound may be normal later; exclude abuse, foreign body, infection, MAS and hypothyroidism.</li><li>Exogenous exposure: oestrogen creams, phytoestrogens, lavender/tea tree oil, androgen gels and EDCs. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Benign variants:</p>
+<ul class="clinical-list"><li>Premature thelarche: isolated breast development, uni- or bilateral, in healthy girls 12-24 months of age; self-limited; normal growth velocity; no pubic or axillary hair; prepubertal areolae and vaginal mucosa; diagnosis is clinical; follow up for rare progression to CPP; ovarian microcysts are more frequent.</li><li>Premature adrenarche: pubic/axillary hair, odour and acne before 8 years in girls or 9 years in boys; no breast development or testicular enlargement; bone age usually not advanced; diagnosis of exclusion (CAH, androgen tumours, exogenous androgens, rare disorders). It is associated with insulin resistance, central adiposity and dyslipidaemia, with possible later PCOS-like features (longitudinal data inconsistent; lower sex hormone-binding globulin [SHBG]). <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Delayed puberty:</p>
+<ul class="clinical-list"><li>More common in boys. Girls: no breast development by 13 years, no menarche by 15 years, or more than 3 years from thelarche to menarche. Boys: testicular volume less than 4 mL by 14 years.</li><li>CDGP: downward centile crossing, delayed bone age, delayed pubic hair, family history in 50-75%; self-limited.</li><li>CHH clues: micropenis, cryptorchidism, anosmia, deafness, choanal atresia, normal-age adrenarche; testicular volume 1.1 mL or less (sensitivity 100%, specificity 91%).</li><li>Turner syndrome: streak gonads, short stature, webbed neck, shield chest, cubitus valgus, coarctation of the aorta, horseshoe kidney; adrenarche is normal because adrenal androgens are intact; hypergonadotropic.</li><li>Klinefelter syndrome (47,XXY): small firm testes, tall stature, gynaecomastia; puberty often starts; hypergonadotropic.</li><li>Kallmann syndrome: CHH with anosmia or hyposmia; ANOS1 (X-linked); may have renal agenesis, deafness, synkinesia, cleft lip/palate; FGFR1 variants with clefting and dental agenesis; CHARGE syndrome (CHD7).</li><li>Other causes: gonadal dysgenesis, anorchia, POI (FMR1 premutation 55-200 CGG, STAG3 and others), galactosaemia, mumps, chemotherapy/radiation, torsion; acquired hypogonadotropic causes; functional causes as listed in Section 5. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Red flags that should prompt urgent specialist assessment include very early or rapidly progressive sexual development, neurological symptoms such as gelastic seizures or new focal deficits, visual field impairment, signs of raised intracranial pressure, a rapidly enlarging testis or asymmetric testicular mass, virilisation with clitoromegaly, and exposure to exogenous hormones. These features point away from a benign variant and toward a CNS, adrenal, ovarian or testicular lesion. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Differential presentations:</p>
+<ul class="clinical-list"><li>Pubic hair with no breast/testicular development suggests adrenarche (premature or normal) rather than central puberty, but CAH and androgen-secreting tumours must be excluded when virilisation is progressive.</li><li>Isolated breast development in a toddler is most consistent with premature thelarche; breast development plus growth acceleration, advanced bone age and pubic hair suggests CPP.</li><li>A normal pelvic ultrasound after an episode of bleeding does not exclude a regressed ovarian cyst or MAS; a cyst may have resolved by the time of imaging.</li><li>Obesity with lipomastia can be mistaken for thelarche unless the breast bud is palpated. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h4>DIAGRAM: Normal pubertal sequence and timing</h4>
+<pre class="diagram" aria-label="Clinical diagram">  GIRLS
+  Breast bud (Tanner B2) --&gt; pubic hair --&gt; menarche
+       |                        |              |
+       |                        |              +--&gt; about 2-2.5 years after thelarche
+       |                        +--&gt; usually precedes menarche
+       +--&gt; growth spurt begins; only 4-6 cm of growth remains after menarche</pre>
+<pre class="diagram" aria-label="Clinical diagram">  BOYS
+  Testes &gt;= 4 mL / &gt;= 2.5 cm --&gt; genital growth --&gt; pubic hair (stage 2)
+       |                                              |
+       +--&gt; spermaturia from genital stage 3         +--&gt; 12-20 months after genital stage 2</pre>
+<p>Peak height velocity: girls breast stages 2-3; boys testicular stages 3-4</p>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The diagnostic approach is comparable for precocious and delayed puberty; interpretation differs. Start with history and examination, then laboratory, imaging and genetic tests. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<h3>A. Clinical suspicion and history</h3>
+<ul class="clinical-list"><li>Timing and sequence of breast/testicular development, pubic/axillary hair, growth spurt, menarche or ejaculation.</li><li>Family history: familial CPP, paternal inheritance of MKRN3; male-limited precocity in testotoxicosis; CDGP family history in 50-75%.</li><li>History clues: gelastic seizures suggest hypothalamic hamartoma; transdermal testosterone in the household suggests exogenous exposure; anosmia, deafness and cryptorchidism suggest CHH; neurological symptoms and head trauma/irradiation suggest CNS disease.</li><li>Growth curve pattern: downward centile crossing in CDGP; upward crossing in precocity.</li><li>Exposures: oestrogen creams, phytoestrogens, lavender/tea tree oil, androgen gels, EDCs; drugs; systemic illness. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Examination</h3>
+<ul class="clinical-list"><li>Growth parameters and growth velocity; Tanner staging of breast, pubic hair, testis volume (Prader orchidometer), penile development; testicular symmetry.</li><li>Skin: café-au-lait macules (NF1/MAS; MAS lesions have irregular borders), Peutz-Jeghers macules.</li><li>Thyroid examination; galactorrhoea; clitoromegaly; lipomastia (&quot;donut sign&quot;).</li><li>Visual fields; signs of intracranial pathology; anosmia can be tested clinically; fundoscopy may be relevant to CNS assessment. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Diagnostic criteria</h3>
+<ul class="clinical-list"><li>CPP: basal LH above 0.3-0.5 mIU/mL on an ultrasensitive assay; stimulated peak LH above about 3.3-5 mIU/mL after GnRH agonist (leuprolide) stimulation, with peak at 0.5-4 hours. Pubertal LH/FSH, advanced bone age and accelerated growth support the diagnosis.</li><li>Non-progressive CPP: prepubertal basal gonadotropins with minimal GnRH response; observe.</li><li>PPP: suppressed LH/FSH with excess sex steroids; specific cause identified by condition-specific testing.</li><li>CAH screen: early-morning 17-hydroxyprogesterone (17-OHP) above 200 ng/dL (6 nmol/L); confirm with ACTH stimulation 0.25 mg with samples at 30 and 60 minutes.</li><li>MAS: typical triad (precocious puberty, café-au-lait macules, polyostotic fibrous dysplasia); GNAS1 testing on blood may miss mosaicism (20-30% of lymphocytes), whereas tissue testing is positive in more than 80%.</li><li>Testotoxicosis: high testosterone with suppressed gonadotropins and symmetric testes smaller than expected; LHCGR variant.</li><li>hCG tumour: hCG elevated; boys virilised with small testes; imaging identifies tumour.</li><li>Van Wyk-Grumbach: elevated TSH with primary hypothyroidism, delayed bone age, no pubic hair; breast development, vaginal bleeding and galactorrhoea.</li><li>Delayed puberty: LH/FSH low indicates central/transient cause; high indicates gonadal failure. Inhibin B is lower in CHH; FSH-stimulated inhibin B below 116 pmol/L suggests CHH. Testicular volume 1.1 mL or less is a clue to CHH (sensitivity 100%, specificity 91%).</li><li>CDGP versus CHH: difficult; hormone and stimulation tests overlap. In boys, 3-4 months of low-dose testosterone followed by 3-4 months of observation can separate them: CHH stays low, CDGP progresses. In girls, estradiol priming is used. CDGP is a diagnosis of exclusion. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Table 39-6. Key diagnostic tests and thresholds</p>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------------------+---------------------------------------------------------------------------------------------+
+| Test                                            | Interpretation / threshold                                                                  |
++-------------------------------------------------+---------------------------------------------------------------------------------------------+
+| Basal LH (ultrasensitive, morning)              | Above 0.3-0.5 mIU/mL suggests CPP; prepubertal LH suggests peripheral precocity or a        |
+|                                                 | benign variant; suppressed LH/FSH in PPP.                                                   |
+| GnRH agonist stimulation                        | Leuprolide-stimulated peak LH at 0.5-4 h; peak above about 3.3-5 mIU/mL suggests CPP;       |
+|                                                 | oestradiol/testosterone 24 h post can confirm.                                              |
+| 17-OHP                                          | Early-morning above 200 ng/dL (6 nmol/L) screens for non-classic CAH; confirm with ACTH     |
+|                                                 | stimulation 0.25 mg at 30/60 min.                                                           |
+| DHEAS / adrenal steroids                        | DHEAS, 17-hydroxypregnenolone and 11-deoxycortisol help define adrenal androgen excess.     |
+| hCG                                             | Elevated in hCG-secreting tumours in boys.                                                  |
+| TSH                                             | Low T4/high TSH in Van Wyk-Grumbach syndrome; delayed bone age.                             |
+| Anti-tTG IgA                                    | Coeliac disease in delayed puberty.                                                         |
+| Inhibin B                                       | Lower in CHH; FSH-stimulated inhibin B below 116 pmol/L suggests CHH.                       |
+| Bone age (Greulich-Pyle or Tanner-Whitehouse 2) | Advanced in precocity (except primary hypothyroidism); delayed in delayed puberty and CDGP. |
+| Pelvic ultrasound                               | Uterine/ovarian volume, cysts, tumours, Müllerian anomalies.                                |
+| Testicular ultrasound                           | Indicated for an asymmetric testis (e.g. Leydig cell tumour).                               |
+| Brain MRI                                       | Contrast MRI for girls with CPP onset before 6 years and for boys with CPP; pituitary/      |
+|                                                 | olfactory MRI for CHH.                                                                      |
+| Karyotype                                       | Turner syndrome (45,X) and Klinefelter syndrome (47,XXY).                                   |
+| Gene panel                                      | Familial CPP and CHH; specific genes as listed in Section 5.                               |
++-------------------------------------------------+---------------------------------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Diagnostic pitfalls emphasised in the source:</p>
+<ul class="clinical-list"><li>Using a random LH in a girl under 2 years: mini-puberty can elevate basal and stimulated LH and lead to misdiagnosis of CPP. Interpret cautiously in girls younger than 2 years.</li><li>Using random LH to monitor GnRHa suppression: random basal LH often fails to normalise even with full suppression; use a stimulation test or LH 30-120 minutes after the analogue, plus clinical and growth indices.</li><li>Treating every girl aged 7-9 years automatically; benefits are unclear in this range and shared decision-making is needed.</li><li>Normal pelvic ultrasound does not exclude a functional oestrogen-secreting cyst or MAS, because cysts regress and scans obtained after bleeding may be normal.</li><li>Expecting a positive family history of male-limited precocity to affect girls; testotoxicosis affects boys only.</li><li>Forgetting hypothyroidism as a cause of precocity; Van Wyk-Grumbach has delayed bone age and no pubic hair.</li><li>Using GnRH stimulation tests to separate CDGP from CHH; these tests overlap.</li><li>Calling premature adrenarche central precocious puberty; it has prepubertal gonadotropins and a prepubertal GnRH response. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Screening versus confirmatory testing: clinical evaluation and bone age identify the problem; basal ultrasensitive LH, GnRH agonist stimulation, 17-OHP/ACTH testing and disease-specific imaging/genetics confirm the subtype. A single random hormone level can mislead, so use the correct age-specific assay, timing and stimulation test. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>08.1 Classification, grading and staging</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Tanner staging is the recognised five-stage system for pubertal development. Girls are rated for breast and pubic hair; boys for testicular volume, penis and pubic hair. Stage 2 marks onset. The source describes the five-stage framework but does not reproduce a full stage-by-stage descriptor table. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Table 39-1. Normal pubertal milestones in the source</p>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------+----------------------------------------------+------------------------------------------+
+| Feature                 | Girls                                        | Boys                                     |
++-------------------------+----------------------------------------------+------------------------------------------+
+| First sign              | Breast bud (Tanner B2)                       | Testis volume &gt;=4 mL and length &gt;=2.5 cm |
+| Peak height velocity    | Between breast stages 2 and 3                | Between testicular stages 3 and 4        |
+| Menarche / sperm        | Menarche ~2-2.5 years after breast onset     | Spermaturia from genital stage 3         |
+| Pubic hair              | Adrenarche; usually after breast development | Stage 2 pubic hair 12-20 months after    |
+|                         |                                              | genital stage 2                          |
+| Gynaecomastia           | Not applicable                               | About 50%, transient                     |
+| Adult testicular volume | Not applicable                               | About 20-25 mL                           |
++-------------------------+----------------------------------------------+------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Table 39-2. Classification of precocious puberty</p>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------+---------------------------------------------------------------------------------------+
+| Category                      | Features and examples                                                                 |
++-------------------------------+---------------------------------------------------------------------------------------+
+| Central precocious puberty    | Gonadotropin-dependent; pubertal LH/FSH; isosexual, normally sequenced development;   |
+| (CPP)                         | accelerated growth; advanced bone age. Idiopathic in 69-98% of girls; organic lesions |
+|                               | in 40-100% of boys. Hypothalamic hamartoma, other CNS lesions, MKRN3/KISS1/KISS1R,    |
+|                               | DLK1. Secondary CPP after MAS, CAH or adrenal tumours.                                |
+| Non-progressive CPP           | Prepubertal basal gonadotropins with minimal GnRH response; observe.                  |
+| Peripheral precocious puberty | Gonadotropin-independent; suppressed LH/FSH; often incomplete and atypically          |
+| (PPP)                         | sequenced; fertility not attained.                                                    |
++-------------------------------+---------------------------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Table 39-3. Causes of peripheral precocious puberty in the source</p>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------+------------------------------------------------------------------------------------+
+| Condition                      | Key distinguishing features and genetics                                           |
++--------------------------------+------------------------------------------------------------------------------------+
+| McCune-Albright syndrome       | Post-zygotic mosaic GNAS1 (Arg201His/Cys) activating Gs-alpha; café-au-lait        |
+|                                | macules, polyostotic fibrous dysplasia, precocious puberty; other endocrinopathies |
+|                                | (thyrotoxicosis, GH excess, Cushing); FGF23 excess with phosphate wasting.         |
+| Testotoxicosis (FMPP)          | Autosomal dominant activating LHCGR (2p21); boys 2-6 years; symmetric testes       |
+|                                | smaller than expected for testosterone; high testosterone, suppressed              |
+|                                | gonadotropins; girls unaffected; antiandrogen + aromatase inhibitor; add GnRHa     |
+|                                | if secondary CPP.                                                                  |
+| hCG-secreting tumours          | CNS germ cell tumours, hepatoblastoma, mediastinal tumours in Klinefelter; boys    |
+|                                | virilise with small testes; girls do not.                                          |
+| Van Wyk-Grumbach               | Primary hypothyroidism; breast development, vaginal bleeding, galactorrhoea, no    |
+|                                | pubic hair, delayed bone age, enlarged pituitary; TSH cross-reacts with FSH        |
+|                                | receptor; levothyroxine reverses.                                                  |
+| Non-classic CAH                | 21-hydroxylase (CYP21A2); premature pubarche, advanced bone age, clitoromegaly;    |
+|                                | early-morning 17-OHP &gt;200 ng/dL (6 nmol/L); ACTH stimulation 0.25 mg at 30/60 min. |
+| Adrenocortical tumour          | Rare, peak before 4 years; Li-Fraumeni (TP53), Beckwith-Wiedemann, MEN1, Carney.   |
+| Juvenile granulosa cell tumour | AKT1 duplications, no FOXL2; very high oestradiol, low gonadotropins.              |
+| Peutz-Jeghers sex cord tumour  | STK11; sex cord tumours with annular tubules.                                      |
+| Sertoli-Leydig tumour          | DICER1.                                                                            |
+| Leydig cell tumour (boys)      | Asymmetric testes; high testosterone, low gonadotropins; testis-sparing surgery.   |
+| Isolated premature menarche    | Functioning follicular cyst; ultrasound often normal later; exclude abuse, foreign |
+|                                | body, infection, MAS, hypothyroidism.                                              |
+| Exogenous sex steroids         | Oestrogen creams, phytoestrogens, lavender/tea tree oil, androgen gels, EDCs.      |
++--------------------------------+------------------------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Table 39-4. Benign variants versus central precocious puberty</p>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+------------------------+---------------------------------------------+--------------+
+| Variant              | Age                    | Features                                    | Bone age     |
++----------------------+------------------------+---------------------------------------------+--------------+
+| Premature thelarche  | 12-24 months           | Isolated breast development, uni- or        | Not advanced |
+|                      |                        | bilateral; normal growth velocity; no pubic |              |
+|                      |                        | or axillary hair; prepubertal areolae and   |              |
+|                      |                        | vaginal mucosa; self-limited; ovarian       |              |
+|                      |                        | microcysts more frequent; rare progression  |              |
+|                      |                        | to CPP                                      |              |
+| Premature adrenarche | Before 8 years (girls) | Pubic/axillary hair, odour, acne; no breast | Usually not  |
+|                      | or 9 years (boys)      | development or testicular enlargement;      | advanced     |
+|                      |                        | diagnosis of exclusion                      |              |
+| Central precocious   | Before 8 years (girls) | Breast/testicular development plus growth   | Advanced     |
+| puberty              | or 9 years (boys)      | spurt; pubertal gonadotropins               |              |
++----------------------+------------------------+---------------------------------------------+--------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Table 39-5. Classification of delayed puberty by gonadotropin pattern</p>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------+--------+----------------------------------------------------------------------+
+| Type                        | LH/FSH | Examples                                                             |
++-----------------------------+--------+----------------------------------------------------------------------+
+| Transient hypogonadotropic  | Low    | CDGP; family history, delayed bone age, downward centile crossing.   |
+| Hypergonadotropic           | High   | Turner syndrome, Klinefelter syndrome, gonadal dysgenesis, anorchia, |
+|                             |        | POI (FMR1 premutation 55-200 CGG, STAG3), galactosaemia, mumps,      |
+|                             |        | chemotherapy/radiation, torsion.                                     |
+| Congenital hypogonadotropic | Low    | Kallmann syndrome (ANOS1), CHARGE (CHD7), FGFR1/FGF8, KISS1R, PROK2, |
+|                             |        | GNRH/GNRHR, TAC3, Prader-Willi, Bardet-Biedl, Noonan.                |
+| Acquired hypogonadotropic   | Low    | Craniopharyngioma, germinoma, cranial radiotherapy &gt;30 Gy, surgery,  |
+|                             |        | hypophysitis, Langerhans cell histiocytosis, hyperprolactinaemia.    |
+| Functional hypogonadotropic | Low    | Energy deficit, intense exercise, eating disorder, coeliac/IBD, CF,  |
+|                             |        | renal disease, hypothyroidism, hypercortisolism, iron deposition.    |
++-----------------------------+--------+----------------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source does not describe a formal staging system for CPP or delayed puberty beyond Tanner staging and the central versus peripheral, gonadotropin-dependent versus gonadotropin-independent classification. These categories should not be mixed with one another. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source's investigation framework is summarised below.</p>
+<h3>A. Initial / baseline assessment</h3>
+<ul class="clinical-list"><li>History and examination as in Section 8.</li><li>Growth chart and growth velocity; Tanner staging; testicular volume by Prader orchidometer.</li><li>Bone age: left hand and wrist radiograph, interpreted by Greulich-Pyle or Tanner-Whitehouse 2. Advanced in precocious puberty except primary hypothyroidism; delayed in delayed puberty and CDGP.</li><li>Morning ultrasensitive LH and FSH; oestradiol/testosterone measured by liquid chromatography-tandem mass spectrometry (LC-MS/MS). Avoid direct free testosterone; biotin interferes with immunoassays. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Specific laboratory testing</h3>
+<ul class="clinical-list"><li>Ultrasensitive LH assay (immunochemiluminometric assay, ICMA) with a lower limit of 0.1 mIU/mL or less; morning sample.</li><li>Basal LH above 0.3-0.5 mIU/mL suggests CPP.</li><li>GnRH agonist (GnRHa) stimulation: leuprolide, peak LH measured at 0.5-4 hours; stimulated peak LH above about 3.3-5 mIU/mL suggests CPP; oestradiol/testosterone at 24 hours can confirm.</li><li>Adrenal: early-morning 17-OHP above 200 ng/dL (6 nmol/L) screens for non-classic CAH; ACTH stimulation (0.25 mg, samples at 30 and 60 minutes) confirms; DHEAS, 17-hydroxypregnenolone and 11-deoxycortisol further characterise adrenal androgen excess.</li><li>hCG in boys for hCG-secreting tumours; TSH for Van Wyk-Grumbach syndrome; anti-tTG IgA for coeliac disease.</li><li>Delayed puberty: LH/FSH low with central causes, high with gonadal failure; inhibin B lower in CHH; FSH-stimulated inhibin B below 116 pmol/L suggests CHH; kisspeptin test is under study.</li><li>Girls with delayed puberty may be primed with estradiol; boys may receive 3-4 months of low-dose testosterone before observation. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Confirmatory testing</h3>
+<ul class="clinical-list"><li>CPP: GnRH agonist stimulation with pubertal peak LH.</li><li>Non-classic CAH: ACTH stimulation.</li><li>MAS: GNAS1 testing on tissue if blood PCR is negative (blood detects 20-30% of lymphocytes; tissue &gt;80%).</li><li>Testotoxicosis: LHCGR variant testing and characteristic hormone pattern.</li><li>Van Wyk-Grumbach: TSH/free thyroxine.</li><li>Tumours: hCG, imaging, histology as indicated.</li><li>Karyotype for Turner/Klinefelter; gene panels for familial CPP and CHH.</li><li>CDGP versus CHH: testosterone priming in boys or estradiol priming in girls, then observation; gonadotropin and inhibin B patterns; CDGP is a diagnosis of exclusion. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Imaging</h3>
+<ul class="clinical-list"><li>Bone age (left hand and wrist): Greulich-Pyle or Tanner-Whitehouse 2.</li><li>Pelvic ultrasound: uterine and ovarian volume, cysts, tumours, Müllerian anomalies.</li><li>Testicular ultrasound: asymmetric testes to identify Leydig cell tumour.</li><li>Contrast-enhanced brain MRI: all boys with CPP and girls with CPP onset before 6 years; pituitary/olfactory MRI for CHH.</li><li>Visceral imaging for suspected adrenal tumours or hCG-secreting tumours as clinically indicated. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Histopathology / cytology</h3>
+<ul class="clinical-list"><li>Tissue diagnosis is relevant for tumours: adrenocortical tumours, juvenile granulosa cell tumour (AKT1 duplications, no FOXL2), Peutz-Jeghers sex cord tumour with annular tubules (STK11), Sertoli-Leydig tumour (DICER1), Leydig cell tumour.</li><li>Tissue testing is also used for GNAS1 mosaicism in MAS (positive in &gt;80%). <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Molecular / genetic testing</h3>
+<ul class="clinical-list"><li>Karyotype: Turner syndrome (45,X), Klinefelter syndrome (47,XXY).</li><li>Gene panels: MKRN3, KISS1/KISS1R, DLK1 for familial CPP; GNAS1 (MAS); LHCGR (testotoxicosis); CYP21A2 (CAH); TP53, Beckwith-Wiedemann, MEN1, Carney complex (adrenal tumours); STK11 (Peutz-Jeghers), DICER1 (Sertoli-Leydig), AKT1 (juvenile granulosa cell); FMR1 premutation (55-200 CGG) and STAG3 (POI); ANOS1, FGFR1, FGF8, PROK2, KISS1R, GNRH, GNRHR, TAC3, CHD7 and more than 50 CHH genes.</li><li>Genetic testing should be guided by phenotype and family history. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>G. Fetal / neonatal investigations</h3>
+<ul class="clinical-list"><li>Not applicable to the investigation of the child/adolescent with suspected pubertal disorder.</li><li>Mini-puberty in infancy is a diagnostic window: boys have LH peaks at 2-10 weeks and testosterone peaks at about 1 month; girls have higher FSH up to 2-4 years; infants with Turner syndrome have elevated FSH. This can aid diagnosis of DSD and micropenis associated with CHH. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>H. Monitoring / follow-up investigations</h3>
+<ul class="clinical-list"><li>Growth, Tanner stage, bone age/chronological age and predicted adult height.</li><li>LH after GnRHa (not random LH) to assess suppression.</li><li>Adverse-effect monitoring for GnRHa: injection-site reactions or sterile abscess, headache, hot flushes, QT prolongation with leuprolide, rare slipped capital femoral epiphysis or intracranial hypertension.</li><li>Metabolic monitoring for premature adrenarche: insulin resistance, central adiposity, dyslipidaemia, lower SHBG.</li><li>Adrenal and tumour surveillance as appropriate to the specific disorder. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Investigations should be interpreted with the assay's sensitivity and the patient's age. Basal LH is unreliable in infants and young toddlers because of mini-puberty; random LH is unreliable for monitoring GnRHa therapy; and bone age should be read by an experienced observer using a consistent method. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source gives no drug doses for most endocrine therapies; where doses or schedules are given they are preserved below. Do not invent dosing that is absent from the source. Management is condition-specific.</p>
+<h3>A. Central precocious puberty</h3>
+<ul class="clinical-list"><li>GnRH analogues are super-agonists with a D-amino acid at position 6; they downregulate pituitary GnRH receptors. Agents named in the source: leuprolide, triptorelin, goserelin, nafarelin and histrelin implant.</li><li>Effects: regression or stabilisation of puberty and slower growth and bone maturation. Withdrawal bleeding occurs 2-3 weeks after the first dose; menarche occurs about 16 months after stopping.</li><li>Who to treat: clearly beneficial before 7 years; unclear at 7-9 years; use shared decision-making.</li><li>Monitoring: clinical examination, bone age/chronological age, predicted adult height and LH after GnRHa; random LH is unreliable.</li><li>Adverse effects: injection-site reactions or sterile abscess, headache, hot flushes, QT prolongation (leuprolide), and rarely slipped capital femoral epiphysis or intracranial hypertension.</li><li>GH or oxandrolone are not recommended as adjuncts.</li><li>Non-progressive CPP: prepubertal basal gonadotropins with minimal GnRH response; observe.</li><li>Secondary CPP: treat the underlying cause (MAS, CAH, adrenal tumour); a GnRH analogue may be added if secondary CPP is present. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. McCune-Albright syndrome</h3>
+<ul class="clinical-list"><li>Girls: recurrent oestrogen-secreting ovarian cysts; vaginal bleeding may precede breast development. Treatment options in the source include letrozole, fulvestrant and tamoxifen, with caution because of endometrial risk. Avoid cystectomy or oophorectomy.</li><li>Boys: Leydig/Sertoli hyperplasia with testicular volume not reflecting pubertal status; options include ketoconazole and bicalutamide plus anastrozole.</li><li>Other manifestations: FGF23 excess with phosphate wasting; screen for thyrotoxicosis, GH excess and Cushing syndrome. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Testotoxicosis (familial male-limited precocious puberty)</h3>
+<ul class="clinical-list"><li>Treat with an antiandrogen plus an aromatase inhibitor.</li><li>Add a GnRH analogue if secondary CPP develops.</li><li>Girls are unaffected; genetic counselling should reflect autosomal dominant inheritance with male-limited expression. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. hCG-secreting tumours</h3>
+<ul class="clinical-list"><li>Treatment is of the underlying tumour (CNS germ cell tumour, hepatoblastoma, mediastinal tumour in Klinefelter syndrome). Boys virilise with small testes; girls do not develop isosexual precocity. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Primary hypothyroidism (Van Wyk-Grumbach syndrome)</h3>
+<ul class="clinical-list"><li>Levothyroxine reverses the syndrome, including breast development, bleeding and galactorrhoea. The source does not give a weight-based dose. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Congenital adrenal hyperplasia</h3>
+<ul class="clinical-list"><li>Non-classic CAH is confirmed by 17-OHP and ACTH stimulation. Management is specialist endocrine care; the source does not provide a glucocorticoid dose regimen. Avoid treating premature adrenarche with GnRHa before excluding CAH. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>G. Adrenal and gonadal tumours</h3>
+<ul class="clinical-list"><li>Adrenocortical tumours are rare and peak before 4 years; surgical and specialist management. Ovarian juvenile granulosa cell tumour, Peutz-Jeghers sex cord tumour and Sertoli-Leydig tumour require gynaecologic oncology management.</li><li>Leydig cell tumours in boys: asymmetric testes with high testosterone and low gonadotropins; testis-sparing surgery is the approach named in the source. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>H. Isolated premature menarche</h3>
+<ul class="clinical-list"><li>A functioning follicular cyst; ultrasound is often normal later. Exclude abuse, foreign body, infection, MAS and hypothyroidism. No specific medical therapy is stated in the source. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>I. Exogenous hormone exposure</h3>
+<ul class="clinical-list"><li>Identify and remove the source: oestrogen creams, phytoestrogens, lavender/tea tree oil, androgen gels, EDCs. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>J. Premature thelarche and premature adrenarche</h3>
+<ul class="clinical-list"><li>Premature thelarche: no bloods or bone age are needed if the picture is typical; manage by observation, with follow-up for rare progression to CPP. Do not start GnRHa.</li><li>Premature adrenarche: diagnosis of exclusion; exclude CAH and androgen-secreting tumours; manage by observation, not GnRH analogues. Address the metabolic associations (insulin resistance, central adiposity, dyslipidaemia, lower SHBG) and monitor for later PCOS-like features. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>K. Delayed puberty</p>
+<ul class="clinical-list"><li>Treat the underlying cause; induce puberty if needed. CDGP is a self-limited variant, and boys may be observed or receive a short course of low-dose testosterone to distinguish it from CHH.</li><li>Boys: testosterone esters intramuscularly are the most established induction therapy; human chorionic gonadotropin (hCG) plus FSH is used for fertility/CHH; pulsatile GnRH is physiological. Avoid oral methyltestosterone because of liver toxicity.</li><li>Girls: low-dose transdermal estradiol 3-7 mcg/day, increased about every 6 months over 24-36 months; add a progestogen after 18-24 months or on breakthrough bleeding. Avoid ethinyl estradiol, conjugated equine oestrogens and combined oral contraceptive pills (OCPs) for induction.</li><li>CHH: fertility options include hCG plus FSH or pulsatile GnRH; genetic and reproductive counselling.</li><li>Turner and Klinefelter syndromes: karyotype confirmation and specialist management; estrogen/testosterone induction as above.</li><li>Functional hypogonadism: treat the energy deficit, eating disorder, coeliac disease, systemic illness, thyroid or cortisol disorder; fertility restoration depends on restoring the underlying condition. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Patient and family counselling is part of management. Consent, privacy and psychosocial support are important because early or late maturation affects body image, peer relationships and self-esteem. Treatment decisions at the edges of the evidence - particularly GnRHa at 7-9 years in girls and choice of induction regimen - require shared decision-making. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>10.1 Complications and prognosis</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Prognostic and complication points in the source:</p>
+<ul class="clinical-list"><li>CPP causes accelerated growth and advanced bone age; treatment with GnRHa slows growth and bone maturation, and withdrawal bleeding occurs 2-3 weeks after the first dose. Menarche occurs about 16 months after stopping.</li><li>GnRHa adverse effects: injection-site reactions or sterile abscess, headache, hot flushes, QT prolongation (leuprolide), and rarely slipped capital femoral epiphysis or intracranial hypertension.</li><li>GH or oxandrolone are not recommended as adjuncts.</li><li>MAS: blood PCR may miss GNAS1 mosaicism; FGF23 excess with phosphate wasting; other endocrinopathies (thyrotoxicosis, GH excess, Cushing); tamoxifen has endometrial risk; cystectomy or oophorectomy should be avoided.</li><li>Testotoxicosis: secondary CPP can develop and requires GnRHa.</li><li>hCG-secreting tumours: boys virilise with small testes; underlying tumour determines prognosis.</li><li>Van Wyk-Grumbach: levothyroxine reverses the syndrome.</li><li>Premature thelarche is self-limited but rare progression to CPP can occur; ovarian microcysts are more frequent.</li><li>Premature adrenarche is associated with insulin resistance, central adiposity, dyslipidaemia and lower SHBG; possible later PCOS-like features, but longitudinal data are inconsistent.</li><li>Delayed puberty: CDGP is self-limited; CHH, Turner, Klinefelter, POI and other causes may require long-term hormone therapy and fertility management. Turner girls have normal adrenarche because adrenal androgens are intact.</li><li>PPP is often incomplete, atypically sequenced and fertility is not attained.</li><li>Psychosocial effects and lower self-esteem can accompany early or late maturation. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Long-term health considerations that follow from the source include adult height, bone health, menstrual cyclicity, fertility and metabolic health. Girls with premature adrenarche and insulin resistance may benefit from lifestyle assessment, and women with POI or Turner syndrome need long-term oestrogen replacement and fertility counselling. Tumour-related precocity requires surveillance for recurrence or associated syndromes. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>10.2 Follow-up and counselling</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Follow-up recommendations in the source:</p>
+<ul class="clinical-list"><li>CPP on GnRHa: monitor clinical examination, bone age/chronological age, predicted adult height and LH after GnRHa; random LH is unreliable. Counsel about withdrawal bleeding 2-3 weeks after the first dose, menarche about 16 months after stopping, and adverse effects including injection-site reactions/sterile abscess, headache, hot flushes, QT prolongation and rare slipped capital femoral epiphysis or intracranial hypertension.</li><li>Non-progressive CPP: observe.</li><li>MAS: monitor for ovarian cysts and bleeding, FGF23/phosphate wasting and other endocrinopathies; use letrozole, fulvestrant or tamoxifen with endometrial caution and avoid oophorectomy/cystectomy.</li><li>Testotoxicosis: monitor for secondary CPP; add GnRHa if it develops.</li><li>CAH: confirm with ACTH stimulation and follow androgen control; do not treat premature adrenarche with GnRHa before excluding CAH.</li><li>Premature thelarche: follow for rare progression to CPP; typical cases need no bloods or bone age.</li><li>Premature adrenarche: monitor metabolic features (insulin resistance, central adiposity, dyslipidaemia, lower SHBG) and watch for later PCOS-like features.</li><li>Delayed puberty: review the underlying cause; induction schedule for girls is low-dose transdermal estradiol 3-7 mcg/day, increased every ~6 months over 24-36 months, with progestogen added after 18-24 months or on breakthrough bleeding; for boys, testosterone esters are the established induction and hCG plus FSH is used for fertility/CHH. Avoid oral methyltestosterone in boys and ethinyl estradiol/conjugated oestrogens/OCPs for girls.</li><li>CDGP: reassure, monitor growth and pubertal progression; CHH is suggested when gonadotropins remain low after a priming course.</li><li>Genetic counselling for familial CPP (MKRN3), testotoxicosis (LHCGR), Kallmann syndrome (ANOS1, FGFR1), CHARGE (CHD7) and other syndromic causes. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source does not give a universal duration of follow-up after puberty completion or a specific transition-of-care protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Counselling should be developmentally appropriate and confidential. Discuss body changes, fertility potential, the difference between isolated premature thelarche/adrenarche and true precocious puberty, and the reasons for investigations. For adolescents with delayed puberty, address body image, peer comparison, school performance and emotional health. Transition to adult gynaecology or endocrinology is needed for Turner syndrome, POI, CHH needing fertility treatment and complex syndromes. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>10.3 High-yield revision, rapid recall and MCQs</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Unless otherwise marked, all items in this section are preserved or adapted from the module source material (Endotext clinical notes, golden rules, examiner traps, 15 flashcards and 10 MCQs).</p>
+<h3>A. Fifteen last-minute pearls (source)</h3>
+<ol class="clinical-list"><li>First sign: breast bud in girls; testis volume at least 4 mL in boys.</li><li>Gonadarche is not adrenarche.</li><li>KNDy neurons generate GnRH pulses; MKRN3 is the brake.</li><li>Mini-puberty is a diagnostic window in infancy.</li><li>Precocious: before 8 years in girls and before 9 years in boys; delayed: no breast by 13 years in girls and testis less than 4 mL by 14 years in boys.</li><li>CPP: pubertal LH, advanced bone age; hypothalamic hamartoma in the young.</li><li>GnRH analogues downregulate receptors; benefit is clear if started before 7 years.</li><li>McCune-Albright: GNAS1 mosaic triad.</li><li>Testotoxicosis: LHCGR; boys only.</li><li>hCG tumours virilise boys, not girls.</li><li>Van Wyk-Grumbach: hypothyroid, delayed bone age.</li><li>17-OHP above 200 ng/dL suggests non-classic CAH.</li><li>CDGP is the most common cause of delay; CHH stays low after priming.</li><li>Kallmann syndrome equals CHH plus anosmia (ANOS1).</li><li>In girls, induce puberty with low-dose transdermal estradiol.</li></ol>
+<h3>B. Numbers and thresholds to memorise</h3>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------------------+-----------------------------------------------------------------+
+| Item                                       | Value / rule                                                    |
++--------------------------------------------+-----------------------------------------------------------------+
+| First sign in girls                        | Breast bud (Tanner B2)                                          |
+| First sign in boys                         | Testis volume &gt;=4 mL, length &gt;=2.5 cm; adult ~20-25 mL          |
+| Tanner stage of onset                      | Stage 2                                                         |
+| Peak height velocity                       | Girls breast stage 2-3; boys testicular stage 3-4               |
+| Menarche                                   | ~2-2.5 years after breast onset in the source's normal timeline |
+| Leukorrhoea                                | 6-12 months before menarche                                     |
+| Growth after menarche                      | Only 4-6 cm                                                     |
+| Spermaturia                                | From genital stage 3                                            |
+| Pubic hair stage 2 (boys)                  | 12-20 months after genital stage 2                              |
+| Terminal hair (boys)                       | ~3 years after pubic hair                                       |
+| Gynaecomastia                              | ~50% of boys, transient                                         |
+| Adrenarche                                 | ~6-8 years                                                      |
+| Precocious puberty                         | &lt;8 years girls; &lt;9 years boys                                   |
+| Delayed puberty                            | No breast by 13 y, no menarche by 15 y, or &gt;3 y thelarche to    |
+|                                            | menarche (girls); testis &lt;4 mL by 14 y (boys)                   |
+| Basal LH suggesting CPP                    | &gt;0.3-0.5 mIU/mL (ultrasensitive, morning)                       |
+| Leuprolide-stimulated peak LH              | &gt;~3.3-5 mIU/mL at 0.5-4 h                                       |
+| 17-OHP screen for NCAH                     | &gt;200 ng/dL (6 nmol/L), early morning; ACTH 0.25 mg at 30/60 min |
+| MRI indication for CPP                     | All boys; girls with onset &lt;6 years                             |
+| Intracranial lesion yield                  | ~25% if onset &lt;6 years vs ~3% after 6 years                     |
+| CDGP share of delayed puberty              | ~70% of boys, ~32% of girls                                     |
+| MKRN3 in familial CPP                      | 33-46%                                                          |
+| Turner prevalence                          | 1 in 2500                                                       |
+| Klinefelter prevalence                     | 1 in 667                                                        |
+| CHH testis volume clue                     | &lt;=1.1 mL (sensitivity 100%, specificity 91%)                    |
+| FSH-stimulated inhibin B suggesting CHH    | &lt;116 pmol/L                                                     |
+| Cranial radiotherapy risk                  | &gt;30 Gy                                                          |
+| MAS mosaicism detection                    | Blood PCR 20-30% lymphocytes; tissue &gt;80%                       |
+| Girls' induction estradiol                 | 3-7 mcg/day transdermal; increase every ~6 months over 24-36 mo |
+| Progestogen addition                       | After 18-24 months or on breakthrough bleeding                  |
+| Menarche after stopping GnRHa              | ~16 months                                                      |
+| Withdrawal bleeding after first GnRHa dose | 2-3 weeks                                                       |
++--------------------------------------------+-----------------------------------------------------------------+</pre>
+<h3>C. Source examiner traps</h3>
+<ul class="clinical-list"><li>Equating pubic hair with central puberty; pubarche reflects adrenarche and can occur without gonadarche. Score hair and breast/testis separately.</li><li>Calling lipomastia thelarche without palpation (the &quot;donut sign&quot; in obesity).</li><li>Assuming boys have an early growth spurt like girls.</li><li>Thinking dynorphin stimulates GnRH; kisspeptin and neurokinin B stimulate and dynorphin is inhibitory.</li><li>Using random basal LH to monitor GnRHa suppression; use a stimulation test or LH 30-120 minutes after the analogue plus clinical and growth indices.</li><li>Treating every girl aged 7-9 years automatically; shared decision-making is required.</li><li>Misreading high LH in a girl under 2 years as CPP; mini-puberty can do this.</li><li>Normal pelvic ultrasound excludes a cyst: oestrogen-secreting cysts regress and scans after bleeding may be normal.</li><li>Expecting a positive family history of male-limited precocity to affect girls.</li><li>Forgetting hypothyroidism as a cause of precocity (Van Wyk-Grumbach).</li><li>Starting GnRHa for premature thelarche or adrenarche; these variants have prepubertal gonadotropins and are managed by observation.</li><li>Using GnRH stimulation tests to differentiate CDGP from CHH; they overlap.</li><li>Starting an OCP to induce puberty; avoid ethinyl estradiol and combined OCPs for induction.</li><li>Missing anosmia or micropenis in delayed puberty.</li><li>Using random LH in a girl under 2 years (mini-puberty).</li><li>Oophorectomy in McCune-Albright.</li><li>Treating premature thelarche/adrenarche with GnRHa.</li><li>Ethinyl estradiol for puberty induction.</li></ul>
+<h3>D. Source flashcards (concise Q&amp;A)</h3>
+<p>Q1. What is the difference between gonadarche and adrenarche? A. Gonadarche is reactivation of the GnRH pulse generator and gonadal steroid secretion. Adrenarche is zona reticularis maturation (DHEA, DHEAS, androstenedione, 11-oxyandrogens) causing pubarche. They are dissociated.</p>
+<p>Q2. What is the first sign of puberty in girls and boys?</p>
+<h3>A. Girls: breast bud (Tanner stage 2). Boys: testicular volume at least 4 mL and length at least 2.5 cm.</h3>
+<p>Q3. When is peak height velocity?</p>
+<h3>A. Girls: between breast stages 2 and 3 (early). Boys: between testicular stages 3 and 4 (late).</h3>
+<p>Q4. Which neurons form the GnRH pulse generator?</p>
+<h3>A. KNDy neurons (kisspeptin, neurokinin B, dynorphin) in the infundibular/arcuate nucleus. Kisspeptin and NKB stimulate; dynorphin inhibits.</h3>
+<p>Q5. What is MKRN3? A. A paternally expressed imprinted gene (15q11.2) encoding an E3 ubiquitin ligase that restrains GnRH release; paternal loss-of-function is the commonest genetic cause of familial CPP.</p>
+<p>Q6. What is mini-puberty and why is it useful? A. Transient postnatal HPG activation (boys: LH and testosterone peak in the first months; girls: higher FSH for years). It helps diagnose DSD and congenital hypogonadotropic hypogonadism (micropenis); Turner infants have high FSH.</p>
+<p>Q7. What are the features and work-up of CPP? A. Early isosexual puberty with advanced bone age, accelerated growth and pubertal LH (basal &gt;0.3-0.5; stimulated &gt;3.3-5 mIU/mL). Idiopathic in most girls; organic lesions common in boys. MRI for boys and girls younger than 6 years.</p>
+<p>Q8. What are the principles of GnRH analogue therapy? A. Super-agonists downregulate pituitary receptors, halting puberty and slowing bone maturation. Clear benefit before 7 years. Expect withdrawal bleeding at 2-3 weeks; monitor growth and bone age/chronological age, not random LH.</p>
+<p>Q9. What is McCune-Albright syndrome? A. Post-zygotic GNAS1 (Arg201His/Cys) activating mutation: gonadotropin-independent precocious puberty, café-au-lait macules with irregular borders, polyostotic fibrous dysplasia (with possible FGF23 excess, thyrotoxicosis, GH excess, Cushing syndrome).</p>
+<p>Q10. What is testotoxicosis (FMPP)? A. Autosomal dominant activating LHCGR mutation; boys 2-6 years with high testosterone, suppressed gonadotropins and symmetric testes smaller than expected; girls unaffected. Treat with antiandrogen plus aromatase inhibitor.</p>
+<p>Q11. Why do hCG-secreting tumours not cause precocity in girls?</p>
+<h3>A. hCG stimulates the LH receptor; boys make testosterone, but girls lack FSH so granulosa cells have no aromatase and cannot make oestradiol.</h3>
+<p>Q12. What is Van Wyk-Grumbach syndrome? A. Primary hypothyroidism with breast development, vaginal bleeding, galactorrhoea, no pubic hair, delayed bone age and an enlarged pituitary; TSH cross-reacts with the FSH receptor; reverses with levothyroxine.</p>
+<p>Q13. What is the biochemical screen for non-classic CAH?</p>
+<h3>A. Early-morning 17-hydroxyprogesterone above 200 ng/dL (6 nmol/L); confirm with ACTH stimulation (0.25 mg, samples at 30/60 minutes).</h3>
+<p>Q14. How do you distinguish CDGP from CHH? A. It is difficult; stimulation tests overlap. Use history (family history, anosmia, micropenis), testosterone priming for 3-4 months then 3-4 months of observation (CDGP progresses, CHH stays low), inhibin B and genetics. CDGP is the commonest cause.</p>
+<p>Q15. How is puberty induced in girls? A. Low-dose transdermal estradiol (3-7 mcg/day), increased every ~6 months over 24-36 months; add a progestogen at 18-24 months or on breakthrough bleeding; avoid ethinyl estradiol, conjugated oestrogens and OCPs.</p>
+<h3>E. Source MCQs with answers</h3>
+<ol class="clinical-list"><li>Onset of puberty in boys is defined by testicular volume of at least:</li></ol>
+<h3>A. 1 mL  B. 2 mL  C. 4 mL  D. 10 mL</h3>
+<p>Answer: C. Onset is testicular volume at least 4 mL and length at least 2.5 cm; adult volume about 20-25 mL.</p>
+<ol class="clinical-list"><li>Which gene loss-of-function is the commonest cause of familial central precocious puberty?</li></ol>
+<h3>A. KISS1R  B. MKRN3  C. ANOS1  D. LHCGR</h3>
+<p>Answer: B. Paternally inherited MKRN3 loss-of-function (the brake on GnRH) causes familial CPP.</p>
+<ol class="clinical-list"><li>A 2-year-old boy has a hepatic mass, penile enlargement and pubic hair; testes are small. What is the likely mechanism?</li></ol>
+<h3>A. LHCGR mutation  B. hCG-secreting hepatoblastoma  C. Kallmann syndrome  D. Premature adrenarche</h3>
+<p>Answer: B. hCG acts on LH receptors to raise testosterone without FSH, so testes stay small. Girls would not develop precocity.</p>
+<ol class="clinical-list"><li>A 4-year-old girl has vaginal bleeding, café-au-lait macules with irregular borders and a bone lesion. Which mutation?</li></ol>
+<h3>A. MKRN3  B. GNAS1  C. LHCGR  D. CYP21A2</h3>
+<p>Answer: B. McCune-Albright: post-zygotic activating GNAS1 mutation.</p>
+<ol class="clinical-list"><li>A girl has early breast development, vaginal bleeding, delayed bone age, no pubic hair and short stature. What is the next test?</li></ol>
+<h3>A. Karyotype  B. TSH  C. LH stimulation  D. Brain MRI</h3>
+<p>Answer: B. Van Wyk-Grumbach (primary hypothyroidism). Delayed bone age distinguishes it from other precocity.</p>
+<ol class="clinical-list"><li>Which basal early-morning level suggests non-classic 21-hydroxylase deficiency?</li></ol>
+<h3>A. 17-OHP &gt;200 ng/dL  B. DHEAS &lt;10  C. Cortisol &gt;30  D. TSH &gt;10</h3>
+<p>Answer: A. 17-OHP above 200 ng/dL (6 nmol/L) is a sensitive and specific screen; ACTH stimulation confirms.</p>
+<ol class="clinical-list"><li>Which is the commonest cause of delayed puberty?</li></ol>
+<h3>A. Turner syndrome  B. Kallmann syndrome  C. Constitutional delay of growth and puberty  D. Craniopharyngioma</h3>
+<p>Answer: C. CDGP accounts for about 70% of boys and about 32% of girls with delayed puberty.</p>
+<ol class="clinical-list"><li>A boy of 15 has delayed puberty, anosmia and a cleft lip. Which gene is classically implicated?</li></ol>
+<h3>A. ANOS1  B. CYP21A2  C. GNAS1  D. TP53</h3>
+<p>Answer: A. Kallmann syndrome (CHH with anosmia) is classically due to X-linked ANOS1 variants; FGFR1 also causes cleft and dental agenesis.</p>
+<ol class="clinical-list"><li>Which regimen is preferred for pubertal induction in a girl with hypogonadism?</li></ol>
+<h3>A. Combined oral contraceptive pill  B. Ethinyl estradiol 20 mcg  C. Low-dose transdermal estradiol with gradual increase  D. Conjugated equine estrogen</h3>
+<p>Answer: C. Transdermal estradiol 3-7 mcg/day, increased every ~6 months, avoids first-pass liver effects; progestogen is added after 18-24 months.</p>
+<ol class="clinical-list"><li>MRI brain is most strongly recommended in which presentation of CPP?</li></ol>
+<h3>A. Girl aged 8.5 years, asymptomatic  B. Girl aged 5 years  C. Premature thelarche at 18 months  D. Premature adrenarche at 7 years</h3>
+<p>Answer: B. Intracranial lesions are found in about 25% of girls with CPP onset before 6 years vs about 3% after 6 years; MRI is also recommended in boys.</p>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The flowcharts below preserve the source's diagnostic and management logic. They do not add drug doses or thresholds beyond the source.</p>
+<h4>Flowchart 39-1. Early or precocious puberty</h4>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------------------------------------+
+| Secondary sexual characteristics before 8 years (girls) or        |
+| before 9 years (boys)                                              |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| History and examination: growth chart, Tanner stage, testicular   |
+| volume, skin lesions, visual fields, family history, exposures     |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Bone age and growth velocity; basal ultrasensitive LH/FSH;        |
+| sex steroids (LC-MS/MS)                                           |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Leuprolide (GnRH agonist) stimulation: pubertal peak LH?          |
++-------------------------------------------------------------------+
+             | YES (central)                     | NO (peripheral)
+             | pubertal peak LH, advanced        | suppressed LH/FSH, often
+             | bone age                          | atypical
+             v                                   v
++-------------------------------------------+   +-----------------------------------------------+
+| Central precocious puberty               |   | Peripheral precocious puberty                 |
+| - Brain MRI: all boys; girls &lt;6 years    |   | - Girls: ovarian cyst/tumour, MAS,             |
+|   (lesions ~25% &lt;6 y vs ~3% after 6 y);  |   |   hypothyroidism, CAH, adrenal tumour          |
+|   consider if other risk features        |   | - Boys: testotoxicosis, hCG tumour, Leydig     |
+| - Treat cause; GnRHa if indicated:       |   |   tumour, CAH                                  |
+|   clear benefit &lt;7 years; 7-9 years      |   | - Both: exogenous steroids                     |
+|   shared decision; monitor growth,       |   | - Check 17-OHP, TSH, hCG, adrenal steroids,    |
+|   bone age, LH after GnRHa               |   |   pelvic/testicular ultrasound, GNAS1/LHCGR    |
+| - Non-progressive CPP: observe           |   | - Treat specific cause; avoid oophorectomy in  |
+| - Secondary CPP: treat cause; add GnRHa  |   |   MAS; add GnRHa only if secondary CPP         |
++-------------------------------------------+   +-----------------------------------------------+</pre>
+<p>Note (parallel consideration, not a downstream step): if gonadotropins are prepubertal and there is isolated breast development or isolated pubic/axillary hair, consider benign variants:</p>
+<ul class="clinical-list"><li>Premature thelarche (12-24 months; typical: observe, no bloods or bone age, no GnRHa)</li><li>Premature adrenarche (&lt;8 girls / &lt;9 boys; ACTH test to exclude CAH; observe, no GnRHa)</li></ul>
+<h4>Flowchart 39-2. Delayed puberty</h4>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------------------------------------+
+| Delayed puberty: girls no breast by 13 years, no menarche by 15   |
+| years, or &gt;3 years thelarche to menarche; boys testis &lt;4 mL by    |
+| 14 years                                                           |
++-------------------------------------------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+| Measure LH/FSH (plus inhibin B and bone age); review history      |
+| (family history, anosmia, micropenis, cryptorchidism, illness,    |
+| exercise, eating disorder, drugs) and examination                |
++-------------------------------------------------------------------+
+                                  |
+                                  v
+                 +----------------------------------+
+                 | LH/FSH elevated?                 |
+                 +----------------------------------+
+                    | YES                      | NO
+                    v                          v
++------------------------------------+   +---------------------------------------------------+
+| Hypergonadotropic hypogonadism     |   | Low/normal gonadotropins:                         |
+| - Karyotype for Turner/Klinefelter |   | - CDGP vs CHH vs functional/acquired HH           |
+| - Evaluate for POI (FMR1, STAG3),  |   | - Testis volume &lt;=1.1 mL suggests CHH;            |
+|   gonadal dysgenesis, anorchia,    |   |   inhibin B lower in CHH; FSH-stimulated          |
+|   galactosaemia, mumps, chemo/RT,  |   |   inhibin B &lt;116 pmol/L suggests CHH              |
+|   torsion                          |   | - Boys: 3-4 months low-dose testosterone, then    |
+| - Treat cause; induce puberty      |   |   3-4 months observation (CHH stays low, CDGP     |
+|   with sex steroids                |   |   progresses); girls: estradiol priming           |
++------------------------------------+   | - Review/ treat functional and acquired causes    |
+                                         +---------------------------------------------------+
+                                                              |
+                                                              v
+                                           +--------------------------------------+
+                                           | Puberty induction if needed:         |
+                                           | Boys: testosterone esters IM; or     |
+                                           | hCG + FSH for fertility/CHH;         |
+                                           | pulsatile GnRH. Avoid oral methyl-   |
+                                           | testosterone.                        |
+                                           | Girls: transdermal estradiol         |
+                                           | 3-7 mcg/day, increase every ~6 months|
+                                           | over 24-36 months; add progestogen   |
+                                           | after 18-24 months or breakthrough   |
+                                           | bleeding; avoid ethinyl estradiol,   |
+                                           | conjugated estrogens and OCPs.       |
+                                           +--------------------------------------+</pre>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Flowcharts are guides, not substitutes for specialist assessment. The source explicitly says CDGP is a diagnosis of exclusion and that GnRH and hCG stimulation tests overlap between CDGP and CHH; clinical course and priming trials are more useful. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_39_Normal_and_Abnormal_Puberty_Endotext_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

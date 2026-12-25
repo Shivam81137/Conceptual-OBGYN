@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 12 — ESGO Follow-Up (PIFU), HPV miRNAs &amp; Oncological Imaging / SLN</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 12 — ESGO Follow-Up (PIFU), HPV miRNAs &amp; Oncological Imaging / SLN</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 12 — ESGO Follow-Up (PIFU), HPV miRNAs &amp; Oncological Imaging / SLN</h1>
+  <p>Module ID: pg-mod-12-pifu-mirna-imaging-sln</p>
+<p>Short title: PIFU, miRNAs, Imaging &amp; SLN</p>
+<p>Weightage: Very High Yield</p>
+<p>Source tag: Handwritten clinical revision (pp. 120-132) - ESGO 2025 follow-up - Renz et al. 2025 ovarian review - IETA - IOTA</p>
+<p>Rebuild status: Corpus-derived clinical revision. Facts marked <span class="badge badge-slate">[SOURCE NOTE]</span> are preserved from the existing module source material. Prose marked <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> is added organisational or established textbook explanation. Attributions marked <span class="badge badge-teal">[CURRENT GUIDELINE]</span> or <span class="badge badge-blue">[RESEARCH EVIDENCE]</span> reflect guidance named in the source material and have NOT been independently re-verified against live publications in this pass.</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p>This module covers survivorship and oncological imaging in gynaecological cancer: patient-initiated follow-up (PIFU) after treatment, HPV-associated microRNAs (miR-21, miR-34a, miR-29), pelvic imaging for vulvar and cervical cancer including the ultrasound sliding sign, standardised endometrial ultrasound reporting (IETA), adnexal mass classification (IOTA Simple Rules and the ADNEX model), whole-body diffusion-weighted MRI (WB-DWI), and sentinel lymph-node (SLN) mapping with ICG, ultrastaging and isolated tumour cells (ITCs).</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Source tag: Handwritten clinical revision (pp. 120-132) - ESGO 2025 follow-up - Renz et al. 2025 ovarian review - IETA - IOTA. [CURRENT GUIDELINE: ESGO 2025 follow-up; IETA; IOTA]</p>
+<p>Clinical relevance in OB-GYN practice:</p>
+<ul class="clinical-list"><li>Follow-up of gynaecological cancer survivors consumes substantial outpatient capacity; PIFU can reduce low-value routine appointments for selected low-risk patients while preserving rapid specialist access, but it is never discharge without a safety net.</li><li>Imaging must answer a defined clinical question. Choosing the wrong modality or misreading a dynamic ultrasound sign or an adnexal mass report can lead to missed malignancy or unnecessary surgery.</li><li>Ovarian cancer surveillance is complicated by CA-125: treating an isolated rise before clinical/radiological relapse does not improve overall survival (MRC OV05/EORTC 55955).</li><li>Endometrial ultrasound reporting must be standardised; the commonest error is reporting a thin endometrium when it was never fully visualised.</li><li>IOTA Simple Rules and ADNEX are ultrasound-based decision tools that do not replace histopathology.</li><li>Sentinel lymph-node mapping is a targeted staging technique that depends on a strict algorithm (bilateral mapping, removal of suspicious nodes, side-specific lymphadenectomy on failed mapping, ultrastaging) and has false negatives.</li></ul>
+<p>Main clinical objectives:</p>
+<ol class="clinical-list"><li>Define PIFU, its eligibility, safety-net requirements, limits and disease-specific caveats (ovarian, vulvar, cervical).</li><li>Explain MRC OV05/EORTC 55955 and the interpretation of CA-125 in follow-up.</li><li>Describe the biology and investigational status of miR-21, miR-34a and miR-29.</li><li>Select imaging for vulvar/cervical cancer; explain the sliding sign.</li><li>Apply IETA reporting rules, including correct double-layer measurement and the &quot;non-measurable&quot; rule.</li><li>Apply IOTA Simple Rules (B1-B5, M1-M5) and the ADNEX model (variables, outputs).</li><li>State principles, limitations and appropriate use of WB-DWI.</li><li>Describe SLN mapping with ICG, failed-mapping algorithms, ultrastaging and nodal deposit definitions (macrometastasis, micrometastasis, ITCs).</li></ol>
+<p>Associations with gynaecological practice (pregnancy/fertility/long-term):</p>
+<ul class="clinical-list"><li>Ovarian cancer survivors include women of reproductive age; PIFU eligibility depends on recurrence risk and ability to access care; CA-125 monitoring must be interpreted in context.</li><li>Low-grade early ovarian cancer may have a lower recurrence risk, and PIFU may be considered in selected cases. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Vulvar cancer is specifically marked as unsuitable for PIFU in the notes; higher-risk disease and patients needing active toxicity management require scheduled specialist review. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>SLN mapping is used in endometrial cancer (apparent uterine-confined disease) and selected early cervical cancer; it may avoid systematic lymphadenectomy and its lymphoedema/lymphocele morbidity, but requires ultrastaging and adherence to algorithmic rules. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>There is no pregnancy-specific content in this module; imaging and surgical staging decisions in pregnancy require separate specialist consideration. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<p>Evidence base and limitation statement: this is a corpus-derived rebuild from a handwritten revision source attributed to ESGO 2025 follow-up, Renz et al. 2025 ovarian review, IETA and IOTA. No live guideline or publication re-verification was performed in this pass. The source material gives no numerical incidence or prevalence data for PIFU use, miRNA diagnostic accuracy or imaging performance; Sections 03 and 04 state this limitation explicitly.</p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>ESGO-ESTRO-ESP guidelines for the management of patients with endometrial carcinoma: update 2025. (Lancet Oncol, 2025). Europe PMC PMID 40744042; DOI 10.1016/s1470-2045(25)00167-6. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A40744042&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC record retrieved and confirmed; this ESGO guideline contains follow-up recommendations, but it is not a standalone &quot;ESGO 2025 follow-up&quot; document.</li><li>European Society of Gynaecological Oncology resource-stratified guidelines for the management of patients with cervical cancer. (Int J Gynecol Cancer, 2026). Europe PMC PMID 41494219; DOI 10.1016/j.ijgc.2025.102747. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41494219&amp;format=json&amp;resultType=core&amp;pageSize=1 Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC record retrieved and confirmed; this ESGO guideline includes follow-up recommendations, but it is not a standalone &quot;ESGO 2025 follow-up&quot; document.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.</li><li>A standalone publication titled &quot;ESGO 2025 follow-up&quot; was not located during this pass; the follow-up content should be verified against the current ESGO recommendations for each tumour site.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<p>Patient-initiated follow-up (PIFU) <span class="badge badge-slate">[SOURCE NOTE]</span>: a supported survivorship pathway in which selected, clinically well patients who have completed treatment are not automatically booked into routine review for a defined period, but contact a named specialist team when symptoms or concerns arise. They have clear instructions and a direct route back to specialist care.</p>
+<p>PIFU is NOT:</p>
+<ul class="clinical-list"><li>Discharge without a safety net. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Appropriate for every cancer type, stage or patient. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>A substitute for planned surveillance or toxicity review where those are required. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>CA-125 at follow-up: a serum marker that may be considered in context if it was informative at baseline and the patient wishes to use it; it is not a stand-alone trigger for chemotherapy in an asymptomatic patient. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>microRNA (miRNA): short non-coding RNAs that regulate gene expression after transcription by binding target messenger RNA and promoting degradation or inhibiting translation. One miRNA can regulate multiple targets and one target may be regulated by multiple miRNAs. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>OncomiR: a miRNA that promotes oncogenic pathways when overexpressed. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Tumour-suppressor miRNA: a miRNA that restrains proliferation, invasion or survival when expressed normally. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>miR-21: widely studied as an oncomiR in several solid tumours, including gynaecological cancers; increased expression is associated with reduced tumour-suppressor pathway expression, increased proliferation and survival, reduced apoptosis, invasion/migration, metastatic behaviour and treatment resistance in selected cohorts. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>miR-34a: commonly described as a tumour-suppressor miRNA linked to p53-regulated cellular responses; effects include cell-cycle arrest, promotion of apoptosis, inhibition of proliferation and modulation of invasion/epithelial-mesenchymal transition pathways; reduced expression described in several malignancies; relationship with HPV-associated disease is biologically complex and not a single direct pathway. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>miR-29 family: includes miR-29a, miR-29b and miR-29c; generally described as tumour-suppressive in several cancer settings; regulates extracellular matrix and collagen pathways, DNA methylation machinery and epigenetic regulation, proliferation, invasion, metastasis, apoptosis and tumour-microenvironment signalling. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Sliding sign: a dynamic sonographic manoeuvre assessing whether two adjacent structures glide freely or appear fixed by adhesions or deep infiltrating disease. Positive sliding sign = structures move freely relative to each other; negative sliding sign = structures do not glide freely, suggesting fixation, adhesions and possible pouch-of-Douglas obliteration. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>IETA: International Endometrial Tumor Analysis group - standardised terminology for describing the endometrium on ultrasound. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Karlsson ratio: a historical ultrasound approach used in postmenopausal bleeding assessment that compares endometrial thickness with an anteroposterior uterine dimension; recognise as historical and do not substitute for current pathways or endometrial sampling. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>IOTA Simple Rules: International Ovarian Tumor Analysis ultrasound morphology rules classifying an adnexal mass as benign, malignant or inconclusive using five benign (B) and five malignant (M) features. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>ADNEX: Assessment of Different NEoplasias in the adneXa - a multivariable model estimating the probability of benign tumour, borderline tumour, stage I invasive cancer, stage II-IV invasive cancer and secondary metastatic tumour. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Whole-body diffusion-weighted MRI (WB-DWI): MRI technique sensitive to microscopic movement of water molecules; highly cellular tissue may restrict diffusion and appear bright on high-b-value DWI with a low apparent diffusion coefficient (ADC), allowing whole-body survey without ionising radiation in selected patients. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Sentinel lymph node (SLN): the first node or group of nodes receiving lymphatic drainage from a primary tumour. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Ultrastaging: enhanced pathological assessment using additional serial sections and immunohistochemistry when appropriate, to detect low-volume nodal metastases (micrometastases and isolated tumour cells) and improve nodal staging accuracy. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Macrometastasis: nodal deposit greater than 2 mm. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Micrometastasis: nodal deposit greater than 0.2 mm and up to 2 mm. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Isolated tumour cells (ITCs): single cells or small clusters up to 0.2 mm, or a very low cell count according to pathology criteria. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material provides no numerical incidence data for gynaecological cancer recurrence, PIFU uptake, miRNA alterations, adnexal malignancy, sentinel-node mapping success/failure or imaging findings. No incidence rate is therefore quoted.</p>
+<p>Qualitative incidence-related points supported by the source:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> In ovarian cancer follow-up, recurrence risk and symptoms matter; ESGO/ESMO guidance is described as not supporting routine PIFU for all ovarian cancer patients; low-grade early ovarian cancer may have a lower recurrence risk, and PIFU may be considered in selected cases.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Vulvar cancer is specifically marked as unsuitable for PIFU in the notes; higher-risk disease requires scheduled specialist review.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> SLN mapping can be used in selected patients with apparent uterine-confined endometrial cancer and selected early cervical cancer; mapping failure and false negatives occur and require an algorithm.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A normal-appearing lymph node on imaging can still contain micrometastasis; imaging cannot exclude microscopic nodal disease (vulvar groin ultrasound; general caveat).</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Small lesions may be missed by WB-DWI; false positives occur; ADC values overlap between benign and malignant conditions.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> miRNA expression changes are described in many cancer studies but no single signature is universally validated for routine screening.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Incidence of recurrence depends on cancer type, stage, grade, histology, molecular class, completeness of primary treatment and follow-up duration. Incidence of nodal micrometastasis/ITCs depends on tumour type, stage and pathological ultrastaging protocol. The source gives no numbers; local registry/audit data are needed.</p>
+<p>Incidence vs prevalence: incidence = new events over time; prevalence = existing proportion at a point in time. No numerical values for either are given in this module source.</p>
+<p>Data limitation: no numerical incidence figures are available in this source material.</p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material provides no numerical prevalence figures for any condition or test performance in this module:</p>
+<ul class="clinical-list"><li>No prevalence of PIFU-eligible survivors, ovarian recurrence, vulvar recurrence, endometrial cancer, cervical cancer, adnexal malignancies or miRNA abnormalities.</li><li>No numerical prevalence of macrometastasis, micrometastasis or ITCs in SLN specimens.</li><li>No numerical prevalence of positive sliding sign, IOTA inconclusive results or ADNEX category probabilities.</li><li>No numerical prevalence of false-positive WB-DWI or of mapping failure.</li></ul>
+<p>Qualitative points only:</p>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Adnexal masses are heterogeneous; some are inconclusive on Simple Rules (both B and M features, or neither).</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> IOTA features include B and M criteria; both or neither means inconclusive, requiring expert ultrasound, ADNEX or MRI.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> ITCs have different clinical significance by tumour type and stage and should not be equated automatically with macrometastatic nodal disease.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A negative sliding sign suggests fixation/adhesions and possible pouch-of-Douglas obliteration, but is not histological proof of invasion; technique, probe pressure, patient position and operator experience affect interpretation.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> MicroRNAs are investigational; expression varies by tissue, blood, exosomes, assay platform and normalisation.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Prevalence of endometrial pathology in postmenopausal bleeding rises with age and risk factors (obesity, unopposed oestrogen, tamoxifen, Lynch syndrome); the source lists these risk factors but provides no numerical prevalence. Prevalence of lymphoedema after systematic lymphadenectomy differs from SLN-only series, but no figures are given.</p>
+<p>Data limitation: numerical prevalence cannot be quoted from this module source.</p>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<h3>A. Risk factors for recurrence / need for scheduled follow-up (PIFU ineligibility)</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> High or uncertain recurrence risk; active or maintenance treatment; clinical-trial follow-up requirements; unresolved complications or late effects; cognitive, communication, psychological, social or access barriers; patient preference for scheduled appointments.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Ovarian cancer: recurrence risk and symptoms matter; ESGO/ESMO described as not supporting routine PIFU for all ovarian cancer patients; examination alone may be insufficient to detect recurrence in some ovarian cancer contexts.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Vulvar cancer: specifically marked as unsuitable for PIFU in the notes; higher-risk disease and patients needing active toxicity management require scheduled specialist review.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Higher stage/grade, residual disease after surgery, aggressive histology/molecular subtype and positive nodes increase recurrence risk; the source does not give a risk stratification table.</li></ul>
+<h3>B. Risk factors for ovarian/adnexal malignancy (from imaging/mass features; not a formal epidemiological list in source)</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> IOTA malignant features: M1 irregular solid tumour; M2 ascites; M3 at least four papillary structures; M4 irregular multilocular-solid tumour with largest diameter at least 100 mm; M5 very strong blood flow (colour score 4).</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> ADNEX variables include age, type of centre, maximum lesion diameter, maximum solid-component diameter, number of papillary projections, more than 10 locules, acoustic shadows, ascites and optional CA-125.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Established epidemiological factors (nulliparity, family history/BRCA, older age, obesity, endometriosis for certain subtypes) are not discussed in the source and are outside the source data; do not attribute numbers to them.</li></ul>
+<h3>C. Risk factors for endometrial pathology / sampling (from IETA block)</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Obesity, unopposed oestrogen, tamoxifen, Lynch syndrome, focal lesion or inadequate visualisation push toward sampling or hysteroscopy.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Persistent or recurrent postmenopausal bleeding requires further evaluation even if one thickness measurement is reassuring.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Age/postmenopausal status and bleeding are central clinical triggers for evaluation.</li></ul>
+<h3>D. Risk factors for nodal metastasis/mapping failure (SLN)</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Mapping failure, false-negative mapping, learning curve and equipment dependence; tumour type/stage affect ITC significance; grossly suspicious/enlarged nodes must be removed regardless of mapping.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Side-specific assessment is required because unilateral mapped node does not complete bilateral nodal assessment.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Higher-grade/higher-stage tumours, bulky disease and prior surgery can alter lymphatic mapping; the source does not quantify these.</li></ul>
+<h3>E. Factors increasing difficulty with miRNA interpretation</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Assay method, specimen type (tissue, blood, exosomes), tumour subtype, study population, assay platform and normalisation all affect results; association does not prove causation.</li></ul>
+<h3>F. Risk factors for false-positive/limited imaging</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Inflammation and benign cellular lesions can mimic malignancy on WB-DWI; ADC overlap between benign and malignant; motion/susceptibility artefact; small lesions may be missed; availability/expertise vary.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Ultrasound is operator dependent; negative sliding sign technique/probe pressure/position/operator experience affect interpretation.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> CT/PET-CT: inflammatory uptake can mimic malignancy; PET-CT radiation; CT lower pelvic soft-tissue contrast; MRI may over- or underestimate microscopic invasion.</li></ul>
+<h3>G. Protective/facilitating factors</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> For PIFU: completed primary treatment, clinically well with no active/recurrent disease, no ongoing toxicity requiring scheduled assessment, understanding of warning symptoms, ability to access service, shared decision and informed agreement, and a service able to provide timely assessment.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> For SLN: validated cancer-specific protocol, correct tracer/injection, bilateral mapping attempted, removal of suspicious nodes, side-specific algorithm on failed mapping, ultrastaging requested, documentation of laterality/sites.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> For imaging: asking a defined clinical question, structured reporting (IETA/IOTA terms), expert ultrasound when inconclusive, and tissue confirmation where indicated.</li></ul>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<h3>[CLINICAL EXPLANATION / SOURCE NOTE]</h3>
+<ol class="clinical-list"><li>Follow-up and recurrence biology</li></ol>
+<ul class="clinical-list"><li>After primary treatment, recurrence risk reflects residual microscopic disease, tumour biology (grade, histology, molecular class), stage and completeness of treatment. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>Ovarian cancer commonly recurs within the peritoneum; CA-125 may rise before clinical/radiological relapse (biochemical relapse), but MRC OV05/EORTC 55955 found no overall-survival benefit from starting chemotherapy solely because CA-125 rose before clinical relapse. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Routine clinical examination alone may be insufficient to detect recurrence in some ovarian cancer contexts; symptom reporting and targeted investigations are important. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<ol class="clinical-list"><li>miRNA biology in HPV-associated and gynaecological cancer</li></ol>
+<ul class="clinical-list"><li>miRNAs are short non-coding RNAs (~20-24 nucleotides; <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>) that bind target mRNA to promote degradation or inhibit translation. They fine-tune gene expression networks rather than acting as single on/off switches. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>miR-21 (oncomiR): overexpression is associated with reduced tumour-suppressor signalling, increased proliferation/survival, reduced apoptosis, invasion/migration, metastatic behaviour and treatment resistance in selected cohorts. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>miR-34a (tumour suppressor): p53-regulated responses including cell-cycle arrest, apoptosis, inhibition of proliferation, modulation of invasion/EMT; reduced expression in several malignancies; relationship with HPV-associated disease is biologically complex and not a single direct pathway. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>miR-29 family (often tumour suppressive): regulates extracellular matrix and collagen pathways, DNA methylation machinery and epigenetic regulation, proliferation, invasion, metastasis, apoptosis and tumour-microenvironment signalling. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Clinical translation is limited: no single miRNA signature is universally validated for routine screening; results vary by tissue, blood, exosomes, assay platform and normalisation; association does not prove causation. All three exam miRNAs remain investigational biomarkers. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<ol class="clinical-list"><li>Pelvic imaging and local invasion</li></ol>
+<ul class="clinical-list"><li>MRI high soft-tissue contrast depicts tumour size, stromal/parametrial invasion, vaginal extension, pelvic sidewall and adjacent-organ involvement; it can over- or underestimate microscopic invasion. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Ultrasound real-time assessment allows dynamic manoeuvres; a negative sliding sign indicates that adjacent structures (e.g., sliding of the vagina/uterus against the rectum/pouch of Douglas) do not glide freely, suggesting fixation by adhesions or deep infiltrating disease. It is an adjunct, not histological diagnosis. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Lymph node micrometastasis cannot be excluded by normal imaging appearance; nodes may need tissue confirmation. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<ol class="clinical-list"><li>Endometrial ultrasound and IETA</li></ol>
+<ul class="clinical-list"><li>The endometrium is described systematically: thickness (double-layer), midline, morphology/echogenicity, endometrial-myometrial junction, vascularity/Doppler pattern, intracavitary fluid, focal lesions and completeness of visualisation. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>If the whole endometrium is not seen, the correct report is non-measurable, not thin; assigning a value from a partial view is unreliable and may falsely reassure. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Thickened/heterogeneous/focal/vascular patterns and risk factors prompt sampling; a thin, clearly visualised endometrium lowers the probability of cancer, but persistent/recurrent bleeding still requires further evaluation. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<ol class="clinical-list"><li>Adnexal masses and IOTA/ADNEX</li></ol>
+<ul class="clinical-list"><li>Simple Rules use morphological features reflecting benign vs malignant architecture/vascularity:</li><li>B1 unilocular cyst; B2 solid component &lt;7 mm; B3 acoustic shadows; B4 smooth multilocular tumour &lt;100 mm; B5 no blood flow (colour score 1).</li><li>M1 irregular solid tumour; M2 ascites; M3 &gt;=4 papillary structures; M4 irregular multilocular-solid tumour &gt;=100 mm; M5 very strong blood flow (colour score 4).</li><li>Interpretation: &gt;=1 B and no M = benign; &gt;=1 M and no B = malignant; both B and M or neither = inconclusive. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>ADNEX is a multivariable model incorporating clinical (age, centre type), ultrasound (maximum lesion diameter, largest solid component, papillary projections, &gt;10 locules, acoustic shadows, ascites) and optional CA-125 variables to estimate probabilities for five tumour categories. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<ol class="clinical-list"><li>Diffusion-weighted MRI</li></ol>
+<ul class="clinical-list"><li>DWI probes Brownian motion of water; densely cellular tumours restrict diffusion (high signal on high-b-value DWI, low ADC). Inflammation/benign cellular lesions can also restrict diffusion; small lesions may be missed; ADC overlaps; motion/susceptibility artefact degrades images. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>DWI is interpreted with conventional MRI sequences; it does not replace histology or standard staging. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<ol class="clinical-list"><li>Sentinel lymph node biology and pathology</li></ol>
+<ul class="clinical-list"><li>Lymphatic drainage from a tumour passes first to one or a few sentinel nodes; identifying and removing them allows targeted staging. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>ICG (indocyanine green) is a fluorescent dye visualised with near-infrared imaging; cervical injection at multiple sites/quadrants with superficial and deep components according to protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Bilateral mapping is the goal because unilateral mapped node does not complete bilateral nodal assessment; failed mapping on one side requires side-specific lymphadenectomy under the disease-specific algorithm. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Ultrastaging (serial sections +/- immunohistochemistry) detects low-volume deposits: macrometastasis &gt;2 mm; micrometastasis &gt;0.2 mm up to 2 mm; ITCs &lt;=0.2 mm or very low cell count. ITC significance varies by tumour type/stage. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<h3>A. PIFU / survivorship presentation</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Warning symptoms for recurrence (patients must be taught to recognise and report):</li><li>New or persistent abdominal or pelvic pain</li><li>Increasing distension</li><li>Early satiety</li><li>Unexplained weight loss</li><li>Fatigue</li><li>Vaginal bleeding or discharge</li><li>Bowel or bladder symptoms</li><li>Persistent cough or breathlessness</li><li>New leg swelling or unilateral limb pain</li><li>New vulvar or vaginal lesion</li><li>Groin or pelvic lump</li><li>Persistent bone pain</li><li>Neurological symptoms or unexplained headache</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A symptom is not proof of recurrence; it is a reason for appropriate clinical assessment.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Routine clinical examination alone may be insufficient to detect recurrence in some ovarian cancer contexts; follow-up should be risk- and symptom-directed.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Cervical cancer follow-up: individualise by recurrence risk, treatment and survivorship needs; take relevant history, examine with speculum and bimanual examination when indicated, investigate according to symptoms/findings.</li></ul>
+<h3>B. miRNA / biomarker presentation</h3>
+<ul class="clinical-list"><li>miRNAs are not clinical symptoms or signs; they are investigational biomarkers with potential uses in early detection/triage, prognosis and recurrence-risk estimation, monitoring treatment response and identifying therapeutic targets. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>No miRNA is a stand-alone screening or diagnostic test; abnormal expression is not a clinical diagnosis. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Imaging presentations / findings</h3>
+<ul class="clinical-list"><li>Vulvar cancer: clinical examination and biopsy establish diagnosis; imaging assesses local extent, adjacent structures and nodal/distant disease. Larger lesions or suspected extension beyond vulva may need MRI to assess relationship to urethra, vagina, anus and deep soft tissue. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Cervical cancer: MRI assesses tumour size and stromal extent, distance from tumour to internal os when relevant, parametrial invasion, vaginal extension, pelvic sidewall and adjacent-organ involvement; contributes to fertility-sparing assessment in selected patients. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Endometrial ultrasound: abnormal patterns prompting sampling include focal lesion, heterogeneous/thickened endometrium, irregular endometrial-myometrial junction, abnormal vascularity, intracavitary fluid, non-visualisation, or persistent/recurrent postmenopausal bleeding. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Adnexal mass: ultrasound features listed in IOTA; ascites, papillary projections, solid components, irregularity, strong blood flow raise concern. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>SLN: no clinical symptoms; mapping findings (bilateral vs unilateral, failed mapping, suspicious nodes) direct surgical action. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Red flags / urgent situations [CLINICAL EXPLANATION unless noted]</h3>
+<ul class="clinical-list"><li>New neurological symptoms, unexplained headache, persistent bone pain, cough/breathlessness, unilateral leg swelling, bowel obstruction symptoms or heavy vaginal bleeding in a cancer survivor -&gt; urgent assessment for recurrence. [SOURCE NOTE list of warning symptoms; urgency CLINICAL EXPLANATION]</li><li>Incidental finding of non-measurable endometrium with postmenopausal bleeding -&gt; further evaluation (sampling/hysteroscopy), not reassurance. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Inconclusive IOTA mass -&gt; do not reassure; expert ultrasound/ADNEX/referral. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Grossly suspicious/enlarged node on SLN mapping -&gt; remove regardless of mapping. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Suspected recurrence or second primary -&gt; obtain histological confirmation when feasible. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Differential presentation</h3>
+<ul class="clinical-list"><li>Recurrence vs treatment-related late effects (e.g., radiation fibrosis, lymphoedema, neuropathy), infection, benign bowel/bladder conditions, second primary. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>CA-125 rise: biochemical relapse vs false-positive (peritoneal irritation, benign gynaecological/ GI disease); treat the patient, not the number; MRC OV05/EORTC 55955. [SOURCE NOTE + CLINICAL EXPLANATION]</li><li>Vulvar/vaginal lesion: recurrence vs infection/dystrophy/second primary; biopsy. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>Nodal deposit: macrometastasis vs micrometastasis vs ITCs; pathology criteria. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>miRNA association vs causation and vs established tests. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<h3>A. Clinical suspicion and history</h3>
+<ul class="clinical-list"><li>PIFU contact: triage by named oncology nurse or specialist team; clarify symptom onset and severity; review original cancer and treatment; examine where indicated and arrange targeted tests. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>History: cancer type, stage, histology, treatment (surgery, radiotherapy, chemotherapy), time since treatment, recurrence risk, active toxicity, maintenance treatment, clinical trial status, comorbidities, performance status, patient preference and access. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Symptoms: full warning-symptom list above. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>CA-125 history: was it informative at baseline; trend; patient preference to use it; do not assume treating an isolated rise before clinical/radiological recurrence improves survival. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Examination</h3>
+<ul class="clinical-list"><li>General and focused examination according to symptoms; for cervical cancer follow-up, speculum and bimanual examination when indicated. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Vulvar examination and biopsy of new lesions. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Abdominal examination for distension, mass, ascites; lymph node examination (groin, supraclavicular); rectal examination where relevant. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>For imaging: define clinical question before requesting scan. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Diagnostic criteria / tests</h3>
+<p>PIFU eligibility assessment <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ol class="clinical-list"><li>Primary treatment complete: no active treatment, maintenance or trial requirement that mandates scheduled review.</li><li>Clinical wellness: no evidence of active/recurrent disease and no toxicity needing scheduled assessment.</li><li>Capability: can the patient recognise warning symptoms, communicate concerns and access the service?</li><li>Shared decision: patient preference and understanding of the pathway.</li><li>Safety net: named contact, written symptom list, response-time expectations and rapid re-entry.</li><li>Triage any contact: clarify symptoms, review tumour/treatment history, examine and investigate as justified.</li><li>Return to scheduled care if risk, toxicity, capability or patient preference changes.</li></ol>
+<p>Recurrence diagnosis <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ul class="clinical-list"><li>Histological confirmation when recurrence or second primary is suspected and biopsy is feasible.</li><li>Document contact, assessment, communication and clear next step.</li><li>Imaging/tests targeted to symptoms/findings.</li></ul>
+<p>Imaging diagnosis:</p>
+<ul class="clinical-list"><li>Vulvar cancer: clinical examination + biopsy establish diagnosis; imaging assesses local extent, adjacent structures and nodal/distant disease. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Cervical cancer: MRI for local staging; endovaginal/transrectal ultrasound alternative by trained expert when MRI unavailable/difficult; CT/PET-CT for systemic disease in selected patients. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Endometrial: TVUS with IETA structured report; endometrial biopsy or hysteroscopy according to clinical pathway; non-measurable endometrium requires further evaluation when indicated. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Adnexal mass: expert ultrasound -&gt; IOTA Simple Rules -&gt; if inconclusive (both/neither), expert ultrasound/ADNEX/MRI; ADNEX risk estimation supports referral discussions. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>SLN: disease-specific protocol; ICG mapping + near-infrared; ultrastaging. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Differential diagnosis</h3>
+<ul class="clinical-list"><li>PIFU: recurrence vs late effects vs unrelated symptoms; do not attribute new symptoms to treatment without assessment. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li>CA-125 rise: biochemical recurrence vs benign/inflammatory cause; confirm with imaging/histology where appropriate. [SOURCE NOTE / CLINICAL EXPLANATION]</li><li>Endometrial: endometrial cancer vs hyperplasia/polyp vs benign bleeding; histology central. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Adnexal mass: benign vs borderline vs stage I vs stage II-IV vs metastatic; IOTA/ADNEX probabilities not histological diagnosis. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Nodal disease: macrometastasis vs micrometastasis vs ITCs; imaging-negative micrometastasis possible. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Diagnostic pitfalls</h3>
+<ul class="clinical-list"><li>Reading PIFU as discharge without a safety net. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Offering PIFU to a patient with active toxicity/unresolved complications or high/uncertain recurrence risk. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Assuming every early-stage ovarian cancer is eligible for PIFU. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Using routine vaginal vault cytology as a substitute for clinical assessment. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Treating a rising CA-125 alone as automatic trigger for chemotherapy. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Calling miR-21 a tumour suppressor; describing miR-34a/miR-29 as established screening tests; treating association as causation. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Reporting a non-visualised endometrium as thin. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Measuring a single endometrial layer and calling it double-layer; using Karlsson ratio as substitute for histology; reassuring persistent PMB because one scan looked thin. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Forcing an inconclusive IOTA result into benign; forgetting solid component &lt;7 mm is benign; counting &gt;=4 papillations as benign; treating ADNEX output as histology; assuming CA-125 mandatory for ADNEX. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Using WB-DWI as universal first-line staging; diagnosing malignancy from low ADC alone; skipping biopsy because DWI looked suspicious. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Accepting unilateral SLN mapping as bilateral assessment; ignoring suspicious node because not mapped; equating ITCs with macrometastatic disease; omitting ultrastaging; documenting only total node count without laterality/site. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Treating a negative sliding sign as proof of invasion; using CT as first-line for local pelvic soft-tissue staging; excluding nodal disease because node looked normal; reporting sliding sign as histological diagnosis. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Diagnostic approach -&gt; see Section 11 (Pathways 1-4).</h3>
+<h3>08.1 Classification, grading and staging</h3>
+<h3>A. Follow-up models</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------+------------------------------------------------------+------------------------------------------------------+
+| Feature                       | PIFU                                                 | Scheduled follow-up                                   |
++-------------------------------+------------------------------------------------------+------------------------------------------------------+
+| Appointment pattern           | Patient contacts the team                            | Pre-booked reviews                                   |
+| Patient role                  | Active symptom reporting                             | Attends planned visits                               |
+| Safety requirement            | Direct rapid re-entry to specialist care             | Planned review pathway                               |
+| Best suited to                | Selected low-risk, clinically well patients after treatment | Patients needing surveillance, toxicity review or high-risk review |
+| Investigations                | Triggered by concern and recurrence risk             | Risk- and protocol-directed                          |
+| Not appropriate when          | Fixed surveillance or toxicity schedule required     | Not applicable; scheduled care required              |
++-------------------------------+------------------------------------------------------+------------------------------------------------------+</pre>
+<h3>B. miRNA classification by role</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+---------------------------------------------+----------------------------------------------------------------+--------------------------------------+
+| miRNA                | Typical role                                | Common cancer signal / pathways                                | Clinical status / exam association   |
++----------------------+---------------------------------------------+----------------------------------------------------------------+--------------------------------------+
+| miR-21               | OncomiR                                     | Increased expression; survival, invasion, proliferation        | Investigational; oncogenic miRNA     |
+| miR-34a              | Tumour suppressor                           | Reduced expression; p53-linked cell-cycle arrest and apoptosis | Investigational; p53-associated      |
+| miR-29 family (a/b/c)| Often tumour suppressor                    | Reduced expression in several tumour settings; ECM, epigenetic and growth regulation | Investigational; ECM and DNMT regulation |
++----------------------+---------------------------------------------+----------------------------------------------------------------+--------------------------------------+</pre>
+<h3>C. Imaging modality classification</h3>
+<pre class="diagram" aria-label="Clinical diagram">+---------------------+------------------------------------------------------------------+-----------------------------------------------------------------------------------------------+
+| Modality            | Main strength                                                    | Main limitation                                                                               |
++---------------------+------------------------------------------------------------------+-----------------------------------------------------------------------------------------------+
+| MRI                 | Best soft-tissue detail for local pelvic extent and treatment planning | Longer scan; availability; may over- or underestimate microscopic invasion                   |
+| Ultrasound          | Real-time, accessible pelvic assessment; dynamic maneuvers (sliding sign) | Operator dependent; cannot exclude microscopic nodal disease                                  |
+| CT                  | Rapid systemic staging and abdominal disease mapping             | Ionising radiation; lower soft-tissue contrast in pelvis                                      |
+| PET-CT              | Metabolic assessment in selected staging or recurrence settings  | Radiation; inflammatory uptake can mimic malignancy                                          |
+| WB-DWI/MRI          | Whole-body diffusion information without ionising radiation      | False positives; protocol/expertise dependent; not universal first-line                       |
++---------------------+------------------------------------------------------------------+-----------------------------------------------------------------------------------------------+</pre>
+<h3>D. IETA structured reporting elements and correct measurement</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------+----------------------------------------------------+------------------------------------------------------------+
+| Measurement element         | Correct practice                                   | Incorrect practice                                         |
++-----------------------------+----------------------------------------------------+------------------------------------------------------------+
+| Plane                       | Mid-sagittal                                       | Oblique or off-axis                                        |
+| Thickness type              | Double-layer thickness                             | Measuring only one layer                                   |
+| Orientation                 | Perpendicular to the endometrial midline           | Angled across the cavity                                   |
+| Site                        | Maximum thickness at the thickest point            | A convenient but non-maximal point                         |
+| Units                       | Report in millimetres                              | Unstated or mixed units                                    |
+| Non-visualisation           | Report as non-measurable                           | Assume non-visualisation equals a thin endometrium         |
++-----------------------------+----------------------------------------------------+------------------------------------------------------------+</pre>
+<p>Structured report also includes: midline, morphology and echogenicity, endometrial-myometrial junction, vascularity and Doppler pattern, intracavitary fluid, focal lesions, whether endometrium fully visualised. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<h3>E. IOTA Simple Rules - full classification</h3>
+<p>Benign features (B):</p>
+<pre class="diagram" aria-label="Clinical diagram">| Code | Feature |
+|------|---------|
+| B1   | Unilocular cyst |
+| B2   | Solid component with largest diameter less than 7 mm |
+| B3   | Acoustic shadows |
+| B4   | Smooth multilocular tumour with largest diameter less than 100 mm |
+| B5   | No blood flow, colour score 1 |</pre>
+<p>Malignant features (M):</p>
+<pre class="diagram" aria-label="Clinical diagram">| Code | Feature |
+|------|---------|
+| M1   | Irregular solid tumour |
+| M2   | Ascites |
+| M3   | At least four papillary structures |
+| M4   | Irregular multilocular-solid tumour with largest diameter at least 100 mm |
+| M5   | Very strong blood flow, colour score 4 |</pre>
+<p>Interpretation:</p>
+<ul class="clinical-list"><li>One or more B features and no M features -&gt; BENIGN.</li><li>One or more M features and no B features -&gt; MALIGNANT.</li><li>Both B and M features, or neither -&gt; INCONCLUSIVE. <span class="badge badge-slate">[SOURCE NOTE]</span> An inconclusive mass should not be forced into a benign category; expert ultrasound, ADNEX risk calculation or specialist assessment is appropriate.</li></ul>
+<h3>F. ADNEX model</h3>
+<p>Variables <span class="badge badge-slate">[SOURCE NOTE]</span>: age, type of centre, maximum lesion diameter, maximum diameter of largest solid component, number of papillary projections, more than 10 locules, acoustic shadows, ascites, and optional CA-125 (model may be calculated with or without CA-125 depending on version/setting). Output: probabilities (not histological diagnosis) for five categories <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ol class="clinical-list"><li>Benign tumour</li><li>Borderline tumour</li><li>Stage I invasive ovarian cancer</li><li>Stage II-IV invasive ovarian cancer</li><li>Secondary metastatic tumour Threshold: a 10 percent risk threshold is often used in referral discussions, but local guidance must be followed. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ol>
+<p>IOTA vs ADNEX:</p>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------+--------------------------------------------+------------------------------------------------------------+
+| Feature              | IOTA Simple Rules                          | ADNEX model                                                |
++----------------------+--------------------------------------------+------------------------------------------------------------+
+| Method               | Rule-based morphology                      | Multivariable risk model                                   |
+| Output               | Benign, malignant or inconclusive          | Probabilities across five tumour categories                |
+| Inputs               | Five B and five M ultrasound features      | Age, centre type, ultrasound features, optional CA-125     |
+| Strength             | Simple and rapid                           | More detailed risk stratification                          |
+| Limitation           | Some masses are inconclusive               | Requires correct inputs and calculation                    |
+| Role                 | Initial ultrasound classification          | Risk estimation and referral support                       |
++----------------------+--------------------------------------------+------------------------------------------------------------+</pre>
+<h3>G. Nodal deposit classification after ultrastaging</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------+------------------------------------------------------------------------------+--------------------------------------------------------------+
+| Category                    | Size / pathology criterion                                                   | Clinical note                                                |
++-----------------------------+------------------------------------------------------------------------------+--------------------------------------------------------------+
+| Macrometastasis             | Deposit greater than 2 mm                                                    | Conventional nodal metastasis                                 |
+| Micrometastasis             | Deposit greater than 0.2 mm and up to 2 mm                                   | Low-volume metastasis detected by ultrastaging               |
+| Isolated tumour cells (ITCs)| Single cells or small clusters up to 0.2 mm, or very low cell count per pathology criteria | Significance differs by tumour type/stage; do NOT automatically equate with macrometastatic nodal disease |
++-----------------------------+------------------------------------------------------------------------------+--------------------------------------------------------------+</pre>
+<h3>H. SLN mapping checklist (process classification)</h3>
+<ol class="clinical-list"><li>Correct tracer and injection protocol.</li><li>Bilateral mapping attempted.</li><li>All mapped nodes removed.</li><li>All suspicious nodes removed regardless of mapping.</li><li>Side-specific failed-mapping algorithm followed.</li><li>Ultrastaging requested.</li><li>ITCs, micrometastases and macrometastases distinguished.</li><li>Mapping laterality and node sites documented.</li></ol>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<h3>A. Initial investigations</h3>
+<ul class="clinical-list"><li>History and examination as Section 8.</li><li>Cancer antigen 125 (CA-125): consider in context if informative at baseline and patient wishes to use it; do not assume treating an isolated rise before clinical/radiological recurrence improves survival. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>If recurrence/second primary suspected: targeted imaging and histological confirmation when biopsy feasible. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>PIFU eligibility/safety-net assessment. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Specific laboratory tests</h3>
+<ul class="clinical-list"><li>CA-125: ovarian cancer follow-up marker; interpretation in context; no automatic chemotherapy for asymptomatic rise. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>No specific blood miRNA test is validated for routine care. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Standard haematology/biochemistry and liver/renal function as clinically indicated before surgery/systemic therapy; <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> the source material does not specify a panel.</li><li>Pathology: biopsy/histology for confirmation; immunohistochemistry as part of ultrastaging. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Confirmatory investigations</h3>
+<ul class="clinical-list"><li>Histological confirmation of recurrence or second primary when suspected and biopsy feasible. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Endometrial biopsy or hysteroscopy when indicated by PMB, risk factors, focal lesion, inadequate visualisation or persistent/recurrent bleeding. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>SLN ultrastaging: additional serial sections and immunohistochemistry when appropriate. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Tissue confirmation of suspicious nodes in context of primary tumour; imaging does not replace histopathology. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Imaging</h3>
+<ol class="clinical-list"><li>MRI: best soft-tissue detail for local pelvic staging and treatment planning; vulvar MRI for larger lesions/suspected extension beyond vulva (relationship to urethra, vagina, anus, deep soft tissue); cervical MRI for tumour size/stromal extent, distance to internal os, parametrial invasion, vaginal extension, pelvic sidewall/adjacent organs, fertility-sparing assessment. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Ultrasound: real-time pelvic assessment by experienced operator; vulvar groin ultrasound for inguinofemoral nodes and needle sampling of suspicious nodes (cannot exclude microscopic nodal disease); endovaginal/transrectal ultrasound for cervical local assessment alternative to MRI by trained expert; TVUS with IETA for endometrium; expert ultrasound for adnexal masses with IOTA/ADNEX. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>CT: more commonly used for systemic disease assessment in selected patients; rapid systemic staging/abdominal disease mapping; lower pelvic soft-tissue contrast; radiation. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>PET-CT: metabolic assessment in selected staging or recurrence settings; inflammatory uptake can mimic malignancy; radiation. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>WB-DWI/MRI: whole-body diffusion survey without ionising radiation in selected patients; see Section E/F below and Section 10. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Sliding sign: dynamic sonographic manoeuvre; positive = free gliding; negative = no free glide, suggesting fixation/adhesions/possible pouch-of-Douglas obliteration; adjunct not histological diagnosis; technique/probe pressure/position/operator experience affect interpretation. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ol>
+<h3>E. Histopathology / cytology</h3>
+<ul class="clinical-list"><li>Endometrial sampling/hysteroscopy: histology remains central; do not avoid because one measurement is reassuring. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Adnexal mass: imaging/ADNEX output is not a histological diagnosis; surgical pathology remains reference standard. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>SLN: ultrastaging with serial sections +/- immunohistochemistry; classify macrometastasis (&gt;2 mm), micrometastasis (&gt;0.2 to &lt;=2 mm), ITCs (&lt;=0.2 mm or very low cell count). <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Cytology: routine vaginal vault cytology is not a substitute for clinical assessment in follow-up. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Vulvar cancer: biopsy establishes diagnosis. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Molecular / genetic tests</h3>
+<ul class="clinical-list"><li>miRNA assays (miR-21, miR-34a, miR-29 family) are investigational; no single signature universally validated for routine screening; results vary by specimen type, assay platform and normalisation. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Tissue/blood/exosome miRNA measurements are research tools; do not replace HPV testing, cytology, histopathology or imaging. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Molecular classification of endometrial cancer (mentioned as integrated with SLN findings) is part of the broader oncological pathway; the source material gives no specific molecular assay details or threshold. [SOURCE NOTE context: &quot;integrated with histology, grade, LVSI, stage and molecular class&quot;]</li></ul>
+<h3>G. Fetal investigations</h3>
+<ul class="clinical-list"><li>Not applicable; no pregnancy-specific imaging recommendations are provided in this module source. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>H. Monitoring / follow-up investigations</h3>
+<ul class="clinical-list"><li>PIFU: investigations triggered by concern and recurrence risk; triage by named team; targeted tests. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Ovarian cancer: no single evidence-based schedule for every patient; commonly more frequent review in first years with intervals widening over time; CA-125 in context. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Cervical cancer: individualised follow-up; history, speculum/bimanual exam when indicated, investigations according to symptoms/findings. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>SLN: no separate imaging protocol specified; findings integrated with histology, grade, LVSI, stage and molecular class. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>WB-DWI: potential role in baseline, response assessment after systemic therapy, selected recurrence work-up and problem-solving when conventional imaging equivocal; not universal first-line. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<h3>A. Patient-initiated follow-up (PIFU)</h3>
+<p>Indication/eligibility <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ul class="clinical-list"><li>Completed primary treatment; clinically well with no active or recurrent disease; no ongoing toxicity requiring scheduled assessment; understands warning symptoms; able to access service; agrees after informed discussion; service able to provide timely assessment. Factors against PIFU <span class="badge badge-slate">[SOURCE NOTE]</span>:</li><li>High or uncertain recurrence risk; active or maintenance treatment; clinical-trial follow-up; unresolved complications or late effects; cognitive, communication, psychological, social or access barriers; patient preference for scheduled appointments. Implementation/safety net <span class="badge badge-slate">[SOURCE NOTE]</span>:</li><li>Named contact; written symptom list; response-time expectations; rapid re-entry pathway.</li><li>Triage contact: clarify symptom onset/severity, review original cancer and treatment, examine where indicated, arrange targeted tests.</li><li>Histology: obtain histological confirmation when recurrence/second primary suspected and biopsy feasible.</li><li>Documentation: record contact, assessment, communication and clear next step.</li><li>Return to scheduled care if risk, toxicity, capability or preference changes. Disease-specific caveats <span class="badge badge-slate">[SOURCE NOTE]</span>:</li><li>Ovarian cancer: ESGO/ESMO guidance described as not supporting routine PIFU for all ovarian cancer patients because recurrence risk and symptoms matter. Low-grade early ovarian cancer may have lower recurrence risk; PIFU may be considered in selected cases. There is no single evidence-based follow-up schedule for every patient; commonly more frequent review in first years with intervals widening over time. Routine examination alone may be insufficient to detect recurrence in some ovarian cancer contexts; follow-up should be risk- and symptom-directed.</li><li>Vulvar cancer: specifically marked as NOT suitable for PIFU in the notes; higher-risk disease and patients needing active toxicity management require scheduled specialist review.</li><li>Cervical cancer: individualise follow-up by recurrence risk, treatment and survivorship needs; history, speculum and bimanual examination when indicated, investigate according to symptoms/findings.</li><li>Other high-risk disease/active toxicity: scheduled specialist review.</li></ul>
+<p>CA-125 in follow-up <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ul class="clinical-list"><li>Consider in context if informative at baseline and patient wishes to use it.</li><li>Do not assume treating an isolated rise before clinical or radiological recurrence improves survival.</li><li>MRC OV05/EORTC 55955: no overall-survival benefit from starting chemotherapy solely because CA-125 had risen before clinical relapse.</li><li>An isolated CA-125 rise alone does not justify immediate chemotherapy in an asymptomatic ovarian cancer survivor; CA-125 may still be used in context if informative at baseline and patient wishes.</li></ul>
+<h3>B. miRNA research/clinical use</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> miR-21, miR-34a and miR-29 are teaching examples of oncomiR vs tumour-suppressor biology; clinical role remains investigational.</li><li>Potential uses: early detection and triage, prognosis and recurrence-risk estimation, monitoring treatment response, identifying therapeutic targets.</li><li>Limitations: no single miRNA signature universally validated for routine screening; results vary by tissue, blood, exosomes, assay platform, normalisation; association does not prove causation.</li><li>Do not substitute miRNA testing for HPV testing, cytology, histopathology or imaging.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Any future clinical application would require assay standardisation, prospective validation and demonstrated clinical utility; currently none is standard of care.</li></ul>
+<h3>C. Imaging use in vulvar and cervical cancer</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> General principle: imaging is selected according to the clinical question rather than performed as a fixed panel.</li><li>Local tumour extent, depth of invasion, parametrial/adjacent-organ involvement -&gt; MRI (best soft-tissue detail).</li><li>Nodal disease -&gt; ultrasound-guided sampling of suspicious groin nodes (vulvar); imaging cannot exclude micrometastasis.</li><li>Distant/systemic disease -&gt; CT or PET-CT in selected patients.</li><li>Real-time/dynamic assessment -&gt; ultrasound (including sliding sign as adjunct).</li><li>Vulvar cancer: clinical examination and biopsy establish diagnosis; MRI for larger lesions or suspected extension beyond vulva (urethra, vagina, anus, deep soft tissue); groin ultrasound for inguinofemoral nodes with needle sampling of suspicious nodes. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Cervical cancer: MRI for tumour size/stromal extent, distance to internal os, parametrial invasion, vaginal extension, pelvic sidewall/adjacent organs; fertility-sparing assessment in selected patients; endovaginal/transrectal ultrasound alternative by trained expert; MRI preferred when expertise unavailable or anatomy difficult. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Tissue confirmation: suspicious node evaluated in context of primary tumour and may require tissue confirmation; imaging does not replace histopathology. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Sliding sign: use as a dynamic adjunct; negative result suggests fixation/adhesions/possible pouch-of-Douglas obliteration; not histological proof; interpret with technique/probe pressure/position/operator experience in mind. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Avoid routine imaging without indication: repeated scans generate false positives and unnecessary procedures. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>D. Endometrial ultrasound and sampling</h3>
+<p>IETA reporting <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ol class="clinical-list"><li>Confirm whole endometrium visualised; if not -&gt; report non-measurable.</li><li>Measure in mid-sagittal plane: double-layer thickness perpendicular to endometrial midline at thickest point, in millimetres.</li><li>Describe morphology: uniform/heterogeneous, echogenicity, midline, endometrial-myometrial junction.</li><li>Assess vascularity: colour Doppler pattern and any focal lesion.</li><li>Check intracavitary fluid: appearance and any focal abnormality.</li><li>Decide on sampling: persistent bleeding, risk factors, focal lesions or inadequate visualisation require further evaluation.</li></ol>
+<p>Postmenopausal bleeding <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ul class="clinical-list"><li>TVUS can be an initial test in selected patients; a thin, clearly visualised endometrium lowers probability of cancer.</li><li>Persistent or recurrent bleeding requires further evaluation even if one thickness measurement is reassuring.</li><li>Risk factors (obesity, unopposed oestrogen, tamoxifen, Lynch syndrome), focal lesion or inadequate visualisation push toward sampling or hysteroscopy.</li><li>Histology remains central: endometrial biopsy or hysteroscopy is indicated according to clinical pathway, not avoided because one measurement is reassuring.</li><li>Karlsson ratio: historical concept only; do not confuse with double-layer thickness or use as substitute for current diagnostic pathways or endometrial sampling.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The source material does not give a numerical endometrial thickness cutoff for malignancy; use local guideline cutoffs rather than inventing one.</li></ul>
+<h3>E. Adnexal masses: IOTA Simple Rules and ADNEX</h3>
+<p>Workflow <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ol class="clinical-list"><li>Structured expert ultrasound; describe mass using standardised IOTA terms.</li><li>Apply Simple Rules; count B and M features.</li><li>Classify: B only -&gt; benign; M only -&gt; malignant; both or neither -&gt; inconclusive.</li><li>Do not force a category: inconclusive mass needs expert ultrasound, ADNEX or MRI.</li><li>Estimate risk when useful: ADNEX (age, centre type, lesion and solid-component size, papillary count, locules, shadows, ascites, optional CA-125).</li><li>Refer appropriately: malignant or high-risk masses to gynaecological oncology; benign features follow benign pathway.</li></ol>
+<ul class="clinical-list"><li>ADNEX gives five-category probabilities, not histological diagnosis; 10% threshold often used in referral discussions but follow local guidance. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>CA-125 is an optional ADNEX variable, not required in every version. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>F. Whole-body diffusion-weighted MRI</h3>
+<p>Role <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ul class="clinical-list"><li>Functional technique for selected patients, not universal replacement for standard staging or first-line imaging.</li><li>Potential applications: mapping nodal/distant disease, evaluating peritoneal or skeletal disease, baseline assessment, response assessment after systemic therapy, selected recurrence work-up, problem-solving when conventional imaging equivocal. Technique/interpretation <span class="badge badge-slate">[SOURCE NOTE]</span>:</li><li>Acquire conventional sequences with DWI; interpret DWI with anatomical sequences, not in isolation; correlate ADC and morphology; restricted diffusion alone is not malignancy. Limitations <span class="badge badge-slate">[SOURCE NOTE]</span>:</li><li>Small lesions may be missed; inflammation/benign cellular lesions can mimic malignancy; motion/susceptibility artefact; ADC overlap between benign and malignant; availability/expertise vary; does not replace tissue confirmation when required.</li><li>Never diagnose malignancy from low ADC alone or skip biopsy because DWI looked suspicious.</li></ul>
+<h3>G. Sentinel lymph node mapping and ultrastaging</h3>
+<p>Patient selection <span class="badge badge-slate">[SOURCE NOTE]</span>:</p>
+<ul class="clinical-list"><li>Endometrial cancer: selected patients with apparent uterine-confined disease; findings integrated with histology, grade, LVSI, stage and molecular class.</li><li>Cervical cancer: selected early cervical cancer patients; bilateral mapping, removal of suspicious nodes, side-specific lymphadenectomy on failed mapping and ultrastaging are key. Technique <span class="badge badge-slate">[SOURCE NOTE]</span>:</li></ul>
+<ol class="clinical-list"><li>Select patient under relevant algorithm.</li><li>Inject tracer by protocol: cervical ICG at multiple sites/quadrants, with superficial and deep components as specified (handwritten note specifically mentions four-point injection and high-definition/near-infrared visualisation).</li><li>Follow lymphatic channels; identify fluorescent sentinel nodes using near-infrared imaging.</li><li>Remove all mapped nodes AND any suspicious/enlarged node regardless of mapping.</li><li>Assess each pelvic side separately; if mapping fails on one side, perform side-specific lymphadenectomy under disease-specific algorithm.</li><li>Send for ultrastaging: serial sections and immunohistochemistry when appropriate.</li><li>Classify macrometastasis/micrometastasis/ITCs; integrate with histology, grade, LVSI, stage and molecular class.</li><li>Document mapping success, laterality, node location and any suspicious nodes. SLN versus systematic lymphadenectomy <span class="badge badge-slate">[SOURCE NOTE]</span>:</li></ol>
+<ul class="clinical-list"><li>SLN mapping is targeted, less extensive in suitable cases, detects low-volume disease through ultrastaging; depends on a mapping algorithm and has false negatives.</li><li>Systematic lymphadenectomy removes more nodes but carries greater morbidity (lymphocele, lymphoedema); <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> the source lists lymphocele/lymphoedema among SLN complications, but the general morbidity contrast is established. Complications <span class="badge badge-slate">[SOURCE NOTE]</span>:</li><li>Mapping failure, false-negative mapping, lymphocele and lymphoedema, vascular/nerve/ureteric injury, rare dye reaction, learning-curve/equipment dependence. ITC caveat <span class="badge badge-slate">[SOURCE NOTE]</span>:</li><li>Clinical significance differs by tumour type and stage; ITCs should not automatically be equated with macrometastatic nodal disease.</li></ul>
+<h3>H. Follow-up/surveillance after treatment (integrated)</h3>
+<ul class="clinical-list"><li>PIFU or scheduled review according to eligibility, risk, toxicity, preference and service capability. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Ovarian: no single evidence-based schedule; more frequent early review with widening intervals is common; CA-125 in context; do not treat asymptomatic CA-125 rise alone. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Cervical: individualised; symptom- and examination-directed investigations. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Endometrial: integrate SLN ultrastaging findings with histology/grade/LVSI/stage/molecular class to guide adjuvant decisions; [SOURCE NOTE context] specific adjuvant regimen not covered in this module source.</li><li>Imaging: only when it answers a defined question; avoid routine panels/repeated scans without indication. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>10.1 Complications and prognosis</h3>
+<h3>A. PIFU-related risks and prognosis</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> PIFU is never discharge without a safety net; risk is missed or delayed recurrence if symptom education, access or triage fails.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Not suitable for high/uncertain recurrence risk, active/maintenance treatment, trial follow-up, unresolved complications/late effects, cognitive/communication/psychological/social/access barriers, or when a fixed surveillance/toxicity schedule is required.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Vulvar cancer specifically marked unsuitable for PIFU; ovarian cancer not routinely suitable for all patients; low-grade early ovarian may be considered in selected cases.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Routine clinical examination alone may be insufficient to detect recurrence in some ovarian cancer contexts.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> MRC OV05/EORTC 55955: no overall-survival benefit from starting chemotherapy solely because CA-125 rose before clinical relapse; treating biochemical relapse alone can lead to unnecessary toxicity without survival gain.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Ovarian follow-up has no single evidence-based schedule; commonly more frequent review in first years with widening intervals.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Prognosis after recurrence depends on cancer type, recurrence site, treatment-free interval, prior therapy and performance status; the source gives no numerical survival figures.</li></ul>
+<h3>B. miRNA limitations and future outlook</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> All three exam miRNAs (miR-21, miR-34a, miR-29 family) remain investigational biomarkers; no single miRNA signature universally validated for routine screening; expression varies by tissue, blood, exosomes, assay platform and normalisation; association does not prove causation.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Potential uses: early detection/triage, prognosis and recurrence-risk estimation, monitoring treatment response, therapeutic target identification.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Prognostic/theranostic promise is not yet translated into validated clinical assays; do not use experimentally for patient management.</li></ul>
+<h3>C. Imaging-related limitations and complications</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> MRI may over- or underestimate microscopic invasion; normal-appearing node may contain micrometastasis; CT radiation and lower soft-tissue contrast; PET-CT radiation and inflammatory false positives; ultrasound operator dependence; sliding sign technique-dependent and not histological diagnosis; vulvar groin ultrasound cannot exclude microscopic nodal disease.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> WB-DWI: small lesions missed; false positives (inflammation/benign cellular lesions); motion/susceptibility artefact; ADC overlap; availability/expertise; does not replace tissue confirmation; not universal first-line.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Repeated scans without indication generate false positives and unnecessary procedures.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Contrast-related adverse reactions, nephrogenic systemic fibrosis (gadolinium, renal impairment), claustrophobia and retention/insurance burden are general imaging considerations; not specified in source.</li></ul>
+<h3>D. Endometrial ultrasound / adnexal imaging risks</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Non-visualised endometrium reported as thin may falsely reassure and delay diagnosis; measuring single layer mislabels thickness; Karlsson ratio does not replace histology; persistent PMB requires evaluation despite one reassuring scan.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Inconclusive IOTA mass forced into benign may delay referral; ADNEX output is not histological diagnosis; CA-125 not mandatory for ADNEX.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A thin clearly visualised endometrium lowers probability of cancer, but histology remains central when sampling is indicated.</li></ul>
+<h3>E. SLN mapping complications and false negatives</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Mapping failure, false-negative mapping, lymphocele, lymphoedema, vascular/nerve/ureteric injury, rare dye reaction (including ICG-related adverse reactions; <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> anaphylaxis rare), learning-curve/equipment dependence.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Unilateral mapped node does not complete bilateral nodal assessment; failed mapping requires side-specific lymphadenectomy under disease-specific algorithm; suspicious/enlarged nodes must be removed regardless of mapping.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> ITCs may be overinterpreted as macrometastatic disease; significance differs by tumour type and stage; ultrastaging detects low-volume disease but its management impact is tumour-specific.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> SLN mapping has false negatives and depends on a validated protocol; systematic lymphadenectomy provides more comprehensive nodal assessment but greater morbidity (lymphocele/lymphoedema). [CLINICAL EXPLANATION for systematic morbidity comparison]</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Prognosis of endometrial and early cervical cancer depends on stage, grade, LVSI, histology, molecular class and nodal status; ultrastaging findings must be integrated into this context.</li></ul>
+<h3>F. Prognostic factors relevant to this module</h3>
+<ul class="clinical-list"><li>PIFU: recurrence risk, cancer type/stage/grade, treatment toxicity, patient capability and service access determine suitability and outcomes. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Ovarian: low-grade early disease has lower recurrence risk than high-grade/advanced disease (source note: &quot;recurrence risk may be lower&quot; for low-grade early ovarian); CA-125 trend is a biomarker, not a treatment trigger. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Endometrial: histology, grade, LVSI, stage and molecular class integrated with SLN findings. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Cervical: recurrence risk, treatment and survivorship needs determine follow-up and imaging. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Adnexal mass: IOTA/ADNEX risk category, ascites, solid components/papillary projections, strong blood flow; histology definitive. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Nodal: macrometastasis vs micrometastasis vs ITCs; ITC significance varies by tumour type/stage. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Data limitation: no numerical recurrence, survival, complication or diagnostic accuracy figures are provided in this module source.</p>
+<h3>10.2 Follow-up and counselling</h3>
+<h3>A. PIFU follow-up schedule/monitoring</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> PIFU is not a fixed schedule; patients contact the team when symptoms/concerns arise. Safety net requires named contact, written warning symptoms, response-time expectations and rapid re-entry.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> No specified time limit for PIFU is given in the source material; the pathway applies for a defined period determined by local/service policy. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Triage contact: clarify onset/severity, review cancer/treatment, examine if indicated, arrange targeted tests; obtain histology when recurrence/second primary suspected and biopsy feasible; document contact/assessment/communication/next step.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Return to scheduled care if risk, toxicity, capability or patient preference changes.</li></ul>
+<h3>B. Scheduled follow-up</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Ovarian cancer: no single evidence-based schedule; commonly more frequent review in first years with intervals widening over time; CA-125 in context if baseline-informative and patient wishes; avoid treating asymptomatic rise alone (MRC OV05/EORTC 55955).</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Cervical cancer: individualised by recurrence risk, treatment and survivorship needs; relevant history, speculum and bimanual examination when indicated; investigate according to symptoms/findings.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Vulvar cancer and higher-risk disease/active toxicity: scheduled specialist review (not PIFU).</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Avoid routine vaginal vault cytology as substitute for clinical assessment.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> CA-125: do not assume treating an isolated rise before clinical or radiological recurrence improves survival.</li></ul>
+<h3>C. Warning signs to teach every PIFU patient <span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>New/persistent abdominal or pelvic pain</li><li>Increasing abdominal distension</li><li>Early satiety</li><li>Unexplained weight loss</li><li>Fatigue</li><li>Vaginal bleeding or discharge</li><li>Bowel or bladder symptoms</li><li>Persistent cough or breathlessness</li><li>New leg swelling or unilateral limb pain</li><li>New vulvar or vaginal lesion</li><li>Groin or pelvic lump</li><li>Persistent bone pain</li><li>Neurological symptoms or unexplained headache</li><li>A symptom is not proof of recurrence; it is a reason for assessment.</li></ul>
+<h3>D. Counselling points</h3>
+<ul class="clinical-list"><li>PIFU is structured self-management with a named route back into specialist care, never discharge without a safety net. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Patient education about recurrence symptoms is mandatory for safe PIFU. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Shared decision-making: patient preference for scheduled appointments is a valid reason to continue scheduled review. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Ovarian: explain no single evidence-based follow-up schedule; CA-125 may rise without clinical relapse; treating an isolated CA-125 rise before clinical/radiological relapse does not improve overall survival (MRC OV05/EORTC 55955). <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Vulvar: explain why scheduled specialist review is used rather than PIFU. [SOURCE NOTE context]</li><li>Imaging: explain that imaging is requested to answer a specific question; a normal scan does not exclude microscopic disease; inconclusive findings need expert review. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Endometrial: explain that a non-measurable endometrium is not &quot;thin&quot;; persistent bleeding needs sampling/hysteroscopy despite a reassuring scan. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Adnexal mass: explain IOTA/ADNEX estimates risk, does not give a tissue diagnosis; inconclusive masses need expert assessment. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>SLN: explain mapping may fail on one side and require side-specific lymphadenectomy; ultrastaging may detect low-volume disease/ITCs whose significance varies; bilateral mapping is the goal. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>miRNA: explain that miRNA tests are research/investigational and not standard of care; do not replace established tests. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Long-term surveillance / late effects</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> PIFU checklist includes unresolved complications or late effects as a reason against PIFU; active toxicity requires scheduled review.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> SLN avoids more extensive lymphadenectomy in selected patients, potentially reducing lymphoedema/lymphocele risk; <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> survivors should be counselled about lymphoedema risk and skin care if lymphadenectomy performed.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Late effects and psychological/social/spiritual needs should be addressed through the survivorship pathway; no specific schedule is provided in the source material. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>10.3 High-yield revision, rapid recall and MCQs</h3>
+<h3>A. Numbers, cutoffs and definitions</h3>
+<ul class="clinical-list"><li>PIFU: patient contacts named specialist team; safety net mandatory (named contact, written symptoms, response time, rapid re-entry).</li><li>Vulvar cancer: specifically NOT suitable for PIFU in notes.</li><li>Ovarian: ESGO/ESMO described as not supporting routine PIFU for all; low-grade early ovarian may be considered in selected cases; no single evidence-based schedule.</li><li>CA-125: MRC OV05/EORTC 55955 - no overall-survival benefit from starting chemotherapy solely for CA-125 rise before clinical relapse.</li><li>miR-21 = oncomiR; miR-34a = p53-linked tumour suppressor; miR-29 family = ECM/collagen, DNA methylation/epigenetic regulation, tumour suppressor; all investigational.</li><li>Endometrial thickness: mid-sagittal, double-layer, perpendicular to midline, thickest point, in mm; if not fully visualised -&gt; non-measurable; Karlsson ratio = historical (endometrial thickness vs AP uterine dimension), not a substitute for sampling.</li><li>IOTA benign: B1 unilocular cyst; B2 solid component &lt;7 mm; B3 acoustic shadows; B4 smooth multilocular tumour &lt;100 mm; B5 no blood flow (colour score 1).</li><li>IOTA malignant: M1 irregular solid tumour; M2 ascites; M3 &gt;=4 papillary structures; M4 irregular multilocular-solid tumour &gt;=100 mm; M5 very strong blood flow (colour score 4).</li><li>IOTA interpretation: &gt;=1 B and no M = benign; &gt;=1 M and no B = malignant; both/neither = inconclusive.</li><li>ADNEX: 5 categories (benign, borderline, stage I invasive, stage II-IV invasive, secondary metastatic); variables include age, centre type, max lesion diameter, max solid-component diameter, papillary count, &gt;10 locules, acoustic shadows, ascites, optional CA-125; 10% threshold often used for referral discussions.</li><li>WB-DWI: restricted diffusion on high-b-value DWI + low ADC; not malignancy-specific; not universal first-line; no ionising radiation.</li><li>SLN deposits: macrometastasis &gt;2 mm; micrometastasis &gt;0.2 mm up to 2 mm; ITCs &lt;=0.2 mm or very low cell count.</li><li>ICG: fluorescent dye; near-infrared; cervical multiple sites/quadrants with superficial and deep components (four-point injection in notes).</li><li>SLN checklist: 8 steps (tracer protocol, bilateral attempt, all mapped nodes, all suspicious nodes, side-specific failed-mapping algorithm, ultrastaging, distinguish ITC/micro/macro, document laterality/sites).</li><li>SLN complications: mapping failure, false negatives, lymphocele, lymphoedema, vascular/nerve/ureteric injury, rare dye reaction, learning curve/equipment.</li></ul>
+<h3>B. Key comparisons and frequently confused concepts</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------+---------------------------------------------------+---------------------------------------------------------------+
+| Concept                       | Correct concept                                   | Common confusion / trap                                       |
++-------------------------------+---------------------------------------------------+---------------------------------------------------------------+
+| PIFU                          | Supported self-management with named contact and rapid re-entry | Discharge without safety net; suitable for all early-stage cancers |
+| PIFU in vulvar cancer         | Specifically NOT suitable in notes                | Offering PIFU to all gynaecological cancers                   |
+| PIFU in ovarian cancer        | Not routine for all; selected low-grade early cases may be considered | Assuming all early-stage ovarian cancer eligible              |
+| CA-125 rise                   | Interpret in context; no automatic chemotherapy   | Treating CA-125 rise alone as relapse requiring immediate chemo |
+| Routine vault cytology        | Not substitute for clinical assessment            | Using vault cytology as follow-up substitute                  |
+| miR-21                        | OncomiR                                           | Calling it tumour suppressor                                  |
+| miR-34a                       | p53-linked tumour suppressor                      | Calling it established screening test                         |
+| miR-29                        | ECM/collagen, DNA methylation/epigenetic regulation | Calling it established screening test                         |
+| miRNA                         | Investigational; association != causation          | Presenting as validated routine test                          |
+| Sliding sign                  | Dynamic US adjunct; negative suggests fixation/adhesions | Reporting as histological diagnosis of invasion               |
+| IETA non-visualised           | Non-measurable                                    | Reporting as thin endometrium                                 |
+| Karlsson ratio                | Historical concept                                | Substitute for double-layer thickness/histology               |
+| IOTA inconclusive             | Both B and M, or neither                          | Forcing into benign or malignant                              |
+| IOTA B2                       | Solid component &lt;7 mm = benign                    | Forgetting this benign feature                                 |
+| IOTA M3                       | &gt;=4 papillary structures = malignant               | Counting papillations as benign                               |
+| ADNEX                         | Five-category probabilities, may use CA-125 optionally | Treating as histology or requiring CA-125 always             |
+| WB-DWI                        | Selected functional technique, false positives    | Universal first-line staging; low ADC = cancer                |
+| ITCs                          | &lt;=0.2 mm or very low cell count; significance varies | Equating with macrometastasis                                 |
+| Unilateral SLN mapping        | Does not complete bilateral assessment; side-specific lymphadenectomy on failed side | Accepting as complete nodal assessment                        |
+| Suspicious node               | Remove regardless of mapping                      | Ignoring because not sentinel                                 |
+| Ultrastaging                  | Serial sections + IHC; detects low volume         | Omitting after SLN removal                                    |
++-------------------------------+---------------------------------------------------+---------------------------------------------------------------+</pre>
+<h3>C. Golden rules and examiner traps (source-derived)</h3>
+<ol class="clinical-list"><li>PIFU is structured self-management with a named route back into specialist care, never discharge without a safety net.</li><li>Patient education about recurrence symptoms is mandatory for safe PIFU.</li><li>PIFU is not suitable for every cancer type or stage; vulvar cancer is specifically marked unsuitable in the notes.</li><li>An isolated CA-125 rise alone does not justify immediate chemotherapy; MRC OV05/EORTC 55955 found no survival benefit from treating CA-125 rise before clinical relapse.</li><li>miR-21 is a classic oncomiR; miR-34a and miR-29 are commonly tumour-suppressive; no miRNA is a validated stand-alone screening test.</li><li>miR-29 regulates extracellular matrix, collagen and DNA methylation machinery.</li><li>MRI is the preferred modality for local pelvic soft-tissue staging; CT is for systemic disease mapping.</li><li>A negative sliding sign suggests fixation/adhesions and possible pouch-of-Douglas obliteration, but is not histological proof.</li><li>A normal-appearing lymph node on imaging can still contain micrometastasis.</li><li>A negative sliding sign is not proof of invasion; technique/probe pressure/position/operator experience affect interpretation.</li><li>IETA standardises endometrial ultrasound reporting; endometrium measured as double-layer sagittal thickness perpendicular to midline at thickest point.</li><li>A non-visualised endometrium is non-measurable, not thin.</li><li>The Karlsson ratio is historical and does not replace endometrial sampling when indicated.</li><li>IOTA Simple Rules use five benign and five malignant features.</li><li>B features only = benign; M features only = malignant; both B and M or neither = inconclusive.</li><li>ADNEX estimates five categories; CA-125 is optional, not required in every version.</li><li>WB-DWI provides diffusion information but has false positives/protocol limitations; restricted diffusion is not synonymous with malignancy; interpret with conventional MRI; not universal first-line.</li><li>SLN mapping aims for bilateral detection where the algorithm requires it.</li><li>Suspicious nodes should be removed even if not mapped.</li><li>Failed unilateral mapping requires side-specific management (generally lymphadenectomy) under disease-specific algorithm.</li><li>Ultrastaging detects low-volume nodal disease; ITCs are not macrometastases.</li><li>Macrometastasis &gt;2 mm; micrometastasis &gt;0.2 mm to 2 mm; ITCs &lt;=0.2 mm or very low cell count.</li><li>SLN mapping has false negatives and depends on a validated algorithm, mapping protocol, ultrastaging and documentation.</li><li>Imaging is selected to answer a defined clinical question, not as a fixed panel; avoid routine imaging without indication.</li><li>Vulvar groin ultrasound can assess nodes and guide sampling but cannot exclude microscopic nodal disease.</li><li>Cervical MRI assesses size, stromal/parametrial invasion, vaginal extension, sidewall/adjacent organs and distance to internal os.</li><li>Endometrial risk factors pushing toward sampling: obesity, unopposed oestrogen, tamoxifen, Lynch syndrome, focal lesion or inadequate visualisation.</li><li>Persistent/recurrent postmenopausal bleeding requires evaluation even if one thickness measurement is reassuring.</li><li>ADNEX 10% risk threshold often used in referral discussions but follow local guidance; output is probability, not diagnosis.</li><li>In endometrial cancer SLN, integrate findings with histology, grade, LVSI, stage and molecular class.</li></ol>
+<h3>D. Rapid-recall flashcards (source Q&amp;A)</h3>
+<ol class="clinical-list"><li>Q: What is PIFU and what makes it safe? A: A pathway where selected, clinically well patients contact a named specialist team when symptoms arise instead of automatic reviews. Safety requires education, named contact, written warning symptoms and rapid re-entry.</li><li>Q: Which gynaecological cancer is specifically marked unsuitable for PIFU in notes? A: Vulvar cancer. Higher-risk disease and patients needing active toxicity management also require scheduled specialist review rather than PIFU.</li><li>Q: What did MRC OV05/EORTC 55955 show about treating a rising CA-125? A: Starting chemotherapy solely because CA-125 had risen before clinical/radiological relapse produced no overall-survival benefit in asymptomatic ovarian cancer survivors.</li><li>Q: Role of miR-21? A: Classic oncomiR; increased expression associated with reduced tumour-suppressor signalling, increased proliferation/survival, reduced apoptosis, invasion and treatment resistance in selected cohorts.</li><li>Q: Role of miR-34a? A: Tumour-suppressor miRNA linked to p53-regulated responses, including cell-cycle arrest, apoptosis, inhibition of proliferation and modulation of invasion/EMT.</li><li>Q: Pathways regulated by miR-29 family? A: Extracellular matrix and collagen pathways, DNA methylation machinery and epigenetic regulation, proliferation, invasion, metastasis, apoptosis and tumour-microenvironment signalling.</li><li>Q: Best imaging modality for local pelvic soft-tissue staging and why? A: MRI, because of high soft-tissue contrast; assesses tumour size/stromal extent, parametrial invasion, vaginal extension and adjacent-organ/pelvic sidewall involvement.</li><li>Q: What does a negative ultrasound sliding sign indicate? A: Adjacent structures do not glide freely, suggesting fixation, adhesions and possible pouch-of-Douglas obliteration; adjunct, not histological proof of invasion.</li><li>Q: How is endometrial thickness correctly measured? A: Mid-sagittal plane as double-layer measurement, perpendicular to endometrial midline at thickest point, reported in mm; if not fully visualised, report non-measurable.</li><li>Q: What is the Karlsson ratio? A: Historical ultrasound measurement concept used in postmenopausal bleeding assessment comparing endometrial thickness with an anteroposterior uterine dimension; does not replace double-layer thickness or histology.</li><li>Q: List five IOTA benign features. A: B1 unilocular cyst; B2 solid component &lt;7 mm; B3 acoustic shadows; B4 smooth multilocular tumour &lt;100 mm; B5 no blood flow, colour score 1.</li><li>Q: List five IOTA malignant features. A: M1 irregular solid tumour; M2 ascites; M3 &gt;=4 papillary structures; M4 irregular multilocular-solid tumour &gt;=100 mm; M5 very strong blood flow, colour score 4.</li><li>Q: What five probabilities does ADNEX estimate? A: Benign tumour, borderline tumour, stage I invasive ovarian cancer, stage II-IV invasive ovarian cancer and secondary metastatic tumour.</li><li>Q: SLN deposit size definitions? A: Macrometastasis &gt;2 mm; micrometastasis &gt;0.2 mm and up to 2 mm; ITCs up to 0.2 mm or very low cell count according to pathology criteria.</li><li>Q: What if SLN mapping fails on one pelvic side? A: Perform side-specific management according to disease-specific algorithm (generally side-specific lymphadenectomy); unilateral mapped node does not complete bilateral nodal assessment.</li></ol>
+<h3>E. Clinical vignette MCQs (source, with answers)</h3>
+<ol class="clinical-list"><li>55-year-old, completed treatment for stage IA low-grade endometrial cancer, clinically well, no toxicity, understands warning symptoms, asks about PIFU. Correct statement? Answer B: PIFU may be considered if she has a named contact, written symptom guidance and rapid re-entry to specialist care. (PIFU is supported pathway for selected clinically well patients; not discharge without safety net; not mandatory or universally unsuitable.)</li><li>Ovarian cancer in remission, rising CA-125 but no symptoms/radiological recurrence. What does MRC OV05/EORTC 55955 support? Answer A: Starting chemotherapy solely for rising CA-125 does not improve overall survival. (Trial found no OS benefit; CA-125 may still be used in context if baseline-informative and patient wishes.)</li><li>Study reports increased miRNA expression associated with reduced apoptosis and increased invasion in cervical cancer. Which miRNA fits oncomiR profile? Answer C: miR-21. (Classic oncomiR; miR-34a and miR-29 generally tumour-suppressive.)</li><li>62-year-old with postmenopausal bleeding; TVUS does not fully visualise endometrium because of large fibroid. How report? Answer D: Non-measurable, with further evaluation arranged. (If not fully visualised, non-measurable; assigning thickness from partial view unreliable; persistent PMB requires evaluation.)</li><li>Adnexal mass: unilocular cyst with acoustic shadows and no blood flow; no malignant features. IOTA classification? Answer C: Benign, because B features present and no M features. (Unilocular cyst, acoustic shadows, no blood flow are benign; &gt;=1 B no M = benign.)</li><li>Mass has smooth multilocular appearance &lt;100 mm and &gt;=4 papillary structures. Correct IOTA interpretation? Answer A: Inconclusive, requiring expert ultrasound, ADNEX or MRI. (Both B and M features -&gt; inconclusive; not forced into benign/malignant.)</li><li>Statement about ADNEX model correct? Answer B: Estimates probabilities across five tumour categories and may be calculated with or without CA-125. (Not single benign-vs-malignant; not histology replacement; CA-125 optional.)</li><li>During SLN mapping for early cervical cancer, strong fluorescent node on right, none on left. Most appropriate action? Answer D: Perform side-specific lymphadenectomy on the left according to disease-specific algorithm. (Bilateral detection is goal; failed mapping on one side generally requires side-specific lymphadenectomy; unilateral mapped node does not complete bilateral assessment.)</li><li>Sentinel node contains 1.2 mm deposit. Classification? Answer B: Micrometastasis. (Deposit &gt;0.2 mm and up to 2 mm = micrometastasis; macrometastasis &gt;2 mm; ITCs &lt;=0.2 mm.)</li><li>Clinician proposes WB-DWI as first-line staging for every new gynaecological cancer. Most accurate response? Answer C: Selected functional technique with false positives and protocol limitations, not universal first-line replacement. (Can map disease/provide cellular info without ionising radiation, but small lesions may be missed, inflammation mimics cancer, ADC overlaps, availability varies; does not replace standard staging/histology.)</li></ol>
+<h3>F. Source references named in the source material (not independently re-verified here)</h3>
+<ul class="clinical-list"><li>ESGO 2025 follow-up guidance (PIFU).</li><li>Renz et al. 2025 ovarian review.</li><li>IETA (International Endometrial Tumor Analysis).</li><li>IOTA (International Ovarian Tumor Analysis) Simple Rules and ADNEX.</li><li>MRC OV05/EORTC 55955 trial (CA-125 rise; no OS benefit from early chemotherapy).</li><li>[No other trial names, numerical performance data, citation years, URLs or DOIs are present in the source material for this module.]</li></ul>
+<h3>END OF MODULE 12</h3>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<h4>Pathway 1 - PIFU eligibility and safety-net pathway</h4>
+<h3>[SOURCE NOTE / CONSISTENT WITH SECTION 11]</h3>
+<pre class="diagram" aria-label="Clinical diagram">                +------------------------------------------------+
+                | Patient completed primary treatment            |
+                +-----------------------+------------------------+
+                                        |
+                                        v
+                +------------------------------------------------+
+                | Clinically well? No active/recurrent disease;  |
+                | no toxicity requiring scheduled assessment;    |
+                | no active/maintenance treatment or trial       |
+                | requiring scheduled review?                    |
+                +-----------------------+------------------------+
+                                        |
+                    +-------------------+-------------------+
+                    | NO                                        | YES
+                    v                                           v
+        +---------------------------+           +-------------------------------+
+        | Not PIFU: continue        |           | Patient can recognise warning |
+        | scheduled specialist      |           | symptoms, communicate and     |
+        | review (vulvar cancer is  |           | access the service?           |
+        | specifically NOT suitable |           +---------------+---------------+---------------+
+        | in notes; high/uncertain  |                           | NO                    | YES
+        | risk, active toxicity,    |                           v                       v
+        | trial follow-up)          |               +------------------------+   +-------------------------+
+        +---------------------------+               | Not PIFU: scheduled    |   | Shared decision: patient|
+                                                    | review or supported    |   | understands pathway and |
+                                                    | pathway with assistance|   | agrees?                 |
+                                                    +------------------------+   +------------+------------+
+                                                                                                  |
+                                                                              +-------------------+-------------------+
+                                                                              | NO                                    | YES
+                                                                              v                                       v
+                                                              +---------------------------+      +-------------------------------+
+                                                              | Respect preference for    |      | PIFU with SAFETY NET:         |
+                                                              | scheduled appointments    |      | named contact, written symptom|
+                                                              +---------------------------+      | list, response-time           |
+                                                                                                 | expectations, rapid re-entry  |
+                                                                                                 +---------------+---------------+
+                                                                                                                 |
+                                                                                                                 v
+                                                                                   Patient contacts team with symptom/concern
+                                                                                                                 |
+                                                                                                                 v
+                                                                                   Triage by named oncology nurse/team:
+                                                                                   clarify onset/severity, review cancer and
+                                                                                   treatment, examine if indicated,
+                                                                                   arrange targeted tests
+                                                                                                                 |
+                                                                                                                 v
+                                                                                   Recurrence/second primary suspected?
+                                                                                       | YES -&gt; histological confirmation if
+                                                                                       |        feasible; targeted imaging
+                                                                                       | NO  -&gt; manage symptom; document
+                                                                                       v
+                                                                                   Return to scheduled care if risk, toxicity,
+                                                                                   capability or patient preference changes</pre>
+<h4>Pathway 2 - Follow-up of ovarian cancer and rising CA-125</h4>
+<h3>[SOURCE NOTE / CONSISTENT WITH SECTION 11]</h3>
+<pre class="diagram" aria-label="Clinical diagram">   Ovarian cancer survivor
+            |
+            v
+   Individualised follow-up: no single evidence-based schedule;
+   commonly more frequent early review with widening intervals
+            |
+            v
+   PIFU considered only in selected cases
+   (low-grade early ovarian cancer may have lower recurrence risk;
+    ESGO/ESMO described as NOT supporting routine PIFU for all ovarian cancer)
+            |
+            v
+   Symptom-directed assessment + examination; consider CA-125 if
+   informative at baseline and patient wishes
+            |
+            v
+   Asymptomatic CA-125 rise, no clinical/radiological recurrence?
+            |
+            +--&gt; Do NOT automatically start chemotherapy solely for CA-125 rise
+            |    (MRC OV05/EORTC 55955: no overall-survival benefit)
+            |
+            +--&gt; Confirm/reassess in context; imaging and clinical assessment;
+                 treat the patient, not the number
+            |
+            v
+   Clinical or radiological recurrence suspected -&gt; investigate,
+   histological confirmation when feasible, individualised treatment</pre>
+<h4>Pathway 3 - Vulvar/cervical cancer imaging and sliding sign</h4>
+<h3>[SOURCE NOTE / CONSISTENT WITH SECTION 11]</h3>
+<pre class="diagram" aria-label="Clinical diagram">   Define clinical question:
+   local extent / nodal / distant / recurrence / treatment planning
+                    |
+                    v
+   Examine and biopsy first (histological diagnosis) -&gt; imaging complements
+                    |
+        +-----------+---------------------------+---------------------------+
+        |                                       |                           |
+        v                                       v                           v
+   Vulvar cancer                         Cervical cancer              Endometrial/adnexal
+   - Clinical exam + biopsy              - MRI: size, stromal extent,  (see Pathway 4)
+   - MRI for larger lesions or             parametrial invasion, vaginal
+     suspected spread beyond vulva         extension, sidewall/adjacent
+     (urethra, vagina, anus, deep          organs, distance to internal
+     soft tissue)                          os, fertility-sparing planning
+   - Groin ultrasound for                - Endovaginal/transrectal US
+     inguinofemoral nodes; needle          alternative by trained expert
+     sampling of suspicious nodes;         when MRI unavailable/difficult
+     cannot exclude microscopic          - CT/PET-CT for systemic disease
+     nodal disease                         in selected patients
+        |                                       |
+        +-------------------+-------------------+
+                            |
+                            v
+   Sliding sign (dynamic ultrasound) when assessing fixation:
+     POSITIVE = structures glide freely
+     NEGATIVE = no free glide -&gt; suggests fixation/adhesions and possible
+                pouch-of-Douglas obliteration
+     ADJUNCT ONLY: not histological diagnosis; technique, probe pressure,
+     patient position and operator experience affect interpretation
+                            |
+                            v
+   Suspicious node -&gt; may need tissue confirmation; imaging cannot exclude
+   micrometastasis; avoid routine imaging without indication</pre>
+<h4>Pathway 4 - Endometrial ultrasound (IETA) and adnexal mass (IOTA/ADNEX)</h4>
+<h3>[SOURCE NOTE / CONSISTENT WITH SECTION 11]</h3>
+<pre class="diagram" aria-label="Clinical diagram">   ENDOMETRIUM (TVUS):
+     Is whole endometrium visualised?
+       | NO -&gt; report NON-MEASURABLE; do not assign a value; further
+       |       evaluation per clinical pathway
+       | YES -&gt; mid-sagittal DOUBLE-LAYER thickness perpendicular to midline
+                at thickest point (mm); describe morphology, midline,
+                echogenicity, endometrial-myometrial junction, vascularity,
+                intracavitary fluid, focal lesion
+                            |
+                            v
+     Sampling/hysteroscopy indicated if: persistent/recurrent postmenopausal
+     bleeding, risk factors (obesity, unopposed oestrogen, tamoxifen,
+     Lynch syndrome), focal lesion, inadequate visualisation, or per pathway.
+     A thin clearly visualised endometrium lowers probability of cancer
+     but does not replace histology when indicated.</pre>
+<pre class="diagram" aria-label="Clinical diagram">   ADNEXAL MASS:
+     Expert ultrasound + standardised IOTA terms
+                            |
+                            v
+     Apply IOTA Simple Rules: count B features (B1-B5) and M features (M1-M5)
+                            |
+            +---------------+---------------+
+            |                               |
+            v                               v
+     &gt;=1 B and no M -&gt; BENIGN      &gt;=1 M and no B -&gt; MALIGNANT
+            |                               |
+            |                               v
+            |                    Refer to gynaecological oncology
+            |
+            +---- Both B and M, or neither -&gt; INCONCLUSIVE
+                            |
+                            v
+            Do NOT force into benign: expert ultrasound, ADNEX or MRI
+                            |
+                            v
+            ADNEX (optional CA-125): age, centre type, max lesion diameter,
+            max solid-component diameter, number of papillations, &gt;10 locules,
+            acoustic shadows, ascites -&gt; probabilities for benign, borderline,
+            stage I invasive, stage II-IV invasive, secondary metastatic
+            -&gt; 10% threshold often used for referral discussions; follow local guidance
+            -&gt; output is probability, NOT histological diagnosis</pre>
+<h4>Pathway 5 - Sentinel lymph node mapping and failed mapping</h4>
+<h3>[SOURCE NOTE / CONSISTENT WITH SECTION 11]</h3>
+<pre class="diagram" aria-label="Clinical diagram">   Selected patient: apparent uterine-confined endometrial cancer OR
+   selected early cervical cancer under disease-specific algorithm
+                            |
+                            v
+   Inject ICG by protocol: cervical multiple sites/quadrants,
+   superficial + deep components (four-point injection; near-infrared)
+                            |
+                            v
+   Identify fluorescent sentinel nodes; attempt BILATERAL mapping
+                            |
+                            v
+   Remove ALL mapped nodes + ALL suspicious/enlarged nodes
+   (regardless of mapping)
+                            |
+                            v
+   Assess each pelvic side SEPARATELY
+             |
+             +-------------------------------+-------------------------------+
+             | Mapping successful bilaterally | Failed mapping on one side    |
+             v                               v
+   Remove mapped nodes; send for       Perform side-specific lymphadenectomy
+   ultrastaging                        on that side per disease-specific algorithm
+             |                               (a unilateral mapped node does NOT
+             |                                complete bilateral nodal assessment)
+             +-------------------------------+
+                            |
+                            v
+   ULTRASTAGING: additional serial sections + immunohistochemistry where appropriate
+                            |
+                            v
+   Pathological classification:
+     MACROMETASTASIS    &gt; 2 mm
+     MICROMETASTASIS    &gt; 0.2 mm up to 2 mm
+     ISOLATED TUMOUR CELLS (ITCs)  &lt;= 0.2 mm or very low cell count
+                            |
+                            v
+   Integrate with histology, grade, LVSI, stage and molecular class
+   (ITCs: significance differs by tumour type/stage; do not equate automatically
+    with macrometastatic nodal disease)
+                            |
+                            v
+   Document mapping success, laterality, node location, suspicious nodes</pre>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_12_ESGO_Follow_Up_PIFU_HPV_miRNAs_Oncological_Imaging_SLN_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

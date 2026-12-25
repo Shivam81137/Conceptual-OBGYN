@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 26 — ECV &amp; Breech Presentation: RCOG GTG 20a/20b</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 26 — ECV &amp; Breech Presentation: RCOG GTG 20a/20b</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 26 — ECV &amp; Breech Presentation: RCOG GTG 20a/20b</h1>
+  <p>Clinical Revision Module (Corpus-Derived Rebuild)</p>
+<p>Source tag: Handwritten intrapartum revision (obygn 2 pdf, pp. 29-36) - RCOG Green-top Guidelines 20a and 20b</p>
+<p>Weightage: Very High Yield</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p>This module covers two closely linked intrapartum topics: breech presentation at term and external cephalic version (ECV). <span class="badge badge-slate">[SOURCE NOTE]</span> Breech presentation occurs when the fetal buttocks or feet present at the pelvic inlet rather than the head. It is common earlier in pregnancy, but most fetuses turn cephalic before term. <span class="badge badge-slate">[SOURCE NOTE]</span> ECV is a manoeuvre in which an experienced clinician applies pressure through the maternal abdomen to turn a breech or transverse fetus into a cephalic presentation. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Clinical specialty: obstetrics and intrapartum care, with midwifery, anaesthetic, ultrasound and neonatal relevance. The module is important because persistent breech raises questions of mode of birth, and ECV is the main intervention that can reduce persistent breech and breech-related caesarean birth. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Why it matters: recognising breech type and its risks (cord prolapse, head entrapment, birth trauma, difficulty delivering the after-coming head), choosing the right timing and setting for ECV, obtaining informed consent, monitoring mother and fetus during and after the attempt, giving anti-D where indicated, and supporting an informed choice between planned caesarean and a protocol-led vaginal breech birth. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Main clinical objectives:</p>
+<ol class="clinical-list"><li>Classify breech presentation accurately (frank, complete, footling/incomplete, kneeling). <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Counsel appropriately about ECV: benefits, success, discomfort, rare complications and the possibility that caesarean may still be needed. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Select suitable candidates, observe contraindications and perform ECV safely with ultrasound, monitoring and urgent caesarean access. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Use tocolysis where appropriate; stop promptly for warning signs. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Provide post-procedure monitoring and anti-D/FMH assessment. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>If breech persists, support informed choice between planned caesarean, planned vaginal breech birth in a selected patient and unit, or intrapartum caesarean. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ol>
+<p>Key associations: preterm gestation (more breech presentation earlier), multiparity (favours ECV success), uterine anomaly, oligohydramnios, placenta praevia, previous caesarean, multiple pregnancy, fetal anomaly and labour complications such as cord prolapse. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Evidence base and sourcing: this document is rebuilt from the existing clinical corpus, whose source tag is the handwritten intrapartum revision notes (obygn 2 pdf, pp. 29-36) together with RCOG Green-top Guidelines 20a and 20b. <span class="badge badge-slate">[SOURCE NOTE]</span> Facts from the source material are labelled <span class="badge badge-slate">[SOURCE NOTE]</span>; added explanatory material is labelled <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>. This is a corpus-derived rebuild; independent live guideline verification is pending. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>External Cephalic Version and Reducing the Incidence of Term Breech Presentation (Green-top Guideline No. 20a). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/ Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.</li><li>Management of Breech Presentation (Green-top Guideline No. 20b). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-breech-presentation-green-top-guideline-no-20b/ Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<p>Breech presentation: the fetal buttocks or feet present at the pelvic inlet rather than the head. <span class="badge badge-slate">[SOURCE NOTE]</span> It is common earlier in pregnancy, but most fetuses turn cephalic before term. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>External cephalic version (ECV): an experienced clinician applies pressure through the maternal abdomen to turn a breech or transverse fetus into a cephalic presentation. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Diagnostic definitions of breech types: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Frank breech: hips flexed, knees extended; buttocks present and feet lie near the head.</li><li>Complete breech: hips and knees flexed; buttocks and feet present.</li><li>Footling/incomplete breech: one or both feet lie below the buttocks and may present first.</li><li>Kneeling breech: uncommon; knees present.</li></ul>
+<p>Terminology and distinctions:</p>
+<ul class="clinical-list"><li>Spontaneous version: the fetus turns cephalic on its own; most fetuses do so before term. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Failed ECV: an attempt that does not achieve cephalic version; it does not exclude later spontaneous cephalic version before birth. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Persistent breech: breech presentation that remains after the ECV window/attempt, requiring a birth-mode decision. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Transverse lie: ECV may also be used to turn a transverse fetus, but the source emphasis and timing/contraindication framework is for singleton breech presentation. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Thresholds/time criteria: in the source notes ECV is offered from 36+0 weeks in nulliparous women and from 37+0 weeks in multiparous women; it is not routinely performed before 36 weeks in otherwise uncomplicated singleton pregnancies. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Differences between similar conditions: frank vs complete breech must not be confused (frank = hips flexed, knees extended; complete = hips and knees flexed). Footling breech has a higher risk of cord prolapse. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material gives no numerical incidence for breech presentation at term or for ECV uptake/success. Reliable incidence figures cannot be quoted from this source material.</p>
+<p>What is known from the source:</p>
+<ul class="clinical-list"><li>Breech presentation is common earlier in pregnancy, but most fetuses turn cephalic before term. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>No maternal age, parity-specific or geographical incidence figures are supplied. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>No numerical success rate for ECV is supplied; the source emphasises explaining &quot;the chance of success&quot; without quoting a figure. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Distinguish incidence from prevalence: incidence would describe new occurrence over time; the source supplies neither incidence nor prevalence data. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material provides no prevalence figure for breech presentation or ECV eligibility, either overall or by parity/gestation. This limitation is explicit.</p>
+<p>Relevant observations from the source material:</p>
+<ul class="clinical-list"><li>Breech presentation becomes less common toward term because most fetuses turn cephalic spontaneously. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Persistent breech at term is the group in which birth-mode decisions and ECV are relevant. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Subgroups that may have higher breech/ECV relevance include multiparity (higher ECV success) and nulliparity (lower success), but no prevalence figures are given. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Do not confuse prevalence with ECV success probability; the source does not provide either as a number. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material does not provide a formal list of risk factors for breech presentation itself. The following are the factors explicitly discussed in the source material in relation to breech presentation and ECV.</p>
+<p>Favourable factors for ECV success (predictors of success): <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Multiparity.</li><li>Unengaged breech or mobile presenting part.</li><li>Adequate amniotic fluid.</li><li>Posterior placenta (often easier for palpating fetal parts).</li><li>Fetal head readily palpable and can be guided.</li><li>Maternal abdominal wall allowing good palpation.</li><li>Complete breech may be more favourable than a deeply engaged frank breech in some series.</li></ul>
+<p>Factors reducing ECV success: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Nulliparity.</li><li>Engaged breech.</li><li>Low amniotic fluid.</li><li>Anterior placenta in some circumstances.</li><li>Higher maternal BMI or tense abdominal wall making palpation difficult.</li><li>Uterine abnormality or fetal position limiting mobility.</li></ul>
+<p>No single predictor is absolute; a failed attempt may still be followed by spontaneous cephalic version. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Factors/conditions influencing suitability (contraindications context): <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Placenta praevia covering the os.</li><li>Non-reassuring fetal status/abnormal fetal heart rate.</li><li>Significant recent vaginal bleeding or suspected placental abruption.</li><li>Ruptured membranes, particularly with low fluid and immobile fetus.</li><li>Severe pre-eclampsia or maternal instability.</li><li>Major fetal anomaly or uterine abnormality making version inappropriate.</li><li>Multiple pregnancy (except selected specialist circumstances, e.g. second twin).</li><li>Maternal refusal/inability to consent.</li><li>Previous caesarean: not automatically an absolute contraindication; assess uterine scar history and local expertise.</li></ul>
+<p>Protective factors: multiparity, unengaged presenting part, adequate liquor and favourable placental/abdominal palpation favour success, but none guarantees it. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Mechanistic notes: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Multiparity increases abdominal wall laxity and uterine compliance; an unengaged breech is mobile and easier to elevate from the pelvis; adequate liquor gives room to rotate; a posterior placenta and easily palpable head facilitate guided rotation. Conversely, a tense abdomen, high BMI, engaged breech, low fluid or uterine anomaly mechanically limit manipulation.</p>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<p>Why breech presentation occurs and persists: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Earlier in pregnancy, fetal size and amniotic fluid volume allow free movement; as gestation advances the fetus grows and usually adopts a cephalic lie in the lower uterine segment. Factors that reduce uterine cavity shape/room or fetal mobility (uterine anomaly, oligohydramnios, multiple pregnancy, fetal anomaly, placenta praevia, engagement) can favour persistent breech. <span class="badge badge-slate">[SOURCE NOTE]</span> The source notes do not expand detailed molecular mechanisms; the clinical mechanics are those of fetal lie, mobility, engagement, liquor volume and uterine anatomy. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<p>Risks of persistent breech: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Cord prolapse (particularly with footling breech).</li><li>Head entrapment.</li><li>Birth trauma.</li><li>Difficulty with delivery of the after-coming head.</li></ul>
+<p>Mechanism of ECV: <span class="badge badge-slate">[SOURCE NOTE]</span> The clinician applies gentle pressure through the maternal abdomen, elevates the breech out of the pelvis and guides the fetus into a forward or backward roll into a cephalic lie. Ultrasound confirms fetal lie and monitors progress. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Mechanism of tocolysis: beta-agonist tocolysis relaxes the uterus and can increase the likelihood of successful version. <span class="badge badge-slate">[SOURCE NOTE]</span> Terbutaline and salbutamol are the agents mentioned; exact drug, route, dose and monitoring must follow the approved local ECV protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Why complications occur during ECV: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Manipulation can provoke transient fetal heart-rate changes (including bradycardia), placental abruption, bleeding, membrane rupture or rare emergency delivery. <span class="badge badge-slate">[SOURCE NOTE]</span> This is why ECV must occur where ultrasound, fetal monitoring and access to urgent caesarean are available. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Link between findings and complications: footling presentation lies below the buttocks and predisposes to cord prolapse; engagement and low fluid reduce the space for rotation and increase difficulty; the vasoactive effects of beta-agonists explain maternal tachycardia, tremor, palpitations, hyperglycaemia and rarely pulmonary oedema. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<p>Breech presentation features: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Buttocks or feet present at the pelvic inlet rather than the head.</li><li>On examination, the presenting part may be soft, irregular and not ballotable like a head; fetal heart auscultation is higher; ultrasound confirms lie and type (frank, complete, footling, kneeling). <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Presentation is usually asymptomatic until detected on examination/ultrasound; the source does not list maternal symptoms specific to breech. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<p>Features/risks during labour and birth: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Cord prolapse (especially footling).</li><li>Head entrapment.</li><li>Birth trauma.</li><li>Difficulty delivering the after-coming head.</li></ul>
+<p>ECV-related clinical features/complications: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Discomfort during the procedure.</li><li>Transient fetal heart-rate changes, including relatively common transient bradycardia that often resolves.</li><li>Persistent fetal bradycardia, placental abruption, significant bleeding, membrane rupture or sustained abnormal CTG require urgent assessment and possible emergency delivery.</li><li>Rare emergency caesarean.</li><li>Maternal beta-agonist effects: tremor, palpitations, tachycardia, hyperglycaemia; rarely pulmonary oedema or significant cardiovascular effects.</li><li>Reduced fetal movements after the procedure should be assessed.</li></ul>
+<p>Emergency warning signs after/during ECV: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Persistent fetal bradycardia or sustained abnormal CTG.</li><li>Significant maternal pain.</li><li>Vaginal bleeding or suspected abruption.</li><li>Membrane rupture.</li><li>Reduced fetal movements.</li><li>Any other maternal or fetal concern.</li></ul>
+<p>Differential presentation: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Breech vs transverse lie vs oblique lie: ultrasound confirms fetal lie before any ECV. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Footling vs frank/complete: relevant to cord prolapse risk and ECV favourability.</li><li>Persistent breech vs transient breech earlier in pregnancy: most turn spontaneously before term.</li></ul>
+<p>Why findings occur: breech presentation reflects fetal lie at the pelvic inlet; footling presentation brings small parts below the buttocks and permits cord prolapse; ECV complications reflect mechanical stress on uterus/placenta and beta-agonist effects. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<p>Diagnostic approach: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ol class="clinical-list"><li>Confirm singleton pregnancy and breech presentation by ultrasound before planning ECV or birth.</li><li>Identify the type: frank, complete, footling/incomplete or kneeling.</li><li>Assess gestational age and whether spontaneous version is still possible.</li><li>Consider risks: cord prolapse, head entrapment, birth trauma and difficulty with the after-coming head.</li><li>Review maternal history, obstetric history, blood group/Rh status and contraindications.</li><li>Discuss ECV and birth options; document the plan and setting for birth.</li></ol>
+<p>Diagnostic criteria: breech presentation is confirmed when ultrasound shows the fetus in a breech lie with the buttocks/feet at the pelvic inlet; the specific type is defined by hip/knee flexion and presenting part. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Screening vs confirmatory tests: clinical palpation may raise suspicion, but the source requires ultrasound confirmation of lie/presentation before ECV and before birth planning. <span class="badge badge-slate">[SOURCE NOTE]</span> Ultrasound is the confirmatory imaging modality; it also confirms singleton pregnancy, placental site, liquor volume and gross anatomy. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Differential diagnosis and pitfalls: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Confusing frank and complete breech: frank has extended knees, complete has flexed hips and knees.</li><li>Missing a footling presentation and its cord prolapse risk.</li><li>Assuming a breech at 32 weeks will persist to term.</li><li>Planning birth without confirming presentation by ultrasound.</li><li>Treating an engaged breech as an absolute contraindication to ECV: it reduces success but is not absolute.</li><li>Treating a previous caesarean as an absolute contraindication: not automatically absolute; assess scar and expertise.</li><li>Performing ECV without confirming presentation by ultrasound.</li></ul>
+<p>Urgent evaluation indications: non-reassuring fetal status, significant bleeding/suspected abruption, persistent bradycardia, membrane rupture, severe pre-eclampsia/maternal instability - avoid or defer ECV and manage the urgent obstetric problem. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Diagnostic algorithm: see Section 11.</p>
+<h3>08.1 Classification, grading and staging</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> There is no grading/staging system for breech presentation in the source. The classification is by fetal attitude/presenting part, plus a clinical classification of ECV suitability and birth options.</p>
+<p>Table: Breech types</p>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------+-----------+-----------+------------------------------------------------------+
+| Type                        | Hips      | Knees     | Presenting part                                      |
++-----------------------------+-----------+-----------+------------------------------------------------------+
+| Frank breech                | Flexed    | Extended  | Buttocks; feet near the head                         |
+| Complete breech             | Flexed    | Flexed    | Buttocks and feet                                    |
+| Footling/incomplete breech  | Variable  | Variable  | One or both feet lie below the buttocks and may      |
+|                             |           |           | present first                                        |
+| Kneeling breech             | Variable  | Variable  | Knees; uncommon                                      |
++-----------------------------+-----------+-----------+------------------------------------------------------+</pre>
+<p>Clinical implications:</p>
+<ul class="clinical-list"><li>Footling breech carries a higher risk of cord prolapse. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Frank breech is the classic pattern with flexed hips and extended knees; do not confuse with complete breech. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Complete breech may be more favourable for ECV than a deeply engaged frank breech in some series. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Table: ECV suitability categories</p>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------------+--------------------------------------------------------------+
+| Category                             | Examples/features                                            |
++--------------------------------------+--------------------------------------------------------------+
+| Favourable predictors                | Multiparity; unengaged breech; adequate liquor; posterior    |
+|                                      | placenta; easily palpable head; favourable abdominal wall;  |
+|                                      | complete breech (some series)                                |
+| Unfavourable predictors              | Nulliparity; engaged breech; low fluid; anterior placenta    |
+|                                      | (sometimes); high BMI/tense wall; uterine abnormality        |
+| Contraindications/avoid              | Placenta praevia covering os; non-reassuring fetal status;   |
+|                                      | recent bleeding/abruption; ruptured membranes with low       |
+|                                      | fluid; severe pre-eclampsia/maternal instability; major      |
+|                                      | fetal anomaly; multiple pregnancy (except selected cases);   |
+|                                      | maternal refusal/inability to consent                        |
+| Not automatically absolute           | Previous caesarean (assess scar and expertise)               |
++--------------------------------------+--------------------------------------------------------------+</pre>
+<p>Table: Birth options if breech persists</p>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------+------------------------------------------------------------------+
+| Option                      | Requirements/notes                                               |
++-----------------------------+------------------------------------------------------------------+
+| Planned caesarean birth     | Discuss maternal surgical risks and future pregnancy implications|
+| Planned vaginal breech birth| Carefully selected patient, suitably staffed unit, experienced   |
+|                             | clinician, clear protocol, continuous monitoring and immediate   |
+|                             | caesarean capability                                             |
+| Intrapartum caesarean       | When labour or fetal/maternal status makes vaginal birth         |
+|                             | unsuitable                                                        |
++-----------------------------+------------------------------------------------------------------+</pre>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<h3>A. Initial/pre-procedure assessment</h3>
+<ul class="clinical-list"><li>Confirm singleton pregnancy and breech presentation by ultrasound. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Assess fetal position, placental site, amniotic fluid and gross anatomy as appropriate. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Review fetal growth and wellbeing and any indication for caesarean independent of presentation. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Maternal history, obstetric history, blood group/Rh status and contraindications. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Pre-procedure CTG according to gestation and unit protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Specific laboratory</h3>
+<ul class="clinical-list"><li>Blood group and Rh status (mandatory checklist item). <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Fetomaternal haemorrhage assessment after ECV where indicated: Kleihauer-Betke test or other FMH assessment may be needed after the relevant gestational threshold to determine whether additional anti-D is required. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>C. Confirmatory/diagnostic tests</h3>
+<ul class="clinical-list"><li>Ultrasound confirms lie, presentation, placental site, liquor and gross anatomy. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>No other test confirms the diagnosis of breech. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>D. Imaging</h3>
+<ul class="clinical-list"><li>Ultrasound is central: pre-ECV confirmation, intra-procedure monitoring of progress, post-procedure reassessment of presentation. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Histopathology/cytology: not applicable. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></h3>
+<h3>F. Molecular/genetic testing: not routine in this pathway; fetal anomaly assessment is part of the gross anatomy review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></h3>
+<h3>G. Fetal investigations/monitoring</h3>
+<ul class="clinical-list"><li>Fetal heart rate monitoring during and after the attempt. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Continuous fetal monitoring during labour for planned vaginal breech birth per protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>CTG until reassuring after ECV, per local protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>H. Monitoring/follow-up</h3>
+<ul class="clinical-list"><li>Post-ECV CTG until reassuring per local protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Evaluate for bleeding, abdominal pain, contractions, membrane rupture or reduced fetal movements; give clear return precautions. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Anti-D for Rh-negative unsensitised women according to local sensitising-event protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Interpretation/limitations:</p>
+<ul class="clinical-list"><li>The notes cite 500 IU anti-D as a familiar UK dose in some gestational contexts, but dose varies by gestational age, product and national protocol; do not apply a fixed dose without checking local policy and gestation. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Assess FMH where indicated rather than assuming a fixed dose is sufficient. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<h3>10.1 Counselling about ECV</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>ECV reduces persistent breech at birth, reduces the likelihood of planned caesarean attributable to breech presentation, and may reduce some risks associated with vaginal breech birth.</li><li>ECV is an option, not an obligation.</li><li>Explain the chance of success, discomfort, rare complications (abruption, bleeding, emergency delivery) and the possibility that caesarean may still be needed.</li><li>Explain that a failed attempt may still be followed by spontaneous cephalic version before birth.</li><li>Obtain informed consent.</li></ul>
+<h3>10.2 Timing</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Nulliparous women: offer from 36+0 weeks.</li><li>Multiparous women: offer from 37+0 weeks.</li><li>Rationale: balance spontaneous version, preterm birth risk if a complication occurs and chance of success.</li><li>ECV is not routinely performed before 36 weeks in otherwise uncomplicated singleton pregnancies.</li><li>Exact timing follows the current RCOG guideline and local pathway.</li></ul>
+<h3>10.3 Pre-procedure setting and preparation</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Confirm singleton pregnancy and breech presentation by ultrasound.</li><li>Assess position, placenta, liquor, gross anatomy, growth and fetal wellbeing.</li><li>Review maternal history, Rh status and contraindications; review any independent caesarean indication.</li><li>Obtain informed consent covering success, discomfort, complications and emergency caesarean.</li><li>Obtain pre-procedure CTG according to gestation/unit protocol.</li><li>Perform ECV only where ultrasound, fetal monitoring and access to urgent caesarean delivery are available.</li><li>Do not attempt ECV when the fetus is compromised or vaginal birth is contraindicated for another reason.</li></ul>
+<h3>10.4 Tocolysis with beta-agonists</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> A beta-agonist tocolytic relaxes the uterus and can increase the likelihood of successful ECV.</p>
+<ul class="clinical-list"><li>Agents: terbutaline and salbutamol.</li><li>Example regimen: subcutaneous terbutaline 0.25 mg (250 micrograms).</li><li>Alternative: intravenous salbutamol according to local protocol.</li><li>Exact drug, route, dose and monitoring must follow the approved local ECV protocol and patient contraindications.</li><li>Assess maternal pulse, blood pressure and contraindications before tocolysis.</li><li>Maternal effects: tremor, palpitations, tachycardia and hyperglycaemia.</li><li>Rare effects: pulmonary oedema or significant cardiovascular effects.</li><li>Regional analgesia: not required routinely; may be considered in selected cases such as repeat attempts or when discomfort limits the procedure.</li></ul>
+<h3>10.5 Technique of ECV</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ol class="clinical-list"><li>Confirm fetal lie with ultrasound.</li><li>Apply gentle pressure to elevate the breech from the pelvis.</li><li>Guide the fetus into a forward or backward roll.</li><li>Monitor fetal heart rate during and after the attempt.</li><li>Avoid forceful or prolonged manipulation.</li><li>Stop for significant maternal pain, persistent fetal bradycardia, bleeding, suspected abruption, membrane rupture or other concern.</li><li>Reassess presentation by ultrasound.</li></ol>
+<p>Attempts rule: the notes quote a maximum of four attempts within about ten minutes as a local/protocol memory rule. <span class="badge badge-slate">[SOURCE NOTE]</span> This is not a mandatory target; stop earlier if maternal tolerance, fetal heart rate or circumstances warrant it. The goal is safe version, not reaching a maximum number of attempts. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<h3>10.6 Post-procedure monitoring and anti-D</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>CTG for the duration required by local protocol and until reassuring.</li><li>Reassess fetal presentation by ultrasound.</li><li>Evaluate for vaginal bleeding, abdominal pain, contractions, membrane rupture or reduced fetal movements.</li><li>Give clear return precautions.</li><li>Rh-negative unsensitised women: offer anti-D according to the local/national sensitising-event protocol.</li><li>Dose: notes cite 500 IU as a familiar UK dose in some gestational contexts; dose varies by gestational age, product and national protocol.</li><li>FMH assessment: Kleihauer-Betke test or other fetomaternal haemorrhage assessment may be needed after the relevant gestational threshold to determine whether additional anti-D is required.</li><li>Do not apply a fixed dose without checking local policy and gestational age.</li><li>Transient bradycardia is relatively common and often resolves.</li><li>Persistent bradycardia, abruption, significant bleeding, membrane rupture or sustained abnormal CTG require urgent assessment and possible emergency delivery.</li></ul>
+<h3>10.7 Contraindications and when not to attempt ECV</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Do not perform ECV when there is a clear contraindication to vaginal birth or a condition requiring caesarean regardless of presentation. Other reasons to defer/avoid are guideline- and case-dependent.</p>
+<ul class="clinical-list"><li>Placenta praevia covering the os.</li><li>Abnormal fetal heart rate or non-reassuring fetal status.</li><li>Significant recent vaginal bleeding or suspected placental abruption.</li><li>Ruptured membranes, particularly with low fluid and immobile fetus.</li><li>Severe pre-eclampsia or maternal instability where risk/benefit is unfavourable.</li><li>Major fetal anomaly or uterine abnormality making version inappropriate, depending on the situation.</li><li>Multiple pregnancy: except selected circumstances such as management of the second twin by an experienced specialist.</li><li>Maternal refusal or inability to provide informed consent.</li><li>Previous caesarean: not automatically an absolute contraindication in an otherwise suitable singleton pregnancy; assess uterine scar history and local expertise (case-dependent).</li></ul>
+<h3>10.8 Management if breech persists</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Options:</p>
+<ol class="clinical-list"><li>Planned caesarean birth.</li><li>Planned vaginal breech birth in a carefully selected patient and suitably staffed unit with an experienced clinician.</li><li>Intrapartum caesarean if labour or fetal/maternal status makes vaginal birth unsuitable.</li></ol>
+<p>Selection factors: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Breech factors: breech type, fetal size and head attitude.</li><li>Obstetric factors: gestational age, labour progress and maternal/fetal wellbeing.</li><li>Pelvis: adequacy and absence of contraindication to vaginal birth.</li><li>Preference: patient preference and availability of an experienced vaginal breech team.</li><li>Local protocol: continuous fetal monitoring, assisted delivery of the after-coming head and immediate caesarean capability.</li><li>Caesarean trade-off: planned caesarean reduces some short-term perinatal risks compared with planned vaginal breech birth in many settings, but has maternal surgical risks and implications for future pregnancies.</li><li>Planned vaginal breech birth should not be attempted without trained staff and a clear protocol; never improvise.</li></ul>
+<h3>10.9 Complications and prognosis</h3>
+<p>Breech presentation and vaginal breech birth complications: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Cord prolapse (higher with footling breech).</li><li>Head entrapment.</li><li>Birth trauma.</li><li>Difficulty with delivery of the after-coming head.</li><li>These risks underlie the requirement for continuous monitoring, experienced staff and immediate caesarean capability for planned vaginal breech birth.</li></ul>
+<p>ECV complications and maternal effects: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Discomfort.</li><li>Transient fetal heart-rate changes, including transient bradycardia (relatively common, often resolves).</li><li>Persistent fetal bradycardia.</li><li>Placental abruption.</li><li>Bleeding.</li><li>Membrane rupture.</li><li>Reduced fetal movements.</li><li>Rare emergency caesarean delivery.</li><li>Beta-agonist effects: tremor, palpitations, tachycardia, hyperglycaemia; rarely pulmonary oedema or significant cardiovascular effects.</li><li>Procedural failure (persistent breech).</li></ul>
+<p>Prognosis and trade-offs: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>ECV reduces persistent breech at birth, reduces the likelihood of planned caesarean attributable to breech, and may reduce some risks of vaginal breech birth, but success is not guaranteed and caesarean may still be needed.</li><li>Failed ECV may still be followed by spontaneous cephalic version.</li><li>Planned caesarean reduces some short-term perinatal risks compared with planned vaginal breech birth in many settings, but carries maternal surgical risks and implications for future pregnancies.</li><li>Planned vaginal breech birth requires careful selection, an experienced team and protocol; outcomes depend on setting and expertise.</li></ul>
+<p>Recurrence: the source does not provide recurrence figures for breech presentation or ECV; no statistic can therefore be quoted. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Prevention/management of key complications: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Avoid ECV where contraindicated; use ultrasound/monitoring/urgent theatre access.</li><li>Stop ECV for warning signs and manage urgently.</li><li>Post-ECV CTG until reassuring; anti-D and FMH assessment as indicated.</li><li>For planned vaginal breech birth, ensure continuous monitoring, assisted after-coming head delivery and immediate caesarean capability.</li></ul>
+<h3>10.10 Follow-up and counselling</h3>
+<p>After ECV: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>CTG until reassuring per local protocol.</li><li>Reassess fetal presentation by ultrasound.</li><li>Evaluate for vaginal bleeding, abdominal pain, contractions, membrane rupture or reduced fetal movements.</li><li>Give clear return precautions and instructions on when to seek urgent care.</li><li>Rh-negative unsensitised women: offer anti-D per local sensitising-event protocol; assess FMH where indicated; do not apply a fixed dose without checking gestation/local policy.</li></ul>
+<p>If ECV fails or breech persists: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Informed discussion of planned caesarean versus planned vaginal breech birth in a carefully selected patient and suitably staffed unit.</li><li>Explain that a failed ECV may still be followed by spontaneous version.</li><li>Explain the trade-offs: planned caesarean reduces some short-term perinatal risks but has maternal surgical risks and future pregnancy implications.</li><li>Do not improvise vaginal breech birth; ensure trained staff and protocol.</li></ul>
+<p>Communication: <span class="badge badge-slate">[SOURCE NOTE]</span> ECV is an option, not an obligation; respect maternal choice; document consent and plan. No specific long-term maternal follow-up schedule is given in the source beyond post-procedure monitoring and return precautions. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<h3>10.11 High-yield revision, rapid recall and MCQs</h3>
+<h3>10.12 Key numbers/rules</h3>
+<ul class="clinical-list"><li>ECV timing: nulliparous from 36+0 weeks; multiparous from 37+0 weeks. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Not routine before 36 weeks in uncomplicated singleton. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Tocolysis example: subcutaneous terbutaline 0.25 mg (250 micrograms); IV salbutamol per local protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Attempts rule: maximum four attempts within about ten minutes - local protocol memory rule, not mandatory target. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Anti-D: offer to Rh-negative unsensitised women per local protocol; notes cite 500 IU, but dose varies by gestation/product; assess FMH (e.g. Kleihauer-Betke) where indicated. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>10.13 Quick comparison table: breech types</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------+-----------+-----------+-----------------------------------+
+| Type                        | Hips      | Knees     | Presenting part                   |
++-----------------------------+-----------+-----------+-----------------------------------+
+| Frank                       | Flexed    | Extended  | Buttocks; feet near head          |
+| Complete                    | Flexed    | Flexed    | Buttocks and feet                 |
+| Footling/incomplete         | Variable  | Variable  | One or both feet below buttocks   |
+| Kneeling                    | Variable  | Variable  | Knees; uncommon                   |
++-----------------------------+-----------+-----------+-----------------------------------+</pre>
+<h3>10.14 Quick comparison table: ECV predictors</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------------------------+-----------------------------------------------+
+| Favours success                               | Reduces success                               |
++-----------------------------------------------+-----------------------------------------------+
+| Multiparity                                   | Nulliparity                                   |
+| Unengaged/mobile breech                       | Engaged breech                                |
+| Adequate amniotic fluid                       | Low amniotic fluid                            |
+| Posterior placenta (often)                    | Anterior placenta (sometimes)                 |
+| Easily palpable head                          | Tense abdominal wall/high BMI                 |
+| Favourable abdominal wall                     | Uterine abnormality limiting mobility         |
+| Complete breech (some series)                 | Deeply engaged frank breech (some series)     |
++-----------------------------------------------+-----------------------------------------------+</pre>
+<h3>10.15 Golden rules (source)</h3>
+<ol class="clinical-list"><li>ECV reduces persistent breech at term and breech-related caesarean birth; it is an option, not an obligation. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>A failed ECV does not exclude later spontaneous version. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Frank breech: hips flexed, knees extended. Complete breech: hips and knees flexed. Footling: one or both feet below buttocks. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Timing: 36+0 weeks nulliparous; 37+0 weeks multiparous. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Multiparity, unengaged breech and adequate liquor favour success; no single predictor is absolute. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Beta-agonist tocolysis with terbutaline or salbutamol improves success in suitable patients. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Terbutaline example: 0.25 mg (250 micrograms) subcutaneously per protocol. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>ECV requires ultrasound, fetal monitoring and access to urgent caesarean delivery. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Stop for persistent fetal bradycardia, significant pain, bleeding, suspected abruption or membrane rupture. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>The four-attempts/ten-minute rule is a protocol memory aid, not a target. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Rh-negative unsensitised women should receive anti-D after ECV per local policy; assess FMH where indicated. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Placenta praevia covering the os is a clear reason not to attempt ECV. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>A previous caesarean is not automatically an absolute contraindication. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Persistent breech requires informed discussion of planned caesarean versus selected, protocol-led vaginal breech birth. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Planned caesarean reduces some short-term perinatal risks but carries maternal surgical risks; vaginal breech birth should never be improvised. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ol>
+<h3>10.16 Examiner traps (source)</h3>
+<ul class="clinical-list"><li>Offering ECV before 36 weeks routinely; using the same timing for nulliparous and multiparous women.</li><li>Promising success, especially in a multiparous patient; treating an engaged breech as an absolute contraindication.</li><li>Performing ECV without theatre access or without confirming presentation by ultrasound.</li><li>Using a tocolytic dose that does not match local protocol; ignoring maternal tachycardia/palpitations; treating regional analgesia as routine.</li><li>Persisting through four attempts despite warning signs; ignoring persistent bradycardia; continuing after membrane rupture; using forceful/prolonged manipulation.</li><li>Forgetting anti-D in an Rh-negative unsensitised patient; giving a fixed anti-D dose without checking gestation/FMH; discharging before CTG is reassuring; ignoring reduced fetal movements.</li><li>Attempting ECV with placenta praevia covering the os; ignoring ruptured membranes and low fluid; proceeding without informed consent.</li><li>Calling every previous caesarean an absolute contraindication.</li><li>Offering vaginal breech birth without an experienced team or improvising it; ignoring maternal surgical risks of caesarean; failing to plan immediate caesarean capability.</li></ul>
+<h3>10.17 Rapid-recall flashcards</h3>
+<p>Q1. Define the three main breech types. A. Frank: hips flexed, knees extended. Complete: hips and knees flexed, buttocks and feet present. Footling/incomplete: one or both feet lie below the buttocks and may present first. Q2. Benefits of ECV? A. Reduces persistent breech at birth, reduces breech-related planned caesarean birth and may reduce some risks of vaginal breech birth. It is an option, not an obligation. Q3. When is ECV offered in nulliparous and multiparous women?</p>
+<h3>A. From 36+0 weeks nulliparous and 37+0 weeks multiparous, balancing spontaneous version against preterm delivery risk.</h3>
+<p>Q4. Which factors favour successful ECV? A. Multiparity, unengaged/mobile breech, adequate amniotic fluid, posterior placenta, easily palpable head, favourable abdominal wall and, in some series, complete breech. Q5. Which factors reduce ECV success? A. Nulliparity, engaged breech, low amniotic fluid, anterior placenta in some cases, high maternal BMI/tense abdominal wall, uterine abnormality limiting mobility. Q6. What must be available wherever ECV is performed?</p>
+<h3>A. Ultrasound, fetal monitoring and access to urgent caesarean delivery.</h3>
+<p>Q7. Which tocolytics are used and what is an example regimen? A. Beta-agonists: subcutaneous terbutaline 0.25 mg (250 micrograms) or IV salbutamol per local protocol. Monitor for tremor, palpitations, tachycardia and hyperglycaemia. Q8. What is the four-attempts-in-ten-minutes rule? A. A local/protocol memory rule, not a mandatory target; stop earlier for maternal intolerance, persistent fetal bradycardia, bleeding, suspected abruption or membrane rupture. Q9. When should ECV be stopped?</p>
+<h3>A. For significant maternal pain, persistent fetal bradycardia, bleeding, suspected abruption, membrane rupture or any other concern.</h3>
+<p>Q10. What monitoring is needed after ECV? A. CTG until reassuring per protocol, ultrasound reassessment of presentation, evaluation for bleeding, pain, contractions, membrane rupture or reduced fetal movements. Q11. Anti-D approach after ECV? A. Offer anti-D to Rh-negative non-sensitised women per local sensitising-event protocol; notes cite 500 IU but dose varies by gestation/product; assess FMH where indicated. Q12. List contraindications/reasons to avoid ECV. A. Any contraindication to vaginal birth/need for caesarean regardless of presentation (e.g. placenta praevia covering os), non-reassuring fetal status, recent bleeding/abruption, ruptured membranes with low fluid, severe pre-eclampsia/maternal instability, major fetal anomaly, selected multiple pregnancy, maternal refusal. Q13. Is previous caesarean an absolute contraindication?</p>
+<h3>A. No; not automatically absolute in an otherwise suitable singleton pregnancy; assess scar history, local expertise and risk-benefit.</h3>
+<p>Q14. Options if breech persists? A. Planned caesarean, planned vaginal breech birth in a carefully selected patient with experienced team and protocol, or intrapartum caesarean if labour/fetal/maternal status makes vaginal birth unsuitable. Q15. Trade-offs of planned caesarean for persistent breech? A. Reduces some short-term perinatal risks compared with planned vaginal breech birth in many settings, but carries maternal surgical risks and future pregnancy implications.</p>
+<h3>10.18 Rapid-recall MCQs</h3>
+<ol class="clinical-list"><li>Nulliparous woman at 36+2 weeks with frank breech: when offer ECV? A. Now, from 36+0 weeks.</li><li>Which combination most favours successful ECV? B. Multiparity, unengaged breech, adequate liquor.</li><li>Example tocolytic regimen for ECV? A. Subcutaneous terbutaline 0.25 mg (250 micrograms).</li><li>Persistent fetal bradycardia during ECV: what to do? B. Stop the attempt and assess urgently, with possible emergency delivery.</li><li>Rh-negative unsensitised woman has successful ECV: what is required? B. Anti-D per local sensitising-event protocol, with FMH assessment where indicated.</li><li>Clear reason not to attempt ECV? B. Placenta praevia covering the os.</li><li>What does four-attempts-in-ten-minutes mean? B. A local/protocol memory rule; stop earlier if warning signs occur.</li><li>Woman at 37+3 weeks, para 1, persistent breech after ECV: appropriate approach? B. Informed discussion of planned caesarean versus planned vaginal breech birth in an appropriate unit.</li><li>Correct statement about planned caesarean for persistent breech? B. Reduces some short-term perinatal risks but carries maternal surgical risks and future pregnancy implications.</li><li>First step before attempting ECV? B. Confirm singleton pregnancy and breech presentation by ultrasound and assess fetal/maternal status.</li></ol>
+<p>End of Module 26.</p>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<h4>Pathway A: Breech presentation and ECV decision pathway</h4>
+<p>[SOURCE NOTE logic]</p>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------------------------------------+
+| Breech presentation suspected/confirmed by ultrasound         |
++-------------------------------+------------------------------+
+                                |
+                                v
+                  +---------------------------+
+                  | Classify type &amp; gestation |
+                  | Frank / complete /        |
+                  | footling / kneeling       |
+                  +-------------+-------------+
+                                |
+               +----------------+-----------------+
+               |                                  |
+               v                                  v
++----------------------------------+   +------------------------------------+
+| Before 36 weeks, uncomplicated   |   | ECV window reached:                |
+| singleton: spontaneous version   |   | nulliparous &gt;= 36+0 weeks;         |
+| likely; ECV not routine before   |   | multiparous &gt;= 37+0 weeks;         |
+| 36 weeks                         |   | confirm singleton &amp; lie by US      |
++----------------------------------+   +----------------+-------------------+
+                                                        |
+                                                        v
+                                      +------------------------------------+
+                                      | Any contraindication/avoid reason? |
+                                      | - Placenta praevia covering os     |
+                                      | - Non-reassuring fetal status      |
+                                      | - Recent bleeding/suspected        |
+                                      |   abruption                        |
+                                      | - Ruptured membranes/low fluid     |
+                                      | - Severe pre-eclampsia/maternal    |
+                                      |   instability                      |
+                                      | - Major fetal anomaly/uterine      |
+                                      |   anomaly                          |
+                                      | - Multiple pregnancy (except       |
+                                      |   selected specialist cases)       |
+                                      | - Maternal refusal/no consent      |
+                                      +-----+------------------------+-----+
+                                            | YES                    | NO
+                                            v                        v
+                          +-------------------------------+   +------------------------------------+
+                          | Do not attempt ECV; manage    |   | Informed consent; assess predictors|
+                          | condition; plan birth mode    |   | (multiparity, unengaged, liquor,   |
+                          | according to situation        |   | placenta, palpation)               |
+                          +-------------------------------+   | Pre-procedure CTG per protocol     |
+                                                              | Setting: US, monitoring, urgent CS |
+                                                              +----------------+-------------------+
+                                                                               |
+                                                                               v
+                                                              +------------------------------------+
+                                                              | Consider beta-agonist tocolysis    |
+                                                              | per protocol (e.g. SC terbutaline  |
+                                                              | 0.25 mg = 250 micrograms; or IV    |
+                                                              | salbutamol per local protocol)     |
+                                                              | Check pulse, BP, contraindications |
+                                                              +----------------+-------------------+
+                                                                               |
+                                                                               v
+                                                              +------------------------------------+
+                                                              | ECV: US-guided gentle pressure,    |
+                                                              | elevate breech, forward/backward   |
+                                                              | roll; monitor FHR; stop for pain,  |
+                                                              | persistent bradycardia, bleeding,  |
+                                                              | abruption, membrane rupture or     |
+                                                              | concern; max 4 attempts/~10 min    |
+                                                              | is a local memory rule, not target |
+                                                              +----------------+-------------------+
+                                                                               |
+                                                                               v
+                                                              +------------------------------------+
+                                                              | Version successful?                |
+                                                              +-----+------------------------+-----+
+                                                                    | YES                    | NO
+                                                                    v                        v
+                                              +------------------------------+   +-------------------------------+
+                                              | Post-ECV CTG until reassuring|   | Post-ECV monitoring; reassess  |
+                                              | Reassess presentation by US  |   | presentation; failed attempt  |
+                                              | Anti-D if Rh-negative        |   | may still turn spontaneously   |
+                                              | unsensitised per local policy|   | Persistent breech: discuss     |
+                                              | Assess FMH where indicated   |   | birth options (Pathway B)      |
+                                              | Return precautions           |   +-------------------------------+
+                                              +------------------------------+</pre>
+<h4>Pathway B: Persistent breech - birth mode choice</h4>
+<p>[SOURCE NOTE logic]</p>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------------------------------------+
+| Persistent breech after ECV window/attempt                    |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| Assess breech type, fetal size, head attitude, gestational   |
+| age, pelvic adequacy, labour progress, maternal/fetal status, |
+| patient preference and availability of experienced team       |
++-------------------------------+------------------------------+
+                                |
+              +-----------------+------------------+
+              |                                    |
+              v                                    v
++----------------------------------+   +------------------------------------------+
+| Planned caesarean birth          |   | Planned vaginal breech birth             |
+| Discuss maternal surgical risks  |   | Only if: selected patient; suitably      |
+| and future pregnancy implications|   | staffed unit; experienced clinician;     |
++----------------------------------+   | clear protocol; continuous fetal         |
+                                     | monitoring; assisted after-coming head;  |
+                                     | immediate caesarean capability           |
+                                     +-------------------+----------------------+
+                                                         |
+                                                         v
+                                     +------------------------------------------+
+                                     | During labour: if fetal/maternal status  |
+                                     | or progress makes vaginal birth          |
+                                     | unsuitable -&gt; intrapartum caesarean      |
+                                     +------------------------------------------+</pre>
+<h4>Pathway C: Post-ECV monitoring and safety net</h4>
+<p>[SOURCE NOTE logic]</p>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------------------------------------+
+| After ECV attempt                                            |
++-------------------------------+------------------------------+
+                                v
++--------------------------------------------------------------+
+| CTG until reassuring per protocol                            |
+| Reassess presentation by US                                  |
+| Check bleeding, pain, contractions, membrane rupture,        |
+| reduced fetal movements                                     |
++-------------------------------+------------------------------+
+                                v
++--------------------------------------------------------------+
+| Any persistent bradycardia, abruption, significant bleeding, |
+| membrane rupture or sustained abnormal CTG?                  |
++----------------+---------------------------------------------+
+                 | YES                              | NO
+                 v                                  v
++-----------------------------------+   +------------------------------------+
+| Urgent assessment; possible       |   | Give return precautions            |
+| emergency delivery                |   | Rh-negative unsensitised: anti-D   |
++-----------------------------------+   | per local protocol (notes cite     |
+                                    | 500 IU; dose varies by gestation   |
+                                    | and product); assess FMH (e.g.     |
+                                    | Kleihauer-Betke) where indicated   |
+                                    +------------------------------------+</pre>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_26_ECV_Breech_Presentation_RCOG_GTG_20a_20b_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

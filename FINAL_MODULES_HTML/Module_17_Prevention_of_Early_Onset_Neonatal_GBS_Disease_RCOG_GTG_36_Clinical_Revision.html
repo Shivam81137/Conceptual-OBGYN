@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 17 — Prevention of Early-Onset Neonatal GBS Disease: RCOG GTG 36</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 17 — Prevention of Early-Onset Neonatal GBS Disease: RCOG GTG 36</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 17 — Prevention of Early-Onset Neonatal GBS Disease: RCOG GTG 36</h1>
+  <p>Source and tag convention</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> This document is rebuilt from the existing clinical module corpus (handwritten clinical revision, pp. 47-60), which draws on RCOG Green-top Guideline No. 36 (2017) and, for comparison, ACOG Committee Opinion No. 797. It is a corpus-derived rebuild; independent live guideline verification is pending.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Facts preserved from the source module are marked <span class="badge badge-slate">[SOURCE NOTE]</span>. Added organizational or established clinical explanation is marked <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>. Where the source material gives no reliable figure, that gap is stated explicitly rather than estimating a statistic.</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p>Full topic: prevention of early-onset neonatal group B streptococcal (GBS) disease, with emphasis on the RCOG Green-top Guideline No. 36 (2017) risk-based strategy and comparison with the ACOG Committee Opinion No. 797 universal culture-based strategy.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Group B Streptococcus is Streptococcus agalactiae, a Gram-positive beta-haemolytic coccus and a common gastrointestinal and lower genital tract coloniser. Colonisation is not the same as maternal infection, and most colonised mothers deliver unaffected babies.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> This is a core obstetric-neonatal infection-prevention topic because the clinician must repeatedly distinguish three different things: (1) asymptomatic maternal carriage, (2) maternal urinary or intra-amniotic infection, and (3) established early-onset neonatal disease. The prevention package sits across antenatal care, intrapartum care, operative and preterm birth pathways, and the neonatal period.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The main clinical objectives are to:</p>
+<ul class="clinical-list"><li>recognise GBS as a commensal of the bowel and lower genital tract rather than a synonym for maternal sepsis;</li><li>understand vertical transmission during labour or after membrane rupture;</li><li>define early-onset disease as illness before 7 completed days;</li><li>recognise sepsis, pneumonia and meningitis as the main neonatal presentations;</li><li>understand that intrapartum antibiotic prophylaxis (IAP) reduces vertical transmission but does not permanently eradicate maternal carriage;</li><li>apply either the RCOG risk-factor strategy or the ACOG universal 36 0/7 to 37 6/7 week culture strategy according to the governing national and local protocol, without mixing the two.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Relevance in OB-GYN practice: GBS prevention intersects with term prelabour rupture of membranes (PROM), preterm prelabour rupture of membranes (PPROM), confirmed preterm labour, suspected intra-amniotic infection, planned and emergency caesarean birth, water immersion, operative birth and neonatal handover.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Evidence base: RCOG Green-top Guideline No. 36 (2017) and ACOG Committee Opinion No. 797, as represented in the existing module source. This rebuild preserves the source facts; independent live guideline verification is pending.</p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>Prevention of Early-onset Group B Streptococcal Disease (Green-top Guideline No. 36). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/prevention-of-early-onset-group-b-streptococcal-disease-green-top-guideline-no-36/ Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Organism: Streptococcus agalactiae, a Gram-positive beta-haemolytic coccus. <span class="badge badge-slate">[SOURCE NOTE]</span> Carriage/colonisation: presence of GBS in the bowel and lower genital tract without invasion or maternal illness. Carriage may be intermittent, transient or persistent. Approximately 20 to 40 percent of adults may carry GBS in bowel flora. <span class="badge badge-slate">[SOURCE NOTE]</span> Vertical transmission: passage of GBS from mother to fetus or newborn, generally during labour or after rupture of membranes. <span class="badge badge-slate">[SOURCE NOTE]</span> Early-onset GBS disease (EOGBS): neonatal disease presenting during the first 6 days of life, that is before 7 completed days. Presentations are sepsis, pneumonia and meningitis. <span class="badge badge-slate">[SOURCE NOTE]</span> Late-onset GBS disease: disease from 7 days onwards. It is not the focus of this module and is not prevented by intrapartum prophylaxis. <span class="badge badge-slate">[SOURCE NOTE]</span> Attack rate without IAP: approximately 1 to 2 percent of infants born to colonised mothers may develop early-onset disease. <span class="badge badge-slate">[SOURCE NOTE]</span> GBS bacteriuria: GBS in urine indicates urinary tract involvement or significant genital colonisation, with separate management implications. GBS bacteriuria at any concentration in the current pregnancy is an indication for IAP in labour. Significant GBS urinary tract infection (UTI) is defined in the source as greater than 10^5 CFU/mL and should be treated at diagnosis as well as receiving IAP in labour. <span class="badge badge-slate">[SOURCE NOTE]</span> Positive swab: a positive lower-vaginal or rectal swab identifies carriage only. It is not established maternal sepsis and does not prove neonatal infection.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Definitions used in the surrounding obstetric pathways:</p>
+<ul class="clinical-list"><li>Term PROM: rupture of membranes at 37 weeks or later <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>PPROM: preterm prelabour rupture of membranes; managed through the separate PPROM guideline <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Confirmed preterm labour: labour before 37 completed weeks <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Intrapartum fever: temperature of 38 degrees Celsius or above, a key risk factor when GBS status is unknown <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Suspected intra-amniotic infection or maternal sepsis: a clinical diagnosis requiring prompt broad-spectrum treatment, not prophylaxis-only therapy <span class="badge badge-slate">[SOURCE NOTE]</span>.</li></ul>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Key distinctions:</p>
+<ul class="clinical-list"><li>Colonisation versus infection: colonisation is asymptomatic carriage; infection implies tissue invasion with maternal or neonatal signs.</li><li>Early-onset versus late-onset disease: the cut-off is before 7 completed days versus from 7 days onwards.</li><li>Bacteriuria versus UTI: bacteriuria can be asymptomatic and still mandates IAP in labour; UTI above 10^5 CFU/mL additionally requires treatment at diagnosis.</li><li>Prophylaxis versus treatment: IAP aims to reduce vertical transmission in labour; suspected maternal infection needs a treatment regimen with broad-spectrum cover.</li><li>Screening test versus diagnostic test: a GBS culture identifies colonisation; it does not diagnose neonatal or maternal invasive infection.</li></ul>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Without intrapartum prophylaxis, approximately 1 to 2 percent of infants born to colonised mothers may develop early-onset GBS disease. This is the principal incidence figure given in the source material.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material does not provide a population-level incidence of EOGBS per 1,000 live births, a UK-versus-US disease incidence, or a numerical incidence for late-onset disease. Those figures are therefore not stated here; the data limitation is explicit.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Incidence should not be confused with prevalence. Carriage prevalence is much higher than disease incidence: 20 to 40 percent carriage versus an attack rate of about 1 to 2 percent among infants of colonised mothers without IAP. The source also notes that many affected infants are born preterm, before routine late-pregnancy screening would occur. <span class="badge badge-slate">[SOURCE NOTE]</span> No numerical preterm contribution is supplied in the source material.</p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Approximately 20 to 40 percent of adults may carry GBS in bowel flora. <span class="badge badge-slate">[SOURCE NOTE]</span> Among women with GBS detected in a previous pregnancy, the chance of carriage recurring is approximately 50 percent. <span class="badge badge-slate">[SOURCE NOTE]</span> Carriage is dynamic: 17 to 25 percent of women with a positive 35 to 37 week swab were negative at delivery, while 5 to 7 percent with a negative swab were positive at delivery.</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material does not give separate prevalence figures for GBS bacteriuria, gonorrhoea-like high-risk subgroups, or invasive neonatal disease. No prevalence of EOGBS or late-onset disease is supplied; this is a stated data limitation.</p>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The carriage turnover figures explain why a late-pregnancy culture is an imperfect predictor of intrapartum colonisation and why a previous pregnancy swab cannot substitute for current assessment.</p>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The following are the source-defined indications or risk factors for early-onset GBS disease and for intrapartum prophylaxis. They are grouped here for clarity.</p>
+<h3>A. Previous infant affected by GBS disease</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> A previous infant with early-onset GBS disease is an indication for IAP in a subsequent pregnancy regardless of current colonisation testing.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A previous infant with late-onset GBS disease is also an indication for IAP regardless of current colonisation status; a previous affected baby matters for future risk assessment.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> This indication does not depend on a current swab result and is an ACOG exception to repeat screening.</li></ul>
+<h3>B. Current maternal GBS colonisation or urinary involvement</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> A positive current-pregnancy lower-vaginal or rectal GBS culture is an indication for IAP in labour.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> GBS bacteriuria at any concentration in the current pregnancy is an indication for IAP in labour and is an ACOG exception to repeat screening.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Significant GBS UTI above 10^5 CFU/mL should be treated at diagnosis and also receive IAP in labour.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Asymptomatic vaginal or rectal carriage should not be treated routinely with antenatal antibiotics in an attempt to eradicate carriage.</li></ul>
+<h3>C. Intrapartum and obstetric factors</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Confirmed preterm labour before 37 completed weeks is an indication for IAP even if colonisation status is unknown. Many affected infants are born preterm, before routine late-pregnancy screening.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Intrapartum temperature of 38 degrees Celsius or above is an important risk factor when GBS status is unknown.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Suspected intra-amniotic infection or maternal sepsis requires immediate broad-spectrum treatment that includes GBS cover; prophylaxis-only therapy is inadequate.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Prolonged rupture of membranes is assessed together with GBS status, maternal observations and fetal status; the source does not supply a numerical duration threshold in this module and directs the clinician to follow the PROM pathway.</li></ul>
+<h3>D. Screening-related and iatrogenic considerations</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> A negative or unknown GBS status does not remove the need to assess intrapartum risk factors.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Under RCOG GTG 36, GBS testing is not recommended as a means of deciding whether IAP is required after PPROM.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A prelabour caesarean with intact membranes is not an indication for GBS-specific IAP, even in a known carrier; routine surgical prophylaxis is still required.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A planned preterm caesarean with intact membranes and no labour is also not an indication for GBS-specific IAP solely because of prematurity.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Universal screening and treating every carrier exposes many mothers and babies to antibiotics without individual benefit; this is part of the UK rationale for the risk-based approach.</li></ul>
+<h3>E. Protective factors and risk modification</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Appropriate intrapartum antibiotic prophylaxis reduces vertical transmission; exposure for 4 hours before birth is desirable, although some benefit may occur with shorter exposure.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Prophylaxis does not eradicate carriage, so carriage may recur after treatment.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Late-onset disease is not prevented by IAP.</li><li><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Avoid unnecessary antibiotic exposure, document allergy history accurately, and follow the governing national protocol so that prophylaxis is offered to those most likely to benefit.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Data limitation: the source material does not provide adjusted risk estimates for individual factors. The factors above are the source-defined clinical indications and risk associations; no additional numerical risk weights are provided.</p>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Stepwise pathogenesis:</p>
+<ol class="clinical-list"><li>Colonisation: GBS lives as a commensal in the gastrointestinal tract and lower genital tract. <span class="badge badge-slate">[SOURCE NOTE]</span> The organism is Streptococcus agalactiae, a Gram-positive beta-haemolytic coccus, carried in bowel flora by approximately 20 to 40 percent of adults.</li><li>Carriage dynamics: carriage may be intermittent, transient or persistent. <span class="badge badge-slate">[SOURCE NOTE]</span> It can fluctuate during pregnancy, which is why 17 to 25 percent of positive late-pregnancy swabs may be negative at delivery and 5 to 7 percent of negative swabs may become positive.</li><li>Urinary involvement: <span class="badge badge-slate">[SOURCE NOTE]</span> GBS in urine indicates urinary tract involvement or significant genital colonisation. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Ascending spread can produce cystitis or pyelonephritis; bacteriuria also marks heavier genital colonisation and is why any concentration triggers IAP in labour.</li><li>Intrapartum exposure: <span class="badge badge-slate">[SOURCE NOTE]</span> Vertical transmission generally occurs during labour or after rupture of membranes. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Uterine contractions, membrane rupture and passage through the birth canal expose the fetus to contaminated blood and secretions. The fetus may aspirate or swallow contaminated fluid, and the organism can colonise skin, mucous membranes and the respiratory or gastrointestinal tract.</li><li>Neonatal invasion and disease: <span class="badge badge-slate">[SOURCE NOTE]</span> Early-onset disease presents before 7 completed days as sepsis, pneumonia or meningitis. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Invasive disease reflects bacterial invasion from colonised surfaces into blood and/or cerebrospinal fluid. Pneumonia may follow aspiration or haematogenous spread; meningitis follows bacteraemia.</li><li>Role of prematurity and maternal inflammation: <span class="badge badge-slate">[SOURCE NOTE]</span> Confirmed preterm labour and intrapartum fever or suspected intra-amniotic infection are recognized risk settings. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Preterm infants have lower birth weight, immature immunity and greater risk of invasive disease; maternal fever and chorioamnionitis reflect intra-amniotic inflammation and increase fetal exposure.</li><li>Effect of prophylaxis: <span class="badge badge-slate">[SOURCE NOTE]</span> IAP reduces vertical transmission but does not permanently eradicate maternal carriage and does not eliminate all risk. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Intrapartum beta-lactam therapy achieves bactericidal concentrations in maternal blood and amniotic fluid; 4 hours of exposure before birth is considered desirable for maximal fetal exposure, but some benefit may occur with shorter exposure.</li><li>Late-onset disease: <span class="badge badge-slate">[SOURCE NOTE]</span> Late-onset disease occurs from 7 days onwards and is not prevented by IAP. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> It reflects postnatal acquisition or delayed presentation rather than intrapartum transmission alone, so intrapartum prophylaxis cannot be expected to abolish it.</li><li>Recurrence: <span class="badge badge-slate">[SOURCE NOTE]</span> Recurrence of carriage after a previous positive pregnancy is approximately 50 percent. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Persistent or re-acquired gastrointestinal carriage is the reservoir for recurrence; routine antenatal oral antibiotics are not recommended because they do not reliably eradicate carriage.</li></ol>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> A positive swab or bacteriuria is not the same as established maternal sepsis or proven neonatal infection. The source does not provide molecular virulence details, serotype distribution or detailed immune mechanisms; these are outside the scope of the source material used for this rebuild.</p>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<h3>A. Maternal features</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Most GBS colonisation is asymptomatic. A positive swab or bacteriuria does not equate to maternal sepsis. <span class="badge badge-slate">[SOURCE NOTE]</span> Intrapartum fever of 38 degrees Celsius or above is an important warning sign and risk factor. When intra-amniotic infection is suspected, assess maternal observations, fetal heart rate, uterine tenderness, liquor and laboratory findings. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Established clinical features of intra-amniotic infection include maternal fever, maternal and fetal tachycardia, uterine tenderness, foul-smelling or purulent liquor, and maternal leucocytosis; the source specifically names maternal observations, fetal heart rate, uterine tenderness, liquor and laboratory findings. Progression to maternal sepsis may bring hypotension, tachycardia, altered mental state, oliguria, respiratory compromise or other organ dysfunction and requires urgent broad-spectrum treatment. <span class="badge badge-slate">[SOURCE NOTE]</span> GBS bacteriuria or UTI may be asymptomatic or may present as urinary symptoms; the source does not list specific urinary symptoms. Significant UTI above 10^5 CFU/mL is treated at diagnosis.</p>
+<h3>B. Fetal and neonatal features</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Early-onset disease presents before 7 completed days as sepsis, pneumonia or meningitis. A well-appearing infant may still be at risk because maternal carriage is common and IAP reduces but does not eliminate transmission. <span class="badge badge-slate">[SOURCE NOTE]</span> The source lists the following neonatal warning signs:</p>
+<ul class="clinical-list"><li>poor feeding, reluctance to feed or difficulty feeding;</li><li>abnormal cry, marked irritability, lethargy or listlessness;</li><li>reduced tone or an unusually floppy baby;</li><li>temperature instability: hypothermia below 36 degrees Celsius or fever at 38 degrees Celsius or above;</li><li>rapid breathing, grunting, recession, apnoea or respiratory distress;</li><li>pallor, mottling, cyanosis, poor perfusion, cardiovascular instability or seizures. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> These features reflect the neonatal sepsis syndrome and can progress rapidly; none is specific for GBS, so urgent paediatric assessment and appropriate investigation are required. A symptomatic infant needs urgent assessment and treatment regardless of maternal IAP. The source does not provide a detailed clinical description of late-onset disease beyond its timing from 7 days onwards.</li></ul>
+<h3>C. Emergency warning signs</h3>
+<ul class="clinical-list"><li>Maternal: temperature 38 degrees Celsius or above, especially with fetal tachycardia, uterine tenderness or abnormal liquor; suspected sepsis or intra-amniotic infection <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Fetal: suspected compromise in labour requiring assessment of delivery route [CLINICAL EXPLANATION; source mentions fetal heart rate assessment].</li><li>Neonatal: any of the feeding, behaviour/tone, temperature, respiratory, circulatory or neurological warning signs above <span class="badge badge-slate">[SOURCE NOTE]</span>.</li></ul>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Diagnosis has two separate arms: identifying maternal GBS colonisation or infection to guide IAP, and recognizing neonatal disease urgently. Screening for carriage is not the same as diagnosing invasive infection.</p>
+<h3>A. Antenatal screening pathway</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Under RCOG GTG 36:</p>
+<ul class="clinical-list"><li>Do not perform universal antenatal bacteriological screening.</li><li>Identify clinical risk factors and offer IAP when indicated.</li><li>If GBS was detected in a previous pregnancy, carriage recurrence is approximately 50 percent; options are IAP in labour or selective culture. If testing is chosen, take it at 35 to 37 weeks, or approximately 3 to 5 weeks before anticipated delivery; earlier testing may be appropriate if preterm birth is expected.</li><li>The RCOG text gives 32 to 34 weeks for some twin pregnancies when delivery is anticipated earlier.</li><li>If testing is declined, discuss offering IAP in labour.</li><li>A previous affected baby warrants IAP regardless of current testing.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Under ACOG Committee Opinion No. 797:</p>
+<ul class="clinical-list"><li>Perform universal vaginal-rectal culture at 36 0/7 to 37 6/7 weeks.</li><li>Screening may be unnecessary when prophylaxis is already indicated by GBS bacteriuria in the current pregnancy or a previous infant with early-onset disease.</li><li>If culture status is unknown at labour, assess intrapartum risk factors to guide prophylaxis.</li></ul>
+<h3>B. Specimen collection (screening test)</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> When a culture is indicated, the specimen must come from the lower vagina and the anorectum, not the cervix or a high vaginal swab. Rectal carriage may be present even when vaginal carriage is not detected.</p>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------------+--------------------------------------------------------------------+
+| Step                       | Correct practice                                                   |
++----------------------------+--------------------------------------------------------------------+
+| Vaginal site               | Lower vagina or vaginal introitus, not cervix or high vagina        |
+| Rectal site                | Anorectum or rectum; rectal carriage may occur without vaginal      |
+|                            | carriage                                                           |
+| Swab number                | One or two swabs according to the laboratory protocol               |
+| Transport medium           | Amies or Stuart non-nutrient medium                                 |
+| Request                    | Label as GBS culture; include penicillin allergy and relevant      |
+|                            | history                                                            |
+| Handling                   | Send promptly; refrigerate if processing is delayed, per laboratory|
+|                            | policy                                                             |
+| Laboratory                 | Selective enrichment culture is important for recovering GBS at low |
+|                            | organism concentration                                             |
+| Antenatal treatment        | Do not routinely eradicate asymptomatic vaginal or rectal carriage  |
++----------------------------+--------------------------------------------------------------------+</pre>
+<h3>C. Diagnosis of maternal urinary involvement</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> GBS bacteriuria at any concentration in the current pregnancy is an indication for IAP in labour. Significant UTI, defined as greater than 10^5 CFU/mL, should be treated at diagnosis and also receive IAP in labour. The source does not specify urine collection technique or repeat culture timing; follow local laboratory and microbiology policy.</p>
+<h3>D. Diagnosis of suspected intra-amniotic infection or maternal sepsis</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Suspected intra-amniotic infection or maternal sepsis is a clinical diagnosis based on maternal observations, fetal heart rate, uterine tenderness, liquor and laboratory findings. Start broad-spectrum treatment immediately with GBS cover; do not wait for cultures, and do not use a prophylaxis-only regimen. Notify the neonatal team.</p>
+<h3>E. Diagnosis of neonatal EOGBS disease</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Any symptomatic infant requires urgent neonatal assessment and treatment. Do not rely on maternal prophylaxis to exclude infection. Maternal risk factors, culture results, IAP dose and timing, duration of exposure, maternal fever/infection and gestational age must be handed over to the neonatal team. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The neonatal evaluation is led by the paediatric/neonatal team and may include clinical observation, blood culture, full blood count, inflammatory markers and lumbar puncture when meningitis is suspected; the source does not specify numeric thresholds or a full investigation protocol, so local neonatal policy applies.</p>
+<h3>F. Differential diagnosis</h3>
+<p><span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Consider:</p>
+<ul class="clinical-list"><li>Maternal: asymptomatic GBS carriage versus GBS bacteriuria versus UTI versus chorioamnionitis/intra-amniotic infection versus maternal sepsis from another source; other causes of intrapartum fever (epidural-related fever, dehydration, other bacterial infection).</li><li>Neonatal: EOGBS sepsis, pneumonia or meningitis versus other bacterial causes (for example, Escherichia coli and other coliforms, Listeria, Staphylococcus, other streptococci), viral infection, non-infective respiratory disease, congenital heart disease, metabolic disease, and birth-related scalp trauma. <span class="badge badge-slate">[SOURCE NOTE]</span> The source specifically notes that GBS carriage can coexist with suspected intra-amniotic infection; when infection is suspected, broad-spectrum cover including Gram-negative cover is needed rather than GBS prophylaxis alone.</li></ul>
+<h3>G. Diagnostic pitfalls</h3>
+<ul class="clinical-list"><li>Treating a positive swab or bacteriuria as maternal sepsis <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Using a previous pregnancy swab as a current-pregnancy result <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Sending a high-vaginal or cervical swab instead of lower-vaginal plus anorectal samples <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Missing rectal carriage by omitting the rectal swab <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Waiting for a swab result before treating suspected intra-amniotic infection or maternal sepsis <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Assuming maternal IAP excludes neonatal infection <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Withholding IAP in confirmed preterm labour because the swab is unknown <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Relying on the word &quot;negative&quot; when the sample was inadequate or collected from the wrong site <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>.</li></ul>
+<h3>08.1 Classification, grading and staging</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> There is no single staging system for GBS disease. The relevant classifications are: timing of neonatal disease, maternal carriage state, screening strategy (RCOG vs ACOG), clinical indication for IAP, and the intrapartum obstetric scenario.</p>
+<h3>A. Neonatal disease by timing</h3>
+<pre class="diagram" aria-label="Clinical diagram">+---------------------+------------------------------------+----------------------------------+
+| Classification      | Definition                         | Key prevention point             |
++---------------------+------------------------------------+----------------------------------+
+| Early-onset GBS     | Presents before 7 completed days   | IAP in labour for indicated women|
+| disease (EOGBS)     | (first 6 days of life); sepsis,    |                                  |
+|                     | pneumonia or meningitis            |                                  |
++---------------------+------------------------------------+----------------------------------+
+| Late-onset GBS      | From 7 days onwards                | Not prevented by IAP             |
+| disease             |                                    |                                  |
++---------------------+------------------------------------+----------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Core concepts at a glance:</p>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------+-----------------------------------------------------------------------------------+
+| Concept                       | Clinical meaning                                                                  |
++-------------------------------+-----------------------------------------------------------------------------------+
+| Organism                      | Streptococcus agalactiae, a Gram-positive beta-haemolytic coccus                |
+| Carriage                      | Bowel and lower genital tract colonisation in approximately 20 to 40 percent of   |
+|                               | adults; may be intermittent, transient or persistent                              |
+| Early-onset disease           | Neonatal sepsis, pneumonia or meningitis before 7 completed days                  |
+| Late-onset disease            | Disease from 7 days onwards; not prevented by intrapartum prophylaxis             |
+| Transmission                  | Vertical transmission during labour or after membrane rupture                     |
+| Attack rate without IAP       | Approximately 1 to 2 percent of infants of colonised mothers                     |
++-------------------------------+-----------------------------------------------------------------------------------+</pre>
+<h3>B. Maternal GBS states</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------+----------------------------------------+------------------------------------------+
+| State                       | Definition                             | Management implication                   |
++-----------------------------+----------------------------------------+------------------------------------------+
+| Asymptomatic carriage       | GBS isolated from lower vagina or      | No antenatal eradication; IAP in labour |
+|                             | anorectum without symptoms             | if current positive culture or per pathway|
++-----------------------------+----------------------------------------+------------------------------------------+
+| GBS bacteriuria             | GBS isolated from urine at any         | Indication for IAP in labour            |
+|                             | concentration                          |                                          |
++-----------------------------+----------------------------------------+------------------------------------------+
+| Significant GBS UTI         | GBS urinary infection &gt; 10^5 CFU/mL    | Treat at diagnosis AND give IAP in labour|
++-----------------------------+----------------------------------------+------------------------------------------+
+| Suspected intra-amniotic    | Maternal fever/intrapartum features    | Broad-spectrum treatment with GBS cover;|
+| infection or maternal sepsis| with fetal/maternal signs              | not prophylaxis-only                     |
++-----------------------------+----------------------------------------+------------------------------------------+</pre>
+<h3>C. RCOG GTG 36 (2017) versus ACOG Committee Opinion No. 797</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The two national approaches are distinct policies and must not be mixed into a hybrid protocol.</p>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------+------------------------------------------+---------------------------------------------+
+| Domain                       | RCOG / UK GTG 36                         | ACOG / US Opinion 797                       |
++------------------------------+------------------------------------------+---------------------------------------------+
+| Universal antenatal screening| Not recommended                          | Recommended for all pregnant women          |
+| Strategy                     | Risk-factor-based intrapartum prophylaxis| Universal culture-based prophylaxis plus    |
+|                              |                                          | risk factors when status is unknown         |
+| Culture timing               | Selective late-pregnancy culture at      | Routine vaginal-rectal culture at           |
+|                              | 35 to 37 weeks after previous carriage;  | 36 0/7 to 37 6/7 weeks                      |
+|                              | 32 to 34 weeks in some twin pregnancies  |                                             |
+|                              | if earlier delivery anticipated           |                                             |
+| Positive culture             | Offer IAP in labour                      | Offer IAP in labour                         |
+| Unknown status at labour     | Assess clinical risk factors             | Assess defined intrapartum risk factors     |
+| Prelabour caesarean with     | No GBS-specific IAP; routine surgical    | No GBS-specific IAP; routine surgical       |
+| intact membranes             | prophylaxis still needed                 | prophylaxis still needed                    |
++------------------------------+------------------------------------------+---------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Additional screening nuances:</p>
+<ul class="clinical-list"><li>RCOG does not recommend universal antenatal bacteriological screening because many women carry GBS, most babies are born safely, late-pregnancy culture does not accurately predict disease, and universal treatment would expose many mothers and babies to antibiotics without individual benefit.</li><li>If a woman declines testing after previous carriage, discuss offering intrapartum prophylaxis in labour.</li><li>If GBS was detected in a previous pregnancy, the recurrence risk is approximately 50 percent; options are IAP in labour or late-pregnancy bacteriological testing with prophylaxis if positive.</li><li>A previous affected baby warrants IAP regardless of current testing.</li><li>Under ACOG, screening may be unnecessary when prophylaxis is already indicated by GBS bacteriuria in the current pregnancy or a previous infant with early-onset disease. If the culture result is unknown at labour, intrapartum risk factors guide prophylaxis.</li></ul>
+<h3>D. Source indications for IAP</h3>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------------------------------------+---------------------------------------------------------+
+| Indication                                          | IAP position                                             |
++----------------------------------------------------+---------------------------------------------------------+
+| Previous infant with GBS disease                    | Offer IAP regardless of current colonisation testing     |
+| Current positive vaginal or rectal culture          | Offer IAP in labour                                      |
+| GBS bacteriuria at any concentration                | Offer IAP in labour; treat significant UTI at diagnosis  |
+| Confirmed preterm labour before 37 weeks            | Offer IAP even if colonisation status is unknown         |
+| Intrapartum temperature 38 degrees Celsius or above | Assess for infection; treat suspected intra-amniotic     |
+|                                                    | infection with broad-spectrum cover including GBS        |
+| Prolonged rupture of membranes                     | Assess with GBS status and maternal/fetal observations;  |
+|                                                    | follow the PROM pathway                                  |
+| Prelabour caesarean with intact membranes          | No GBS-specific IAP; give routine surgical prophylaxis   |
++----------------------------------------------------+---------------------------------------------------------+</pre>
+<h3>E. Source table: obstetric scenarios and GBS management</h3>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------------------------------+-----------------------------------------------------------+
+| Situation                                              | GBS management                                             |
++--------------------------------------------------------+-----------------------------------------------------------+
+| Term PROM, known GBS carrier                           | Immediate IAP plus induction as soon as reasonably possible|
+| Term PROM, GBS negative or unknown                     | Induction immediately or expectant management up to 24 h;  |
+|                                                        | induce beyond 24 hours                                     |
+| PPROM                                                  | Follow PPROM pathway; give IAP once labour is confirmed or |
+|                                                        | induced irrespective of GBS status                        |
+| Confirmed preterm labour before 37 weeks               | Give IAP even if colonisation status is unknown            |
+| Planned preterm caesarean, no labour, intact membranes | No GBS-specific IAP                                        |
+| Prelabour caesarean with intact membranes              | No GBS-specific IAP regardless of carrier status; give     |
+|                                                        | routine surgical prophylaxis                              |
+| Suspected intra-amniotic infection or sepsis           | Broad-spectrum treatment including GBS cover; notify       |
+|                                                        | neonatal team                                             |
++--------------------------------------------------------+-----------------------------------------------------------+</pre>
+<h3>F. Neonatal warning-sign classification</h3>
+<pre class="diagram" aria-label="Clinical diagram">+---------------------------+-------------------------------------------------------------------+
+| Neonatal domain           | Warning sign                                                      |
++---------------------------+-------------------------------------------------------------------+
+| Feeding                   | Poor feeding, reluctance to feed or difficulty feeding            |
+| Behaviour and tone        | Abnormal cry, irritability, lethargy, listlessness or floppiness   |
+| Temperature               | Hypothermia below 36 degrees Celsius or fever 38 degrees Celsius   |
+|                           | or above                                                          |
+| Respiratory               | Rapid breathing, grunting, recession, apnoea or respiratory distress|
+| Circulation/colour        | Pallor, mottling, cyanosis, poor perfusion or cardiovascular       |
+|                           | instability                                                       |
+| Neurological              | Seizures or marked abnormal behaviour                             |
+| Asymptomatic at-risk      | Structured observation per local pathway; not routine antibiotics |
+| infant                    | for carriage alone                                                |
++---------------------------+-------------------------------------------------------------------+</pre>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source module is a clinical-prevention pathway and provides only selected investigations. Tests not specified in the source material are marked as general clinical explanation and should follow local laboratory and neonatal protocols.</p>
+<h3>A. Initial maternal assessment</h3>
+<ul class="clinical-list"><li>Maternal temperature and observations; if fever 38 degrees Celsius or above, assess for intra-amniotic infection or sepsis <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Fetal heart rate monitoring and assessment for fetal compromise <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Assess duration of membrane rupture and obstetric history <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Record gestational age, parity, previous GBS-affected infant, previous GBS carriage, diabetes or other relevant factors per local maternity record <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>.</li></ul>
+<h3>B. Specific microbiology</h3>
+<ul class="clinical-list"><li>Lower-vaginal plus anorectal swab in Amies or Stuart non-nutrient transport medium; send promptly; refrigerate if processing is delayed; use selective enrichment culture <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Label request clearly as GBS culture and include penicillin allergy and relevant history <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Urine culture for GBS: any concentration in current pregnancy is an indication for IAP; quantitative threshold &gt;10^5 CFU/mL defines significant UTI requiring treatment <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>Susceptibility testing may be needed if penicillin allergy is relevant; the source notes that penicillin allergy history matters if the laboratory needs to perform susceptibility testing <span class="badge badge-slate">[SOURCE NOTE]</span>.</li></ul>
+<h3>C. Confirmatory maternal investigations</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> There is no separate confirmatory test for asymptomatic carriage beyond culture. For suspected intra-amniotic infection or sepsis, use the local sepsis pathway and laboratory findings; the source does not list specific cut-offs (for example, white cell count or CRP), so no numeric values are quoted.</p>
+<h3>D. Imaging</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source does not specify imaging for maternal GBS carriage or EOGBS prevention. Fetal monitoring is clinical/CTG-based where indicated; neonatal imaging is guided by the neonatal team for suspected pneumonia, meningitis or other complications <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>.</p>
+<h3>E. Neonatal investigations</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> A symptomatic infant requires urgent neonatal assessment and treatment. A well-appearing at-risk infant needs structured observation according to the local neonatal early-onset infection guideline. There is no routine antibiotic indication solely because the mother was a GBS carrier. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> The neonatal team may perform blood culture, full blood count, CRP and other sepsis markers, and lumbar puncture if meningitis is suspected; the exact tests and thresholds follow local neonatal policy and are not supplied in the source material.</p>
+<h3>F. Molecular/genetic testing</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material does not describe molecular or genetic testing for GBS. Culture with selective enrichment is the method described. No polymerase chain reaction (PCR)-based GBS test is recommended in this source.</p>
+<h3>G. Fetal investigations</h3>
+<ul class="clinical-list"><li>Fetal heart rate monitoring in labour and assessment of fetal status <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>The source does not specify fetal scalp sampling, fetal blood sampling or cord blood testing for GBS; these are not included in the source pathway <span class="badge badge-slate">[SOURCE NOTE]</span>.</li></ul>
+<h3>H. Monitoring and follow-up investigations</h3>
+<ul class="clinical-list"><li>Document the maternal GBS result, IAP dose, timing and duration of exposure, maternal fever/infection and neonatal handover <span class="badge badge-slate">[SOURCE NOTE]</span>.</li><li>For suspected maternal infection, monitor maternal and fetal observations and laboratory findings according to the local sepsis/chorioamnionitis pathway <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>.</li><li>Neonatal observation and investigation follow the local early-onset infection pathway; parents must be advised of warning signs and when to seek urgent help, including after discharge <span class="badge badge-slate">[SOURCE NOTE]</span>.</li></ul>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Data limitation: no reference ranges, culture turnaround times, or full laboratory protocols are provided in the source material.</p>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<h3>A. Choice and consistency of strategy</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Choose the governing national protocol and local maternity policy. Do not mix RCOG and ACOG policies, laboratory pathways or antibiotic doses in one protocol.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> RCOG GTG 36: risk-factor-based IAP; no universal antenatal screening; selective late-pregnancy culture after previous carriage (35 to 37 weeks, or around 3 to 5 weeks before anticipated delivery; 32 to 34 weeks in some twin pregnancies when earlier delivery is anticipated).</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> ACOG: universal vaginal-rectal culture at 36 0/7 to 37 6/7 weeks; IAP for positive culture or defined intrapartum risk factors if status unknown; screening may be unnecessary if already indicated by GBS bacteriuria or a previous affected infant.</li></ul>
+<h3>B. Antenatal management of carriage and bacteriuria</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Do not routinely treat asymptomatic vaginal or rectal GBS carriage with antenatal antibiotics to attempt eradication. Record the result and offer IAP when labour begins.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> GBS bacteriuria at any concentration is an indication for IAP in labour.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Significant UTI above 10^5 CFU/mL should be treated at diagnosis, followed by IAP in labour.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A previous infant with GBS disease warrants IAP in a subsequent pregnancy regardless of current colonisation testing.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> If testing is declined after previous carriage, discuss offering IAP in labour.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Ensure the birth plan and neonatal handover record the GBS status, previous affected infant, IAP plan and penicillin allergy.</li></ul>
+<h3>C. Indications for intrapartum antibiotic prophylaxis</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Offer IAP for:</p>
+<ol class="clinical-list"><li>a previous infant with early-onset or late-onset GBS disease, regardless of current colonisation;</li><li>current-pregnancy positive vaginal or rectal GBS culture;</li><li>GBS bacteriuria at any concentration in the current pregnancy;</li><li>confirmed preterm labour before 37 completed weeks, even if colonisation status is unknown;</li><li>intrapartum temperature of 38 degrees Celsius or above, assessed for infection;</li><li>suspected intra-amniotic infection or maternal sepsis, as part of broad-spectrum treatment with GBS cover;</li><li>prolonged rupture of membranes, assessed together with GBS status and maternal/fetal observations under the PROM pathway.</li></ol>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> IAP is not indicated for:</p>
+<ul class="clinical-list"><li>prelabour caesarean with intact membranes, regardless of GBS carrier status or gestational age (routine surgical antibiotic prophylaxis is still required);</li><li>a planned preterm caesarean with no labour and intact membranes, solely because of prematurity;</li><li>asymptomatic carriage outside labour (no antenatal eradication).</li></ul>
+<h3>D. Antibiotic regimens: RCOG and ACOG kept separate</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> RCOG first-line: benzylpenicillin (penicillin G) 3 g intravenously as soon as possible after onset or diagnosis of labour, then 1.5 g intravenously every 4 hours until delivery. <span class="badge badge-slate">[SOURCE NOTE]</span> ACOG first-line: penicillin G 5 million units intravenously, then 2.5 to 3 million units intravenously every 4 hours until delivery. <span class="badge badge-slate">[SOURCE NOTE]</span> Timing: start as early as possible. Four hours of exposure before birth is desirable, but some benefit may occur with shorter exposure. Do not delay necessary delivery or another obstetric intervention to achieve a 4-hour interval. <span class="badge badge-slate">[SOURCE NOTE]</span> Allergy assessment: clarify the allergy history rather than accepting an unverified label. Vomiting or gastrointestinal intolerance alone is not usually evidence of an IgE-mediated allergy.</p>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------+------------------------------------------------------+------------------------------------------------------------+
+| Scenario                     | RCOG / UK regimen                                    | ACOG / US regimen                                          |
++------------------------------+------------------------------------------------------+------------------------------------------------------------+
+| First line                   | Benzylpenicillin 3 g IV, then 1.5 g IV every 4 hours | Penicillin G 5 million units IV, then 2.5 to 3 million     |
+|                              | until delivery                                       | units IV every 4 hours until delivery                      |
+| Non-severe beta-lactam       | Cefuroxime 1.5 g IV loading, then 750 mg IV every    | Cefazolin 2 g IV, then 1 g IV every 8 hours when            |
+| allergy                      | 8 hours (intravenous cephalosporin option)           | anaphylaxis risk is low or allergy history uncertain       |
+| Severe beta-lactam allergy   | Vancomycin 1 g IV every 12 hours                     | Vancomycin 20 mg/kg IV every 8 hours, maximum 2 g per dose  |
+| Clindamycin                  | Not a routine UK alternative in RCOG 2017 because    | 900 mg IV every 8 hours only when isolate documented        |
+|                              | of antimicrobial resistance concerns                 | susceptible and inducible resistance has been addressed    |
+| Duration                     | Until delivery; 4 hours before birth desirable but   | Until delivery; follow the ACOG algorithm                  |
+|                              | never delay birth                                    |                                                            |
++------------------------------+------------------------------------------------------+------------------------------------------------------------+</pre>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> RCOG: for non-severe beta-lactam allergy, an intravenous cephalosporin option is cefuroxime 1.5 g loading then 750 mg every 8 hours. For severe beta-lactam allergy, use vancomycin 1 g intravenously every 12 hours. RCOG 2017 does not recommend clindamycin as a routine UK alternative because of antimicrobial resistance concerns. <span class="badge badge-slate">[SOURCE NOTE]</span> ACOG: for low-risk anaphylaxis or uncertain allergy history, cefazolin 2 g intravenously initially then 1 g every 8 hours. Clindamycin 900 mg intravenously every 8 hours only when the isolate is documented susceptible and inducible resistance has been addressed. Vancomycin 20 mg/kg intravenously every 8 hours, maximum 2 g per dose, for high-risk allergy when clindamycin cannot be used. <span class="badge badge-slate">[SOURCE NOTE]</span> Safety: check renal function and local infusion policy for vancomycin and follow antimicrobial stewardship guidance. Maternal prophylaxis is intrapartum intravenous therapy; oral or intramuscular antenatal courses are not equivalent. <span class="badge badge-slate">[SOURCE NOTE]</span> Do not substitute ACOG weight-based vancomycin for the RCOG regimen.</p>
+<h3>E. Term PROM</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> In a known GBS carrier with term PROM, offer immediate IAP and induction of labour as soon as reasonably possible.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> If GBS status is negative or unknown, RCOG describes induction immediately or expectant management for up to 24 hours. Beyond 24 hours, induction is appropriate, subject to the current term PROM guideline and local policy.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A known GBS carrier who ruptures membranes and then requires caesarean should receive IAP and the appropriate caesarean category (do not delay indicated caesarean to complete a 4-hour interval).</li></ul>
+<h3>F. PPROM and preterm labour</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> After PPROM, follow the PPROM guideline for expectant management, latency antibiotics, infection surveillance and timing of birth.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Under RCOG GTG 36, GBS testing is not recommended as a means of deciding whether IAP is required after PPROM. Give IAP once labour is confirmed or induced, irrespective of known GBS status.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Confirmed preterm labour before 37 completed weeks is an indication for IAP even when colonisation status is unknown.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> If a preterm caesarean is planned with intact membranes and no labour, GBS-specific IAP is not indicated; routine surgical prophylaxis applies.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Notify the neonatal team when maternal infection or significant intrapartum fever is suspected.</li></ul>
+<h3>G. Caesarean and intrapartum infection</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> A prelabour caesarean with intact membranes does not require GBS-specific IAP even in a known carrier. Routine pre-incision surgical prophylaxis remains necessary.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> If labour or membrane rupture occurs before caesarean, apply the GBS IAP and surgical prophylaxis pathways; give IAP as soon as labour or rupture is recognised and do not delay caesarean to complete 4 hours.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> If intra-amniotic infection or maternal sepsis is suspected, start broad-spectrum intravenous antibiotics immediately, including GBS cover and relevant Gram-negative cover; do not use a prophylaxis-only regimen. Notify the neonatal team.</li></ul>
+<h3>H. Water immersion</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> GBS carriage alone is not an automatic contraindication to water immersion; offer appropriate IAP and follow local pool policy.</li></ul>
+<h3>I. Neonatal management</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Handover to the neonatal team must include maternal risk factors, culture results, IAP given, timing of first dose, duration of exposure, maternal fever or infection, and gestational age.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A symptomatic infant requires urgent neonatal assessment and treatment; do not rely on maternal prophylaxis to exclude infection.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A well-appearing at-risk infant needs structured observation and risk assessment according to the local neonatal early-onset infection guideline. Do not give routine antibiotics to every asymptomatic well-appearing infant solely because the mother was a GBS carrier.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A well term infant whose mother received adequate IAP may not need enhanced observation beyond the standard pathway, depending on local policy.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> The handwritten source notes serial observations through the first 12 hours for selected at-risk infants; follow the current local pathway for exact frequency and duration.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Encourage breastfeeding where clinically appropriate.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Advise parents on warning signs and when to seek urgent help, including after discharge.</li></ul>
+<h3>J. Other measures</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Chlorhexidine vaginal cleansing does not replace IAP.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Do not delay indicated birth or another obstetric intervention to complete 4 hours of prophylaxis.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Record all decisions, doses, timings and allergies clearly in the maternal and neonatal records.</li></ul>
+<h3>10.1 Complications and prognosis</h3>
+<h3>A. Neonatal complications</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Early-onset GBS disease can present as sepsis, pneumonia or meningitis before 7 completed days. Late-onset disease occurs from 7 days onwards and is not prevented by IAP. <span class="badge badge-slate">[SOURCE NOTE]</span> Without IAP, approximately 1 to 2 percent of infants born to colonised mothers may develop early-onset disease. Most colonised mothers have unaffected babies. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Neonatal infection can progress rapidly; meningitis may be complicated by neurological sequelae, and severe sepsis by multi-organ dysfunction. The source material does not provide mortality rates, neurodevelopmental outcome figures or long-term complication rates; these are stated data limitations.</p>
+<h3>B. Maternal complications</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> GBS colonisation is not maternal infection. However, GBS bacteriuria may progress to UTI, and intrapartum fever or suspected intra-amniotic infection/maternal sepsis requires prompt broad-spectrum treatment. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Untreated maternal infection may be complicated by sepsis, preterm labour, preterm birth or fetal compromise; the source does not give numerical rates. GBS UTI above 10^5 CFU/mL is treated at diagnosis to reduce maternal morbidity and carriage burden.</p>
+<h3>C. Complications of prophylaxis and treatment</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Antibiotic exposure involves allergy risk and antimicrobial resistance concerns. RCOG 2017 avoided routine clindamycin because of resistance concerns. Check renal function and local infusion policy for vancomycin; follow antimicrobial stewardship. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Other potential antibiotic complications include infusion reactions, drug-induced liver or renal effects and Clostridioides difficile infection; the source material does not quantify these. The goal is to give IAP only to women with an indication and to stop at delivery.</p>
+<h3>D. Failure of prevention and recurrence</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> IAP reduces vertical transmission but does not eliminate it; a symptomatic infant requires urgent assessment even after adequate maternal prophylaxis. Late-onset disease is not prevented by IAP. Carriage may recur after treatment, and recurrence after a previous positive pregnancy is approximately 50 percent.</p>
+<h3>E. Prognosis</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Most colonised mothers deliver unaffected babies. With an indication-based IAP strategy, exposure is targeted to those most likely to benefit, and avoiding universal screening avoids unnecessary antibiotic exposure. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Prognosis depends on early recognition and treatment of maternal intrapartum infection and neonatal disease. The source material does not provide survival or long-term outcome statistics.</p>
+<h3>10.2 Follow-up and counselling</h3>
+<h3>A. During pregnancy and labour</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Record GBS status, previous affected infant, previous carriage, bacteriuria/UTI, allergy history and the agreed IAP plan in the maternity record and birth plan.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Reassess risk at labour because a previous pregnancy result is not a current-pregnancy culture and carriage may change.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Explain that colonisation is common and does not mean the baby will be infected; IAP reduces but does not abolish risk.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> If a woman declines testing after previous carriage, discuss IAP in labour.</li></ul>
+<h3>B. Neonatal follow-up and parent advice</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> Handover the full maternal and IAP details to the neonatal team.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> A well-appearing at-risk infant may need structured observation according to local policy; a well term infant with adequate maternal IAP may need only standard care depending on local policy.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Encourage breastfeeding where clinically appropriate.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Teach parents the warning signs: poor feeding, abnormal cry or lethargy, floppiness, temperature instability (below 36 degrees Celsius or 38 degrees Celsius or above), respiratory distress, pallor/mottling/poor perfusion or seizures. Advise urgent help-seeking, including after discharge.</li></ul>
+<h3>C. Future pregnancy counselling</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> A previous infant with GBS disease warrants IAP in future labour regardless of current swab result.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> After previous carriage, the recurrence risk is approximately 50 percent. Discuss IAP in labour or selective late-pregnancy culture (35 to 37 weeks, or around 3 to 5 weeks before anticipated delivery; 32 to 34 weeks for some twin pregnancies with anticipated earlier delivery).</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Late-onset disease is not prevented by IAP; a previous affected baby still matters for future risk assessment.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Do not use a previous pregnancy swab as a current result.</li></ul>
+<h3>D. Documented limitations and local policy</h3>
+<ul class="clinical-list"><li><span class="badge badge-slate">[SOURCE NOTE]</span> The source does not specify a maternal postpartum follow-up interval, a repeat maternal swab schedule, or neonatal follow-up beyond the observation and parent-advice guidance above. Follow local maternity and neonatal policy.</li><li><span class="badge badge-slate">[SOURCE NOTE]</span> Exact neonatal observation frequency and duration are not standardized in the source; the handwritten note mentions serial observations through the first 12 hours for selected at-risk infants, with local policy determining details.</li></ul>
+<h3>10.3 High-yield revision, rapid recall and MCQs</h3>
+<h3>A. Twenty-five last-minute examination pearls <span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ol class="clinical-list"><li>GBS is Streptococcus agalactiae, a Gram-positive beta-haemolytic coccus.</li><li>GBS colonisation is not maternal infection.</li><li>Early-onset disease presents before 7 completed days.</li><li>Late-onset disease begins at 7 days and is not prevented by IAP.</li><li>Approximately 20 to 40 percent of adults may carry GBS in bowel flora.</li><li>Without IAP, about 1 to 2 percent of infants of colonised mothers develop early-onset disease.</li><li>RCOG 2017 does not recommend universal antenatal screening.</li><li>RCOG uses a risk-factor-based intrapartum prophylaxis strategy.</li><li>ACOG recommends universal vaginal-rectal culture at 36 0/7 to 37 6/7 weeks.</li><li>A previous affected baby warrants IAP regardless of current swab status.</li><li>Recurrence of carriage after a previous positive pregnancy is about 50 percent.</li><li>Selective culture after previous carriage is taken at 35 to 37 weeks (32 to 34 weeks in some twin pregnancies).</li><li>Sample the lower vagina and anorectum, not the cervix or high vagina.</li><li>Use Amies or Stuart non-nutrient transport medium.</li><li>GBS bacteriuria at any concentration is an indication for IAP.</li><li>Significant GBS UTI above 10^5 CFU/mL is treated at diagnosis and in labour.</li><li>Confirmed preterm labour before 37 weeks is an indication for IAP.</li><li>Intrapartum temperature of 38 degrees Celsius or above is a key risk factor.</li><li>Suspected intra-amniotic infection needs broad-spectrum treatment, not prophylaxis alone.</li><li>RCOG first line is benzylpenicillin 3 g IV, then 1.5 g IV every 4 hours.</li><li>RCOG severe beta-lactam allergy uses vancomycin 1 g IV every 12 hours.</li><li>Do not confuse RCOG vancomycin 1 g q12h with ACOG 20 mg/kg q8h (maximum 2 g per dose).</li><li>Prelabour caesarean with intact membranes needs no GBS-specific IAP.</li><li>Do not delay an indicated birth to complete 4 hours of prophylaxis.</li><li>Chlorhexidine vaginal cleansing does not replace IAP.</li></ol>
+<h3>B. Examiner traps <span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Calling universal screening the RCOG recommendation.</li><li>Treating a positive swab as maternal sepsis.</li><li>Taking a high vaginal or cervical swab for GBS.</li><li>Omitting the rectal sample.</li><li>Treating asymptomatic carriage with antenatal antibiotics.</li><li>Withholding IAP in confirmed preterm labour because the swab is unknown.</li><li>Using a previous pregnancy swab as a current result.</li><li>Treating chorioamnionitis with a prophylaxis-only regimen.</li><li>Mixing RCOG and ACOG antibiotic doses.</li><li>Delaying birth to complete 4 hours of IAP.</li><li>Giving GBS-specific IAP for a prelabour caesarean with intact membranes.</li><li>Assuming maternal IAP excludes neonatal infection.</li><li>Sending a sample in a nutrient medium or failing to label penicillin allergy.</li><li>Documenting only the IAP dose without timing, duration of exposure and neonatal handover.</li></ul>
+<h3>C. Key numerical and regimen summary</h3>
+<pre class="diagram" aria-label="Clinical diagram">+-------------------------------------------------------+-----------------------------------------------------------+
+| Item                                                  | Value                                                     |
++-------------------------------------------------------+-----------------------------------------------------------+
+| Organism                                              | Streptococcus agalactiae, Gram-positive beta-haemolytic  |
+|                                                       | coccus                                                    |
+| Adult bowel carriage                                  | Approximately 20-40 percent                               |
+| Attack rate without IAP                               | Approximately 1-2 percent of infants of colonised mothers|
+| Early-onset disease timing                            | Before 7 completed days                                  |
+| Late-onset disease timing                             | From 7 days onwards; not prevented by IAP                 |
+| Recurrence after previous positive carriage           | Approximately 50 percent                                  |
+| Carriage turnover (positive 35-37 wk -&gt; negative)     | 17-25 percent                                             |
+| Carriage turnover (negative -&gt; positive at delivery)  | 5-7 percent                                               |
+| RCOG selective culture timing                         | 35-37 weeks (or 3-5 weeks before anticipated delivery);   |
+|                                                       | 32-34 weeks in some twin pregnancies                      |
+| ACOG universal culture timing                         | 36 0/7 to 37 6/7 weeks                                    |
+| Significant GBS UTI threshold                         | &gt; 10^5 CFU/mL; treat at diagnosis + IAP in labour         |
+| Intrapartum fever threshold                           | 38 degrees Celsius or above                               |
+| RCOG first-line IAP                                   | Benzylpenicillin 3 g IV, then 1.5 g IV every 4 h          |
+| RCOG non-severe beta-lactam allergy                  | Cefuroxime 1.5 g IV loading, then 750 mg IV every 8 h     |
+| RCOG severe beta-lactam allergy                      | Vancomycin 1 g IV every 12 h                              |
+| ACOG first-line IAP                                   | Penicillin G 5 million units IV, then 2.5-3 million units |
+|                                                       | IV every 4 h                                              |
+| ACOG non-severe allergy/uncertain history             | Cefazolin 2 g IV, then 1 g IV every 8 h                   |
+| ACOG severe allergy                                   | Vancomycin 20 mg/kg IV every 8 h, max 2 g per dose        |
+| ACOG clindamycin                                      | 900 mg IV every 8 h only if susceptible; address         |
+|                                                       | inducible resistance                                      |
+| Term PROM known carrier                               | Immediate IAP + induction as soon as reasonably possible  |
+| Term PROM negative/unknown                            | Induction immediately or expectant management up to 24 h  |
+| Desirable IAP exposure before birth                   | 4 hours, but never delay indicated birth                  |
++-------------------------------------------------------+-----------------------------------------------------------+</pre>
+<h3>D. Rapid-recall flashcards <span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ol class="clinical-list"><li>Q: What organism causes GBS disease and what is early-onset disease? A: Streptococcus agalactiae. Early-onset GBS disease presents before 7 completed days, as sepsis, pneumonia or meningitis.</li><li>Q: What is the key difference between the RCOG and ACOG screening strategies? A: RCOG 2017 does not recommend universal antenatal screening and uses risk-based intrapartum prophylaxis. ACOG recommends universal vaginal-rectal culture at 36 0/7 to 37 6/7 weeks.</li><li>Q: Which sites are sampled for a GBS culture? A: The lower vagina or vaginal introitus and the anorectum or rectum. A cervical or high-vaginal swab is not an acceptable substitute.</li><li>Q: Which transport medium is used for a GBS swab? A: A non-nutrient medium such as Amies or Stuart medium. Label the request as a GBS culture and send promptly.</li><li>Q: What is the recurrence risk of GBS carriage after a positive previous pregnancy? A: Approximately 50 percent. Discuss intrapartum prophylaxis or selective late-pregnancy culture at 35 to 37 weeks.</li><li>Q: Name the RCOG indications for intrapartum antibiotic prophylaxis. A: Previous baby with GBS disease, current GBS carriage or bacteriuria, confirmed preterm labour, intrapartum fever or suspected intra-amniotic infection, and prolonged rupture of membranes.</li><li>Q: How is GBS bacteriuria managed? A: GBS bacteriuria at any concentration is an indication for IAP in labour. Significant UTI above 10^5 CFU/mL is also treated at diagnosis.</li><li>Q: What is the RCOG first-line prophylaxis regimen? A: Benzylpenicillin 3 g intravenously as soon as possible, then 1.5 g intravenously every 4 hours until delivery.</li><li>Q: What is the RCOG regimen for severe beta-lactam allergy? A: Vancomycin 1 g intravenously every 12 hours. A non-severe allergy may use a cephalosporin such as cefuroxime 1.5 g then 750 mg every 8 hours.</li><li>Q: What is the ACOG first-line prophylaxis regimen? A: Penicillin G 5 million units intravenously, then 2.5 to 3 million units every 4 hours until delivery. Do not substitute RCOG doses.</li><li>Q: When is GBS-specific IAP not indicated? A: Prelabour caesarean birth with intact membranes, regardless of GBS status or gestational age. Routine surgical antibiotic prophylaxis is still required.</li><li>Q: How is term PROM managed in a known GBS carrier? A: Give immediate IAP and induce labour as soon as reasonably possible, following the term PROM guideline.</li><li>Q: How is GBS handled after PPROM? A: Follow the PPROM pathway. Give IAP once labour is confirmed or induced, irrespective of known GBS status; GBS testing is not used to decide prophylaxis.</li><li>Q: Should birth be delayed to complete 4 hours of IAP? A: No. Four hours of exposure is desirable, but a clinically indicated birth or obstetric intervention must not be delayed.</li><li>Q: Which newborn signs require urgent assessment after maternal GBS? A: Poor feeding, abnormal cry or lethargy, floppiness, temperature instability, respiratory distress, pallor or mottling, poor perfusion or seizures. Maternal IAP does not exclude infection.</li></ol>
+<h3>E. Clinical vignette MCQs <span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ol class="clinical-list"><li>A woman at 30 weeks presents in confirmed preterm labour. Her GBS status is unknown. What is the most appropriate management?</li></ol>
+<h3>A. Withhold prophylaxis until a swab result is available</h3>
+<h3>B. Offer intrapartum antibiotic prophylaxis because confirmed preterm labour is an indication</h3>
+<h3>C. Take a cervical swab and give prophylaxis only if positive</h3>
+<h3>D. Await the 36-week universal screen</h3>
+<h3>ANSWER: B</h3>
+<p>EXPLANATION: Confirmed preterm labour before 37 completed weeks is an indication for IAP even when GBS colonisation status is unknown. Do not delay for a swab result.</p>
+<ol class="clinical-list"><li>Which sampling technique is correct for a GBS culture?</li></ol>
+<h3>A. High vaginal swab only</h3>
+<h3>B. Cervical swab in saline</h3>
+<h3>C. Lower vagina and anorectum in Amies or Stuart medium</h3>
+<h3>D. Rectal swab only in blood culture medium</h3>
+<h3>ANSWER: C</h3>
+<p>EXPLANATION: The recommended specimen is a lower-vaginal plus anorectal swab in a non-nutrient transport medium such as Amies or Stuart. Cervical and high-vaginal samples are not substitutes.</p>
+<ol class="clinical-list"><li>A woman had a baby with early-onset GBS disease 3 years ago. She is now in labour at 39 weeks and her current swab is negative. What is the correct management?</li></ol>
+<h3>A. Offer IAP because a previous affected baby is an indication regardless of current status</h3>
+<h3>B. Withhold IAP because the current swab is negative</h3>
+<h3>C. Repeat the swab in labour and treat only if positive</h3>
+<h3>D. Give oral antibiotics after delivery</h3>
+<h3>ANSWER: A</h3>
+<p>EXPLANATION: A previous infant with GBS disease is an indication for IAP in a subsequent pregnancy regardless of current colonisation testing.</p>
+<ol class="clinical-list"><li>Which statement about RCOG and ACOG screening is correct?</li></ol>
+<h3>A. Both recommend universal 36-week screening</h3>
+<h3>B. RCOG recommends universal screening and ACOG uses risk factors</h3>
+<h3>C. Neither guideline uses culture at any stage</h3>
+<h3>D. RCOG uses a risk-factor approach, while ACOG recommends universal culture at 36 0/7 to 37 6/7 weeks</h3>
+<h3>ANSWER: D</h3>
+<p>EXPLANATION: RCOG GTG 36 does not recommend universal antenatal bacteriological screening and uses risk-based IAP. ACOG recommends universal vaginal-rectal culture at 36 0/7 to 37 6/7 weeks.</p>
+<ol class="clinical-list"><li>What is the RCOG first-line antibiotic regimen for GBS prophylaxis?</li></ol>
+<h3>A. Penicillin G 5 million units then 2.5 to 3 million units every 4 hours</h3>
+<h3>B. Benzylpenicillin 3 g IV then 1.5 g IV every 4 hours</h3>
+<h3>C. Cefazolin 2 g IV then 1 g every 8 hours</h3>
+<h3>D. Vancomycin 20 mg/kg every 8 hours</h3>
+<h3>ANSWER: B</h3>
+<p>EXPLANATION: RCOG uses benzylpenicillin 3 g intravenously as the loading dose, then 1.5 g every 4 hours until delivery. The other options are ACOG regimens.</p>
+<ol class="clinical-list"><li>A woman in labour has a temperature of 38.5 degrees Celsius, fetal tachycardia and uterine tenderness. What is the most appropriate action?</li></ol>
+<h3>A. Give narrow-spectrum GBS prophylaxis only</h3>
+<h3>B. Reassure and repeat the temperature in 4 hours</h3>
+<h3>C. Start broad-spectrum antibiotics covering GBS and relevant Gram-negative organisms, and notify the neonatal team</h3>
+<h3>D. Delay antibiotics until blood cultures are positive</h3>
+<h3>ANSWER: C</h3>
+<p>EXPLANATION: Suspected intra-amniotic infection or maternal sepsis requires prompt broad-spectrum treatment including GBS cover, not a prophylaxis-only regimen. Notify the neonatal team.</p>
+<ol class="clinical-list"><li>A known GBS carrier at 38 weeks has spontaneous rupture of membranes and is not in labour. What is the recommended management?</li></ol>
+<h3>A. Expectant management for 48 hours</h3>
+<h3>B. Oral antibiotics and discharge</h3>
+<h3>C. Wait for contractions before giving antibiotics</h3>
+<h3>D. Give immediate IAP and induce labour as soon as reasonably possible</h3>
+<h3>ANSWER: D</h3>
+<p>EXPLANATION: In term PROM with known GBS carriage, give immediate IAP and induce labour as soon as reasonably possible under the term PROM pathway.</p>
+<ol class="clinical-list"><li>Which situation does NOT require GBS-specific intrapartum prophylaxis?</li></ol>
+<h3>A. Planned prelabour caesarean with intact membranes in a known carrier</h3>
+<h3>B. Confirmed preterm labour at 34 weeks</h3>
+<h3>C. GBS bacteriuria in the current pregnancy</h3>
+<h3>D. Previous infant with GBS disease</h3>
+<h3>ANSWER: A</h3>
+<p>EXPLANATION: A prelabour caesarean with intact membranes does not require GBS-specific IAP even in a known carrier. Routine surgical antibiotic prophylaxis is still given.</p>
+<ol class="clinical-list"><li>A woman reports a rash and swelling after penicillin. Which RCOG option is appropriate for severe beta-lactam allergy?</li></ol>
+<h3>A. Benzylpenicillin 3 g IV</h3>
+<h3>B. Vancomycin 1 g IV every 12 hours</h3>
+<h3>C. Cefuroxime 1.5 g IV then 750 mg every 8 hours</h3>
+<h3>D. Clindamycin 900 mg IV every 8 hours routinely</h3>
+<h3>ANSWER: B</h3>
+<p>EXPLANATION: For severe beta-lactam allergy, RCOG uses vancomycin 1 g intravenously every 12 hours. Cefuroxime is the non-severe allergy option, and clindamycin is not a routine UK alternative in RCOG 2017.</p>
+<ol class="clinical-list"><li>A well-appearing term infant is born to a GBS-positive mother who received adequate IAP. What is the most appropriate postnatal approach?</li></ol>
+<h3>A. Give routine intravenous antibiotics to every such infant</h3>
+<h3>B. Admit to the neonatal unit regardless of clinical status</h3>
+<h3>C. Follow the local neonatal observation pathway; antibiotics are guided by the infant clinical condition</h3>
+<h3>D. Discharge immediately without advice</h3>
+<h3>ANSWER: C</h3>
+<p>EXPLANATION: A well term infant whose mother received adequate IAP may not need enhanced observation beyond the standard pathway, depending on local policy. Do not give routine antibiotics solely for maternal carriage.</p>
+<h3>F. Frequently confused concepts <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></h3>
+<ul class="clinical-list"><li>Carriage vs infection: a positive swab does not equal maternal sepsis.</li><li>Early-onset vs late-onset: before 7 completed days vs from 7 days; IAP does not prevent late-onset disease.</li><li>Bacteriuria vs UTI: any concentration warrants IAP in labour; &gt;10^5 CFU/mL also requires treatment at diagnosis.</li><li>RCOG vs ACOG: risk-based selective testing vs universal 36 0/7 to 37 6/7 week culture; doses are different and must not be mixed.</li><li>Prophylaxis vs treatment: prophylaxis for colonisation risk; broad-spectrum treatment for suspected intra-amniotic infection or sepsis.</li><li>4 hours desirable vs delaying birth: never delay indicated birth to complete 4 hours.</li><li>Term PROM known carrier vs unknown status: known carrier gets immediate IAP and induction; negative/unknown may have induction or expectant management up to 24 hours.</li><li>PPROM: GBS status does not decide IAP; give IAP once labour is confirmed or induced.</li><li>Prelabour caesarean with intact membranes: no GBS-specific IAP, but routine surgical prophylaxis is still required.</li></ul>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<h4>Flowchart 1. Strategy selection and indication for intrapartum prophylaxis</h4>
+<pre class="diagram" aria-label="Clinical diagram">             Pregnant woman presents in labour, with PROM, or for planned birth
+                                        |
+                                        v
+                 +----------------------------------------------+
+                 | Pre-labour caesarean with intact membranes?  |
+                 +----------------------------------------------+
+                       YES |                              | NO
+                           v                              v
+              NO GBS-specific IAP;              Which national pathway applies?
+              give routine surgical                       |
+              prophylaxis                                 |
+                          +-------------------------------+----------------+
+                          |                                                |
+                          v                                                v
+             RCOG GTG 36 (risk-based)                    ACOG CO 797 (universal culture)
+             Assess for any indication:                  Positive culture at 36 0/7-37 6/7 wk?
+             - previous baby with GBS disease            YES -&gt; IAP
+             - current positive vaginal/rectal culture   NO  -&gt; assess intrapartum risk factors
+             - GBS bacteriuria at any concentration      UNKNOWN -&gt; assess intrapartum risk factors
+             - confirmed preterm labour &lt; 37 wk
+             - intrapartum temperature &gt;= 38 C
+             - suspected intra-amniotic infection/sepsis
+             - prolonged rupture of membranes
+                          |                                                |
+                          +-------------------------------+----------------+
+                                                          |
+                                                          v
+                                           Any indication present?
+                                             YES -&gt; start IAP as soon as possible
+                                                    (do not delay indicated birth for 4 h)
+                                             NO  -&gt; no GBS-specific IAP; continue
+                                                    routine observation and care</pre>
+<h4>Flowchart 2. Labour, rupture of membranes, preterm birth and caesarean</h4>
+<pre class="diagram" aria-label="Clinical diagram">          Establish gestational age and membrane status
+                           |
+        +------------------+------------------+---------------------+
+        |                  |                  |                     |
+        v                  v                  v                     v
+   Term PROM          PPROM              Preterm labour      Planned caesarean
+        |                  |                  |                     |
+        v                  v                  v                     v
+ Known GBS carrier?   Follow PPROM       Confirmed &lt; 37 wk?    Labour or rupture?
+ YES -&gt; immediate IAP guideline; give    YES -&gt; give IAP       NO -&gt; no GBS IAP;
+ and induction ASAP   IAP once labour    even if swab unknown  routine surgical
+ NO/unknown -&gt; induce confirmed or       NO -&gt; assess risks    prophylaxis only
+ immediately or       induced (GBS                             YES -&gt; if GBS indication,
+ expectant up to 24 h; testing not used                            start IAP; do not delay
+ induce beyond 24 h       for decision)                             caesarean
+        |                  |                  |                     |
+        +------------------+------------------+---------------------+
+                           |
+                           v
+           Suspected intra-amniotic infection or maternal sepsis?
+             YES -&gt; broad-spectrum IV antibiotics including GBS cover;
+                    notify neonatal team; do not use prophylaxis only
+             NO  -&gt; continue pathway and document IAP timing</pre>
+<h4>Flowchart 3. Newborn assessment after maternal GBS exposure</h4>
+<pre class="diagram" aria-label="Clinical diagram">   Birth: hand over maternal risk factors, swab result, IAP dose/timing,
+   duration of exposure, maternal fever/infection and gestational age
+                              |
+                              v
+                 +-----------------------------+
+                 | Any neonatal warning sign?  |
+                 +-----------------------------+
+                    YES |               | NO
+                        v               v
+          Urgent neonatal        At risk but well-appearing?
+          assessment and         YES -&gt; structured observation per
+          treatment; do not            local early-onset infection
+          rely on maternal IAP         pathway (example: serial
+                        |              observations through first 12 h
+                        |              in selected infants)
+                        |               NO -&gt; standard newborn care
+                        |               |
+                        +-------+-------+
+                                |
+                                v
+             Do not give routine antibiotics solely for maternal carriage.
+             Encourage breastfeeding where appropriate.
+             Advise parents on warning signs and when to seek urgent help,
+             including after discharge.</pre>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_17_Prevention_of_Early_Onset_Neonatal_GBS_Disease_RCOG_GTG_36_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

@@ -6,7 +6,8 @@ Annotation key used in this document:
 [SOURCE NOTE] = fact preserved from the existing module source material (FIGO 2025 recommendations as represented there).
 [CLINICAL EXPLANATION] = added explanatory or organisational prose of established clinical concepts.
 
-01. TOPIC / INTRODUCTION
+01. Topic / Clinical Overview
+==============================================================================
 
 [SOURCE NOTE] This module covers anemia in pregnancy and its relationship to postpartum haemorrhage (PPH), based on the FIGO 2025 good practice recommendations on anemia in pregnancy and PPH. It spans the global burden, screening, definition, severity grading, iron requirements, oral and parenteral iron, blood transfusion, folic acid, vitamin B12, multiple micronutrient supplementation (MMS), malaria and helminth prevention, hemoglobinopathy care, and the causal contribution of antepartum anemia to PPH.
 
@@ -27,7 +28,39 @@ Annotation key used in this document:
 
 [CLINICAL EXPLANATION] The evidence base for this module is the FIGO 2025 good practice recommendations as summarised in the source corpus. Recommendations are variously labelled strong or conditional and carry evidence ratings (low, high); those labels are retained where the source material provides them. This rebuild has not re-verified the guideline against a live publication, and it does not cite additional literature beyond the module source.
 
-02. DEFINITION
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. FIGO good practice recommendations on anemia in pregnancy, to reduce the incidence and impact of postpartum hemorrhage (PPH). (Int J Gynaecol Obstet, 2025). Europe PMC PMID 41031541; DOI 10.1002/ijgo.70529. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41031541&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+Items not independently verified in this pass (pending):
+- Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] FIGO definition: anemia in pregnancy is Hb <11.0 g/dL in all trimesters, in the postpartum period, and across all settings and populations (strong recommendation, low evidence). This single universal threshold was recommended for uniformity and to reduce PPH risk.
 
@@ -48,13 +81,15 @@ Annotation key used in this document:
 - Iron deficiency without anemia: ferritin below the deficiency threshold can coexist with Hb >=11.0 g/dL; the source uses ferritin <30 micrograms/L for diagnosing iron deficiency anaemia in the anemic woman.
 - Anemia of other cause (folate, B12, hemoglobinopathy, haemolysis, infection, blood loss): defined by the same Hb threshold but distinguished by the diagnostic work-up. Note that anemia is a sign, not a single disease; IDA is a subset. The severity bands should be reported alongside the underlying cause.
 
-03. INCIDENCE
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source material does not provide a true incidence rate (new cases per population-time) for anemia in pregnancy. It reports the global burden as 32 million pregnant women affected, with more than 115,000 maternal deaths and 591,000 perinatal deaths each year attributable to anemia. [CLINICAL EXPLANATION] These are burden/mortality estimates and cross-sectional prevalence counts, not incidence statistics. Incidence data, by region or trimester, are not available in the source and should not be inferred.
 
 [CLINICAL EXPLANATION] Population affected: pregnant women in all settings, with a disproportionate burden in LMICs and in sub-Saharan Africa and South-East Asia. The source notes that up to 40% of women may begin pregnancy with depleted iron stores, which contributes to the high antenatal incidence of iron deficiency. Geography, malaria and helminth endemicity, hemoglobinopathy prevalence and access to antenatal care influence the burden. Data on age-specific incidence and on incidence changes across trimesters are absent from the source.
 
-04. PREVALENCE
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] Global prevalence: anemia affects 36% of pregnant women, corresponding to 32 million women. Regional prevalence in the source is 48.7% in LMICs, 57.1% in Africa, 48.2% in South-East Asia, 24.1% in the Americas, and approximately 15% in high-income countries (HIC).
 
@@ -62,7 +97,8 @@ Annotation key used in this document:
 
 [CLINICAL EXPLANATION] Distinguish incidence from prevalence: the figures above are the proportion of pregnant women with anemia at the time of assessment (prevalence), not the rate of new anemia developing over a defined follow-up period. Prevalence is highest in Africa and South-East Asia and lowest in high-income settings. The source does not stratify prevalence by trimester, hemoglobinopathy status, age or parity; those subgroup figures are data limitations. Prevalence data are drawn from the source material's FIGO 2025 framing and have not been re-verified live.
 
-05. RISK FACTORS
+05. Risk Factors
+==============================================================================
 
 [CLINICAL EXPLANATION] Risk factors for anemia in pregnancy can be grouped into increased demand, inadequate supply/absorption, increased loss, and reduced red-cell production. The following factors are supported by the source content; mechanisms are explained rather than quantified unless the source gives a figure.
 
@@ -95,7 +131,8 @@ E. Iatrogenic and drug-related factors
 F. Protective factors
 [SOURCE NOTE] Daily iron prophylaxis (30-60 mg elemental iron), folic acid 400 micrograms daily, use of MMS in LMICs, IPTp-SP and anthelminthics where indicated, and prompt treatment of infections and hemoglobinopathy are protective. A normal pre-pregnancy iron status and planned, spaced pregnancy (interval not <1 year) reduce risk [CLINICAL EXPLANATION].
 
-06. PATHOPHYSIOLOGY
+06. Pathophysiology
+==============================================================================
 
 [CLINICAL EXPLANATION] Normal pregnancy is a high-demand, hyperdynamic state. Plasma volume expands more than red-cell mass, producing physiological haemodilution, while fetal growth and placental development require substantial iron and folate. When intake, absorption or stores cannot meet demand, iron-deficient erythropoiesis develops, followed by frank iron-deficiency anemia; folate and vitamin B12 deficiency impair DNA synthesis and red-cell production.
 
@@ -127,40 +164,8 @@ F. Protective factors
 
 [CLINICAL EXPLANATION] Put together, the progression is: inadequate stores or increased loss -> iron-deficient erythropoiesis -> anemia -> reduced oxygen-carrying capacity -> compensatory haemodynamic changes and uterine hypoxia -> atony and increased bleeding -> further anaemia and poor tolerance of PPH. This vicious cycle explains why antepartum correction is a PPH-prevention intervention.
 
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-
-[SOURCE NOTE] There is no tumour-type staging system for anemia. FIGO classifies anemia by haemoglobin severity, while WHO 2024 uses trimester-specific thresholds. The following table preserves both systems without mixing them.
-
-TABLE 1. FIGO versus WHO 2024 classification of anemia in pregnancy
-+-----------------------------+-----------------------------+-----------------------------+
-| Classification              | FIGO (all trimesters + PP)  | WHO 2024                    |
-+-----------------------------+-----------------------------+-----------------------------+
-| Anemia threshold            | <11.0 g/dL                  | <11.0 g/dL in T1 and T3;    |
-|                             |                             | <10.5 g/dL in T2            |
-+-----------------------------+-----------------------------+-----------------------------+
-| Mild                        | 10.0-10.9 g/dL              | 9.5-10.4 g/dL (T2)          |
-+-----------------------------+-----------------------------+-----------------------------+
-| Moderate                    | 7.0-9.9 g/dL                | 7.0-9.4 g/dL (T2)           |
-+-----------------------------+-----------------------------+-----------------------------+
-| Severe                      | <7.0 g/dL                   | <7.0 g/dL                   |
-+-----------------------------+-----------------------------+-----------------------------+
-
-[SOURCE NOTE] UK thresholds: <11.0 g/dL in T1, <10.5 g/dL in T2/T3, and <10.0 g/dL postpartum. Some African settings use <10.0 g/dL. ACOG/CDC use the WHO-style trimester-specific thresholds (Hb <11.0 g/dL in T1/T3, <10.5 g/dL in T2).
-
-[CLINICAL EXPLANATION] Clinical and management implications of severity:
-- Mild anemia: usually asymptomatic; confirm cause, treat iron deficiency, reinforce prophylaxis and recheck response.
-- Moderate anemia: treat actively, identify cause, assess for parenteral iron if oral therapy fails or delivery is near, and recheck Hb.
-- Severe anemia: urgent evaluation and management, including transfusion for severe anemia near term, acute severe bleeding or risk of further bleeding, or symptomatic anemia with haemodynamic or cardiac compromise (strong, low); investigate for hemoglobinopathy, malaria and other causes. Severe anemia is an obstetric emergency risk multiplier because tolerance of blood loss is markedly reduced.
-
-[CLINICAL EXPLANATION] Aetiological classification (for diagnostic reasoning; not a separate grading system):
-- Hypochromic microcytic: iron deficiency, thalassaemia, anemia of chronic disease.
-- Normocytic: acute blood loss, haemolysis, aplastic anemia, chronic disease.
-- Macrocytic: folate deficiency, vitamin B12 deficiency.
-The source specifically lists iron, folate, vitamin B12 and vitamin A deficiencies, hemoglobinopathy, haemorrhage, HIV/TB, hemolytic/aplastic anemia, malaria, schistosomiasis and hookworm. Iron deficiency accounts for about 50% of anemia in pregnancy.
-
-[SOURCE NOTE] Functional iron classification implied by the source: iron sufficiency is assessed by serum ferritin (<30 micrograms/L = iron deficiency); response to oral iron (Hb rise >=1 g/dL at 2 weeks) is an alternative diagnostic criterion when ferritin is unavailable. There is no staging of iron stores beyond this in the source.
-
-08. CLINICAL FEATURES
+07. Clinical Features
+==============================================================================
 
 [CLINICAL EXPLANATION] The source material does not list clinical symptoms and signs; the following is established textbook presentation and is included to make the module clinically usable. Many women with mild or moderate anemia are asymptomatic because physiological adaptation and haemodilution mask symptoms, so screening is essential.
 
@@ -189,7 +194,8 @@ Differential presentations:
 - Anaemia with blood loss: obstetric haemorrhage, hookworm, schistosomiasis.
 [CLINICAL EXPLANATION] Why findings occur: reduced haemoglobin lowers oxygen delivery, producing fatigue and compensatory tachycardia; low viscosity and high cardiac output cause flow murmurs and palpitations; severe chronic anemia causes high-output cardiac strain.
 
-09. DIAGNOSIS
+08. Diagnosis
+==============================================================================
 
 [SOURCE NOTE] Screening (asymptomatic, all pregnant women):
 - FBC at booking and again at 28 weeks (strong, low).
@@ -224,7 +230,42 @@ Differential presentations:
 Diagnostic algorithm (text):
 Screening FBC at booking -> Hb <11.0? YES -> classify severity -> check ferritin (or 2-week iron trial / presumptive IDA) -> search cause +/- electrophoresis -> treat and recheck. NO -> continue routine care; repeat FBC at 28 weeks -> Hb <11.0? YES -> same pathway.
 
-10. LABORATORY / INVESTIGATIONS
+08.1 Classification, grading and staging
+----------------------------------------
+
+[SOURCE NOTE] There is no tumour-type staging system for anemia. FIGO classifies anemia by haemoglobin severity, while WHO 2024 uses trimester-specific thresholds. The following table preserves both systems without mixing them.
+
+TABLE 1. FIGO versus WHO 2024 classification of anemia in pregnancy
++-----------------------------+-----------------------------+-----------------------------+
+| Classification              | FIGO (all trimesters + PP)  | WHO 2024                    |
++-----------------------------+-----------------------------+-----------------------------+
+| Anemia threshold            | <11.0 g/dL                  | <11.0 g/dL in T1 and T3;    |
+|                             |                             | <10.5 g/dL in T2            |
++-----------------------------+-----------------------------+-----------------------------+
+| Mild                        | 10.0-10.9 g/dL              | 9.5-10.4 g/dL (T2)          |
++-----------------------------+-----------------------------+-----------------------------+
+| Moderate                    | 7.0-9.9 g/dL                | 7.0-9.4 g/dL (T2)           |
++-----------------------------+-----------------------------+-----------------------------+
+| Severe                      | <7.0 g/dL                   | <7.0 g/dL                   |
++-----------------------------+-----------------------------+-----------------------------+
+
+[SOURCE NOTE] UK thresholds: <11.0 g/dL in T1, <10.5 g/dL in T2/T3, and <10.0 g/dL postpartum. Some African settings use <10.0 g/dL. ACOG/CDC use the WHO-style trimester-specific thresholds (Hb <11.0 g/dL in T1/T3, <10.5 g/dL in T2).
+
+[CLINICAL EXPLANATION] Clinical and management implications of severity:
+- Mild anemia: usually asymptomatic; confirm cause, treat iron deficiency, reinforce prophylaxis and recheck response.
+- Moderate anemia: treat actively, identify cause, assess for parenteral iron if oral therapy fails or delivery is near, and recheck Hb.
+- Severe anemia: urgent evaluation and management, including transfusion for severe anemia near term, acute severe bleeding or risk of further bleeding, or symptomatic anemia with haemodynamic or cardiac compromise (strong, low); investigate for hemoglobinopathy, malaria and other causes. Severe anemia is an obstetric emergency risk multiplier because tolerance of blood loss is markedly reduced.
+
+[CLINICAL EXPLANATION] Aetiological classification (for diagnostic reasoning; not a separate grading system):
+- Hypochromic microcytic: iron deficiency, thalassaemia, anemia of chronic disease.
+- Normocytic: acute blood loss, haemolysis, aplastic anemia, chronic disease.
+- Macrocytic: folate deficiency, vitamin B12 deficiency.
+The source specifically lists iron, folate, vitamin B12 and vitamin A deficiencies, hemoglobinopathy, haemorrhage, HIV/TB, hemolytic/aplastic anemia, malaria, schistosomiasis and hookworm. Iron deficiency accounts for about 50% of anemia in pregnancy.
+
+[SOURCE NOTE] Functional iron classification implied by the source: iron sufficiency is assessed by serum ferritin (<30 micrograms/L = iron deficiency); response to oral iron (Hb rise >=1 g/dL at 2 weeks) is an alternative diagnostic criterion when ferritin is unavailable. There is no staging of iron stores beyond this in the source.
+
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial (all pregnant women)
 [SOURCE NOTE]
@@ -263,9 +304,10 @@ H. Monitoring and follow-up tests
 - Monitor adherence and tolerability of iron; consider alternate-day dosing because of hepcidin.
 - In malaria-endemic areas, IPTp-SP doses are directly observed and given >=4 weeks apart; do not co-administer 5 mg folic acid.
 
-11. MANAGEMENT
+10. Management
+==============================================================================
 
-11.1 Screening and prevention (all pregnant women)
+10.1 Screening and prevention (all pregnant women)
 [SOURCE NOTE]
 - FBC at booking and 28 weeks (strong, low); Hb or haematocrit where FBC unavailable (conditional, low).
 - Universal FIGO Hb <11.0 g/dL definition in all trimesters and postpartum to reduce PPH risk (strong, low).
@@ -276,7 +318,7 @@ H. Monitoring and follow-up tests
 - Take iron in the morning on an empty stomach, 1 hour before or 2 hours after food and 1 hour before or 2 hours after inhibitors; optional vitamin C may be advised (conditional, low).
 - Advise separation from tea, coffee, calcium, antacids and proton pump inhibitors.
 
-11.2 Oral iron therapy for confirmed or presumed IDA
+10.2 Oral iron therapy for confirmed or presumed IDA
 [SOURCE NOTE]
 - First line: oral iron 60-120 mg elemental iron daily (strong, low).
 - Continue until Hb >=11.0 g/dL, then reduce to 30-60 mg/day for at least 3 months or until 6 weeks postpartum, whichever is longer, to replenish stores.
@@ -285,10 +327,10 @@ H. Monitoring and follow-up tests
 - Gastrointestinal intolerance, non-adherence and malabsorption are managed by dose reduction, alternate-day dosing, taking iron with careful attention to timing, or switching to parenteral iron where indicated.
 [CLINICAL EXPLANATION] Iron in pregnancy is safe within recommended doses; do not stop iron as soon as Hb normalises because ferritin stores remain depleted. Avoid concomitant calcium supplements, antacids, tea and coffee around the dose. The source's 2025 treatment dose is 60-120 mg/day, not the old FIGO dose of 100-200 mg/day, because hepcidin rises after dosing and higher doses reduce fractional absorption.
 
-11.3 Intermittent oral iron
+10.3 Intermittent oral iron
 [SOURCE NOTE] 120 mg elemental iron weekly if daily iron is not tolerated (strong, high) or where IDA prevalence is <20%.
 
-11.4 Parenteral iron
+10.4 Parenteral iron
 [SOURCE NOTE] Indications (strong, high):
 - Failure of oral iron (<1 g/dL rise at 2 weeks or <2 g/dL at 4 weeks).
 - Intolerance of oral iron.
@@ -299,14 +341,14 @@ H. Monitoring and follow-up tests
 [SOURCE NOTE] Timing: parenteral iron is not given in the first trimester. It may be used after the first trimester when indicated.
 [CLINICAL EXPLANATION] Parenteral iron (for example, intravenous iron sucrose or ferric carboxymaltose) is reserved for women in whom oral therapy is inadequate, not tolerated or too slow given the remaining time to delivery. Safety principles include checking for iron overload, considering active infection (including malaria), resuscitation facilities for hypersensitivity, and documentation of the preparation and dose per local protocol. The source material does not specify individual intravenous iron preparations or exact doses, so these should follow local formulary and product labelling. Avoid parenteral iron in the first trimester. Adverse effects of oral iron include constipation, nausea, epigastric discomfort and black stools; parenteral iron may cause infusion reactions, hypophosphataemia (product-dependent) and venous irritation. Stop oral iron if parenteral iron is given, and monitor Hb and ferritin.
 
-11.5 Blood transfusion
+10.5 Blood transfusion
 [SOURCE NOTE] Indications (strong, low):
 - Severe anemia near term.
 - Acute severe bleeding, or risk of further bleeding.
 - Symptomatic anemia with haemodynamic or cardiac compromise.
 [CLINICAL EXPLANATION] Transfusion is a rescue therapy, not a substitute for iron therapy; use packed red cells, cross-matched where time permits. In severe anemia with impending delivery, transfusion may be required before or during labour. In sickle cell disease, transfusion thresholds are discussed below and prophylactic transfusion is not routine.
 
-11.6 Folic acid, vitamin B12 and multiple micronutrient supplements
+10.6 Folic acid, vitamin B12 and multiple micronutrient supplements
 [SOURCE NOTE] Folic acid:
 - 400 micrograms daily with iron for all pregnant women (strong, high).
 - For neural tube defect (NTD) prevention: 400 micrograms daily from at least 2-3 months before pregnancy until 12 weeks, and continued through pregnancy.
@@ -323,7 +365,7 @@ H. Monitoring and follow-up tests
 - Avoid MMS products containing >30 mg iron; if 60-120 mg iron is needed for treatment, add separate iron tablets rather than using higher-iron MMS. Do not use MMS with >30 mg iron as a treatment regimen.
 - MMS and NTD prevention: 400 micrograms folic acid for low-risk women; 5 mg for high-risk women, adding an extra folic acid tablet if needed.
 
-11.7 Malaria and helminth prophylaxis
+10.7 Malaria and helminth prophylaxis
 [SOURCE NOTE] Intermittent preventive treatment with sulfadoxine-pyrimethamine (IPTp-SP):
 - Indicated for all pregnant women in endemic areas; start early in the second trimester; doses at least 4 weeks apart; at least 3 doses before birth (strong, high).
 - Administer by directly observed therapy (DOT) in antenatal care: 3 tablets of SP (1500 mg sulfadoxine / 75 mg pyrimethamine) per dose.
@@ -333,7 +375,7 @@ H. Monitoring and follow-up tests
 [SOURCE NOTE] Anthelminthics:
 - Single-dose albendazole 400 mg or mebendazole 500 mg after the first trimester where helminthiasis prevalence is >=20% and anemia prevalence is >=40% (conditional, low).
 
-11.8 Hemoglobinopathy care in pregnancy
+10.8 Hemoglobinopathy care in pregnancy
 [SOURCE NOTE]
 - All pregnant women: FBC plus haemoglobin electrophoresis at booking (strong, low).
 - Folic acid 5 mg/day from 2-3 months before pregnancy and throughout pregnancy; intermittent dosing is not recommended in sickle cell disease (SCD).
@@ -344,7 +386,7 @@ H. Monitoring and follow-up tests
 - Malaria prophylaxis in SCD in endemic areas: daily proguanil (strong, high).
 [CLINICAL EXPLANATION] Care should be coordinated with haematology and obstetrics; iron overload is a risk with repeated transfusions. Screen and treat infections promptly; fever in SCD is an emergency.
 
-11.9 Prevention of PPH and intrapartum/postpartum considerations
+10.9 Prevention of PPH and intrapartum/postpartum considerations
 [SOURCE NOTE]
 - Correct antepartum anemia: prevention, screening and correction is an effective strategy to reduce PPH (recommendation 46, strong, high).
 - Use universal Hb <11.0 g/dL to diagnose anemia and reduce PPH risk (recommendation 45, strong, low).
@@ -353,10 +395,218 @@ H. Monitoring and follow-up tests
 - In severe anemia, as little as 250 mL blood loss may compromise; healthy women tolerate about 1000 mL.
 [CLINICAL EXPLANATION] Intrapartum management includes active management of the third stage of labour per local protocol, intravenous access in severe anemia, blood availability where indicated, and early recognition of atony. Treat anemia before labour whenever possible; do not wait until after delivery. Postpartum, continue iron for at least 6 weeks or until stores are replete (whichever is longer), and investigate persistent anemia.
 
-11.10 Emerging and emergency management
+10.10 Emerging and emergency management
 [CLINICAL EXPLANATION] Emergency management of severe anemia includes airway/breathing/circulation assessment, oxygen, IV access, cross-match, transfusion for hemodynamic compromise, correction of the cause (bleeding, malaria, haemolysis), and involvement of senior obstetric, haematology and anaesthetic teams. In PPH, simultaneous treatment of the haemorrhage (uterotonics, uterine massage, mechanical/surgical measures as per local PPH protocol) and restoration of circulating volume is required. The source provides the link between anemia and PPH but not a full PPH treatment protocol; use established local PPH guidelines for uterotonic doses and escalation.
 
-12. MANAGEMENT FLOWCHART
+10.11 Complications and prognosis
+---------------------------------
+
+[SOURCE NOTE] Maternal complications:
+- Anemia contributes to more than 115,000 maternal deaths annually.
+- Reduced tolerance of blood loss: in severe anemia, as little as 250 mL may compromise haemodynamics, compared with tolerance of about 1000 mL in healthy women.
+- Increased risk and severity of PPH: low viscosity, tachycardia and high cardiac output increase flow from bleeding vessels; fragile clots are susceptible to fibrinolysis; uterine hypoxia impairs contractility, causing atony.
+- Uterine atony is the commonest cause of PPH.
+- Poor wound healing, infection and cardiac decompensation are recognised consequences of severe anemia [CLINICAL EXPLANATION].
+
+[SOURCE NOTE] Perinatal complications:
+- Anemia contributes to more than 591,000 perinatal deaths yearly.
+- Maternal anemia is associated with adverse fetal outcomes; specific risks described in the source include the mortality burden above. [CLINICAL EXPLANATION] Clinically, associated risks include preterm birth, low birth weight, impaired fetal iron stores and perinatal morbidity; the source does not give specific relative risks in this module.
+
+[SOURCE NOTE] Complications of treatment and disease-specific risks:
+- Oral iron: gastrointestinal intolerance, non-adherence, and reduced absorption with high doses due to hepcidin.
+- Parenteral iron: not to be used in the first trimester; infusion reactions and other product-specific adverse effects are possible [CLINICAL EXPLANATION].
+- Transfusion: reserved for defined indications; risks include transfusion reactions, infection and iron overload with repeated transfusion [CLINICAL EXPLANATION].
+- Hemoglobinopathy: iron overload is a risk with repeated transfusions; iron is contraindicated with repeated transfusions. SCD transfusion thresholds are specified above. [CLINICAL EXPLANATION] Thalassaemia requires transfusion to maintain Hb around 10 g/dL.
+- Malaria/helminths: untreated infection worsens anemia; 5 mg folic acid antagonises SP efficacy.
+- High-dose folic acid with SP reduces malaria prophylaxis efficacy, increasing risk of malaria and anemia [CLINICAL EXPLANATION].
+
+[CLINICAL EXPLANATION] Prognosis: nutritional anemia responds well to correction of the cause and iron/folate replacement; Hb should rise within 2 weeks of effective oral iron, and failure defines a need to reassess adherence, absorption, diagnosis or consider parenteral iron. Severe anemia carries a high risk around delivery and requires escalation. Recurrence risk in future pregnancy is high without correction of deficient stores and unless preventive strategies (prophylaxis, spacing, malaria prevention, treating hemoglobinopathy) are applied.
+
+10.12 Follow-up and counselling
+-------------------------------
+
+[SOURCE NOTE] Follow-up schedule and monitoring:
+- FBC at booking and at 28 weeks for all pregnant women.
+- After starting oral iron for IDA, check Hb response at 2 weeks (target rise >=1 g/dL) and 4 weeks (target rise >=2 g/dL). Poor rise indicates oral failure and need to switch to parenteral iron.
+- Continue treatment until Hb >=11.0 g/dL, then maintenance 30-60 mg/day for at least 3 months or until 6 weeks postpartum, whichever is longer.
+- Recheck FBC/Hb after treatment and as clinically indicated.
+- In malaria-endemic settings, IPTp-SP doses at least 4 weeks apart, at least 3 doses before birth, given by DOT; review folic acid dose (avoid 5 mg with SP).
+- Hemoglobinopathy: follow Hb target (thalassaemia 10 g/dL), monitor iron status and transfusion history; daily proguanil prophylaxis in SCD in endemic areas.
+
+[CLINICAL EXPLANATION] Counselling points:
+- Explain the diagnosis, Hb level, severity and likely cause; avoid jargon.
+- Demonstrate correct iron timing (morning, empty stomach, 1 hour before/2 hours after food and inhibitors), and mention vitamin C is optional.
+- Warn about constipation, nausea, black stools; advise dose adjustment or alternate-day dosing rather than abrupt discontinuation; discuss parenteral iron if intolerance persists.
+- Emphasize that iron must continue after Hb normalises to replenish stores; stopping as soon as Hb normalises is an examiner trap and a clinical error.
+- Explain warning signs requiring urgent review: worsening breathlessness, palpitations, dizziness, syncope, chest pain, vaginal bleeding, reduced fetal movements.
+- Nutrition: iron-rich foods, enhancers (vitamin C, animal protein), reduction of tea/coffee/calcium around iron doses; adjust vegetarian diet and supplement as needed.
+- Malaria prevention: use LLINs, attend for IPTp-SP, seek prompt treatment for fever.
+- Hemoglobinopathy: genetic counselling for the woman and partner; screen with FBC and electrophoresis; avoid indiscriminate iron; plan pregnancy with haematology and obstetrics; folic acid 5 mg.
+- Future pregnancy: plan spacing; correct anemia and iron stores before next conception; start folic acid 400 micrograms (or 5 mg if high risk) 2-3 months preconception; continue prophylaxis.
+- Postpartum: continue iron for at least 6 weeks or longer as above; discuss contraception and interpregnancy spacing; arrange repeat FBC if symptoms persist.
+[CLINICAL EXPLANATION] The source does not specify an exact postpartum FBC timing beyond 6 weeks of iron; individualise based on severity and local protocol.
+
+10.13 High-yield revision, rapid recall and MCQs
+------------------------------------------------
+
+10.14 Rapid-fire golden pearls (from the source)
+1. Anemia affects 36% of pregnant women worldwide (32 million women).
+2. FIGO cutoff: Hb <11.0 g/dL in all trimesters and postpartum.
+3. Screen with FBC at booking and 28 weeks.
+4. Severity: mild 10.0-10.9, moderate 7.0-9.9, severe <7.0 g/dL.
+5. Serum ferritin <30 micrograms/L = iron deficiency.
+6. Iron prophylaxis 30-60 mg elemental iron daily; treatment 60-120 mg/day.
+7. 120 mg weekly if daily iron is not tolerated (or anemia prevalence <20%).
+8. Parenteral iron after first trimester for failure, intolerance, non-compliance, moderate-severe IDA, IDA within 4-6 weeks of delivery, malabsorption.
+9. Folic acid 400 micrograms for all; 5 mg for high NTD risk, BMI >=30, hemoglobinopathy, anti-folate drugs.
+  10. Weekly folic acid 2.8 mg is an option for low-risk women only.
+  11. No routine vitamin B12 supplementation.
+  12. MMS: 15 micronutrients, <=30 mg iron, once daily; not weekly.
+  13. IPTp-SP from second trimester, >=3 doses >=4 weeks apart; not before 13 weeks; not with 5 mg folic acid.
+  14. Hemoglobinopathy: iron only if ferritin <30 micrograms/L; no routine prophylactic transfusion in SCD; thalassaemia target Hb 10 g/dL.
+  15. Correcting antepartum anemia reduces PPH (strong, high).
+
+10.15 Examiner traps
+- Quoting WHO 10.5 g/dL second-trimester cutoff as FIGO: FIGO recommends <11.0 g/dL universally; WHO 2024 uses <10.5 g/dL in T2 due to haemodilution.
+- Using <10 g/dL as anemia (as in some African settings) contradicts the FIGO universal threshold.
+- Screening only at booking and omitting the 28-week FBC.
+- Old FIGO treatment dose of 100-200 mg/day: current 2025 recommendation is 60-120 mg/day because higher doses raise hepcidin and reduce fractional absorption.
+- Stopping iron as soon as Hb normalises instead of continuing 30-60 mg/day for >=3 months or 6 weeks postpartum (whichever is longer).
+- Giving IV iron in the first trimester.
+- Using MMS with >30 mg iron for treatment; add separate iron tablets if 60-120 mg is needed.
+- Weekly intermittent folic acid 2.8 mg for sickle cell disease/obesity/anti-folate drugs: they need 5 mg daily.
+- Giving 5 mg folic acid together with IPTp-SP: it counteracts SP efficacy; use 400 micrograms-1.5 mg for 14 days after SP.
+- Giving SP before 13 weeks, with other sulfa drugs, or in sulfonamide allergy.
+- Routine iron in all sickle cell pregnancies without ferritin <30 micrograms/L (except 30 mg/day when ferritin unavailable and no repeated transfusion).
+- Treating anemia only after birth: antepartum prevention and correction is the PPH strategy.
+- Using the WHO trimester cutoffs as FIGO also risks under-diagnosing and undertreating anemia.
+
+10.16 Key numbers and drug doses (rapid table)
++----------------------------------------------+--------------------------------------------------+
+| Item                                         | Detail                                           |
++----------------------------------------------+--------------------------------------------------+
+| FIGO anemia cutoff                           | Hb <11.0 g/dL all trimesters and postpartum      |
+| WHO 2024 cutoff                              | <11.0 g/dL T1/T3; <10.5 g/dL T2                 |
+| Severity (FIGO)                              | Mild 10.0-10.9; moderate 7.0-9.9; severe <7.0    |
+| Global prevalence                            | 36% (32 million); Africa 57.1%; SE Asia 48.2%;   |
+|                                              | Americas 24.1%; LMICs 48.7%; HIC ~15%            |
+| Historical trend                             | 43% (1995) -> 36% (2019); 2025 target 15% missed |
+| Annual deaths                                | >115,000 maternal; 591,000 perinatal             |
+| Iron deficiency share of anemia              | ~50%                                             |
+| Ferritin diagnostic cutoff                   | <30 micrograms/L                                 |
+| Oral iron trial response                     | Hb rise >=1 g/dL at 2 weeks                      |
+| Total pregnancy iron need                    | ~1200 mg (average ~4.4 mg/day)                   |
+| Trimester iron requirements                  | T1 0.8 mg; T2 4-5 mg; T3 7.5 mg; up to 10 mg/day |
+| Prophylaxis iron                             | 30-60 mg elemental iron daily                    |
+| High-risk prophylaxis                         | 60 mg daily                                      |
+| Intermittent iron                            | 120 mg elemental iron weekly                     |
+| Treatment iron                               | 60-120 mg/day until Hb >=11.0 g/dL               |
+| Maintenance iron                             | 30-60 mg/day >=3 months or 6 weeks postpartum    |
+| Oral failure                                 | <1 g/dL at 2 weeks or <2 g/dL at 4 weeks         |
+| Folic acid standard                          | 400 micrograms daily                             |
+| Folic acid high-risk / high NTD              | 5 mg daily                                       |
+| Intermittent folic acid                      | 2.8 mg weekly (not high-risk groups)             |
+| MMS composition                              | 15 micronutrients; <=30 mg iron                  |
+| IPTp-SP adult dose                           | 3 tablets (1500 mg sulfadoxine/75 mg             |
+|                                              | pyrimethamine) per dose; >=4 weeks apart         |
+| SP contraindication                          | <13 weeks, other sulfa drugs, allergy            |
+| Anthelminthic                                | Albendazole 400 mg or mebendazole 500 mg single  |
+|                                              | dose after T1 (if helminths >=20% and anemia     |
+|                                              | >=40%)                                           |
+| SCD transfusion thresholds                   | Hb <5-7 g/dL, >2 g/dL below steady state, or     |
+|                                              | >20% fall; no routine prophylactic transfusion   |
+| Thalassaemia Hb target                       | 10 g/dL                                          |
+| PPH blood loss tolerance                     | ~250 mL severe anemia vs ~1000 mL healthy        |
+
+10.17 Rapid-recall flashcards (source Q&A)
+Q1. Global burden of anemia in pregnancy?
+A. 32 million (36%) pregnant women; >115,000 maternal and 591,000 perinatal deaths yearly; LMICs 48.7%, Africa 57.1%. WHO target of 15% by 2025 missed.
+
+Q2. FIGO definition of anemia in pregnancy?
+A. Hb <11.0 g/dL in all trimesters, postpartum, in all settings and populations (strong, low).
+
+Q3. Severity classification?
+A. Mild 10.0-10.9, moderate 7.0-9.9, severe <7.0 g/dL.
+
+Q4. How does WHO 2024 differ from FIGO?
+A. WHO: <11.0 g/dL in T1 and T3 and <10.5 g/dL in T2 (haemodilution). FIGO keeps a single cutoff of <11.0 g/dL.
+
+Q5. When to screen and how to diagnose iron deficiency?
+A. FBC at booking and 28 weeks. Serum ferritin <30 micrograms/L diagnoses IDA; or Hb rise >=1 g/dL after 2 weeks of oral iron.
+
+Q6. Iron requirements across pregnancy?
+A. Total ~1200 mg; 0.8 mg/day T1, 4-5 mg T2, 7.5 mg T3, up to 10 mg in last 6-8 weeks.
+
+Q7. Iron prophylaxis dosing?
+A. 30-60 mg elemental iron daily; 60 mg if IDA affects >=40%, previous anemia, twins, interval <1 year or vegetarian; 120 mg weekly if not tolerated.
+
+Q8. Iron treatment regimen?
+A. Oral 60-120 mg/day until Hb >=11, then 30-60 mg/day for >=3 months or 6 weeks postpartum. Hepcidin limits absorption of higher doses.
+
+Q9. Indications for parenteral iron?
+A. Poor response (<1 g/dL at 2 weeks or <2 g/dL at 4 weeks), intolerance, non-compliance, moderate-severe IDA, IDA within 4-6 weeks of delivery, malabsorption; not in T1.
+
+Q10. Folic acid recommendations?
+A. 400 micrograms for all from 2-3 months pre-pregnancy; 2.8 mg weekly alternative for low risk; 5 mg for high NTD risk (to 12 weeks) and for hemoglobinopathy, BMI >=30 or anti-folate drugs (throughout).
+
+Q11. MMS vs IFA?
+A. MMS with iron and folic acid preferred in LMICs; 15 micronutrients; once daily; <=30 mg iron per tablet; no weekly dosing.
+
+Q12. IPTp-SP rules?
+A. From early T2, >=3 doses >=4 weeks apart, DOT; contraindicated <13 weeks, with other sulfa drugs or allergy; 5 mg folic acid counteracts SP.
+
+Q13. Hemoglobinopathy care?
+A. FBC + electrophoresis at booking; folic acid 5 mg; iron only if ferritin <30 micrograms/L; no routine prophylactic transfusion in SCD; thalassaemia Hb target 10 g/dL; proguanil in endemic SCD.
+
+Q14. Transfusion threshold in SCD?
+A. Acute anemia with Hb <5-7 g/dL, >2 g/dL below steady state, or >20% fall.
+
+Q15. How does anemia increase PPH risk?
+A. Lower viscosity with tachycardia raises bleeding, fragile clots with fibrinolysis, uterine hypoxia causing atony, and poor tolerance (250 mL in severe anemia vs ~1000 mL). Correct antepartum anemia (strong, high).
+
+10.18 MCQs (source vignettes with answers)
+1. What haemoglobin cutoff does FIGO recommend for diagnosing anemia in pregnancy?
+A. <10.0 g/dL  B. <10.5 g/dL  C. <11.0 g/dL in all trimesters  D. <12.0 g/dL
+Answer C. FIGO recommends a universal <11.0 g/dL in all trimesters and postpartum.
+
+2. When should all pregnant women be screened for anemia?
+A. At booking only  B. At booking and 28 weeks  C. At 36 weeks only  D. Only if symptomatic
+Answer B. FBC at booking and 28 weeks (strong, low).
+
+3. A pregnant woman has Hb 8.5 g/dL. How is this classified?
+A. Mild  B. Moderate  C. Severe  D. Normal
+Answer B. Moderate anemia is 7.0-9.9 g/dL.
+
+4. What serum ferritin level is diagnostic of iron deficiency anaemia in pregnancy?
+A. <30 micrograms/L  B. <100 micrograms/L  C. <200 micrograms/L  D. <300 micrograms/L
+Answer A. Ferritin <30 micrograms/L.
+
+5. A woman cannot tolerate daily oral iron. What is the recommended alternative?
+A. Stop iron  B. 120 mg elemental iron weekly  C. 500 mg daily  D. Routine IV iron in first trimester
+Answer B. Intermittent supplementation with 120 mg elemental iron weekly (strong, high).
+
+6. Which woman should receive parenteral iron?
+A. Mild anemia at 8 weeks  B. Moderate IDA at 35 weeks  C. Normal Hb  D. Anemia responding well to oral iron
+Answer B. IDA within 4-6 weeks of anticipated delivery (and moderate-severe disease) warrants parenteral iron; avoid in the first trimester.
+
+7. A woman with BMI 34 plans pregnancy. What folic acid dose is recommended?
+A. 400 micrograms daily  B. 2.8 mg weekly  C. 5 mg daily from 2-3 months before pregnancy  D. None
+Answer C. BMI >=30, hemoglobinopathy or anti-folate drugs need 5 mg daily; intermittent dosing is not recommended.
+
+8. Why should 5 mg folic acid not be given on the day of IPTp-SP?
+A. It causes hypotension  B. It counteracts SP efficacy  C. It causes kernicterus  D. It binds iron
+Answer B. High-dose folic acid counteracts sulfadoxine-pyrimethamine; low-dose for 14 days after SP may be considered.
+
+9. IPTp-SP is contraindicated before:
+A. 8 weeks  B. 13 weeks  C. 20 weeks  D. 28 weeks
+Answer B. SP is contraindicated before 13 weeks, with other sulfa drugs and in allergy.
+
+  10. Which statement about anemia and PPH is correct?
+A. Anemia has no effect on PPH  B. Correcting antepartum anemia is an effective strategy to reduce PPH  C. Only postpartum iron matters  D. Uterine atony is rare in anemia
+Answer B. Anemia increases PPH risk (atony, fragile clots, poor tolerance); antepartum correction is strongly recommended (strong, high).
+
+11. Management Flowchart
+==============================================================================
 
 CHART A. Screening, diagnosis and treatment of anemia in pregnancy
 ```
@@ -495,207 +745,3 @@ Antepartum anemia (Hb < 11.0 g/dL)
   Postpartum: iron 30-60 mg/day for >= 3 months or
   until 6 weeks postpartum (whichever is longer)
 ```
-
-13. COMPLICATIONS AND PROGNOSIS
-
-[SOURCE NOTE] Maternal complications:
-- Anemia contributes to more than 115,000 maternal deaths annually.
-- Reduced tolerance of blood loss: in severe anemia, as little as 250 mL may compromise haemodynamics, compared with tolerance of about 1000 mL in healthy women.
-- Increased risk and severity of PPH: low viscosity, tachycardia and high cardiac output increase flow from bleeding vessels; fragile clots are susceptible to fibrinolysis; uterine hypoxia impairs contractility, causing atony.
-- Uterine atony is the commonest cause of PPH.
-- Poor wound healing, infection and cardiac decompensation are recognised consequences of severe anemia [CLINICAL EXPLANATION].
-
-[SOURCE NOTE] Perinatal complications:
-- Anemia contributes to more than 591,000 perinatal deaths yearly.
-- Maternal anemia is associated with adverse fetal outcomes; specific risks described in the source include the mortality burden above. [CLINICAL EXPLANATION] Clinically, associated risks include preterm birth, low birth weight, impaired fetal iron stores and perinatal morbidity; the source does not give specific relative risks in this module.
-
-[SOURCE NOTE] Complications of treatment and disease-specific risks:
-- Oral iron: gastrointestinal intolerance, non-adherence, and reduced absorption with high doses due to hepcidin.
-- Parenteral iron: not to be used in the first trimester; infusion reactions and other product-specific adverse effects are possible [CLINICAL EXPLANATION].
-- Transfusion: reserved for defined indications; risks include transfusion reactions, infection and iron overload with repeated transfusion [CLINICAL EXPLANATION].
-- Hemoglobinopathy: iron overload is a risk with repeated transfusions; iron is contraindicated with repeated transfusions. SCD transfusion thresholds are specified above. [CLINICAL EXPLANATION] Thalassaemia requires transfusion to maintain Hb around 10 g/dL.
-- Malaria/helminths: untreated infection worsens anemia; 5 mg folic acid antagonises SP efficacy.
-- High-dose folic acid with SP reduces malaria prophylaxis efficacy, increasing risk of malaria and anemia [CLINICAL EXPLANATION].
-
-[CLINICAL EXPLANATION] Prognosis: nutritional anemia responds well to correction of the cause and iron/folate replacement; Hb should rise within 2 weeks of effective oral iron, and failure defines a need to reassess adherence, absorption, diagnosis or consider parenteral iron. Severe anemia carries a high risk around delivery and requires escalation. Recurrence risk in future pregnancy is high without correction of deficient stores and unless preventive strategies (prophylaxis, spacing, malaria prevention, treating hemoglobinopathy) are applied.
-
-14. FOLLOW-UP AND COUNSELLING
-
-[SOURCE NOTE] Follow-up schedule and monitoring:
-- FBC at booking and at 28 weeks for all pregnant women.
-- After starting oral iron for IDA, check Hb response at 2 weeks (target rise >=1 g/dL) and 4 weeks (target rise >=2 g/dL). Poor rise indicates oral failure and need to switch to parenteral iron.
-- Continue treatment until Hb >=11.0 g/dL, then maintenance 30-60 mg/day for at least 3 months or until 6 weeks postpartum, whichever is longer.
-- Recheck FBC/Hb after treatment and as clinically indicated.
-- In malaria-endemic settings, IPTp-SP doses at least 4 weeks apart, at least 3 doses before birth, given by DOT; review folic acid dose (avoid 5 mg with SP).
-- Hemoglobinopathy: follow Hb target (thalassaemia 10 g/dL), monitor iron status and transfusion history; daily proguanil prophylaxis in SCD in endemic areas.
-
-[CLINICAL EXPLANATION] Counselling points:
-- Explain the diagnosis, Hb level, severity and likely cause; avoid jargon.
-- Demonstrate correct iron timing (morning, empty stomach, 1 hour before/2 hours after food and inhibitors), and mention vitamin C is optional.
-- Warn about constipation, nausea, black stools; advise dose adjustment or alternate-day dosing rather than abrupt discontinuation; discuss parenteral iron if intolerance persists.
-- Emphasize that iron must continue after Hb normalises to replenish stores; stopping as soon as Hb normalises is an examiner trap and a clinical error.
-- Explain warning signs requiring urgent review: worsening breathlessness, palpitations, dizziness, syncope, chest pain, vaginal bleeding, reduced fetal movements.
-- Nutrition: iron-rich foods, enhancers (vitamin C, animal protein), reduction of tea/coffee/calcium around iron doses; adjust vegetarian diet and supplement as needed.
-- Malaria prevention: use LLINs, attend for IPTp-SP, seek prompt treatment for fever.
-- Hemoglobinopathy: genetic counselling for the woman and partner; screen with FBC and electrophoresis; avoid indiscriminate iron; plan pregnancy with haematology and obstetrics; folic acid 5 mg.
-- Future pregnancy: plan spacing; correct anemia and iron stores before next conception; start folic acid 400 micrograms (or 5 mg if high risk) 2-3 months preconception; continue prophylaxis.
-- Postpartum: continue iron for at least 6 weeks or longer as above; discuss contraception and interpregnancy spacing; arrange repeat FBC if symptoms persist.
-[CLINICAL EXPLANATION] The source does not specify an exact postpartum FBC timing beyond 6 weeks of iron; individualise based on severity and local protocol.
-
-15. HIGH-YIELD REVISION
-
-15.1 Rapid-fire golden pearls (from the source)
-1. Anemia affects 36% of pregnant women worldwide (32 million women).
-2. FIGO cutoff: Hb <11.0 g/dL in all trimesters and postpartum.
-3. Screen with FBC at booking and 28 weeks.
-4. Severity: mild 10.0-10.9, moderate 7.0-9.9, severe <7.0 g/dL.
-5. Serum ferritin <30 micrograms/L = iron deficiency.
-6. Iron prophylaxis 30-60 mg elemental iron daily; treatment 60-120 mg/day.
-7. 120 mg weekly if daily iron is not tolerated (or anemia prevalence <20%).
-8. Parenteral iron after first trimester for failure, intolerance, non-compliance, moderate-severe IDA, IDA within 4-6 weeks of delivery, malabsorption.
-9. Folic acid 400 micrograms for all; 5 mg for high NTD risk, BMI >=30, hemoglobinopathy, anti-folate drugs.
-  10. Weekly folic acid 2.8 mg is an option for low-risk women only.
-  11. No routine vitamin B12 supplementation.
-  12. MMS: 15 micronutrients, <=30 mg iron, once daily; not weekly.
-  13. IPTp-SP from second trimester, >=3 doses >=4 weeks apart; not before 13 weeks; not with 5 mg folic acid.
-  14. Hemoglobinopathy: iron only if ferritin <30 micrograms/L; no routine prophylactic transfusion in SCD; thalassaemia target Hb 10 g/dL.
-  15. Correcting antepartum anemia reduces PPH (strong, high).
-
-15.2 Examiner traps
-- Quoting WHO 10.5 g/dL second-trimester cutoff as FIGO: FIGO recommends <11.0 g/dL universally; WHO 2024 uses <10.5 g/dL in T2 due to haemodilution.
-- Using <10 g/dL as anemia (as in some African settings) contradicts the FIGO universal threshold.
-- Screening only at booking and omitting the 28-week FBC.
-- Old FIGO treatment dose of 100-200 mg/day: current 2025 recommendation is 60-120 mg/day because higher doses raise hepcidin and reduce fractional absorption.
-- Stopping iron as soon as Hb normalises instead of continuing 30-60 mg/day for >=3 months or 6 weeks postpartum (whichever is longer).
-- Giving IV iron in the first trimester.
-- Using MMS with >30 mg iron for treatment; add separate iron tablets if 60-120 mg is needed.
-- Weekly intermittent folic acid 2.8 mg for sickle cell disease/obesity/anti-folate drugs: they need 5 mg daily.
-- Giving 5 mg folic acid together with IPTp-SP: it counteracts SP efficacy; use 400 micrograms-1.5 mg for 14 days after SP.
-- Giving SP before 13 weeks, with other sulfa drugs, or in sulfonamide allergy.
-- Routine iron in all sickle cell pregnancies without ferritin <30 micrograms/L (except 30 mg/day when ferritin unavailable and no repeated transfusion).
-- Treating anemia only after birth: antepartum prevention and correction is the PPH strategy.
-- Using the WHO trimester cutoffs as FIGO also risks under-diagnosing and undertreating anemia.
-
-15.3 Key numbers and drug doses (rapid table)
-+----------------------------------------------+--------------------------------------------------+
-| Item                                         | Detail                                           |
-+----------------------------------------------+--------------------------------------------------+
-| FIGO anemia cutoff                           | Hb <11.0 g/dL all trimesters and postpartum      |
-| WHO 2024 cutoff                              | <11.0 g/dL T1/T3; <10.5 g/dL T2                 |
-| Severity (FIGO)                              | Mild 10.0-10.9; moderate 7.0-9.9; severe <7.0    |
-| Global prevalence                            | 36% (32 million); Africa 57.1%; SE Asia 48.2%;   |
-|                                              | Americas 24.1%; LMICs 48.7%; HIC ~15%            |
-| Historical trend                             | 43% (1995) -> 36% (2019); 2025 target 15% missed |
-| Annual deaths                                | >115,000 maternal; 591,000 perinatal             |
-| Iron deficiency share of anemia              | ~50%                                             |
-| Ferritin diagnostic cutoff                   | <30 micrograms/L                                 |
-| Oral iron trial response                     | Hb rise >=1 g/dL at 2 weeks                      |
-| Total pregnancy iron need                    | ~1200 mg (average ~4.4 mg/day)                   |
-| Trimester iron requirements                  | T1 0.8 mg; T2 4-5 mg; T3 7.5 mg; up to 10 mg/day |
-| Prophylaxis iron                             | 30-60 mg elemental iron daily                    |
-| High-risk prophylaxis                         | 60 mg daily                                      |
-| Intermittent iron                            | 120 mg elemental iron weekly                     |
-| Treatment iron                               | 60-120 mg/day until Hb >=11.0 g/dL               |
-| Maintenance iron                             | 30-60 mg/day >=3 months or 6 weeks postpartum    |
-| Oral failure                                 | <1 g/dL at 2 weeks or <2 g/dL at 4 weeks         |
-| Folic acid standard                          | 400 micrograms daily                             |
-| Folic acid high-risk / high NTD              | 5 mg daily                                       |
-| Intermittent folic acid                      | 2.8 mg weekly (not high-risk groups)             |
-| MMS composition                              | 15 micronutrients; <=30 mg iron                  |
-| IPTp-SP adult dose                           | 3 tablets (1500 mg sulfadoxine/75 mg             |
-|                                              | pyrimethamine) per dose; >=4 weeks apart         |
-| SP contraindication                          | <13 weeks, other sulfa drugs, allergy            |
-| Anthelminthic                                | Albendazole 400 mg or mebendazole 500 mg single  |
-|                                              | dose after T1 (if helminths >=20% and anemia     |
-|                                              | >=40%)                                           |
-| SCD transfusion thresholds                   | Hb <5-7 g/dL, >2 g/dL below steady state, or     |
-|                                              | >20% fall; no routine prophylactic transfusion   |
-| Thalassaemia Hb target                       | 10 g/dL                                          |
-| PPH blood loss tolerance                     | ~250 mL severe anemia vs ~1000 mL healthy        |
-
-15.4 Rapid-recall flashcards (source Q&A)
-Q1. Global burden of anemia in pregnancy?
-A. 32 million (36%) pregnant women; >115,000 maternal and 591,000 perinatal deaths yearly; LMICs 48.7%, Africa 57.1%. WHO target of 15% by 2025 missed.
-
-Q2. FIGO definition of anemia in pregnancy?
-A. Hb <11.0 g/dL in all trimesters, postpartum, in all settings and populations (strong, low).
-
-Q3. Severity classification?
-A. Mild 10.0-10.9, moderate 7.0-9.9, severe <7.0 g/dL.
-
-Q4. How does WHO 2024 differ from FIGO?
-A. WHO: <11.0 g/dL in T1 and T3 and <10.5 g/dL in T2 (haemodilution). FIGO keeps a single cutoff of <11.0 g/dL.
-
-Q5. When to screen and how to diagnose iron deficiency?
-A. FBC at booking and 28 weeks. Serum ferritin <30 micrograms/L diagnoses IDA; or Hb rise >=1 g/dL after 2 weeks of oral iron.
-
-Q6. Iron requirements across pregnancy?
-A. Total ~1200 mg; 0.8 mg/day T1, 4-5 mg T2, 7.5 mg T3, up to 10 mg in last 6-8 weeks.
-
-Q7. Iron prophylaxis dosing?
-A. 30-60 mg elemental iron daily; 60 mg if IDA affects >=40%, previous anemia, twins, interval <1 year or vegetarian; 120 mg weekly if not tolerated.
-
-Q8. Iron treatment regimen?
-A. Oral 60-120 mg/day until Hb >=11, then 30-60 mg/day for >=3 months or 6 weeks postpartum. Hepcidin limits absorption of higher doses.
-
-Q9. Indications for parenteral iron?
-A. Poor response (<1 g/dL at 2 weeks or <2 g/dL at 4 weeks), intolerance, non-compliance, moderate-severe IDA, IDA within 4-6 weeks of delivery, malabsorption; not in T1.
-
-Q10. Folic acid recommendations?
-A. 400 micrograms for all from 2-3 months pre-pregnancy; 2.8 mg weekly alternative for low risk; 5 mg for high NTD risk (to 12 weeks) and for hemoglobinopathy, BMI >=30 or anti-folate drugs (throughout).
-
-Q11. MMS vs IFA?
-A. MMS with iron and folic acid preferred in LMICs; 15 micronutrients; once daily; <=30 mg iron per tablet; no weekly dosing.
-
-Q12. IPTp-SP rules?
-A. From early T2, >=3 doses >=4 weeks apart, DOT; contraindicated <13 weeks, with other sulfa drugs or allergy; 5 mg folic acid counteracts SP.
-
-Q13. Hemoglobinopathy care?
-A. FBC + electrophoresis at booking; folic acid 5 mg; iron only if ferritin <30 micrograms/L; no routine prophylactic transfusion in SCD; thalassaemia Hb target 10 g/dL; proguanil in endemic SCD.
-
-Q14. Transfusion threshold in SCD?
-A. Acute anemia with Hb <5-7 g/dL, >2 g/dL below steady state, or >20% fall.
-
-Q15. How does anemia increase PPH risk?
-A. Lower viscosity with tachycardia raises bleeding, fragile clots with fibrinolysis, uterine hypoxia causing atony, and poor tolerance (250 mL in severe anemia vs ~1000 mL). Correct antepartum anemia (strong, high).
-
-15.5 MCQs (source vignettes with answers)
-1. What haemoglobin cutoff does FIGO recommend for diagnosing anemia in pregnancy?
-A. <10.0 g/dL  B. <10.5 g/dL  C. <11.0 g/dL in all trimesters  D. <12.0 g/dL
-Answer C. FIGO recommends a universal <11.0 g/dL in all trimesters and postpartum.
-
-2. When should all pregnant women be screened for anemia?
-A. At booking only  B. At booking and 28 weeks  C. At 36 weeks only  D. Only if symptomatic
-Answer B. FBC at booking and 28 weeks (strong, low).
-
-3. A pregnant woman has Hb 8.5 g/dL. How is this classified?
-A. Mild  B. Moderate  C. Severe  D. Normal
-Answer B. Moderate anemia is 7.0-9.9 g/dL.
-
-4. What serum ferritin level is diagnostic of iron deficiency anaemia in pregnancy?
-A. <30 micrograms/L  B. <100 micrograms/L  C. <200 micrograms/L  D. <300 micrograms/L
-Answer A. Ferritin <30 micrograms/L.
-
-5. A woman cannot tolerate daily oral iron. What is the recommended alternative?
-A. Stop iron  B. 120 mg elemental iron weekly  C. 500 mg daily  D. Routine IV iron in first trimester
-Answer B. Intermittent supplementation with 120 mg elemental iron weekly (strong, high).
-
-6. Which woman should receive parenteral iron?
-A. Mild anemia at 8 weeks  B. Moderate IDA at 35 weeks  C. Normal Hb  D. Anemia responding well to oral iron
-Answer B. IDA within 4-6 weeks of anticipated delivery (and moderate-severe disease) warrants parenteral iron; avoid in the first trimester.
-
-7. A woman with BMI 34 plans pregnancy. What folic acid dose is recommended?
-A. 400 micrograms daily  B. 2.8 mg weekly  C. 5 mg daily from 2-3 months before pregnancy  D. None
-Answer C. BMI >=30, hemoglobinopathy or anti-folate drugs need 5 mg daily; intermittent dosing is not recommended.
-
-8. Why should 5 mg folic acid not be given on the day of IPTp-SP?
-A. It causes hypotension  B. It counteracts SP efficacy  C. It causes kernicterus  D. It binds iron
-Answer B. High-dose folic acid counteracts sulfadoxine-pyrimethamine; low-dose for 14 days after SP may be considered.
-
-9. IPTp-SP is contraindicated before:
-A. 8 weeks  B. 13 weeks  C. 20 weeks  D. 28 weeks
-Answer B. SP is contraindicated before 13 weeks, with other sulfa drugs and in allergy.
-
-  10. Which statement about anemia and PPH is correct?
-A. Anemia has no effect on PPH  B. Correcting antepartum anemia is an effective strategy to reduce PPH  C. Only postpartum iron matters  D. Uterine atony is rare in anemia
-Answer B. Anemia increases PPH risk (atony, fragile clots, poor tolerance); antepartum correction is strongly recommended (strong, high).

@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODULE 27 — Obesity in Pregnancy: RCOG GTG 72</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html">Module Library</a>
+  <span>MODULE 27 — Obesity in Pregnancy: RCOG GTG 72</span>
+</header>
+<main class="page">
+<header class="document-header">
+  <h1>MODULE 27 — Obesity in Pregnancy: RCOG GTG 72</h1>
+  <p>Clinical Revision Module (Corpus-Derived Rebuild)</p>
+<p>Source tag: Handwritten high-risk obstetric revision (obygn 2 pdf, pp. 37-56) - RCOG Green-top Guideline No. 72</p>
+<p>Weightage: Very High Yield</p>
+</header>
+<nav class="section-nav" aria-label="Module sections">
+<a href="#sec-01">01 Topic / Clinical Overview</a>
+<a href="#sec-02">02 Definition</a>
+<a href="#sec-03">03 Incidence</a>
+<a href="#sec-04">04 Prevalence</a>
+<a href="#sec-05">05 Risk Factors</a>
+<a href="#sec-06">06 Pathophysiology</a>
+<a href="#sec-07">07 Clinical Features</a>
+<a href="#sec-08">08 Diagnosis</a>
+<a href="#sec-09">09 Laboratory Investigations</a>
+<a href="#sec-10">10 Management</a>
+<a href="#sec-11">11 Management Flowchart</a>
+</nav>
+<section class="module-section" id="sec-01">
+<h2><span class="section-num">01</span>Topic / Clinical Overview</h2>
+<p>This module addresses the care of women with obesity in pregnancy, following RCOG Green-top Guideline No. 72 as represented in the source notes. <span class="badge badge-slate">[SOURCE NOTE]</span> Body mass index (BMI) is weight in kilograms divided by height in metres squared. <span class="badge badge-slate">[SOURCE NOTE]</span> Obesity in pregnancy increases maternal and fetal risk, but risk is continuous across the BMI range and is modified by age, parity, diabetes, hypertension, smoking, previous obstetric history, weight trajectory and access to care. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Clinical specialty: high-risk obstetrics, preconception care, anaesthesia, midwifery and perinatal medicine. <span class="badge badge-slate">[SOURCE NOTE]</span> It matters because obesity touches every stage: preconception supplementation, booking risk assessment, antenatal surveillance, intrapartum equipment and monitoring, caesarean technique, wound care, thromboembolism prevention, bariatric-surgery aftercare and postpartum support. <span class="badge badge-slate">[SOURCE NOTE]</span> The approach must be respectful and non-stigmatising: discuss weight with permission and focus on safety and available support. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Main clinical objectives:</p>
+<ol class="clinical-list"><li>Measure and classify BMI accurately at booking and interpret risk in context. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Provide preconception advice on folic acid and vitamin D and avoid crash diets/weight-loss medicines in pregnancy. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Identify and plan for maternal metabolic, hypertensive, thromboembolic, anaesthetic, operative and fetal risks. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Conduct structured booking risk assessment with repeat VTE assessment as circumstances change. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Prescribe aspirin when the overall pre-eclampsia risk profile indicates it. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Plan risk-based LMWH thromboprophylaxis using weight bands and neuraxial timing. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Tailor fetal imaging and surveillance to coexisting risks. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Plan anaesthetic, moving-and-handling, birth setting and intrapartum equipment. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Optimise caesarean technique including weight-adjusted antibiotics and subcutaneous closure when adipose depth exceeds 2 cm. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Manage pregnancy after bariatric surgery and postpartum recovery, contraception and weight support. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ol>
+<p>Important associations: gestational diabetes mellitus (GDM) and type 2 diabetes, hypertensive disorders including pre-eclampsia, venous thromboembolism (VTE), miscarriage and stillbirth, difficult airway and regional anaesthesia challenges, caesarean birth and wound complications, postpartum haemorrhage (PPH), fetal congenital anomaly (especially with pre-existing diabetes), large-for-gestational-age (LGA)/macrosomia, shoulder dystocia, preterm birth and stillbirth. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Evidence base and sourcing: this is a corpus-derived rebuild from the handwritten high-risk obstetric revision notes (obygn 2 pdf, pp. 37-56) with RCOG Green-top Guideline No. 72 as the source tag. <span class="badge badge-slate">[SOURCE NOTE]</span> <span class="badge badge-slate">[SOURCE NOTE]</span> labels preserved corpus facts; <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> labels added textbook framing. Independent live guideline verification is pending. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<h3>Visual and clinical label key</h3>
+<p>The following professional labels are used throughout this module:</p>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span>           Fact preserved from the existing clinical source material. <span class="badge badge-teal">[CURRENT GUIDELINE]</span>     Guidance named in the source material or checked against an official guideline/source retrieved during this rebuild. <span class="badge badge-blue">[RESEARCH EVIDENCE]</span>     Evidence from a named study, trial, meta-analysis or review. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span>  Added bridging or established clinical explanation. <span class="badge badge-crimson">[UPDATE / CORRECTION]</span>   Correction or update to the existing module content. <span class="badge badge-purple">[HIGH-YIELD]</span>            High-yield examination point. <span class="badge badge-red">[RED FLAG]</span>              Urgent or safety-critical finding requiring prompt action. <span class="badge badge-amber">[CAUTION]</span>               Important precaution, pitfall or contraindication. <span class="badge badge-green">[FIRST-LINE]</span>            First-line option where a treatment sequence is described.</p>
+<p>Evidence labels record provenance and do not replace clinical judgement.</p>
+<h3>Evidence verification record</h3>
+<p>Access date: 2026-12-24.</p>
+<p>Official or authoritative sources actually retrieved during this rebuild pass:</p>
+<ol class="clinical-list"><li>Care of Women with Obesity in Pregnancy (Green-top Guideline No. 72). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/care-of-women-with-obesity-in-pregnancy-green-top-guideline-no-72/ Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.</li></ol>
+<p>Items not independently verified in this pass (pending):</p>
+<ul class="clinical-list"><li>Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.</li><li>Independent clinical review of management flowcharts and clinician sign-off remain pending.</li></ul>
+<p>Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.</p>
+</section>
+<section class="module-section" id="sec-02">
+<h2><span class="section-num">02</span>Definition</h2>
+<p>BMI definition: weight in kilograms divided by height in metres squared (kg/m^2). Use measured height and booking weight where possible, and interpret BMI in the appropriate population context. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Adult BMI categories used in the source notes: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Overweight: BMI 25.0-29.9.</li><li>Obesity class I: BMI 30.0-34.9.</li><li>Obesity class II: BMI 35.0-39.9.</li><li>Obesity class III / severe obesity: BMI 40 or more.</li></ul>
+<p>Thresholds and caveats:</p>
+<ul class="clinical-list"><li>Risk is continuous: risk rises across the BMI range and is modified by comorbidity and previous history; BMI 30 is not a single uniform risk category. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Measured weight is preferred to self-reported weight when available. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Terminology/differences: obesity classes must not be mixed up (class II is 35.0-39.9; class III is 40 or more). <span class="badge badge-slate">[SOURCE NOTE]</span> Obesity is a risk factor and modifier of care, not by itself an indication for caesarean or induction of labour in every patient. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Related concepts in the source: &quot;BMI around 40 or greater&quot; is the suggested trigger for considering early anaesthetic assessment; &quot;BMI at least 35&quot; is cited in the notes as a consultant-led-unit birth-planning threshold, but as a service-planning threshold rather than a universal stand-alone rule. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-03">
+<h2><span class="section-num">03</span>Incidence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material gives no numerical incidence for obesity in pregnancy, GDM, pre-eclampsia, VTE or other outcomes. No incidence figures can be reliably quoted from this source material.</p>
+<p>What the source establishes qualitatively:</p>
+<ul class="clinical-list"><li>Obesity increases the likelihood of GDM, pre-eclampsia, VTE, caesarean, wound complications, shoulder dystocia, stillbirth and other outcomes. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Risk is continuous across BMI and modified by coexisting factors. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>No age-specific, parity-specific or geographical incidence figures are supplied. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Incidence vs prevalence: the source provides neither incidence rates nor prevalence data; no numbers should be inferred. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-04">
+<h2><span class="section-num">04</span>Prevalence</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source material provides no prevalence figure for obesity in pregnancy or for any BMI class in the population. This is a data limitation.</p>
+<p>What can be stated: the module covers all BMI categories from overweight (25.0-29.9) through obesity class III (40 or more); no distribution across these categories is provided. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Do not confuse prevalence with risk: the source discusses relative risk and associations, not population prevalence. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+</section>
+<section class="module-section" id="sec-05">
+<h2><span class="section-num">05</span>Risk Factors</h2>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The source does not list risk factors for obesity itself. It addresses obesity as a risk factor in pregnancy and identifies factors that modify overall risk.</p>
+<p>Factors that modify risk in a woman with obesity: age, parity, diabetes, hypertension, smoking, previous obstetric history, weight trajectory and access to care. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Non-modifiable/background factors: age, parity, previous obstetric history, pre-existing diabetes, hypertension, thrombophilia or previous VTE, prior bariatric surgery, and genetic/familial predisposition to metabolic disease. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Modifiable/actionable factors: prepregnancy weight and weight trajectory, diabetes screening/control, blood pressure, smoking, nutrition, physical activity, sleep apnoea symptoms, and access to care. <span class="badge badge-slate">[SOURCE NOTE]</span> Crash diets and weight-loss medicines are not appropriate during pregnancy. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Iatrogenic/treatment-related considerations: previous bariatric surgery creates nutritional and screening issues; medicines require review; caesarean and anaesthesia require specific planning. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Fetal/neonatal risk modifiers: pre-existing diabetes increases congenital anomaly risk; fetal growth and monitoring difficulties increase with BMI. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Protective/management factors: preconception optimisation, early risk assessment, appropriate supplementation, risk-based surveillance and multidisciplinary planning. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Mechanistic explanation: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span> Adipose tissue is metabolically active and contributes to insulin resistance, inflammation and altered coagulation, explaining associations with GDM, hypertension, pre-eclampsia and VTE. Larger maternal habitus alters fetal growth, increases fetal size and complicates ultrasound visualisation, monitoring and operative access.</p>
+</section>
+<section class="module-section" id="sec-06">
+<h2><span class="section-num">06</span>Pathophysiology</h2>
+<p>The source presents obesity as a broad, continuous risk multiplier rather than a single disease mechanism. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Stepwise clinical pathogenesis: <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></p>
+<ol class="clinical-list"><li>Excess adiposity produces insulin resistance and a pro-inflammatory, prothrombotic state.</li><li>These changes predispose to gestational diabetes and type 2 diabetes, hypertensive disorders including pre-eclampsia, and venous thromboembolism. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Metabolic and vascular changes, together with higher fetal growth and coexisting diabetes, increase risks of LGA/macrosomia, shoulder dystocia, caesarean and stillbirth. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Mechanical factors (large maternal habitus, deep subcutaneous tissue, difficult airway and positioning, difficult IV access and monitoring) complicate intrapartum and operative care and wound healing. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Reduced mobility and increased thromboembolic risk interact with admission, infection, pre-eclampsia, caesarean and the puerperium to raise VTE risk. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ol>
+<p>Hormonal/metabolic: insulin resistance, glucose intolerance and hyperglycaemia; pre-existing diabetes increases congenital anomaly risk (especially with poor glycaemic control). <span class="badge badge-slate">[SOURCE NOTE]</span> Vascular/inflammatory: hypertensive disorders and pre-eclampsia; VTE risk. <span class="badge badge-slate">[SOURCE NOTE]</span> Mechanical: difficult airway, difficult regional anaesthesia, deeper operative incision, wound infection, seroma and dehiscence. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Why findings and complications occur: fetal macrosomia and altered body proportions contribute to shoulder dystocia; limited ultrasound visualisation can delay anomaly detection; high subcutaneous fat depth affects wound healing and closure decisions (closure considered when adipose depth exceeds 2 cm). <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Pregnancy after bariatric surgery: rapid weight loss and altered absorption can cause micronutrient deficiencies and nutritional vulnerability; malabsorptive anatomy can cause dumping or hypoglycaemia after a glucose load; internal hernia is a relevant symptom to ask about. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>This corpus does not provide molecular/genetic detail; no molecular mechanism numbers are provided. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-07">
+<h2><span class="section-num">07</span>Clinical Features</h2>
+<p>The source does not describe a specific symptom complex for obesity in pregnancy; it is a chronic condition identified by BMI. <span class="badge badge-slate">[SOURCE NOTE]</span> Clinical features are the complications and practical challenges:</p>
+<p>Maternal features/complications: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Gestational diabetes and pre-existing type 2 diabetes.</li><li>Hypertensive disorders including pre-eclampsia.</li><li>Venous thromboembolism.</li><li>Miscarriage and stillbirth.</li><li>Difficult airway and challenges with regional anaesthesia.</li><li>Caesarean birth, operative difficulty, wound infection and wound dehiscence.</li><li>Postpartum haemorrhage and prolonged recovery.</li><li>Psychological and practical issues with mobility, positioning, sleep apnoea, reflux and back pain (booking history asks about these). <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Fetal/neonatal features: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Congenital anomaly, especially with pre-existing diabetes.</li><li>Large-for-gestational-age/macrosomia.</li><li>Shoulder dystocia.</li><li>Preterm birth.</li><li>Stillbirth.</li><li>Difficulties with fetal imaging and monitoring.</li></ul>
+<p>Bariatric-surgery-specific symptoms to ask about: dumping, hypoglycaemia, internal hernia symptoms (e.g. abdominal pain). <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Emergency warning signs: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Reduced fetal movements (prompt assessment).</li><li>Postpartum VTE symptoms and wound complications.</li><li>Uncontrolled hypertension/pre-eclampsia.</li><li>Postpartum haemorrhage and poor recovery.</li><li>After bariatric surgery, abdominal pain suggesting internal hernia; dumping/hypoglycaemia.</li></ul>
+<p>Why findings occur: metabolic/insulin resistance drives GDM; vascular and prothrombotic changes drive pre-eclampsia/VTE; mechanical and tissue factors drive operative and wound complications. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Differential presentation: obesity-related risk must be distinguished from other causes of stillbirth, hypertension, VTE or fetal anomaly; the source warns against attributing every stillbirth to obesity alone. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-08">
+<h2><span class="section-num">08</span>Diagnosis</h2>
+<p>Diagnostic approach: BMI is calculated at booking from measured height and weight where possible and used to classify overweight/obesity and guide risk-based care. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Diagnostic criteria: BMI categories as in Section 8; obesity is BMI 30 or more. <span class="badge badge-slate">[SOURCE NOTE]</span> Use measured rather than self-reported values when available. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Screening/risk assessment (not diagnostic tests): <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Booking risk assessment for pre-existing diabetes or early assessment according to risk.</li><li>GDM testing based on national/local criteria; obesity is an important risk factor.</li><li>Pre-eclampsia risk assessment and decision on aspirin.</li><li>Formal VTE risk assessment at booking, after admission/immobility and postpartum.</li><li>Fetal anomaly screening, with discussion of limitations of ultrasound imaging.</li><li>Ask about obstructive sleep apnoea, reflux, mobility, back pain and previous anaesthetic problems.</li><li>Review previous bariatric surgery and micronutrient history.</li></ul>
+<p>Differential diagnosis and pitfalls: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Treating BMI 30 as a single uniform risk category.</li><li>Mixing up class II and class III cut-offs.</li><li>Omitting GDM testing because an early fasting glucose was normal.</li><li>Forgetting to ask about previous anaesthetic problems.</li><li>Failing to discuss limitations of anomaly scanning.</li><li>Attributing every stillbirth to obesity alone.</li><li>Assuming obesity mandates caesarean.</li></ul>
+<p>Urgent evaluation indications: reduced fetal movements, suspected VTE, severe hypertension/pre-eclampsia, postpartum haemorrhage, wound breakdown and post-bariatric abdominal pain/internal hernia. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Diagnostic algorithm: see Section 11.</p>
+<h3>08.1 Classification, grading and staging</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> The main classification is the adult BMI classification. There is no separate staging system for obesity in pregnancy in the source.</p>
+<p>Table: BMI classification</p>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------+-----------------------------------------------+
+| BMI (kg/m^2)                 | Category                                      |
++-----------------------------+-----------------------------------------------+
+| 25.0-29.9                   | Overweight                                    |
+| 30.0-34.9                   | Obesity class I                               |
+| 35.0-39.9                   | Obesity class II                              |
+| 40 or more                  | Obesity class III / severe obesity            |
++-----------------------------+-----------------------------------------------+</pre>
+<p>Related risk/service thresholds cited in the source notes:</p>
+<pre class="diagram" aria-label="Clinical diagram">+----------------------------------------------------+--------------------------------------------------------------------------+
+| Threshold                                          | Source note / interpretation                                             |
++----------------------------------------------------+--------------------------------------------------------------------------+
+| BMI at least 30                                    | Folic acid 5 mg daily before conception through 12 weeks                 |
+| BMI around 40 or greater                           | Consider early obstetric anaesthetic and moving/handling assessment;    |
+|                                                    | especially with airway, cardiopulmonary or mobility issues               |
+| BMI at least 35                                    | Notes cite consultant-led-unit birth planning; service-planning threshold,|
+|                                                    | not a universal stand-alone rule                                         |
+| Subcutaneous adipose depth more than 2 cm at CS   | Consider subcutaneous tissue closure                                     |
+| Approximately 12-18 months after bariatric surgery| Source notes cite waiting before attempting pregnancy; individualise     |
++----------------------------------------------------+--------------------------------------------------------------------------+</pre>
+<p>Clinical implications: higher BMI class correlates with greater anaesthetic, operative, thromboembolic and wound challenges, but management should be individualised by comorbidity, resources and preference. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-09">
+<h2><span class="section-num">09</span>Laboratory Investigations</h2>
+<p>Organised by purpose:</p>
+<h3>A. Initial</h3>
+<ul class="clinical-list"><li>Measured height, weight and BMI at booking. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Blood pressure. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Review of medications, comorbidities and previous anaesthetic problems. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>B. Specific laboratory</h3>
+<ul class="clinical-list"><li>Diabetes: screen for pre-existing diabetes or arrange early assessment per risk; plan GDM testing per national/local criteria (obesity is a risk factor). <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>After bariatric surgery: iron, ferritin, folate, vitamin B12, vitamin D, calcium and other micronutrients according to procedure/local protocol; assess protein and overall intake. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>After malabsorptive surgery: adapt GDM screening because a standard oral glucose load can provoke dumping or hypoglycaemia; use specialist guidance/alternatives. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Thromboembolic/prothrombotic evaluation as part of VTE risk assessment (e.g. thrombophilia, previous VTE history) according to guideline. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></li></ul>
+<h3>C. Confirmatory: not applicable; diagnosis is anthropometric/BMI-based. <span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<h3>D. Imaging</h3>
+<ul class="clinical-list"><li>Fetal anomaly ultrasound may be technically more difficult; optimise equipment and operator expertise; repeat imaging if views are incomplete. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Assess fetal growth as clinically indicated, particularly with diabetes, hypertension or other risk factors. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>No uniform intensive surveillance schedule for obesity alone; tailor to coexisting risks. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Ultrasound confirmation of fetal position in labour when uncertain. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>E. Histopathology/cytology: not applicable to routine care. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></h3>
+<h3>F. Molecular/genetic: not routine; no specific genetic testing is indicated by obesity itself in the source. <span class="badge badge-grey">[CLINICAL EXPLANATION]</span></h3>
+<h3>G. Fetal investigations:</h3>
+<ul class="clinical-list"><li>Anomaly screening with discussion of imaging limitations. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Growth assessment as clinically indicated. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Fetal monitoring in labour with suitable equipment; continuous monitoring may be recommended for standard risks, induction/augmentation, diabetes or concerns. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>H. Monitoring/follow-up</h3>
+<ul class="clinical-list"><li>Blood pressure, glucose and wound healing postpartum according to risk. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>VTE reassessment at booking, with any change and postpartum. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Micronutrient and nutritional follow-up after bariatric surgery. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<p>Interpretation and limitations: ultrasound imaging and external monitoring may be technically limited; BP cuff size must be appropriate or readings will be overestimated. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+</section>
+<section class="module-section" id="sec-10">
+<h2><span class="section-num">10</span>Management</h2>
+<h3>10.1 Preconception care</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Optimise weight and metabolic health without unnecessarily delaying fertility care. Review blood pressure, diabetes screening, medications, nutrition, smoking, alcohol, sleep apnoea symptoms, physical activity and previous bariatric surgery.</p>
+<ul class="clinical-list"><li>Folic acid 5 mg daily for BMI at least 30, starting before conception and continuing through the first 12 weeks (also indicated for previous neural tube defect-affected pregnancy, certain medicines and diabetes; follow national guidance and individual risk assessment).</li><li>Vitamin D 10 micrograms (400 IU) daily per notes, following national guidance and individual deficiency/risk assessment.</li><li>Lifestyle: encourage sustainable nutrition and activity; avoid crash diets or weight-loss medicines during pregnancy.</li><li>Ask about previous bariatric surgery and micronutrient supplementation.</li></ul>
+<h3>10.2 Antenatal booking and risk-based care</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Booking is the key opportunity to record BMI, screen for comorbidity and plan care; repeat assessment when circumstances change.</p>
+<ul class="clinical-list"><li>Record BMI, blood pressure and previous obstetric history.</li><li>Screen for pre-existing diabetes or arrange early assessment; plan GDM testing per national/local criteria.</li><li>Formal VTE risk assessment at booking.</li><li>Assess pre-eclampsia risk and whether aspirin prophylaxis is indicated.</li><li>Ask about obstructive sleep apnoea, reflux, mobility, back pain and previous anaesthetic problems.</li><li>Discuss fetal anomaly screening and possible limitations of ultrasound imaging.</li><li>Use a respectful, non-stigmatising approach; ask permission before discussing weight.</li></ul>
+<h3>10.3 Aspirin for pre-eclampsia prevention</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Dose in notes: aspirin 150 mg daily (some UK high-risk pathways use this; doses may differ, e.g. 75-150 mg or 150 mg; do not mix protocols).</li><li>Timing: usually start from 12 weeks, ideally before 16 weeks, and continue until birth or per local guidance.</li><li>Indication: prescribe when the patient meets the applicable combination of moderate-risk factors or has a high-risk factor.</li><li>Obesity alone does not automatically mean aspirin for everyone (not automatic solely because BMI is 30 or more in every guideline system).</li><li>Check allergy, bleeding risk, peptic ulcer history and other contraindications before prescribing.</li></ul>
+<h3>10.4 VTE thromboprophylaxis with LMWH</h3>
+<p><span class="badge badge-slate">[SOURCE NOTE]</span> Pregnancy and puerperium are hypercoagulable; obesity adds VTE risk, particularly with immobility, admission, infection, caesarean, pre-eclampsia, thrombophilia or previous VTE.</p>
+<ul class="clinical-list"><li>Assess VTE risk at booking, whenever circumstances change and postpartum.</li><li>Use low-molecular-weight heparin (LMWH) when indicated by the total risk score and local guideline.</li><li>Dose: prophylactic dose may be weight-adjusted according to actual booking/current weight, renal function and local protocol (weight-banded dosing; no single universal enoxaparin dose for all BMI categories).</li><li>Consider mechanical prophylaxis and early mobilisation where appropriate.</li><li>Observe the required interval between LMWH dose and neuraxial (epidural/spinal) insertion or catheter removal.</li><li>Postpartum duration is risk-based; not all women with obesity require identical duration.</li><li>Reassess after caesarean, admission or any new complication.</li></ul>
+<h3>10.5 Fetal assessment and antenatal surveillance</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Optimise imaging equipment/operator expertise and repeat imaging if anomaly views are incomplete.</li><li>Assess fetal growth as clinically indicated (e.g. diabetes, hypertension, other risk factors).</li><li>No universal intensive surveillance schedule for obesity alone; tailor to coexisting risks and local guidance.</li><li>Discuss reduced fetal movement advice and ensure prompt assessment.</li></ul>
+<h3>10.6 Anaesthetic review, mobility and birth planning</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>BMI around 40 or greater may warrant early obstetric anaesthetic assessment, particularly with airway, cardiopulmonary or mobility issues.</li><li>Airway: assess neck anatomy, obstructive sleep apnoea and positioning; have a plan and appropriately sized equipment for difficult airway.</li><li>Equipment: check venous access, blood pressure cuff fit and monitoring equipment.</li><li>Neuraxial: assess feasibility of analgesia/anaesthesia; consider early epidural where appropriate.</li><li>Moving and handling: assess safe mobilisation, transfer aids, bed capacity and theatre equipment; plan staffing and manual-handling resources.</li><li>Preserve dignity and avoid assumptions about mobility.</li><li>Birth setting: source notes cite consultant-led-unit birth planning for BMI at least 35, but this is a service-planning threshold, not a universal stand-alone rule; individualise by BMI, comorbidity, anaesthetic/obstetric needs, equipment, staffing, emergency capacity and preference.</li></ul>
+<h3>10.7 Intrapartum care</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Equipment: appropriate BP cuff, bed, operating table, transfer equipment and fetal monitoring.</li><li>Monitoring: continuous fetal monitoring may be recommended when indicated by standard risks, induction/augmentation, diabetes or concerns.</li><li>Position: consider ultrasound confirmation of fetal position.</li><li>Fetal scalp electrode: use only when clinically appropriate and safe.</li><li>VTE prevention, hydration, mobilisation and pressure-area care.</li><li>Contingency: plan for difficult IV access, regional anaesthesia and emergency operative birth.</li><li>Obesity alone is not an indication for induction or caesarean in every patient.</li></ul>
+<h3>10.8 Caesarean section and wound management</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Surgical challenges: increased subcutaneous tissue, deeper incision, positioning and exposure difficulty.</li><li>Wound risks: infection, seroma, dehiscence and thromboembolism.</li><li>Antibiotics: weight-adjust prophylaxis according to local protocol and give at the correct time before incision.</li><li>Technique: appropriate skin preparation, meticulous haemostasis and careful tissue handling.</li><li>Subcutaneous closure: consider closure when adipose depth is more than 2 cm (source specifically highlights this threshold).</li><li>Dressing: consider appropriate dressing strategy and wound review in high-risk patients.</li><li>Postoperative: VTE prophylaxis and early mobilisation.</li><li>Drains, negative-pressure dressings and other measures are individualised, not mandatory for every patient.</li></ul>
+<h3>10.9 Pregnancy after bariatric surgery</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>Timing: defer conception until the rapid weight-loss phase has passed and weight/nutritional status are stable; the notes cite waiting approximately 12-18 months after surgery (interval varies by procedure and course).</li><li>Deficiencies: check iron, ferritin, folate, vitamin B12, vitamin D, calcium and other micronutrients according to procedure and local protocol.</li><li>Nutrition: assess protein and overall intake.</li><li>Symptoms: ask about dumping, hypoglycaemia or internal hernia.</li><li>GDM screening: may need adaptation after malabsorptive surgery because a glucose load can provoke dumping or hypoglycaemia; use specialist guidance and alternatives.</li><li>Specialist input where appropriate.</li></ul>
+<h3>10.10 Postpartum care</h3>
+<h3><span class="badge badge-slate">[SOURCE NOTE]</span></h3>
+<ul class="clinical-list"><li>VTE: reassess risk and prescribe postpartum LMWH when indicated; do not stop automatically at discharge without reassessment.</li><li>Recovery: support breastfeeding and safe mobilisation.</li><li>Monitoring: check blood pressure, glucose and wound healing according to risk.</li><li>Contraception and interpregnancy advice.</li><li>Bariatric: arrange nutritional follow-up after bariatric surgery.</li><li>Weight support: offer sensitive weight-management support after recovery, not as a substitute for immediate postpartum care.</li></ul>
+<h3>10.11 Complications and prognosis</h3>
+<p>Maternal complications: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Gestational diabetes and pre-existing type 2 diabetes.</li><li>Hypertensive disorders including pre-eclampsia.</li><li>Venous thromboembolism (booking, intrapartum, caesarean and postpartum).</li><li>Miscarriage and stillbirth.</li><li>Difficult airway and regional anaesthesia challenges.</li><li>Caesarean birth, operative difficulty, wound infection, seroma and wound dehiscence.</li><li>Postpartum haemorrhage and prolonged recovery.</li><li>Thromboembolic risk persisting postpartum.</li><li>Psychological impact and stigma; practical mobility and handling issues.</li></ul>
+<p>Fetal/neonatal complications: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Congenital anomaly, especially with pre-existing diabetes.</li><li>Large-for-gestational-age/macrosomia.</li><li>Shoulder dystocia.</li><li>Preterm birth.</li><li>Stillbirth.</li><li>Difficulties with fetal imaging and monitoring, which can delay diagnosis.</li></ul>
+<p>Treatment-related complications: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Suboptimal BP measurement from small cuff (overestimates BP).</li><li>Difficult IV access and regional anaesthesia.</li><li>Incomplete anomaly views if imaging is not optimised/repeated.</li><li>Undersized LMWH dose or incorrect neuraxial timing.</li><li>Wound complications after caesarean.</li><li>Dumping/hypoglycaemia after glucose load in malabsorptive bariatric surgery.</li></ul>
+<p>Prognosis and modifiers: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Risk is modified by diabetes, hypertension, parity, previous history, weight trajectory and access to care; it is not determined by BMI alone.</li><li>Stillbirth risk is not attributable to obesity alone.</li><li>Obesity does not mandate caesarean; outcomes improve with risk-based multidisciplinary care.</li></ul>
+<p>Prevention/management: prepregnancy weight optimisation, folate/vitamin D, risk-based aspirin, VTE prophylaxis, monitoring, optimised imaging, weight-adjusted antibiotics, 2 cm closure consideration, early mobilisation, postpartum reassessment and support. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<p>Recurrence/future pregnancy: interpregnancy advice and weight-management support; post-bariatric nutritional follow-up. <span class="badge badge-slate">[SOURCE NOTE]</span> No recurrence figures are given. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<h3>10.12 Follow-up and counselling</h3>
+<p>Postpartum follow-up: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Reassess VTE risk and prescribe LMWH when indicated; reassess duration by risk rather than uniform stop date.</li><li>Support breastfeeding and safe mobilisation.</li><li>Monitor blood pressure, glucose and wound healing according to risk.</li><li>Review caesarean wound; look for infection, seroma, dehiscence.</li><li>Provide contraception and interpregnancy advice.</li><li>Arrange nutritional follow-up after bariatric surgery.</li><li>Offer weight-management support sensitively after recovery, not as a substitute for immediate postpartum care.</li></ul>
+<p>Counselling principles: <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<ul class="clinical-list"><li>Respectful, non-stigmatising communication; ask permission before discussing weight; focus on safety and available support.</li><li>Avoid assumptions about mobility; preserve dignity.</li><li>Advise against crash diets and weight-loss medicines during pregnancy.</li><li>Preconception: folic acid 5 mg and vitamin D 10 micrograms (400 IU) daily; optimise metabolic health without unnecessarily delaying fertility care.</li><li>Bariatric surgery: defer conception until rapid weight loss has passed and nutrition stable (notes cite 12-18 months).</li></ul>
+<p>No specific long-term surveillance schedule beyond these measures is provided in the source. <span class="badge badge-slate">[SOURCE NOTE]</span></p>
+<h3>10.13 High-yield revision, rapid recall and MCQs</h3>
+<h3>10.14 Key numbers and thresholds</h3>
+<ul class="clinical-list"><li>BMI: overweight 25.0-29.9; class I 30.0-34.9; class II 35.0-39.9; class III 40 or more. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Folic acid 5 mg daily for BMI at least 30, starting before conception through 12 weeks. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Vitamin D 10 micrograms (400 IU) daily per notes. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Aspirin 150 mg daily from 12 weeks (ideally before 16 weeks) when indicated; obesity alone not automatic indication. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Early anaesthetic/moving-and-handling review consideration: BMI around 40 or more. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Birth-setting note: BMI at least 35 consultant-led unit - service-planning threshold, not universal. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Subcutaneous closure: consider when adipose depth &gt; 2 cm at caesarean. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Bariatric surgery: wait approximately 12-18 months before conception; check iron, ferritin, folate, B12, vitamin D, calcium. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>LMWH: weight-banded per actual booking/current weight and renal function; observe neuraxial interval. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ul>
+<h3>10.15 Quick comparison tables</h3>
+<p>Table: Maternal vs fetal risks</p>
+<pre class="diagram" aria-label="Clinical diagram">+-----------------------------------------------+--------------------------------------------------+
+| Maternal                                      | Fetal/neonatal                                   |
++-----------------------------------------------+--------------------------------------------------+
+| GDM/type 2 diabetes                           | Congenital anomaly (especially pre-existing      |
+|                                               | diabetes)                                        |
+| Hypertensive disorders, pre-eclampsia         | LGA/macrosomia                                   |
+| VTE                                           | Shoulder dystocia                                |
+| Miscarriage, stillbirth                       | Preterm birth                                    |
+| Difficult airway/regional anaesthesia         | Stillbirth                                       |
+| Caesarean, wound infection/dehiscence         | Imaging and monitoring difficulties              |
+| PPH, prolonged recovery                       |                                                  |
++-----------------------------------------------+--------------------------------------------------+</pre>
+<p>Table: Supplement/drug quick facts</p>
+<pre class="diagram" aria-label="Clinical diagram">+------------------------------+----------------------------------------+------------------------------------------+
+| Item                         | Dose/timing in notes                   | Key caveat                               |
++------------------------------+----------------------------------------+------------------------------------------+
+| Folic acid                   | 5 mg daily before conception through   | BMI &gt;=30; also previous NTD, diabetes,   |
+|                              | 12 weeks                               | certain medicines                        |
+| Vitamin D                    | 10 micrograms (400 IU) daily           | Individual risk/national guidance        |
+| Aspirin                      | 150 mg daily from 12 weeks (ideally    | Only when overall risk indicates; check  |
+|                              | before 16 wks) until birth             | allergy/bleeding/PUD                     |
+| LMWH                         | Weight-banded when VTE risk indicates  | Observe neuraxial interval; reassess     |
+|                              |                                        | postpartum                               |
++------------------------------+----------------------------------------+------------------------------------------+</pre>
+<h3>10.16 Golden rules (source)</h3>
+<ol class="clinical-list"><li>Obesity class I 30.0-34.9, class II 35.0-39.9, class III 40 or more; risk is continuous, not a single threshold. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Use a respectful, non-stigmatising approach. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Folic acid 5 mg daily before conception through 12 weeks for BMI at least 30. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Vitamin D 10 micrograms (400 IU) daily with individual assessment; it does not prevent all obesity-related complications. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Do not recommend crash diets or weight-loss medicines during pregnancy. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Obesity increases GDM, pre-eclampsia, VTE, stillbirth, caesarean and wound complications. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Fetal risks include macrosomia, shoulder dystocia and congenital anomaly, especially with pre-existing diabetes. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Repeat VTE risk assessment at booking, with any change, and postpartum. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Aspirin 150 mg daily is used when indicated; obesity alone is not an automatic indication. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Start aspirin from 12 weeks, ideally before 16 weeks. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>LMWH is based on total VTE risk and weight bands, not a one-size dose. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Observe the LMWH-to-neuraxial interval. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Tailor fetal surveillance to coexisting risks rather than BMI alone; repeat incomplete anomaly imaging. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Consider early anaesthetic and moving/handling assessment when BMI is around 40 or more. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>The BMI 35 consultant-led-unit note is a service-planning threshold, not a universal rule. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Obesity alone is not an indication for induction or caesarean in every patient. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Consider subcutaneous tissue closure when adipose depth exceeds 2 cm. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Weight-adjust antibiotic prophylaxis and give before incision. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>Drains and negative-pressure dressings are not mandatory for every patient. <span class="badge badge-slate">[SOURCE NOTE]</span></li><li>After bariatric surgery, defer conception until rapid weight loss has passed (notes cite 12-18 months); check micronutrients and adapt GDM screening; reassess postpartum VTE risk and offer weight support. <span class="badge badge-slate">[SOURCE NOTE]</span></li></ol>
+<h3>10.17 Examiner traps (source)</h3>
+<ul class="clinical-list"><li>Treating BMI 30 as a uniform risk category; mixing class II/III cut-offs; using self-reported weight when measured available; stigmatising discussion.</li><li>Prescribing standard-dose folic acid instead of 5 mg; starting only after positive pregnancy test; forgetting diabetes/previous NTD also warrant 5 mg; advising weight-loss medicines in pregnancy.</li><li>Attributing every stillbirth to obesity alone; forgetting VTE; missing diabetes-anomaly link; assuming obesity mandates caesarean.</li><li>Performing VTE assessment only at booking; omitting GDM testing because early fasting glucose normal; forgetting previous anaesthetic problems; not discussing imaging limitations.</li><li>Prescribing aspirin to every woman with BMI 30 or more; starting too late (&gt;16 weeks); ignoring peptic ulcer/bleeding history; mixing 75 mg and 150 mg protocols.</li><li>Quoting one universal LMWH dose; using booking weight forever; ignoring neuraxial interval; uniform postpartum duration.</li><li>Assuming weekly growth scans for everyone; accepting incomplete anomaly views; dismissing reduced fetal movements.</li><li>Treating BMI 35 as an absolute birth-setting rule; standard BP cuff; failing to plan moving/handling.</li><li>Recommending elective caesarean for obesity alone; undersized BP cuff; failing to anticipate difficult IV access; assuming external monitoring always adequate.</li><li>Fixed antibiotic dose for every woman with obesity; closing fat only when it &quot;looks deep&quot;; forgetting VTE prophylaxis; routine drains.</li><li>Advising pregnancy immediately after bariatric surgery; missing micronutrient deficiencies; forgetting internal hernia can present with abdominal pain; standard OGTT after malabsorptive surgery.</li><li>Stopping VTE prophylaxis automatically at discharge; missing postpartum pre-eclampsia; failing to review caesarean wound; omitting contraception/interpregnancy advice.</li></ul>
+<h3>10.18 Rapid-recall flashcards</h3>
+<p>Q1. Adult BMI categories for overweight and obesity classes I-III?</p>
+<h3>A. Overweight 25.0-29.9; class I 30.0-34.9; class II 35.0-39.9; class III/severe obesity 40 or more.</h3>
+<p>Q2. Folic acid dose for BMI at least 30?</p>
+<h3>A. 5 mg daily, starting before conception and continuing through the first 12 weeks, following national guidance.</h3>
+<p>Q3. Vitamin D dose cited in pregnancy?</p>
+<h3>A. 10 micrograms (400 IU) daily, per national guidance and individual risk assessment.</h3>
+<p>Q4. Major maternal risks of obesity in pregnancy? A. GDM/type 2 diabetes, hypertensive disorders including pre-eclampsia, VTE, miscarriage and stillbirth, anaesthetic difficulty, caesarean and wound complications, PPH and prolonged recovery. Q5. Fetal/neonatal risks? A. Congenital anomaly (especially pre-existing diabetes), LGA/macrosomia, shoulder dystocia, preterm birth, stillbirth and difficulties with fetal imaging/monitoring. Q6. Aspirin dose and timing cited?</p>
+<h3>A. Aspirin 150 mg daily, usually from 12 weeks (ideally before 16 weeks) until birth or per local guidance, when overall risk profile indicates it.</h3>
+<p>Q7. When should VTE risk be assessed?</p>
+<h3>A. At booking, whenever circumstances change (admission, immobility, infection, pre-eclampsia, caesarean) and postpartum.</h3>
+<p>Q8. How is prophylactic LMWH dosed?</p>
+<h3>A. According to weight bands and local protocol, using actual booking/current weight, renal function and overall VTE risk score; no single universal dose.</h3>
+<p>Q9. Which anaesthetic and moving-and-handling issues matter? A. Difficult airway, obstructive sleep apnoea, positioning, venous access, BP cuff fit, neuraxial feasibility, transfer aids, bed capacity, staffing; early anaesthetic review when BMI around 40 or more. Q10. Source note on birth setting for BMI at least 35? A. Notes cite consultant-led-unit birth planning for BMI at least 35, but this is a service-planning threshold not a universal stand-alone RCOG rule; individualise. Q11. When should subcutaneous tissue be closed at caesarean?</p>
+<h3>A. Consider closure when adipose depth is more than 2 cm.</h3>
+<p>Q12. How should antibiotic prophylaxis be given at caesarean?</p>
+<h3>A. Weight-adjust according to local protocol and give at the correct time before incision.</h3>
+<p>Q13. Recommended timing of pregnancy after bariatric surgery?</p>
+<h3>A. Defer until rapid weight-loss phase passed and weight/nutrition stable; notes cite approximately 12-18 months, varies by procedure/course.</h3>
+<p>Q14. Micronutrients to check after bariatric surgery?</p>
+<h3>A. Iron, ferritin, folate, vitamin B12, vitamin D, calcium and others per procedure/protocol; plus protein and overall intake.</h3>
+<p>Q15. Why may GDM screening need adaptation after malabsorptive bariatric surgery?</p>
+<h3>A. A glucose load can provoke dumping or hypoglycaemia, so specialist guidance and alternative screening approaches may be needed.</h3>
+<h3>10.19 Rapid-recall MCQs</h3>
+<ol class="clinical-list"><li>Books at 10 weeks, BMI 37: folic acid regimen? B. 5 mg daily before conception through 12 weeks.</li><li>BMI range for obesity class II? C. 35.0-39.9.</li><li>BMI 32, no other pre-eclampsia risk factors: aspirin? B. Prescribed only if overall risk profile and local guideline indicate it.</li><li>Correct statement about LMWH in obesity? B. Dose may be weight-adjusted using local weight bands and overall VTE risk score.</li><li>Caesarean with subcutaneous adipose depth 3 cm: source note recommends? B. Consider subcutaneous tissue closure when adipose depth exceeds 2 cm.</li><li>BMI 42 planning pregnancy: most appropriate antenatal step? B. Consider early obstetric anaesthetic and moving/handling assessment.</li><li>Conceived 4 months after sleeve gastrectomy: main concern? B. Conception during rapid weight-loss phase with nutritional and micronutrient risk.</li><li>Fetal surveillance for obesity without other risk factors? B. Tailor surveillance to coexisting risks and local guidance.</li><li>Most important postpartum action after caesarean in obesity? B. Reassess VTE risk, review wound and support early mobilisation.</li><li>Correct statement about vitamin D in pregnancy with obesity? B. Notes cite 10 micrograms (400 IU) daily, with individual risk assessment.</li></ol>
+<p>End of Module 27.</p>
+</section>
+<section class="module-section flow-section" id="sec-11">
+<h2><span class="section-num">11</span>Management Flowchart</h2>
+<h4>Pathway A: Preconception and antenatal care</h4>
+<p>[SOURCE NOTE logic]</p>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------------------------------------+
+| Woman with BMI &gt;= 30 (or overweight) planning pregnancy      |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| Preconception: optimise metabolic health; review BP,         |
+| diabetes, medicines, nutrition, smoking, sleep apnoea,       |
+| bariatric history; no crash diets/weight-loss medicines      |
+| Folic acid 5 mg daily before conception through 12 weeks     |
+| Vitamin D 10 mcg (400 IU) daily per national guidance        |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| BOOKING: measure height/weight -&gt; BMI; BP; obstetric history |
+| Screen pre-existing diabetes; plan GDM testing               |
+| Formal VTE risk assessment (repeat if circumstances change)  |
+| Assess pre-eclampsia risk -&gt; aspirin?                        |
+| Ask sleep apnoea, reflux, mobility, back pain, anaesthetic   |
+| Discuss anomaly screening and imaging limitations             |
++-------------------------------+------------------------------+
+                                |
+              +-----------------+------------------+
+              |                                    |
+              v                                    v
++--------------------------------+   +------------------------------------------+
+| Aspirin indicated by overall   |   | Aspirin NOT indicated by risk profile    |
+| risk profile/local guideline?  |   | (obesity alone does not automatically    |
+| YES: e.g. 150 mg daily from 12 |   | mandate aspirin)                         |
+| weeks (ideally before 16) until|   +------------------------------------------+
+| birth per local guidance;      |
+| check allergy/bleeding/PUD     |
++--------------------------------+
+              |
+              v
++--------------------------------------------------------------+
+| VTE risk: LMWH when total risk score/local guideline indicates|
+| Weight-banded dose per actual weight, renal function, policy  |
+| Mechanical prophylaxis + early mobilisation; observe          |
+| LMWH-neuraxial interval                                       |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| Fetal surveillance: optimise anomaly imaging; repeat if      |
+| incomplete; growth assessment as clinically indicated;       |
+| tailor to coexisting risks (not BMI alone); reduced movement |
+| advice with prompt assessment                                |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| Anaesthetic/moving-and-handling/birth-setting review:        |
+| consider early review if BMI ~40+ or airway/cardio/mobility  |
+| issues; note BMI &gt;=35 consultant-led-unit threshold is       |
+| service-planning, not universal standalone rule              |
++--------------------------------------------------------------+</pre>
+<h4>Pathway B: Intrapartum and caesarean care</h4>
+<p>[SOURCE NOTE logic]</p>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------------------------------------+
+| Woman with obesity in labour                                  |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| Equipment: correct BP cuff size, suitable bed, operating     |
+| table, transfer equipment, fetal monitoring                   |
+| Confirm fetal position by ultrasound if uncertain             |
+| Continuous fetal monitoring if indicated; scalp electrode     |
+| only when appropriate/safe                                    |
+| Maintain VTE prevention, hydration, mobilisation, pressure care|
+| Anticipate difficult IV access and regional anaesthesia       |
+| Obesity alone is NOT an indication for induction or caesarean |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| Caesarean required for obstetric indication?                  |
++----------------+---------------------------------------------+
+                 | YES                              | NO
+                 v                                  v
++-----------------------------------+   +------------------------------------+
+| Weight-adjusted antibiotic        |   | Continue individualised intrapartum|
+| prophylaxis before incision per   |   | care and contingency planning      |
+| local protocol; skin prep;        |   +------------------------------------+
+| meticulous haemostasis; careful   |
+| tissue handling                   |
+| Adipose depth &gt; 2 cm?             |
+| YES -&gt; consider subcutaneous      |
+| closure; dressing strategy and    |
+| wound review; VTE prophylaxis and |
+| early mobilisation; drains/NPWT   |
+| dressings individualised, not     |
+| mandatory for all                 |
++-----------------------------------+</pre>
+<h4>Pathway C: Pregnancy after bariatric surgery</h4>
+<p>[SOURCE NOTE logic]</p>
+<pre class="diagram" aria-label="Clinical diagram">+--------------------------------------------------------------+
+| Previous bariatric surgery; considering or achieving pregnancy|
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| Timing: defer conception until rapid weight-loss phase has   |
+| passed and weight/nutrition stable; notes cite ~12-18 months |
+| (varies by procedure/course)                                  |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| Check iron, ferritin, folate, B12, vitamin D, calcium and    |
+| other micronutrients per procedure/protocol; assess protein  |
+| and overall intake; ask about dumping, hypoglycaemia and     |
+| internal hernia symptoms                                      |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| GDM screening: standard glucose load may provoke dumping or  |
+| hypoglycaemia after malabsorptive surgery -&gt; adapt screening,|
+| use specialist guidance/alternatives                          |
++-------------------------------+------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+| Postpartum: reassess VTE risk and LMWH; monitor BP, glucose,  |
+| wound; support breastfeeding/mobilisation; contraception and |
+| interpregnancy advice; nutritional follow-up after bariatric |
+| surgery; sensitive weight-management support after recovery  |
++--------------------------------------------------------------+</pre>
+</section>
+<footer class="module-footer">
+  <p>11-section clinical revision module. Source verification status is recorded in Section 01. Clinical sign-off remains pending unless separately documented.</p>
+  <p>File: Module_27_Obesity_in_Pregnancy_RCOG_GTG_72_Clinical_Revision.txt</p>
+</footer>
+</main>
+</body>
+</html>

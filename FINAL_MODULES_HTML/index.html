@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OB-GYN Clinical Revision Library</title>
+<style>
+:root {
+  --navy: #16324f;
+  --teal: #1f6f78;
+  --teal-soft: #eaf4f5;
+  --crimson: #9b2c2c;
+  --crimson-soft: #fbeeee;
+  --amber: #8a5a00;
+  --amber-soft: #fdf5e6;
+  --green: #276749;
+  --green-soft: #edf7f0;
+  --purple: #553c9a;
+  --purple-soft: #f3effb;
+  --slate: #475569;
+  --slate-soft: #f1f5f9;
+  --blue: #1d4e89;
+  --blue-soft: #eaf1fa;
+  --grey: #4b5563;
+  --grey-soft: #f3f4f6;
+  --ink: #1f2937;
+  --muted: #5b6776;
+  --line: #d8e0e8;
+  --paper: #fbfcfe;
+  --card: #ffffff;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.68;
+}
+a { color: var(--teal); }
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 24px;
+  font-family: var(--sans);
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar a { color: #dbeafe; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+.document-header {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--navy);
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(22, 50, 79, 0.05);
+}
+.document-header h1 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+}
+.document-header p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.document-header .badge { font-size: 11px; }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 252, 254, 0.96);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.section-nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.section-nav a:hover { border-color: var(--teal); color: var(--teal); }
+.module-section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 22px 26px;
+  margin: 0 0 18px;
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-section.flow-section { border-left-color: var(--crimson); background: #fffdfd; }
+.module-section h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 21px;
+  border-bottom: 2px solid var(--teal-soft);
+  padding-bottom: 8px;
+}
+.flow-section h2 { border-bottom-color: var(--crimson-soft); }
+.section-num {
+  display: inline-block;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.flow-section .section-num { background: var(--crimson); }
+h3 {
+  color: var(--teal);
+  font-family: var(--sans);
+  font-size: 17px;
+  margin: 22px 0 8px;
+}
+.flow-section h3 { color: var(--crimson); }
+h4 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 14px;
+  margin: 16px 0 6px;
+  letter-spacing: 0.02em;
+}
+p { margin: 8px 0; }
+.clinical-list { margin: 8px 0 12px 22px; padding: 0; }
+.clinical-list li { margin: 4px 0; }
+.badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 5px;
+  margin: 0 1px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.badge-red { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #e8bdbd; }
+.badge-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #ead6aa; }
+.badge-green { background: var(--green-soft); color: var(--green); border: 1px solid #b7d7c2; }
+.badge-purple { background: var(--purple-soft); color: var(--purple); border: 1px solid #d4c7ed; }
+.badge-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8d9dc; }
+.badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfd2e8; }
+.badge-slate { background: var(--slate-soft); color: var(--slate); border: 1px solid #cbd5e1; }
+.badge-grey { background: var(--grey-soft); color: var(--grey); border: 1px solid #d1d5db; }
+.badge-crimson { background: #f5e1e1; color: #7f1d1d; border: 1px solid #d9a3a3; }
+pre.diagram {
+  margin: 12px 0 16px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f7f9fc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--teal);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.32;
+  color: #1e293b;
+  tab-size: 4;
+}
+.flow-section pre.diagram { border-left-color: var(--crimson); background: #fcf8f8; }
+.module-footer {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.index-page h1 { font-family: var(--sans); color: var(--navy); font-size: 34px; margin-bottom: 6px; }
+.index-page .lead { color: var(--muted); max-width: 780px; }
+.search-wrap { margin: 20px 0; }
+.search-wrap input {
+  width: 100%;
+  max-width: 480px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.module-card {
+  display: block;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: 7px;
+  padding: 16px 18px;
+  color: var(--ink);
+  box-shadow: 0 1px 5px rgba(22, 50, 79, 0.04);
+}
+.module-card:hover { border-top-color: var(--navy); box-shadow: 0 4px 14px rgba(22, 50, 79, 0.1); }
+.module-card .num { font-family: var(--sans); font-weight: 700; color: var(--crimson); font-size: 12px; letter-spacing: 0.05em; }
+.module-card .title { font-family: var(--sans); font-weight: 650; color: var(--navy); margin: 4px 0 6px; line-height: 1.35; }
+.module-card .meta { font-family: var(--sans); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .page { padding: 16px 12px 42px; }
+  .document-header, .module-section { padding: 16px; }
+  .section-nav { position: static; }
+}
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .topbar, .section-nav, .search-wrap { display: none !important; }
+  .page { max-width: none; padding: 0; }
+  .document-header, .module-section { box-shadow: none; break-inside: avoid; }
+  pre.diagram { white-space: pre-wrap; overflow: visible; font-size: 9px; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar"><span>OB-GYN Clinical Revision Library</span></header>
+<main class="page index-page">
+<h1>OB-GYN Clinical Revision Library</h1>
+<p class="lead">40 modules in an 11-section clinical format, with ASCII flowcharts, structured tables, evidence verification records, and restrained colour formatting for readability.</p>
+<div class="search-wrap">
+  <label for="module-search" style="display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:6px;">Search modules</label>
+  <input id="module-search" type="search" placeholder="Search by module number or topic..." autocomplete="off">
+</div>
+<div class="module-grid" id="module-grid">
+<a class="module-card" href="Module_01_TORCH_Infections_Clinical_Revision.html" data-search="01 torch infections">
+  <div class="num">MODULE 01</div>
+  <div class="title">TORCH Infections</div>
+  <div class="meta">16,585 words &middot; 131 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_02_Fetal_Growth_Restriction_SOGC_Guideline_No_442_Clinical_Revision.html" data-search="02 fetal growth restriction (sogc guideline no. 442)">
+  <div class="num">MODULE 02</div>
+  <div class="title">Fetal Growth Restriction (SOGC Guideline No. 442)</div>
+  <div class="meta">12,243 words &middot; 49 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_03_Placenta_Praevia_Placenta_Accreta_Spectrum_PAS_Clinical_Revision.html" data-search="03 placenta praevia &amp; placenta accreta spectrum (pas)">
+  <div class="num">MODULE 03</div>
+  <div class="title">Placenta Praevia &amp; Placenta Accreta Spectrum (PAS)</div>
+  <div class="meta">11,939 words &middot; 74 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_04_Endometrial_Uterine_Cancer_ECA_Clinical_Revision.html" data-search="04 endometrial / uterine cancer (eca)">
+  <div class="num">MODULE 04</div>
+  <div class="title">Endometrial / Uterine Cancer (ECA)</div>
+  <div class="meta">12,726 words &middot; 121 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_05_Molecular_Endometrial_Cancer_Adjuvant_Therapy_Endometrial_Hyperplasia_Clinical_Revision.html" data-search="05 molecular endometrial cancer adjuvant therapy &amp; endometrial hyperplasia">
+  <div class="num">MODULE 05</div>
+  <div class="title">Molecular Endometrial Cancer Adjuvant Therapy &amp; Endometrial Hyperplasia</div>
+  <div class="meta">18,863 words &middot; 243 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_06_Cervical_Precancer_CIN_Epigenetics_HPV_Associated_Lesions_Clinical_Revision.html" data-search="06 cervical precancer (cin), epigenetics &amp; hpv-associated lesions">
+  <div class="num">MODULE 06</div>
+  <div class="title">Cervical Precancer (CIN), Epigenetics &amp; HPV-Associated Lesions</div>
+  <div class="meta">13,835 words &middot; 173 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_07_Transformation_Zone_Anatomy_Diagnostic_Colposcopy_Clinical_Revision.html" data-search="07 transformation zone anatomy &amp; diagnostic colposcopy">
+  <div class="num">MODULE 07</div>
+  <div class="title">Transformation Zone Anatomy &amp; Diagnostic Colposcopy</div>
+  <div class="meta">14,030 words &middot; 179 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_08_HPV_Virology_E6_E7_Prophylactic_Vaccination_Clinical_Revision.html" data-search="08 hpv virology (e6/e7) &amp; prophylactic vaccination">
+  <div class="num">MODULE 08</div>
+  <div class="title">HPV Virology (E6/E7) &amp; Prophylactic Vaccination</div>
+  <div class="meta">17,148 words &middot; 333 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_09_Primary_HPV_Screening_LSIL_HSIL_Glandular_AIS_Clinical_Revision.html" data-search="09 primary hpv screening, lsil/hsil &amp; glandular ais">
+  <div class="num">MODULE 09</div>
+  <div class="title">Primary HPV Screening, LSIL/HSIL &amp; Glandular AIS</div>
+  <div class="meta">11,434 words &middot; 97 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_10_CIN_Treatment_Modalities_Ablation_LEEP_Conization_Clinical_Revision.html" data-search="10 cin treatment modalities: ablation, leep &amp; conization">
+  <div class="num">MODULE 10</div>
+  <div class="title">CIN Treatment Modalities: Ablation, LEEP &amp; Conization</div>
+  <div class="meta">9,982 words &middot; 79 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_11_Symptom_Relief_Cancer_Pain_Ladder_Palliative_Care_Clinical_Revision.html" data-search="11 symptom relief, cancer pain ladder &amp; palliative care">
+  <div class="num">MODULE 11</div>
+  <div class="title">Symptom Relief, Cancer Pain Ladder &amp; Palliative Care</div>
+  <div class="meta">11,829 words &middot; 53 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_12_ESGO_Follow_Up_PIFU_HPV_miRNAs_Oncological_Imaging_SLN_Clinical_Revision.html" data-search="12 esgo follow-up (pifu), hpv mirnas &amp; oncological imaging / sln">
+  <div class="num">MODULE 12</div>
+  <div class="title">ESGO Follow-Up (PIFU), HPV miRNAs &amp; Oncological Imaging / SLN</div>
+  <div class="meta">12,482 words &middot; 67 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_13_Ovarian_Cysts_in_Postmenopausal_Women_RCOG_GTG_34_Clinical_Revision.html" data-search="13 ovarian cysts in postmenopausal women: rcog gtg 34">
+  <div class="num">MODULE 13</div>
+  <div class="title">Ovarian Cysts in Postmenopausal Women: RCOG GTG 34</div>
+  <div class="meta">11,209 words &middot; 106 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_14_Ovarian_Hyperstimulation_Syndrome_OHSS_RCOG_GTG_5_Clinical_Revision.html" data-search="14 ovarian hyperstimulation syndrome (ohss): rcog gtg 5">
+  <div class="num">MODULE 14</div>
+  <div class="title">Ovarian Hyperstimulation Syndrome (OHSS): RCOG GTG 5</div>
+  <div class="meta">9,776 words &middot; 87 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_15_Umbilical_Cord_Prolapse_UCP_RCOG_GTG_50_Clinical_Revision.html" data-search="15 umbilical cord prolapse (ucp): rcog gtg 50">
+  <div class="num">MODULE 15</div>
+  <div class="title">Umbilical Cord Prolapse (UCP): RCOG GTG 50</div>
+  <div class="meta">9,208 words &middot; 95 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_16_Antenatal_Corticosteroids_ACS_RCOG_GTG_74_Clinical_Revision.html" data-search="16 antenatal corticosteroids (acs): rcog gtg 74">
+  <div class="num">MODULE 16</div>
+  <div class="title">Antenatal Corticosteroids (ACS): RCOG GTG 74</div>
+  <div class="meta">9,628 words &middot; 122 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_17_Prevention_of_Early_Onset_Neonatal_GBS_Disease_RCOG_GTG_36_Clinical_Revision.html" data-search="17 prevention of early-onset neonatal gbs disease: rcog gtg 36">
+  <div class="num">MODULE 17</div>
+  <div class="title">Prevention of Early-Onset Neonatal GBS Disease: RCOG GTG 36</div>
+  <div class="meta">10,165 words &middot; 61 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_18_Assisted_Vaginal_Birth_OASIS_RCOG_GTG_26_29_Clinical_Revision.html" data-search="18 assisted vaginal birth &amp; oasis: rcog gtg 26 &amp; 29">
+  <div class="num">MODULE 18</div>
+  <div class="title">Assisted Vaginal Birth &amp; OASIS: RCOG GTG 26 &amp; 29</div>
+  <div class="meta">9,984 words &middot; 43 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_19_HIV_in_Pregnancy_Postpartum_BHIVA_2025_Clinical_Revision.html" data-search="19 hiv in pregnancy &amp; postpartum: bhiva 2025">
+  <div class="num">MODULE 19</div>
+  <div class="title">HIV in Pregnancy &amp; Postpartum: BHIVA 2025</div>
+  <div class="meta">11,733 words &middot; 36 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_20_Hepatitis_B_in_Pregnancy_Clinical_Revision.html" data-search="20 hepatitis b in pregnancy">
+  <div class="num">MODULE 20</div>
+  <div class="title">Hepatitis B in Pregnancy</div>
+  <div class="meta">10,091 words &middot; 36 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_21_Uterine_Pathology_Mesenchymal_Sarcomas_Clinical_Revision.html" data-search="21 uterine pathology &amp; mesenchymal sarcomas">
+  <div class="num">MODULE 21</div>
+  <div class="title">Uterine Pathology &amp; Mesenchymal Sarcomas</div>
+  <div class="meta">12,451 words &middot; 233 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_22_Gynae_Oncology_Complications_PK_PD_Modern_RT_Clinical_Revision.html" data-search="22 gynae-oncology complications, pk/pd &amp; modern rt">
+  <div class="num">MODULE 22</div>
+  <div class="title">Gynae-Oncology Complications, PK/PD &amp; Modern RT</div>
+  <div class="meta">12,878 words &middot; 250 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_23_Chronic_Pelvic_Pain_RCOG_GTG_41_Clinical_Revision.html" data-search="23 chronic pelvic pain: rcog gtg 41">
+  <div class="num">MODULE 23</div>
+  <div class="title">Chronic Pelvic Pain: RCOG GTG 41</div>
+  <div class="meta">9,844 words &middot; 187 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_24_Premenstrual_Syndrome_ISPMD_NAPS_Framework_Clinical_Revision.html" data-search="24 premenstrual syndrome: ispmd &amp; naps framework">
+  <div class="num">MODULE 24</div>
+  <div class="title">Premenstrual Syndrome: ISPMD &amp; NAPS Framework</div>
+  <div class="meta">8,858 words &middot; 141 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_25_Shoulder_Dystocia_RCOG_GTG_42_Clinical_Revision.html" data-search="25 shoulder dystocia: rcog gtg 42">
+  <div class="num">MODULE 25</div>
+  <div class="title">Shoulder Dystocia: RCOG GTG 42</div>
+  <div class="meta">6,902 words &middot; 81 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_26_ECV_Breech_Presentation_RCOG_GTG_20a_20b_Clinical_Revision.html" data-search="26 ecv &amp; breech presentation: rcog gtg 20a/20b">
+  <div class="num">MODULE 26</div>
+  <div class="title">ECV &amp; Breech Presentation: RCOG GTG 20a/20b</div>
+  <div class="meta">6,408 words &middot; 69 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_27_Obesity_in_Pregnancy_RCOG_GTG_72_Clinical_Revision.html" data-search="27 obesity in pregnancy: rcog gtg 72">
+  <div class="num">MODULE 27</div>
+  <div class="title">Obesity in Pregnancy: RCOG GTG 72</div>
+  <div class="meta">6,158 words &middot; 52 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_28_Pregnancy_Breast_Cancer_RCOG_GTG_12_Clinical_Revision.html" data-search="28 pregnancy &amp; breast cancer: rcog gtg 12">
+  <div class="num">MODULE 28</div>
+  <div class="title">Pregnancy &amp; Breast Cancer: RCOG GTG 12</div>
+  <div class="meta">6,567 words &middot; 70 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_29_Bladder_Pain_Syndrome_RCOG_GTG_70_Clinical_Revision.html" data-search="29 bladder pain syndrome: rcog gtg 70">
+  <div class="num">MODULE 29</div>
+  <div class="title">Bladder Pain Syndrome: RCOG GTG 70</div>
+  <div class="meta">7,925 words &middot; 37 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_30_Cardiovascular_Disease_and_Pregnancy_2025_ESC_Guidelines_Clinical_Revision.html" data-search="30 cardiovascular disease and pregnancy (2025 esc guidelines)">
+  <div class="num">MODULE 30</div>
+  <div class="title">Cardiovascular Disease and Pregnancy (2025 ESC Guidelines)</div>
+  <div class="meta">10,877 words &middot; 41 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_31_Heart_Failure_During_Pregnancy_and_Postpartum_SMFM_Clinical_Revision.html" data-search="31 heart failure during pregnancy and postpartum (smfm)">
+  <div class="num">MODULE 31</div>
+  <div class="title">Heart Failure During Pregnancy and Postpartum (SMFM)</div>
+  <div class="meta">7,307 words &middot; 27 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_32_Pregnancy_and_Heart_Disease_ACOG_PB_212_PQCNC_Clinical_Revision.html" data-search="32 pregnancy and heart disease (acog pb 212 / pqcnc)">
+  <div class="num">MODULE 32</div>
+  <div class="title">Pregnancy and Heart Disease (ACOG PB 212 / PQCNC)</div>
+  <div class="meta">10,221 words &middot; 33 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_33_Anemia_in_Pregnancy_and_Prevention_of_PPH_FIGO_2025_Clinical_Revision.html" data-search="33 anemia in pregnancy and prevention of pph (figo 2025)">
+  <div class="num">MODULE 33</div>
+  <div class="title">Anemia in Pregnancy and Prevention of PPH (FIGO 2025)</div>
+  <div class="meta">8,837 words &middot; 14 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_34_Preconception_Care_A_Strategy_to_Prevent_Preterm_Birth_FIGO_2025_Clinical_Revision.html" data-search="34 preconception care: a strategy to prevent preterm birth (figo 2025)">
+  <div class="num">MODULE 34</div>
+  <div class="title">Preconception Care: A Strategy to Prevent Preterm Birth (FIGO 2025)</div>
+  <div class="meta">10,130 words &middot; 11 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_35_Clinical_Practice_Guideline_Preconception_Care_Arch_Gynecol_Obstet_2026_Clinical_Revision.html" data-search="35 clinical practice guideline: preconception care (arch gynecol obstet 2026)">
+  <div class="num">MODULE 35</div>
+  <div class="title">Clinical Practice Guideline: Preconception Care (Arch Gynecol Obstet 2026)</div>
+  <div class="meta">11,116 words &middot; 9 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_36_Normal_Labor_Physiology_Evaluation_and_Management_Clinical_Revision.html" data-search="36 normal labor: physiology, evaluation and management">
+  <div class="num">MODULE 36</div>
+  <div class="title">Normal Labor: Physiology, Evaluation and Management</div>
+  <div class="meta">9,594 words &middot; 22 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_37_Antenatal_Fetal_Health_Surveillance_SOGC_Guideline_No_441_Clinical_Revision.html" data-search="37 antenatal fetal health surveillance (sogc guideline no. 441)">
+  <div class="num">MODULE 37</div>
+  <div class="title">Antenatal Fetal Health Surveillance (SOGC Guideline No. 441)</div>
+  <div class="meta">7,939 words &middot; 59 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_38_Antenatal_Fetal_Surveillance_StatPearls_Clinical_Revision.html" data-search="38 antenatal fetal surveillance (statpearls)">
+  <div class="num">MODULE 38</div>
+  <div class="title">Antenatal Fetal Surveillance (StatPearls)</div>
+  <div class="meta">8,699 words &middot; 71 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_39_Normal_and_Abnormal_Puberty_Endotext_Clinical_Revision.html" data-search="39 normal and abnormal puberty (endotext)">
+  <div class="num">MODULE 39</div>
+  <div class="title">Normal and Abnormal Puberty (Endotext)</div>
+  <div class="meta">11,071 words &middot; 55 ASCII diagram/table boxes</div>
+</a>
+<a class="module-card" href="Module_40_Physiology_of_Puberty_StatPearls_Clinical_Revision.html" data-search="40 physiology of puberty (statpearls)">
+  <div class="num">MODULE 40</div>
+  <div class="title">Physiology of Puberty (StatPearls)</div>
+  <div class="meta">9,090 words &middot; 52 ASCII diagram/table boxes</div>
+</a>
+</div>
+<footer class="module-footer">
+  <p>Generated from the validated TXT library. Clinical sign-off remains pending unless separately documented.</p>
+</footer>
+</main>
+<script>
+(function () {
+  var input = document.getElementById('module-search');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.module-card'));
+  if (!input) return;
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    cards.forEach(function (card) {
+      card.style.display = !q || (card.getAttribute('data-search') || '').indexOf(q) !== -1 ? '' : 'none';
+    });
+  });
+})();
+</script>
+</body>
+</html>

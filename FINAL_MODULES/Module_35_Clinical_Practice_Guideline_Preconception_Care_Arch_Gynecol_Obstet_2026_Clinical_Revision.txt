@@ -6,7 +6,8 @@ Annotation key:
 [SOURCE NOTE] = fact preserved from the existing module source material (SSGO 2026 guideline as represented there).
 [CLINICAL EXPLANATION] = added explanatory or organisational prose of established clinical concepts.
 
-01. TOPIC / INTRODUCTION
+01. Topic / Clinical Overview
+==============================================================================
 
 [SOURCE NOTE] This module addresses preconception care (PCC) as set out in the SSGO (Society of Specialist Gynaecologists and Obstetricians) Clinical Practice Guideline published in Archives of Gynecology and Obstetrics in 2026. The guideline defines PCC as a dynamic, process-oriented approach to improve maternal and neonatal outcomes by reducing risks before conception.
 
@@ -40,7 +41,39 @@ Annotation key:
 
 [CLINICAL EXPLANATION] Evidence base and source statement: this document is derived from the existing clinical module source material summarising the SSGO Clinical Practice Guideline "Preconception Care" (Arch Gynecol Obstet 2026; s00404-026-08461-9). It does not claim independent live verification of the guideline. Grading labels (LoE and Grade) are retained where the source provides them. Where established clinical explanation is added, it is tagged [CLINICAL EXPLANATION] and should be checked against local guidance.
 
-02. DEFINITION
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Clinical practice guideline "preconception care". (Arch Gynecol Obstet, 2026). Europe PMC PMID 42115436; DOI 10.1007/s00404-026-08461-9. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42115436&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+Items not independently verified in this pass (pending):
+- Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] PCC is defined as a dynamic, process-oriented approach to improve maternal and neonatal outcomes by reducing risks before conception. It is an ongoing part of routine gynaecological care rather than a single consultation, and is adapted to the individual woman's needs and risk profile.
 
@@ -72,7 +105,8 @@ Annotation key:
 - Live vaccines are avoided during pregnancy and for at least 1 month before conception; inactivated vaccines can generally be given when indicated.
 - Preconception supplementation is not the same as antenatal supplementation: calcium 1000 mg/day is achieved by diet and supplemented only if insufficient; iron is not given blindly but only after excluding deficiency and anaemia.
 
-03. INCIDENCE
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The guideline source material does not provide incidence rates (new cases per population-time) for most conditions. It reports that almost half of pregnancies are unplanned (LoE IIb, Grade C) and that unplanned pregnancies are associated with higher fetal and maternal morbidity (meta-analysis of >500,000 pregnancies, LoE IIa). It also states that 80% of couples under 40 conceive within a year, and that fetal alcohol spectrum disorder (FASD) affects 1-5% of live births.
 [CLINICAL EXPLANATION] These are proportions (prevalence-type figures), not incidence. The source does not give incidence of preconception risk factors by country or age; this is a data limitation and no figures should be inferred.
@@ -84,7 +118,8 @@ Annotation key:
 - Paternal age over 40 is linked to miscarriage, delayed conception, single-gene mutations and low birth weight.
 [CLINICAL EXPLANATION] Geography and system factors affect preconception care delivery; the guideline notes fragmentation across frameworks (WHO, FIGO, NICE, ACOG, RACGP) and recommends integrating PCC into routine care. Specific regional incidence data are absent from the source.
 
-04. PREVALENCE
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] Available prevalence figures in the source material:
 - Unplanned pregnancy: almost half of pregnancies; the source further notes (in the context of SSGO rationale) that almost half are unplanned. [CLINICAL EXPLANATION] The FIGO 2025 companion module gives >50% unplanned even in high-income countries; the SSGO guideline states "almost half". Both indicate a large population burden; neither is an incidence rate.
@@ -99,7 +134,8 @@ Annotation key:
 
 [CLINICAL EXPLANATION] High-risk versus general population: women with previous pregnancy complications carry recurrence risks that are much higher than the general population (for example, pre-eclampsia ~15%, GDM up to 48%, FGR 20-30%, preterm birth ~30%, PE up to 50% if early). These are recurrence risks conditional on a history, not overall prevalence. The source does not report general-population prevalence for most preconception conditions; this is a clear data limitation. Do not confuse these recurrence figures with incidence or with each other.
 
-05. RISK FACTORS
+05. Risk Factors
+==============================================================================
 
 [CLINICAL EXPLANATION] The SSGO guideline screens five broad domains at every preconception contact: age and reproductive history, body weight and lifestyle, nutrition and micronutrients, substances and infections, and medical, gynaecological, family and psychosocial factors. The source's risk factors are listed below.
 
@@ -150,7 +186,8 @@ E. Gynaecological and infectious risks
 F. Protective factors
 - [CLINICAL EXPLANATION] Planned pregnancy, effective contraception until risks are optimised (especially with teratogens), folic acid, balanced diet, normal BMI, physical activity, smoking/alcohol cessation, vaccination, early treatment of infections, treating iron deficiency, adequate interpregnancy interval (1-2 years), and screening/treating haemoglobinopathies and chronic disease.
 
-06. PATHOPHYSIOLOGY
+06. Pathophysiology
+==============================================================================
 
 [CLINICAL EXPLANATION] Preconception risk factors affect pregnancy through several biological pathways; the guideline's recommendations target these pathways before conception.
 
@@ -168,57 +205,8 @@ F. Protective factors
 
 [CLINICAL EXPLANATION] Disease progression: preconception risks often persist and compound across the life course. For example, obesity and diabetes track into pregnancy, GDM recurs in up to 48%, and pre-eclampsia recurs and predicts later cardiovascular disease. Identifying the risk constellation early allows interventions during the weeks-to-months lead time before conception, when organogenesis and placentation have not yet begun.
 
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-
-[SOURCE NOTE] There is no staging system for preconception care. Several classification and grading schemes appear in the source:
-
-A. Guideline methodology grading (SSGO 2026)
-- Method: AGREE II; expert consensus by the SSGO Quality Assurance Committee; panel of 20 experts plus a patient organisation representative.
-- Oxford CEBM levels of evidence (LoE).
-- Recommendation strength: A-D.
-- Recommendation types: strong, conditional or good-practice points.
-- Examples cited in the source: almost half of pregnancies unplanned (LoE IIb, Grade C); delay pregnancy >=12 months after bariatric surgery (LoE IIb, Grade B); folic acid 400 micrograms at least 1 month before conception (LoE Ia, Grade A); complete abstinence from alcohol (Grade A); history-indicated cerclage reduces preterm birth (Grade A); FMF abnormal perfusion -> aspirin 100-150 mg before 16 weeks (LoE Ia, Grade A); meta-analysis of >500,000 pregnancies on unplanned pregnancy morbidity (LoE IIa).
-
-B. Maternal age categories used in the source
-+----------------------+---------------------+-----------------------------------------+
-| Age band             | Miscarriage risk    | Aneuploidy per 1000 live births         |
-+----------------------+---------------------+-----------------------------------------+
-| 25-29                | 12% (lowest)        | 2.6 at age 30                           |
-| Up to 35             | 15%                 | 5.6 at age 35                           |
-| Up to 39             | 25%                 | -                                       |
-| 40-44                | 51%                 | 15.6 at 40; 53.7 at 45                  |
-+----------------------+---------------------+-----------------------------------------+
-[SOURCE NOTE] Fertility falls from age 32; pregnancy rate at 19-26 is twice that at 35-39; paternal age >40 is associated with adverse outcomes.
-
-C. Body mass index categories used in the source
-- Obesity: BMI >30 (obesity described in the source; NB 10% BMI reduction lowers GDM, pre-eclampsia, macrosomia and fetal demise by 10%).
-- Underweight: BMI <18.5; target >18.5; assess for eating disorders.
-- Normal/lowest-risk range is not specified as a BMI band in this source (the FIGO companion module gives 22.5-25.9).
-- HbA1c screening threshold: <5.7 (normal range).
-
-D. Previous obstetric outcome recurrence categories (source figures)
-- Pre-eclampsia: ~15%; up to 50% if <28 weeks.
-- GDM: up to 48%.
-- FGR: 20-30%.
-- Preterm birth: ~30%; ~57% after >=2 spontaneous preterm births <32 weeks.
-- RPL: 1-3% have three losses; up to 5% have two; balanced chromosomal abnormality in 2-5% of couples.
-- Unknown fetal anomaly: 5-9% mixed risk.
-- Consanguinity: 5-7% risk of a child with disability.
-- Interpregnancy interval: <12 months adverse; recommended 1-2 years.
-
-E. Recurrent pregnancy loss definitions
-- WHO 1977: >=3 consecutive miscarriages before 20 weeks.
-- Later definitions: 2 losses.
-- These are alternative definitions, not stages; be explicit which definition a guideline uses.
-
-[CLINICAL EXPLANATION] Management implications of classification:
-- Age determines counselling about fertility decline, aneuploidy and miscarriage; consider expedited fertility evaluation in older women.
-- BMI determines weight optimisation counselling and, for bariatric surgery, timing of conception.
-- Prior obstetric outcome determines recurrence risk and prophylaxis (aspirin, cerclage, progesterone, LMWH in APS, earlier glucose testing).
-- RPL definition determines whether a woman enters the RPL diagnostic pathway.
-- Do not mix grading systems (for example, do not call an Oxford Grade A recommendation a strong recommendation without noting the different framework).
-
-08. CLINICAL FEATURES
+07. Clinical Features
+==============================================================================
 
 [CLINICAL EXPLANATION] Preconception care is predominantly a risk-assessment process, and most women are asymptomatic. The clinical features are the clues in the history, examination and prior records that identify a risk constellation.
 
@@ -249,7 +237,8 @@ Examination features:
 
 [CLINICAL EXPLANATION] Atypical/absent presentations: many high-risk women have no symptoms and no recognised risk. For example, a woman with an unrecognised uterine septum, mild subclinical hypothyroidism, vitamin B12 deficiency, or a prior pregnancy loss that was not investigated. This is why a systematic checklist at every contact is required.
 
-09. DIAGNOSIS
+08. Diagnosis
+==============================================================================
 
 [CLINICAL EXPLANATION] In preconception care, "diagnosis" refers to diagnosing risks, modifiable conditions and pre-existing disease before pregnancy. The SSGO guideline's overall process:
 1. Evaluate general health and risks to fertility and pregnancy.
@@ -308,7 +297,59 @@ Examination features:
 Diagnostic approach algorithm (text):
 Every woman of reproductive age -> ask pivot question and begin risk assessment -> history/exam/BMI/BP -> targeted screening -> identify risk constellation -> confirm diagnoses -> classify risk -> counsel and intervene -> refer if complex.
 
-10. LABORATORY / INVESTIGATIONS
+08.1 Classification, grading and staging
+----------------------------------------
+
+[SOURCE NOTE] There is no staging system for preconception care. Several classification and grading schemes appear in the source:
+
+A. Guideline methodology grading (SSGO 2026)
+- Method: AGREE II; expert consensus by the SSGO Quality Assurance Committee; panel of 20 experts plus a patient organisation representative.
+- Oxford CEBM levels of evidence (LoE).
+- Recommendation strength: A-D.
+- Recommendation types: strong, conditional or good-practice points.
+- Examples cited in the source: almost half of pregnancies unplanned (LoE IIb, Grade C); delay pregnancy >=12 months after bariatric surgery (LoE IIb, Grade B); folic acid 400 micrograms at least 1 month before conception (LoE Ia, Grade A); complete abstinence from alcohol (Grade A); history-indicated cerclage reduces preterm birth (Grade A); FMF abnormal perfusion -> aspirin 100-150 mg before 16 weeks (LoE Ia, Grade A); meta-analysis of >500,000 pregnancies on unplanned pregnancy morbidity (LoE IIa).
+
+B. Maternal age categories used in the source
++----------------------+---------------------+-----------------------------------------+
+| Age band             | Miscarriage risk    | Aneuploidy per 1000 live births         |
++----------------------+---------------------+-----------------------------------------+
+| 25-29                | 12% (lowest)        | 2.6 at age 30                           |
+| Up to 35             | 15%                 | 5.6 at age 35                           |
+| Up to 39             | 25%                 | -                                       |
+| 40-44                | 51%                 | 15.6 at 40; 53.7 at 45                  |
++----------------------+---------------------+-----------------------------------------+
+[SOURCE NOTE] Fertility falls from age 32; pregnancy rate at 19-26 is twice that at 35-39; paternal age >40 is associated with adverse outcomes.
+
+C. Body mass index categories used in the source
+- Obesity: BMI >30 (obesity described in the source; NB 10% BMI reduction lowers GDM, pre-eclampsia, macrosomia and fetal demise by 10%).
+- Underweight: BMI <18.5; target >18.5; assess for eating disorders.
+- Normal/lowest-risk range is not specified as a BMI band in this source (the FIGO companion module gives 22.5-25.9).
+- HbA1c screening threshold: <5.7 (normal range).
+
+D. Previous obstetric outcome recurrence categories (source figures)
+- Pre-eclampsia: ~15%; up to 50% if <28 weeks.
+- GDM: up to 48%.
+- FGR: 20-30%.
+- Preterm birth: ~30%; ~57% after >=2 spontaneous preterm births <32 weeks.
+- RPL: 1-3% have three losses; up to 5% have two; balanced chromosomal abnormality in 2-5% of couples.
+- Unknown fetal anomaly: 5-9% mixed risk.
+- Consanguinity: 5-7% risk of a child with disability.
+- Interpregnancy interval: <12 months adverse; recommended 1-2 years.
+
+E. Recurrent pregnancy loss definitions
+- WHO 1977: >=3 consecutive miscarriages before 20 weeks.
+- Later definitions: 2 losses.
+- These are alternative definitions, not stages; be explicit which definition a guideline uses.
+
+[CLINICAL EXPLANATION] Management implications of classification:
+- Age determines counselling about fertility decline, aneuploidy and miscarriage; consider expedited fertility evaluation in older women.
+- BMI determines weight optimisation counselling and, for bariatric surgery, timing of conception.
+- Prior obstetric outcome determines recurrence risk and prophylaxis (aspirin, cerclage, progesterone, LMWH in APS, earlier glucose testing).
+- RPL definition determines whether a woman enters the RPL diagnostic pathway.
+- Do not mix grading systems (for example, do not call an Oxford Grade A recommendation a strong recommendation without noting the different framework).
+
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial assessment (all women)
 [SOURCE NOTE]
@@ -374,16 +415,17 @@ H. Monitoring and follow-up investigations
 - RPL: repeat APS testing 12 weeks apart if initially equivocal; karyotype results reviewed with genetic counselling.
 [CLINICAL EXPLANATION] There is no single universal repeat-test schedule; tailor to abnormalities and local protocols.
 
-11. MANAGEMENT
+10. Management
+==============================================================================
 
-11.1 General structure and counselling
+10.1 General structure and counselling
 [SOURCE NOTE]
 - Treat PCC as a multi-stage process begun before contraception is stopped.
 - Evaluate general health and risks to fertility and pregnancy; advise on reducing or eliminating risks; optimise health (chronic disease, nutrition, activity, substances); start interventions early; plan pregnancy intentionally.
 - Use shared decision-making; PCC applies to all women of reproductive age given that almost half of pregnancies are unplanned.
 - Quality improvement and interdisciplinary care are encouraged.
 
-11.2 Age, fertility, weight, activity and bariatric surgery
+10.2 Age, fertility, weight, activity and bariatric surgery
 [SOURCE NOTE]
 - Counsel on age-related fertility decline from 30-35; infertility work-up after 12 months if <35 and after 6 months if >35; 80% of couples under 40 conceive within a year.
 - Paternal age >40: counsel.
@@ -394,7 +436,7 @@ H. Monitoring and follow-up investigations
 - Physical activity: WHO >=150 min/week moderate activity; avoid contact sports, fall risk and diving in pregnancy; highest activity reduces GDM risk by 55% preconceptionally.
 - Dental: check and treat periodontitis before pregnancy.
 
-11.3 Nutrition and micronutrients
+10.3 Nutrition and micronutrients
 [SOURCE NOTE] Folic acid:
 - Standard dose: at least 400 micrograms/day starting at least 1 month before conception (LoE Ia, Grade A).
 - After bariatric surgery: 800 micrograms/day.
@@ -415,7 +457,7 @@ H. Monitoring and follow-up investigations
 - Intermittent fasting: not recommended.
 - Dietary pattern: healthy diet; avoid raw/undercooked foods and unpasteurised dairy as advised (see infection section).
 
-11.4 Substance use and lifestyle
+10.4 Substance use and lifestyle
 [SOURCE NOTE] Use the 5A method for every substance: Ask, Advise, Assess readiness, Assist, Arrange follow-up.
 - Nicotine: raises miscarriage (including passive smoking), preterm birth, PPROM, low birth weight, placenta praevia, abruption and IUFD; stopping reduces risk to near baseline; applies to vaping and heated tobacco. Offer cessation support.
 - Alcohol: no safe threshold; complete abstinence periconceptionally and in pregnancy (Grade A); FASD affects 1-5% of live births.
@@ -425,7 +467,7 @@ H. Monitoring and follow-up investigations
 - Caffeine: <=200 mg/day is safe per EFSA.
 - [CLINICAL EXPLANATION] Use non-judgemental language; offer referral to addiction, psychology or social services. Do not stop opioids abruptly because withdrawal can endanger the pregnancy.
 
-11.5 Vaccination and infection prevention
+10.5 Vaccination and infection prevention
 [SOURCE NOTE]
 - Live vaccines are avoided during pregnancy and for at least 1 month before conception.
 - Documented measles/rubella vaccination: at least 1 and usually 2 doses; check immunity.
@@ -440,7 +482,7 @@ H. Monitoring and follow-up investigations
 - Infection prevention in dental care: treat periodontitis.
 [CLINICAL EXPLANATION] Document immunity and vaccination dates; advise avoiding pregnancy for 1 month after live vaccines. Inactivated vaccines and immunoglobulin can be given as indicated.
 
-11.6 Pre-existing disease and medication optimisation
+10.6 Pre-existing disease and medication optimisation
 [SOURCE NOTE]
 - Ask the three questions: risk of disease to pregnancy; effect of pregnancy on disease; drug risks.
 - Confirm good control of chronic disease before conception.
@@ -453,7 +495,7 @@ H. Monitoring and follow-up investigations
 - Other teratogens: review all medications and stop/replace before conception.
 - [CLINICAL EXPLANATION] Do not stop essential medicines (e.g., antiepileptics, anticoagulants) without specialist advice; untreated disease may be more harmful than the drug.
 
-11.7 Previous obstetric history and next-pregnancy prophylaxis
+10.7 Previous obstetric history and next-pregnancy prophylaxis
 [SOURCE NOTE]
 - Interpregnancy interval: <12 months worsens FGR, preterm birth, neonatal morbidity, GDM and uterine rupture after caesarean; recommend 1-2 years.
 - Pre-eclampsia: recurrence ~15% (up to 50% if <28 weeks); 3-4 times later hypertension, CHD and stroke; exclude APS; aspirin or FMF screening in the next pregnancy.
@@ -466,7 +508,7 @@ H. Monitoring and follow-up investigations
 - Previous preterm birth: recurrence ~30% (~57% after >=2 spontaneous births <32 weeks); vaginal progesterone only with short cervix; cerclage discussed; pessary not supported.
 - [CLINICAL EXPLANATION] These interventions are planned preconceptionally but many are implemented in the next pregnancy; document them clearly and arrange early antenatal referral.
 
-11.8 Gynaecological conditions
+10.8 Gynaecological conditions
 [SOURCE NOTE]
 - Uterine malformations: associated with miscarriage, preterm birth and FGR; no surgery in asymptomatic women without losses; septum resection evidence unclear.
 - Fibroids: treat before pregnancy only if symptomatic, intracavitary, or submucosal with infertility/miscarriage.
@@ -476,7 +518,7 @@ H. Monitoring and follow-up investigations
 - FGM/C: discuss openly before pregnancy.
 - [CLINICAL EXPLANATION] Refer for fertility assessment where indicated (12/6 month rule); manage cervical pathology according to screening guidelines while preserving fertility.
 
-11.9 Family history, genetic and haemoglobinopathy care
+10.9 Family history, genetic and haemoglobinopathy care
 [SOURCE NOTE]
 - Consanguinity: ~5-7% risk of a child with disability; three-generation pedigree or counselling; not by itself an indication for genetic testing.
 - Genetic history: genetic counselling before pregnancy (including BRCA family history); carrier screening discussion including limitations.
@@ -484,16 +526,264 @@ H. Monitoring and follow-up investigations
 - Haemoglobinopathies: screen at-risk ethnic groups with CBC, haemoglobin analysis and iron studies; SOGC suggests screening all except Japanese, Korean, Caucasian and Northern European.
 - Prior fetal anomaly: genetic counselling; mixed risk 5-9% if unknown; PGT/CVS possible if known.
 
-11.10 Psychosocial, occupational and policy
+10.10 Psychosocial, occupational and policy
 [SOURCE NOTE]
 - Psychosocial screening: partner violence, depression, anxiety, PMDD, substance use, financial precarity, migration and language barriers; early identification and interdisciplinary support.
 - Workplace: personalised risk analysis (lifting, solvents, infections, stress).
 - Policy: the guideline situates PCC within health systems and calls for integration; [CLINICAL EXPLANATION] interdisciplinary referral pathways (social work, psychology, psychiatry, dietetics, endocrinology, cardiology, haematology, genetics) are essential.
 
-11.11 Emergency and contraceptive management
+10.11 Emergency and contraceptive management
 [CLINICAL EXPLANATION] Women on teratogenic drugs (retinoids, valproate, warfarin, methotrexate, GLP-1 agonists, ACE inhibitors/ARBs) need effective contraception and clear advice to contact services immediately if pregnancy occurs. Emergency contraception and pregnancy testing should be offered where indicated. Known teratogen exposure in early pregnancy requires urgent counselling and specialist referral, not simply stopping the drug without advice.
 
-12. MANAGEMENT FLOWCHART
+10.12 Complications and prognosis
+---------------------------------
+
+[SOURCE NOTE] Consequences of unplanned or unoptimised pregnancy:
+- Almost half of pregnancies are unplanned; unplanned pregnancies have higher fetal and maternal morbidity (meta-analysis >500,000 pregnancies, LoE IIa).
+- Pre-existing disease can worsen in pregnancy (for example, renal insufficiency) and pregnancy can worsen disease; poor disease control (for example, poorly controlled diabetes) can cause congenital anomalies such as heart defects.
+- Teratogenic drugs (retinoids, antiepileptics, anticoagulants) can cause congenital malformations; isotretinoin requires contraception during treatment.
+- FASD affects 1-5% of live births; alcohol has no safe threshold.
+- Nicotine raises miscarriage, preterm birth, PPROM, low birth weight, placenta praevia, abruption and IUFD.
+- Cocaine causes miscarriage, abruption, preterm birth, FGR and IUFD; opioids cause miscarriage, preterm birth, FGR, stillbirth and NAS.
+- Obesity causes nutritional deficiency, infertility, miscarriage, contraceptive failure, macrosomia, GDM, pre-eclampsia and preterm birth.
+- Underweight causes nutritional deficiency, infertility and miscarriage.
+- Bariatric surgery within 12 months of conception risks fetal malnutrition and postoperative complications.
+- Untreated periodontitis raises preterm birth and FGR risk.
+- Iron deficiency, B12 deficiency, inadequate calcium, omega-3, vitamin D and iodine have adverse maternal and fetal effects.
+- Vitamin A/retinoid excess is teratogenic.
+- High Hb from undirected iron supplementation is linked with low birth weight.
+- GLP-1 agonists are contraindicated in pregnancy.
+- Maternal age is associated with miscarriage and aneuploidy (see Section 8); paternal age >40 with miscarriage, delayed conception, single-gene mutations and low birth weight.
+- Consanguinity carries 5-7% risk of a child with disability.
+
+[SOURCE NOTE] Recurrence and long-term maternal prognosis:
+- Pre-eclampsia recurrence ~15% (up to 50% if <28 weeks); 3-4 fold higher later risk of hypertension, coronary heart disease and stroke.
+- GDM recurrence up to 48%.
+- FGR recurrence 20-30%.
+- Preterm birth recurrence ~30%; ~57% after >=2 spontaneous preterm births <32 weeks.
+- RPL: 1-3% have three losses; up to 5% have two; balanced chromosomal abnormality in 2-5% of couples; APS is treatable with aspirin + LMWH.
+- Unknown fetal anomaly: 5-9% mixed risk.
+- Preterm birth and fetal growth restriction are also linked to periodontitis and infections.
+- [CLINICAL EXPLANATION] Short-term complications include miscarriage, congenital anomaly, preterm birth, FGR, perinatal death, neonatal abstinence and fetal alcohol spectrum disorder. Long-term complications include neurodevelopmental disability after preterm birth or congenital infection, maternal cardiovascular disease after pre-eclampsia, and progression to type 2 diabetes after GDM (the guideline specifically mentions later hypertension, CHD and stroke after pre-eclampsia).
+
+[SOURCE NOTE] Treatment-related complications:
+- Folic acid at 5 mg is recommended only for defined high-risk groups and from 3 months preconception to week 12; continuing high dose indiscriminately is a trap.
+- Calcium supplementation is not routine; supplement only if dietary intake insufficient.
+- Iron should not be given blindly; exclude deficiency and anaemia first.
+- Live vaccines must not be given during pregnancy or within 1 month of conception.
+- Abrupt opioid cessation can cause withdrawal and endanger the pregnancy; avoid abrupt cessation and optimise agonist therapy.
+- Pessaries are not supported for preterm birth prevention; routine thrombophilia testing and aspirin/heparin for idiopathic RPL are not recommended.
+- Routine myomectomy or septum resection for asymptomatic findings is not recommended.
+
+[CLINICAL EXPLANATION] Prognosis with appropriate PCC is favourable for many conditions: age-related fertility decline cannot be reversed, but optimisation of weight, glycaemia, thyroid function, nutrition, immunisation, cessation of substances and medication planning can reduce maternal and fetal morbidity. The guideline stresses that interventions require lead time, so earlier engagement improves outcomes.
+
+10.13 Follow-up and counselling
+-------------------------------
+
+[SOURCE NOTE] Follow-up and counselling points in the guideline:
+- PCC is a multi-stage process: evaluate, advise, optimise, initiate interventions early and plan pregnancy intentionally.
+- Revisit at every consultation; measure BMI at every consultation; ask the pivot question and revisit if plans change.
+- Infertility work-up after 12 months if <35 years, after 6 months if >35; 80% of couples <40 conceive within a year.
+- After bariatric surgery, delay pregnancy >=12 months; provide centre-based interdisciplinary care; folic acid 800 micrograms/day.
+- Confirm folic acid dose and timing (400 micrograms from >=1 month before conception; 800 micrograms after bariatric surgery; 5 mg from 3 months before to week 12 for high-risk groups).
+- Recheck HbA1c/glucose, blood pressure and weight; screen for diabetes and thyroid disease as indicated.
+- Vaccination: check measles/rubella and varicella immunity; complete live vaccines at least 1 month before conception; vaccinate against hepatitis B if non-immune.
+- Counsel on infection prevention: CMV hygiene, toxoplasma risk mitigation, Listeria food avoidance, STI screening and treatment, Chagas screening for endemic areas.
+- Counsel on substance use using the 5A method; complete abstinence from alcohol; caffeine <=200 mg/day; optimise opioid agonist therapy before conception.
+- Review chronic disease medicines; ensure teratogens are stopped or effective contraception is in place; GLP-1 agonists require contraception and are contraindicated in pregnancy.
+- After previous complications, plan next-pregnancy surveillance and prophylaxis:
+  * pre-eclampsia: exclude APS; aspirin or FMF screening;
+  * GDM: early first-trimester glucose/HbA1c; OGTT at 24-28 weeks;
+  * RPL: karyotype, uterine anatomy, thyroid, PCO; APS testing with two lab tests 12 weeks apart; no routine thrombophilia;
+  * FGR: FMF screening; aspirin 100-150 mg before 16 weeks if abnormal perfusion;
+  * preterm birth: history-indicated cerclage (McDonald/Shirodkar); vaginal progesterone only with short cervix; no pessary;
+  * late fetal demise: APS and thyroid screening; no general coagulation work-up.
+- Interpregnancy interval: 1-2 years; <12 months is associated with FGR, preterm birth, neonatal morbidity, GDM and uterine rupture after caesarean.
+- Family/genetic: genetic counselling for consanguinity (~5-7% risk) or family history; carrier screening discussion including limitations; haemoglobinopathy screening in at-risk groups; three-generation pedigree or counselling for consanguinity; not by itself an indication for testing.
+- Gynaecological: avoid overtreatment of dysplasia in women yet to complete childbearing; treat fibroids only if symptomatic, intracavitary, or submucosal with infertility/miscarriage; no surgery for asymptomatic uterine anomalies without losses; discuss FGM/C openly.
+- Psychosocial: screen for partner violence, depression, anxiety, PMDD, substance use, financial precarity, migration and language barriers; provide interdisciplinary support.
+- Workplace: personalised risk analysis for lifting, solvents, infections and stress.
+
+[CLINICAL EXPLANATION] Warning signs and when to seek advice in early pregnancy: severe abdominal pain, heavy bleeding, persistent vomiting, fever, dyspnoea, chest pain, reduced fetal movements (later), or any new symptoms while on teratogenic medication. The guideline does not give a specific follow-up interval for healthy women; local protocols apply. For women with prior APS, LMWH and aspirin are continued in pregnancy under specialist care; for women on teratogens, effective contraception until the drug is stopped and washout completed is essential.
+
+10.14 High-yield revision, rapid recall and MCQs
+------------------------------------------------
+
+10.15 Rapid-fire source pearls
+1. PCC is a process, not a single visit.
+2. Almost half of pregnancies are unplanned.
+3. Fertility declines from 30-35; infertility work-up at 12 months (<35 years) or 6 months (>35 years).
+4. Delay pregnancy at least 12 months after bariatric surgery.
+5. Folic acid: 400 micrograms (>=1 month pre-conception); 800 micrograms after bariatric surgery; 5 mg for high-risk groups from 3 months pre-conception to week 12.
+6. Preconceptional folic acid prevents up to 70% of NTDs; flour fortification reduces NTDs by 30-46%.
+7. No safe dose of alcohol; FASD 1-5% of live births.
+8. Caffeine <=200 mg/day.
+9. Live vaccines at least 1 month before conception.
+  10. Do not routinely screen for toxoplasmosis; counsel instead.
+  11. Interpregnancy interval 1-2 years.
+  12. Pre-eclampsia recurrence ~15% (up to 50% if <28 weeks); exclude APS.
+  13. RPL: APS -> aspirin + LMWH; no routine thrombophilia testing; aspirin/heparin alone not for idiopathic RPL.
+  14. FGR recurrence 20-30%: aspirin 100-150 mg before 16 weeks if FMF perfusion screen abnormal.
+  15. Previous preterm birth: cerclage/progesterone only with indication; no pessary.
+
+10.16 Examiner traps
+- Counselling only when contraception stops, or treating PCC as one visit.
+- Wrong folic acid dose (400 micrograms given to a woman on antiepileptics or with prior NTD; or 5 mg continued throughout pregnancy instead of reducing after week 12).
+- Routine thrombophilia testing for RPL.
+- Using a pessary for preterm birth prevention.
+- Undirected iron supplementation without excluding deficiency and anaemia.
+- Giving calcium routinely instead of assessing dietary intake (supplement only if clearly insufficient).
+- Routine toxoplasmosis screening rather than risk-mitigation counselling.
+- Giving live vaccines within 1 month of conception or during pregnancy.
+- Abrupt opioid cessation before conception: causes withdrawal that can endanger pregnancy; optimise methadone/buprenorphine.
+- Using GLP-1 agonists in pregnancy or without contraception.
+- Recommending a ketogenic diet or intermittent fasting around conception (minimum 175 g carbohydrate/day; both not recommended).
+- Attributing all obesity risk to comorbidities.
+- Routine myomectomy or septum resection for asymptomatic findings.
+- Ignoring paternal age, partner violence, mental health, eating disorders and occupational exposures.
+- Assuming a single HbA1c or glucose is enough in high-risk women; arrange early first-trimester testing and OGTT at 24-28 weeks.
+- Missing APS because only one antibody test was done; two tests 12 weeks apart are required.
+
+10.17 Key numbers and doses table
++--------------------------------------------------+--------------------------------------------------------+
+| Item                                             | Value / recommendation                                 |
++--------------------------------------------------+--------------------------------------------------------+
+| Unplanned pregnancies                            | Almost half (LoE IIb, Grade C); morbidity meta-analysis|
+|                                                  | >500,000 pregnancies, LoE IIa                          |
+| Pivot question                                   | "Would you like to get pregnant in the coming year?"   |
+| Fertility decline                                | From age 32; rate 19-26 twice 35-39                    |
+| Miscarriage risk                                 | 12% (25-29); 15% up to 35; 25% up to 39; 51% (40-44)  |
+| Aneuploidy /1000 live births                     | 2.6 (30); 5.6 (35); 15.6 (40); 53.7 (45)               |
+| Paternal age                                     | >40 linked to adverse outcomes                         |
+| Infertility work-up                              | 12 months (<35); 6 months (>35); 80% <40 conceive in 1 yr|
+| Obesity                                          | BMI >30; 10% BMI reduction -> 10% lower GDM, pre-      |
+|                                                  | eclampsia, macrosomia, fetal demise                    |
+| HbA1c screening                                  | <5.7%                                                  |
+| GLP-1 agonists                                   | Contraindicated in pregnancy; need contraception       |
+| Bariatric surgery                                | Delay >=12 months (LoE IIb, Grade B); folic acid 800 mcg|
+| Underweight                                      | BMI <18.5; target >18.5                                |
+| Physical activity                                | WHO >=150 min/week; highest activity lowers GDM 55%    |
+| Folic acid standard                              | 400 mcg/day >=1 month pre-conception; LoE Ia, Grade A  |
+| Folic acid after bariatric                       | 800 mcg/day                                            |
+| Folic acid high-risk                             | 5 mg/day from 3 months preconception to 12 weeks       |
+| Folic acid NTD effect                            | Up to 70% reduction; fortification 30-46%              |
+| Calcium                                          | 1000 mg/day diet; supplement only if insufficient      |
+| Omega-3                                          | >=250 mg/day EPA+DHA; supplement if insufficient       |
+| Vitamin D                                        | 600 IU (15 mcg); 800 IU may be indicated preconceptionally |
+| Iodine                                           | 150 mcg (USA/Canada/Australia); 200 mcg (EFSA);        |
+|                                                  | 200-250 mcg (DACH)                                     |
+| Vegan/vegetarian watch list                      | Folate, B12, iron, DHA, calcium, iodine, zinc          |
+| Ketogenic diet                                   | Not recommended; minimum 175 g carbohydrate/day         |
+| Intermittent fasting                             | Not recommended                                        |
+| Alcohol                                          | No safe threshold; abstinence (Grade A); FASD 1-5%     |
+| Caffeine                                         | <=200 mg/day                                           |
+| Live vaccines                                    | Avoid during pregnancy and >=1 month before conception |
+| Varicella                                        | Immunity or 2 doses >=4 weeks apart                    |
+| Interpregnancy interval                          | 1-2 years; <12 months adverse                          |
+| Pre-eclampsia recurrence                         | ~15%; up to 50% if <28 weeks; later HTN/CHD/stroke 3-4x |
+| GDM recurrence                                   | Up to 48%                                              |
+| FGR recurrence                                   | 20-30%; aspirin 100-150 mg before 16 weeks if abnormal |
+| Preterm birth recurrence                         | ~30%; ~57% after >=2 spontaneous <32 weeks             |
+| RPL definitions                                  | WHO 1977 >=3 consecutive <20 weeks; later 2 losses     |
+| RPL prevalence                                   | 1-3% have 3 losses; up to 5% have 2                    |
+| Balanced translocation in RPL couples            | 2-5%                                                   |
+| APS confirmation                                 | Clinical + two lab tests 12 weeks apart                |
+| Unknown fetal anomaly mixed risk                 | 5-9%                                                   |
+| Consanguinity risk                               | 5-7% child with disability                             |
+| History-indicated cerclage                       | McDonald/Shirodkar reduces preterm birth (Grade A)     |
+| Pessary                                          | Not supported for preterm birth prevention             |
+| Haemoglobinopathy screening                      | CBC, haemoglobin analysis, iron studies in at-risk groups|
++--------------------------------------------------+--------------------------------------------------------+
+
+10.18 Rapid-recall flashcards (source Q&A)
+Q1. How is preconception care defined?
+A. A dynamic, process-oriented approach to improve maternal and neonatal outcomes by reducing risks before conception; ongoing routine gynaecological care, not a single consultation.
+
+Q2. What proportion of pregnancies are unplanned and why does it matter?
+A. Almost half; unplanned pregnancies have higher fetal and maternal morbidity. Interventions need weeks to months to act, so counsel before contraception stops.
+
+Q3. Miscarriage risk by maternal age?
+A. Lowest at 25-29; 12% in this group, 15% up to 35, 25% up to 39, 51% at 40-44.
+
+Q4. Aneuploidy risk per 1000 live births?
+A. 2.6 at 30, 5.6 at 35, 15.6 at 40, 53.7 at 45 years.
+
+Q5. When should infertility evaluation begin?
+A. After 12 months of trying if <35 years; after 6 months if >35. 80% of couples <40 conceive within a year.
+
+Q6. Pregnancy after bariatric surgery?
+A. Delay at least 12 months (fetal malnutrition, postoperative complications); give 800 micrograms folic acid and centre-based interdisciplinary care.
+
+Q7. Folic acid dosing?
+A. >=400 micrograms/day for >=1 month before conception; 800 micrograms after bariatric surgery; 5 mg for prior NTD, relative with NTD, antiepileptics, pre-existing diabetes, BMI >35, MTHFR mutation (3 months before to week 12). NTD risk falls up to 70%.
+
+Q8. Diets to avoid?
+A. Ketogenic diet (keep >=175 g carbohydrate/day) and intermittent fasting. Vegetarian/vegan diets are feasible with attention to folate, B12, iron, DHA, calcium, iodine, zinc.
+
+Q9. Alcohol and caffeine advice?
+A. Alcohol: no safe threshold, complete abstinence (FASD 1-5% of births). Caffeine: <=200 mg/day (EFSA).
+
+Q10. What is the 5A method?
+A. Ask, Advise, Assess readiness, Assist, Arrange follow-up for substance use.
+
+Q11. Vaccination checks before pregnancy?
+A. Measles/rubella (>=1, usually 2 doses) and varicella (immunity or 2 doses >=4 weeks apart); live vaccines avoided during and >=1 month before pregnancy.
+
+Q12. Which infections need special preconception handling?
+A. CMV (serology/hygiene if contact with children <4), Chagas (screen and treat before pregnancy), toxoplasmosis (counselling not screening), Listeria (food avoidance).
+
+Q13. Recurrence risks after previous complications?
+A. Pre-eclampsia ~15% (up to 50% if <28 weeks); GDM up to 48%; FGR 20-30%; preterm birth ~30% (~57% after >=2 <32 weeks).
+
+Q14. Recurrent pregnancy loss work-up?
+A. Parental karyotype (balanced abnormality 2-5%), uterine anatomy, thyroid, PCO, APS (clinical + two lab tests 12 weeks apart). No routine thrombophilia testing; aspirin/heparin only for APS.
+
+Q15. Optimal interpregnancy interval?
+A. 1-2 years; <12 months raises risk of FGR, preterm birth, neonatal morbidity, GDM and uterine rupture after caesarean.
+
+10.19 MCQs (source vignettes)
+1. A woman with epilepsy on valproate plans pregnancy. What folic acid dose is recommended?
+A. 400 micrograms/day  B. 800 micrograms/day  C. 5 mg/day from 3 months before conception to week 12  D. 1 mg/day only in pregnancy
+Answer C. 5 mg is recommended for antiepileptic therapy and other high-risk groups, then reduced to 400-800 micrograms after week 12.
+
+2. How long should pregnancy be delayed after bariatric surgery?
+A. 3 months  B. 6 months  C. At least 12 months  D. 5 years
+Answer C. At least 12 months to avoid fetal malnutrition and postoperative complications.
+
+3. What is the recommended maximum caffeine intake in pregnancy?
+A. 50 mg/day  B. 200 mg/day  C. 500 mg/day  D. No limit
+Answer B. EFSA: 200 mg/day is considered safe.
+
+4. Which is correct about alcohol before and during pregnancy?
+A. Up to 1 unit/day is safe  B. No safe threshold; complete abstinence  C. Wine is safe  D. Safe only in first trimester
+Answer B. There is no safe threshold; FASD occurs in 1-5% of live births.
+
+5. A woman is to be vaccinated with MMR before planned pregnancy. What is the advice?
+A. Give on the day of conception  B. Complete at least 1 month before conception  C. Not possible  D. Give after first trimester
+Answer B. Live vaccines are avoided during and for at least a month before pregnancy.
+
+6. What is the best preconception approach to toxoplasmosis?
+A. Universal serology  B. Risk-mitigation counselling  C. Spiramycin to all  D. Avoid pregnancy
+Answer B. Limited targeted counselling (hygiene, undercooked meat, cat litter), not screening.
+
+7. A woman with two idiopathic first-trimester losses and negative APS testing asks about heparin. Advice?
+A. LMWH is indicated  B. Aspirin and heparin should not be the sole prophylaxis for idiopathic RPL  C. Start warfarin  D. Routine thrombophilia screen then heparin
+Answer B. Aspirin/heparin alone are not recommended for idiopathic RPL; they are indicated in APS.
+
+8. What is the approximate recurrence risk of pre-eclampsia in a subsequent pregnancy?
+A. 1%  B. 15%  C. 60%  D. 90%
+Answer B. About 15%, up to 50% if the first episode occurred before 28 weeks.
+
+9. A woman had FGR in her last pregnancy and an abnormal uterine perfusion screen in the next. What prophylaxis?
+A. Aspirin 100-150 mg before 16 weeks  B. Heparin  C. Pessary  D. Calcium
+Answer A. FMF screening with abnormal perfusion -> aspirin 100-150 mg before 16 weeks (LoE Ia, Grade A).
+
+  10. What is the recommended inter-pregnancy interval?
+A. <6 months  B. 1-2 years  C. 5-7 years  D. No recommendation
+Answer B. An interval of 1-2 years; <12 months is associated with adverse outcomes.
+
+11. Management Flowchart
+==============================================================================
 
 CHART A. The preconception care process (SSGO)
 ```
@@ -631,247 +921,3 @@ CMV hygiene; retinoid contraception
         v
 Treat infections before conception; screen partners where indicated
 ```
-
-13. COMPLICATIONS AND PROGNOSIS
-
-[SOURCE NOTE] Consequences of unplanned or unoptimised pregnancy:
-- Almost half of pregnancies are unplanned; unplanned pregnancies have higher fetal and maternal morbidity (meta-analysis >500,000 pregnancies, LoE IIa).
-- Pre-existing disease can worsen in pregnancy (for example, renal insufficiency) and pregnancy can worsen disease; poor disease control (for example, poorly controlled diabetes) can cause congenital anomalies such as heart defects.
-- Teratogenic drugs (retinoids, antiepileptics, anticoagulants) can cause congenital malformations; isotretinoin requires contraception during treatment.
-- FASD affects 1-5% of live births; alcohol has no safe threshold.
-- Nicotine raises miscarriage, preterm birth, PPROM, low birth weight, placenta praevia, abruption and IUFD.
-- Cocaine causes miscarriage, abruption, preterm birth, FGR and IUFD; opioids cause miscarriage, preterm birth, FGR, stillbirth and NAS.
-- Obesity causes nutritional deficiency, infertility, miscarriage, contraceptive failure, macrosomia, GDM, pre-eclampsia and preterm birth.
-- Underweight causes nutritional deficiency, infertility and miscarriage.
-- Bariatric surgery within 12 months of conception risks fetal malnutrition and postoperative complications.
-- Untreated periodontitis raises preterm birth and FGR risk.
-- Iron deficiency, B12 deficiency, inadequate calcium, omega-3, vitamin D and iodine have adverse maternal and fetal effects.
-- Vitamin A/retinoid excess is teratogenic.
-- High Hb from undirected iron supplementation is linked with low birth weight.
-- GLP-1 agonists are contraindicated in pregnancy.
-- Maternal age is associated with miscarriage and aneuploidy (see Section 07); paternal age >40 with miscarriage, delayed conception, single-gene mutations and low birth weight.
-- Consanguinity carries 5-7% risk of a child with disability.
-
-[SOURCE NOTE] Recurrence and long-term maternal prognosis:
-- Pre-eclampsia recurrence ~15% (up to 50% if <28 weeks); 3-4 fold higher later risk of hypertension, coronary heart disease and stroke.
-- GDM recurrence up to 48%.
-- FGR recurrence 20-30%.
-- Preterm birth recurrence ~30%; ~57% after >=2 spontaneous preterm births <32 weeks.
-- RPL: 1-3% have three losses; up to 5% have two; balanced chromosomal abnormality in 2-5% of couples; APS is treatable with aspirin + LMWH.
-- Unknown fetal anomaly: 5-9% mixed risk.
-- Preterm birth and fetal growth restriction are also linked to periodontitis and infections.
-- [CLINICAL EXPLANATION] Short-term complications include miscarriage, congenital anomaly, preterm birth, FGR, perinatal death, neonatal abstinence and fetal alcohol spectrum disorder. Long-term complications include neurodevelopmental disability after preterm birth or congenital infection, maternal cardiovascular disease after pre-eclampsia, and progression to type 2 diabetes after GDM (the guideline specifically mentions later hypertension, CHD and stroke after pre-eclampsia).
-
-[SOURCE NOTE] Treatment-related complications:
-- Folic acid at 5 mg is recommended only for defined high-risk groups and from 3 months preconception to week 12; continuing high dose indiscriminately is a trap.
-- Calcium supplementation is not routine; supplement only if dietary intake insufficient.
-- Iron should not be given blindly; exclude deficiency and anaemia first.
-- Live vaccines must not be given during pregnancy or within 1 month of conception.
-- Abrupt opioid cessation can cause withdrawal and endanger the pregnancy; avoid abrupt cessation and optimise agonist therapy.
-- Pessaries are not supported for preterm birth prevention; routine thrombophilia testing and aspirin/heparin for idiopathic RPL are not recommended.
-- Routine myomectomy or septum resection for asymptomatic findings is not recommended.
-
-[CLINICAL EXPLANATION] Prognosis with appropriate PCC is favourable for many conditions: age-related fertility decline cannot be reversed, but optimisation of weight, glycaemia, thyroid function, nutrition, immunisation, cessation of substances and medication planning can reduce maternal and fetal morbidity. The guideline stresses that interventions require lead time, so earlier engagement improves outcomes.
-
-14. FOLLOW-UP AND COUNSELLING
-
-[SOURCE NOTE] Follow-up and counselling points in the guideline:
-- PCC is a multi-stage process: evaluate, advise, optimise, initiate interventions early and plan pregnancy intentionally.
-- Revisit at every consultation; measure BMI at every consultation; ask the pivot question and revisit if plans change.
-- Infertility work-up after 12 months if <35 years, after 6 months if >35; 80% of couples <40 conceive within a year.
-- After bariatric surgery, delay pregnancy >=12 months; provide centre-based interdisciplinary care; folic acid 800 micrograms/day.
-- Confirm folic acid dose and timing (400 micrograms from >=1 month before conception; 800 micrograms after bariatric surgery; 5 mg from 3 months before to week 12 for high-risk groups).
-- Recheck HbA1c/glucose, blood pressure and weight; screen for diabetes and thyroid disease as indicated.
-- Vaccination: check measles/rubella and varicella immunity; complete live vaccines at least 1 month before conception; vaccinate against hepatitis B if non-immune.
-- Counsel on infection prevention: CMV hygiene, toxoplasma risk mitigation, Listeria food avoidance, STI screening and treatment, Chagas screening for endemic areas.
-- Counsel on substance use using the 5A method; complete abstinence from alcohol; caffeine <=200 mg/day; optimise opioid agonist therapy before conception.
-- Review chronic disease medicines; ensure teratogens are stopped or effective contraception is in place; GLP-1 agonists require contraception and are contraindicated in pregnancy.
-- After previous complications, plan next-pregnancy surveillance and prophylaxis:
-  * pre-eclampsia: exclude APS; aspirin or FMF screening;
-  * GDM: early first-trimester glucose/HbA1c; OGTT at 24-28 weeks;
-  * RPL: karyotype, uterine anatomy, thyroid, PCO; APS testing with two lab tests 12 weeks apart; no routine thrombophilia;
-  * FGR: FMF screening; aspirin 100-150 mg before 16 weeks if abnormal perfusion;
-  * preterm birth: history-indicated cerclage (McDonald/Shirodkar); vaginal progesterone only with short cervix; no pessary;
-  * late fetal demise: APS and thyroid screening; no general coagulation work-up.
-- Interpregnancy interval: 1-2 years; <12 months is associated with FGR, preterm birth, neonatal morbidity, GDM and uterine rupture after caesarean.
-- Family/genetic: genetic counselling for consanguinity (~5-7% risk) or family history; carrier screening discussion including limitations; haemoglobinopathy screening in at-risk groups; three-generation pedigree or counselling for consanguinity; not by itself an indication for testing.
-- Gynaecological: avoid overtreatment of dysplasia in women yet to complete childbearing; treat fibroids only if symptomatic, intracavitary, or submucosal with infertility/miscarriage; no surgery for asymptomatic uterine anomalies without losses; discuss FGM/C openly.
-- Psychosocial: screen for partner violence, depression, anxiety, PMDD, substance use, financial precarity, migration and language barriers; provide interdisciplinary support.
-- Workplace: personalised risk analysis for lifting, solvents, infections and stress.
-
-[CLINICAL EXPLANATION] Warning signs and when to seek advice in early pregnancy: severe abdominal pain, heavy bleeding, persistent vomiting, fever, dyspnoea, chest pain, reduced fetal movements (later), or any new symptoms while on teratogenic medication. The guideline does not give a specific follow-up interval for healthy women; local protocols apply. For women with prior APS, LMWH and aspirin are continued in pregnancy under specialist care; for women on teratogens, effective contraception until the drug is stopped and washout completed is essential.
-
-15. HIGH-YIELD REVISION
-
-15.1 Rapid-fire source pearls
-1. PCC is a process, not a single visit.
-2. Almost half of pregnancies are unplanned.
-3. Fertility declines from 30-35; infertility work-up at 12 months (<35 years) or 6 months (>35 years).
-4. Delay pregnancy at least 12 months after bariatric surgery.
-5. Folic acid: 400 micrograms (>=1 month pre-conception); 800 micrograms after bariatric surgery; 5 mg for high-risk groups from 3 months pre-conception to week 12.
-6. Preconceptional folic acid prevents up to 70% of NTDs; flour fortification reduces NTDs by 30-46%.
-7. No safe dose of alcohol; FASD 1-5% of live births.
-8. Caffeine <=200 mg/day.
-9. Live vaccines at least 1 month before conception.
-  10. Do not routinely screen for toxoplasmosis; counsel instead.
-  11. Interpregnancy interval 1-2 years.
-  12. Pre-eclampsia recurrence ~15% (up to 50% if <28 weeks); exclude APS.
-  13. RPL: APS -> aspirin + LMWH; no routine thrombophilia testing; aspirin/heparin alone not for idiopathic RPL.
-  14. FGR recurrence 20-30%: aspirin 100-150 mg before 16 weeks if FMF perfusion screen abnormal.
-  15. Previous preterm birth: cerclage/progesterone only with indication; no pessary.
-
-15.2 Examiner traps
-- Counselling only when contraception stops, or treating PCC as one visit.
-- Wrong folic acid dose (400 micrograms given to a woman on antiepileptics or with prior NTD; or 5 mg continued throughout pregnancy instead of reducing after week 12).
-- Routine thrombophilia testing for RPL.
-- Using a pessary for preterm birth prevention.
-- Undirected iron supplementation without excluding deficiency and anaemia.
-- Giving calcium routinely instead of assessing dietary intake (supplement only if clearly insufficient).
-- Routine toxoplasmosis screening rather than risk-mitigation counselling.
-- Giving live vaccines within 1 month of conception or during pregnancy.
-- Abrupt opioid cessation before conception: causes withdrawal that can endanger pregnancy; optimise methadone/buprenorphine.
-- Using GLP-1 agonists in pregnancy or without contraception.
-- Recommending a ketogenic diet or intermittent fasting around conception (minimum 175 g carbohydrate/day; both not recommended).
-- Attributing all obesity risk to comorbidities.
-- Routine myomectomy or septum resection for asymptomatic findings.
-- Ignoring paternal age, partner violence, mental health, eating disorders and occupational exposures.
-- Assuming a single HbA1c or glucose is enough in high-risk women; arrange early first-trimester testing and OGTT at 24-28 weeks.
-- Missing APS because only one antibody test was done; two tests 12 weeks apart are required.
-
-15.3 Key numbers and doses table
-+--------------------------------------------------+--------------------------------------------------------+
-| Item                                             | Value / recommendation                                 |
-+--------------------------------------------------+--------------------------------------------------------+
-| Unplanned pregnancies                            | Almost half (LoE IIb, Grade C); morbidity meta-analysis|
-|                                                  | >500,000 pregnancies, LoE IIa                          |
-| Pivot question                                   | "Would you like to get pregnant in the coming year?"   |
-| Fertility decline                                | From age 32; rate 19-26 twice 35-39                    |
-| Miscarriage risk                                 | 12% (25-29); 15% up to 35; 25% up to 39; 51% (40-44)  |
-| Aneuploidy /1000 live births                     | 2.6 (30); 5.6 (35); 15.6 (40); 53.7 (45)               |
-| Paternal age                                     | >40 linked to adverse outcomes                         |
-| Infertility work-up                              | 12 months (<35); 6 months (>35); 80% <40 conceive in 1 yr|
-| Obesity                                          | BMI >30; 10% BMI reduction -> 10% lower GDM, pre-      |
-|                                                  | eclampsia, macrosomia, fetal demise                    |
-| HbA1c screening                                  | <5.7%                                                  |
-| GLP-1 agonists                                   | Contraindicated in pregnancy; need contraception       |
-| Bariatric surgery                                | Delay >=12 months (LoE IIb, Grade B); folic acid 800 mcg|
-| Underweight                                      | BMI <18.5; target >18.5                                |
-| Physical activity                                | WHO >=150 min/week; highest activity lowers GDM 55%    |
-| Folic acid standard                              | 400 mcg/day >=1 month pre-conception; LoE Ia, Grade A  |
-| Folic acid after bariatric                       | 800 mcg/day                                            |
-| Folic acid high-risk                             | 5 mg/day from 3 months preconception to 12 weeks       |
-| Folic acid NTD effect                            | Up to 70% reduction; fortification 30-46%              |
-| Calcium                                          | 1000 mg/day diet; supplement only if insufficient      |
-| Omega-3                                          | >=250 mg/day EPA+DHA; supplement if insufficient       |
-| Vitamin D                                        | 600 IU (15 mcg); 800 IU may be indicated preconceptionally |
-| Iodine                                           | 150 mcg (USA/Canada/Australia); 200 mcg (EFSA);        |
-|                                                  | 200-250 mcg (DACH)                                     |
-| Vegan/vegetarian watch list                      | Folate, B12, iron, DHA, calcium, iodine, zinc          |
-| Ketogenic diet                                   | Not recommended; minimum 175 g carbohydrate/day         |
-| Intermittent fasting                             | Not recommended                                        |
-| Alcohol                                          | No safe threshold; abstinence (Grade A); FASD 1-5%     |
-| Caffeine                                         | <=200 mg/day                                           |
-| Live vaccines                                    | Avoid during pregnancy and >=1 month before conception |
-| Varicella                                        | Immunity or 2 doses >=4 weeks apart                    |
-| Interpregnancy interval                          | 1-2 years; <12 months adverse                          |
-| Pre-eclampsia recurrence                         | ~15%; up to 50% if <28 weeks; later HTN/CHD/stroke 3-4x |
-| GDM recurrence                                   | Up to 48%                                              |
-| FGR recurrence                                   | 20-30%; aspirin 100-150 mg before 16 weeks if abnormal |
-| Preterm birth recurrence                         | ~30%; ~57% after >=2 spontaneous <32 weeks             |
-| RPL definitions                                  | WHO 1977 >=3 consecutive <20 weeks; later 2 losses     |
-| RPL prevalence                                   | 1-3% have 3 losses; up to 5% have 2                    |
-| Balanced translocation in RPL couples            | 2-5%                                                   |
-| APS confirmation                                 | Clinical + two lab tests 12 weeks apart                |
-| Unknown fetal anomaly mixed risk                 | 5-9%                                                   |
-| Consanguinity risk                               | 5-7% child with disability                             |
-| History-indicated cerclage                       | McDonald/Shirodkar reduces preterm birth (Grade A)     |
-| Pessary                                          | Not supported for preterm birth prevention             |
-| Haemoglobinopathy screening                      | CBC, haemoglobin analysis, iron studies in at-risk groups|
-+--------------------------------------------------+--------------------------------------------------------+
-
-15.4 Rapid-recall flashcards (source Q&A)
-Q1. How is preconception care defined?
-A. A dynamic, process-oriented approach to improve maternal and neonatal outcomes by reducing risks before conception; ongoing routine gynaecological care, not a single consultation.
-
-Q2. What proportion of pregnancies are unplanned and why does it matter?
-A. Almost half; unplanned pregnancies have higher fetal and maternal morbidity. Interventions need weeks to months to act, so counsel before contraception stops.
-
-Q3. Miscarriage risk by maternal age?
-A. Lowest at 25-29; 12% in this group, 15% up to 35, 25% up to 39, 51% at 40-44.
-
-Q4. Aneuploidy risk per 1000 live births?
-A. 2.6 at 30, 5.6 at 35, 15.6 at 40, 53.7 at 45 years.
-
-Q5. When should infertility evaluation begin?
-A. After 12 months of trying if <35 years; after 6 months if >35. 80% of couples <40 conceive within a year.
-
-Q6. Pregnancy after bariatric surgery?
-A. Delay at least 12 months (fetal malnutrition, postoperative complications); give 800 micrograms folic acid and centre-based interdisciplinary care.
-
-Q7. Folic acid dosing?
-A. >=400 micrograms/day for >=1 month before conception; 800 micrograms after bariatric surgery; 5 mg for prior NTD, relative with NTD, antiepileptics, pre-existing diabetes, BMI >35, MTHFR mutation (3 months before to week 12). NTD risk falls up to 70%.
-
-Q8. Diets to avoid?
-A. Ketogenic diet (keep >=175 g carbohydrate/day) and intermittent fasting. Vegetarian/vegan diets are feasible with attention to folate, B12, iron, DHA, calcium, iodine, zinc.
-
-Q9. Alcohol and caffeine advice?
-A. Alcohol: no safe threshold, complete abstinence (FASD 1-5% of births). Caffeine: <=200 mg/day (EFSA).
-
-Q10. What is the 5A method?
-A. Ask, Advise, Assess readiness, Assist, Arrange follow-up for substance use.
-
-Q11. Vaccination checks before pregnancy?
-A. Measles/rubella (>=1, usually 2 doses) and varicella (immunity or 2 doses >=4 weeks apart); live vaccines avoided during and >=1 month before pregnancy.
-
-Q12. Which infections need special preconception handling?
-A. CMV (serology/hygiene if contact with children <4), Chagas (screen and treat before pregnancy), toxoplasmosis (counselling not screening), Listeria (food avoidance).
-
-Q13. Recurrence risks after previous complications?
-A. Pre-eclampsia ~15% (up to 50% if <28 weeks); GDM up to 48%; FGR 20-30%; preterm birth ~30% (~57% after >=2 <32 weeks).
-
-Q14. Recurrent pregnancy loss work-up?
-A. Parental karyotype (balanced abnormality 2-5%), uterine anatomy, thyroid, PCO, APS (clinical + two lab tests 12 weeks apart). No routine thrombophilia testing; aspirin/heparin only for APS.
-
-Q15. Optimal interpregnancy interval?
-A. 1-2 years; <12 months raises risk of FGR, preterm birth, neonatal morbidity, GDM and uterine rupture after caesarean.
-
-15.5 MCQs (source vignettes)
-1. A woman with epilepsy on valproate plans pregnancy. What folic acid dose is recommended?
-A. 400 micrograms/day  B. 800 micrograms/day  C. 5 mg/day from 3 months before conception to week 12  D. 1 mg/day only in pregnancy
-Answer C. 5 mg is recommended for antiepileptic therapy and other high-risk groups, then reduced to 400-800 micrograms after week 12.
-
-2. How long should pregnancy be delayed after bariatric surgery?
-A. 3 months  B. 6 months  C. At least 12 months  D. 5 years
-Answer C. At least 12 months to avoid fetal malnutrition and postoperative complications.
-
-3. What is the recommended maximum caffeine intake in pregnancy?
-A. 50 mg/day  B. 200 mg/day  C. 500 mg/day  D. No limit
-Answer B. EFSA: 200 mg/day is considered safe.
-
-4. Which is correct about alcohol before and during pregnancy?
-A. Up to 1 unit/day is safe  B. No safe threshold; complete abstinence  C. Wine is safe  D. Safe only in first trimester
-Answer B. There is no safe threshold; FASD occurs in 1-5% of live births.
-
-5. A woman is to be vaccinated with MMR before planned pregnancy. What is the advice?
-A. Give on the day of conception  B. Complete at least 1 month before conception  C. Not possible  D. Give after first trimester
-Answer B. Live vaccines are avoided during and for at least a month before pregnancy.
-
-6. What is the best preconception approach to toxoplasmosis?
-A. Universal serology  B. Risk-mitigation counselling  C. Spiramycin to all  D. Avoid pregnancy
-Answer B. Limited targeted counselling (hygiene, undercooked meat, cat litter), not screening.
-
-7. A woman with two idiopathic first-trimester losses and negative APS testing asks about heparin. Advice?
-A. LMWH is indicated  B. Aspirin and heparin should not be the sole prophylaxis for idiopathic RPL  C. Start warfarin  D. Routine thrombophilia screen then heparin
-Answer B. Aspirin/heparin alone are not recommended for idiopathic RPL; they are indicated in APS.
-
-8. What is the approximate recurrence risk of pre-eclampsia in a subsequent pregnancy?
-A. 1%  B. 15%  C. 60%  D. 90%
-Answer B. About 15%, up to 50% if the first episode occurred before 28 weeks.
-
-9. A woman had FGR in her last pregnancy and an abnormal uterine perfusion screen in the next. What prophylaxis?
-A. Aspirin 100-150 mg before 16 weeks  B. Heparin  C. Pessary  D. Calcium
-Answer A. FMF screening with abnormal perfusion -> aspirin 100-150 mg before 16 weeks (LoE Ia, Grade A).
-
-  10. What is the recommended inter-pregnancy interval?
-A. <6 months  B. 1-2 years  C. 5-7 years  D. No recommendation
-Answer B. An interval of 1-2 years; <12 months is associated with adverse outcomes.

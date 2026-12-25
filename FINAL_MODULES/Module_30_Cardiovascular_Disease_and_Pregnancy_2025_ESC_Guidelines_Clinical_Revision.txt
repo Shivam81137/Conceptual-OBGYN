@@ -5,8 +5,9 @@ Module ID: pg-mod-30-cardiovascular-disease-pregnancy-esc-2025
 Weightage: Very High Yield
 
 ================================================================================
-01. TOPIC / INTRODUCTION
-================================================================================
+
+01. Topic / Clinical Overview
+==============================================================================
 
 Cardiovascular disease (CVD) in pregnancy is a broad clinical field spanning
 congenital heart disease (CHD), cardiomyopathies, pulmonary hypertension (PAH),
@@ -76,9 +77,39 @@ facts preserved from the source material; [CLINICAL EXPLANATION] marks added est
 explanatory prose; [CURRENT GUIDELINE] denotes the source-attributed guideline
 without implying independent re-verification.
 
-================================================================================
-02. DEFINITION
-================================================================================
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy. (Eur Heart J, 2025). Europe PMC PMID 40878294; DOI 10.1093/eurheartj/ehaf193. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A40878294&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+Items not independently verified in this pass (pending):
+- Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 Cardiovascular disease in pregnancy [CLINICAL EXPLANATION]
 CVD in pregnancy encompasses any pre-existing or newly diagnosed structural,
@@ -98,10 +129,10 @@ pre-pregnancy, during pregnancy and postpartum (class I, level C).
 
 mWHO 2.0 classification [SOURCE NOTE]
 A refined and expanded version of the modified WHO risk classification using
-five groups — I, II, II-III, III and IV — that estimates maternal mortality
+five groups - I, II, II-III, III and IV - that estimates maternal mortality
 and morbidity risk and is individualised with CARPREG II-derived modifiers.
 The classification informs Pregnancy Heart Team involvement and the location of
-delivery (Section 07).
+delivery (Section 8).
 
 Class IV in 2025 [SOURCE NOTE]
 Class IV denotes extremely high maternal risk (examples: EF <30% or NYHA
@@ -139,7 +170,7 @@ Thresholds and time criteria [SOURCE NOTE]
 - LV impairment cut-offs: EF <30% (class IV); EF 30-45% (class III); mild
   impairment EF >45% (class II); DCM/NDLVC with EF >45% (class II-III).
 - Aortic surgery thresholds before pregnancy: Marfan root >45 mm; LDS/nsHTAD
-  >=45 mm; BAV >=50 mm; no P/LP variant >=50 mm (Section 11).
+  >=45 mm; BAV >=50 mm; no P/LP variant >=50 mm (Section 10).
 - Delivery timing: no routine induction before 39 weeks in stable CVD; planned
   delivery around 39 weeks if on therapeutic low-molecular-weight heparin
   (LMWH).
@@ -147,9 +178,8 @@ Thresholds and time criteria [SOURCE NOTE]
   therapeutic LMWH or adjusted-dose intravenous unfractionated heparin (UFH) at
   36 weeks or 2 weeks before planned delivery.
 
-================================================================================
-03. INCIDENCE
-================================================================================
+03. Incidence
+==============================================================================
 
 Overall incidence of cardiovascular disease in pregnancy is not provided in the
 source material; no global or population incidence is quoted [SOURCE NOTE].
@@ -157,7 +187,7 @@ The source material does provide incidence for specific high-risk aortic events:
 
 Aortic and arterial dissection in pregnancy [SOURCE NOTE]
 - Acute arterial dissection: 5.5 per 100,000 live births.
-- Timing: antenatal 15%, intrapartum 23%, postpartum 62% — most occur
+- Timing: antenatal 15%, intrapartum 23%, postpartum 62% - most occur
   postpartum.
 - Vessel distribution: coronary artery 38.2%, vertebral artery 22.9%, aorta
   19.8%.
@@ -174,11 +204,10 @@ key clinical message: risk does not end at delivery. The high event rates in
 Marfan syndrome and HTAD underpin the recommendation for pre-pregnancy aortic
 imaging and prophylactic surgery above threshold. Incidence (new events in a
 defined period or population) must not be confused with prevalence (existing
-disease burden) — see Section 04.
+disease burden) - see Section 4.
 
-================================================================================
-04. PREVALENCE
-================================================================================
+04. Prevalence
+==============================================================================
 
 The source material for Module 30 does not give an overall prevalence of
 cardiovascular disease in pregnancy, nor prevalence by region, age group or
@@ -206,9 +235,8 @@ single population prevalence. Any future update should verify current
 epidemiological figures against the full 2025 ESC guideline and registry
 sources; that verification is pending for this source material-derived rebuild.
 
-================================================================================
-05. RISK FACTORS
-================================================================================
+05. Risk Factors
+==============================================================================
 
 Risk in this guideline is predominantly lesion-driven and individualised using
 the CARPREG II modifiers [SOURCE NOTE].
@@ -266,7 +294,7 @@ D. Modifiable and care-related factors [SOURCE NOTE / CLINICAL EXPLANATION]
   factors; the ESC guideline also emphasises healthy lifestyle after APOs
   [CLINICAL EXPLANATION].
 - Medication safety: ACE inhibitors, ARBs, ARNI, MRAs, ivabradine and SGLT2
-  inhibitors are not recommended in pregnancy (Section 11).
+  inhibitors are not recommended in pregnancy (Section 10).
 
 E. Protective / modifying factors [SOURCE NOTE / CLINICAL EXPLANATION]
 - Management by a Pregnancy Heart Team for class II-III and above (class I, C).
@@ -286,9 +314,8 @@ dysfunction, outflow obstruction, PAH), increasing thromboembolic risk
 dissection risk (aortopathy, hypertension) during the haemodynamic load of
 pregnancy and the postpartum fluid shifts [CLINICAL EXPLANATION].
 
-================================================================================
-06. PATHOPHYSIOLOGY
-================================================================================
+06. Pathophysiology
+==============================================================================
 
 General pregnancy adaptation [CLINICAL EXPLANATION]
 Pregnancy induces sustained increases in plasma volume, cardiac output and
@@ -383,11 +410,129 @@ Specific mechanisms by lesion [SOURCE NOTE / CLINICAL EXPLANATION]
   prompts interruption of breastfeeding for 24 h after IV administration (class
   IIa) [SOURCE NOTE].
 
-================================================================================
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-================================================================================
+07. Clinical Features
+==============================================================================
 
-7.1 mWHO 2.0 classification (five classes) [SOURCE NOTE]
+Presentation is lesion dependent; the following integrates the conditions
+listed in the 2025 guideline [SOURCE NOTE / CLINICAL EXPLANATION].
+
+Symptoms
+- Heart failure/decompensation: progressive dyspnoea, orthopnoea, paroxysmal
+  nocturnal dyspnoea, fatigue, ankle oedema, cough; symptoms may be attributed
+  to normal pregnancy and missed.
+- Arrhythmia: palpitations, skipped beats, presyncope, syncope, chest
+  discomfort; sustained VT or LQTS/CPVT-related events can be life-threatening.
+- Obstruction (severe MS, severe AS, HCM with LVOTO): exertional dyspnoea,
+  angina, syncope or presyncope, especially with tachycardia or reduced
+  preload.
+- Pulmonary hypertension: progressive dyspnoea, fatigue, syncope, chest pain,
+  cyanosis; deterioration may be abrupt peripartum.
+- Aortopathy/dissection: sudden severe tearing chest/back pain, syncope,
+  limb/neurological symptoms; dissection occurs mostly postpartum (62%).
+- CAD/SCAD: chest pain, troponin rise, arrhythmia or sudden collapse.
+- Cyanosis/ Fontan: worsening cyanosis, fatigue, exertional intolerance,
+  oedema, arrhythmia.
+- Mechanical valve: symptoms of valve thrombosis or embolism (dyspnoea, embolic
+  events) or bleeding from anticoagulation.
+
+Signs
+- Tachycardia, tachypnoea, crackles/pulmonary oedema, raised jugular venous
+  pressure, hepatomegaly, oedema, oxygen desaturation, cyanosis.
+- Murmurs (stenotic/regurgitant valves, outflow obstruction), displaced apex,
+  irregular pulse.
+- Hypertension and BP lability.
+- Signs of fetal compromise: fetal growth restriction or non-reassuring fetal
+  status.
+
+Red flags requiring urgent cardiac assessment [CLINICAL EXPLANATION]
+Severe or new dyspnoea, chest pain, syncope, haemoptysis, arrhythmia,
+hypoxia/cyanosis, signs of HF or shock, sudden severe back pain, neurological
+deficit or suspected dissection, and any concern for valve thrombosis or
+anticoagulation failure.
+
+Differential presentation [CLINICAL EXPLANATION]
+Normal pregnancy symptoms (dyspnoea, fatigue, mild oedema, palpitations) can
+mimic heart disease; PE, pre-eclampsia, peripartum cardiomyopathy, acute
+coronary syndrome/SCAD, aortic dissection and sepsis must be considered in the
+appropriate context.
+
+08. Diagnosis
+==============================================================================
+
+Diagnostic principles [SOURCE NOTE / CLINICAL EXPLANATION]
+Diagnosis starts with risk identification (known CVD or symptoms) and early
+risk classification, followed by targeted cardiovascular investigation. Every
+woman with CVD of childbearing age should have risk assessment using mWHO 2.0
+(class I, C). BNP/NT-proBNP should be considered before pregnancy in women with
+HF of any aetiology and monitored during pregnancy (class IIa, B).
+
+Structured approach
+A. Clinical suspicion and screening
+- Preconception: all women with known or suspected CVD should be assessed; use
+  mWHO 2.0 and CARPREG II modifiers. Genetic counselling before pregnancy for
+  inherited CVD (class I, C).
+- Antenatal: symptoms or signs of HF, arrhythmia, chest pain, syncope,
+  cyanosis, hypertension, murmur or fetal growth restriction should prompt
+  cardiac evaluation.
+- Screening is not a single test; it is a structured risk assessment and
+  targeted investigation. Peaks of risk are peripartum and postpartum
+  [CLINICAL EXPLANATION].
+
+B. History
+- Lesion known/unknown, prior surgery/interventions, prior cardiac events,
+  arrhythmia, thrombosis, SCAD, PPCM, APO requiring hospitalisation,
+  cardiotoxic cancer therapy, smoking, family history, genetic diagnosis,
+  current medications, functional class (NYHA), exercise tolerance and
+  symptoms.
+
+C. Examination
+- Vital signs, oxygen saturation, cardiovascular and respiratory examination,
+  BP in both arms where dissection suspected, fundal height/fetal growth,
+  signs of HF.
+
+D. Diagnostic tests and criteria
+- 12-lead ECG and transthoracic echocardiography (TTE) are first-line for
+  unexplained or new cardiovascular signs (TTE class I, C).
+- BNP/NT-proBNP for HF diagnosis/monitoring (class IIa, B).
+- Cardiac magnetic resonance (CMR) without gadolinium if other tests are
+  insufficient (class IIa).
+- Right-heart catheterisation if PAH diagnosis is uncertain (class IIa).
+- Genetic testing for inherited cardiomyopathy/aortopathy/arrhythmia as part
+  of specialist assessment (e.g., PPCM genetic counselling and testing class
+  IIa; genetic counselling before pregnancy for inherited CVD class I, C).
+- Aortic imaging (CT or CMR) of the entire aorta before pregnancy in aortopathy
+  [SOURCE NOTE].
+- Fetal assessment: fetal growth surveillance especially with continued
+  beta-blockers; fetal echocardiography where indicated in CHD (standard
+  obstetric practice) [CLINICAL EXPLANATION].
+
+E. Diagnostic pitfalls [SOURCE NOTE / CLINICAL EXPLANATION]
+- Treating mWHO IV as an absolute contraindication rather than a trigger for
+  expert counselling and shared decision-making (2025 change).
+- Quoting only the older mWHO four-class system or omitting CARPREG II
+  modifiers.
+- Classifying uncomplicated mechanical valve as low risk - it is class III
+  requiring expert centre care.
+- Forgetting that PAH, EF <30%, Eisenmenger and vascular EDS are class IV.
+- Ignoring postpartum deterioration (most dissections occur postpartum) and
+  attributing symptoms to normality.
+- Failing to image the entire aorta before pregnancy in aortopathy.
+- Using combined oral contraceptives in high-risk lesions (see Section 10).
+- Withholding cardiac arrest drugs for fear of teratogenicity (Section 10).
+- Failing to consider postpartum deterioration when symptoms persist after
+  discharge.
+
+Diagnostic approach summary
+Preconception/early pregnancy: risk classify with mWHO 2.0 + CARPREG II ->
+Pregnancy Heart Team if class II-III or above -> baseline TTE/BNP as indicated,
+aortic imaging if aortopathy -> plan surveillance and delivery. New symptoms:
+ECG + TTE, BNP, targeted tests (CMR, CT, Holter, catheterisation) -> treat and
+escalate.
+
+08.5 Classification, grading and staging
+----------------------------------------
+
+08.1 mWHO 2.0 classification (five classes) [SOURCE NOTE]
 
     +-----------+-----------------------------+-----------------------------------------------+
     | Class     | Risk                        | Conditions / examples                         |
@@ -449,7 +594,7 @@ Key distinctions within mWHO 2.0 [SOURCE NOTE]
   moderate-severe dysfunction and HCM with severe symptomatic LVOTO are
   class IV.
 
-7.2 CARPREG II-derived modifiers [SOURCE NOTE]
+08.2 CARPREG II-derived modifiers [SOURCE NOTE]
 
     +------------+------------------------------------------------------------------+
     | Points     | Modifier                                                         |
@@ -466,7 +611,7 @@ Key distinctions within mWHO 2.0 [SOURCE NOTE]
 Other modifiers raising risk [SOURCE NOTE]: prior SCAD, prior ischaemic event,
 prior APO requiring hospitalisation, prior cardiotoxic cancer therapy.
 
-7.3 Pregnancy Heart Team involvement and delivery location by mWHO 2.0 class
+08.3 Pregnancy Heart Team involvement and delivery location by mWHO 2.0 class
 [SOURCE NOTE]
 
     +-----------+----------------------------+-----------------------------------------------+
@@ -486,11 +631,11 @@ Rule: women with CVD of mWHO 2.0 class II-III or above should be managed by a
 Pregnancy Heart Team pre-pregnancy, in pregnancy and postpartum (class I, level
 C) [SOURCE NOTE].
 
-7.4 Other clinically relevant categorisation in the guideline [SOURCE NOTE]
+08.4 Other clinically relevant categorisation in the guideline [SOURCE NOTE]
 - Aortic disease categories by threshold and syndrome: Marfan syndrome, LDS
   (TGFBR1/TGFBR2), non-syndromic HTAD (MYH11, ACTA2, PRKG1, MYLK), BAV, no
   P/LP variant, and vascular EDS.
-- Mechanical valve thrombosis risk: high-risk features listed in Section 05.
+- Mechanical valve thrombosis risk: high-risk features listed in Section 5.
 - CAD/ACS category: atherosclerotic CAD versus SCAD, with chest pain
   triggering exclusion of PE, ACS including SCAD and acute aortic syndrome.
 - APO category: adverse pregnancy outcomes as cardiometabolic risk markers.
@@ -499,130 +644,8 @@ Do not mix mWHO 2.0 (2025 ESC, five groups) with older four-class mWHO or with
 other models (for example CARPREG II or ZAHARA) when quoting risk; specify which
 system is being used [SOURCE NOTE / CLINICAL EXPLANATION].
 
-================================================================================
-08. CLINICAL FEATURES
-================================================================================
-
-Presentation is lesion dependent; the following integrates the conditions
-listed in the 2025 guideline [SOURCE NOTE / CLINICAL EXPLANATION].
-
-Symptoms
-- Heart failure/decompensation: progressive dyspnoea, orthopnoea, paroxysmal
-  nocturnal dyspnoea, fatigue, ankle oedema, cough; symptoms may be attributed
-  to normal pregnancy and missed.
-- Arrhythmia: palpitations, skipped beats, presyncope, syncope, chest
-  discomfort; sustained VT or LQTS/CPVT-related events can be life-threatening.
-- Obstruction (severe MS, severe AS, HCM with LVOTO): exertional dyspnoea,
-  angina, syncope or presyncope, especially with tachycardia or reduced
-  preload.
-- Pulmonary hypertension: progressive dyspnoea, fatigue, syncope, chest pain,
-  cyanosis; deterioration may be abrupt peripartum.
-- Aortopathy/dissection: sudden severe tearing chest/back pain, syncope,
-  limb/neurological symptoms; dissection occurs mostly postpartum (62%).
-- CAD/SCAD: chest pain, troponin rise, arrhythmia or sudden collapse.
-- Cyanosis/ Fontan: worsening cyanosis, fatigue, exertional intolerance,
-  oedema, arrhythmia.
-- Mechanical valve: symptoms of valve thrombosis or embolism (dyspnoea, embolic
-  events) or bleeding from anticoagulation.
-
-Signs
-- Tachycardia, tachypnoea, crackles/pulmonary oedema, raised jugular venous
-  pressure, hepatomegaly, oedema, oxygen desaturation, cyanosis.
-- Murmurs (stenotic/regurgitant valves, outflow obstruction), displaced apex,
-  irregular pulse.
-- Hypertension and BP lability.
-- Signs of fetal compromise: fetal growth restriction or non-reassuring fetal
-  status.
-
-Red flags requiring urgent cardiac assessment [CLINICAL EXPLANATION]
-Severe or new dyspnoea, chest pain, syncope, haemoptysis, arrhythmia,
-hypoxia/cyanosis, signs of HF or shock, sudden severe back pain, neurological
-deficit or suspected dissection, and any concern for valve thrombosis or
-anticoagulation failure.
-
-Differential presentation [CLINICAL EXPLANATION]
-Normal pregnancy symptoms (dyspnoea, fatigue, mild oedema, palpitations) can
-mimic heart disease; PE, pre-eclampsia, peripartum cardiomyopathy, acute
-coronary syndrome/SCAD, aortic dissection and sepsis must be considered in the
-appropriate context.
-
-================================================================================
-09. DIAGNOSIS
-================================================================================
-
-Diagnostic principles [SOURCE NOTE / CLINICAL EXPLANATION]
-Diagnosis starts with risk identification (known CVD or symptoms) and early
-risk classification, followed by targeted cardiovascular investigation. Every
-woman with CVD of childbearing age should have risk assessment using mWHO 2.0
-(class I, C). BNP/NT-proBNP should be considered before pregnancy in women with
-HF of any aetiology and monitored during pregnancy (class IIa, B).
-
-Structured approach
-A. Clinical suspicion and screening
-- Preconception: all women with known or suspected CVD should be assessed; use
-  mWHO 2.0 and CARPREG II modifiers. Genetic counselling before pregnancy for
-  inherited CVD (class I, C).
-- Antenatal: symptoms or signs of HF, arrhythmia, chest pain, syncope,
-  cyanosis, hypertension, murmur or fetal growth restriction should prompt
-  cardiac evaluation.
-- Screening is not a single test; it is a structured risk assessment and
-  targeted investigation. Peaks of risk are peripartum and postpartum
-  [CLINICAL EXPLANATION].
-
-B. History
-- Lesion known/unknown, prior surgery/interventions, prior cardiac events,
-  arrhythmia, thrombosis, SCAD, PPCM, APO requiring hospitalisation,
-  cardiotoxic cancer therapy, smoking, family history, genetic diagnosis,
-  current medications, functional class (NYHA), exercise tolerance and
-  symptoms.
-
-C. Examination
-- Vital signs, oxygen saturation, cardiovascular and respiratory examination,
-  BP in both arms where dissection suspected, fundal height/fetal growth,
-  signs of HF.
-
-D. Diagnostic tests and criteria
-- 12-lead ECG and transthoracic echocardiography (TTE) are first-line for
-  unexplained or new cardiovascular signs (TTE class I, C).
-- BNP/NT-proBNP for HF diagnosis/monitoring (class IIa, B).
-- Cardiac magnetic resonance (CMR) without gadolinium if other tests are
-  insufficient (class IIa).
-- Right-heart catheterisation if PAH diagnosis is uncertain (class IIa).
-- Genetic testing for inherited cardiomyopathy/aortopathy/arrhythmia as part
-  of specialist assessment (e.g., PPCM genetic counselling and testing class
-  IIa; genetic counselling before pregnancy for inherited CVD class I, C).
-- Aortic imaging (CT or CMR) of the entire aorta before pregnancy in aortopathy
-  [SOURCE NOTE].
-- Fetal assessment: fetal growth surveillance especially with continued
-  beta-blockers; fetal echocardiography where indicated in CHD (standard
-  obstetric practice) [CLINICAL EXPLANATION].
-
-E. Diagnostic pitfalls [SOURCE NOTE / CLINICAL EXPLANATION]
-- Treating mWHO IV as an absolute contraindication rather than a trigger for
-  expert counselling and shared decision-making (2025 change).
-- Quoting only the older mWHO four-class system or omitting CARPREG II
-  modifiers.
-- Classifying uncomplicated mechanical valve as low risk — it is class III
-  requiring expert centre care.
-- Forgetting that PAH, EF <30%, Eisenmenger and vascular EDS are class IV.
-- Ignoring postpartum deterioration (most dissections occur postpartum) and
-  attributing symptoms to normality.
-- Failing to image the entire aorta before pregnancy in aortopathy.
-- Using combined oral contraceptives in high-risk lesions (see Section 11).
-- Withholding cardiac arrest drugs for fear of teratogenicity (Section 11).
-- Failing to consider postpartum deterioration when symptoms persist after
-  discharge.
-
-Diagnostic approach summary
-Preconception/early pregnancy: risk classify with mWHO 2.0 + CARPREG II ->
-Pregnancy Heart Team if class II-III or above -> baseline TTE/BNP as indicated,
-aortic imaging if aortopathy -> plan surveillance and delivery. New symptoms:
-ECG + TTE, BNP, targeted tests (CMR, CT, Holter, catheterisation) -> treat and
-escalate.
-
-================================================================================
-10. LABORATORY / INVESTIGATIONS
-================================================================================
+09. Laboratory Investigations
+==============================================================================
 
 A. Initial / first-line
 1. Electrocardiogram (ECG): arrhythmia, conduction, QT, ischaemia; part of
@@ -732,11 +755,10 @@ Investigation summary table [SOURCE NOTE]
     | Aorta imaging            | Entire aorta before pregnancy (CT/CMR)            |
     +--------------------------+---------------------------------------------------+
 
-================================================================================
-11. MANAGEMENT
-================================================================================
+10. Management
+==============================================================================
 
-11.1 Organisation of care: Pregnancy Heart Team [SOURCE NOTE]
+10.1 Organisation of care: Pregnancy Heart Team [SOURCE NOTE]
 - Every woman with CVD of childbearing age should have risk assessment with
   mWHO 2.0 (class I, C).
 - Women with class II-III and above should be managed by a Pregnancy Heart
@@ -749,7 +771,7 @@ Investigation summary table [SOURCE NOTE]
   also requires counselling and shared decision about termination.
 - Individualise using CARPREG II modifiers.
 
-11.2 Preconception counselling and pregnancy decisions [SOURCE NOTE]
+10.2 Preconception counselling and pregnancy decisions [SOURCE NOTE]
 - Pre-pregnancy counselling and risk stratification for all women with known
   CVD; document the plan.
 - Class IV: Pregnancy Heart Team discussion of high maternal and fetal risk,
@@ -766,7 +788,7 @@ Investigation summary table [SOURCE NOTE]
   treat severe symptomatic valve disease; stop teratogenic drugs and switch to
   pregnancy-compatible therapy; control BP.
 
-11.3 Contraception [SOURCE NOTE]
+10.3 Contraception [SOURCE NOTE]
 - Counselling should start from menarche in girls and women with CVD.
 - Individualised contraception advice for women at mWHO II and above or those
   at risk, including emergency contraception (class I, C).
@@ -798,7 +820,7 @@ Investigation summary table [SOURCE NOTE]
     | Emergency                   | Ulipristal / LNG <72 h; copper IUD <120 h     |
     +-----------------------------+-----------------------------------------------+
 
-11.4 Assisted reproductive technology (ART) and genetics [SOURCE NOTE]
+10.4 Assisted reproductive technology (ART) and genetics [SOURCE NOTE]
 - Single embryo transfer is recommended in women with CVD (class I, C).
 - Avoid fertility treatment in mWHO class IV.
 - Natural-cycle IVF may be considered.
@@ -809,7 +831,7 @@ Investigation summary table [SOURCE NOTE]
 - Prenatal options: PGD (embryo transfer success 25-30%); CVS (fetal loss
   0.2%); amniocentesis after 15 weeks (loss 0.1%).
 
-11.5 Cardiomyopathies and arrhythmia syndromes [SOURCE NOTE]
+10.5 Cardiomyopathies and arrhythmia syndromes [SOURCE NOTE]
 General
 - Surveillance by ECG, echocardiogram and Holter according to risk (class I,
   C).
@@ -847,12 +869,12 @@ Heart failure drugs in pregnancy [SOURCE NOTE]
   specialist settings.
 - Beta-blockers are continued (with fetal growth monitoring).
 
-11.6 Heart transplantation [SOURCE NOTE]
+10.6 Heart transplantation [SOURCE NOTE]
 - Postpone pregnancy for at least 1 year after transplantation.
 - Immunosuppressant levels: every 4 weeks to week 32, every 2 weeks to week
   36, then weekly and for 6-12 months postpartum.
 
-11.7 Aortopathy [SOURCE NOTE]
+10.7 Aortopathy [SOURCE NOTE]
 Epidemiology and imaging
 - Acute arterial dissection 5.5/100,000 live births; 15% antenatal, 23%
   intrapartum, 62% postpartum; coronary 38.2%, vertebral 22.9%, aorta 19.8%.
@@ -888,7 +910,7 @@ Medical therapy and centres [SOURCE NOTE]
     | Postpartum dissection         | 62% occur postpartum                        |
     +-------------------------------+---------------------------------------------+
 
-11.8 Mechanical valves and anticoagulation [SOURCE NOTE]
+10.8 Mechanical valves and anticoagulation [SOURCE NOTE]
 - Bioprosthetic valve recommended over mechanical valve in young women
   contemplating pregnancy (class I, B).
 - Care plan documenting anticoagulant strategy under Pregnancy Heart Team care.
@@ -900,21 +922,21 @@ Medical therapy and centres [SOURCE NOTE]
   poor LV function, prior thrombosis, valve dysfunction/stenosis,
   older-generation valves, smoking.
 
-11.9 Pulmonary arterial hypertension [SOURCE NOTE]
+10.9 Pulmonary arterial hypertension [SOURCE NOTE]
 - Multidisciplinary counselling on very high risk (class I, C).
 - Clear contraception advice; avoid pregnancy where possible.
 - Termination in PH centres if chosen.
 - Right-heart catheterisation if diagnosis uncertain (class IIa).
 - ERA, riociguat and selexipag not recommended (class III).
 
-11.10 Native valve disease, congenital AV block and Fontan [SOURCE NOTE]
+10.10 Native valve disease, congenital AV block and Fontan [SOURCE NOTE]
 - Native valve surgery in pregnancy only if maternal mortality risk and other
   options have failed (class IIa).
 - Congenital AV block: no prophylactic temporary pacing for asymptomatic block
   with narrow QRS and rate >=50 bpm (class III).
 - Fontan: counselling regarding high risk (class I, C).
 
-11.11 Coronary artery disease and hypertension [SOURCE NOTE]
+10.11 Coronary artery disease and hypertension [SOURCE NOTE]
 CAD:
 - Chest pain -> exclude PE, ACS (including SCAD) and acute aortic syndrome
   (class I, C).
@@ -927,7 +949,7 @@ Hypertension:
 - Severe hypertension: IV labetalol, urapidil or nicardipine; oral
   short-acting nifedipine or methyldopa; IV hydralazine is second-line.
 
-11.12 Delivery planning: timing, mode and antibiotic prophylaxis [SOURCE NOTE]
+10.12 Delivery planning: timing, mode and antibiotic prophylaxis [SOURCE NOTE]
 - Vaginal delivery is recommended in most women with CVD (class I, B).
 - Caesarean section for obstetric indications or for:
   * severe HF (EF <30% and/or NYHA III/IV);
@@ -940,9 +962,9 @@ Hypertension:
 - Antibiotic prophylaxis: may be considered for delivery in high-risk women
   (prosthetic valve, prior endocarditis, transplant with valve defect) (class
   IIb). This is a change from previously not recommended (class III).
-- Plan the location of delivery by mWHO class (Section 07).
+- Plan the location of delivery by mWHO class (Section 8).
 
-11.13 Peripartum anticoagulation and neuraxial timing [SOURCE NOTE]
+10.13 Peripartum anticoagulation and neuraxial timing [SOURCE NOTE]
 - Stop VKA and start therapeutic LMWH or adjusted-dose IV UFH at week 36 or 2
   weeks before planned delivery (class I, C).
 - Low-risk on LMWH: neuraxial block/vaginal delivery can be performed 24 h
@@ -954,7 +976,7 @@ Hypertension:
 - Avoid neuraxial block within 12 h of therapeutic LMWH; never deliver
   vaginally on warfarin or within 2 weeks of stopping it.
 
-11.14 Postpartum care [SOURCE NOTE]
+10.14 Postpartum care [SOURCE NOTE]
 - Restart heparin after Pregnancy Heart Team discussion.
 - Switch back to oral anticoagulants 7-14 days postpartum.
 - Active third-stage management with oxytocin in anticoagulated women (class
@@ -968,7 +990,7 @@ Hypertension:
   review medications for lactation compatibility [SOURCE NOTE / CLINICAL
   EXPLANATION].
 
-11.15 Cardiac arrest in pregnancy [SOURCE NOTE]
+10.15 Cardiac arrest in pregnancy [SOURCE NOTE]
 - Start continuous manual left uterine displacement from 20 weeks of gestation
   to relieve aortocaval compression.
 - Establish IV access above the diaphragm.
@@ -976,11 +998,11 @@ Hypertension:
 - Follow standard resuscitation algorithms with simultaneous consideration of
   reversible causes and immediate obstetric involvement [CLINICAL EXPLANATION].
 
-11.16 Long-term follow-up after adverse pregnancy outcomes [SOURCE NOTE]
+10.16 Long-term follow-up after adverse pregnancy outcomes [SOURCE NOTE]
 - After an APO, provide cardiovascular risk assessment, counselling and healthy
   lifestyle advice (class I, B).
 
-11.17 Drug safety summary [SOURCE NOTE]
+10.17 Drug safety summary [SOURCE NOTE]
 
     +-------------------------------------+---------------------------------------+
     | Drug / class                        | Pregnancy recommendation              |
@@ -1007,122 +1029,8 @@ Hypertension:
     | Celiprolol (vascular EDS)           | Consider with very-high-risk counsel  |
     +-------------------------------------+---------------------------------------+
 
-================================================================================
-12. MANAGEMENT FLOWCHART
-================================================================================
-
-PATHWAY A — PRECONCEPTION / EARLY PREGNANCY RISK CLASSIFICATION
-
-    [ Woman of childbearing age with known or suspected CVD ]
-                              |
-                              v
-    [ Preconception or early-pregnancy assessment:
-      history, ECG, TTE, BNP/NT-proBNP if HF of any aetiology (IIa, B);
-      aortic imaging if aortopathy; genetic counselling if inherited CVD (I, C) ]
-                              |
-                              v
-    [ Assign mWHO 2.0 class I / II / II-III / III / IV
-      + apply CARPREG II-derived modifiers ]
-                              |
-          +-------------------+--------------------+---------------------+
-          |                   |                    |                     |
-     Class I / II        Class II-III         Class III             Class IV
-          |                   |                    |                     |
-          v                   v                    v                     v
-    No Pregnancy         Expert counselling   Expert counselling   Team counselling
-    Heart Team;          by Pregnancy Heart   + expert-centre      + shared decision on
-    local hospital       Team; shared care   care led by Team     continuing vs termination
-    delivery             local + Team        (delivery at         with psychological
-                         (I, C for           expert centre)       support (I, C);
-                         II-III and above)                        if continuing: expert
-                                                                  centre led by Team
-          |                   |                    |                     |
-          +-------------------+--------------------+---------------------+
-                              |
-                              v
-    [ Document care plan: surveillance schedule, medications,
-      delivery location/timing, anticoagulation plan, postpartum review ]
-
-PATHWAY B — DELIVERY TIMING, MODE AND ANTICOAGULATION
-
-    [ Woman with CVD approaching delivery ]
-                     |
-                     v
-    [ On VKA for mechanical valve / high thrombosis risk? ]
-            | Yes                                   | No
-            v                                       v
-    [ Stop VKA and start therapeutic LMWH   [ On therapeutic LMWH?
-      or adjusted-dose IV UFH at week 36        | Yes -> planned delivery ~39 wk
-      or 2 weeks before planned delivery        | (IIa); low-risk: neuraxial 24 h
-      (I, C) ]                                  | after last dose
-            |                                   | High-risk: convert to IV UFH
-            v                                   | >=36 h before, stop 4-6 h before,
-    [ Labour starts on VKA or <2 weeks           | normal aPTT before neuraxial ]
-      after stopping? ]                          | No -> routine care
-            | Yes -> CAESAREAN for fetal
-            |        protection (I, C)
-            | No
-            v
-    [ Indication for caesarean? ]
-      - Obstetric indication
-      - Severe HF: EF <30% and/or NYHA III/IV
-      - Uncontrolled arrhythmias
-      - Severe HCM outflow obstruction >=50 mmHg
-      - Labour on VKA
-            | Yes                                   | No
-            v                                       v
-    [ Caesarean delivery ]               [ Vaginal delivery recommended
-                                           in most women with CVD (I, B);
-                                           NO routine induction <39 weeks
-                                           in stable CVD (III, C);
-                                           antibiotic prophylaxis may be
-                                           considered in high-risk women (IIb) ]
-            |                                       |
-            +-------------------+-------------------+
-                                |
-                                v
-    [ Postpartum: restart heparin after Team discussion;
-      switch to oral anticoagulant 7-14 days postpartum;
-      oxytocin for active third stage (IIa);
-      monitor for haemodynamic shifts, consider ICU 24-48 h if highest HF risk;
-      early ambulation; continue review after discharge ]
-
-PATHWAY C — ACUTE CARDIOVASCULAR DETERIORATION IN PREGNANCY
-
-    [ New/worsening dyspnoea, chest pain, syncope, palpitations,
-      hypoxia or suspected HF / arrhythmia / dissection / valve thrombosis ]
-                              |
-                              v
-    [ Urgent ABC assessment, ECG, TTE, BNP/NT-proBNP, troponin as indicated;
-      involve Pregnancy Heart Team / cardiology and obstetrics ]
-                              |
-                              v
-    [ Cardiac arrest? ] -- YES --> [ Continuous manual left uterine
-                              |      displacement from 20 weeks; IV access
-                              |      above diaphragm; standard resuscitation;
-                              |      NO drug withheld for teratogenicity;
-                              |      immediate obstetric team ]
-                             NO
-                              |
-                              v
-    [ Suspected PE / ACS / SCAD / acute aortic syndrome? ]
-      - YES -> CT (PE/aorta) or angiography when benefit > risk;
-        involve specialist, consider delivery if unstable
-      - NO  -> Treat HF/arrhythmia/valve cause:
-               * Avoid ACE-I/ARB/ARNI/MRA/ivabradine/SGLT2i in pregnancy
-               * Continue beta-blocker
-               * Acute HF/cardiogenic shock: specialist care;
-                 levosimendan, dobutamine, milrinone
-               * Tachyarrhythmia: cardioversion if needed
-               * Anticoagulation reviewed by Team ]
-                              |
-                              v
-    [ Fetal assessment and timing/mode of delivery by Team;
-      plan postpartum monitoring including after discharge ]
-
-================================================================================
-13. COMPLICATIONS AND PROGNOSIS
-================================================================================
+10.18 Complications and prognosis
+---------------------------------
 
 Maternal complications [SOURCE NOTE / CLINICAL EXPLANATION]
 - Heart failure and pulmonary oedema, particularly in the peripartum and
@@ -1185,9 +1093,8 @@ Prevention of complications [SOURCE NOTE]
 - Postpartum surveillance, early ambulation and lactation-compatible medication
   review.
 
-================================================================================
-14. FOLLOW-UP AND COUNSELLING
-================================================================================
+10.19 Follow-up and counselling
+-------------------------------
 
 Follow-up schedule and monitoring [SOURCE NOTE]
 - Pregnancy Heart Team follow-up from pre-pregnancy through pregnancy to
@@ -1234,11 +1141,10 @@ Counselling topics [SOURCE NOTE / CLINICAL EXPLANATION]
   palpitations, cyanosis, neurological symptoms, bleeding or suspected
   thrombosis -> seek urgent care, especially postpartum.
 
-================================================================================
-15. HIGH-YIELD REVISION
-================================================================================
+10.20 High-yield revision, rapid recall and MCQs
+------------------------------------------------
 
-15.1 GOLDEN RULES / LAST-MINUTE PEARLS [SOURCE NOTE]
+10.21 GOLDEN RULES / LAST-MINUTE PEARLS [SOURCE NOTE]
 1. mWHO 2.0 has five groups: I, II, II-III, III, IV.
 2. Pregnancy Heart Team from class II-III upward (I, C).
 3. Class IV: Team discussion including shared decision on termination with
@@ -1275,7 +1181,7 @@ Additional pearls [SOURCE NOTE]
   now may be considered in high-risk women (class IIb).
 - Class IV is no longer an absolute class III contraindication in 2025.
 
-15.2 EXAMINER TRAPS [SOURCE NOTE]
+10.22 EXAMINER TRAPS [SOURCE NOTE]
 - Using the 2018 absolute contraindication language for class IV.
 - Quoting only the older mWHO four-class system or omitting CARPREG II
   modifiers.
@@ -1298,7 +1204,7 @@ Additional pearls [SOURCE NOTE]
 - Forgetting psychological support when discussing termination.
 - Omitting fetal growth follow-up when continuing beta-blockers.
 
-15.3 KEY NUMBERS AND THRESHOLDS [SOURCE NOTE]
+10.23 KEY NUMBERS AND THRESHOLDS [SOURCE NOTE]
 
     +----------------------------------------+-----------------------------------------+
     | Item                                   | Value / threshold                       |
@@ -1339,7 +1245,7 @@ Additional pearls [SOURCE NOTE]
     |                                         |                                          |
     +----------------------------------------+-----------------------------------------+
 
-15.4 QUICK COMPARISON: PREGNANCY HEART TEAM BY CLASS [SOURCE NOTE]
+10.24 QUICK COMPARISON: PREGNANCY HEART TEAM BY CLASS [SOURCE NOTE]
 
     +-----------+------------------------------------+----------------------------------------+
     | Class     | Team involvement                   | Delivery setting                       |
@@ -1352,7 +1258,7 @@ Additional pearls [SOURCE NOTE]
     |           | decision                           |                                        |
     +-----------+------------------------------------+----------------------------------------+
 
-15.5 RAPID-RECALL FLASHCARDS (15) [SOURCE NOTE]
+10.25 RAPID-RECALL FLASHCARDS (15) [SOURCE NOTE]
 1. Q: What is new about the Pregnancy Heart Team in ESC 2025?
    A: It has a dedicated section covering pre-conception to postpartum. Women
    with CVD of mWHO 2.0 class II-III or above should be evaluated and managed
@@ -1416,7 +1322,7 @@ Additional pearls [SOURCE NOTE]
     least every 2 weeks; LMWH only with anti-Xa monitoring. PAH:
     multidisciplinary counselling, contraception, no ERA/riociguat/selexipag.
 
-15.6 CLINICAL VIGNETTE MCQs (10) [SOURCE NOTE]
+10.26 CLINICAL VIGNETTE MCQs (10) [SOURCE NOTE]
 1. Which statement about the Pregnancy Heart Team in ESC 2025 is correct?
    A. Needed only for class IV
    B. Women with CVD of mWHO 2.0 class II-III and above should be managed by a
@@ -1484,3 +1390,115 @@ Additional pearls [SOURCE NOTE]
     A. 34 weeks   B. 36 weeks   C. 39 weeks   D. 41 weeks
     Answer: C. Routine induction prior to 39 weeks is not recommended in
     stable CVD (class III).
+
+11. Management Flowchart
+==============================================================================
+
+PATHWAY A - PRECONCEPTION / EARLY PREGNANCY RISK CLASSIFICATION
+
+    [ Woman of childbearing age with known or suspected CVD ]
+                              |
+                              v
+    [ Preconception or early-pregnancy assessment:
+      history, ECG, TTE, BNP/NT-proBNP if HF of any aetiology (IIa, B);
+      aortic imaging if aortopathy; genetic counselling if inherited CVD (I, C) ]
+                              |
+                              v
+    [ Assign mWHO 2.0 class I / II / II-III / III / IV
+      + apply CARPREG II-derived modifiers ]
+                              |
+          +-------------------+--------------------+---------------------+
+          |                   |                    |                     |
+     Class I / II        Class II-III         Class III             Class IV
+          |                   |                    |                     |
+          v                   v                    v                     v
+    No Pregnancy         Expert counselling   Expert counselling   Team counselling
+    Heart Team;          by Pregnancy Heart   + expert-centre      + shared decision on
+    local hospital       Team; shared care   care led by Team     continuing vs termination
+    delivery             local + Team        (delivery at         with psychological
+                         (I, C for           expert centre)       support (I, C);
+                         II-III and above)                        if continuing: expert
+                                                                  centre led by Team
+          |                   |                    |                     |
+          +-------------------+--------------------+---------------------+
+                              |
+                              v
+    [ Document care plan: surveillance schedule, medications,
+      delivery location/timing, anticoagulation plan, postpartum review ]
+
+PATHWAY B - DELIVERY TIMING, MODE AND ANTICOAGULATION
+
+    [ Woman with CVD approaching delivery ]
+                     |
+                     v
+    [ On VKA for mechanical valve / high thrombosis risk? ]
+            | Yes                                   | No
+            v                                       v
+    [ Stop VKA and start therapeutic LMWH   [ On therapeutic LMWH?
+      or adjusted-dose IV UFH at week 36        | Yes -> planned delivery ~39 wk
+      or 2 weeks before planned delivery        | (IIa); low-risk: neuraxial 24 h
+      (I, C) ]                                  | after last dose
+            |                                   | High-risk: convert to IV UFH
+            v                                   | >=36 h before, stop 4-6 h before,
+    [ Labour starts on VKA or <2 weeks           | normal aPTT before neuraxial ]
+      after stopping? ]                          | No -> routine care
+            | Yes -> CAESAREAN for fetal
+            |        protection (I, C)
+            | No
+            v
+    [ Indication for caesarean? ]
+      - Obstetric indication
+      - Severe HF: EF <30% and/or NYHA III/IV
+      - Uncontrolled arrhythmias
+      - Severe HCM outflow obstruction >=50 mmHg
+      - Labour on VKA
+            | Yes                                   | No
+            v                                       v
+    [ Caesarean delivery ]               [ Vaginal delivery recommended
+                                           in most women with CVD (I, B);
+                                           NO routine induction <39 weeks
+                                           in stable CVD (III, C);
+                                           antibiotic prophylaxis may be
+                                           considered in high-risk women (IIb) ]
+            |                                       |
+            +-------------------+-------------------+
+                                |
+                                v
+    [ Postpartum: restart heparin after Team discussion;
+      switch to oral anticoagulant 7-14 days postpartum;
+      oxytocin for active third stage (IIa);
+      monitor for haemodynamic shifts, consider ICU 24-48 h if highest HF risk;
+      early ambulation; continue review after discharge ]
+
+PATHWAY C - ACUTE CARDIOVASCULAR DETERIORATION IN PREGNANCY
+
+    [ New/worsening dyspnoea, chest pain, syncope, palpitations,
+      hypoxia or suspected HF / arrhythmia / dissection / valve thrombosis ]
+                              |
+                              v
+    [ Urgent ABC assessment, ECG, TTE, BNP/NT-proBNP, troponin as indicated;
+      involve Pregnancy Heart Team / cardiology and obstetrics ]
+                              |
+                              v
+    [ Cardiac arrest? ] -- YES --> [ Continuous manual left uterine
+                              |      displacement from 20 weeks; IV access
+                              |      above diaphragm; standard resuscitation;
+                              |      NO drug withheld for teratogenicity;
+                              |      immediate obstetric team ]
+                             NO
+                              |
+                              v
+    [ Suspected PE / ACS / SCAD / acute aortic syndrome? ]
+      - YES -> CT (PE/aorta) or angiography when benefit > risk;
+        involve specialist, consider delivery if unstable
+      - NO  -> Treat HF/arrhythmia/valve cause:
+               * Avoid ACE-I/ARB/ARNI/MRA/ivabradine/SGLT2i in pregnancy
+               * Continue beta-blocker
+               * Acute HF/cardiogenic shock: specialist care;
+                 levosimendan, dobutamine, milrinone
+               * Tachyarrhythmia: cardioversion if needed
+               * Anticoagulation reviewed by Team ]
+                              |
+                              v
+    [ Fetal assessment and timing/mode of delivery by Team;
+      plan postpartum monitoring including after discharge ]

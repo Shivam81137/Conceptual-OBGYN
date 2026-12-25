@@ -1,6 +1,6 @@
 MODULE 03 — Placenta Praevia & Placenta Accreta Spectrum (PAS)
 
-Source tag: RCOG Green-top Guideline No. 27a • FIGO PAS Consensus
+Source tag: RCOG Green-top Guideline No. 27a - FIGO PAS Consensus
 Document type: Standalone clinical revision module (corpus-derived rebuild)
 
 Evidence note: This document is rebuilt from the project's existing structured
@@ -12,8 +12,9 @@ explanation; [CURRENT GUIDELINE] is used only where the source material explicit
 names a guideline or consensus.
 
 ================================================================================
-01. TOPIC / INTRODUCTION
-================================================================================
+
+01. Topic / Clinical Overview
+==============================================================================
 
 [SOURCE NOTE] Two questions decide this entire topic: does the placenta cover
 the internal os (placenta praevia), and is it < 20 mm from it (low-lying
@@ -36,7 +37,7 @@ converts that anatomical label into a quantitative placenta accreta spectrum
   - In PAS, the operation is won before the skin incision: NPSA/RCOG
     6-element bundle, consultant obstetrician and anaesthetist, blood products
     on site, multidisciplinary team, written consent for hysterectomy and a
-    critical care bed. Inside the abdomen the rule is simple — never try to
+    critical care bed. Inside the abdomen the rule is simple - never try to
     remove an accreta placenta.
   - Antenatal care balances haemorrhage against prematurity: a single
     corticosteroid course at 34+0-35+6 weeks (earlier if preterm birth is
@@ -71,9 +72,44 @@ Other guideline references named in the source include AIUM, EW-AIP/ISUOG,
 RCOG GTG 37a (VTE), NPSA/RCOG care bundle, and Chandraharan's Triple-P
 procedure.
 
-================================================================================
-02. DEFINITION
-================================================================================
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. Placenta Praevia and Placenta Accreta: Diagnosis and Management (Green-top Guideline No. 27a). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/placenta-praevia-and-placenta-accreta-diagnosis-and-management-green-top-guideline-no-27a/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+2. Placenta Praevia and Placenta Accreta Spectrum: Diagnosis and Management: Green-Top Guideline No. 27a. (BJOG, 2026). Europe PMC PMID 42374711; DOI 10.1111/1471-0528.70239. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42374711&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+3. FIGO consensus guidelines on placenta accreta spectrum disorders: Epidemiology. (Int J Gynaecol Obstet, 2018). Europe PMC PMID 29405321; DOI 10.1002/ijgo.12407. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A29405321&format=json&resultType=core&pageSize=1
+   Retrieved 2026-12-24 (HTTP 200). Checked: Europe PMC bibliographic record retrieved during this rebuild pass; returned title, journal, year, PMID and DOI were recorded as displayed.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Bibliographic citation details were confirmed through Europe PMC; full text was not downloaded, so line-by-line verification of all clinical content remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] Modern terminology beyond 16 weeks (AIUM + RCOG GTG 27a):
   - Obsolete terms abolished: "Grade I-IV", "minor/major", "partial" and
@@ -113,11 +149,10 @@ PAS definition:
   - True placenta accreta vs scar dehiscence: villous invasion versus simple
     scar stretching/separation without villous invasion.
   - Placental "migration": apparent resolution due to lower-segment elongation
-    and trophotropism toward the fundus — not true placental movement.
+    and trophotropism toward the fundus - not true placental movement.
 
-================================================================================
-03. INCIDENCE
-================================================================================
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] Placenta praevia incidence by number of previous caesarean
 sections (source table):
@@ -148,16 +183,15 @@ Data limitations: The source does not give a single overall population
 incidence for PAS, geographical variation, or age-specific incidence. The
 Silver table figures are the core quantitative data.
 
-================================================================================
-04. PREVALENCE
-================================================================================
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE]
   - The source reports occurrence of praevia and PAS as risk conditional on
-    prior caesarean number (Section 03 table) rather than a point-prevalence
+    prior caesarean number (Section 3 table) rather than a point-prevalence
     survey.
   - Prior caesarean scar plus an anterior low-lying placenta or praevia
-    accounts for > 90% of all placenta accreta spectrum — that combination is
+    accounts for > 90% of all placenta accreta spectrum - that combination is
     the referral trigger, not the placental position alone.
   - In placenta praevia, PAS risk rises from ~3% (0 prior CS) to 67% (>= 4
     prior CS); without praevia, the same denominator stays below 5% (up to
@@ -178,9 +212,8 @@ Silver table figures are the core quantitative data.
 Data limitations: No overall PAS prevalence per 1,000 births is provided in
 the source material.
 
-================================================================================
-05. RISK FACTORS
-================================================================================
+05. Risk Factors
+==============================================================================
 
 [SOURCE NOTE] Placenta praevia risk factors:
   - Previous placenta praevia (aOR 9.7).
@@ -197,7 +230,7 @@ the source material.
 PAS risk factors:
   - Previous caesarean section + anterior low-lying placenta/praevia (present
     in > 90% of cases).
-  - First-trimester caesarean scar pregnancy (CSP) — a live first-trimester
+  - First-trimester caesarean scar pregnancy (CSP) - a live first-trimester
     CSP is the direct precursor of second/third-trimester placenta praevia
     percreta (FIGO grade 3); senior consultant counselling at diagnosis is
     mandatory.
@@ -212,7 +245,7 @@ PAS risk factors:
 
 Predictors of failure of placental "migration" (low-lying placenta persisting):
   - Posterior placenta praevia (slower than anterior).
-  - Previous caesarean scar — fibrous tethering impairs lower-segment
+  - Previous caesarean scar - fibrous tethering impairs lower-segment
     stretching; resolution falls to ~50%.
   - Thick placental edge (> 1 cm) versus thin (< 1 cm).
   - Overlap of the internal os by > 20 mm at 20 weeks (makes spontaneous
@@ -241,9 +274,8 @@ Protective factor: [CLINICAL EXPLANATION] Anterior placentas appear to
 more; a thin edge (< 1 cm) and < 20 mm os overlap at 20 weeks favour
 resolution.
 
-================================================================================
-06. PATHOPHYSIOLOGY
-================================================================================
+06. Pathophysiology
+==============================================================================
 
 [SOURCE NOTE] Placenta praevia:
   - The placenta implants in the lower uterine segment, over or near the
@@ -304,82 +336,8 @@ Consequences:
     hourglass bulge and risk of lethal sidewall bleeding.
   - Cervical length shortening and preterm birth.
 
-================================================================================
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-================================================================================
-
-[SOURCE NOTE] Placenta praevia location classification (> 16 weeks):
-  - Normal placenta: edge >= 20 mm from internal os.
-  - Low-lying placenta: edge 1-19 mm from internal os (does not cover os).
-  - Placenta praevia: edge 0 mm / overlapping os (covers internal os).
-  - Obsolete terms: Grade I-IV, minor/major, partial, marginal.
-
-36-week TVS placental edge classification (source table):
-
-  +------------------------------------+-----------------------------------+--------------------------------------+-----------------------------------------------------------+
-  | Placental edge at 36-week TVS      | Interpretation                    | Recommended mode of delivery         | Caveats                                                   |
-  +------------------------------------+-----------------------------------+--------------------------------------+-----------------------------------------------------------+
-  | > 20 mm from internal os           | Normal placental location         | Routine vaginal delivery             | No praevia precautions required                            |
-  | 11-20 mm from internal os          | Low-lying placenta, borderline    | Trial of vaginal delivery after      | 69-90% vaginal birth; active third stage, IV access,      |
-  |                                    |                                   | counselling                          | blood availability, low threshold for CS                  |
-  | <= 10 mm from internal os          | Low-lying placenta, praevia-      | Planned elective caesarean section   | Higher risk of intrapartum haemorrhage and PPH; do not     |
-  |                                    | equivalent risk                   |                                      | induce without senior review                               |
-  | Covering internal os (0 mm)        | Placenta praevia                  | Planned elective caesarean section   | Never perform digital vaginal examination; deliver in a    |
-  |                                    |                                   | (mandatory)                          | unit with blood products                                   |
-  +------------------------------------+-----------------------------------+--------------------------------------+-----------------------------------------------------------+
-
-FIGO clinical and histopathological staging of PAS (Grades 1 to 3c) — source
-table:
-
-  +------------+---------------------------------------+----------------------------------------+--------------------------------------------------------+----------------------------------------------------------+
-  | FIGO grade | Legacy / histological term            | Depth of villous invasion              | Macroscopic / laparotomy findings                      | Optimal surgical strategy                                |
-  +------------+---------------------------------------+----------------------------------------+--------------------------------------------------------+----------------------------------------------------------+
-  | Grade 1    | Placenta accreta (creta/vera) —       | Villi attach directly to superficial   | No plane of cleavage; serosa over placental bed looks  | Focal myometrial resection/oversewing if < 50% of       |
-  |            | abnormally adherent                   | myometrium (absent decidua basalis and | normal — no bulge or neovascularity                    | circumference, or caesarean hysterectomy if diffuse      |
-  |            |                                       | Nitabuch layer) without muscle invasion|                                                        |                                                          |
-  | Grade 2    | Placenta increta — abnormally         | Villi invade deeply into myometrium    | Bluish/purple lower segment, placental bulge, dense    | Planned total caesarean hysterectomy (placenta left in   |
-  |            | invasive                              | but do NOT breach serosa               | craniocaudal serosal vessels, positive "Dimple Sign"   | situ) or Triple-P one-step resection                     |
-  | Grade 3a   | Placenta percreta — serosal           | Villi penetrate full myometrial        | Placental tissue visible through outer serosal surface;| Planned total caesarean hysterectomy with placenta left  |
-  |            |                                       | thickness and breach uterine serosa    | bladder lumen intact                                   | in situ                                                  |
-  |            |                                       | only                                   |                                                        |                                                          |
-  | Grade 3b   | Placenta percreta — vesical           | Villi breach serosa and invade urinary | Dense uterovesical neovascularity, exophytic mass in   | Total caesarean hysterectomy + intentional cystotomy /   |
-  |            |                                       | bladder                                | bladder, haematuria (~25%)                             | partial cystectomy (or leave placenta in situ)           |
-  | Grade 3c   | Placenta percreta — pelvic            | Villi invade broad ligament,           | Lateral hourglass uterine bulge extending into         | Multidisciplinary pelvic oncology resection, or leave     |
-  |            |                                       | parametrium, pelvic sidewall, cervix   | parametrium and iliac vessels                          | placenta in situ to avoid lethal sidewall bleeding       |
-  |            |                                       | or bowel                               |                                                        |                                                          |
-  | Differential | Uterine scar dehiscence ("uterine     | NO villous invasion — simple stretching| Translucent lower segment showing underlying placenta; | Normal placental separation after delivery + routine      |
-  |            | window")                              | /separation of prior CS scar           | zero serosal neovascularity                            | debridement and hysterotomy closure                      |
-  +------------+---------------------------------------+----------------------------------------+--------------------------------------------------------+----------------------------------------------------------+
-
-Key staging statements:
-  - The urinary bladder (FIGO grade 3b) is the most frequently invaded
-    extrauterine organ; broad ligament/parametrial invasion is grade 3c.
-  - Grade 2 (increta) is distinguished at laparotomy by bluish/purple serosal
-    bulging, craniocaudal hypervascularity and a positive Dimple Sign on cord
-    traction.
-  - A uterine window is not percreta: placenta seen through stretched
-    translucent serosa but villi do not cross it, and placenta separates
-    normally after delivery.
-  - Up to 43.9% of prenatally labelled "percreta" cases are actually scar
-    dehiscence.
-  - Grade 1 vs grade 2 is decided by histology and operative behaviour;
-    grade 2 vs grade 3 by whether serosa is breached.
-
-Silver et al. prior-caesarean PAS escalation (with praevia):
-  0 CS 3%; 1 CS 11%; 2 CS 40%; 3 CS 61%; 4 CS 67%; >= 5 CS 67%.
-  Without praevia: 0.03%, 0.2%, 0.1%, 0.8%, 0.8%, 4.7%.
-  Placenta praevia incidence by prior CS: baseline ~0.4-0.5%; 1.0% (1 CS);
-  ~1.7% (2); 2.8% (3); ~3.0-5.0% (4); ~5.0-10.0% (>= 5).
-
-[CLINICAL EXPLANATION] Clinical severity caveat: FIGO grades describe depth
-and anatomical extent, not the severity of bleeding. The grade is a surgical
-map — grade 1 may allow focal resection, grade 2 usually needs hysterectomy or
-Triple-P, grade 3b needs a bladder surgeon, and grade 3c needs a pelvic
-oncology team.
-
-================================================================================
-08. CLINICAL FEATURES
-================================================================================
+07. Clinical Features
+==============================================================================
 
 [SOURCE NOTE]
 Placenta praevia / low-lying placenta:
@@ -403,7 +361,7 @@ Placenta praevia / low-lying placenta:
 
 PAS:
   - Often asymptomatic until delivery; may present with antepartum bleeding
-    (especially > 36 weeks — unscheduled bleeding occurs in > 50% after
+    (especially > 36 weeks - unscheduled bleeding occurs in > 50% after
     36 weeks), or incidentally at caesarean section.
   - Prior caesarean scar + anterior low-lying/praevia is the key history
     trigger.
@@ -446,11 +404,10 @@ Emergency warning signs:
   - Unscheduled bleeding in known/suspected PAS after 36 weeks.
   - Gross haematuria in suspected PAS (bladder invasion).
 
-================================================================================
-09. DIAGNOSIS
-================================================================================
+08. Diagnosis
+==============================================================================
 
-[SOURCE NOTE] Placenta praevia/low-lying placenta — RCOG GTG 27a TVS pathway:
+[SOURCE NOTE] Placenta praevia/low-lying placenta - RCOG GTG 27a TVS pathway:
   1. 18+6-21+6 weeks anomaly scan:
      - If TAS suggests a low-lying placenta or praevia, perform immediate TVS
        (TVS reclassifies 26-60% of false-positive TAS scans).
@@ -465,7 +422,7 @@ Emergency warning signs:
        below the placental edge and there is no bleeding.
      - Edge <= 10 mm or covering the os = planned elective caesarean section.
   - TVS is superior to transabdominal and transperineal scanning and is safe
-    even with active bleeding — the probe rests in the anterior fornix at an
+    even with active bleeding - the probe rests in the anterior fornix at an
     angle that cannot enter the internal os.
   - Digital vaginal examination (P/V) is strictly forbidden until praevia is
     excluded.
@@ -490,24 +447,24 @@ PAS prenatal diagnosis:
     delivery site.
 
 Six standardised 2D grayscale signs (EW-AIP / ISUOG / RCOG 27a):
-  (1) Abnormal placental lacunae — "Swiss-cheese"/"moth-eaten" sonolucent
+  (1) Abnormal placental lacunae - "Swiss-cheese"/"moth-eaten" sonolucent
       spaces with high-velocity (> 10 cm/s), low-resistance turbulent flow;
       the single most sensitive and predictive sign (Finberg grade 3+
       lacunae correlate with increta/percreta).
   (2) Loss or irregularity of the hypoechoic retroplacental "clear zone".
   (3) Retroplacental myometrial thinning < 1 mm or undetectable myometrium.
-  (4) Bladder wall interruption — loss of the bright "railroad track"
+  (4) Bladder wall interruption - loss of the bright "railroad track"
       serosa-bladder line.
   (5) Placental bulge into the posterior bladder wall.
   (6) Focal exophytic mass breaching the serosa.
 
 Four colour Doppler signs:
-  (1) Uterovesical hypervascularity — chaotic vascular signal between
+  (1) Uterovesical hypervascularity - chaotic vascular signal between
       myometrium and posterior bladder wall.
-  (2) Subplacental hypervascularity — dilated plexus in the placental bed.
+  (2) Subplacental hypervascularity - dilated plexus in the placental bed.
   (3) Bridging vessels running perpendicular to the uterine wall across the
       myometrium into the bladder wall/serosa.
-  (4) Lacunae feeder vessels — high-velocity (> 10 cm/s) maternal arterial
+  (4) Lacunae feeder vessels - high-velocity (> 10 cm/s) maternal arterial
       jets from radial/arcuate arteries directly into lacunae.
 
 3D power Doppler:
@@ -527,17 +484,17 @@ Pelvic MRI without gadolinium:
     uterus), heterogeneous intraplacental signal, focal interruption of the
     myometrial wall, and tenting of the urinary bladder or direct pelvic
     invasion.
-  - Intravenous gadolinium should be avoided in pregnancy unless essential —
+  - Intravenous gadolinium should be avoided in pregnancy unless essential -
     non-contrast T2 sequences delineate dark bands and parametrial invasion
     perfectly well.
 
 Diagnostic pitfalls:
-  - Never call "Grade II anterior placenta praevia" — obsolete terminology.
+  - Never call "Grade II anterior placenta praevia" - obsolete terminology.
   - Do not perform digital vaginal examination before excluding praevia.
   - A single 20-week low-lying placenta is not a final diagnosis; > 90%
-    resolve by term — do not promise resolution at 20 weeks, but arrange the
+    resolve by term - do not promise resolution at 20 weeks, but arrange the
     32/36-week TVS pathway.
-  - Do not call every thinned lower segment "percreta" — scar dehiscence is
+  - Do not call every thinned lower segment "percreta" - scar dehiscence is
     not PAS.
   - MRI is complementary, not superior, to expert TVS with colour Doppler;
     do not give gadolinium.
@@ -545,9 +502,80 @@ Diagnostic pitfalls:
     vaginal birth can be offered if head is below the placental edge, no
     bleeding and after counselling.
 
-================================================================================
-10. LABORATORY / INVESTIGATIONS
-================================================================================
+08.1 Classification, grading and staging
+----------------------------------------
+
+[SOURCE NOTE] Placenta praevia location classification (> 16 weeks):
+  - Normal placenta: edge >= 20 mm from internal os.
+  - Low-lying placenta: edge 1-19 mm from internal os (does not cover os).
+  - Placenta praevia: edge 0 mm / overlapping os (covers internal os).
+  - Obsolete terms: Grade I-IV, minor/major, partial, marginal.
+
+36-week TVS placental edge classification (source table):
+
+  +------------------------------------+-----------------------------------+--------------------------------------+-----------------------------------------------------------+
+  | Placental edge at 36-week TVS      | Interpretation                    | Recommended mode of delivery         | Caveats                                                   |
+  +------------------------------------+-----------------------------------+--------------------------------------+-----------------------------------------------------------+
+  | > 20 mm from internal os           | Normal placental location         | Routine vaginal delivery             | No praevia precautions required                            |
+  | 11-20 mm from internal os          | Low-lying placenta, borderline    | Trial of vaginal delivery after      | 69-90% vaginal birth; active third stage, IV access,      |
+  |                                    |                                   | counselling                          | blood availability, low threshold for CS                  |
+  | <= 10 mm from internal os          | Low-lying placenta, praevia-      | Planned elective caesarean section   | Higher risk of intrapartum haemorrhage and PPH; do not     |
+  |                                    | equivalent risk                   |                                      | induce without senior review                               |
+  | Covering internal os (0 mm)        | Placenta praevia                  | Planned elective caesarean section   | Never perform digital vaginal examination; deliver in a    |
+  |                                    |                                   | (mandatory)                          | unit with blood products                                   |
+  +------------------------------------+-----------------------------------+--------------------------------------+-----------------------------------------------------------+
+
+FIGO clinical and histopathological staging of PAS (Grades 1 to 3c) - source
+table:
+
+  +------------+---------------------------------------+----------------------------------------+--------------------------------------------------------+----------------------------------------------------------+
+  | FIGO grade | Legacy / histological term            | Depth of villous invasion              | Macroscopic / laparotomy findings                      | Optimal surgical strategy                                |
+  +------------+---------------------------------------+----------------------------------------+--------------------------------------------------------+----------------------------------------------------------+
+  | Grade 1    | Placenta accreta (creta/vera) -       | Villi attach directly to superficial   | No plane of cleavage; serosa over placental bed looks  | Focal myometrial resection/oversewing if < 50% of       |
+  |            | abnormally adherent                   | myometrium (absent decidua basalis and | normal - no bulge or neovascularity                    | circumference, or caesarean hysterectomy if diffuse      |
+  |            |                                       | Nitabuch layer) without muscle invasion|                                                        |                                                          |
+  | Grade 2    | Placenta increta - abnormally         | Villi invade deeply into myometrium    | Bluish/purple lower segment, placental bulge, dense    | Planned total caesarean hysterectomy (placenta left in   |
+  |            | invasive                              | but do NOT breach serosa               | craniocaudal serosal vessels, positive "Dimple Sign"   | situ) or Triple-P one-step resection                     |
+  | Grade 3a   | Placenta percreta - serosal           | Villi penetrate full myometrial        | Placental tissue visible through outer serosal surface;| Planned total caesarean hysterectomy with placenta left  |
+  |            |                                       | thickness and breach uterine serosa    | bladder lumen intact                                   | in situ                                                  |
+  |            |                                       | only                                   |                                                        |                                                          |
+  | Grade 3b   | Placenta percreta - vesical           | Villi breach serosa and invade urinary | Dense uterovesical neovascularity, exophytic mass in   | Total caesarean hysterectomy + intentional cystotomy /   |
+  |            |                                       | bladder                                | bladder, haematuria (~25%)                             | partial cystectomy (or leave placenta in situ)           |
+  | Grade 3c   | Placenta percreta - pelvic            | Villi invade broad ligament,           | Lateral hourglass uterine bulge extending into         | Multidisciplinary pelvic oncology resection, or leave     |
+  |            |                                       | parametrium, pelvic sidewall, cervix   | parametrium and iliac vessels                          | placenta in situ to avoid lethal sidewall bleeding       |
+  |            |                                       | or bowel                               |                                                        |                                                          |
+  | Differential | Uterine scar dehiscence ("uterine     | NO villous invasion - simple stretching| Translucent lower segment showing underlying placenta; | Normal placental separation after delivery + routine      |
+  |            | window")                              | /separation of prior CS scar           | zero serosal neovascularity                            | debridement and hysterotomy closure                      |
+  +------------+---------------------------------------+----------------------------------------+--------------------------------------------------------+----------------------------------------------------------+
+
+Key staging statements:
+  - The urinary bladder (FIGO grade 3b) is the most frequently invaded
+    extrauterine organ; broad ligament/parametrial invasion is grade 3c.
+  - Grade 2 (increta) is distinguished at laparotomy by bluish/purple serosal
+    bulging, craniocaudal hypervascularity and a positive Dimple Sign on cord
+    traction.
+  - A uterine window is not percreta: placenta seen through stretched
+    translucent serosa but villi do not cross it, and placenta separates
+    normally after delivery.
+  - Up to 43.9% of prenatally labelled "percreta" cases are actually scar
+    dehiscence.
+  - Grade 1 vs grade 2 is decided by histology and operative behaviour;
+    grade 2 vs grade 3 by whether serosa is breached.
+
+Silver et al. prior-caesarean PAS escalation (with praevia):
+  0 CS 3%; 1 CS 11%; 2 CS 40%; 3 CS 61%; 4 CS 67%; >= 5 CS 67%.
+  Without praevia: 0.03%, 0.2%, 0.1%, 0.8%, 0.8%, 4.7%.
+  Placenta praevia incidence by prior CS: baseline ~0.4-0.5%; 1.0% (1 CS);
+  ~1.7% (2); 2.8% (3); ~3.0-5.0% (4); ~5.0-10.0% (>= 5).
+
+[CLINICAL EXPLANATION] Clinical severity caveat: FIGO grades describe depth
+and anatomical extent, not the severity of bleeding. The grade is a surgical
+map - grade 1 may allow focal resection, grade 2 usually needs hysterectomy or
+Triple-P, grade 3b needs a bladder surgeon, and grade 3c needs a pelvic
+oncology team.
+
+09. Laboratory Investigations
+==============================================================================
 
 [SOURCE NOTE] The source emphasises imaging and clinical monitoring; specific
 laboratory and imaging details are summarised below.
@@ -636,7 +664,7 @@ G. Fetal investigations:
 
 H. Monitoring / follow-up:
   - Outpatient surveillance after 32 weeks in selected asymptomatic women:
-    requirements in Section 11.
+    requirements in Section 10.
   - Inpatient monitoring for recurrent bleeding/high-risk women; serial Hb
     (keep >= 11 g/dL), vital signs, fetal monitoring.
   - VTE risk assessment (RCOG GTG 37a): mechanical prophylaxis for admitted
@@ -644,17 +672,16 @@ H. Monitoring / follow-up:
   - Cervical length before 34 weeks as a risk-stratification tool.
   - Preoperative Hb optimisation with oral/IV iron.
 
-================================================================================
-11. MANAGEMENT
-================================================================================
+10. Management
+==============================================================================
 
 [SOURCE NOTE] Management combines antenatal surveillance, corticosteroid and
-tocolysis rules, timed delivery, and — for PAS — a protocolised surgical
+tocolysis rules, timed delivery, and - for PAS - a protocolised surgical
 approach. [CURRENT GUIDELINE] Source: RCOG GTG 27a, FIGO PAS Consensus, NPSA/
 RCOG care bundle, RCOG GTG 37a (VTE), and the cited Chandraharan Triple-P
 procedure.
 
-11.1 Antenatal care and surveillance
+10.1 Antenatal care and surveillance
   - Outpatient management after 32 weeks is acceptable in asymptomatic women
     ONLY if they:
       (1) live close to hospital;
@@ -666,7 +693,7 @@ procedure.
     stability, haemoglobin (keep >= 11 g/dL with oral/IV iron), distance from
     hospital and consent for blood transfusion.
   - VTE balance (RCOG GTG 37a): admitted women with praevia are immobile and
-    thrombogenic — use mechanical prophylaxis (graduated compression stockings
+    thrombogenic - use mechanical prophylaxis (graduated compression stockings
     or intermittent pneumatic compression) and reserve LMWH for high VTE risk
     once active bleeding has ceased.
   - Not recommended: cervical cerclage (no reduction in bleeding or
@@ -674,12 +701,12 @@ procedure.
     women (ineffective).
   - Digital vaginal examination is contraindicated until praevia is excluded.
 
-11.2 Corticosteroids and tocolysis
+10.2 Corticosteroids and tocolysis
   - Antenatal corticosteroids: a single course between 34+0 and 35+6 weeks for
     all women with a low-lying placenta, placenta praevia or suspected PAS;
     give before 34+0 weeks when preterm birth is threatened (active bleeding,
     cervix < 25-30 mm, contractions).
-  - Tocolysis rule — 48-hour window only: in symptomatic praevia/low-lying
+  - Tocolysis rule - 48-hour window only: in symptomatic praevia/low-lying
     placenta, nifedipine or atosiban may be used for 48 hours solely to
     complete corticosteroids.
   - Beta-agonists (terbutaline, ritodrine) are avoided because tachycardia and
@@ -690,7 +717,7 @@ procedure.
     independent trigger for earlier steroids, admission and a lower delivery
     threshold.
 
-11.3 Delivery timing and mode
+10.3 Delivery timing and mode
 
   Delivery windows (RCOG GTG 27a):
   - Uncomplicated asymptomatic praevia or low-lying <= 10 mm:
@@ -724,7 +751,7 @@ procedure.
   - [SOURCE NOTE] Never perform a digital vaginal examination in covering-os
     praevia; deliver in a unit with blood products.
 
-11.4 Surgical management of placenta praevia and haemorrhage
+10.4 Surgical management of placenta praevia and haemorrhage
 
   NPSA / RCOG 6-element care bundle (for PAS and major praevia):
     (1) Consultant obstetrician planning and supervising delivery in theatre.
@@ -741,7 +768,7 @@ procedure.
 
   Anaesthesia:
     - Regional (CSE or spinal) is safer than general anaesthesia for both
-      praevia and PAS — significantly lower operative blood loss and
+      praevia and PAS - significantly lower operative blood loss and
       transfusion requirements.
     - Volatile halogenated agents cause uterine atony.
     - Conversion to GA after fetal delivery is acceptable for a prolonged
@@ -755,7 +782,7 @@ procedure.
 
   Prophylactic catheters:
     - Prophylactic internal iliac/uterine artery balloon catheters are NOT
-      routinely recommended — no proven efficacy in RCTs and a risk of iliac
+      routinely recommended - no proven efficacy in RCTs and a risk of iliac
       thrombosis, dissection and limb ischaemia.
     - Therapeutic embolisation remains valuable for persistent postoperative
       pelvic bleeding.
@@ -775,9 +802,9 @@ procedure.
     (4) Bilateral uterine/internal iliac artery ligation.
     (5) Peripartum hysterectomy, initiated sooner rather than later.
 
-11.5 Definitive PAS surgery — caesarean hysterectomy and alternatives
+10.5 Definitive PAS surgery - caesarean hysterectomy and alternatives
 
-  Gold standard — planned total caesarean hysterectomy with placenta left
+  Gold standard - planned total caesarean hysterectomy with placenta left
   in situ:
     - Deliver through a fundal or high classical incision clear of the upper
       placental margin.
@@ -795,16 +822,16 @@ procedure.
       segment fed by cervical, vaginal and vesical collaterals.
 
   Undiagnosed PAS at routine caesarean section:
-    (A) Before uterine incision — bluish bulging lower segment with dense
+    (A) Before uterine incision - bluish bulging lower segment with dense
         neovascularity: pause; call senior MDT/oncology/anaesthesia/blood bank;
         if mother and baby are stable and the unit lacks resources, close the
         abdomen and transfer urgently; or make a high fundal incision once
         backup arrives.
-    (B) After fetal delivery — placenta fails to separate: leave it in situ,
+    (B) After fetal delivery - placenta fails to separate: leave it in situ,
         close the hysterotomy and proceed to hysterectomy (or stabilise and
         transfer).
 
-  Uterine-sparing option 1 — leave the placenta in situ (expectant):
+  Uterine-sparing option 1 - leave the placenta in situ (expectant):
     - Cord ligated at its base, hysterotomy closed, broad-spectrum antibiotics.
     - Await spontaneous resorption/expulsion (median 3-6 months; ~78%
       success).
@@ -816,7 +843,7 @@ procedure.
     - Consider for strong desire for fertility, or extensive sidewall/bladder
       invasion (3b/3c) where resection risks lethal haemorrhage.
 
-  Uterine-sparing option 2 — Triple-P procedure (Chandraharan):
+  Uterine-sparing option 2 - Triple-P procedure (Chandraharan):
     - P1: perioperative placental localisation with a transverse incision
       2 cm above the upper placental edge.
     - P2: pelvic devascularisation with occlusion balloons in the anterior
@@ -847,7 +874,7 @@ procedure.
   |                                    | invaded myometrium + reconstruction       |                                                         |                                                              |
   +------------------------------------+-------------------------------------------+---------------------------------------------------------+--------------------------------------------------------------+
 
-11.6 Postoperative and postpartum care
+10.6 Postoperative and postpartum care
   - Critical care bed (Level 2 ICU/HDU) available locally for PAS/major
     praevia.
   - Monitor for secondary PPH, sepsis, DIC, bladder injury and delayed
@@ -857,30 +884,576 @@ procedure.
   - Thromboembolism prevention: mechanical prophylaxis; LMWH for high VTE risk
     once bleeding has ceased.
   - Iron therapy to maintain Hb >= 11 g/dL; transfusion as indicated.
-  - Contraception and future pregnancy counselling (Section 14); recurrence
+  - Contraception and future pregnancy counselling (Section 10); recurrence
     risk of praevia/PAS with future caesarean sections; avoid short
     interpregnancy interval (< 1 year is a praevia risk factor).
 
 Examiner traps (source):
-  - "Grade II anterior placenta praevia" is never a modern answer — beyond
+  - "Grade II anterior placenta praevia" is never a modern answer - beyond
     16 weeks any edge < 20 mm is low-lying and covering os is praevia.
-  - Terbutaline for "tocolysis until term" — tocolysis is a 48-hour steroid-
+  - Terbutaline for "tocolysis until term" - tocolysis is a 48-hour steroid-
     completion tool, not maintenance; beta-mimetics mask hypovolaemia;
     nifedipine or atosiban preferred; stop and deliver if mother or fetus
     compromised.
-  - "The placenta moved up" — migration is apparent, not real; never promise
+  - "The placenta moved up" - migration is apparent, not real; never promise
     resolution at 20 weeks.
-  - "MRI is the gold standard, so give gadolinium" — expert TVS with colour
+  - "MRI is the gold standard, so give gadolinium" - expert TVS with colour
     Doppler is first-line and performs as well overall; avoid IV gadolinium in
     pregnancy; use T2 HASTE/TrueFISP.
-  - Uterine window vs true percreta — scar dehiscence spares villi and
+  - Uterine window vs true percreta - scar dehiscence spares villi and
     separates cleanly; do not call every thinned lower segment percreta.
-  - Subtotal hysterectomy and routine oxytocin — both cause catastrophic
+  - Subtotal hysterectomy and routine oxytocin - both cause catastrophic
     bleeding in PAS; total hysterectomy with placenta in situ is the answer.
 
-================================================================================
-12. MANAGEMENT FLOWCHART
-================================================================================
+10.7 Complications and prognosis
+--------------------------------
+
+[SOURCE NOTE]
+Maternal complications:
+  - Antepartum haemorrhage, including massive/life-threatening haemorrhage and
+    recurrent bleeding.
+  - Postpartum haemorrhage (PPH) - higher risk with <= 10 mm edge or covering
+    os; lower-segment atony; retained placenta; accreta bed bleeding.
+  - Peripartum hysterectomy; massive transfusion; DIC.
+  - Urinary bladder injury/invasion (FIGO 3b; gross haematuria ~25% of
+    bladder-invasive cases); intentional cystotomy/partial cystectomy may be
+    required.
+  - Parametrial/pelvic sidewall involvement (3c) with risk of lethal sidewall
+    bleeding.
+  - Iatrogenic complications: iliac thrombosis, dissection and limb ischaemia
+    with prophylactic internal iliac/uterine balloon catheters (not routinely
+    recommended); fetal exsanguination if placenta is transected and cord is
+    not clamped immediately.
+  - Expectant management (placenta left in situ): 15-30% risk of secondary
+    PPH, sepsis, DIC and delayed hysterectomy; median resorption/expulsion
+    3-6 months, ~78% success.
+  - Methotrexate use in expectant management: myelosuppression, neutropenic
+    sepsis, hepatorenal toxicity; no efficacy because third-trimester
+    trophoblasts barely divide.
+  - VTE risk from immobilisation and admission; mechanical prophylaxis
+    preferred while bleeding risk persists.
+  - Cerclage and prophylactic tocolysis are ineffective/not recommended;
+    beta-agonists mask hypovolaemia.
+  - Short cervix (< 30 mm, especially < 25 mm) before 34 weeks predicts
+    massive APH, emergency preterm CS < 34 weeks and peripartum hysterectomy.
+
+Fetal/neonatal complications:
+  - Preterm birth (iatrogenic or spontaneous), with prematurity risks;
+    complicated/symptomatic praevia delivers 34+0-36+6 weeks; PAS 35+0-36+6
+    weeks.
+  - Fetal anaemia/exsanguination if placenta transected at uterine entry
+    (prevented by immediate cord clamping).
+  - Fetal compromise from maternal haemorrhage/shock.
+  - Steroid-related transient "Doppler honeymoon" is a fetal monitoring
+    consideration in FGR (not specific to praevia/PAS).
+
+Recurrence and prognostic factors:
+  - Previous placenta praevia is a strong risk factor for recurrence
+    (aOR 9.7).
+  - Prior caesarean number drives both praevia incidence and PAS risk
+    (Silver escalation: with praevia 3% -> 11% -> 40% -> 61% -> 67%).
+  - PAS with prior CS + anterior low-lying/praevia accounts for > 90% of
+    cases.
+  - Placental edge at 36 weeks, cervical length, bleeding pattern and
+    gestation at delivery determine outcome.
+  - Placental "migration" resolves > 90% of low-lying placentas at 20 weeks;
+    fails with posterior praevia, prior CS scar (~50% resolution), thick
+    edge > 1 cm, or > 20 mm os overlap at 20 weeks.
+  - Up to 43.9% of prenatally labelled percreta are scar dehiscence - a
+    favourable intraoperative finding (normal placental separation).
+  - Unscheduled bleeding in PAS occurs in > 50% after 36 weeks - rationale
+    for 35+0-36+6 delivery.
+  - Interpregnancy interval < 1 year is a praevia risk factor.
+  - Anterior placentas appear to migrate faster than posterior; posterior
+    praevia resolves less often.
+
+Data limitations: The source does not give quantitative mortality rates or
+long-term neonatal outcome figures for praevia/PAS, or a specific recurrence
+percentage for PAS in a future pregnancy.
+
+10.8 Follow-up and counselling
+------------------------------
+
+[SOURCE NOTE]
+Antenatal follow-up schedule:
+  - Placenta localisation: TVS at 18+6-21+6 weeks (immediate if TAS
+    suspicious) -> 32 weeks -> 36 weeks if still < 20 mm at 32 weeks in an
+    asymptomatic woman.
+  - Cervical length on TVS before 34 weeks (< 30 mm, especially < 25 mm
+    significant).
+  - PAS: specialist PAS scans at 18-20, 26-28 and 32-34 weeks (+/- MRI).
+  - Low-lying placenta 11-20 mm at 36 weeks: trial of vaginal birth possible
+    with active third-stage management; delivery planning 37+0-38+6 weeks (or
+    spontaneous labour if asymptomatic).
+  - Uncomplicated asymptomatic praevia/<= 10 mm: deliver 36+0-37+0 weeks
+    (37+0-37+6 if completely uncomplicated).
+  - Complicated/symptomatic praevia: serial TVS + cervical length before
+    34 weeks; hospital care as clinically indicated.
+  - PAS: planned delivery 35+0-36+6 weeks at tertiary PAS centre; NPSA bundle.
+
+Postpartum follow-up:
+  - Monitor haemoglobin (keep >= 11 g/dL with oral/IV iron), vital signs,
+    bleeding, infection and thromboprophylaxis.
+  - After expectant management of PAS: serial follow-up for placental
+    resorption (median 3-6 months), vigilance for secondary PPH, sepsis, DIC
+    and delayed hysterectomy.
+  - After caesarean hysterectomy: routine postoperative care; consider
+    psychological support and fertility counselling. [CLINICAL EXPLANATION]
+
+Counselling:
+  - Explain modern terminology: low-lying placenta (< 20 mm), praevia (covers
+    os), normal (>= 20 mm); avoid obsolete "grade" language.
+  - Explain that > 90% of low-lying placentas at 20 weeks resolve by term; do
+    not promise resolution at 20 weeks; migration is apparent (lower-segment
+    elongation + trophotropism), not true movement.
+  - Explain the 36-week TVS cutoffs and trial-of-labour criteria, including
+    69-90% vaginal birth rate for 11-20 mm with appropriate precautions
+    (active third stage, IV access, blood availability, low threshold for CS).
+  - Explain that digital vaginal examination is forbidden until praevia is
+    excluded; attend immediately for bleeding, spotting, contractions or vague
+    suprapubic period-like pain.
+  - Warn about recurrence risk with future pregnancies: previous praevia aOR
+    9.7; each prior caesarean increases PAS risk; avoid interpregnancy
+    interval < 1 year.
+  - Future pregnancy: early dating scan, anomaly scan with placental
+    localisation, TVS follow-up at 32 and 36 weeks; discuss risks of placenta
+    praevia/accreta with increasing caesarean sections, and mode-of-delivery
+    counselling.
+  - Contraception: discuss effective contraception and optimal interpregnancy
+    interval (> 1 year to reduce praevia risk). [CLINICAL EXPLANATION]
+  - For women with PAS and future fertility desire: discuss uterine-sparing
+    options (expectant/placenta in situ or Triple-P in selected focal cases),
+    risks of secondary PPH/sepsis/DIC/delayed hysterectomy, and the need for
+    tertiary-centre care.
+  - If hysterectomy: inform that fertility is ended; discuss menopause (ovaries
+    usually conserved in caesarean hysterectomy unless otherwise indicated)
+    and psychological support. [CLINICAL EXPLANATION]
+  - Early pregnancy: a live first-trimester caesarean scar pregnancy is a
+    direct precursor of praevia percreta - senior consultant counselling at
+    diagnosis is mandatory.
+
+10.9 High-yield revision, rapid recall and MCQs
+-----------------------------------------------
+
+10.10 Master numbers and cutoffs
+  - Terminology (> 16 weeks): praevia = covers internal os; low-lying = edge
+    1-19 mm; normal >= 20 mm. Obsolete: Grade I-IV, minor/major, partial,
+    marginal.
+  - Praevia RF: previous praevia aOR 9.7; ART/IVF OR 3.76; endometriosis
+    OR 3.31; prior prelabour CS aOR 2.62; smoking RR 1.7; age >= 35;
+    multiparity; interpregnancy interval < 1 year.
+  - PAS RF: prior CS + anterior low-lying/praevia (> 90%); first-trimester
+    CSP; myomectomy; repeated curettage; Asherman; ablation; UAE; ART/IVF
+    OR 2.27.
+  - Silver table: prior CS 0,1,2,3,4,>=5 -> praevia incidence ~0.4-0.5%,
+    1.0% (10/1000), ~1.7%, 2.8% (28/1000), ~3-5%, ~5-10%; PAS with praevia
+    3% (3.3%), 11%, 40%, 61%, 67%, 67%; without praevia 0.03%, 0.2%, 0.1%,
+    0.8%, 0.8%, 4.7%.
+  - Up to 43.9% of prenatally labelled percreta = scar dehiscence.
+  - TVS schedule: anomaly 18+6-21+6 -> immediate TVS if TAS suspicious
+    (reclassifies 26-60% false-positive TAS) -> TVS 32 weeks -> TVS 36 weeks
+    if < 20 mm at 32 in asymptomatic.
+  - > 90% of low-lying placentas at 20 weeks resolve; prior CS scar resolution
+    ~50%.
+  - Migration failure predictors: posterior praevia; prior CS scar; thick edge
+    > 1 cm; os overlap > 20 mm at 20 weeks.
+  - 36-week TVS: > 20 mm routine vaginal; 11-20 mm trial of vaginal birth
+    (69-90% success) after counselling; <= 10 mm or covering os planned
+    elective CS (covering os mandatory).
+  - Cervical length before 34 weeks: < 30 mm, especially < 25 mm, predicts
+    massive APH, emergency preterm CS < 34 weeks and peripartum hysterectomy.
+  - FIGO PAS: 1 accreta (superficial, normal serosa, no cleavage plane);
+    2 increta (deep myometrium, intact serosa, bluish bulge + Dimple Sign);
+    3a serosa only; 3b bladder (most common extrauterine organ, haematuria
+    ~25%); 3c parametrium/broad ligament/pelvic sidewall/cervix/bowel.
+  - US PAS: lacunae most sensitive (sensitivity ~80-93%; > 10 cm/s turbulent);
+    clear zone loss sensitivity ~80%; myometrial thinning < 1 mm; bladder
+    wall interruption specificity > 95% for 3a/3b; bulge/exophytic mass
+    pathognomonic for 3b; bridging vessels perpendicular; lacunar feeders
+    > 10 cm/s.
+  - MRI accuracy comparable (sensitivity ~90-94%, specificity ~85-95%);
+    avoid gadolinium; T2 dark bands (> 2 cm), hourglass bulge, heterogeneous
+    signal, myometrial interruption, bladder tenting.
+  - Outpatient after 32 weeks only if close to hospital, 24/7 transport,
+    companion at home, understands warning symptoms.
+  - Keep Hb >= 11 g/dL (oral/IV iron).
+  - Steroids: single course 34+0-35+6 weeks (earlier if preterm threatened).
+  - Tocolysis: nifedipine or atosiban <= 48 h only to complete steroids; never
+    beta-agonists.
+  - Delivery windows: PAS 35+0-36+6; symptomatic/complicated praevia
+    34+0-36+6; uncomplicated asymptomatic praevia 36+0-37+0 (up to 37+6 if
+    completely uncomplicated); low-lying 11-20 mm 37+0-38+6 or spontaneous
+    labour.
+  - Unscheduled bleeding in PAS > 50% after 36 weeks.
+  - NPSA/RCOG bundle: 6 elements (consultant obstetrician; consultant
+    anaesthetist; blood/products on site; MDT; written consent; Level 2
+    critical care bed).
+  - TXA 1 g IV over 10 min, repeat once after 30 min if bleeding continues.
+  - Expectant PAS: resorption median 3-6 months, ~78% success; 15-30%
+    secondary PPH/sepsis/DIC/delayed hysterectomy; methotrexate
+    contraindicated.
+  - Triple-P: P1 incision 2 cm above placenta; P2 internal iliac balloons;
+    P3 en-bloc excision + reconstruction with 2 cm healthy lower lip.
+  - Prophylactic internal iliac/uterine balloons not routinely recommended (no
+    RCT efficacy; thrombosis, dissection, limb ischaemia).
+
+10.11 Golden rules (source)
+  1. In placenta praevia the PAS risk escalates with each prior caesarean:
+     3% (0), 11% (1), 40% (2), 61% (3), 67% (>= 4) - Silver et al.
+  2. The two definitions that replace every old grade: low-lying placenta =
+     edge < 20 mm from internal os; placenta praevia = covering internal os.
+  3. Prior caesarean scar plus anterior low-lying placenta/praevia accounts
+     for > 90% of PAS - that combination is the referral trigger, not
+     placental position alone.
+  4. The urinary bladder (3b) is the most frequently invaded extrauterine
+     organ; broad ligament/parametrial invasion is 3c.
+  5. Grade 2 (increta) is distinguished at laparotomy by bluish/purple serosal
+     bulging, craniocaudal hypervascularity and a positive Dimple Sign.
+  6. A uterine window is not percreta: placenta seen through stretched
+     translucent serosa but villi do not cross it; separates normally.
+  7. TVS is the safe gold standard even in bleeding praevia - probe in
+     anterior fornix; digital vaginal examination is contraindicated.
+  8. At 36 weeks an edge of 11-20 mm permits a trial of labour (69-90%
+     success) when the head is below the placental edge and there is no
+     bleeding; <= 10 mm mandates elective CS.
+  9. Migration fails with a posterior placenta, prior caesarean scar
+     (resolution ~50%), thick (> 1 cm) edge, or > 20 mm os overlap at 20
+     weeks.
+10. Multiple irregular lacunae with turbulent flow > 10 cm/s are the single
+      most predictive ultrasound marker of PAS; perpendicular bridging vessels
+      are the classic Doppler hallmark.
+11. MRI is complementary, not superior, to expert TVS with colour Doppler -
+      reserve for posterior/lateral praevia, grade 3c parametrial invasion and
+      equivocal scans.
+12. Bladder-line interruption is highly specific (> 95%) for serosal/bladder
+      invasion, whereas myometrial thinning < 1 mm can also reflect simple
+      scar dehiscence.
+13. Master delivery triad: PAS 35+0-36+6; symptomatic/complicated praevia
+      34+0-36+6; uncomplicated asymptomatic praevia 36+0-37+0 (up to 37+6 if
+      no risk factors).
+14. Give a single corticosteroid course at 34+0-35+6 weeks (earlier if
+      preterm birth threatened); tocolysis is permitted for 48 hours only to
+      complete the course.
+15. Cervical cerclage and prophylactic tocolysis are not recommended in
+      praevia; admitted women need mechanical VTE prophylaxis rather than
+      reflex LMWH.
+16. In confirmed PAS the gold standard is total caesarean hysterectomy
+      through a high fundal incision with placenta left undisturbed in situ -
+      never attempt forced manual removal and never give routine uterotonics
+      before closing the hysterotomy.
+17. Subtotal (supracervical) hysterectomy is usually inadequate in praevia
+      accreta: persistent bleeding comes from the invaded cervix and lower
+      segment fed by cervical, vaginal and vesical collaterals.
+18. Adjuvant methotrexate is strictly not recommended when the placenta is
+      left in situ - third-trimester trophoblasts barely divide, so there is
+      no efficacy but real myelosuppression and neutropenic sepsis.
+19. Triple-P = P1 placental localisation (incision 2 cm above), P2 pelvic
+      devascularisation (internal iliac balloons), P3 placental
+      non-separation with en-bloc myometrial excision and reconstruction.
+
+10.12 Examiner traps (source)
+  - "Grade II anterior placenta praevia" - obsolete; use praevia/low-lying/
+    normal beyond 16 weeks.
+  - Uterine window vs true percreta - thinned lower segment is not always
+    percreta; villi do not invade in dehiscence and placenta separates cleanly.
+  - "The placenta moved up" - migration is apparent (lower-segment elongation +
+    trophotropism), not true movement; never promise resolution at 20 weeks.
+  - "MRI is the gold standard, so give gadolinium" - expert TVS is first-line;
+    avoid IV gadolinium in pregnancy; use T2 HASTE/TrueFISP.
+  - Terbutaline for "tocolysis until term" - tocolysis is 48 h only to complete
+    steroids; beta-mimetics mask hypovolaemia; stop if compromised.
+  - Subtotal hysterectomy and routine oxytocin - both cause catastrophic
+    bleeding in PAS; total hysterectomy with placenta in situ is the answer.
+
+10.13 Key comparison tables
+
+  Placental edge and delivery:
+
+  +-----------------------------------+----------------------------------------+-----------------------------------------+
+  | 36-week TVS edge                  | Diagnosis                              | Mode of delivery                        |
+  +-----------------------------------+----------------------------------------+-----------------------------------------+
+  | > 20 mm                           | Normal placental location              | Routine vaginal delivery                |
+  | 11-20 mm                          | Low-lying placenta                     | Trial of vaginal birth after counselling|
+  | <= 10 mm                          | Low-lying placenta, praevia-equivalent | Planned elective caesarean section      |
+  | Covering os (0 mm)                | Placenta praevia                       | Planned elective caesarean section      |
+  +-----------------------------------+----------------------------------------+-----------------------------------------+
+
+  FIGO PAS grades:
+
+  +-------------+-----------------------------+------------------------------------------+-------------------------------------------------+
+  | Grade       | Term                        | Depth/extension                          | Key operative/clinical clue                     |
+  +-------------+-----------------------------+------------------------------------------+-------------------------------------------------+
+  | 1           | Accreta (creta/vera)        | Superficial myometrium, no muscle invasion| No cleavage plane; normal serosa                |
+  | 2           | Increta                     | Deep myometrium, serosa intact           | Bluish bulge, dense craniocaudal vessels,       |
+  |             |                             |                                          | positive Dimple Sign                            |
+  | 3a          | Percreta - serosal          | Breaches serosa only                     | Placenta visible through serosa; bladder intact |
+  | 3b          | Percreta - vesical          | Invades urinary bladder                  | Haematuria (~25%); bladder mass                 |
+  | 3c          | Percreta - pelvic           | Broad ligament/parametrium/sidewall/    | Lateral hourglass bulge into parametrium/iliac  |
+  |             |                             | cervix/bowel                             | vessels                                         |
+  | Differential| Uterine scar dehiscence     | No villous invasion                      | Translucent serosa, no neovascularity; clean    |
+  |             | ("uterine window")          |                                          | separation                                      |
+  +-------------+-----------------------------+------------------------------------------+-------------------------------------------------+
+
+  Delivery windows:
+
+  +----------------------------------------+----------------------------+
+  | Scenario                               | Delivery window            |
+  +----------------------------------------+----------------------------+
+  | Suspected/confirmed PAS                | 35+0-36+6 weeks            |
+  | Symptomatic/complicated praevia        | 34+0-36+6 weeks            |
+  | Uncomplicated asymptomatic praevia     | 36+0-37+0 weeks (up to 37+6 if completely uncomplicated) |
+  | Low-lying 11-20 mm at 36 weeks         | 37+0-38+6 weeks (or spontaneous labour) |
+  | Life-threatening haemorrhage           | Immediate caesarean        |
+  +----------------------------------------+----------------------------+
+
+10.14 Rapid-recall flashcards (source Q&A)
+
+  Q1. How does RCOG GTG 27a define placenta praevia versus low-lying placenta
+      after 16 weeks?
+  A. Praevia: placenta lies directly over the internal cervical os. Low-lying
+     (> 16 weeks): edge does not cover os but lies < 20 mm from it on TAS or
+     TVS. Normal: edge >= 20 mm. "Grade I-IV", "minor/major", "partial" and
+     "marginal" are abandoned.
+
+  Q2. State the Silver et al. PAS risk in women WITH placenta praevia by
+      number of previous caesarean sections.
+  A. 0 CS 3%; 1 CS 11%; 2 CS 40%; 3 CS 61%; 4 CS 67%; >= 5 CS 67%. Without
+     praevia: 0.03%, 0.2%, 0.1%, 0.8%, 0.8% and 4.7%.
+
+  Q3. Primary histopathological defect in PAS, and FIGO grades 1, 2, 3a, 3b,
+      3c definitions?
+  A. Partial or complete absence of decidua basalis with defective Nitabuch
+     fibrinoid layer. Grade 1 accreta = superficial myometrial attachment;
+     grade 2 increta = deep myometrial invasion with intact serosa (bluish
+     bulge + Dimple Sign); 3a = serosal breach only; 3b = urinary bladder
+     invasion; 3c = broad ligament/parametrium/pelvic sidewall/cervix/bowel.
+
+  Q4. RCOG antenatal TVS schedule after low-lying placenta/praevia suspected
+      at anomaly scan?
+  A. 18+6-21+6 weeks anomaly scan -> immediate TVS if TAS suspicious
+     (reclassifies 26-60% of false positives) -> TVS at 32 weeks (> 90%
+     resolve) -> if still < 20 mm at 32 weeks in asymptomatic woman, TVS at
+     36 weeks to decide mode of delivery.
+
+  Q5. At 36-week TVS, how does placental edge distance determine mode of
+      delivery?
+  A. > 20 mm normal routine vaginal birth. 11-20 mm trial of vaginal delivery
+     may be offered (69-90% success) after counselling on intrapartum
+     haemorrhage. <= 10 mm or covering os = planned elective caesarean.
+
+  Q6. Which factors predict failure of placental "migration"?
+  A. Posterior placenta praevia (slower than anterior); previous caesarean
+     scar (resolution falls to ~50%); thick placental edge > 1 cm; overlap of
+     internal os by > 20 mm at 20 weeks. Migration is apparent - lower-segment
+     elongation plus trophotropism, not true movement.
+
+  Q7. Clinical significance of cervical length on TVS before 34 weeks in
+      asymptomatic praevia?
+  A. Cervix < 30 mm (especially < 25 mm) or progressive shortening predicts
+     massive antepartum haemorrhage, emergency preterm caesarean < 34 weeks
+     and peripartum hysterectomy - triggers earlier steroids, admission and a
+     lower delivery threshold.
+
+  Q8. List the six standardised 2D grayscale and four colour Doppler signs of
+      PAS.
+  A. Grayscale: (1) abnormal lacunae (most sensitive), (2) loss of
+     retroplacental clear zone, (3) myometrial thinning < 1 mm, (4) bladder
+     wall interruption, (5) placental bulge, (6) focal exophytic mass.
+     Doppler: (1) uterovesical hypervascularity, (2) subplacental
+     hypervascularity, (3) perpendicular bridging vessels, (4) lacunar feeder
+     jets > 10 cm/s.
+
+  Q9. When is pelvic MRI indicated in suspected PAS, and what are the five
+      classic T2 signs?
+  A. Indications: posterior/lateral praevia obscured by fetal head, suspected
+     parametrial invasion (grade 3c), equivocal ultrasound or severe obesity -
+     without gadolinium. Signs: dark intraplacental bands, abnormal uterine
+     bulge (hourglass), heterogeneous placental signal, focal myometrial
+     interruption and bladder tenting.
+
+  Q10. When should antenatal corticosteroids and tocolysis be given in
+       praevia/PAS?
+  A. A single corticosteroid course at 34+0-35+6 weeks (earlier if preterm
+     birth threatened). Tocolysis (nifedipine/atosiban, never beta-agonists)
+     for 48 hours only to complete steroids; contraindicated if delivery is
+     indicated for maternal or fetal compromise.
+
+  Q11. Compare the planned delivery windows for PAS, symptomatic praevia and
+       uncomplicated praevia.
+  A. PAS 35+0-36+6 weeks; symptomatic/complicated praevia 34+0-36+6 weeks;
+     uncomplicated asymptomatic praevia 36+0-37+0 weeks (up to 37+6 if no risk
+     factors).
+
+  Q12. What are the six components of the NPSA/RCOG care bundle for PAS and
+       major praevia?
+  A. (1) Consultant obstetrician supervising delivery; (2) consultant
+     anaesthetist supervising anaesthesia; (3) blood and blood products
+     immediately available on site; (4) multidisciplinary preoperative
+     involvement (urology, oncology, vascular, IR, neonatology); (5)
+     documented discussion and consent for hysterectomy, massive transfusion,
+     cell salvage and leaving placenta in situ; (6) a Level 2 critical care
+     bed.
+
+  Q13. Why is regional anaesthesia preferred in praevia/PAS, and what must be
+       done if the placenta is transected during uterine entry?
+  A. Regional (CSE/spinal) anaesthesia reduces operative blood loss and
+     transfusion requirement compared with GA; volatile agents cause atony.
+     If the placenta is inadvertently incised, clamp the umbilical cord
+     immediately after fetal delivery to prevent acute fetal exsanguination.
+
+  Q14. Why is total caesarean hysterectomy with placenta in situ preferred
+       over manual removal or subtotal hysterectomy in PAS?
+  A. Forced manual removal tears the invaded bed and causes torrential
+     haemorrhage; routine uterotonics partially detach the placenta. Subtotal
+     hysterectomy leaves invaded cervix and lower segment behind, fed by
+     cervical, vaginal and vesical collaterals - total hysterectomy is
+     required.
+
+  Q15. In expectant management of PAS (placenta left in situ), why is
+       methotrexate contraindicated, and what are the three "P"s of the
+       Triple-P procedure?
+  A. Third-trimester trophoblasts barely divide, so methotrexate has no
+     efficacy but causes myelosuppression, neutropenic sepsis and hepatorenal
+     toxicity. Triple-P: P1 perioperative placental localisation (incision
+     2 cm above placenta); P2 pelvic devascularisation (internal iliac
+     occlusion balloons); P3 placental non-separation with en-bloc myometrial
+     excision and reconstruction.
+
+10.15 MCQs with answers and explanations (source)
+
+  MCQ 1. G4P3 with three previous lower-segment caesarean sections has an
+  anterior placenta completely covering the internal os at 20 weeks. According
+  to Silver et al. cited in RCOG GTG 27a, approximate PAS risk?
+  A. 11%
+  B. 40%
+  C. 61%
+  D. 95%
+  Answer: C. In placenta praevia PAS risk is 3% (0 prior CS), 11% (1), 40% (2),
+  61% (3), 67% (4 or more). Three previous CS carry ~61% risk, mandating
+  referral to a specialist PAS centre and delivery with the NPSA bundle.
+
+  MCQ 2. Primigravida: 20-week anomaly scan suggests placenta reaches internal
+  os. TVS shows leading edge 14 mm from internal os. No bleeding, no prior
+  uterine surgery. Correct classification and next step?
+  A. Grade II minor placenta praevia - elective caesarean at 34 weeks
+  B. Low-lying placenta (< 20 mm) - follow-up TVS at 32 weeks
+  C. Normal placental location - discharge from ultrasound follow-up
+  D. Urgent pelvic MRI with gadolinium at 24 weeks
+  Answer: B. Beyond 16 weeks, edge < 20 mm not covering os is low-lying
+  placenta. In an uncomplicated woman next step is TVS at 32 weeks (> 90%
+  resolve); if still < 20 mm, final TVS at 36 weeks decides mode of delivery.
+
+  MCQ 3. Same woman is asymptomatic at 36 weeks. Fetal head cephalic and
+  engaged below placental edge; TVS edge 15 mm from internal os. Most
+  appropriate recommendation?
+  A. Mandatory classical caesarean at 35+0 weeks
+  B. Trial of vaginal delivery after counselling about increased intrapartum
+     haemorrhage risk
+  C. Cervical cerclage at 36 weeks followed by induction at 41 weeks
+  D. Immediate caesarean hysterectomy under general anaesthesia
+  Answer: B. A 36-week edge of 11-20 mm in an asymptomatic woman permits trial
+  of vaginal birth, achieving 69-90% vaginal delivery with active third-stage
+  management and readiness for haemorrhage. Elective caesarean is mandatory at
+  <= 10 mm or when placenta covers os.
+
+  MCQ 4. G3P2 with two prior caesarean sections and anterior placenta praevia
+  referred at 26 weeks. Single most sensitive and predictive ultrasound marker
+  of PAS?
+  A. Single subchorionic haematoma < 1 cm near fundus
+  B. Numerous large irregular intraplacental lacunae with turbulent flow
+     > 10 cm/s
+  C. Retroplacental myometrium > 8 mm with intact clear zone
+  D. Absent umbilical artery end-diastolic flow
+  Answer: B. Multiple irregular lacunae (Finberg grade 3+, "Swiss-cheese") fed
+  by high-velocity (> 10 cm/s), low-resistance jets are the most sensitive and
+  predictive sign. Loss of clear zone, myometrial thinning < 1 mm, bladder-line
+  interruption and perpendicular bridging vessels complete the panel.
+
+  MCQ 5. At laparotomy for suspected PAS at 35+4 weeks, lower segment shows
+  bluish-purple placental bulge with dense craniocaudal serosal vessels, but
+  villi have not breached serosa and bladder is free. FIGO grade?
+  A. Grade 1 accreta
+  B. Grade 2 increta
+  C. Grade 3a percreta (serosa only)
+  D. Grade 3b percreta (bladder)
+  Answer: B. Deep myometrial invasion with intact serosa is grade 2 (increta),
+  recognised by bluish discolouration, placental bulge, craniocaudal
+  neovascularity and positive Dimple Sign. Grade 1 has normal serosa, 3a
+  breaches serosa, 3b invades bladder, 3c invades parametrium.
+
+  MCQ 6. A 31-year-old with confirmed FIGO grade 2 PAS has had no bleeding or
+  contractions. According to RCOG GTG 27a, when should she receive
+  corticosteroids and when should she be delivered?
+  A. Steroids at 28 weeks; delivery at 32+0-33+6 weeks
+  B. Steroids at 34+0-35+6 weeks; delivery at 35+0-36+6 weeks
+  C. Steroids at 37 weeks; delivery at 39+0-40+0 weeks
+  D. No steroids; await spontaneous labour at term
+  Answer: B. A single corticosteroid course is given at 34+0-35+6 weeks.
+  Planned delivery for PAS at 35+0-36+6 weeks in a specialist centre balances
+  fetal maturity against unscheduled haemorrhage, which rises sharply after
+  36 weeks.
+
+  MCQ 7. At 31 weeks with known praevia, moderate painless bleed with mild
+  tightenings. Maternal observations and CTG reassuring; bleeding settles.
+  Which statement is correct?
+  A. Emergency McDonald cerclage should be inserted immediately
+  B. IV terbutaline should run continuously until 37 weeks
+  C. Tocolysis (avoiding beta-mimetics) may be used for 48 hours to complete
+     corticosteroids; cerclage is not recommended
+  D. Digital vaginal examination must be performed before steroids
+  Answer: C. In stable symptomatic praevia < 34 weeks, give corticosteroids
+  and consider tocolysis for 48 hours only to complete the course, avoiding
+  beta-mimetics that mask hypovolaemia. Maintenance tocolysis and cerclage are
+  not recommended, and digital vaginal examination is contraindicated.
+
+  MCQ 8. Which combination best represents gold-standard anaesthetic and
+  operative protocol for planned definitive surgery for FIGO grade 2 PAS at
+  35+5 weeks?
+  A. GA with high-dose sevoflurane -> low transverse incision through placenta
+     -> manual extraction -> oxytocin 40 IU
+  B. Regional anaesthesia (CSE) + NPSA bundle -> high fundal incision avoiding
+     placenta -> ligate cord, omit routine uterotonics, close uterus with
+     placenta in situ -> total caesarean hysterectomy
+  C. Spinal anaesthesia -> manual removal -> subtotal hysterectomy leaving
+     invaded cervix
+  D. Local infiltration -> vaginal misoprostol induction -> postpartum
+     methotrexate 50 mg/m2
+  Answer: B. The RCOG bundle, regional anaesthesia, high incision clear of
+  placenta, immediate cord ligation without manual removal or routine
+  uterotonics, closure with placenta in situ and total hysterectomy define
+  definitive PAS surgery.
+
+  MCQ 9. A 30-year-old with grade 3c percreta extending to pelvic sidewall
+  strongly desires uterine preservation. After fundal delivery, placenta is
+  left in situ and uterus closed. Which postoperative agent is strictly
+  contraindicated?
+  A. Prophylactic broad-spectrum IV antibiotics
+  B. Adjuvant methotrexate
+  C. Oral or IV iron
+  D. Tranexamic acid for acute bleeding
+  Answer: B. Methotrexate has no efficacy after delivery because third-
+  trimester trophoblasts are not rapidly dividing, and it causes severe
+  myelosuppression, neutropenic sepsis and hepatorenal toxicity. Expectant
+  management relies on antibiotics, surveillance and readiness for delayed
+  hysterectomy.
+
+  MCQ 10. During elective caesarean for uncomplicated praevia in a district
+  hospital, surgeon finds large bluish-purple lower-segment bulge with dense
+  craniocaudal vessels. Mother and fetus stable with no bleeding. Correct
+  immediate action?
+  A. Incise directly through bulge, manually extract placenta and pack uterus
+  B. Pause, do not incise uterus or disturb placenta, summon senior
+     obstetric/anaesthetic/urological support and blood products - or close and
+     transfer urgently if unit cannot manage PAS
+  C. Give IV ergometrine and apply forceful cord traction before delivery
+  D. Perform bilateral oophorectomy before opening uterus
+  Answer: B. Unsuspected PAS in a stable mother and fetus demands a pause:
+  avoid incising placenta, mobilise MDT and blood bank, then deliver through a
+  high incision clear of placenta. If unit lacks resources, close abdomen and
+  transfer urgently to a specialist PAS centre.
+
+11. Management Flowchart
+==============================================================================
 
 [FLOWCHART 1] Placental localisation pathway (18-21 -> 32 -> 36 weeks)
 
@@ -1009,554 +1582,3 @@ Examiner traps (source):
                                                  placenta; P2 internal iliac
                                                  balloons; P3 en-bloc excision
                                                  + reconstruction, 2 cm lip)
-
-================================================================================
-13. COMPLICATIONS AND PROGNOSIS
-================================================================================
-
-[SOURCE NOTE]
-Maternal complications:
-  - Antepartum haemorrhage, including massive/life-threatening haemorrhage and
-    recurrent bleeding.
-  - Postpartum haemorrhage (PPH) — higher risk with <= 10 mm edge or covering
-    os; lower-segment atony; retained placenta; accreta bed bleeding.
-  - Peripartum hysterectomy; massive transfusion; DIC.
-  - Urinary bladder injury/invasion (FIGO 3b; gross haematuria ~25% of
-    bladder-invasive cases); intentional cystotomy/partial cystectomy may be
-    required.
-  - Parametrial/pelvic sidewall involvement (3c) with risk of lethal sidewall
-    bleeding.
-  - Iatrogenic complications: iliac thrombosis, dissection and limb ischaemia
-    with prophylactic internal iliac/uterine balloon catheters (not routinely
-    recommended); fetal exsanguination if placenta is transected and cord is
-    not clamped immediately.
-  - Expectant management (placenta left in situ): 15-30% risk of secondary
-    PPH, sepsis, DIC and delayed hysterectomy; median resorption/expulsion
-    3-6 months, ~78% success.
-  - Methotrexate use in expectant management: myelosuppression, neutropenic
-    sepsis, hepatorenal toxicity; no efficacy because third-trimester
-    trophoblasts barely divide.
-  - VTE risk from immobilisation and admission; mechanical prophylaxis
-    preferred while bleeding risk persists.
-  - Cerclage and prophylactic tocolysis are ineffective/not recommended;
-    beta-agonists mask hypovolaemia.
-  - Short cervix (< 30 mm, especially < 25 mm) before 34 weeks predicts
-    massive APH, emergency preterm CS < 34 weeks and peripartum hysterectomy.
-
-Fetal/neonatal complications:
-  - Preterm birth (iatrogenic or spontaneous), with prematurity risks;
-    complicated/symptomatic praevia delivers 34+0-36+6 weeks; PAS 35+0-36+6
-    weeks.
-  - Fetal anaemia/exsanguination if placenta transected at uterine entry
-    (prevented by immediate cord clamping).
-  - Fetal compromise from maternal haemorrhage/shock.
-  - Steroid-related transient "Doppler honeymoon" is a fetal monitoring
-    consideration in FGR (not specific to praevia/PAS).
-
-Recurrence and prognostic factors:
-  - Previous placenta praevia is a strong risk factor for recurrence
-    (aOR 9.7).
-  - Prior caesarean number drives both praevia incidence and PAS risk
-    (Silver escalation: with praevia 3% -> 11% -> 40% -> 61% -> 67%).
-  - PAS with prior CS + anterior low-lying/praevia accounts for > 90% of
-    cases.
-  - Placental edge at 36 weeks, cervical length, bleeding pattern and
-    gestation at delivery determine outcome.
-  - Placental "migration" resolves > 90% of low-lying placentas at 20 weeks;
-    fails with posterior praevia, prior CS scar (~50% resolution), thick
-    edge > 1 cm, or > 20 mm os overlap at 20 weeks.
-  - Up to 43.9% of prenatally labelled percreta are scar dehiscence — a
-    favourable intraoperative finding (normal placental separation).
-  - Unscheduled bleeding in PAS occurs in > 50% after 36 weeks — rationale
-    for 35+0-36+6 delivery.
-  - Interpregnancy interval < 1 year is a praevia risk factor.
-  - Anterior placentas appear to migrate faster than posterior; posterior
-    praevia resolves less often.
-
-Data limitations: The source does not give quantitative mortality rates or
-long-term neonatal outcome figures for praevia/PAS, or a specific recurrence
-percentage for PAS in a future pregnancy.
-
-================================================================================
-14. FOLLOW-UP AND COUNSELLING
-================================================================================
-
-[SOURCE NOTE]
-Antenatal follow-up schedule:
-  - Placenta localisation: TVS at 18+6-21+6 weeks (immediate if TAS
-    suspicious) -> 32 weeks -> 36 weeks if still < 20 mm at 32 weeks in an
-    asymptomatic woman.
-  - Cervical length on TVS before 34 weeks (< 30 mm, especially < 25 mm
-    significant).
-  - PAS: specialist PAS scans at 18-20, 26-28 and 32-34 weeks (+/- MRI).
-  - Low-lying placenta 11-20 mm at 36 weeks: trial of vaginal birth possible
-    with active third-stage management; delivery planning 37+0-38+6 weeks (or
-    spontaneous labour if asymptomatic).
-  - Uncomplicated asymptomatic praevia/<= 10 mm: deliver 36+0-37+0 weeks
-    (37+0-37+6 if completely uncomplicated).
-  - Complicated/symptomatic praevia: serial TVS + cervical length before
-    34 weeks; hospital care as clinically indicated.
-  - PAS: planned delivery 35+0-36+6 weeks at tertiary PAS centre; NPSA bundle.
-
-Postpartum follow-up:
-  - Monitor haemoglobin (keep >= 11 g/dL with oral/IV iron), vital signs,
-    bleeding, infection and thromboprophylaxis.
-  - After expectant management of PAS: serial follow-up for placental
-    resorption (median 3-6 months), vigilance for secondary PPH, sepsis, DIC
-    and delayed hysterectomy.
-  - After caesarean hysterectomy: routine postoperative care; consider
-    psychological support and fertility counselling. [CLINICAL EXPLANATION]
-
-Counselling:
-  - Explain modern terminology: low-lying placenta (< 20 mm), praevia (covers
-    os), normal (>= 20 mm); avoid obsolete "grade" language.
-  - Explain that > 90% of low-lying placentas at 20 weeks resolve by term; do
-    not promise resolution at 20 weeks; migration is apparent (lower-segment
-    elongation + trophotropism), not true movement.
-  - Explain the 36-week TVS cutoffs and trial-of-labour criteria, including
-    69-90% vaginal birth rate for 11-20 mm with appropriate precautions
-    (active third stage, IV access, blood availability, low threshold for CS).
-  - Explain that digital vaginal examination is forbidden until praevia is
-    excluded; attend immediately for bleeding, spotting, contractions or vague
-    suprapubic period-like pain.
-  - Warn about recurrence risk with future pregnancies: previous praevia aOR
-    9.7; each prior caesarean increases PAS risk; avoid interpregnancy
-    interval < 1 year.
-  - Future pregnancy: early dating scan, anomaly scan with placental
-    localisation, TVS follow-up at 32 and 36 weeks; discuss risks of placenta
-    praevia/accreta with increasing caesarean sections, and mode-of-delivery
-    counselling.
-  - Contraception: discuss effective contraception and optimal interpregnancy
-    interval (> 1 year to reduce praevia risk). [CLINICAL EXPLANATION]
-  - For women with PAS and future fertility desire: discuss uterine-sparing
-    options (expectant/placenta in situ or Triple-P in selected focal cases),
-    risks of secondary PPH/sepsis/DIC/delayed hysterectomy, and the need for
-    tertiary-centre care.
-  - If hysterectomy: inform that fertility is ended; discuss menopause (ovaries
-    usually conserved in caesarean hysterectomy unless otherwise indicated)
-    and psychological support. [CLINICAL EXPLANATION]
-  - Early pregnancy: a live first-trimester caesarean scar pregnancy is a
-    direct precursor of praevia percreta — senior consultant counselling at
-    diagnosis is mandatory.
-
-================================================================================
-15. HIGH-YIELD REVISION
-================================================================================
-
-15.1 Master numbers and cutoffs
-  - Terminology (> 16 weeks): praevia = covers internal os; low-lying = edge
-    1-19 mm; normal >= 20 mm. Obsolete: Grade I-IV, minor/major, partial,
-    marginal.
-  - Praevia RF: previous praevia aOR 9.7; ART/IVF OR 3.76; endometriosis
-    OR 3.31; prior prelabour CS aOR 2.62; smoking RR 1.7; age >= 35;
-    multiparity; interpregnancy interval < 1 year.
-  - PAS RF: prior CS + anterior low-lying/praevia (> 90%); first-trimester
-    CSP; myomectomy; repeated curettage; Asherman; ablation; UAE; ART/IVF
-    OR 2.27.
-  - Silver table: prior CS 0,1,2,3,4,>=5 -> praevia incidence ~0.4-0.5%,
-    1.0% (10/1000), ~1.7%, 2.8% (28/1000), ~3-5%, ~5-10%; PAS with praevia
-    3% (3.3%), 11%, 40%, 61%, 67%, 67%; without praevia 0.03%, 0.2%, 0.1%,
-    0.8%, 0.8%, 4.7%.
-  - Up to 43.9% of prenatally labelled percreta = scar dehiscence.
-  - TVS schedule: anomaly 18+6-21+6 -> immediate TVS if TAS suspicious
-    (reclassifies 26-60% false-positive TAS) -> TVS 32 weeks -> TVS 36 weeks
-    if < 20 mm at 32 in asymptomatic.
-  - > 90% of low-lying placentas at 20 weeks resolve; prior CS scar resolution
-    ~50%.
-  - Migration failure predictors: posterior praevia; prior CS scar; thick edge
-    > 1 cm; os overlap > 20 mm at 20 weeks.
-  - 36-week TVS: > 20 mm routine vaginal; 11-20 mm trial of vaginal birth
-    (69-90% success) after counselling; <= 10 mm or covering os planned
-    elective CS (covering os mandatory).
-  - Cervical length before 34 weeks: < 30 mm, especially < 25 mm, predicts
-    massive APH, emergency preterm CS < 34 weeks and peripartum hysterectomy.
-  - FIGO PAS: 1 accreta (superficial, normal serosa, no cleavage plane);
-    2 increta (deep myometrium, intact serosa, bluish bulge + Dimple Sign);
-    3a serosa only; 3b bladder (most common extrauterine organ, haematuria
-    ~25%); 3c parametrium/broad ligament/pelvic sidewall/cervix/bowel.
-  - US PAS: lacunae most sensitive (sensitivity ~80-93%; > 10 cm/s turbulent);
-    clear zone loss sensitivity ~80%; myometrial thinning < 1 mm; bladder
-    wall interruption specificity > 95% for 3a/3b; bulge/exophytic mass
-    pathognomonic for 3b; bridging vessels perpendicular; lacunar feeders
-    > 10 cm/s.
-  - MRI accuracy comparable (sensitivity ~90-94%, specificity ~85-95%);
-    avoid gadolinium; T2 dark bands (> 2 cm), hourglass bulge, heterogeneous
-    signal, myometrial interruption, bladder tenting.
-  - Outpatient after 32 weeks only if close to hospital, 24/7 transport,
-    companion at home, understands warning symptoms.
-  - Keep Hb >= 11 g/dL (oral/IV iron).
-  - Steroids: single course 34+0-35+6 weeks (earlier if preterm threatened).
-  - Tocolysis: nifedipine or atosiban <= 48 h only to complete steroids; never
-    beta-agonists.
-  - Delivery windows: PAS 35+0-36+6; symptomatic/complicated praevia
-    34+0-36+6; uncomplicated asymptomatic praevia 36+0-37+0 (up to 37+6 if
-    completely uncomplicated); low-lying 11-20 mm 37+0-38+6 or spontaneous
-    labour.
-  - Unscheduled bleeding in PAS > 50% after 36 weeks.
-  - NPSA/RCOG bundle: 6 elements (consultant obstetrician; consultant
-    anaesthetist; blood/products on site; MDT; written consent; Level 2
-    critical care bed).
-  - TXA 1 g IV over 10 min, repeat once after 30 min if bleeding continues.
-  - Expectant PAS: resorption median 3-6 months, ~78% success; 15-30%
-    secondary PPH/sepsis/DIC/delayed hysterectomy; methotrexate
-    contraindicated.
-  - Triple-P: P1 incision 2 cm above placenta; P2 internal iliac balloons;
-    P3 en-bloc excision + reconstruction with 2 cm healthy lower lip.
-  - Prophylactic internal iliac/uterine balloons not routinely recommended (no
-    RCT efficacy; thrombosis, dissection, limb ischaemia).
-
-15.2 Golden rules (source)
-  1. In placenta praevia the PAS risk escalates with each prior caesarean:
-     3% (0), 11% (1), 40% (2), 61% (3), 67% (>= 4) — Silver et al.
-  2. The two definitions that replace every old grade: low-lying placenta =
-     edge < 20 mm from internal os; placenta praevia = covering internal os.
-  3. Prior caesarean scar plus anterior low-lying placenta/praevia accounts
-     for > 90% of PAS — that combination is the referral trigger, not
-     placental position alone.
-  4. The urinary bladder (3b) is the most frequently invaded extrauterine
-     organ; broad ligament/parametrial invasion is 3c.
-  5. Grade 2 (increta) is distinguished at laparotomy by bluish/purple serosal
-     bulging, craniocaudal hypervascularity and a positive Dimple Sign.
-  6. A uterine window is not percreta: placenta seen through stretched
-     translucent serosa but villi do not cross it; separates normally.
-  7. TVS is the safe gold standard even in bleeding praevia — probe in
-     anterior fornix; digital vaginal examination is contraindicated.
-  8. At 36 weeks an edge of 11-20 mm permits a trial of labour (69-90%
-     success) when the head is below the placental edge and there is no
-     bleeding; <= 10 mm mandates elective CS.
-  9. Migration fails with a posterior placenta, prior caesarean scar
-     (resolution ~50%), thick (> 1 cm) edge, or > 20 mm os overlap at 20
-     weeks.
-10. Multiple irregular lacunae with turbulent flow > 10 cm/s are the single
-      most predictive ultrasound marker of PAS; perpendicular bridging vessels
-      are the classic Doppler hallmark.
-11. MRI is complementary, not superior, to expert TVS with colour Doppler —
-      reserve for posterior/lateral praevia, grade 3c parametrial invasion and
-      equivocal scans.
-12. Bladder-line interruption is highly specific (> 95%) for serosal/bladder
-      invasion, whereas myometrial thinning < 1 mm can also reflect simple
-      scar dehiscence.
-13. Master delivery triad: PAS 35+0-36+6; symptomatic/complicated praevia
-      34+0-36+6; uncomplicated asymptomatic praevia 36+0-37+0 (up to 37+6 if
-      no risk factors).
-14. Give a single corticosteroid course at 34+0-35+6 weeks (earlier if
-      preterm birth threatened); tocolysis is permitted for 48 hours only to
-      complete the course.
-15. Cervical cerclage and prophylactic tocolysis are not recommended in
-      praevia; admitted women need mechanical VTE prophylaxis rather than
-      reflex LMWH.
-16. In confirmed PAS the gold standard is total caesarean hysterectomy
-      through a high fundal incision with placenta left undisturbed in situ —
-      never attempt forced manual removal and never give routine uterotonics
-      before closing the hysterotomy.
-17. Subtotal (supracervical) hysterectomy is usually inadequate in praevia
-      accreta: persistent bleeding comes from the invaded cervix and lower
-      segment fed by cervical, vaginal and vesical collaterals.
-18. Adjuvant methotrexate is strictly not recommended when the placenta is
-      left in situ — third-trimester trophoblasts barely divide, so there is
-      no efficacy but real myelosuppression and neutropenic sepsis.
-19. Triple-P = P1 placental localisation (incision 2 cm above), P2 pelvic
-      devascularisation (internal iliac balloons), P3 placental
-      non-separation with en-bloc myometrial excision and reconstruction.
-
-15.3 Examiner traps (source)
-  - "Grade II anterior placenta praevia" — obsolete; use praevia/low-lying/
-    normal beyond 16 weeks.
-  - Uterine window vs true percreta — thinned lower segment is not always
-    percreta; villi do not invade in dehiscence and placenta separates cleanly.
-  - "The placenta moved up" — migration is apparent (lower-segment elongation +
-    trophotropism), not true movement; never promise resolution at 20 weeks.
-  - "MRI is the gold standard, so give gadolinium" — expert TVS is first-line;
-    avoid IV gadolinium in pregnancy; use T2 HASTE/TrueFISP.
-  - Terbutaline for "tocolysis until term" — tocolysis is 48 h only to complete
-    steroids; beta-mimetics mask hypovolaemia; stop if compromised.
-  - Subtotal hysterectomy and routine oxytocin — both cause catastrophic
-    bleeding in PAS; total hysterectomy with placenta in situ is the answer.
-
-15.4 Key comparison tables
-
-  Placental edge and delivery:
-
-  +-----------------------------------+----------------------------------------+-----------------------------------------+
-  | 36-week TVS edge                  | Diagnosis                              | Mode of delivery                        |
-  +-----------------------------------+----------------------------------------+-----------------------------------------+
-  | > 20 mm                           | Normal placental location              | Routine vaginal delivery                |
-  | 11-20 mm                          | Low-lying placenta                     | Trial of vaginal birth after counselling|
-  | <= 10 mm                          | Low-lying placenta, praevia-equivalent | Planned elective caesarean section      |
-  | Covering os (0 mm)                | Placenta praevia                       | Planned elective caesarean section      |
-  +-----------------------------------+----------------------------------------+-----------------------------------------+
-
-  FIGO PAS grades:
-
-  +-------------+-----------------------------+------------------------------------------+-------------------------------------------------+
-  | Grade       | Term                        | Depth/extension                          | Key operative/clinical clue                     |
-  +-------------+-----------------------------+------------------------------------------+-------------------------------------------------+
-  | 1           | Accreta (creta/vera)        | Superficial myometrium, no muscle invasion| No cleavage plane; normal serosa                |
-  | 2           | Increta                     | Deep myometrium, serosa intact           | Bluish bulge, dense craniocaudal vessels,       |
-  |             |                             |                                          | positive Dimple Sign                            |
-  | 3a          | Percreta — serosal          | Breaches serosa only                     | Placenta visible through serosa; bladder intact |
-  | 3b          | Percreta — vesical          | Invades urinary bladder                  | Haematuria (~25%); bladder mass                 |
-  | 3c          | Percreta — pelvic           | Broad ligament/parametrium/sidewall/    | Lateral hourglass bulge into parametrium/iliac  |
-  |             |                             | cervix/bowel                             | vessels                                         |
-  | Differential| Uterine scar dehiscence     | No villous invasion                      | Translucent serosa, no neovascularity; clean    |
-  |             | ("uterine window")          |                                          | separation                                      |
-  +-------------+-----------------------------+------------------------------------------+-------------------------------------------------+
-
-  Delivery windows:
-
-  +----------------------------------------+----------------------------+
-  | Scenario                               | Delivery window            |
-  +----------------------------------------+----------------------------+
-  | Suspected/confirmed PAS                | 35+0-36+6 weeks            |
-  | Symptomatic/complicated praevia        | 34+0-36+6 weeks            |
-  | Uncomplicated asymptomatic praevia     | 36+0-37+0 weeks (up to 37+6 if completely uncomplicated) |
-  | Low-lying 11-20 mm at 36 weeks         | 37+0-38+6 weeks (or spontaneous labour) |
-  | Life-threatening haemorrhage           | Immediate caesarean        |
-  +----------------------------------------+----------------------------+
-
-15.5 Rapid-recall flashcards (source Q&A)
-
-  Q1. How does RCOG GTG 27a define placenta praevia versus low-lying placenta
-      after 16 weeks?
-  A. Praevia: placenta lies directly over the internal cervical os. Low-lying
-     (> 16 weeks): edge does not cover os but lies < 20 mm from it on TAS or
-     TVS. Normal: edge >= 20 mm. "Grade I-IV", "minor/major", "partial" and
-     "marginal" are abandoned.
-
-  Q2. State the Silver et al. PAS risk in women WITH placenta praevia by
-      number of previous caesarean sections.
-  A. 0 CS 3%; 1 CS 11%; 2 CS 40%; 3 CS 61%; 4 CS 67%; >= 5 CS 67%. Without
-     praevia: 0.03%, 0.2%, 0.1%, 0.8%, 0.8% and 4.7%.
-
-  Q3. Primary histopathological defect in PAS, and FIGO grades 1, 2, 3a, 3b,
-      3c definitions?
-  A. Partial or complete absence of decidua basalis with defective Nitabuch
-     fibrinoid layer. Grade 1 accreta = superficial myometrial attachment;
-     grade 2 increta = deep myometrial invasion with intact serosa (bluish
-     bulge + Dimple Sign); 3a = serosal breach only; 3b = urinary bladder
-     invasion; 3c = broad ligament/parametrium/pelvic sidewall/cervix/bowel.
-
-  Q4. RCOG antenatal TVS schedule after low-lying placenta/praevia suspected
-      at anomaly scan?
-  A. 18+6-21+6 weeks anomaly scan -> immediate TVS if TAS suspicious
-     (reclassifies 26-60% of false positives) -> TVS at 32 weeks (> 90%
-     resolve) -> if still < 20 mm at 32 weeks in asymptomatic woman, TVS at
-     36 weeks to decide mode of delivery.
-
-  Q5. At 36-week TVS, how does placental edge distance determine mode of
-      delivery?
-  A. > 20 mm normal routine vaginal birth. 11-20 mm trial of vaginal delivery
-     may be offered (69-90% success) after counselling on intrapartum
-     haemorrhage. <= 10 mm or covering os = planned elective caesarean.
-
-  Q6. Which factors predict failure of placental "migration"?
-  A. Posterior placenta praevia (slower than anterior); previous caesarean
-     scar (resolution falls to ~50%); thick placental edge > 1 cm; overlap of
-     internal os by > 20 mm at 20 weeks. Migration is apparent — lower-segment
-     elongation plus trophotropism, not true movement.
-
-  Q7. Clinical significance of cervical length on TVS before 34 weeks in
-      asymptomatic praevia?
-  A. Cervix < 30 mm (especially < 25 mm) or progressive shortening predicts
-     massive antepartum haemorrhage, emergency preterm caesarean < 34 weeks
-     and peripartum hysterectomy — triggers earlier steroids, admission and a
-     lower delivery threshold.
-
-  Q8. List the six standardised 2D grayscale and four colour Doppler signs of
-      PAS.
-  A. Grayscale: (1) abnormal lacunae (most sensitive), (2) loss of
-     retroplacental clear zone, (3) myometrial thinning < 1 mm, (4) bladder
-     wall interruption, (5) placental bulge, (6) focal exophytic mass.
-     Doppler: (1) uterovesical hypervascularity, (2) subplacental
-     hypervascularity, (3) perpendicular bridging vessels, (4) lacunar feeder
-     jets > 10 cm/s.
-
-  Q9. When is pelvic MRI indicated in suspected PAS, and what are the five
-      classic T2 signs?
-  A. Indications: posterior/lateral praevia obscured by fetal head, suspected
-     parametrial invasion (grade 3c), equivocal ultrasound or severe obesity —
-     without gadolinium. Signs: dark intraplacental bands, abnormal uterine
-     bulge (hourglass), heterogeneous placental signal, focal myometrial
-     interruption and bladder tenting.
-
-  Q10. When should antenatal corticosteroids and tocolysis be given in
-       praevia/PAS?
-  A. A single corticosteroid course at 34+0-35+6 weeks (earlier if preterm
-     birth threatened). Tocolysis (nifedipine/atosiban, never beta-agonists)
-     for 48 hours only to complete steroids; contraindicated if delivery is
-     indicated for maternal or fetal compromise.
-
-  Q11. Compare the planned delivery windows for PAS, symptomatic praevia and
-       uncomplicated praevia.
-  A. PAS 35+0-36+6 weeks; symptomatic/complicated praevia 34+0-36+6 weeks;
-     uncomplicated asymptomatic praevia 36+0-37+0 weeks (up to 37+6 if no risk
-     factors).
-
-  Q12. What are the six components of the NPSA/RCOG care bundle for PAS and
-       major praevia?
-  A. (1) Consultant obstetrician supervising delivery; (2) consultant
-     anaesthetist supervising anaesthesia; (3) blood and blood products
-     immediately available on site; (4) multidisciplinary preoperative
-     involvement (urology, oncology, vascular, IR, neonatology); (5)
-     documented discussion and consent for hysterectomy, massive transfusion,
-     cell salvage and leaving placenta in situ; (6) a Level 2 critical care
-     bed.
-
-  Q13. Why is regional anaesthesia preferred in praevia/PAS, and what must be
-       done if the placenta is transected during uterine entry?
-  A. Regional (CSE/spinal) anaesthesia reduces operative blood loss and
-     transfusion requirement compared with GA; volatile agents cause atony.
-     If the placenta is inadvertently incised, clamp the umbilical cord
-     immediately after fetal delivery to prevent acute fetal exsanguination.
-
-  Q14. Why is total caesarean hysterectomy with placenta in situ preferred
-       over manual removal or subtotal hysterectomy in PAS?
-  A. Forced manual removal tears the invaded bed and causes torrential
-     haemorrhage; routine uterotonics partially detach the placenta. Subtotal
-     hysterectomy leaves invaded cervix and lower segment behind, fed by
-     cervical, vaginal and vesical collaterals — total hysterectomy is
-     required.
-
-  Q15. In expectant management of PAS (placenta left in situ), why is
-       methotrexate contraindicated, and what are the three "P"s of the
-       Triple-P procedure?
-  A. Third-trimester trophoblasts barely divide, so methotrexate has no
-     efficacy but causes myelosuppression, neutropenic sepsis and hepatorenal
-     toxicity. Triple-P: P1 perioperative placental localisation (incision
-     2 cm above placenta); P2 pelvic devascularisation (internal iliac
-     occlusion balloons); P3 placental non-separation with en-bloc myometrial
-     excision and reconstruction.
-
-15.6 MCQs with answers and explanations (source)
-
-  MCQ 1. G4P3 with three previous lower-segment caesarean sections has an
-  anterior placenta completely covering the internal os at 20 weeks. According
-  to Silver et al. cited in RCOG GTG 27a, approximate PAS risk?
-  A. 11%
-  B. 40%
-  C. 61%
-  D. 95%
-  Answer: C. In placenta praevia PAS risk is 3% (0 prior CS), 11% (1), 40% (2),
-  61% (3), 67% (4 or more). Three previous CS carry ~61% risk, mandating
-  referral to a specialist PAS centre and delivery with the NPSA bundle.
-
-  MCQ 2. Primigravida: 20-week anomaly scan suggests placenta reaches internal
-  os. TVS shows leading edge 14 mm from internal os. No bleeding, no prior
-  uterine surgery. Correct classification and next step?
-  A. Grade II minor placenta praevia — elective caesarean at 34 weeks
-  B. Low-lying placenta (< 20 mm) — follow-up TVS at 32 weeks
-  C. Normal placental location — discharge from ultrasound follow-up
-  D. Urgent pelvic MRI with gadolinium at 24 weeks
-  Answer: B. Beyond 16 weeks, edge < 20 mm not covering os is low-lying
-  placenta. In an uncomplicated woman next step is TVS at 32 weeks (> 90%
-  resolve); if still < 20 mm, final TVS at 36 weeks decides mode of delivery.
-
-  MCQ 3. Same woman is asymptomatic at 36 weeks. Fetal head cephalic and
-  engaged below placental edge; TVS edge 15 mm from internal os. Most
-  appropriate recommendation?
-  A. Mandatory classical caesarean at 35+0 weeks
-  B. Trial of vaginal delivery after counselling about increased intrapartum
-     haemorrhage risk
-  C. Cervical cerclage at 36 weeks followed by induction at 41 weeks
-  D. Immediate caesarean hysterectomy under general anaesthesia
-  Answer: B. A 36-week edge of 11-20 mm in an asymptomatic woman permits trial
-  of vaginal birth, achieving 69-90% vaginal delivery with active third-stage
-  management and readiness for haemorrhage. Elective caesarean is mandatory at
-  <= 10 mm or when placenta covers os.
-
-  MCQ 4. G3P2 with two prior caesarean sections and anterior placenta praevia
-  referred at 26 weeks. Single most sensitive and predictive ultrasound marker
-  of PAS?
-  A. Single subchorionic haematoma < 1 cm near fundus
-  B. Numerous large irregular intraplacental lacunae with turbulent flow
-     > 10 cm/s
-  C. Retroplacental myometrium > 8 mm with intact clear zone
-  D. Absent umbilical artery end-diastolic flow
-  Answer: B. Multiple irregular lacunae (Finberg grade 3+, "Swiss-cheese") fed
-  by high-velocity (> 10 cm/s), low-resistance jets are the most sensitive and
-  predictive sign. Loss of clear zone, myometrial thinning < 1 mm, bladder-line
-  interruption and perpendicular bridging vessels complete the panel.
-
-  MCQ 5. At laparotomy for suspected PAS at 35+4 weeks, lower segment shows
-  bluish-purple placental bulge with dense craniocaudal serosal vessels, but
-  villi have not breached serosa and bladder is free. FIGO grade?
-  A. Grade 1 accreta
-  B. Grade 2 increta
-  C. Grade 3a percreta (serosa only)
-  D. Grade 3b percreta (bladder)
-  Answer: B. Deep myometrial invasion with intact serosa is grade 2 (increta),
-  recognised by bluish discolouration, placental bulge, craniocaudal
-  neovascularity and positive Dimple Sign. Grade 1 has normal serosa, 3a
-  breaches serosa, 3b invades bladder, 3c invades parametrium.
-
-  MCQ 6. A 31-year-old with confirmed FIGO grade 2 PAS has had no bleeding or
-  contractions. According to RCOG GTG 27a, when should she receive
-  corticosteroids and when should she be delivered?
-  A. Steroids at 28 weeks; delivery at 32+0-33+6 weeks
-  B. Steroids at 34+0-35+6 weeks; delivery at 35+0-36+6 weeks
-  C. Steroids at 37 weeks; delivery at 39+0-40+0 weeks
-  D. No steroids; await spontaneous labour at term
-  Answer: B. A single corticosteroid course is given at 34+0-35+6 weeks.
-  Planned delivery for PAS at 35+0-36+6 weeks in a specialist centre balances
-  fetal maturity against unscheduled haemorrhage, which rises sharply after
-  36 weeks.
-
-  MCQ 7. At 31 weeks with known praevia, moderate painless bleed with mild
-  tightenings. Maternal observations and CTG reassuring; bleeding settles.
-  Which statement is correct?
-  A. Emergency McDonald cerclage should be inserted immediately
-  B. IV terbutaline should run continuously until 37 weeks
-  C. Tocolysis (avoiding beta-mimetics) may be used for 48 hours to complete
-     corticosteroids; cerclage is not recommended
-  D. Digital vaginal examination must be performed before steroids
-  Answer: C. In stable symptomatic praevia < 34 weeks, give corticosteroids
-  and consider tocolysis for 48 hours only to complete the course, avoiding
-  beta-mimetics that mask hypovolaemia. Maintenance tocolysis and cerclage are
-  not recommended, and digital vaginal examination is contraindicated.
-
-  MCQ 8. Which combination best represents gold-standard anaesthetic and
-  operative protocol for planned definitive surgery for FIGO grade 2 PAS at
-  35+5 weeks?
-  A. GA with high-dose sevoflurane -> low transverse incision through placenta
-     -> manual extraction -> oxytocin 40 IU
-  B. Regional anaesthesia (CSE) + NPSA bundle -> high fundal incision avoiding
-     placenta -> ligate cord, omit routine uterotonics, close uterus with
-     placenta in situ -> total caesarean hysterectomy
-  C. Spinal anaesthesia -> manual removal -> subtotal hysterectomy leaving
-     invaded cervix
-  D. Local infiltration -> vaginal misoprostol induction -> postpartum
-     methotrexate 50 mg/m2
-  Answer: B. The RCOG bundle, regional anaesthesia, high incision clear of
-  placenta, immediate cord ligation without manual removal or routine
-  uterotonics, closure with placenta in situ and total hysterectomy define
-  definitive PAS surgery.
-
-  MCQ 9. A 30-year-old with grade 3c percreta extending to pelvic sidewall
-  strongly desires uterine preservation. After fundal delivery, placenta is
-  left in situ and uterus closed. Which postoperative agent is strictly
-  contraindicated?
-  A. Prophylactic broad-spectrum IV antibiotics
-  B. Adjuvant methotrexate
-  C. Oral or IV iron
-  D. Tranexamic acid for acute bleeding
-  Answer: B. Methotrexate has no efficacy after delivery because third-
-  trimester trophoblasts are not rapidly dividing, and it causes severe
-  myelosuppression, neutropenic sepsis and hepatorenal toxicity. Expectant
-  management relies on antibiotics, surveillance and readiness for delayed
-  hysterectomy.
-
-  MCQ 10. During elective caesarean for uncomplicated praevia in a district
-  hospital, surgeon finds large bluish-purple lower-segment bulge with dense
-  craniocaudal vessels. Mother and fetus stable with no bleeding. Correct
-  immediate action?
-  A. Incise directly through bulge, manually extract placenta and pack uterus
-  B. Pause, do not incise uterus or disturb placenta, summon senior
-     obstetric/anaesthetic/urological support and blood products — or close and
-     transfer urgently if unit cannot manage PAS
-  C. Give IV ergometrine and apply forceful cord traction before delivery
-  D. Perform bilateral oophorectomy before opening uterus
-  Answer: B. Unsuspected PAS in a stable mother and fetus demands a pause:
-  avoid incising placenta, mobilise MDT and blood bank, then deliver through a
-  high incision clear of placenta. If unit lacks resources, close abdomen and
-  transfer urgently to a specialist PAS centre.
-

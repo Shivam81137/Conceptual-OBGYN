@@ -4,8 +4,9 @@ Source tag: Handwritten benign gynaecology revision (obygn 2 pdf, pp. 4-14); RCO
 Rebuild basis: Corpus-derived rebuild of the existing structured module source material. No source PDF was opened in this pass and the RCOG guideline was not independently re-verified live; guideline attribution is as recorded in the source material. Independent verification of current guideline versions remains pending. [SOURCE NOTE]
 
 ======================================================================
-01. TOPIC / INTRODUCTION
-======================================================================
+
+01. Topic / Clinical Overview
+==============================================================================
 
 [SOURCE NOTE] This module is a complete PG clinical revision of chronic pelvic pain (CPP), based on RCOG Green-top Guideline No. 41 as recorded in the source material, with Rome III and Rome IV frameworks for irritable bowel syndrome (IBS) and a symptom-complex, mechanism-based clinical approach.
 
@@ -35,9 +36,39 @@ Rebuild basis: Corpus-derived rebuild of the existing structured module source m
 
 [SOURCE NOTE] Evidence base: handwritten benign gynaecology revision (obygn 2 pdf, pp. 4-14) citing RCOG Green-top Guideline No. 41 and Rome III/IV frameworks. This is a corpus-derived rebuild; live guideline verification is pending.
 
-======================================================================
-02. DEFINITION
-======================================================================
+Visual and clinical label key
+-----------------------------
+The following professional labels are used throughout this module:
+
+  [SOURCE NOTE]           Fact preserved from the existing clinical source material.
+  [CURRENT GUIDELINE]     Guidance named in the source material or checked against an
+                          official guideline/source retrieved during this rebuild.
+  [RESEARCH EVIDENCE]     Evidence from a named study, trial, meta-analysis or review.
+  [CLINICAL EXPLANATION]  Added bridging or established clinical explanation.
+  [UPDATE / CORRECTION]   Correction or update to the existing module content.
+  [HIGH-YIELD]            High-yield examination point.
+  [RED FLAG]              Urgent or safety-critical finding requiring prompt action.
+  [CAUTION]               Important precaution, pitfall or contraindication.
+  [FIRST-LINE]            First-line option where a treatment sequence is described.
+
+Evidence labels record provenance and do not replace clinical judgement.
+
+Evidence verification record
+----------------------------
+Access date: 2026-12-24.
+
+Official or authoritative sources actually retrieved during this rebuild pass:
+1. The Initial Management of Chronic Pelvic Pain (Green-top Guideline No. 41). https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-initial-management-of-chronic-pelvic-pain-green-top-guideline-no-41/
+   Retrieved 2026-12-24 (HTTP 200). Checked: Official page retrieved during this rebuild pass; page title and publication/update information displayed on the page were checked against the guideline attribution in this module.
+
+Items not independently verified in this pass (pending):
+- Official page summary/version information was retrieved, but the complete guideline document was not downloaded; line-by-line verification of every dose, threshold, classification and epidemiological figure remains pending.
+- Independent clinical review of management flowcharts and clinician sign-off remain pending.
+
+Only sources actually retrieved are listed above. Attributions not listed remain as preserved from the existing source material. This module is not marked FINALIZED pending the outstanding verification items and clinician sign-off.
+
+02. Definition
+==============================================================================
 
 [SOURCE NOTE] Chronic pelvic pain is persistent or recurrent pelvic or lower abdominal pain in a woman, generally present for at least 6 months, that is not exclusively related to menstruation, intercourse or pregnancy.
 
@@ -66,9 +97,8 @@ Rebuild basis: Corpus-derived rebuild of the existing structured module source m
 - CPP versus recurrent acute pain: the 6-month duration criterion defines the chronic pathway; new acute severe pain needs emergency assessment (ectopic pregnancy, torsion, rupture, infection).
 - CPP is not a diagnosis of exclusion; it is a positive clinical syndrome requiring mechanism mapping and exclusion of red flags/differential diagnoses.
 
-======================================================================
-03. INCIDENCE
-======================================================================
+03. Incidence
+==============================================================================
 
 [SOURCE NOTE] The source material does not provide incidence rates or numerical data for chronic pelvic pain in the general population, in gynaecology clinics, by age, or for any of the underlying causes (endometriosis, adenomyosis, IBS, bladder pain syndrome, pelvic floor dysfunction, nerve entrapment, residual/trapped ovary).
 
@@ -80,17 +110,15 @@ Rebuild basis: Corpus-derived rebuild of the existing structured module source m
 
 Data limitation: incidence is the number of new cases in a defined population over a defined period. The source gives no incidence figures for CPP or its causes; numerical incidence must be taken from current epidemiological sources and is not available from the source material.
 
-======================================================================
-04. PREVALENCE
-======================================================================
+04. Prevalence
+==============================================================================
 
 [SOURCE NOTE] The source material does not provide prevalence estimates for chronic pelvic pain overall, in primary care/gynaecology, in high-risk groups, or for individual mechanisms. It does not report how common endometriosis, adenomyosis, IBS, bladder pain syndrome, nerve entrapment, residual ovary or trapped ovary is among women with CPP.
 
 [CLINICAL EXPLANATION] Prevalence is the proportion of a population with the condition at a point in time or during a period and must not be confused with incidence. The source describes CPP as a multifactorial, frequently overlapping symptom complex and notes that repeated consultations are common, but it gives no percentages or ratios. Any exact prevalence figure would require external epidemiological data and independent verification.
 
-======================================================================
-05. RISK FACTORS
-======================================================================
+05. Risk Factors
+==============================================================================
 
 [SOURCE NOTE] The source material does not present a formal epidemiological risk-factor table with odds ratios or rates. It does identify clinical contexts, causes and mechanisms that predispose to or accompany chronic pelvic pain:
 
@@ -119,9 +147,8 @@ E. Protective factors
 
 Data limitation: no genetic, familial, maternal or fetal risk factors are described; no quantified risk estimates are provided.
 
-======================================================================
-06. PATHOPHYSIOLOGY
-======================================================================
+06. Pathophysiology
+==============================================================================
 
 [SOURCE NOTE] Core concepts:
 1. Chronic pelvic pain is multifactorial; several mechanisms may coexist. The history and examination should suggest which mechanisms contribute, and each points to a different part of management.
@@ -168,9 +195,150 @@ G. Non-gynaecological and overlapping pain
 - Central sensitisation produces widespread or persistent pain with overlapping IBS/migraine/fibromyalgia/sleep disturbance; CBT, graded activity, sleep care and multidisciplinary pain programmes are relevant.
 - Because mechanisms overlap, a single-organ explanation may miss important contributors.
 
-======================================================================
-07. CLASSIFICATION / TYPES / GRADING / STAGING
-======================================================================
+07. Clinical Features
+==============================================================================
+
+[SOURCE NOTE] CPP is a symptom complex. Key features:
+- Persistent or recurrent pelvic/lower abdominal pain for at least 6 months, not exclusively related to menstruation, intercourse or pregnancy.
+- Impairment of physical function, sleep, sexual health, work and relationships.
+- Repeated consultations and sometimes repeated investigations or surgery.
+- Coexisting psychological distress.
+- Multiple possible contributors may be present simultaneously.
+
+A. History features described in the source
+- Pain: location, duration, onset, severity and pattern.
+- Cycle: relationship to menstruation, ovulation or intercourse.
+- Function: relation to bladder filling/voiding, bowel movements, food, posture and exercise.
+- Gynaecological: bleeding pattern, vaginal discharge, dyspareunia, dyschezia, dysuria, urgency/frequency.
+- Surgical history: previous pelvic surgery, caesarean section, endometriosis, infection, trauma and pregnancy history.
+- Systemic: bowel and urinary symptoms, weight loss, rectal bleeding, haematuria, fever or systemic features.
+- Impact: sleep, fatigue, mood, sexual function, daily life and prior treatment response.
+
+B. Mechanism-specific clinical clues
+- Visceral: deep, cramping, poorly localised pain with autonomic features; may be associated with dysmenorrhoea, dyspareunia, dyschezia, dysuria, bleeding or bowel/urinary symptoms.
+- Somatic/musculoskeletal: pain related to movement, posture or exercise; reproducible by abdominal wall contraction (Carnett-type), palpation of pelvic floor/myofascial trigger points, hip/spine/pelvic girdle assessment.
+- Neuropathic: burning, electric, shooting or tingling pain, often with allodynia, numbness or altered sensation, after abdominal incision, port placement, pelvic surgery or scar formation.
+- Nociplastic/central: widespread or persistent pain, sleep disturbance, fatigue, mood distress, overlapping IBS, migraine, fibromyalgia or bladder pain syndrome.
+
+C. Specific cause features
+- Endometriosis: cyclical or non-cyclical pain, dysmenorrhoea, deep dyspareunia, dyschezia, dysuria, infertility. Severity does not reliably correlate with disease burden; normal ultrasound does not exclude superficial peritoneal endometriosis.
+- Adenomyosis: heavy menstrual bleeding, dysmenorrhoea, chronic pelvic pain, bulky/tender uterus.
+- Pelvic venous congestion: dull, heavy pelvic ache, often worse after prolonged standing, late in the day or after intercourse. Imaging alone does not prove causation.
+- Fibroids, PID, ovarian cysts/masses, adhesions, pelvic malignancy and postoperative complications: variable pain; consider according to history and examination.
+- Residual ovary syndrome: pelvic pain, mass symptoms, dyspareunia; remnant may be cystic, hormonally active or adherent. Hormonal activity in a presumed post-oophorectomy patient suggests residual ovarian tissue.
+- Trapped ovary syndrome: pain or dyspareunia due to adhesions tethering the retained ovary to pelvic sidewall, bowel or vaginal cuff.
+- Ilioinguinal/iliohypogastric entrapment: burning, shooting or stabbing pain in lower abdominal wall, groin, mons/labia majora or upper medial thigh; aggravated by coughing, hip extension, movement, tight clothing or pressure over scar; paraesthesia, numbness or hypersensitivity; trigger point or Tinel-like reproduction near incision. Differential: hernia, hip/spinal disease, pelvic floor pain, visceral pain.
+- IBS: abdominal pain/discomfort related to defecation, altered stool frequency or form, bloating; alarm features such as weight loss or rectal bleeding need evaluation.
+
+D. Non-gynaecological causes to consider
+- IBS, inflammatory bowel disease, constipation, urinary tract infection, bladder pain syndrome, ureteric stone, abdominal wall pain, hernia, hip/spinal disease and pelvic floor dysfunction.
+
+E. Red flags and emergency presentations
+- Acute severe pain: ectopic pregnancy, torsion, rupture, infection or other emergency.
+- Fever/sepsis: PID or abscess.
+- Palpable mass: tumour, abscess or complex adnexal pathology.
+- Postmenopausal bleeding: endometrial malignancy pathway.
+- Unexplained weight loss: malignancy, chronic infection or systemic disease.
+- Haematuria or rectal bleeding: urological or gastrointestinal pathology.
+- Any new acute change in pain: consider ectopic pregnancy and acute emergencies.
+
+F. Atypical and overlooked presentations
+- Pain with normal scans; pain with normal laparoscopy (does not invalidate pain).
+- Post-caesarean or post-port-site groin pain from nerve entrapment misattributed to recurrent hernia or gynaecological disease.
+- Abdominal wall or pelvic floor pain mislabelled as visceral.
+- Neuropathic pain treated as infection or inflammation.
+- Central sensitisation with widespread pain being missed because clinicians focus only on a single organ.
+
+08. Diagnosis
+==============================================================================
+
+[SOURCE NOTE] Diagnosis is clinical and structured: history -> consented examination -> red-flag screen -> targeted investigations -> mechanism mapping.
+
+A. Clinical suspicion and history
+- Pain present for at least 6 months, persistent or recurrent, pelvic/lower abdominal, not exclusively related to menstruation, intercourse or pregnancy.
+- Characterise location, duration, onset, severity and pattern.
+- Ask about cyclical, ovulatory, coital, bladder, bowel, postural and exercise relationships.
+- Review bleeding, discharge, dyspareunia, dyschezia and urinary symptoms.
+- Review surgery, caesarean, endometriosis, infection, trauma and pregnancy history.
+- Screen for systemic features and red flags.
+- Assess impact on sleep, fatigue, mood, sexual function, daily life and prior treatment response.
+- Use a validated pain/symptom and menstrual diary where helpful.
+
+B. Examination
+- General assessment, scars, hernias, focal trigger points and Carnett-type abdominal wall assessment where appropriate.
+- Pelvic examination with consent: vulva, vaginal walls, cervix, pelvic floor tone/tenderness, uterine mobility, adnexal masses/tenderness, posterior fornix/nodularity.
+- Musculoskeletal assessment of hips, spine and pelvic girdle as indicated.
+- Trauma-informed care: explain each step, obtain consent for each component, allow the patient to pause or decline parts of the examination.
+- A normal pelvic examination does not exclude endometriosis or non-gynaecological pain.
+
+C. Diagnostic criteria and positive diagnosis
+- CPP: persistent/recurrent pain for at least 6 months, not exclusively menstrual/coital/pregnancy-related, with functional impact and/or distress; identify multiple possible contributors.
+- Four mechanisms mapped from history/examination (visceral, somatic/musculoskeletal, neuropathic, nociplastic/central).
+- IBS: apply Rome III if that framework is requested; apply Rome IV for current clinical classification (see Section 07E).
+- Residual ovary: surgical history (attempted oophorectomy with incomplete removal), symptoms, imaging/hormonal assessment and sometimes operative confirmation.
+- Trapped ovary: history (retained ovary), symptoms, imaging and operative findings.
+- Nerve entrapment: distribution of burning/shooting pain with focal trigger point/Tinel-like response; local anaesthetic block can support diagnosis.
+- Adenomyosis: TVS often first-line; MRI in selected uncertain cases.
+- Endometriosis: clinical suspicion; normal ultrasound does not exclude superficial peritoneal endometriosis; laparoscopy may be needed when the picture is convincing and management is not adequate.
+
+D. Differential diagnosis by presentation
+- Cyclical pain: endometriosis, adenomyosis; still consider other causes.
+- Positional/postcoital heaviness: pelvic venous congestion; imaging alone does not prove causation.
+- Post-surgical groin/lower abdominal burning pain: ilioinguinal/iliohypogastric nerve entrapment; differential hernia, hip/spinal disease, pelvic floor or visceral pain.
+- Pelvic mass after oophorectomy: residual ovary; after retained ovary: trapped ovary.
+- Bowel symptoms: IBS versus inflammatory bowel disease, constipation, malignancy (alarm features).
+- Urinary symptoms: urinary tract infection, bladder pain syndrome, ureteric stone.
+- Musculoskeletal: abdominal wall pain, hernia, hip/spine disease, pelvic floor dysfunction.
+- Acute severe pain: ectopic pregnancy, torsion, rupture, PID/abscess, other emergency.
+
+E. Red flags requiring urgent evaluation
+- Acute severe pain.
+- Pregnancy possibility (perform pregnancy test; consider ectopic pregnancy and acute emergencies with any new acute change).
+- Fever/sepsis.
+- Palpable mass.
+- Postmenopausal bleeding.
+- Unexplained weight loss.
+- Haematuria or rectal bleeding.
+- Suspected malignancy.
+
+F. Diagnostic pitfalls
+- Dismissing pain because examinations or scans are normal.
+- Forcing a single diagnosis onto a multifactorial presentation.
+- Ignoring functional and psychological impact.
+- Excluding endometriosis because ultrasound is normal.
+- Treating pelvic varicosities on imaging alone without clinical correlation.
+- Missing non-gynaecological causes because the patient is in a gynaecology clinic.
+- Missing postmenopausal bleeding or haematuria as red flags.
+- Labelling pain as IBS without assessing alarm features.
+- Offering laparoscopy reflexively or repeating negative laparoscopies without a new indication.
+- Swapping residual and trapped ovary syndromes.
+- Mixing Rome III and Rome IV thresholds.
+- Attributing post-incision groin pain to recurrent hernia/gynaecological disease without examining for nerve entrapment.
+
+G. Investigations and their place
+- Pregnancy test in reproductive-age patients when pregnancy is possible.
+- Urinalysis/culture for urinary symptoms; STI testing where risk or symptoms indicate.
+- Bloods (CBC, inflammatory markers or other tests) when infection, anaemia, inflammation or systemic disease is suspected.
+- TVS first-line for uterine/adnexal pathology, adenomyosis, endometrioma and selected deep endometriosis; normal TVS does not exclude superficial endometriosis, pelvic floor dysfunction, IBS or neuropathic pain.
+- MRI for selected deep endometriosis, adenomyosis, complex masses or unclear anatomy.
+- Cystoscopy/bowel tests driven by urinary/bowel red flags and clinical differential.
+- Laparoscopy: may diagnose and treat endometriosis or selected pathology when clinically indicated; not reflexive; can be negative and may create further adhesions. Counsel about benefits, risks, possibility of no visible pathology and chance pain may persist after surgery.
+- A local anaesthetic block can support the diagnosis of nerve entrapment when a clear nerve distribution is suspected.
+
+[CLINICAL EXPLANATION] Screening versus confirmatory testing: there is no screening test for CPP. Diagnosis is clinical. Laparoscopy is not a screening test and a negative laparoscopy does not invalidate the pain. Response to a hormonal trial does not confirm a diagnosis of endometriosis, and lack of response does not exclude it. Nerve block response supports but does not by itself define the syndrome.
+
+H. Diagnostic approach summary
+1. Confirm duration (>=6 months) and non-exclusivity from menstrual/coital/pregnancy relation.
+2. Screen for red flags; if present, investigate urgently outside the routine pathway.
+3. Characterise pain pattern and relationships; screen for gynaecological and non-gynaecological causes.
+4. Perform consented, trauma-informed abdominal/pelvic/musculoskeletal examination.
+5. Map the four mechanisms and list contributors.
+6. Test only to answer a clinical question (pregnancy test, urinalysis, bloods, TVS, selected MRI, cystoscopy/bowel tests, nerve block).
+7. Reserve laparoscopy for a clear clinical indication with realistic counselling.
+8. Build a multidisciplinary, function-focused plan.
+
+08.1 Classification, grading and staging
+----------------------------------------
 
 [SOURCE NOTE] There is no staging or grading system for chronic pelvic pain in this source. The module classifies pain by mechanism, by cyclical pattern, by specific postoperative ovarian syndrome, by nerve entrapment distribution, and by Rome III/IV criteria for IBS.
 
@@ -270,153 +438,8 @@ F. Red-flag categories
 G. Staging/grading
 [SOURCE NOTE] No staging or grading system exists for chronic pelvic pain. Endometriosis and adenomyosis may have imaging classifications elsewhere, but these are not provided in this source material. Rome III/IV are symptom criteria, not severity stages.
 
-======================================================================
-08. CLINICAL FEATURES
-======================================================================
-
-[SOURCE NOTE] CPP is a symptom complex. Key features:
-- Persistent or recurrent pelvic/lower abdominal pain for at least 6 months, not exclusively related to menstruation, intercourse or pregnancy.
-- Impairment of physical function, sleep, sexual health, work and relationships.
-- Repeated consultations and sometimes repeated investigations or surgery.
-- Coexisting psychological distress.
-- Multiple possible contributors may be present simultaneously.
-
-A. History features described in the source
-- Pain: location, duration, onset, severity and pattern.
-- Cycle: relationship to menstruation, ovulation or intercourse.
-- Function: relation to bladder filling/voiding, bowel movements, food, posture and exercise.
-- Gynaecological: bleeding pattern, vaginal discharge, dyspareunia, dyschezia, dysuria, urgency/frequency.
-- Surgical history: previous pelvic surgery, caesarean section, endometriosis, infection, trauma and pregnancy history.
-- Systemic: bowel and urinary symptoms, weight loss, rectal bleeding, haematuria, fever or systemic features.
-- Impact: sleep, fatigue, mood, sexual function, daily life and prior treatment response.
-
-B. Mechanism-specific clinical clues
-- Visceral: deep, cramping, poorly localised pain with autonomic features; may be associated with dysmenorrhoea, dyspareunia, dyschezia, dysuria, bleeding or bowel/urinary symptoms.
-- Somatic/musculoskeletal: pain related to movement, posture or exercise; reproducible by abdominal wall contraction (Carnett-type), palpation of pelvic floor/myofascial trigger points, hip/spine/pelvic girdle assessment.
-- Neuropathic: burning, electric, shooting or tingling pain, often with allodynia, numbness or altered sensation, after abdominal incision, port placement, pelvic surgery or scar formation.
-- Nociplastic/central: widespread or persistent pain, sleep disturbance, fatigue, mood distress, overlapping IBS, migraine, fibromyalgia or bladder pain syndrome.
-
-C. Specific cause features
-- Endometriosis: cyclical or non-cyclical pain, dysmenorrhoea, deep dyspareunia, dyschezia, dysuria, infertility. Severity does not reliably correlate with disease burden; normal ultrasound does not exclude superficial peritoneal endometriosis.
-- Adenomyosis: heavy menstrual bleeding, dysmenorrhoea, chronic pelvic pain, bulky/tender uterus.
-- Pelvic venous congestion: dull, heavy pelvic ache, often worse after prolonged standing, late in the day or after intercourse. Imaging alone does not prove causation.
-- Fibroids, PID, ovarian cysts/masses, adhesions, pelvic malignancy and postoperative complications: variable pain; consider according to history and examination.
-- Residual ovary syndrome: pelvic pain, mass symptoms, dyspareunia; remnant may be cystic, hormonally active or adherent. Hormonal activity in a presumed post-oophorectomy patient suggests residual ovarian tissue.
-- Trapped ovary syndrome: pain or dyspareunia due to adhesions tethering the retained ovary to pelvic sidewall, bowel or vaginal cuff.
-- Ilioinguinal/iliohypogastric entrapment: burning, shooting or stabbing pain in lower abdominal wall, groin, mons/labia majora or upper medial thigh; aggravated by coughing, hip extension, movement, tight clothing or pressure over scar; paraesthesia, numbness or hypersensitivity; trigger point or Tinel-like reproduction near incision. Differential: hernia, hip/spinal disease, pelvic floor pain, visceral pain.
-- IBS: abdominal pain/discomfort related to defecation, altered stool frequency or form, bloating; alarm features such as weight loss or rectal bleeding need evaluation.
-
-D. Non-gynaecological causes to consider
-- IBS, inflammatory bowel disease, constipation, urinary tract infection, bladder pain syndrome, ureteric stone, abdominal wall pain, hernia, hip/spinal disease and pelvic floor dysfunction.
-
-E. Red flags and emergency presentations
-- Acute severe pain: ectopic pregnancy, torsion, rupture, infection or other emergency.
-- Fever/sepsis: PID or abscess.
-- Palpable mass: tumour, abscess or complex adnexal pathology.
-- Postmenopausal bleeding: endometrial malignancy pathway.
-- Unexplained weight loss: malignancy, chronic infection or systemic disease.
-- Haematuria or rectal bleeding: urological or gastrointestinal pathology.
-- Any new acute change in pain: consider ectopic pregnancy and acute emergencies.
-
-F. Atypical and overlooked presentations
-- Pain with normal scans; pain with normal laparoscopy (does not invalidate pain).
-- Post-caesarean or post-port-site groin pain from nerve entrapment misattributed to recurrent hernia or gynaecological disease.
-- Abdominal wall or pelvic floor pain mislabelled as visceral.
-- Neuropathic pain treated as infection or inflammation.
-- Central sensitisation with widespread pain being missed because clinicians focus only on a single organ.
-
-======================================================================
-09. DIAGNOSIS
-======================================================================
-
-[SOURCE NOTE] Diagnosis is clinical and structured: history -> consented examination -> red-flag screen -> targeted investigations -> mechanism mapping.
-
-A. Clinical suspicion and history
-- Pain present for at least 6 months, persistent or recurrent, pelvic/lower abdominal, not exclusively related to menstruation, intercourse or pregnancy.
-- Characterise location, duration, onset, severity and pattern.
-- Ask about cyclical, ovulatory, coital, bladder, bowel, postural and exercise relationships.
-- Review bleeding, discharge, dyspareunia, dyschezia and urinary symptoms.
-- Review surgery, caesarean, endometriosis, infection, trauma and pregnancy history.
-- Screen for systemic features and red flags.
-- Assess impact on sleep, fatigue, mood, sexual function, daily life and prior treatment response.
-- Use a validated pain/symptom and menstrual diary where helpful.
-
-B. Examination
-- General assessment, scars, hernias, focal trigger points and Carnett-type abdominal wall assessment where appropriate.
-- Pelvic examination with consent: vulva, vaginal walls, cervix, pelvic floor tone/tenderness, uterine mobility, adnexal masses/tenderness, posterior fornix/nodularity.
-- Musculoskeletal assessment of hips, spine and pelvic girdle as indicated.
-- Trauma-informed care: explain each step, obtain consent for each component, allow the patient to pause or decline parts of the examination.
-- A normal pelvic examination does not exclude endometriosis or non-gynaecological pain.
-
-C. Diagnostic criteria and positive diagnosis
-- CPP: persistent/recurrent pain for at least 6 months, not exclusively menstrual/coital/pregnancy-related, with functional impact and/or distress; identify multiple possible contributors.
-- Four mechanisms mapped from history/examination (visceral, somatic/musculoskeletal, neuropathic, nociplastic/central).
-- IBS: apply Rome III if that framework is requested; apply Rome IV for current clinical classification (see Section 07E).
-- Residual ovary: surgical history (attempted oophorectomy with incomplete removal), symptoms, imaging/hormonal assessment and sometimes operative confirmation.
-- Trapped ovary: history (retained ovary), symptoms, imaging and operative findings.
-- Nerve entrapment: distribution of burning/shooting pain with focal trigger point/Tinel-like response; local anaesthetic block can support diagnosis.
-- Adenomyosis: TVS often first-line; MRI in selected uncertain cases.
-- Endometriosis: clinical suspicion; normal ultrasound does not exclude superficial peritoneal endometriosis; laparoscopy may be needed when the picture is convincing and management is not adequate.
-
-D. Differential diagnosis by presentation
-- Cyclical pain: endometriosis, adenomyosis; still consider other causes.
-- Positional/postcoital heaviness: pelvic venous congestion; imaging alone does not prove causation.
-- Post-surgical groin/lower abdominal burning pain: ilioinguinal/iliohypogastric nerve entrapment; differential hernia, hip/spinal disease, pelvic floor or visceral pain.
-- Pelvic mass after oophorectomy: residual ovary; after retained ovary: trapped ovary.
-- Bowel symptoms: IBS versus inflammatory bowel disease, constipation, malignancy (alarm features).
-- Urinary symptoms: urinary tract infection, bladder pain syndrome, ureteric stone.
-- Musculoskeletal: abdominal wall pain, hernia, hip/spine disease, pelvic floor dysfunction.
-- Acute severe pain: ectopic pregnancy, torsion, rupture, PID/abscess, other emergency.
-
-E. Red flags requiring urgent evaluation
-- Acute severe pain.
-- Pregnancy possibility (perform pregnancy test; consider ectopic pregnancy and acute emergencies with any new acute change).
-- Fever/sepsis.
-- Palpable mass.
-- Postmenopausal bleeding.
-- Unexplained weight loss.
-- Haematuria or rectal bleeding.
-- Suspected malignancy.
-
-F. Diagnostic pitfalls
-- Dismissing pain because examinations or scans are normal.
-- Forcing a single diagnosis onto a multifactorial presentation.
-- Ignoring functional and psychological impact.
-- Excluding endometriosis because ultrasound is normal.
-- Treating pelvic varicosities on imaging alone without clinical correlation.
-- Missing non-gynaecological causes because the patient is in a gynaecology clinic.
-- Missing postmenopausal bleeding or haematuria as red flags.
-- Labelling pain as IBS without assessing alarm features.
-- Offering laparoscopy reflexively or repeating negative laparoscopies without a new indication.
-- Swapping residual and trapped ovary syndromes.
-- Mixing Rome III and Rome IV thresholds.
-- Attributing post-incision groin pain to recurrent hernia/gynaecological disease without examining for nerve entrapment.
-
-G. Investigations and their place
-- Pregnancy test in reproductive-age patients when pregnancy is possible.
-- Urinalysis/culture for urinary symptoms; STI testing where risk or symptoms indicate.
-- Bloods (CBC, inflammatory markers or other tests) when infection, anaemia, inflammation or systemic disease is suspected.
-- TVS first-line for uterine/adnexal pathology, adenomyosis, endometrioma and selected deep endometriosis; normal TVS does not exclude superficial endometriosis, pelvic floor dysfunction, IBS or neuropathic pain.
-- MRI for selected deep endometriosis, adenomyosis, complex masses or unclear anatomy.
-- Cystoscopy/bowel tests driven by urinary/bowel red flags and clinical differential.
-- Laparoscopy: may diagnose and treat endometriosis or selected pathology when clinically indicated; not reflexive; can be negative and may create further adhesions. Counsel about benefits, risks, possibility of no visible pathology and chance pain may persist after surgery.
-- A local anaesthetic block can support the diagnosis of nerve entrapment when a clear nerve distribution is suspected.
-
-[CLINICAL EXPLANATION] Screening versus confirmatory testing: there is no screening test for CPP. Diagnosis is clinical. Laparoscopy is not a screening test and a negative laparoscopy does not invalidate the pain. Response to a hormonal trial does not confirm a diagnosis of endometriosis, and lack of response does not exclude it. Nerve block response supports but does not by itself define the syndrome.
-
-H. Diagnostic approach summary
-1. Confirm duration (>=6 months) and non-exclusivity from menstrual/coital/pregnancy relation.
-2. Screen for red flags; if present, investigate urgently outside the routine pathway.
-3. Characterise pain pattern and relationships; screen for gynaecological and non-gynaecological causes.
-4. Perform consented, trauma-informed abdominal/pelvic/musculoskeletal examination.
-5. Map the four mechanisms and list contributors.
-6. Test only to answer a clinical question (pregnancy test, urinalysis, bloods, TVS, selected MRI, cystoscopy/bowel tests, nerve block).
-7. Reserve laparoscopy for a clear clinical indication with realistic counselling.
-8. Build a multidisciplinary, function-focused plan.
-
-======================================================================
-10. LABORATORY / INVESTIGATIONS
-======================================================================
+09. Laboratory Investigations
+==============================================================================
 
 [SOURCE NOTE] Tests should answer a clinical question rather than be ordered as a fixed panel. TVS is a useful first-line pelvic investigation, but a normal scan does not exclude superficial endometriosis, pelvic floor dysfunction, IBS or neuropathic pain.
 
@@ -465,20 +488,19 @@ H. Monitoring/follow-up investigations
 
 Data limitation: the source provides no laboratory reference ranges, imaging protocols, or sensitivity/specificity data for TVS, MRI or laparoscopy.
 
-======================================================================
-11. MANAGEMENT
-======================================================================
+10. Management
+==============================================================================
 
 [SOURCE NOTE] Management begins with explaining the pain model and agreeing realistic, function-focused goals. Treat identifiable causes, trial hormonal suppression for cyclical pain when appropriate, use opioid-sparing analgesia and address psychological, pelvic floor and musculoskeletal contributors.
 
-11.1 Foundations of care
+10.1 Foundations of care
 - Explanation: validate the pain and explain that several mechanisms may contribute. The original tissue trigger may resolve while central sensitisation maintains pain.
 - Goals: function, sleep, mobility, sexual wellbeing and reduced flare severity, not always complete elimination of pain.
 - Diary: use a symptom/pain and menstrual diary where helpful.
 - Shared decision-making and trauma-informed care.
 - Multidisciplinary team: gynaecology, pain medicine, pelvic floor physiotherapy, urology, gastroenterology and psychological support.
 
-11.2 Treat identifiable causes (mechanism-targeted)
+10.2 Treat identifiable causes (mechanism-targeted)
 - Endometriosis/adenomyosis: appropriate hormonal suppression, analgesia and specialist review.
 - PID: antibiotics according to current infection guidance and partner management where indicated. [The source gives no specific antibiotic regimen or dose.]
 - IBS: bowel-directed management - dietary advice, soluble fibre where appropriate, regular meals, exercise, stress management, antispasmodics, laxatives/antidiarrhoeals and psychological therapies; evaluate alarm features and coordinate with gastroenterology when red flags or refractory symptoms exist.
@@ -486,19 +508,19 @@ Data limitation: the source provides no laboratory reference ranges, imaging pro
 - Musculoskeletal/pelvic floor: specialised physiotherapy.
 - Nerve entrapment: avoid further scar trauma where possible; consider physiotherapy and neuropathic pain medication; image-guided or ultrasound-guided local anaesthetic with or without steroid may be considered; refractory cases may need specialist pain or peripheral nerve surgical assessment; neurectomy is not a first-line intervention (see also Module 22 for nerve injury context).
 
-11.3 Hormonal trial for cyclical pain
+10.3 Hormonal trial for cyclical pain
 - In cyclical pain with suspected endometriosis, a 3-6 month hormonal trial may be considered before diagnostic laparoscopy when appropriate and no red flags require earlier investigation.
 - Options: combined hormonal contraception or progestogen therapy, selected according to contraindications and preference.
 - Response caveat: treatment response does not prove a specific diagnosis, and lack of response does not exclude endometriosis.
 - [CLINICAL EXPLANATION] Choose the hormonal method with attention to thrombosis risk, migraine, smoking, hypertension, pregnancy plans and contraindications; the source does not list specific contraindications or doses. Reassess at 3-6 months with the diary.
 
-11.4 Analgesia
+10.4 Analgesia
 - NSAIDs: may help dysmenorrhoea/inflammatory pain when safe. [Source gives no dose or duration.]
 - Opioids: avoid long-term escalation where possible because of dependence, tolerance, constipation and opioid-induced hyperalgesia.
 - Neuropathic agents: amitriptyline, gabapentin/pregabalin or duloxetine may be considered in selected patients according to pain phenotype and prescribing guidance. [Source gives no doses; start/stop/monitoring follow prescribing guidance.]
 - [CLINICAL EXPLANATION] Use a multimodal, opioid-sparing plan; review efficacy and adverse effects; do not escalate opioids for chronic pelvic pain.
 
-11.5 Psychological and physical interventions
+10.5 Psychological and physical interventions
 - Pelvic floor physiotherapy.
 - Graded activity and pacing.
 - Sleep interventions.
@@ -506,18 +528,18 @@ Data limitation: the source provides no laboratory reference ranges, imaging pro
 - Pain management programmes: may help where pain is persistent and disabling.
 - Stress management/mindfulness/relaxation are general supportive measures. [CLINICAL EXPLANATION]
 
-11.6 Surgery
+10.6 Surgery
 - Laparoscopy may diagnose and treat endometriosis or selected pathology when clinically indicated; it is not a reflex for every woman with CPP.
 - Counsel about benefits, risks, possibility of no visible pathology and chance pain may persist after surgery.
 - A normal/negative laparoscopy does not invalidate the pain; avoid repeated negative laparoscopies without a new indication.
 - Residual ovary syndrome and trapped ovary syndrome: management is individualised; further surgery may help selected patients but can worsen adhesions and chronic pain. Weigh likely benefit against risk and consider multidisciplinary pain management.
 - [CLINICAL EXPLANATION] Hysterectomy/oophorectomy is not a routine treatment for CPP in the source; decisions require careful selection and counselling.
 
-11.7 Botulinum toxin and specialised interventions
+10.7 Botulinum toxin and specialised interventions
 - Botulinum toxin: reserved for selected refractory pelvic floor disorders; not routine treatment for all chronic pelvic pain.
 - [CLINICAL EXPLANATION] Other interventions not specified in the source should follow specialist guidance.
 
-11.8 Referral criteria
+10.8 Referral criteria
 - Suspected malignancy.
 - Complex endometriosis.
 - Significant bladder/bowel disease.
@@ -526,22 +548,224 @@ Data limitation: the source provides no laboratory reference ranges, imaging pro
 - Major functional impairment.
 - [CLINICAL EXPLANATION] Refer to the relevant multidisciplinary team (gynaecology, pain medicine, pelvic floor physiotherapy, urology, gastroenterology, psychological support). Immediate/urgent referral for red flags.
 
-11.9 Emergency and red-flag management
+10.9 Emergency and red-flag management
 - Red flags take the patient out of the routine chronic-pain pathway.
 - Acute severe pain, pregnancy possibility, fever/sepsis, palpable mass, postmenopausal bleeding, unexplained weight loss, haematuria, rectal bleeding or suspected malignancy require prompt investigation.
 - New acute change in pain: exclude ectopic pregnancy and acute emergencies (torsion, rupture, infection).
 - [CLINICAL EXPLANATION] The source does not provide specific acute management protocols beyond prompt investigation; manage according to the suspected emergency.
 
-11.10 Pregnancy, contraception and fertility
+10.10 Pregnancy, contraception and fertility
 - [SOURCE NOTE] Pregnancy is excluded in the definition only as the sole relation of pain; pregnancy must be tested when possible. Combined hormonal contraception or progestogen may be used for cyclical pain/endometriosis and can serve contraceptive needs; choose according to contraindications and preference. PID requires partner management where indicated.
 - [CLINICAL EXPLANATION] The source does not provide pregnancy-specific treatment, drug safety data or fertility protocols. Pre-conception counselling, contraception choice and fertility referral should be individualised within multidisciplinary care.
 
-11.11 Data limitations
+10.11 Data limitations
 - No drug doses, durations of NSAID/neuropathic therapy, antibiotic regimens, surgical techniques or follow-up intervals are given in the source.
 
-======================================================================
-12. MANAGEMENT FLOWCHART
-======================================================================
+10.12 Complications and prognosis
+---------------------------------
+
+[SOURCE NOTE] Complications and consequences described in the source:
+- Chronic pelvic pain can impair physical function, sleep, sexual health, work and relationships.
+- Repeated consultations and sometimes repeated investigations or surgery are common.
+- Psychological distress may coexist with pain and is not evidence that pain is imaginary.
+- Persistence: the original tissue trigger may resolve while central sensitisation maintains pain.
+- Unnecessary laparoscopy can be negative, may create further adhesions and may not relieve centrally maintained pain.
+- Repeated surgery without clear indication, especially for residual/trapped ovary or endometriosis, can worsen adhesions and chronic pain.
+- Long-term opioid escalation risks dependence, tolerance, constipation and opioid-induced hyperalgesia.
+- Harm from missed red flags: delayed diagnosis of malignancy (postmenopausal bleeding, unexplained weight loss, palpable mass, haematuria, rectal bleeding), missed ectopic pregnancy/torsion/rupture/infection or missed non-gynaecological disease.
+- Nerve entrapment after lower abdominal surgery can cause persistent neuropathic pain, allodynia, numbness and functional limitation.
+- Residual ovary remnant may become cystic, hormonally active or adherent, causing pain, mass symptoms or dyspareunia.
+- Trapped ovary can be tethered to pelvic sidewall, bowel or vaginal cuff causing pain/dyspareunia.
+- Pelvic venous congestion can cause dull heaviness; misattributing pain solely to imaging varicosities may lead to inappropriate intervention.
+- Adenomyosis and endometriosis can be associated with heavy bleeding, dysmenorrhoea, deep dyspareunia and infertility; pain severity does not reliably correlate with visible disease burden.
+
+[CLINICAL EXPLANATION] Prognosis:
+- CPP is multifactorial and often persistent or relapsing; response to treatment varies by mechanism, adherence, comorbidity and psychosocial factors.
+- The source provides no prognostic rates, recovery percentages or recurrence figures.
+- A negative laparoscopy does not invalidate pain; normal scans do not exclude pain or disease.
+- Function-focused multidisciplinary care aims to improve function, sleep, mobility, sexual wellbeing and reduce flare severity rather than guarantee complete pain elimination.
+
+[CLINICAL EXPLANATION] Prevention/management of key complications:
+- Red-flag screening at every contact; pregnancy test when pregnancy possible.
+- Avoid reflexive surgery and repeated negative laparoscopies; counsel on adhesion risk.
+- Opioid-sparing analgesia and avoidance of long-term opioid escalation.
+- Treat mood/sleep/central contributors and involve multidisciplinary team.
+- Treat PID promptly with partner management where indicated.
+- Address nerve entrapment without rushing to neurectomy; avoid scar trauma.
+- For residual/trapped ovary, weigh benefit of surgery against adhesion/pain risk.
+
+10.13 Follow-up and counselling
+-------------------------------
+
+[SOURCE NOTE] Follow-up and counselling principles:
+- Explain the pain model and validate the pain; psychological distress can coexist with real pain and does not make it imaginary.
+- Agree realistic, function-focused goals: function, sleep, mobility, sexual wellbeing and reduced flare severity, not always complete pain elimination.
+- Use a symptom/pain and menstrual diary where helpful.
+- Review response to a 3-6 month hormonal trial when used for cyclical pain; response does not prove endometriosis and lack of response does not exclude it.
+- Monitor medication response and adverse effects; avoid long-term opioid escalation.
+- Reassess diagnosis and adherence if treatment fails; consider mechanism contributors and multidisciplinary referral.
+- Laparoscopy: counsel about benefits, risks, possibility of no visible pathology and chance pain may persist after surgery; avoid repeated surgery without clear indication.
+- Residual/trapped ovary: explain the difference; further surgery may help selected patients but can worsen adhesions and chronic pain; weigh benefit against risk.
+- Nerve entrapment: avoid further scar trauma; physiotherapy and neuropathic analgesia; consider image-guided/ultrasound-guided local anaesthetic with or without steroid; specialist referral if refractory; neurectomy not first-line.
+- Red flags: advise patients to seek urgent care for acute severe pain, pregnancy possibility, fever, new mass, postmenopausal bleeding, weight loss, haematuria, rectal bleeding or suspected malignancy.
+- IBS: dietary advice, soluble fibre where appropriate, regular meals, exercise, stress management, antispasmodics, laxatives/antidiarrhoeals and psychological therapies; coordinate with gastroenterology if alarm features or refractory symptoms.
+- Pelvic floor/musculoskeletal: pelvic floor physiotherapy, graded activity, pacing.
+- Psychological: CBT/psychological pain therapy for distress, coping and functional impairment; pain management programmes where persistent and disabling.
+
+[CLINICAL EXPLANATION] Follow-up schedule and monitoring:
+- The source does not specify a fixed follow-up interval. A practical approach is to review at the end of a 3-6 month hormonal trial and periodically thereafter according to severity, functional impact, treatment changes and comorbidity.
+- Review parameters: pain pattern and cyclicity (diary), function, sleep, mood, sexual health, bowel/bladder symptoms, medication adverse effects, and red flags.
+- Repeat investigations only for a new clinical question or red flag; no routine repeat ultrasound/laparoscopy schedule is given.
+- Contraception and future pregnancy: discuss when choosing hormonal methods for cyclical pain; individualise if pregnancy is desired. The source does not give specific pregnancy counselling beyond the definition and the need for a pregnancy test when pregnancy is possible.
+- Recurrence prevention: avoid repeated surgery without clear indication, maintain multidisciplinary care, address central/sleep/mood factors, and continue bowel/bladder/physiotherapy strategies as relevant.
+
+10.14 High-yield revision, rapid recall and MCQs
+------------------------------------------------
+
+10.15 Must-know numbers and criteria
+- CPP duration: at least 6 months; not exclusively related to menstruation, intercourse or pregnancy.
+- Hormonal trial for cyclical pain: 3-6 months before diagnostic laparoscopy when appropriate and no red flags.
+- Rome III (IBS): recurrent abdominal pain/discomfort at least 3 days per month in the preceding 3 months; at least 2 of 3 associations (improvement with defecation, onset with change in stool frequency, onset with change in stool form/appearance); symptom onset at least 6 months before diagnosis.
+- Rome IV (IBS): recurrent abdominal pain on average at least 1 day per week in the last 3 months; two of the same associations; symptom onset at least 6 months earlier.
+- Four pain mechanisms: visceral, somatic/musculoskeletal, neuropathic, nociplastic/central sensitisation.
+- Red flags: acute severe pain, pregnancy possibility, fever/sepsis, palpable mass, postmenopausal bleeding, unexplained weight loss, haematuria, rectal bleeding, suspected malignancy.
+- No routine hormone levels or tumour markers diagnose CPP.
+
+10.16 Golden rules (all)
+1. Chronic pelvic pain is a symptom complex, not a single diagnosis.
+2. Definition: persistent or recurrent pelvic/lower abdominal pain for at least 6 months, not exclusively related to menstruation, intercourse or pregnancy.
+3. Psychological distress can coexist with real pain and does not make it imaginary.
+4. The original tissue trigger may resolve while central sensitisation maintains the pain.
+5. Four overlapping mechanisms: visceral, somatic/musculoskeletal, neuropathic and nociplastic/central sensitisation.
+6. Neuropathic pain is burning, electric or shooting, often after surgery or scar formation.
+7. Somatic pain is often reproducible by movement, posture or muscle contraction.
+8. Central sensitisation may persist after the original tissue insult has resolved.
+9. Cyclical pain suggests endometriosis or adenomyosis but does not exclude other disease.
+  10. Pain severity in endometriosis does not correlate reliably with visible disease burden.
+  11. A normal TVS does not exclude superficial endometriosis or non-gynaecological pain.
+  12. Pelvic venous congestion causes positional or postcoital heaviness; imaging alone does not establish causation.
+  13. Residual ovary = ovarian tissue unintentionally left after attempted oophorectomy.
+  14. Trapped ovary = retained ovary enclosed or buried in dense adhesions.
+  15. Ilioinguinal/iliohypogastric entrapment is a neuropathic cause after lower abdominal surgery; a Tinel-like response near the scar supports diagnosis.
+  16. Rome III uses pain/discomfort at least 3 days per month and 2 of 3 stool associations; Rome IV uses pain on average at least 1 day per week; both require onset at least 6 months earlier.
+  17. Red flags take the patient out of the routine chronic-pain pathway.
+  18. Laparoscopy is not a reflex test for every woman with CPP; a negative laparoscopy does not invalidate pain.
+  19. A 3-6 month hormonal trial may precede laparoscopy for cyclical pain when appropriate.
+  20. Treatment response does not prove a diagnosis, and lack of response does not exclude endometriosis.
+  21. Avoid long-term opioid escalation; use opioid-sparing, phenotype-appropriate care.
+  22. Neuropathic agents are selected by pain phenotype (amitriptyline, gabapentin/pregabalin, duloxetine).
+  23. Pelvic floor physiotherapy and graded activity can improve function.
+  24. Multidisciplinary treatment and function-based goals are central.
+
+10.17 Examiner traps (all)
+- Assuming one organ must explain all the pain; forcing a single diagnosis.
+- Dismissing pain because examinations or scans are normal.
+- Ignoring functional and psychological impact.
+- Missing abdominal wall or pelvic floor pain.
+- Treating neuropathic pain as infection or inflammation.
+- Ignoring sleep, mood and widespread pain in central sensitisation.
+- Excluding endometriosis because ultrasound is normal.
+- Treating pelvic varicosities on imaging alone without clinical correlation.
+- Forgetting ectopic pregnancy in a new acute pain presentation.
+- Missing a non-gynaecological cause because the patient is in a gynaecology clinic.
+- Swapping residual and trapped ovary syndromes.
+- Calling a retained adherent ovary residual; forgetting hormonal assessment in suspected residual tissue.
+- Reoperating on residual/trapped ovary without weighing adhesion and pain risk.
+- Missing nerve entrapment after caesarean or port surgery; confusing pain with hip/spinal disease without examining; offering neurectomy before conservative care.
+- Mixing Rome III and Rome IV thresholds; missing alarm features such as weight loss or rectal bleeding; treating IBS as a diagnosis of exclusion without assessment.
+- Omitting a pregnancy test; forgetting abdominal wall examination; examining without consent or trauma awareness.
+- Ordering a fixed panel of tests without a clinical question; repeating negative laparoscopies without a new indication.
+- Offering laparoscopy reflexively.
+- Promising complete pain elimination as the only success; using hormonal response as a diagnostic test; offering botulinum toxin routinely.
+- Escalating opioids long term.
+- Missing red flags such as postmenopausal bleeding or haematuria.
+
+10.18 Quick comparison tables
+
+Table 15A: Four mechanisms
++--------------------------+------------------------------------+---------------------------------------------------+
+| Mechanism                | Symptoms/signs                     | Management focus                                  |
++--------------------------+------------------------------------+---------------------------------------------------+
+| Visceral                 | Deep, cramping, poorly localised,  | Treat organ cause (hormonal, antibiotics, bowel/  |
+|                          | autonomic features                 | bladder-directed care)                            |
++--------------------------+------------------------------------+---------------------------------------------------+
+| Somatic/musculoskeletal  | Movement/posture-related;          | Pelvic floor physio, musculoskeletal assessment,  |
+|                          | reproducible on palpation/contraction| graded activity                                  |
++--------------------------+------------------------------------+---------------------------------------------------+
+| Neuropathic              | Burning/electric/shooting;         | Avoid scar trauma, neuropathic agents, LA block,  |
+|                          | allodynia/numbness; post-surgical  | specialist referral                                |
++--------------------------+------------------------------------+---------------------------------------------------+
+| Nociplastic/central      | Widespread/persistent, sleep       | CBT, sleep care, graded activity, pain programme, |
+|                          | disturbance, overlapping syndromes | multidisciplinary team                            |
++--------------------------+------------------------------------+---------------------------------------------------+
+
+Table 15B: Residual vs trapped ovary
++-------------------+----------------------------------------+----------------------------------------+
+| Feature           | Residual ovary syndrome                | Trapped ovary syndrome                 |
++-------------------+----------------------------------------+----------------------------------------+
+| Definition        | Ovarian tissue unintentionally left    | Retained ovary enclosed/buried in      |
+|                   | after attempted oophorectomy          | dense adhesions                        |
++-------------------+----------------------------------------+----------------------------------------+
+| Mechanism         | Incomplete removal; remnant may be     | Adhesions tether ovary to sidewall,    |
+|                   | cystic, hormonally active or adherent  | bowel or vaginal cuff                  |
++-------------------+----------------------------------------+----------------------------------------+
+| Symptoms          | Pain, mass symptoms, dyspareunia       | Pain, dyspareunia                      |
++-------------------+----------------------------------------+----------------------------------------+
+| Clue              | Hormonal activity after presumed       | Retained ovary after hysterectomy with |
+|                   | oophorectomy                           | dense adhesions                        |
++-------------------+----------------------------------------+----------------------------------------+
+
+Table 15C: Rome III vs Rome IV
++------------------------+----------------------------------------------------+----------------------------------------------------+
+| Criterion              | Rome III                                           | Rome IV                                            |
++------------------------+----------------------------------------------------+----------------------------------------------------+
+| Frequency              | >=3 days/month in preceding 3 months               | On average >=1 day/week in last 3 months           |
++------------------------+----------------------------------------------------+----------------------------------------------------+
+| Associations           | >=2 of 3 stool-related associations                | 2 of the same associations                        |
++------------------------+----------------------------------------------------+----------------------------------------------------+
+| Onset                  | >=6 months before diagnosis                        | >=6 months earlier                                 |
++------------------------+----------------------------------------------------+----------------------------------------------------+
+| Wording                | Pain or discomfort                                 | Recurrent abdominal pain                           |
++------------------------+----------------------------------------------------+----------------------------------------------------+
+
+10.19 Rapid-recall flashcards (source)
+1. Q: Define chronic pelvic pain. A: Persistent or recurrent pelvic/lower abdominal pain for at least 6 months, not exclusively related to menstruation, intercourse or pregnancy; a symptom complex, not a single diagnosis.
+2. Q: Name the four overlapping pain mechanisms. A: Visceral, somatic/musculoskeletal, neuropathic and nociplastic/central sensitisation.
+3. Q: Features suggesting neuropathic pelvic pain? A: Burning, electric, shooting or tingling pain, often with allodynia, numbness or altered sensation; may follow abdominal incision, port placement, pelvic surgery or scar.
+4. Q: Which imaging does NOT exclude superficial peritoneal endometriosis? A: Normal pelvic ultrasound. TVS is useful for endometrioma/adenomyosis but cannot exclude superficial peritoneal disease.
+5. Q: Distinguish residual from trapped ovary syndrome. A: Residual ovary = ovarian tissue unintentionally left after attempted oophorectomy; trapped ovary = intentionally retained ovary enclosed/buried in dense adhesions.
+6. Q: Which nerves are entrapped after lower abdominal surgery and what is the clue? A: Ilioinguinal and iliohypogastric; burning/shooting pain in lower abdomen, groin, mons/labia or upper medial thigh, worse with coughing, hip extension or scar pressure, with a Tinel-like trigger point.
+7. Q: Rome III criteria for IBS? A: Recurrent abdominal pain/discomfort at least 3 days/month during preceding 3 months, with at least 2 of: improvement with defecation, onset with changed stool frequency, or onset with changed stool form; onset at least 6 months earlier.
+8. Q: How does Rome IV differ? A: Recurrent abdominal pain on average at least 1 day/week in the last 3 months with two of the same associations, onset at least 6 months earlier.
+9. Q: What is a Carnett-type assessment used for? A: To help distinguish abdominal wall pain from visceral pain by assessing whether tenderness worsens with abdominal wall contraction.
+  10. Q: Role of laparoscopy? A: May diagnose/treat endometriosis or selected pathology when clinically indicated; not reflexive, can be negative, may create adhesions and may not relieve centrally maintained pain.
+  11. Q: When may a hormonal trial precede laparoscopy? A: In cyclical pain with suspected endometriosis when appropriate and no red flags require earlier investigation; 3-6 month trial of combined hormonal contraception or progestogen.
+  12. Q: Does hormonal response prove endometriosis? A: No; response does not prove a diagnosis, and lack of response does not exclude endometriosis.
+  13. Q: Why avoid long-term opioid escalation? A: Dependence, tolerance, constipation and opioid-induced hyperalgesia; use opioid-sparing, phenotype-appropriate strategies.
+  14. Q: Non-pharmacological interventions? A: Pelvic floor physiotherapy, graded activity, pacing, sleep interventions and CBT/psychological pain therapy; pain management programmes for persistent disabling pain.
+  15. Q: List red flags. A: Acute severe pain, pregnancy possibility, fever/sepsis, palpable mass, postmenopausal bleeding, unexplained weight loss, haematuria, rectal bleeding or suspected malignancy.
+
+10.20 MCQs with answers (source)
+1. 32-year-old with recurrent pelvic pain for 8 months, unrelated to menses, normal exam and ultrasound. Best statement? B. It is a symptom complex and may have overlapping mechanisms. (Definition is >=6 months; normal investigations do not exclude real pain.)
+2. Burning/electric groin and upper medial thigh pain after caesarean with trigger point near scar. Mechanism? B. Neuropathic nerve entrapment. (Ilioinguinal/iliohypogastric distribution; LA block supports diagnosis.)
+3. Cyclic pelvic pain, suspected endometriosis, no red flags. Reasonable next step before diagnostic laparoscopy? B. A 3-6 month trial of hormonal suppression. (Response does not prove diagnosis and lack of response does not exclude it.)
+4. Attempted oophorectomy 4 years ago; painful cystic mass with persistent hormonal activity. Most likely? B. Residual ovary syndrome. (Ovarian tissue unintentionally left behind.)
+5. Retained ovary after hysterectomy tethering to vaginal cuff by dense adhesions. Called? B. Trapped ovary syndrome. (Intentionally retained ovary enclosed by adhesions.)
+6. Which fits Rome III rather than Rome IV? B. Pain/discomfort at least 3 days per month for 3 months with 2 of 3 stool associations. (Rome IV uses >=1 day/week.)
+7. Most appropriate first-line investigation for suspected adenomyosis and endometrioma? B. Transvaginal ultrasound. (MRI selected; laparoscopy not reflexive.)
+8. 45-year-old with CPP and new postmenopausal bleeding. Best approach? B. Investigate postmenopausal bleeding promptly for endometrial pathology. (Red flag; not routine chronic-pain management.)
+9. Correct about pelvic venous congestion? B. May cause dull heaviness worse on standing or after intercourse, but clinical correlation is essential. (Imaging varicosities alone do not prove causation.)
+  10. Central management principle? B. Multidisciplinary, function-based care with opioid-sparing analgesia. (Goals include function, sleep, mobility, sexual wellbeing and reduced flares; avoid long-term opioids.)
+
+10.21 Data limitations of this rebuild
+- No incidence, prevalence, outcome rates, drug doses or follow-up intervals are provided in the source; no figures can therefore be quoted.
+- Guideline attribution (RCOG GTG 41, Rome III/IV) is reproduced from the source tag; live verification was not performed in this pass.
+- The source does not give detailed imaging, laboratory or surgical protocols.
+
+END OF MODULE 23
+
+11. Management Flowchart
+==============================================================================
 
 Flowchart 1: Diagnostic approach to chronic pelvic pain
 
@@ -735,209 +959,3 @@ Flowchart 4: IBS Rome III vs Rome IV in pelvic pain
                                           | psychological therapies; coordinate  |
                                           | with gastroenterology if refractory  |
                                           +-------------------------------------+
-
-======================================================================
-13. COMPLICATIONS AND PROGNOSIS
-======================================================================
-
-[SOURCE NOTE] Complications and consequences described in the source:
-- Chronic pelvic pain can impair physical function, sleep, sexual health, work and relationships.
-- Repeated consultations and sometimes repeated investigations or surgery are common.
-- Psychological distress may coexist with pain and is not evidence that pain is imaginary.
-- Persistence: the original tissue trigger may resolve while central sensitisation maintains pain.
-- Unnecessary laparoscopy can be negative, may create further adhesions and may not relieve centrally maintained pain.
-- Repeated surgery without clear indication, especially for residual/trapped ovary or endometriosis, can worsen adhesions and chronic pain.
-- Long-term opioid escalation risks dependence, tolerance, constipation and opioid-induced hyperalgesia.
-- Harm from missed red flags: delayed diagnosis of malignancy (postmenopausal bleeding, unexplained weight loss, palpable mass, haematuria, rectal bleeding), missed ectopic pregnancy/torsion/rupture/infection or missed non-gynaecological disease.
-- Nerve entrapment after lower abdominal surgery can cause persistent neuropathic pain, allodynia, numbness and functional limitation.
-- Residual ovary remnant may become cystic, hormonally active or adherent, causing pain, mass symptoms or dyspareunia.
-- Trapped ovary can be tethered to pelvic sidewall, bowel or vaginal cuff causing pain/dyspareunia.
-- Pelvic venous congestion can cause dull heaviness; misattributing pain solely to imaging varicosities may lead to inappropriate intervention.
-- Adenomyosis and endometriosis can be associated with heavy bleeding, dysmenorrhoea, deep dyspareunia and infertility; pain severity does not reliably correlate with visible disease burden.
-
-[CLINICAL EXPLANATION] Prognosis:
-- CPP is multifactorial and often persistent or relapsing; response to treatment varies by mechanism, adherence, comorbidity and psychosocial factors.
-- The source provides no prognostic rates, recovery percentages or recurrence figures.
-- A negative laparoscopy does not invalidate pain; normal scans do not exclude pain or disease.
-- Function-focused multidisciplinary care aims to improve function, sleep, mobility, sexual wellbeing and reduce flare severity rather than guarantee complete pain elimination.
-
-[CLINICAL EXPLANATION] Prevention/management of key complications:
-- Red-flag screening at every contact; pregnancy test when pregnancy possible.
-- Avoid reflexive surgery and repeated negative laparoscopies; counsel on adhesion risk.
-- Opioid-sparing analgesia and avoidance of long-term opioid escalation.
-- Treat mood/sleep/central contributors and involve multidisciplinary team.
-- Treat PID promptly with partner management where indicated.
-- Address nerve entrapment without rushing to neurectomy; avoid scar trauma.
-- For residual/trapped ovary, weigh benefit of surgery against adhesion/pain risk.
-
-======================================================================
-14. FOLLOW-UP AND COUNSELLING
-======================================================================
-
-[SOURCE NOTE] Follow-up and counselling principles:
-- Explain the pain model and validate the pain; psychological distress can coexist with real pain and does not make it imaginary.
-- Agree realistic, function-focused goals: function, sleep, mobility, sexual wellbeing and reduced flare severity, not always complete pain elimination.
-- Use a symptom/pain and menstrual diary where helpful.
-- Review response to a 3-6 month hormonal trial when used for cyclical pain; response does not prove endometriosis and lack of response does not exclude it.
-- Monitor medication response and adverse effects; avoid long-term opioid escalation.
-- Reassess diagnosis and adherence if treatment fails; consider mechanism contributors and multidisciplinary referral.
-- Laparoscopy: counsel about benefits, risks, possibility of no visible pathology and chance pain may persist after surgery; avoid repeated surgery without clear indication.
-- Residual/trapped ovary: explain the difference; further surgery may help selected patients but can worsen adhesions and chronic pain; weigh benefit against risk.
-- Nerve entrapment: avoid further scar trauma; physiotherapy and neuropathic analgesia; consider image-guided/ultrasound-guided local anaesthetic with or without steroid; specialist referral if refractory; neurectomy not first-line.
-- Red flags: advise patients to seek urgent care for acute severe pain, pregnancy possibility, fever, new mass, postmenopausal bleeding, weight loss, haematuria, rectal bleeding or suspected malignancy.
-- IBS: dietary advice, soluble fibre where appropriate, regular meals, exercise, stress management, antispasmodics, laxatives/antidiarrhoeals and psychological therapies; coordinate with gastroenterology if alarm features or refractory symptoms.
-- Pelvic floor/musculoskeletal: pelvic floor physiotherapy, graded activity, pacing.
-- Psychological: CBT/psychological pain therapy for distress, coping and functional impairment; pain management programmes where persistent and disabling.
-
-[CLINICAL EXPLANATION] Follow-up schedule and monitoring:
-- The source does not specify a fixed follow-up interval. A practical approach is to review at the end of a 3-6 month hormonal trial and periodically thereafter according to severity, functional impact, treatment changes and comorbidity.
-- Review parameters: pain pattern and cyclicity (diary), function, sleep, mood, sexual health, bowel/bladder symptoms, medication adverse effects, and red flags.
-- Repeat investigations only for a new clinical question or red flag; no routine repeat ultrasound/laparoscopy schedule is given.
-- Contraception and future pregnancy: discuss when choosing hormonal methods for cyclical pain; individualise if pregnancy is desired. The source does not give specific pregnancy counselling beyond the definition and the need for a pregnancy test when pregnancy is possible.
-- Recurrence prevention: avoid repeated surgery without clear indication, maintain multidisciplinary care, address central/sleep/mood factors, and continue bowel/bladder/physiotherapy strategies as relevant.
-
-======================================================================
-15. HIGH-YIELD REVISION
-======================================================================
-
-15.1 Must-know numbers and criteria
-- CPP duration: at least 6 months; not exclusively related to menstruation, intercourse or pregnancy.
-- Hormonal trial for cyclical pain: 3-6 months before diagnostic laparoscopy when appropriate and no red flags.
-- Rome III (IBS): recurrent abdominal pain/discomfort at least 3 days per month in the preceding 3 months; at least 2 of 3 associations (improvement with defecation, onset with change in stool frequency, onset with change in stool form/appearance); symptom onset at least 6 months before diagnosis.
-- Rome IV (IBS): recurrent abdominal pain on average at least 1 day per week in the last 3 months; two of the same associations; symptom onset at least 6 months earlier.
-- Four pain mechanisms: visceral, somatic/musculoskeletal, neuropathic, nociplastic/central sensitisation.
-- Red flags: acute severe pain, pregnancy possibility, fever/sepsis, palpable mass, postmenopausal bleeding, unexplained weight loss, haematuria, rectal bleeding, suspected malignancy.
-- No routine hormone levels or tumour markers diagnose CPP.
-
-15.2 Golden rules (all)
-1. Chronic pelvic pain is a symptom complex, not a single diagnosis.
-2. Definition: persistent or recurrent pelvic/lower abdominal pain for at least 6 months, not exclusively related to menstruation, intercourse or pregnancy.
-3. Psychological distress can coexist with real pain and does not make it imaginary.
-4. The original tissue trigger may resolve while central sensitisation maintains the pain.
-5. Four overlapping mechanisms: visceral, somatic/musculoskeletal, neuropathic and nociplastic/central sensitisation.
-6. Neuropathic pain is burning, electric or shooting, often after surgery or scar formation.
-7. Somatic pain is often reproducible by movement, posture or muscle contraction.
-8. Central sensitisation may persist after the original tissue insult has resolved.
-9. Cyclical pain suggests endometriosis or adenomyosis but does not exclude other disease.
-  10. Pain severity in endometriosis does not correlate reliably with visible disease burden.
-  11. A normal TVS does not exclude superficial endometriosis or non-gynaecological pain.
-  12. Pelvic venous congestion causes positional or postcoital heaviness; imaging alone does not establish causation.
-  13. Residual ovary = ovarian tissue unintentionally left after attempted oophorectomy.
-  14. Trapped ovary = retained ovary enclosed or buried in dense adhesions.
-  15. Ilioinguinal/iliohypogastric entrapment is a neuropathic cause after lower abdominal surgery; a Tinel-like response near the scar supports diagnosis.
-  16. Rome III uses pain/discomfort at least 3 days per month and 2 of 3 stool associations; Rome IV uses pain on average at least 1 day per week; both require onset at least 6 months earlier.
-  17. Red flags take the patient out of the routine chronic-pain pathway.
-  18. Laparoscopy is not a reflex test for every woman with CPP; a negative laparoscopy does not invalidate pain.
-  19. A 3-6 month hormonal trial may precede laparoscopy for cyclical pain when appropriate.
-  20. Treatment response does not prove a diagnosis, and lack of response does not exclude endometriosis.
-  21. Avoid long-term opioid escalation; use opioid-sparing, phenotype-appropriate care.
-  22. Neuropathic agents are selected by pain phenotype (amitriptyline, gabapentin/pregabalin, duloxetine).
-  23. Pelvic floor physiotherapy and graded activity can improve function.
-  24. Multidisciplinary treatment and function-based goals are central.
-
-15.3 Examiner traps (all)
-- Assuming one organ must explain all the pain; forcing a single diagnosis.
-- Dismissing pain because examinations or scans are normal.
-- Ignoring functional and psychological impact.
-- Missing abdominal wall or pelvic floor pain.
-- Treating neuropathic pain as infection or inflammation.
-- Ignoring sleep, mood and widespread pain in central sensitisation.
-- Excluding endometriosis because ultrasound is normal.
-- Treating pelvic varicosities on imaging alone without clinical correlation.
-- Forgetting ectopic pregnancy in a new acute pain presentation.
-- Missing a non-gynaecological cause because the patient is in a gynaecology clinic.
-- Swapping residual and trapped ovary syndromes.
-- Calling a retained adherent ovary residual; forgetting hormonal assessment in suspected residual tissue.
-- Reoperating on residual/trapped ovary without weighing adhesion and pain risk.
-- Missing nerve entrapment after caesarean or port surgery; confusing pain with hip/spinal disease without examining; offering neurectomy before conservative care.
-- Mixing Rome III and Rome IV thresholds; missing alarm features such as weight loss or rectal bleeding; treating IBS as a diagnosis of exclusion without assessment.
-- Omitting a pregnancy test; forgetting abdominal wall examination; examining without consent or trauma awareness.
-- Ordering a fixed panel of tests without a clinical question; repeating negative laparoscopies without a new indication.
-- Offering laparoscopy reflexively.
-- Promising complete pain elimination as the only success; using hormonal response as a diagnostic test; offering botulinum toxin routinely.
-- Escalating opioids long term.
-- Missing red flags such as postmenopausal bleeding or haematuria.
-
-15.4 Quick comparison tables
-
-Table 15A: Four mechanisms
-+--------------------------+------------------------------------+---------------------------------------------------+
-| Mechanism                | Symptoms/signs                     | Management focus                                  |
-+--------------------------+------------------------------------+---------------------------------------------------+
-| Visceral                 | Deep, cramping, poorly localised,  | Treat organ cause (hormonal, antibiotics, bowel/  |
-|                          | autonomic features                 | bladder-directed care)                            |
-+--------------------------+------------------------------------+---------------------------------------------------+
-| Somatic/musculoskeletal  | Movement/posture-related;          | Pelvic floor physio, musculoskeletal assessment,  |
-|                          | reproducible on palpation/contraction| graded activity                                  |
-+--------------------------+------------------------------------+---------------------------------------------------+
-| Neuropathic              | Burning/electric/shooting;         | Avoid scar trauma, neuropathic agents, LA block,  |
-|                          | allodynia/numbness; post-surgical  | specialist referral                                |
-+--------------------------+------------------------------------+---------------------------------------------------+
-| Nociplastic/central      | Widespread/persistent, sleep       | CBT, sleep care, graded activity, pain programme, |
-|                          | disturbance, overlapping syndromes | multidisciplinary team                            |
-+--------------------------+------------------------------------+---------------------------------------------------+
-
-Table 15B: Residual vs trapped ovary
-+-------------------+----------------------------------------+----------------------------------------+
-| Feature           | Residual ovary syndrome                | Trapped ovary syndrome                 |
-+-------------------+----------------------------------------+----------------------------------------+
-| Definition        | Ovarian tissue unintentionally left    | Retained ovary enclosed/buried in      |
-|                   | after attempted oophorectomy          | dense adhesions                        |
-+-------------------+----------------------------------------+----------------------------------------+
-| Mechanism         | Incomplete removal; remnant may be     | Adhesions tether ovary to sidewall,    |
-|                   | cystic, hormonally active or adherent  | bowel or vaginal cuff                  |
-+-------------------+----------------------------------------+----------------------------------------+
-| Symptoms          | Pain, mass symptoms, dyspareunia       | Pain, dyspareunia                      |
-+-------------------+----------------------------------------+----------------------------------------+
-| Clue              | Hormonal activity after presumed       | Retained ovary after hysterectomy with |
-|                   | oophorectomy                           | dense adhesions                        |
-+-------------------+----------------------------------------+----------------------------------------+
-
-Table 15C: Rome III vs Rome IV
-+------------------------+----------------------------------------------------+----------------------------------------------------+
-| Criterion              | Rome III                                           | Rome IV                                            |
-+------------------------+----------------------------------------------------+----------------------------------------------------+
-| Frequency              | >=3 days/month in preceding 3 months               | On average >=1 day/week in last 3 months           |
-+------------------------+----------------------------------------------------+----------------------------------------------------+
-| Associations           | >=2 of 3 stool-related associations                | 2 of the same associations                        |
-+------------------------+----------------------------------------------------+----------------------------------------------------+
-| Onset                  | >=6 months before diagnosis                        | >=6 months earlier                                 |
-+------------------------+----------------------------------------------------+----------------------------------------------------+
-| Wording                | Pain or discomfort                                 | Recurrent abdominal pain                           |
-+------------------------+----------------------------------------------------+----------------------------------------------------+
-
-15.5 Rapid-recall flashcards (source)
-1. Q: Define chronic pelvic pain. A: Persistent or recurrent pelvic/lower abdominal pain for at least 6 months, not exclusively related to menstruation, intercourse or pregnancy; a symptom complex, not a single diagnosis.
-2. Q: Name the four overlapping pain mechanisms. A: Visceral, somatic/musculoskeletal, neuropathic and nociplastic/central sensitisation.
-3. Q: Features suggesting neuropathic pelvic pain? A: Burning, electric, shooting or tingling pain, often with allodynia, numbness or altered sensation; may follow abdominal incision, port placement, pelvic surgery or scar.
-4. Q: Which imaging does NOT exclude superficial peritoneal endometriosis? A: Normal pelvic ultrasound. TVS is useful for endometrioma/adenomyosis but cannot exclude superficial peritoneal disease.
-5. Q: Distinguish residual from trapped ovary syndrome. A: Residual ovary = ovarian tissue unintentionally left after attempted oophorectomy; trapped ovary = intentionally retained ovary enclosed/buried in dense adhesions.
-6. Q: Which nerves are entrapped after lower abdominal surgery and what is the clue? A: Ilioinguinal and iliohypogastric; burning/shooting pain in lower abdomen, groin, mons/labia or upper medial thigh, worse with coughing, hip extension or scar pressure, with a Tinel-like trigger point.
-7. Q: Rome III criteria for IBS? A: Recurrent abdominal pain/discomfort at least 3 days/month during preceding 3 months, with at least 2 of: improvement with defecation, onset with changed stool frequency, or onset with changed stool form; onset at least 6 months earlier.
-8. Q: How does Rome IV differ? A: Recurrent abdominal pain on average at least 1 day/week in the last 3 months with two of the same associations, onset at least 6 months earlier.
-9. Q: What is a Carnett-type assessment used for? A: To help distinguish abdominal wall pain from visceral pain by assessing whether tenderness worsens with abdominal wall contraction.
-  10. Q: Role of laparoscopy? A: May diagnose/treat endometriosis or selected pathology when clinically indicated; not reflexive, can be negative, may create adhesions and may not relieve centrally maintained pain.
-  11. Q: When may a hormonal trial precede laparoscopy? A: In cyclical pain with suspected endometriosis when appropriate and no red flags require earlier investigation; 3-6 month trial of combined hormonal contraception or progestogen.
-  12. Q: Does hormonal response prove endometriosis? A: No; response does not prove a diagnosis, and lack of response does not exclude endometriosis.
-  13. Q: Why avoid long-term opioid escalation? A: Dependence, tolerance, constipation and opioid-induced hyperalgesia; use opioid-sparing, phenotype-appropriate strategies.
-  14. Q: Non-pharmacological interventions? A: Pelvic floor physiotherapy, graded activity, pacing, sleep interventions and CBT/psychological pain therapy; pain management programmes for persistent disabling pain.
-  15. Q: List red flags. A: Acute severe pain, pregnancy possibility, fever/sepsis, palpable mass, postmenopausal bleeding, unexplained weight loss, haematuria, rectal bleeding or suspected malignancy.
-
-15.6 MCQs with answers (source)
-1. 32-year-old with recurrent pelvic pain for 8 months, unrelated to menses, normal exam and ultrasound. Best statement? B. It is a symptom complex and may have overlapping mechanisms. (Definition is >=6 months; normal investigations do not exclude real pain.)
-2. Burning/electric groin and upper medial thigh pain after caesarean with trigger point near scar. Mechanism? B. Neuropathic nerve entrapment. (Ilioinguinal/iliohypogastric distribution; LA block supports diagnosis.)
-3. Cyclic pelvic pain, suspected endometriosis, no red flags. Reasonable next step before diagnostic laparoscopy? B. A 3-6 month trial of hormonal suppression. (Response does not prove diagnosis and lack of response does not exclude it.)
-4. Attempted oophorectomy 4 years ago; painful cystic mass with persistent hormonal activity. Most likely? B. Residual ovary syndrome. (Ovarian tissue unintentionally left behind.)
-5. Retained ovary after hysterectomy tethering to vaginal cuff by dense adhesions. Called? B. Trapped ovary syndrome. (Intentionally retained ovary enclosed by adhesions.)
-6. Which fits Rome III rather than Rome IV? B. Pain/discomfort at least 3 days per month for 3 months with 2 of 3 stool associations. (Rome IV uses >=1 day/week.)
-7. Most appropriate first-line investigation for suspected adenomyosis and endometrioma? B. Transvaginal ultrasound. (MRI selected; laparoscopy not reflexive.)
-8. 45-year-old with CPP and new postmenopausal bleeding. Best approach? B. Investigate postmenopausal bleeding promptly for endometrial pathology. (Red flag; not routine chronic-pain management.)
-9. Correct about pelvic venous congestion? B. May cause dull heaviness worse on standing or after intercourse, but clinical correlation is essential. (Imaging varicosities alone do not prove causation.)
-  10. Central management principle? B. Multidisciplinary, function-based care with opioid-sparing analgesia. (Goals include function, sleep, mobility, sexual wellbeing and reduced flares; avoid long-term opioids.)
-
-15.7 Data limitations of this rebuild
-- No incidence, prevalence, outcome rates, drug doses or follow-up intervals are provided in the source; no figures can therefore be quoted.
-- Guideline attribution (RCOG GTG 41, Rome III/IV) is reproduced from the source tag; live verification was not performed in this pass.
-- The source does not give detailed imaging, laboratory or surgical protocols.
-
-END OF MODULE 23
