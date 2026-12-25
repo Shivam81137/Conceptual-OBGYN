@@ -3,7 +3,11 @@ services:
     name: conceptual-obgyn-api
     runtime: node
     plan: free
-    buildCommand: npm install --include=dev && npm run build --workspace @conceptual-obgyn/server
+    # NOTE: services MUST be Blueprint-managed (or have AUTH_JWT_SECRET set by
+    # hand in Dashboard -> Environment). Render defaults NODE_ENV=production,
+    # and the server crash-loops at boot without AUTH_JWT_SECRET. Manually
+    # created duplicate services do NOT receive generateValue vars.
+    buildCommand: node scripts/verify-render-blueprint.mjs && npm install --include=dev && npm run build --workspace @conceptual-obgyn/server
     startCommand: npm run start --workspace @conceptual-obgyn/server
     healthCheckPath: /health
     autoDeploy: true

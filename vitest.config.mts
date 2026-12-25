@@ -5,6 +5,6 @@ export default defineConfig({
   resolve: { alias: { '@': fileURLToPath(new URL('./client/src', import.meta.url)) } },
   test: {
     environment: 'node',
-    include: ['client/src/**/*.test.ts', 'client/dev/**/*.test.ts', 'tests/api/**/*.test.ts'],
+    include: ['client/src/**/*.test.ts', 'client/dev/**/*.test.ts', 'tests/api/**/*.test.ts', 'tests/*.test.ts'],
   },
 });
