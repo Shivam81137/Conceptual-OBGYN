@@ -15,7 +15,7 @@ const scrollToId = (id: string) => {
 export function ClinicalTable({ rows }: { rows: string[][] }) {
   const [head, ...rest] = rows;
   return (
-    <div className="mt-3 max-h-[480px] overflow-auto rounded-xl border border-slate-900/[0.08] dark:border-white/[0.1]">
+    <div className="mt-3 overflow-x-auto rounded-xl border border-slate-900/[0.08] dark:border-white/[0.1]">
       <table className="w-full border-collapse text-left text-[12.5px]">
         {head ? (
           <thead>
