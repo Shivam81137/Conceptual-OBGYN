@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { BadgeCheck, BookOpenText, Hash, Loader2, Network, Route } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { BadgeCheck, Loader2 } from 'lucide-react';
 import type { FinalBlock, FinalModule } from '@/lib/finalModule';
 import { fetchFinalModule } from '@/lib/finalModule';
 import { FlowchartDiagram } from '@/components/studio/FlowchartDiagram';
@@ -67,7 +67,7 @@ function BlockView({ block, diagramIndex }: { block: FinalBlock; diagramIndex: n
     case 'diagram':
       return (
         <div id={`fm-diagram-${diagramIndex}`} className="mt-3 scroll-mt-36">
-          <FlowchartDiagram label={block.label} ascii={block.ascii} graph={block.graph} />
+          <FlowchartDiagram label={block.label} ascii={block.ascii} graph={block.graph} defaultExpanded />
         </div>
       );
     default:
@@ -75,30 +75,12 @@ function BlockView({ block, diagramIndex }: { block: FinalBlock; diagramIndex: n
   }
 }
 
-const KEY_NUMBER_RE = /\b\d+(?:\.\d+)?\s*(?:mg|mcg|g\b|mm|cm|mL|ml|%|weeks?|days?|hours?|IU|mmol\/L|g\/dL|x\s?10)/i;
-
-function keyNumbers(data: FinalModule): string[] {
-  const out: string[] = [];
-  for (const sec of data.sections) {
-    if (sec.num === '11') continue;
-    for (const b of sec.blocks) {
-      const texts =
-        b.type === 'paragraph' ? [b.text] : b.type === 'bullets' ? b.items : [];
-      for (const t of texts) {
-        if (KEY_NUMBER_RE.test(t) && t.length >= 24 && t.length <= 240 && out.length < 8) out.push(t);
-      }
-    }
-    if (out.length >= 8) break;
-  }
-  return out;
-}
-
 interface FinalModuleClinicalProps {
   module: StudioModule;
   number: number | string;
 }
 
-export function FinalModuleClinical({ module, number }: FinalModuleClinicalProps) {
+export function FinalModuleClinical({ number }: FinalModuleClinicalProps) {
   const moduleNum = Number.parseInt(String(number), 10);
   const [data, setData] = useState<FinalModule | null | undefined>(undefined);
   const roots = useRef(new Map<string, HTMLElement | null>());
@@ -113,8 +95,6 @@ export function FinalModuleClinical({ module, number }: FinalModuleClinicalProps
       alive = false;
     };
   }, [moduleNum]);
-
-  const numbers = useMemo(() => (data ? keyNumbers(data) : []), [data]);
 
   if (data === undefined) {
     return (
@@ -133,32 +113,18 @@ export function FinalModuleClinical({ module, number }: FinalModuleClinicalProps
   }
 
   let diagramCounter = -1;
-  const chartLabels = data.flowcharts.map((f, i) => ({ ...f, anchor: i }));
 
   return (
     <div className="space-y-4">
-      {/* Header */}
-      <header className="rounded-2xl border border-slate-900/[0.07] bg-white/85 p-4 shadow-sm backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/75 sm:p-5">
-        <div className="flex flex-wrap items-start gap-3">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-teal-600 px-3 py-1 text-[11px] font-bold tracking-wide text-white">
-            <Hash className="h-3 w-3" aria-hidden="true" /> Module {data.num}
-          </span>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
-            <BadgeCheck className="h-3.5 w-3.5" aria-hidden="true" /> {data.status}
-          </span>
-          <span className="rounded-full bg-slate-900/[0.06] px-3 py-1 text-[11px] font-medium text-slate-600 dark:bg-white/[0.08] dark:text-slate-300">
-            Verified {data.verifiedDate}
-          </span>
-        </div>
-        <h2 className="mt-3 text-xl font-bold text-slate-900 dark:text-white">{data.title || module.title}</h2>
-        {data.sourceTag ? (
-          <p className="mt-1 text-[12.5px] text-slate-500 dark:text-slate-400">Source: {data.sourceTag}</p>
-        ) : null}
-        <p className="mt-2 text-[13px] leading-relaxed text-slate-600 dark:text-slate-300">
-          Finalized clinical text in the fixed 11-point sequence — {data.sections.length} sections ·{' '}
-          {data.flowcharts.length} flowcharts · source file <span className="font-mono text-[12px]">{data.sourceFile}</span>
-        </p>
-      </header>
+      {/* Slim status line (module header above already carries title/source) */}
+      <div className="flex flex-wrap items-center gap-2 px-1">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
+          <BadgeCheck className="h-3.5 w-3.5" aria-hidden="true" /> {data.status}
+        </span>
+        <span className="text-[11.5px] text-slate-500 dark:text-slate-400">
+          Verified {data.verifiedDate} · {data.flowcharts.length} flowcharts
+        </span>
+      </div>
 
       {/* Section navigation */}
       <nav aria-label="Module sections" className="sticky top-2 z-20 -mx-1 overflow-x-auto px-1 pb-1">
@@ -175,33 +141,6 @@ export function FinalModuleClinical({ module, number }: FinalModuleClinicalProps
           ))}
         </div>
       </nav>
-
-      {/* Flowchart atlas */}
-      {chartLabels.length ? (
-        <section aria-label="Flowchart atlas" className="rounded-2xl border border-slate-900/[0.07] bg-white/85 p-4 backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/75">
-          <h3 className="flex items-center gap-2 text-[13px] font-bold text-slate-900 dark:text-white">
-            <Route className="h-4 w-4 text-teal-600 dark:text-teal-300" aria-hidden="true" /> Flowchart atlas — tap to jump to a visual pathway
-          </h3>
-          <div className="mt-2.5 flex flex-wrap gap-1.5">
-            {chartLabels.map((f) => (
-              <button
-                key={f.anchor}
-                type="button"
-                onClick={() => scrollToId(`fm-diagram-${f.anchor}`)}
-                className="inline-flex max-w-full items-center gap-1.5 truncate rounded-full border border-teal-600/25 bg-teal-500/[0.08] px-2.5 py-1 text-[11px] font-medium text-teal-800 hover:bg-teal-500/20 dark:text-teal-200"
-              >
-                <Network className="h-3 w-3 shrink-0" aria-hidden="true" />
-                <span className="truncate">{f.label}</span>
-                <span className="shrink-0 text-teal-600/70 dark:text-teal-300/70">§{f.section}</span>
-              </button>
-            ))}
-          </div>
-          <p className="mt-2 text-[11px] text-slate-400">
-            Yellow diamonds are clinical decisions; green/red chips mark YES/NO branches. Use “Original” on any
-            chart to see the source pathway text.
-          </p>
-        </section>
-      ) : null}
 
       {/* Sections */}
       {data.sections.map((sec) => (
@@ -228,25 +167,6 @@ export function FinalModuleClinical({ module, number }: FinalModuleClinicalProps
         </section>
       ))}
 
-      {/* Revision strip */}
-      {numbers.length ? (
-        <section aria-label="Key numbers for revision" className="rounded-2xl border border-amber-500/25 bg-amber-500/[0.07] p-4 dark:border-amber-400/20">
-          <h3 className="flex items-center gap-2 text-[13px] font-bold text-slate-900 dark:text-white">
-            <BookOpenText className="h-4 w-4 text-amber-600 dark:text-amber-300" aria-hidden="true" /> Key numbers — rapid revision
-          </h3>
-          <ul className="mt-2 space-y-1.5">
-            {numbers.map((t, i) => (
-              <li key={i} className="text-[12.5px] leading-relaxed text-slate-700 dark:text-slate-200">
-                {t}
-              </li>
-            ))}
-          </ul>
-          <p className="mt-2 text-[11px] text-slate-500 dark:text-slate-400">
-            Lines containing doses/thresholds, extracted from the sections above. See the Flashcards &amp; MCQs tab
-            for active recall.
-          </p>
-        </section>
-      ) : null}
-    </div>
+          </div>
   );
 }

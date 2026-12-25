@@ -270,6 +270,39 @@ const isHeadingLine = (lines, i) => {
   return false;
 };
 
+const TAG_RE = /\[(?:SOURCE NOTE|CLINICAL EXPLANATION|CURRENT GUIDELINE|RESEARCH EVIDENCE|RED FLAG|CAUTION|FIRST-LINE|HIGH-YIELD)\]\s*/g;
+const stripTags = (s) => s.replace(TAG_RE, '').replace(/\s{2,}/g, ' ').trim();
+
+/** Professional-cleanup pass for the APP view (the TXT corpus stays untouched):
+ *  - strip bracket editorial tags ([SOURCE NOTE], [CLINICAL EXPLANATION], ...)
+ *  - drop Section 01 evidence-record / verified-synthesis meta blocks
+ *  - drop flashcard/MCQ blocks from Section 10 (they live in the Flashcards tab)
+ *  - drop "Pending verification:" meta paragraphs                     */
+const cleanupBlocks = (secNum, blocks) => {
+  let dropRest = false;
+  const out = [];
+  for (const b of blocks) {
+    const headText = b.type === 'heading' ? b.text : '';
+    if (
+      secNum === '01' &&
+      /^(Evidence verification record|Verified evidence synthesis)/i.test(headText)
+    ) {
+      dropRest = true;
+    }
+    if (secNum === '10' && /(flashcard|rapid.?recall|extended clinical|clinical vignette|\bMCQ\b)/i.test(headText)) {
+      dropRest = true;
+    }
+    if (dropRest) continue;
+    if (b.type === 'paragraph' && /^Pending verification:/i.test(b.text)) continue;
+    if (b.type === 'paragraph' && /^(?:Q\d+\.|MCQ\s*\d+\.)/.test(b.text) && secNum === '10') continue;
+    if (b.type === 'paragraph') out.push({ ...b, text: stripTags(b.text) });
+    else if (b.type === 'bullets') out.push({ ...b, items: b.items.map(stripTags) });
+    else if (b.type === 'heading') out.push({ ...b, text: stripTags(b.text) });
+    else out.push(b);
+  }
+  return out;
+};
+
 const parseBlocks = (rawLines) => {
   const lines = rawLines.slice();
   // Drop leading separator-only lines.
@@ -423,7 +456,7 @@ for (const f of files) {
     // Section 01 also holds the evidence record before the heading; include
     // the pre-heading block lines that precede section 01's body start by
     // parsing from the line after the separator under "01." only.
-    const blocks = start < 0 ? [] : parseBlocks(body);
+    const blocks = start < 0 ? [] : cleanupBlocks(String(s + 1).padStart(2, '0'), parseBlocks(body));
     return {
       num: String(s + 1).padStart(2, '0'),
       title: h.replace(/^\d+\.\s*/, ''),

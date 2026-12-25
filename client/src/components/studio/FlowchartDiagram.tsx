@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { FileText, Maximize2, Minimize2, Network, ZoomIn, ZoomOut } from 'lucide-react';
 import type { FinalFlowGraph } from '@/lib/finalModule';
 import { cn } from '@/lib/utils';
@@ -96,7 +96,7 @@ interface FlowchartDiagramProps {
 
 /** Visual flowchart rendered from the extracted node/edge graph, with an
  *  ASCII-original fallback toggle. Weak extractions fall back to ASCII. */
-export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = false }: FlowchartDiagramProps) {
+export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = true }: FlowchartDiagramProps) {
   const [scale, setScale] = useState(1);
   const [expanded, setExpanded] = useState(defaultExpanded);
   const [showAscii, setShowAscii] = useState(false);
@@ -110,6 +110,13 @@ export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = false 
     if (!el || width === 0) return;
     setScale(Math.max(0.35, Math.min(1.6, el.clientWidth / width)));
   };
+
+  // Full-size by default: fit the chart to the container width on mount.
+  useEffect(() => {
+    const raf = requestAnimationFrame(() => fit());
+    return () => cancelAnimationFrame(raf);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   return (
     <figure className="overflow-hidden rounded-2xl border border-slate-900/[0.08] bg-white/85 shadow-sm backdrop-blur dark:border-white/[0.1] dark:bg-slate-950/70">

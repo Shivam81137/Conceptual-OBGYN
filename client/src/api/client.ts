@@ -6,7 +6,7 @@ import { z } from 'zod';
  * Local dev/preview keeps the relative path so Vite's proxy applies, and
  * `VITE_API_BASE_URL` always wins (staging, custom API, self-hosting).
  */
-const RENDER_API_BASE_URL = 'https://conceptual-obgyn.onrender.com/api/v1';
+const RENDER_API_BASE_URL = 'https://conceptual-obgyn-api.onrender.com/api/v1';
 const LOCAL_BASE_URL = '/api/v1';
 const REQUEST_TIMEOUT_MS = 6500;
 
