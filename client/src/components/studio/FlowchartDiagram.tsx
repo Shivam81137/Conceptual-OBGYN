@@ -5,9 +5,14 @@ import { cn } from '@/lib/utils';
 
 const wrapText = (text: string, maxChars: number): string[] => {
   const words = text.split(/\s+/).filter(Boolean);
+  const tokens: string[] = [];
+  for (const w of words) {
+    if (w.length <= maxChars) tokens.push(w);
+    else for (let i = 0; i < w.length; i += maxChars) tokens.push(w.slice(i, i + maxChars));
+  }
   const lines: string[] = [];
   let cur = '';
-  for (const w of words) {
+  for (const w of tokens) {
     if (cur && `${cur} ${w}`.length > maxChars) {
       lines.push(cur);
       cur = w;
@@ -62,10 +67,11 @@ const layoutGraph = (graph: FinalFlowGraph) => {
   for (const [layer, nodes] of layerList) {
     const ordered = [...nodes].sort((a, b) => a.cx - b.cx);
     const items: LaidNode[] = ordered.map((n) => {
-      const maxChars = n.decision ? 24 : 32;
+      const maxChars = n.decision ? 17 : 32;
       const lines = wrapText(n.text, maxChars);
       const longest = Math.max(...lines.map((l) => l.length), 8);
-      const w = Math.min(320, Math.max(150, longest * 7.4 + 26));
+      const baseW = Math.min(320, Math.max(150, longest * 7.4 + 26));
+      const w = n.decision ? Math.min(360, baseW * 1.3) : baseW;
       const h = lines.length * 15 + 22;
       return { id: n.id, text: n.text, decision: n.decision, x: 0, y: 0, w, h, lines, layer };
     });
@@ -87,6 +93,9 @@ const layoutGraph = (graph: FinalFlowGraph) => {
   return { laid, width: maxW + 24, height: y + 8 };
 };
 
+/** Professional clinical flowchart (design-system alias). */
+export const ClinicalFlowchart = FlowchartDiagram;
+
 interface FlowchartDiagramProps {
   label?: string;
   ascii: string;
@@ -103,7 +112,7 @@ export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = true }
   const scrollRef = useRef<HTMLDivElement>(null);
   const figureRef = useRef<HTMLElement>(null);
 
-  const usable = graph.nodes.length >= 3 && graph.edges.length >= 2;
+  const usable = graph.nodes.length >= 3 && graph.edges.length >= 2 && graph.quality !== 'poor';
   const { laid, width, height } = useMemo(() => layoutGraph(graph), [graph]);
 
   const fit = () => {
@@ -123,7 +132,7 @@ export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = true }
     <figure ref={figureRef} className="overflow-hidden rounded-2xl border border-slate-900/[0.08] bg-white/85 shadow-sm backdrop-blur dark:border-white/[0.1] dark:bg-slate-950/70 [&:fullscreen]:overflow-auto [&:fullscreen]:bg-white dark:[&:fullscreen]:bg-slate-950">
       <figcaption className="flex flex-wrap items-center gap-2 border-b border-slate-900/[0.06] px-3.5 py-2.5 dark:border-white/[0.08]">
         <Network className="h-4 w-4 text-teal-600 dark:text-teal-300" aria-hidden="true" />
-        <span className="min-w-0 flex-1 text-[12px] font-semibold text-slate-800 dark:text-slate-100">
+        <span className="min-w-0 basis-full text-[12px] font-semibold text-slate-800 dark:text-slate-100">
           {label || 'Clinical pathway'}
         </span>
         <span className="rounded-full bg-teal-500/10 px-2 py-0.5 text-[9.5px] font-semibold text-teal-700 dark:text-teal-300">
@@ -180,7 +189,16 @@ export function FlowchartDiagram({ label, ascii, graph, defaultExpanded = true }
         </div>
       ) : null}
 
-      {showAscii || !usable ? (
+      {!usable ? (
+        <details className="group">
+          <summary className="cursor-pointer px-3.5 py-2.5 text-[11.5px] font-medium text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200">
+            Source pathway (text original) — this pathway is preserved verbatim from the module text.
+          </summary>
+          <pre className="max-h-[520px] overflow-auto border-t border-slate-900/[0.06] bg-slate-950/[0.03] p-3 font-mono text-[10.5px] leading-relaxed text-slate-700 dark:border-white/[0.08] dark:bg-black/30 dark:text-slate-200">
+            {ascii}
+          </pre>
+        </details>
+      ) : showAscii ? (
         <pre className="max-h-[520px] overflow-auto bg-slate-950/[0.03] p-3 font-mono text-[10.5px] leading-relaxed text-slate-700 dark:bg-black/30 dark:text-slate-200">
           {ascii}
         </pre>

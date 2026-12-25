@@ -134,7 +134,11 @@ const parseDiagramGraph = (ascii) => {
       continue;
     }
     const t = lines[i].trim();
-    const structuralOnly = /^[|v+\-=\s]+$/.test(t) || /^\|?\s*v\s*$/.test(t);
+    const structuralOnly =
+      /^[|v+\-=\s]+$/.test(t) ||
+      /^\|?\s*v\s*$/.test(t) ||
+      /^\|?\s*(YES|NO)(\s*\|\s*(YES|NO))?\s*\|?\s*$/.test(t) ||
+      /^v(\s+v)+$/.test(t);
     if (structuralOnly || borderRuns(lines[i]).length) {
       flushPlain();
       continue;
@@ -145,8 +149,16 @@ const parseDiagramGraph = (ascii) => {
   }
   flushPlain();
 
-  // Drop text nodes that are really labels/headings glued to a box edge.
-  const kept = nodes.filter((n) => n.text.length >= 8 || n.kind !== 'text');
+  // Drop text nodes that are really labels/headings glued to a box edge, and
+  // any fragment nodes left over from connector rows ("v", "YES NO v v", "|").
+  const isFragment = (n) => {
+    const t = n.text.trim();
+    if (/^[|v+\-=\s]+$/i.test(t)) return true;
+    if (/^(YES|NO|v|\|)+$/i.test(t.replace(/\s+/g, ''))) return true;
+    if (n.kind === 'text' && t.split(/\s+/).length < 2 && t.length < 12) return true;
+    return false;
+  };
+  const kept = nodes.filter((n) => !isFragment(n) && n.text.trim().length >= 4);
   kept.forEach((n, i) => (n.id = `n${i}`));
   const byId = new Map(kept.map((n) => [n.id, n]));
 
@@ -220,16 +232,20 @@ const parseDiagramGraph = (ascii) => {
 
   for (const n of kept) {
     const out = edges.filter((e) => e.from === n.id);
+    // A decision node needs a real question or YES/NO-labelled branches;
+    // plain-text pathway lines are never diamonds (prevents "v" diamonds).
     n.decision =
       /\?/.test(n.text) ||
-      out.some((e) => e.label === 'YES' || e.label === 'NO') ||
-      out.length >= 2;
+      (n.kind !== 'text' && out.some((e) => e.label === 'YES' || e.label === 'NO'));
     delete n.top;
     delete n.bottom;
     delete n.x0;
     delete n.x1;
   }
-  return { nodes: kept, edges };
+  const quality = kept.some((n) => /YES\s+NO\s+v/i.test(n.text) || /(^|\s)v\s+(YES|NO)\b/i.test(n.text))
+    ? 'poor'
+    : 'ok';
+  return { nodes: kept, edges, quality };
 };
 
 /* ------------------------------------------------------------------ */
@@ -307,7 +323,10 @@ const cleanupBlocks = (secNum, blocks) => {
       dropRest = true;
     }
     if (dropRest) continue;
+    if (b.type === 'heading' && /^[\|\s]*(YES|NO)[\|\s]*(YES|NO)?[\|\s]*$/i.test(b.text)) continue;
     if (b.type === 'paragraph' && /^Pending verification:/i.test(b.text)) continue;
+    if (b.type === 'paragraph' && /^[\|\s]*(YES|NO)[\|\s]*(YES|NO)?[\|\s]*$/i.test(b.text)) continue;
+    if (b.type === 'paragraph' && /^v(\s+v)*$/i.test(b.text)) continue;
     if (b.type === 'paragraph' && /^(?:Q\d+\.|MCQ\s*\d+\.)/.test(b.text) && secNum === '10') continue;
     if (b.type === 'paragraph') out.push({ ...b, text: stripTags(b.text) });
     else if (b.type === 'bullets') out.push({ ...b, items: b.items.map(stripTags) });

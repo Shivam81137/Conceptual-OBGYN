@@ -115,3 +115,15 @@ Content is the finalized TXT corpus (retrieved-source excerpts + owner-decision 
 - Modules 17–20 have no HTML tables (their source tables are single-column/box layouts shown preformatted).
 - Doctor edit mode still uses the legacy `ConceptNotes` editor for bundled-note fields; the canonical finalized text is not inline-editable in-app (by design — TXT is source of truth).
 - Duplicate Render service was deleted in the preceding cleanup; only the Blueprint-managed survivor (`conceptual-obgyn-api`) remains.
+
+## 12. Visual quality repair addendum (2026-12-25, second pass)
+
+Defects found in rendered output and fixed at the generator/renderer level (not by recoloring):
+- **Fragment nodes** (`v`, `YES NO v v`, `"S"`, `"ro"`) from ASCII connector rows were becoming junk flowchart nodes/diamonds. Generator now strips connector-label lines, drops sub-4-character and pure-token nodes, and only marks a node as a decision when it has a real question or YES/NO-labelled branches.
+- **Garbled merged-column graphs** (plain-text legacy pathways whose columns interleave in single lines) are detected (`quality: "poor"`) and automatically demoted to a collapsed “Source pathway (text original)” details view instead of rendering a broken chart. ASCII is never the primary presentation.
+- **Stray `| YES | NO` headings/paragraphs** between diagram chunks are filtered out.
+- **Text fitting:** long words are hard-split during wrapping; decision diamonds are wider (×1.3) with narrower wrap (17 chars) so labels stay inside the diamond; node widths/heights are dynamic from measured text length.
+- **Layout:** charts auto-fit container width on mount (full-size), remain centered, no body horizontal overflow at mobile width; zoom/Fit/full-screen/expand controls retained, toolbar decluttered.
+- **Tables:** navy (`#1e3a5f`) sticky headers via the shared `ClinicalTable` component; zebra rows; box-drawn tables converted to semantic tables where column-consistent.
+- Re-verified in localhost browser: modules 17, 21, 23, 25, 27, 29, 39 — 11/11 sections, single Visual Concept Notes tab, 0 fragment labels in rendered SVGs (Module 17 previously had 4), 0 stray YES/NO headings (Module 25), no ASCII-as-primary (`asciiAsPrimary: 0` on all tested modules), no console errors. Screenshots: `docs/screenshots/module-17-diagnosis-clean.png`, `docs/screenshots/module-39-flowchart-clean.png`.
+- Renderer quality: 181/306 diagrams render as visual graphs; the remainder are demoted to collapsed source details (content preserved verbatim, presentation honest).

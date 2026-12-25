@@ -21,6 +21,7 @@ export interface FinalFlowEdge {
 export interface FinalFlowGraph {
   nodes: FinalFlowNode[];
   edges: FinalFlowEdge[];
+  quality?: 'ok' | 'poor';
 }
 
 export type FinalBlock =
