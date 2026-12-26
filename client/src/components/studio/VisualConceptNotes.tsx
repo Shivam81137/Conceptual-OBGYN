@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { BadgeCheck, Loader2 } from 'lucide-react';
+import { AlertCircle, BadgeCheck, Info, Loader2, ShieldAlert } from 'lucide-react';
 import type { FinalBlock, FinalModule } from '@/lib/finalModule';
 import { fetchFinalModule } from '@/lib/finalModule';
 import { FlowchartDiagram } from '@/components/studio/FlowchartDiagram';
@@ -11,17 +11,23 @@ const scrollToId = (id: string) => {
   document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
 };
 
-/** Semantic clinical table: navy sticky header, zebra rows, scrollable. */
-export function ClinicalTable({ rows }: { rows: string[][] }) {
+/** Semantic clinical table: navy (#203B5E) sticky header, soft alternating
+ *  rows (#F5F8FC), teal accent, subtle horizontal rules only. */
+export function ClinicalTable({ rows, title }: { rows: string[][]; title?: string }) {
   const [head, ...rest] = rows;
   return (
-    <div className="mt-3 overflow-x-auto rounded-xl border border-slate-900/[0.08] dark:border-white/[0.1]">
-      <table className="w-full border-collapse text-left text-[12.5px]">
+    <div className="mt-6 overflow-x-auto rounded-xl border border-[#E4EAF0] bg-white shadow-[0_1px_2px_rgba(32,59,94,0.05)]">
+      {title ? (
+        <p className="px-4 py-2 text-[12px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          {title}
+        </p>
+      ) : null}
+      <table className="w-full border-collapse text-left text-[13px] leading-relaxed">
         {head ? (
           <thead>
             <tr>
               {head.map((c, i) => (
-                <th key={i} scope="col" className="sticky top-0 border-b border-slate-900/[0.08] bg-[#1e3a5f] px-3 py-2 font-semibold text-white dark:border-white/[0.1]">
+                <th key={i} scope="col" className="sticky top-0 border-b-2 border-[#138F83] bg-[#203B5E] px-4 py-3 font-semibold text-white uppercase tracking-[0.05em] text-[12px]">
                   {c}
                 </th>
               ))}
@@ -30,9 +36,9 @@ export function ClinicalTable({ rows }: { rows: string[][] }) {
         ) : null}
         <tbody>
           {rest.map((row, r) => (
-            <tr key={r} className={r % 2 ? 'bg-slate-900/[0.03] dark:bg-white/[0.03]' : undefined}>
+            <tr key={r} className={r % 2 ? 'bg-[#F5F8FC]' : 'bg-white'}>
               {row.map((c, i) => (
-                <td key={i} className="border-b border-slate-900/[0.05] px-3 py-2 align-top text-slate-700 dark:border-white/[0.06] dark:text-slate-300">
+                <td key={i} className="border-b border-[#E4EAF0] px-4 py-3 align-top text-[#263445] last:border-b-0">
                   {c}
                 </td>
               ))}
@@ -44,34 +50,86 @@ export function ClinicalTable({ rows }: { rows: string[][] }) {
   );
 }
 
+/** Clinical alert box — used for red flags, cautions, high-yield facts. */
+function ClinicalAlert({ kind, title, children }: { kind: 'info' | 'caution' | 'red-flag' | 'high-yield'; title?: string; children: React.ReactNode }) {
+  const variants: Record<string, { bg: string; border: string; icon: string; text: string; titleColor: string }> = {
+    info: { bg: 'bg-[#EAF2FC]/60', border: 'border-[#203B5E]/20', icon: 'text-[#203B5E]', text: 'text-[#203B5E]', titleColor: 'text-[#203B5E]' },
+    caution: { bg: 'bg-[#FFF4D8]/60', border: 'border-[#B45309]/20', icon: 'text-[#B45309]', text: 'text-[#92400E]', titleColor: 'text-[#B45309]' },
+    'red-flag': { bg: 'bg-[#FCEBEC]/60', border: 'border-[#BE123C]/20', icon: 'text-[#BE123C]', text: 'text-[#991B1B]', titleColor: 'text-[#BE123C]' },
+    'high-yield': { bg: 'bg-[#E8F5EC]/60', border: 'border-[#15803d]/20', icon: 'text-[#15803d]', text: 'text-[#14532d]', titleColor: 'text-[#15803d]' },
+  };
+  const v = variants[kind];
+  const Icon = kind === 'red-flag' ? AlertCircle : kind === 'caution' ? ShieldAlert : kind === 'high-yield' ? BadgeCheck : Info;
+  return (
+    <div className={`mt-4 rounded-xl border ${v.bg} ${v.border} p-4`}>
+      <div className="flex gap-3">
+        <div className={`shrink-0 ${v.icon}`}>
+          <Icon className="h-4 w-4" aria-hidden="true" />
+        </div>
+        <div className="min-w-0">
+          {title ? (
+            <p className={`font-bold text-[13px] ${v.titleColor}`}>{title}</p>
+          ) : null}
+          <p className={`mt-1 text-[13.5px] leading-relaxed ${v.text}`}>{children}</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function BlockView({ block, diagramIndex }: { block: FinalBlock; diagramIndex: number }) {
   switch (block.type) {
     case 'heading':
-      return <h3 className="mt-5 text-[15px] font-bold text-slate-900 dark:text-white">{block.text}</h3>;
+      return (
+        <h3 className="mt-6 mb-2 flex items-baseline gap-2 text-[15px] font-bold text-slate-900 dark:text-white border-b border-[#E4EAF0] pb-1.5 dark:border-white/[0.08]">
+          {block.text}
+        </h3>
+      );
+    case 'subheading':
+      return (
+        <h4 className="mt-4 mb-1.5 text-[14px] font-semibold text-slate-800 dark:text-slate-200">
+          {block.text}
+        </h4>
+      );
     case 'paragraph':
-      return <p className="mt-2 text-[13.5px] leading-relaxed text-slate-700 dark:text-slate-300">{block.text}</p>;
+      return (
+        <p className="mt-3 mb-3 text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
+          {block.text}
+        </p>
+      );
     case 'bullets':
       return (
-        <ul className="mt-2 space-y-1.5">
+        <ul className="mt-3 mb-4 space-y-2 list-disc pl-6">
           {block.items.map((item, i) => (
-            <li key={i} className="flex gap-2 text-[13.5px] leading-relaxed text-slate-700 dark:text-slate-300">
-              <span aria-hidden="true" className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-teal-500" />
-              <span>{item}</span>
+            <li key={i} className="text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
+              {item}
             </li>
           ))}
         </ul>
       );
+    case 'numbered':
+      return (
+        <ol className="mt-3 mb-4 space-y-2 list-decimal pl-6">
+          {block.items.map((item, i) => (
+            <li key={i} className="text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
+              {item}
+            </li>
+          ))}
+        </ol>
+      );
     case 'table':
       return <ClinicalTable rows={block.rows} />;
+    case 'alert':
+      return <ClinicalAlert kind={block.kind ?? 'info'} title={block.title} children={block.text} />;
     case 'pre':
       return (
-        <pre className="mt-3 overflow-x-auto rounded-xl border border-slate-900/[0.08] bg-slate-950/[0.03] p-3 font-mono text-[11px] leading-relaxed text-slate-700 dark:border-white/[0.1] dark:bg-black/30 dark:text-slate-300">
+        <pre className="mt-4 mb-4 overflow-x-auto rounded-xl border border-slate-900/[0.08] bg-slate-950/[0.03] p-3 font-mono text-[11px] leading-relaxed text-slate-700 dark:border-white/[0.1] dark:bg-black/30 dark:text-slate-300">
           {block.text}
         </pre>
       );
     case 'diagram':
       return (
-        <div id={`fm-diagram-${diagramIndex}`} className="mt-3 scroll-mt-36">
+        <div id={`fm-diagram-${diagramIndex}`} className="mt-6 mb-6 scroll-mt-36">
           <FlowchartDiagram label={block.label} ascii={block.ascii} graph={block.graph} defaultExpanded />
         </div>
       );
@@ -140,16 +198,6 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
 
   return (
     <div className="space-y-4">
-      {/* Slim status line (module header above already carries title/source) */}
-      <div className="flex flex-wrap items-center gap-2 px-1">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
-          <BadgeCheck className="h-3.5 w-3.5" aria-hidden="true" /> {data.status}
-        </span>
-        <span className="text-[11.5px] text-slate-500 dark:text-slate-400">
-          Verified {data.verifiedDate} · {data.flowcharts.length} flowcharts
-        </span>
-      </div>
-
       {/* Section navigation */}
       <nav aria-label="Module sections" className="sticky top-2 z-20 -mx-1 overflow-x-auto px-1 pb-1">
         <div className="flex w-max gap-1.5 rounded-2xl border border-slate-900/[0.07] bg-white/90 p-1.5 shadow-sm backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/85">
@@ -177,7 +225,7 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
           className="scroll-mt-32 rounded-2xl border border-slate-900/[0.07] bg-white/85 p-4 shadow-sm backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/75 sm:p-5"
           aria-label={sec.heading}
         >
-          <h2 className="flex items-baseline gap-2 text-[17px] font-bold text-slate-900 dark:text-white">
+          <h2 className="mt-4 mb-3 flex items-baseline gap-2 text-[18px] font-bold text-slate-900 dark:text-white border-b border-[#203B5E] pb-2 dark:border-white/[0.12]">
             <span className={cn('text-teal-600 dark:text-teal-300')}>{sec.num}.</span> {sec.title}
           </h2>
           {sec.blocks.length === 0 ? (

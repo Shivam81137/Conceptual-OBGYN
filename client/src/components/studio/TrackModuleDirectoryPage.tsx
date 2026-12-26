@@ -14,7 +14,6 @@ import {
   Pencil,
   Search,
   Signal,
-  Sparkles,
   Stethoscope,
   Trophy,
   X,
@@ -752,11 +751,6 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
               </p>
 
               <div className="mt-3.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[10px] font-medium text-slate-500 dark:text-slate-400 sm:text-[10.5px]">
-                <span className="inline-flex min-w-0 items-center gap-1.5">
-                  <Sparkles className="h-3 w-3 shrink-0" strokeWidth={2} aria-hidden="true" />
-                  <span className="truncate">{activeModule.sourceTag}</span>
-                </span>
-                <span className="hidden h-3 w-px shrink-0 bg-slate-900/10 dark:bg-white/15 sm:block" aria-hidden="true" />
                 <span className="inline-flex items-center gap-1.5">
                   <Signal className={cn('h-3 w-3 shrink-0', theme.text)} strokeWidth={2.2} aria-hidden="true" />
                   {activeModule.weightage}

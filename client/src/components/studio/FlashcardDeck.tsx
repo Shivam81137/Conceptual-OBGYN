@@ -216,7 +216,6 @@ export function FlashcardDeck({ module, theme }: FlashcardDeckProps): JSX.Elemen
                 <p className="mt-3 flex-1 text-[13px] font-medium leading-relaxed text-slate-800 dark:text-slate-100">
                   {card.back}
                 </p>
-                <span className="text-[8.5px] text-slate-400">{module.sourceTag}</span>
               </div>
             </motion.button>
           </motion.div>
