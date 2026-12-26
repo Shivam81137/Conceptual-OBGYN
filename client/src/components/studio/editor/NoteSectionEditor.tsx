@@ -1,5 +1,4 @@
 import { Sparkles, Terminal } from 'lucide-react';
-import { ClinicalDiagram } from '@/components/studio/ClinicalDiagram';
 import type { StudioNoteSection, StudioTrackTheme } from '@/data/studio';
 import { CONTENT_LIMITS } from '@/types/content';
 import { cn } from '@/lib/utils';
@@ -152,10 +151,6 @@ export function NoteSectionEditor({
           </ol>
         </div>
       ) : null}
-
-      {section.diagram
-        ? section.diagram.map((diagram) => <ClinicalDiagram key={diagram.kind} diagram={diagram} />)
-        : null}
 
       {section.bullets ? (
         <div className="mt-3 space-y-1.5">

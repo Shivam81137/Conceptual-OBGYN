@@ -1197,21 +1197,35 @@ for (const f of files) {
     };
   });
 
-  const flowcharts = [];
+  // Diagram/flowchart material is removed from the student-facing app
+  // (owner removal task, 2026-12-26). Definitions are preserved in the
+  // non-rendered archive/diagram-definitions-backup.json. Drop every diagram
+  // block; move genuine Section 11 text into Section 10 (Management) and
+  // remove the now-empty Section 11 container.
+  const isDiagramMetaBlock = (b) => {
+    const t = String(b.text || '').trim();
+    return (
+      /^\[SOURCE NOTE logic\]$/i.test(t) ||
+      /^The flowcharts below\b/i.test(t) ||
+      /^The flowcharts reflect\b/i.test(t) ||
+      /^The flowcharts deliberately\b/i.test(t) ||
+      /^Flowcharts are guides\b/i.test(t) ||
+      /^The following ASCII pathways\b/i.test(t)
+    );
+  };
   for (const sec of sections) {
-    for (const b of sec.blocks) {
-      if (b.type === 'diagram') {
-        totalDiagrams++;
-        if (b.graph.nodes.length >= 3 && b.graph.edges.length >= 2) goodGraphs++;
-        flowcharts.push({
-          label: b.label || `${sec.heading} diagram`,
-          section: sec.num,
-          ascii: b.ascii,
-          graph: b.graph,
-        });
-      }
-    }
+    sec.blocks = sec.blocks.filter((b) => b.type !== 'diagram');
   }
+  const sec11Idx = sections.findIndex((s) => s.num === '11');
+  if (sec11Idx >= 0) {
+    const genuine = sections[sec11Idx].blocks.filter((b) => !isDiagramMetaBlock(b));
+    while (genuine.length && genuine[genuine.length - 1].type === 'heading') genuine.pop();
+    const sec10 = sections.find((s) => s.num === '10');
+    if (sec10 && genuine.length) sec10.blocks.push(...genuine);
+    sections.splice(sec11Idx, 1);
+  }
+
+  const flowcharts = [];
 
   const payload = {
     num,

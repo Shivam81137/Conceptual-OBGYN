@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Bookmark, BookmarkCheck, Check, Copy, Sparkles, Terminal } from 'lucide-react';
-import { ClinicalDiagram } from '@/components/studio/ClinicalDiagram';
 import { useEditor } from '@/components/studio/editor/EditorContext';
 import { NoteSectionEditor } from '@/components/studio/editor/NoteSectionEditor';
 import { useRecallStore } from '@/store/useRecallStore';
@@ -330,10 +329,6 @@ function NoteSection({
       ) : null}
 
       {section.flow ? <FlowSteps steps={section.flow} theme={theme} /> : null}
-
-      {section.diagram
-        ? section.diagram.map((diagram) => <ClinicalDiagram key={diagram.kind} diagram={diagram} />)
-        : null}
 
       {section.bullets ? (
         <ul className="mt-2.5 space-y-1.5">

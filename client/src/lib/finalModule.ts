@@ -4,27 +4,6 @@
  * FINAL_MODULES/*.txt into client/public/final-modules/module-NN.json.
  */
 
-export interface FinalFlowNode {
-  id: string;
-  text: string;
-  cx: number;
-  order?: number;
-  kind: 'box' | 'bracket' | 'text';
-  decision: boolean;
-}
-
-export interface FinalFlowEdge {
-  from: string;
-  to: string;
-  label?: string;
-}
-
-export interface FinalFlowGraph {
-  nodes: FinalFlowNode[];
-  edges: FinalFlowEdge[];
-  quality?: 'ok' | 'poor';
-}
-
 export type FinalBlock =
   | { type: 'heading'; text: string }
   | { type: 'subheading'; text: string }
@@ -33,8 +12,7 @@ export type FinalBlock =
   | { type: 'numbered'; items: string[] }
   | { type: 'table'; rows: string[][]; title?: string }
   | { type: 'alert'; kind: 'info' | 'caution' | 'red-flag' | 'high-yield'; title?: string; text: string }
-  | { type: 'pre'; text: string }
-  | { type: 'diagram'; label?: string; ascii: string; graph: FinalFlowGraph };
+  | { type: 'pre'; text: string };
 
 export interface FinalSection {
   num: string;
@@ -51,7 +29,6 @@ export interface FinalModule {
   verifiedDate: string;
   sourceFile: string;
   sections: FinalSection[];
-  flowcharts: { label: string; section: string; ascii: string; graph: FinalFlowGraph }[];
 }
 
 const cache = new Map<string, Promise<FinalModule | null>>();

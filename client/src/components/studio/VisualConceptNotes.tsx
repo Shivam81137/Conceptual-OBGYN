@@ -2,8 +2,6 @@ import { useEffect, useRef, useState } from 'react';
 import { AlertCircle, BadgeCheck, Info, Loader2, ShieldAlert } from 'lucide-react';
 import type { FinalBlock, FinalModule } from '@/lib/finalModule';
 import { fetchFinalModule } from '@/lib/finalModule';
-import { FlowchartDiagram } from '@/components/studio/FlowchartDiagram';
-import { ClinicalDiagram } from '@/components/studio/ClinicalDiagram';
 import type { StudioModule } from '@/data/studio/types';
 import { cn } from '@/lib/utils';
 
@@ -77,7 +75,7 @@ function ClinicalAlert({ kind, title, children }: { kind: 'info' | 'caution' | '
   );
 }
 
-function BlockView({ block, diagramIndex }: { block: FinalBlock; diagramIndex: number }) {
+function BlockView({ block }: { block: FinalBlock }) {
   switch (block.type) {
     case 'heading':
       return (
@@ -127,12 +125,6 @@ function BlockView({ block, diagramIndex }: { block: FinalBlock; diagramIndex: n
           {block.text}
         </pre>
       );
-    case 'diagram':
-      return (
-        <div id={`fm-diagram-${diagramIndex}`} className="mt-6 mb-6 scroll-mt-36">
-          <FlowchartDiagram label={block.label} ascii={block.ascii} graph={block.graph} defaultExpanded />
-        </div>
-      );
     default:
       return null;
   }
@@ -144,10 +136,11 @@ interface VisualConceptNotesProps {
 }
 
 /**
- * The single canonical Visual Concept Notes view: the finalized 11-point
- * clinical text (sections 01-11) rendered as one continuous professional
- * notes page, followed by the module's bespoke concept diagrams, pearls
- * and examiner traps migrated from the legacy bundled notes.
+ * The single canonical Visual Concept Notes view: the finalized clinical
+ * text rendered as one continuous professional notes page, followed by the
+ * module's pearls and examiner traps migrated from the legacy bundled
+ * notes. Diagram/flowchart cards are intentionally not rendered (removed
+ * 2026-12-26; definitions archived in archive/diagram-definitions-backup.json).
  */
 export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) {
   const moduleNum = Number.parseInt(String(number), 10);
@@ -181,12 +174,10 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
     );
   }
 
-  let diagramCounter = -1;
-
-  // Migrated unique assets from the legacy bundled concept notes: bespoke
-  // SVG diagrams, golden-rule pearls and examiner traps (text content of the
-  // legacy notes is superseded by the canonical 11-section text above).
-  const atlasDiagrams = module.notes.flatMap((n) => [...(n.diagram ?? [])]);
+  // Migrated unique assets from the legacy bundled concept notes: golden-rule
+  // pearls and examiner traps (text content of the legacy notes is superseded
+  // by the canonical finalized text above; legacy SVG diagrams are no longer
+  // rendered in the student-facing notes).
   const pearls = [...new Set(module.notes.flatMap((n) => [...(n.pearls ?? [])]))];
   const trapMap = new Map<string, { title: string; body?: string }>();
   for (const n of module.notes) {
@@ -231,31 +222,21 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
           {sec.blocks.length === 0 ? (
             <p className="mt-2 text-[13px] text-slate-400">No content recorded under this heading in the finalized text.</p>
           ) : (
-            sec.blocks.map((b, i) => {
-              if (b.type === 'diagram') diagramCounter++;
-              return <BlockView key={i} block={b} diagramIndex={diagramCounter} />;
-            })
+            sec.blocks.map((b, i) => <BlockView key={i} block={b} />)
           )}
         </section>
       ))}
 
-      {/* Migrated visual atlas: bespoke diagrams, pearls and traps */}
-      {atlasDiagrams.length || pearls.length || traps.length ? (
+      {/* Migrated pearls and examiner traps */}
+      {pearls.length || traps.length ? (
         <section
-          aria-label="Visual atlas and examiner pearls"
+          aria-label="Golden rules and examiner pearls"
           className="rounded-2xl border border-slate-900/[0.07] bg-white/85 p-4 shadow-sm backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/75 sm:p-5"
         >
-          <h2 className="text-[17px] font-bold text-slate-900 dark:text-white">Visual atlas &amp; examiner pearls</h2>
+          <h2 className="text-[17px] font-bold text-slate-900 dark:text-white">Golden rules &amp; examiner pearls</h2>
           <p className="mt-1 text-[12.5px] text-slate-500 dark:text-slate-400">
-            Bespoke concept diagrams and high-yield rules migrated from the interactive concept vault for this module.
+            High-yield rules and examiner traps migrated from the interactive concept vault for this module.
           </p>
-          {atlasDiagrams.length ? (
-            <div className="mt-4 space-y-4">
-              {atlasDiagrams.map((d, i) => (
-                <ClinicalDiagram key={`${d.kind}-${i}`} diagram={d} />
-              ))}
-            </div>
-          ) : null}
           {pearls.length ? (
             <div className="mt-5">
               <h3 className="text-[13px] font-bold tracking-wide text-slate-800 uppercase dark:text-slate-100">Golden rules</h3>

@@ -1,5 +1,8 @@
 # Visual Quality Audit — Native Tables & Clinical Flowcharts (all 40 modules)
 
+> Superseded on 2026-12-26: all flowchart/diagram cards were removed from the student-facing app at owner request. See `MODULE_DIAGRAM_REMOVAL_AUDIT.md`. The table verification findings below remain valid.
+
+
 Date: 2026-12-26 · App: local dev server `http://localhost:5174` (client) + `http://localhost:5000` (API, in-memory seed mode)
 Scope: professional native tables and simple clinical flowcharts inside the single **Visual Concept Notes** section only. No separate 11-Point Clinical Text tab; `FINAL_MODULES/*.txt` sources untouched.
 
