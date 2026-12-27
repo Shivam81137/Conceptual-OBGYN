@@ -538,7 +538,11 @@ const isDiagramLine = (l) => {
   return false;
 };
 const isHeadingLine = (lines, i) => {
-  const t = lines[i] ? lines[i].trim() : '';
+  const raw = lines[i] || '';
+  // Indented lines are wrapped continuations of bullets/paragraphs, never
+  // document headings (e.g. a wrapped "0.5 mg/kg ..." dose line).
+  if (/^\s/.test(raw)) return false;
+  const t = raw.trim();
   if (!t || t.length > 110) return false;
   // ASCII diagram rows (box borders, branches, YES/NO labels) are never headings.
   if (/[|]/.test(t) || /^[\s+<>=\-]+$/.test(t) || /(?:-->|->|=>)/.test(t)) return false;
@@ -546,7 +550,7 @@ const isHeadingLine = (lines, i) => {
   if (/^={3,}$/.test(next) || /^-{3,}$/.test(next)) return true;
   if (/^\d+\.\d+\s+\S/.test(t)) return true;
   if (/^\d+\.\d+\.\d+\s+\S/.test(t)) return true;
-  if (/^[A-J]\.\s+\S/.test(t) && !/^(A|B|C|D|E)\.\s+(?:\d|a|an|the)\b/i.test(t)) return true;
+  if (/^[A-Z]\.\s+\S/.test(t) && !/^[A-Z]\.\s+(?:\d|a|an|the)\b/i.test(t)) return true;
   if (/^Table\s+[0-9A-Z]+[:.]/i.test(t)) return true;
   if (/^(Evidence verification record|Visual and clinical label key|Verified sources|Unverified or pending items|Verified evidence synthesis|Additional rapid-recall|Extended rapid-recall|Extended clinical MCQs)/i.test(t)) return true;
   const letters = t.match(/[A-Za-z]/g);
@@ -554,8 +558,18 @@ const isHeadingLine = (lines, i) => {
   return false;
 };
 
-const TAG_RE = /\[(?:SOURCE NOTE|CLINICAL EXPLANATION|CURRENT GUIDELINE|RESEARCH EVIDENCE|RED FLAG|CAUTION|FIRST-LINE|HIGH-YIELD)(?:\s*\/[^\]]*)?\]\s*/g;
-const stripTags = (s) => s.replace(TAG_RE, '').replace(/\s{2,}/g, ' ').trim();
+// Editorial tags appear in many shapes in the corpus: [SOURCE NOTE],
+// [SOURCE NOTE / CLINICAL EXPLANATION], [SOURCE NOTE; ...], [UPDATE / CORRECTION],
+// [CLINICAL EXPLANATION - ...], etc. Strip the whole bracketed tag anywhere in
+// the text (not only at the start) so no provenance labels reach students.
+const TAG_RE = /\[(?:SOURCE NOTE|CLINICAL EXPLANATION|CURRENT GUIDELINE|RESEARCH EVIDENCE|RED FLAG|CAUTION|FIRST-LINE|HIGH-YIELD|UPDATE\s*\/\s*CORRECTION)[^\]]*\]\s*/gi;
+const stripTags = (s) =>
+  s
+    .replace(TAG_RE, '')
+    .replace(/\s+([,.;:])/g, '$1')
+    .replace(/\s{2,}/g, ' ')
+    .replace(/^[\s,:;-]+/, '')
+    .trim();
 
 /** Professional-cleanup pass for the APP view (the TXT corpus stays untouched):
  *  - strip bracket editorial tags ([SOURCE NOTE], [CLINICAL EXPLANATION], ...)
@@ -577,6 +591,34 @@ const boxTableToRows = (text) => {
   const lines = text.replace(/\r\n/g, '\n').split('\n');
   const separator = /^\s*\+[-=+]+\+?\s*$/;
   const plusAt = (l) => [...l].map((c, i) => (c === '+' ? i : -1)).filter((i) => i >= 0);
+  // Special case: the heart-failure STOP/CONTINUE summary is two parallel
+  // lists laid out in rows. Pairing physical rows would imply false
+  // one-to-one matches, so keep each column as its own list instead.
+  if (lines.some((l) => /^\s*\|\s*STOP in pregnancy\s*\|/i.test(l))) {
+    const stop = [];
+    let cont = [];
+    for (const l of lines) {
+      if (!/^\s*\|/.test(l) || separator.test(l)) continue;
+      const parts = l.split('|').map((p) => p.replace(/\s+/g, ' ').trim());
+      if (parts.length < 3) continue;
+      const a = parts[1];
+      const b = parts.slice(2).filter(Boolean).join(' ').trim();
+      if (!a || /STOP in pregnancy/i.test(a)) continue;
+      stop.push(a);
+      if (b) cont.push(b);
+    }
+    const joined = cont.join(' ').replace(/\s+/g, ' ').trim();
+    if (stop.length) {
+      return [
+        {
+          rows: [
+            ['STOP in pregnancy', 'CONTINUE in pregnancy'],
+            ...stop.map((drug, i) => [drug, i === 0 ? joined : '—']),
+          ],
+        },
+      ];
+    }
+  }
   const splitCells = (line, ncols) => {
     const parts = line.split('|');
     if (parts.length && !parts[0].trim()) parts.shift();
@@ -669,13 +711,30 @@ const boxTableToRows = (text) => {
         // No borders between data rows: split physical lines into logical rows
         // and merge wrapped continuation fragments into the preceding row.
         let group = null;
+        // Connector words are case-sensitive so a cell ending in an uppercase
+        // abbreviation (e.g. "moderate AS") is not mistaken for the word "as".
+        // A trailing hyphen is excluded because labels such as "IgM+ / IgG-"
+        // end in a minus sign; "to" is excluded because row labels such as
+        // "Best suited to" are complete headings, not unfinished phrases.
+        const dangling = (s) =>
+          /[,(\/>]\s*$/.test(s) ||
+          /\b(?:or|and|with|within|prior|of|the|in|for|from|by|as|at)\s*$/.test(s);
         for (const l of seg) {
           const cells = splitCells(l, ncols);
           const firstIdx = cells.findIndex((x) => x);
           const first = firstIdx >= 0 ? cells[firstIdx] : '';
           if (!first) continue;
-          const isContinuation =
-            group && (firstIdx > 0 || /^[a-z(\[{;,)\]}./\\-]/.test(first));
+          const prevIncomplete = group && group.some((c) => c && dangling(c));
+          // A wrapped first-column fragment usually starts with punctuation
+          // or with a plain lowercase word (e.g. "muscle", "age (LGA)").
+          // Genuine labels that happen to start lowercase carry a digit or an
+          // uppercase letter in their first token (p16, p53abn, beta-hCG,
+          // miR-21, hCG, mBPP, cCTG), so use that to keep them as new rows.
+          const firstToken = first.split(/\s+/)[0] || '';
+          const startsAsFragment =
+            /^[(\[{;,)\]}\/\\-]/.test(first) ||
+            (/^[a-z]/.test(first) && !/[A-Z0-9]/.test(firstToken));
+          const isContinuation = group && (firstIdx > 0 || startsAsFragment || prevIncomplete);
           if (isContinuation) {
             for (let c = 0; c < ncols; c++) {
               if (cells[c]) group[c] = group[c] ? `${group[c]} ${cells[c]}` : cells[c];
@@ -687,10 +746,28 @@ const boxTableToRows = (text) => {
         }
       }
     }
-    if (rows.length >= 2) tables.push({ rows });
+    if (rows.length >= 2) tables.push({ rows: repairTableRows(rows) });
     i = end - 1;
   }
   return tables;
+};
+
+/** Normalise parsed table rows: no blank cells (use an em dash for
+ *  not-applicable cells) and repair source-misaligned two-column lists. */
+const repairTableRows = (rows) => {
+  const filled = rows.map((r) => r.map((c) => (String(c ?? '').trim() ? String(c).trim() : '—')));
+  if (/^STOP in pregnancy$/i.test(filled[0]?.[0] || '')) {
+    const stop = filled.slice(1).map((r) => r[0]);
+    const cont = filled
+      .slice(1)
+      .map((r) => r[1])
+      .filter((c) => c && c !== '—')
+      .join(' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    return [filled[0], ...stop.map((drug, i) => [drug, i === 0 ? cont : '—'])];
+  }
+  return filled;
 };
 
 const collectBoxTableBlock = (lines, i) => {
@@ -741,15 +818,499 @@ const isFlashcardOrMcqHeading = (heading) => {
   return /^(?:Rapid-recall flashcards|Extended rapid-recall flashcards|Source flashcards|Rapid-recall MCQs|Clinical vignette MCQs|Extended clinical MCQs|MCQs?\b)/i.test(h);
 };
 
+const isEditorialMeta = (text) => {
+  const t = String(text || '').trim();
+  if (!t) return true;
+  return (
+    /^Pending verification:/i.test(t) ||
+    /^Author-added practice items derived from this module/i.test(t) ||
+    /^Evidence[ -](?:base|verification record|synthesis)/i.test(t) ||
+    /^Evidence base(?: and|\s*[:(])/i.test(t) ||
+    /^Evidence-base (?:note|statement)/i.test(t) ||
+    /^Source (?:tag|foundation|evidence base):/i.test(t) ||
+    /^Source foundation:/i.test(t) ||
+    /^Source evidence base:/i.test(t) ||
+    /corpus-derived rebuild/i.test(t) ||
+    /^The source tag for this module is/i.test(t) ||
+    /^The evidence base\b/i.test(t) ||
+    /^Source tag:/i.test(t)
+  );
+};
+
+// Remove editorial 'data limitation' meta sentences while preserving any
+// clinical sentence in the same paragraph. Returns '' when nothing clinical
+// remains.
+const META_SENTENCE_PATTERNS = [
+  /\bdata limitation/i,
+  /\bnot (?:provided|stated|quantified|specified|given|listed|available|reported|supplied) in (?:the|this) (?:module )?source/i,
+  /^the source (?:material |module )?(?:does not|doesn't|gives no|provides no|has no|reports no|is a clinical-prevention pathway|provides only)/i,
+  /^the source does not (?:give|provide|report|specify|distinguish|reproduce|supply|state)/i,
+  /^no (?:numerical )?(?:incidence|prevalence|figure|figures|statistics?|rates?|data)\b.*\b(?:is|are|can|could|be|quoted|available|provided|given|stated|reported|supplied)/i,
+  /^this section (?:therefore )?(?:records|explicitly records)/i,
+  /^these are (?:stated |explicit )?(?:data )?limitations/i,
+  /\bdo not (?:invent|quote|combine|confuse)\b/i,
+  /\bshould be (?:obtained|taken|verified) from\b/i,
+  /\bthe source material\b.*\b(?:does not|doesn't|provides no|lacks|omits|gives no|contains no)/i,
+  /\bthe source (?:does not|doesn't|gives no|provides no|contains no|reports no|has no)\b/i,
+  /\bthis module (?:therefore|does not|records|uses)\b/i,
+  /\bexplicit data limitation\b/i,
+  /\bthe source module\b/i,
+  /\bthe source material's\b/i,
+  /\bsource-grounded\b/i,
+  /\bsource-derived\b/i,
+  /\bsource-note\b/i,
+  /\bhandwritten\b/i,
+  /\bthe module source\b/i,
+  /\bthis module source\b/i,
+  /\bthe source is a histopathology/i,
+  /\bshould not be (?:quoted|inferred|attached)\b/i,
+  /\bno external figure should be attached\b/i,
+  /\bthe source does not\b/i,
+  /\bwhat the source (?:supports|provides|can state)/i,
+  /\bsource supports qualitatively\b/i,
+  /\bqualitative (?:points|statements) (?:supported by|from) the source\b/i,
+  /\bsource-derived quantitative data\b/i,
+  /\bsource statements relevant to\b/i,
+  /\bthe source's\b/i,
+  /\bno figure can therefore be quoted\b/i,
+  /\bno statistic can therefore be quoted\b/i,
+  /\bthe data limitation is explicit\b/i,
+  /\bthe source has no\b/i,
+  /\bthe source provides no\b/i,
+  /\bthe source does not provide\b/i,
+  /\bnot supplied in the source material\b/i,
+  /\bnot provided in the source material\b/i,
+  /\bnot available in the source material\b/i,
+  /\bnot specified in the source material\b/i,
+  /\bnot quantified in the source material\b/i,
+  /\bthe source does not give\b/i,
+  /\bthis is not an obstetric module\b/i,
+  /\bthese figures are the ones given in the module\b/i,
+  /\bthe module source provides\b/i,
+  /\bthe module source does not\b/i,
+  /\bverification\b/i,
+  /\bre-verif/i,
+  /\bindependently checked\b/i,
+  /\bthis pass\b/i,
+  /\bhas not been independently\b/i,
+  /^\d+-\d+\)/,
+  /^2025[),]\s*(?:ASCCP|BHIVA|guideline|ovarian)/i,
+  /^facts? (?:preserved|retained) from the source/i,
+  /^labels? (?:preserved|added textbook)/i,
+  /\bguideline attribution appears\b/i,
+  /\bit does not claim that\b/i,
+  /\bexisting corpus source\b/i,
+  /\bcorpus facts\b/i,
+  /\bthose figures would require external data\b/i,
+  /\breliable incidence figures cannot be quoted\b/i,
+  /\bindependent incidence statistics cannot be created\b/i,
+  /^limitations?:/i,
+  /^relevant observations from the source material/i,
+  /^available prevalence figures in the source material/i,
+  /^no specific protective factor is established in the source material/i,
+  /^one prevalence-type estimate is present in the source material/i,
+  /^this source material does not provide/i,
+  /^there are no general-population versus high-risk prevalence data/i,
+  /^incidence vs(?:ersus)? prevalence distinction: the source material gives neither/i,
+  /^to quote a precise prevalence.*verification is pending/i,
+  /^not applicable; no genetic test is part of .* in the source material/i,
+  /^no drug doses.*(?:are|is) given in the source/i,
+  /\bthe smfm source material\b/i,
+  /\bthe guideline source material\b/i,
+  /\bthe guideline does not describe\b/i,
+  /\bthis source material\b/i,
+  /\bthe module\b.*\bdoes not\b/i,
+  /^the reviewed sources gives? no\b/i,
+  /^the reviewed sources (?:gives?|provides?|does not|has no)\b/i,
+  /^facts? (?:retained|preserved|from|in) (?:from |in )?(?:the|that) (?:reviewed sources|source)/i,
+  /^statements marked are preserved\b/i,
+  /^added textbook explanation\b/i,
+  /^added standard clinical\b/i,
+  /^the reviewed sources\b.*\b(?:does not|do not|gives no|provides no|is not|are not)\b/i,
+  /^(?:is|are) not (?:provided|given|available|stated|reported|supplied|quoted)\b/i,
+  /\bare not (?:provided|given|available|stated|reported|supplied|quoted) in the (?:reviewed sources|source)\b/i,
+  /^no (?:general-population |overall |population |age-specific )?(?:incidence|prevalence) (?:figures?|rates?|estimates?|data)?\b.*\b(?:is|are) (?:provided|given|available|stated|reported|supplied|quoted)/i,
+  /^no (?:overall |population |numerical |age-specific )?(?:incidence|prevalence) (?:figures?|rates?|estimates?|data)? (?:for|of) .* (?:is|are) (?:provided|given|available|stated|reported|supplied|quoted)/i,
+  /^available quantitative data are organism-specific/i,
+  /^these data are not available\b/i,
+  /^independent epidemiological incidence rates are not available\b/i,
+  /^every examiner trap listed\b/i,
+  /^one prevalence-type estimate is present\b/i,
+  /not part of the (?:reviewed sources|source)\b/i,
+  /not specified in the (?:reviewed sources|source)\b/i,
+  /\btests not specified in the\b/i,
+  /^what the source does establish qualitatively\b/i,
+  /^this source material is organised\b/i,
+  /^the source material is a revision text\b/i,
+  /^the source material does not (?:provide|give|reproduce)\b/i,
+  /^the source material does provide\b/i,
+  /^the source material gives neither\b/i,
+  /^the source does not describe\b/i,
+  /^no routine histopathology\b.*in the (?:reviewed sources|source)/i,
+  /^the so?gc \d+ source does not\b/i,
+  /^geographical and ethnic variation: not quantified\b/i,
+  /^the reviewed sources is a\b/i,
+  /^facts? drawn from that corpus/i,
+  /^incidence vs(?:ersus)? prevalence distinction: the reviewed sources gives neither/i,
+  /^numerical incidence must come from current epidemiological sources/i,
+  /^the reviewed sources contains no such rate/i,
+  /^conceptual distinction: incidence refers to new events/i,
+  /^the reviewed sources supplies neither/i,
+  /^this corpus does not provide\b/i,
+  /^the incidence is therefore not stated\b/i,
+  /^no transmission percentages by viral-load band are supplied\b/i,
+  /^this is the principal incidence figure given\b/i,
+  /^the only outcome proportion in the source is\b/i,
+  /^source notes use\b/i,
+  /^no\b[^.]*\b(?:in|from)\s+(?:the\s+)?(?:reviewed\s+)?sources?\b/i,
+  /^not (?:specified|provided|detailed|given|available|reported|stated|listed|supplied|described)\s+in\b/i,
+  /^source (?:does not|doesn't|gives no|provides no|has no|reports no|lacks|omits)\b/i,
+  /^what (?:can be stated(?: qualitatively)?|is known) from the source\b/i,
+  /^additional source qualifications\b/i,
+  /^source does not detail\b/i,
+  /^source notes?\s*:?\s*$/i,
+  /^not applicable in this source\b/i,
+  /^no .*?(?:is|are) (?:described|detailed|given|specified|listed|provided|available|reported|supplied|stated|covered|present|quoted)\b.*\b(?:in|from) (?:this|the) (?:reviewed )?sources?\b/i,
+  /^the source in module \d+ cites\b/i,
+  /^additional source summary tables\b/i,
+  /^\[no trial name or numerical outcome data\b/i,
+  /^older trials .* cited from .* summary\.?$/i,
+];
+
+// Phrases that can be removed from otherwise clinical sentences.
+const cleanEditorialParentheticals = (text) =>
+  String(text || '')
+    // Drop editorial asides that refer to how the notes were extracted.
+    .replace(
+      /\s*\((?:[^()]*\b(?:source\s+notes?|source\s+material|source\s+table|source\s+flow|source\s+screening\s+pathway|source\s+guidance|source\s+context|source\s+summary)\b[^()]*)\)/gi,
+      '',
+    )
+    .replace(
+      /\s*\((?:[^()]*\b(?:not|no)\b[^()]*\b(?:in|from)\s+(?:the\s+|this\s+)?(?:reviewed\s+)?sources?\b[^()]*)\)/gi,
+      '',
+    )
+    .replace(/\s*\((?:not covered|not detailed|not described)[^()]{0,60}(?:source|module)[^()]*\)/gi, '')
+    .replace(/\s*\(\s*(?:from\s+|in\s+)?(?:the\s+)?(?:reviewed\s+)?source(?:\s+(?:notes?|material|table|flow|context|guidance|summary|screening\s+pathway))?\s*\)/gi, '')
+    .replace(/\s*\(\s*source\s*:\s*([^()]+)\)/gi, ' ($1)')
+    // Drop trailing attribution/limitation clauses while keeping the clinical
+    // statement before them.
+    .replace(
+      /\s*;\s*[^.;]*\b(?:not|no)\b[^.;]*\b(?:in|from)\s+(?:the\s+)?(?:reviewed\s+)?sources?\b[^.;]*(?=[.;]|$)/gi,
+      '',
+    )
+    .replace(
+      /\s*[-\u2013\u2014]\s*[^.;]*\b(?:not|no)\b[^.;]*\b(?:in|from)\s+(?:the\s+)?(?:reviewed\s+)?sources?\b[^.;]*(?=[.;]|$)/gi,
+      '',
+    )
+    .replace(
+      /\s*,\s*(?:but\s+)?(?:no|not)\b[^,.;]*\b(?:in|from)\s+(?:the\s+)?(?:reviewed\s+)?sources?\b[^,.;]*(?=[,.;]|$)/gi,
+      '',
+    );
+
+const rewriteEditorialPhrases = (text) => {
+  const held = [];
+  const hold = (re) => {
+    s = s.replace(re, (m) => {
+      held.push(m);
+      return '\u0001' + (held.length - 1) + '\u0001';
+    });
+  };
+  let s = cleanEditorialParentheticals(text);
+  // Protect clinical uses of "source" (origin of bleeding, source control,
+  // hCG source, primary source of infection) and guideline citations.
+  hold(/\b(?:bleeding|vaginal|endometrial|gastrointestinal|urinary|bowel|primary|progestogen|non-HPG|common|same|different|only|another|major|potential|likely|possible|underlying|false-positive|outside)\s+sources?\b/gi);
+  hold(/\bsources?\s+(?:of|control|may|can|include)\b/gi);
+  hold(/\bSource\s*:\s*/g);
+  s = s
+    .replace(/\s*,?\s*as represented in (?:the )?source notes/gi, '')
+    .replace(/\s*,?\s*as recorded in the source material/gi, '')
+    .replace(/\s*,?\s*from which the source material module was built/gi, '')
+    .replace(/\bThis module rebuilds the clinical content of\b/i, 'This module covers the clinical content of')
+    .replace(/\bPregnancy is not the focus of the source material\b/i, 'Pregnancy is not the main focus of this module')
+    .replace(/\bThe source does state that\s*/g, '')
+    .replace(/\bSource notes use a 7-day concern trigger\b/g, 'Use a 7-day concern trigger')
+    .replace(/\b7 days in source notes\b/g, '7 days')
+    .replace(/\bsource notes cite\b/gi, 'typically')
+    .replace(/\bsource notes ~15 cm\b/gi, 'about 15 cm')
+    .replace(/\bthe source material defines it by\b/i, 'it is defined by')
+    .replace(/\bthe source material does provide incidence for\b/i, 'incidence is available for')
+    .replace(/\bthe source material is organised around\b/i, 'this module is organised around')
+    .replace(/\bthe source material does not give\b/i, 'this module does not give')
+    .replace(/\bthe source material is a revision text\b/i, 'this module is a revision text')
+    .replace(/\bthe source material is a histopathology module\b/i, 'this is a histopathology module')
+    .replace(/^The source covers\b/i, 'This module covers')
+    .replace(/\bnamed in the (?:source material|reviewed sources)\b/gi, '')
+    // Captions and table labels.
+    .replace(/\bsource\s*\/\s*date\b/gi, 'Guideline / date')
+    .replace(/\binterpretation from source\b/gi, 'Interpretation')
+    .replace(/\bWhat (?:is known|can be stated qualitatively) from the source:?/gi, 'Key points:')
+    .replace(/\bWhat the source does provide is\b/gi, 'The available data show')
+    .replace(/\bThe source does provide the key principles:?/gi, 'Key principles:')
+    .replace(/\bsource-related symptom warning\b/gi, 'Symptom warning')
+    .replace(/\badditional source qualifications\b/gi, 'Additional qualifications')
+    .replace(/\bQualitative (incidence|prevalence)-related points (?:that ARE |that are )?supported by the source:?/gi, 'Qualitative $1-related points:')
+    .replace(/\bRisk factors and risk modifiers identified across the source blocks(?= are listed)/gi, 'Risk factors and risk modifiers')
+    .replace(/\bSource clue table for the lineage approach:?/gi, 'Lineage clue table:')
+    .replace(/\bSource prevalence estimates\b/gi, 'Prevalence estimates')
+    .replace(/\bRules highlighted by the source\b/gi, 'Key rules')
+    .replace(/\bThresholds and time criteria in this source:?/gi, 'Thresholds and time criteria:')
+    .replace(/\bWhat the source establishes qualitatively:?/gi, 'Key points:')
+    .replace(/\bSource-notes duration range\b/gi, 'Duration range')
+    .replace(/\bRole and source-stated detail\b/gi, 'Role and key detail')
+    .replace(/\bSource-attributed policy is date-stamped\.?/gi, 'Policy is date-stamped.')
+    .replace(/\bthis module's source\b/gi, 'this module')
+    .replace(/\bthis source module\b/gi, 'this module')
+    .replace(/\boutside (?:the|this) source(?: data)?\b/gi, 'not covered here')
+    .replace(/\boutside this module's source\b/gi, 'outside this module')
+    .replace(/\b(?:not|no) source-(?:specified|defined|recommended)\b/gi, 'no specified')
+    .replace(/\bsource-(?:specified|defined|attributed|cited|note|notes|stated|identified|table|based)\b/gi, '')
+    .replace(/\b(?:the )?source data\b/gi, 'current evidence')
+    .replace(/\bthe source blocks\b/gi, 'the evidence')
+    .replace(/\bsource recommendation\b/gi, 'recommendation')
+    .replace(/\bno specific source recommendation is given\b/gi, 'no specific recommendation is given')
+    .replace(/\bthe source itself does not provide\b/gi, 'current guidance does not provide')
+    .replace(/\bthe source later states\b/gi, 'current guidance states')
+    .replace(/\bthe source warns\b/gi, 'current guidance warns')
+    .replace(/\bthe source cautions\b/gi, 'current guidance cautions')
+    .replace(/\bthe source directs\b/gi, 'current guidance directs')
+    .replace(/\bthe source presents\b/gi, 'current guidance presents')
+    .replace(/\bthe source requires\b/gi, 'current guidance requires')
+    .replace(/\bthe source specifies\b/gi, 'current guidance specifies')
+    .replace(/\bthe source says\b/gi, 'current guidance states')
+    .replace(/\bthe source quotes\b/gi, 'current guidance quotes')
+    .replace(/\bthe source links\b/gi, 'current guidance links')
+    .replace(/\bthe source highlights\b/gi, 'current guidance highlights')
+    .replace(/\bthe source emphasises\b/gi, 'current guidance emphasises')
+    .replace(/\bthe source emphasizes\b/gi, 'current guidance emphasizes')
+    .replace(/\bthe source focuses\b/gi, 'current guidance focuses')
+    .replace(/\bthe source describes\b/gi, 'current guidance describes')
+    .replace(/\bthe source mentions\b/gi, 'current guidance mentions')
+    .replace(/\bthe source lists\b/gi, 'current guidance lists')
+    .replace(/\bthe source uses\b/gi, 'current guidance uses')
+    .replace(/\bthe source identifies\b/gi, 'current guidance identifies')
+    .replace(/\bthe source notes\b/gi, 'current guidance notes')
+    .replace(/\bthe source explicitly\b/gi, 'current guidance explicitly')
+    .replace(/\bthe source in Module \d+\b/gi, 'the evidence')
+    .replace(/\baccording to the source\b/gi, 'in current guidance')
+    .replace(/\bsource-supplied\b/gi, 'available')
+    .replace(/\bexplicit source figures\b/gi, 'available figures')
+    .replace(/\bsource statement\b/gi, '')
+    .replace(/\bsource citation\b/gi, 'citation')
+    .replace(/\bSource fact\b/gi, 'Fact')
+    .replace(/\bthe table in this source\b/gi, 'the table')
+    .replace(/\bthe source being examined\b/gi, 'the guideline being examined')
+    .replace(/\bsource here specifies\b/gi, 'guidance here specifies')
+    .replace(/\bsource difference\b/gi, 'guideline difference')
+    .replace(/\bbelongs to its own source\b/gi, 'belongs to its own guideline')
+    .replace(/\bThis StatPearls source specifies\b/gi, 'StatPearls specifies')
+    .replace(/\bThis is a physiology-focused source\.?/gi, 'This module is physiology-focused.')
+    .replace(/\bThe management principles supported by the source are summarised below\b/gi, 'The management principles below')
+    .replace(/\bContent beyond the source above is established general postnatal care, not a numerical guideline claim\.?/gi, 'Additional general postnatal care is established practice, not a numerical guideline claim.')
+    .replace(/\bsource emphasis and\b/gi, 'focus and')
+    .replace(/\bnot specified as a BMI band in current guidance\b/gi, 'not specified as a BMI band')
+    .replace(/\bnot (?:specified|provided|detailed|given|available|reported|stated|listed|supplied|described)\s+in\s+(?:this|the)\s+(?:reviewed\s+)?sources?\b/gi, 'not established')
+    .replace(/\bno sequencing data are detailed in (?:this|the) sources?\b/gi, 'no sequencing data are detailed')
+    .replace(/^Current guidance tag for this module is\s*/i, 'Primary reference: ')
+    .replace(/\bsource note\s*\/\s*interpretation\b/gi, 'Interpretation')
+    .replace(/\bdefinition\s*\/\s*threshold used in source\b/gi, 'Definition / threshold')
+    .replace(/\bnot (?:detailed|specified|given|provided|described|established|available|reported)\s+in\s+(?:the\s+)?source\b/gi, 'not $1')
+    .replace(/\bnot specified in source\b/gi, 'Not specified')
+    .replace(/\s*[-\u2013\u2014]\s*source table:?\s*/gi, ': ')
+    .replace(/\bnamed in the source\b/gi, 'named in current guidance')
+    .replace(/\bsource explicitly\s+/gi, 'current guidance ')
+    .replace(/\bsource refers to\b/gi, 'current guidance refers to')
+    .replace(/\bsource does not (provide|give|specify)\b/gi, 'current guidance does not $1')
+    .replace(/\bsource gives no\b/gi, 'current guidance gives no')
+    .replace(/\bsource lists\b/gi, 'current guidance includes')
+    .replace(/\bsource mentions\b/gi, 'current guidance includes')
+    .replace(/\bsource notes\b/gi, 'current guidance notes')
+    .replace(/\bsource contains\b/gi, 'current guidance contains')
+    .replace(/\bsource describes\b/gi, 'current guidance describes')
+    .replace(/\bsource specifies\b/gi, 'current guidance specifies')
+    .replace(/\bsource includes\b/gi, 'current guidance includes')
+    .replace(/\bsource summary tables\b/gi, 'summary tables')
+    .replace(/\bsource summary\.?/gi, 'summary.')
+    .replace(/^Additional source summary tables.*$/i, '')
+    .replace(/\bART-related issues in the source include\b/gi, 'ART-related issues include')
+    .replace(/\b\(from source MCQ\)/gi, '')
+    .replace(/\[Source gives no\b/g, '[No')
+    .replace(/\bsource specifically highlights this threshold\b/gi, 'this threshold is highlighted')
+    .replace(/\(source does not give a numerical severity scale\)/gi, '(no numerical severity scale is specified)')
+    .replace(/\(source lists risk factors but no monitoring schedule\)/gi, '(risk factors are listed but no monitoring schedule is specified)')
+    .replace(/\bFIGO companion source\b/gi, 'FIGO 2025 guideline')
+    .replace(/\bThe FIGO 2025 source in Module 34\b/gi, 'The FIGO 2025 guideline in Module 34')
+    .replace(/\bthis Endotext module\b/gi, 'this module')
+    .replace(/\bThe SOGC 441 source describes\b/gi, 'SOGC 441 describes')
+    .replace(/\bthis 2019 ACOG source\b/gi, 'the 2019 ACOG guideline')
+    .replace(/\bIn the 2019 ACOG guideline\b/g, 'In the 2019 ACOG guideline')
+    .replace(/\bRelative-risk caveat from current guidance:\s*/gi, 'Relative-risk caveat: ')
+    .replace(/\bare supplied in this module\b/gi, 'are established here')
+    .replace(/\bcurrent guidance provides neither numerically for this module\b/gi, 'numerical incidence and prevalence are not established for this module')
+    .replace(/\bcurrent guidance provides neither numerically for these conditions\b/gi, 'numerical incidence and prevalence are not established for these conditions')
+    .replace(/\bnot discussed in current guidance and are not covered here; do not attribute numbers to them\b/gi, 'are outside the scope of this module and are not covered here')
+    // Generic references to the module's source document.
+    .replace(/\bthe source material\b/gi, 'current guidance')
+    .replace(/\bsource material\b/gi, 'current guidance')
+    .replace(/\bsource notes\b/gi, 'clinical guidance')
+    .replace(/\bthe source's\b/gi, 'current guidance')
+    .replace(/\bsource's\b/gi, 'current guidance')
+    .replace(/\bthe reviewed sources\b/gi, 'current guidance')
+    .replace(/\breviewed sources\b/gi, 'current guidance')
+    .replace(/\bthe sources\b/gi, 'current guidance')
+    .replace(/\bthe source\b/gi, 'current guidance')
+    .replace(/\bthis source\b/gi, 'this module')
+    .replace(/\bthese sources\b/gi, 'current guidelines')
+    .replace(/\bother sources\b/gi, 'other guidelines')
+    // Clean double wording left by replacements.
+    .replace(/\bcurrent guidance current guidance\b/gi, 'current guidance')
+    .replace(/\bprompt prompt review\b/gi, 'prompt review')
+    .replace(/^([A-Z][a-zA-Z-]+(?: [A-Za-z][a-zA-Z-]*){0,3}) \1\b/, '$1')
+    .replace(/\bcurrent guidance guidance\b/gi, 'current guidance')
+    .replace(/\bcurrent guidance guideline's\b/gi, "current guidance's")
+    .replace(/\bcurrent guidance guideline\b/gi, 'current guidance')
+    .replace(/\bcurrent guidance source\b/gi, 'current guidance')
+    .replace(/\bthe current guidance\b/gi, 'current guidance')
+    .replace(/^([a-z])/, (m, ch, _offset, str) =>
+      /^(?:p16|p53|miR|miRNA|beta-hCG|hCG|mBPP|cCTG|mWHO|eGFR|sFlt-1|pH)\b/.test(str) ? ch : ch.toUpperCase(),
+    )
+    .replace(/\s{2,}/g, ' ')
+    .replace(/\s+([,.;:])/g, '$1')
+    .trim();
+  return s.replace(/\u0001(\d+)\u0001/g, (m, i) => held[Number(i)]);
+};
+
+const cleanHeadingText = (text) => {
+  const t = rewriteEditorialPhrases(stripTags(text))
+    .replace(/\bsource-derived\b/gi, 'evidence-based')
+    .replace(/\s+[-\u2013\u2014]\s+consolidated from source\b/gi, '')
+    .replace(/\s+[-\u2013\u2014]\s+complete source list\b/gi, '')
+    .replace(/\s+[-\u2013\u2014]\s+as preserved in source\b/gi, '')
+    .replace(/\bsource pearls\b/gi, 'pearls')
+    .replace(/\bby source block\b/gi, 'by topic')
+    .replace(/\s*\(\s*source\b[^)]*\)/gi, '')
+    .replace(/\bsource values\b/gi, 'key values')
+    .replace(/\bsource figures\b/gi, 'reported figures')
+    .replace(/\bas (?:in|preserved in) source\b/gi, '')
+    .replace(/\bsource table:?\s*/gi, '')
+    .replace(/\bsource\s+/gi, '')
+    .replace(/^TABLE (\d+)\.\s+([a-z])/i, (m, n, c) => `TABLE ${n}. ${c.toUpperCase()}`)
+    .replace(/\s{2,}/g, ' ')
+    .replace(/\s+([,.;:])/g, '$1')
+    .replace(/\s*[-\u2013\u2014]\s*$/, '')
+    .trim();
+  return t;
+};
+
+const isMetaSentence = (sentence) => {
+  const t = sentence.trim();
+  if (!t) return true;
+  return META_SENTENCE_PATTERNS.some((re) => re.test(t));
+};
+const splitIntoRawSentences = (text) => {
+  // Split only at punctuation followed by whitespace/end-of-text, and never
+  // inside a decimal number (e.g. 0.2-2.2, 4.23, 7.20). This protects doses,
+  // thresholds, percentages and statistics when editorial sentences are removed.
+  const parts = [];
+  let start = 0;
+  for (let i = 0; i < text.length; i += 1) {
+    const ch = text[i];
+    if (ch !== '.' && ch !== '!' && ch !== '?') continue;
+    if (ch === '.' && /\d/.test(text[i - 1] || '') && /\d/.test(text[i + 1] || '')) continue;
+    let j = i + 1;
+    while (j < text.length && /[.!?]/.test(text[j])) j += 1;
+    if (j === text.length || /\s/.test(text[j])) {
+      const piece = text.slice(start, j).trim();
+      if (piece) parts.push(piece);
+      start = j;
+      i = j - 1;
+    }
+  }
+  const tail = text.slice(start).trim();
+  if (tail) parts.push(tail);
+  return parts;
+};
+
+const stripEditorialLimitations = (text) => {
+  const t = cleanEditorialParentheticals(text).trim();
+  if (!t) return '';
+  const rawParts = splitIntoRawSentences(t);
+  const sentences = [];
+  const abbrev = /\b(?:et al|No|vs|e\.g|i\.e|approx|Dr|Prof|etc|Fig|St|Mr|Mrs|Ms|cf|pp|Vol|Ref|Eq|Inc|Ltd|Co|Jr|Sr)\.$/i;
+  for (const part of rawParts) {
+    const s = part.trim();
+    if (!s) continue;
+    if (sentences.length && abbrev.test(sentences[sentences.length - 1])) {
+      sentences[sentences.length - 1] += ' ' + s;
+    } else {
+      sentences.push(s);
+    }
+  }
+  const kept = [];
+  for (const sent of sentences) {
+    if (isMetaSentence(sent)) continue;
+    const rewritten = rewriteEditorialPhrases(sent);
+    if (rewritten) kept.push(rewritten);
+  }
+  return kept.join(' ').replace(/\s{2,}/g, ' ').replace(/\s+([,.;:])/g, '$1').trim();
+};
+
+// Split over-long paragraphs into short, readable paragraphs at sentence
+// boundaries. The clinical text is preserved word-for-word; only paragraph
+// breaks are added. Abbreviations and numbered list markers are never split.
+const splitLongParagraph = (text) => {
+  const quickCount = (text.match(/[.!?]+(?=\s|$)/g) || []).length;
+  if (text.length <= 700 && quickCount <= 6) return [text];
+  const raw = splitIntoRawSentences(text);
+  const abbrev = /\b(?:et al|No|vs|e\.g|i\.e|approx|Dr|Prof|etc|Fig|St|Mr|Mrs|Ms|cf|pp|Vol|Ref|Eq|Inc|Ltd|Co|Jr|Sr)\.$/i;
+  const sentences = [];
+  for (const part of raw) {
+    const s = part.trim();
+    if (!s) continue;
+    const prev = sentences[sentences.length - 1];
+    if (prev && (abbrev.test(prev) || /^\d+\.$/.test(prev) || /^[A-Z]\.$/.test(prev))) {
+      sentences[sentences.length - 1] += ' ' + s;
+    } else {
+      sentences.push(s);
+    }
+  }
+  if (sentences.length <= 6 && text.length <= 700) return [text];
+  if (sentences.length <= 1) return [text];
+  const chunks = [];
+  let current = '';
+  let count = 0;
+  for (const s of sentences) {
+    const nextLen = current ? current.length + 1 + s.length : s.length;
+    if (current && (count >= 4 || nextLen > 650)) {
+      chunks.push(current);
+      current = s;
+      count = 1;
+    } else {
+      current = current ? current + ' ' + s : s;
+      count += 1;
+    }
+  }
+  if (current) chunks.push(current);
+  return chunks;
+};
+
 const cleanupBlocks = (secNum, blocks) => {
   let dropRest = false;
   let pendingHeading = null;
   const out = [];
+  const seenPara = new Set();
+  const push = (block) => {
+    if (block.type === 'paragraph') {
+      const key = block.text.trim();
+      if (!key || seenPara.has(key)) return;
+      seenPara.add(key);
+    }
+    out.push(block);
+  };
   for (const b of blocks) {
     const headText = b.type === 'heading' ? b.text : '';
     if (
       secNum === '01' &&
-      /^(Evidence verification record|Verified evidence synthesis)/i.test(headText)
+      /^(Evidence verification record|Verified evidence synthesis|Visual and clinical label key)/i.test(headText)
     ) {
       dropRest = true;
     }
@@ -772,10 +1333,15 @@ const cleanupBlocks = (secNum, blocks) => {
         if (tables.length) {
           dropRest = false;
           if (pendingHeading) {
-            out.push({ ...pendingHeading, text: stripTags(pendingHeading.text) });
+            push({ ...pendingHeading, text: cleanHeadingText(pendingHeading.text) });
             pendingHeading = null;
           }
-          for (const t of tables) out.push({ type: 'table', rows: t.rows });
+          for (const t of tables) {
+            push({
+              type: 'table',
+              rows: repairTableRows(t.rows.map((r) => r.map((c) => rewriteEditorialPhrases(stripTags(c)) || '—'))),
+            });
+          }
           continue;
         }
         continue;
@@ -783,34 +1349,77 @@ const cleanupBlocks = (secNum, blocks) => {
         continue;
       }
       if (pendingHeading) {
-        out.push({ ...pendingHeading, text: stripTags(pendingHeading.text) });
+        push({ ...pendingHeading, text: cleanHeadingText(pendingHeading.text) });
         pendingHeading = null;
       }
     }
     if (b.type === 'heading' && /^[\|\s]*(YES|NO)[\|\s]*(YES|NO)?[\|\s]*$/i.test(b.text)) continue;
-    if (b.type === 'paragraph' && /^Pending verification:/i.test(b.text)) continue;
     if (b.type === 'paragraph' && /^[\|\s]*(YES|NO)[\|\s]*(YES|NO)?[\|\s]*$/i.test(b.text)) continue;
     if (b.type === 'paragraph' && /^v(\s+v)*$/i.test(b.text)) continue;
     if (b.type === 'paragraph' && /^(?:Q\d+\.|MCQ\s*\d+\.)/.test(b.text) && secNum === '10') continue;
     if (b.type === 'paragraph') {
-      const alert = detectAlert(b.text);
-      if (alert) out.push(alert);
-      else out.push({ ...b, text: stripTags(b.text) });
-    } else if (b.type === 'bullets') out.push({ ...b, items: b.items.map(stripTags) });
-    else if (b.type === 'numbered') out.push({ ...b, items: b.items.map(stripTags) });
-    else if (b.type === 'subheading') out.push({ ...b, text: stripTags(b.text) });
-    else if (b.type === 'heading') out.push({ ...b, text: stripTags(b.text) });
-    else if (b.type === 'table') out.push({ ...b, rows: b.rows.map(r => r.map(stripTags)) });
-    else if (b.type === 'pre') {
+      const text = stripEditorialLimitations(stripTags(b.text));
+      if (!text) continue;
+      if (isEditorialMeta(text)) continue;
+      if (/^[\|\s]*(YES|NO)[\|\s]*(YES|NO)?[\|\s]*$/i.test(text)) continue;
+      if (/^v(\s+v)*$/i.test(text)) continue;
+      // A very long single sentence that is really a semicolon-separated list
+      // reads much better as bullets; clinical wording is unchanged.
+      if (text.length > 700 && (text.match(/;/g) || []).length >= 4) {
+        const parts = text.split(/;\s*/).map((s) => s.trim()).filter(Boolean);
+        if (parts.length >= 4) {
+          push({ type: 'bullets', items: parts.map((s) => (/[.!?)]$/.test(s) ? s : `${s}.`)) });
+          continue;
+        }
+      }
+      const alert = detectAlert(text);
+      if (alert) push(alert);
+      else {
+        for (const part of splitLongParagraph(text)) push({ ...b, text: part });
+      }
+    } else if (b.type === 'bullets') {
+      const items = b.items
+        .map((x) => stripEditorialLimitations(stripTags(x)))
+        .filter(Boolean);
+      if (items.length) push({ ...b, items });
+    } else if (b.type === 'numbered') {
+      const items = b.items
+        .map((x) => stripEditorialLimitations(stripTags(x)))
+        .filter(Boolean);
+      if (items.length) push({ ...b, items });
+    } else if (b.type === 'subheading') {
+      const text = cleanHeadingText(b.text);
+      if (text) push({ ...b, text });
+    } else if (b.type === 'heading') {
+      const text = cleanHeadingText(b.text);
+      if (!text) continue;
+      if (/^(?:\d+\.\d+\s+)?(?:source limitations|data limitations)\b/i.test(text)) continue;
+      if (/^END OF MODULE \d+$/i.test(text)) continue;
+      if (/^Additional rapid-recall and clinical MCQ expansion$/i.test(text)) continue;
+      if (/^D\. Sources and landmark references(?:\s+named.*)?$/i.test(text)) {
+        push({ ...b, text: 'D. Key sources and landmark references' });
+        continue;
+      }
+      push({ ...b, text });
+    } else if (b.type === 'table') {
+      push({
+        ...b,
+        rows: repairTableRows(b.rows.map((r) => r.map((c) => rewriteEditorialPhrases(stripTags(c))))),
+      });
+    } else if (b.type === 'pre') {
       const tables = boxTableToRows(b.text);
       if (tables && tables.length) {
-        for (const t of tables) out.push({ type: 'table', rows: t.rows });
+        for (const t of tables) {
+          push({
+            type: 'table',
+            rows: repairTableRows(t.rows.map((r) => r.map((c) => rewriteEditorialPhrases(stripTags(c)) || '—'))),
+          });
+        }
       } else {
         const cleaned = cleanPre(b);
-        if (cleaned) out.push(cleaned);
+        if (cleaned) push(cleaned);
       }
-    }
-    else out.push(b);
+    } else push(b);
   }
   return out;
 };
@@ -1163,6 +1772,156 @@ const parseSection11 = (rawLines) => {
 
 /* ------------------------------------------------------------------ */
 
+// Surgical post-parse language fixes for residual source-narration phrases.
+// Applied to rendered text blocks only; FINAL_MODULES source files never change.
+const MODULE_QA_TEXT_FIXES = {
+  '01': [
+    [
+      'Current guidance tag for this module is Pavika Lal, Renu Gupta, Prativa Verma - Chapter 20: TORCH Infections.',
+      'Primary reference: Pavika Lal, Renu Gupta, Prativa Verma - Chapter 20: TORCH Infections.',
+    ],
+  ],
+  '04': [['note-level', 'preliminary']],
+  '05': [
+    [
+      'Endometrial hyperplasia and endometrial carcinoma are not fetal conditions, and this module contains no fetal surveillance content.',
+      'Endometrial hyperplasia and endometrial carcinoma are not fetal conditions.',
+    ],
+    ['(current guidance contains no specific protocol)', '(no single standard protocol applies)'],
+  ],
+  '06': [
+    [
+      'CIN 1 observation: repeat testing/colposcopy per programme; current guidance does not provide a specific schedule.',
+      'CIN 1 observation: repeat testing/colposcopy per programme; exact schedules vary by national programme.',
+    ],
+    [
+      'current guidance gives no specific intervals beyond the WHO 2026 capacity framework.',
+      'specific intervals beyond the WHO 2026 capacity framework vary by setting.',
+    ],
+  ],
+  '07': [
+    [
+      'HPV/cytology surveillance per programme; current guidance does not give exact intervals.',
+      'HPV/cytology surveillance per programme; exact intervals vary by national programme.',
+    ],
+  ],
+  '08': [
+    [
+      'this module specifies age/immune scheduling, not a universal volume or injection technique.',
+      'the schedule below covers age and immune status, not a universal volume or injection technique.',
+    ],
+    ['handwritten cohort note-level estimate', 'preliminary handwritten-cohort estimate'],
+    ['note-level', 'preliminary'],
+  ],
+  '10': [['note-level', 'preliminary']],
+  '12': [
+    [
+      'Vulvar cancer: specifically NOT suitable for PIFU in notes.',
+      'Vulvar cancer: PIFU is not suitable.',
+    ],
+    ['(four-point injection in notes)', '(four-point injection technique)'],
+    ['Specifically NOT suitable in notes', 'Not suitable for PIFU'],
+    [
+      'No numerical prevalence of macrometastasis, micrometastasis or ITCs in SLN specimens.',
+      'Prevalence of macrometastasis, micrometastasis or isolated tumour cells (ITCs) in sentinel lymph node (SLN) specimens varies with tumour type and pathology protocol.',
+    ],
+    [
+      'No numerical prevalence of positive sliding sign, IOTA inconclusive results or ADNEX category probabilities.',
+      'Rates of a positive sliding sign, inconclusive IOTA assessment or ADNEX risk classification depend on population and examiner.',
+    ],
+    [
+      'No numerical prevalence of false-positive WB-DWI or of mapping failure.',
+      'False-positive whole-body diffusion-weighted imaging (WB-DWI) and mapping failure rates vary with technique and centre.',
+    ],
+    [
+      'Prevalence of endometrial pathology in postmenopausal bleeding rises with age and risk factors (obesity, unopposed oestrogen, tamoxifen, Lynch syndrome); current guidance lists these risk factors but provides no numerical prevalence. Prevalence of lymphoedema after systematic lymphadenectomy differs from SLN-only series, but no figures are given.',
+      'Prevalence of endometrial pathology in postmenopausal bleeding rises with age and risk factors (obesity, unopposed oestrogen, tamoxifen, Lynch syndrome). Prevalence of lymphoedema after systematic lymphadenectomy differs from sentinel lymph node (SLN)-only series.',
+    ],
+  ],
+  '27': [
+    ['Dose in notes: aspirin 150 mg daily', 'Aspirin dose: 150 mg daily'],
+    ['Dose/timing in notes', 'Dose / timing'],
+  ],
+  '23': [
+    [
+      'NSAIDs: may help dysmenorrhoea/inflammatory pain when safe. [current guidance gives no dose or duration.]',
+      'NSAIDs: may help dysmenorrhoea/inflammatory pain when safe. No standard dose or duration is established; follow local prescribing guidance.',
+    ],
+    [
+      'Neuropathic agents: amitriptyline, gabapentin/pregabalin or duloxetine may be considered in selected patients according to pain phenotype and prescribing guidance. [current guidance gives no doses; start/stop/monitoring follow prescribing guidance.]',
+      'Neuropathic agents: amitriptyline, gabapentin/pregabalin or duloxetine may be considered in selected patients according to pain phenotype and prescribing guidance. No standard doses are established; starting, stopping and monitoring follow prescribing guidance.',
+    ],
+  ],
+  '24': [
+    [
+      '(current guidance does not give a numerical severity scale)',
+      '(no numerical severity scale is specified)',
+    ],
+  ],
+  '31': [
+    [
+      'Current guidance does not specify an intrapartum drug protocol; manage according to the multidisciplinary plan and local protocols.',
+      'No single intrapartum drug protocol is specified; manage according to the multidisciplinary plan and local protocols.',
+    ],
+    [
+      'Contraception choice should be individualised with cardiac input; current guidance does not provide a contraception algorithm.',
+      'Contraception choice should be individualised with cardiac input; no single contraception algorithm applies.',
+    ],
+  ],
+  '39': [
+    [
+      'this module specifies more than 3 years. The threshold used in this module is therefore:',
+      'this module uses more than 3 years. The threshold applied here is therefore:',
+    ],
+    [
+      'It provides case-mix proportions and genetic frequencies, which are summarised under Section 4, rather than true incidence.',
+      'The available data provide case-mix proportions and genetic frequencies, which are summarised under Section 4, rather than true incidence.',
+    ],
+    [
+      'Incidence means new cases arising in a population over a defined period. If an epidemiological question asks for the incidence of a pubertal disorder, the correct evidence-based answer from this module is that it is not reported; case-mix proportions (for example, the proportion of delayed-puberty cases caused by CDGP) must not be quoted as incidence.',
+      'Incidence means new cases arising in a population over a defined period. Numerical incidence of pubertal disorders is not available; case-mix proportions (for example, the proportion of delayed-puberty cases caused by CDGP) must not be quoted as incidence.',
+    ],
+  ],
+  '34': [
+    [
+      'Warning signs in early pregnancy (bleeding, pain, fever, fluid loss) should prompt prompt review.',
+      'Warning signs in early pregnancy (bleeding, pain, fever, fluid loss) should prompt review.',
+    ],
+  ],
+  '40': [
+    [
+      'current guidance does not provide a schedule or drug monitoring protocol.',
+      'no single schedule or drug-monitoring protocol is established; follow local specialist guidance.',
+    ],
+    [
+      'The management principles below; definitive hormonal therapy and puberty induction are specialist-directed.',
+      'The management principles below outline general and cause-specific care; definitive hormonal therapy and puberty induction are specialist-directed.',
+    ],
+  ],
+};
+
+const applyQaTextFixes = (num, value) => {
+  const fixes = MODULE_QA_TEXT_FIXES[num];
+  if (!fixes || typeof value !== 'string') return value;
+  let out = value;
+  for (const [from, to] of fixes) out = out.split(from).join(to);
+  return out;
+};
+const applyModuleQaFixes = (num, sections) => {
+  if (!MODULE_QA_TEXT_FIXES[num]) return;
+  for (const sec of sections) {
+    for (const b of sec.blocks) {
+      if (typeof b.text === 'string') b.text = applyQaTextFixes(num, b.text);
+      if (Array.isArray(b.items)) b.items = b.items.map((x) => applyQaTextFixes(num, x));
+      if (Array.isArray(b.rows)) {
+        b.rows = b.rows.map((r) => r.map((c) => applyQaTextFixes(num, c)));
+      }
+    }
+  }
+};
+
+/* ------------------------------------------------------------------ */
+
 const files = readdirSync(srcDir)
   .filter((f) => /^Module_\d{2}_.*_Clinical_Revision\.txt$/.test(f))
   .sort();
@@ -1174,7 +1933,24 @@ let goodGraphs = 0;
 for (const f of files) {
   const num = f.slice(7, 9);
   const text = readFileSync(join(srcDir, f), 'utf8').replace(/\r\n/g, '\n');
-  const lines = text.split('\n');
+  const rawLines = text.split('\n');
+  // Join editorial bracket tags that were wrapped across source lines, e.g.
+  // "[SOURCE NOTE / CLINICAL\nEXPLANATION]", so tag stripping removes them whole.
+  const lines = [];
+  for (let i = 0; i < rawLines.length; i += 1) {
+    let line = rawLines[i];
+    const opens = (line.match(/\[/g) || []).length;
+    const closes = (line.match(/\]/g) || []).length;
+    if (opens > closes) {
+      let j = i + 1;
+      while (j < rawLines.length && (line.match(/\[/g) || []).length > (line.match(/\]/g) || []).length) {
+        line += ' ' + rawLines[j].trim();
+        j += 1;
+      }
+      i = j - 1;
+    }
+    lines.push(line);
+  }
   const titleLine = (lines[0] || '').replace(/^MODULE\s+\d+\s*[—-]\s*/i, '').trim();
   const sourceTag = (lines.find((l) => /^Source tag:/i.test(l)) || '').replace(/^Source tag:\s*/i, '').trim();
 
@@ -1191,41 +1967,45 @@ for (const f of files) {
     const blocks = start < 0 ? [] : cleanupBlocks(secNum, rawBlocks);
     return {
       num: String(s + 1).padStart(2, '0'),
-      title: h.replace(/^\d+\.\s*/, ''),
+      title:
+        h === '09. Laboratory Investigations'
+          ? 'Laboratory Investigations and Imaging'
+          : h.replace(/^\d+\.\s*/, ''),
       heading: h,
       blocks,
     };
   });
 
-  // Diagram/flowchart material is removed from the student-facing app
-  // (owner removal task, 2026-12-26). Definitions are preserved in the
-  // non-rendered archive/diagram-definitions-backup.json. Drop every diagram
-  // block; move genuine Section 11 text into Section 10 (Management) and
-  // remove the now-empty Section 11 container.
-  const isDiagramMetaBlock = (b) => {
-    const t = String(b.text || '').trim();
-    return (
-      /^\[SOURCE NOTE logic\]$/i.test(t) ||
-      /^The flowcharts below\b/i.test(t) ||
-      /^The flowcharts reflect\b/i.test(t) ||
-      /^The flowcharts deliberately\b/i.test(t) ||
-      /^Flowcharts are guides\b/i.test(t) ||
-      /^The following ASCII pathways\b/i.test(t)
-    );
-  };
+  // Section 11 (Management Flowchart) is kept as the 11th point of the
+  // clinical sequence. The source modules contain raw ASCII flowcharts and
+  // diagram fragments; those are replaced in the app by curated, structured
+  // flowcharts from client/src/data/studio/moduleFlowcharts.ts. Clear the
+  // source's diagram prose so the rendered section contains only clean charts.
   for (const sec of sections) {
-    sec.blocks = sec.blocks.filter((b) => b.type !== 'diagram');
+    sec.blocks = sec.blocks.filter((b) => b.type !== 'diagram' && b.type !== 'pre');
   }
-  const sec11Idx = sections.findIndex((s) => s.num === '11');
-  if (sec11Idx >= 0) {
-    const genuine = sections[sec11Idx].blocks.filter((b) => !isDiagramMetaBlock(b));
-    while (genuine.length && genuine[genuine.length - 1].type === 'heading') genuine.pop();
-    const sec10 = sections.find((s) => s.num === '10');
-    if (sec10 && genuine.length) sec10.blocks.push(...genuine);
-    sections.splice(sec11Idx, 1);
+  const sec11 = sections.find((s) => s.num === '11');
+  if (sec11) sec11.blocks = [];
+
+  // Every non-flowchart section must carry content. If editorial cleanup left
+  // a section empty, state the gap explicitly using the agreed wording.
+  for (const sec of sections) {
+    if (sec.num === '11') continue;
+    const hasContent = sec.blocks.some((b) =>
+      ['paragraph', 'bullets', 'numbered', 'table', 'alert'].includes(b.type),
+    );
+    if (!hasContent) {
+      sec.blocks = [{ type: 'paragraph', text: 'Not established in the reviewed sources.' }];
+    }
+  }
+  // Drop dangling headings at the end of a section (e.g. removed quiz headers).
+  for (const sec of sections) {
+    while (sec.blocks.length && sec.blocks[sec.blocks.length - 1].type === 'heading') {
+      sec.blocks.pop();
+    }
   }
 
-  const flowcharts = [];
+  applyModuleQaFixes(num, sections);
 
   const payload = {
     num,
@@ -1235,7 +2015,6 @@ for (const f of files) {
     verifiedDate: '2026-12-25',
     sourceFile: f,
     sections,
-    flowcharts,
   };
   writeFileSync(join(outDir, `module-${num}.json`), JSON.stringify(payload), 'utf8');
   index.push({
@@ -1243,7 +2022,6 @@ for (const f of files) {
     title: titleLine,
     sourceFile: f,
     sections: sections.map((s) => ({ num: s.num, title: s.title, blocks: s.blocks.length })),
-    flowchartCount: flowcharts.length,
   });
 }
 

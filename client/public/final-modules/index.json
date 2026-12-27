@@ -7,7 +7,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 14
+    "blocks": 10
    },
    {
     "num": "02",
@@ -17,12 +17,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 3
+    "blocks": 2
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 5
+    "blocks": 4
    },
    {
     "num": "05",
@@ -46,16 +46,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 120
+    "blocks": 102
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "02",
@@ -65,7 +69,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 10
+    "blocks": 5
    },
    {
     "num": "02",
@@ -75,12 +79,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 3
+    "blocks": 2
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 5
+    "blocks": 3
    },
    {
     "num": "05",
@@ -104,16 +108,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 67
+    "blocks": 57
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "03",
@@ -123,7 +131,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 10
+    "blocks": 6
    },
    {
     "num": "02",
@@ -138,7 +146,7 @@
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 5
+    "blocks": 3
    },
    {
     "num": "05",
@@ -153,7 +161,7 @@
    {
     "num": "07",
     "title": "Clinical Features",
-    "blocks": 11
+    "blocks": 10
    },
    {
     "num": "08",
@@ -162,16 +170,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 22
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 19
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 70
+    "blocks": 64
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "04",
@@ -181,22 +193,22 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 10
+    "blocks": 6
    },
    {
     "num": "02",
     "title": "Definition",
-    "blocks": 4
+    "blocks": 3
    },
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 3
+    "blocks": 2
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 5
+    "blocks": 3
    },
    {
     "num": "05",
@@ -206,12 +218,12 @@
    {
     "num": "06",
     "title": "Pathophysiology",
-    "blocks": 6
+    "blocks": 5
    },
    {
     "num": "07",
     "title": "Clinical Features",
-    "blocks": 8
+    "blocks": 7
    },
    {
     "num": "08",
@@ -220,16 +232,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 79
+    "blocks": 74
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "05",
@@ -239,7 +255,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 14
+    "blocks": 11
    },
    {
     "num": "02",
@@ -249,17 +265,17 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 10
+    "blocks": 6
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 7
+    "blocks": 4
    },
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 12
+    "blocks": 11
    },
    {
     "num": "06",
@@ -274,20 +290,24 @@
    {
     "num": "08",
     "title": "Diagnosis",
-    "blocks": 50
+    "blocks": 48
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 18
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 135
+    "blocks": 123
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "06",
@@ -297,7 +317,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 13
+    "blocks": 9
    },
    {
     "num": "02",
@@ -307,17 +327,17 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 7
+    "blocks": 3
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 7
+    "blocks": 3
    },
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 6
+    "blocks": 5
    },
    {
     "num": "06",
@@ -336,16 +356,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 16
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 101
+    "blocks": 84
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "07",
@@ -355,7 +379,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 13
+    "blocks": 9
    },
    {
     "num": "02",
@@ -365,17 +389,17 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 5
+    "blocks": 3
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 5
+    "blocks": 3
    },
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 11
+    "blocks": 10
    },
    {
     "num": "06",
@@ -394,16 +418,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 16
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 83
+    "blocks": 70
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "08",
@@ -413,7 +441,69 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 13
+    "blocks": 8
+   },
+   {
+    "num": "02",
+    "title": "Definition",
+    "blocks": 11
+   },
+   {
+    "num": "03",
+    "title": "Incidence",
+    "blocks": 3
+   },
+   {
+    "num": "04",
+    "title": "Prevalence",
+    "blocks": 4
+   },
+   {
+    "num": "05",
+    "title": "Risk Factors",
+    "blocks": 5
+   },
+   {
+    "num": "06",
+    "title": "Pathophysiology",
+    "blocks": 16
+   },
+   {
+    "num": "07",
+    "title": "Clinical Features",
+    "blocks": 12
+   },
+   {
+    "num": "08",
+    "title": "Diagnosis",
+    "blocks": 40
+   },
+   {
+    "num": "09",
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 16
+   },
+   {
+    "num": "10",
+    "title": "Management",
+    "blocks": 99
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
+   }
+  ]
+ },
+ {
+  "num": "09",
+  "title": "Primary HPV Screening, LSIL/HSIL & Glandular AIS",
+  "sourceFile": "Module_09_Primary_HPV_Screening_LSIL_HSIL_Glandular_AIS_Clinical_Revision.txt",
+  "sections": [
+   {
+    "num": "01",
+    "title": "Topic / Clinical Overview",
+    "blocks": 8
    },
    {
     "num": "02",
@@ -428,128 +518,12 @@
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 7
-   },
-   {
-    "num": "05",
-    "title": "Risk Factors",
-    "blocks": 6
-   },
-   {
-    "num": "06",
-    "title": "Pathophysiology",
-    "blocks": 16
-   },
-   {
-    "num": "07",
-    "title": "Clinical Features",
-    "blocks": 12
-   },
-   {
-    "num": "08",
-    "title": "Diagnosis",
-    "blocks": 39
-   },
-   {
-    "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 16
-   },
-   {
-    "num": "10",
-    "title": "Management",
-    "blocks": 116
-   }
-  ],
-  "flowchartCount": 0
- },
- {
-  "num": "09",
-  "title": "Primary HPV Screening, LSIL/HSIL & Glandular AIS",
-  "sourceFile": "Module_09_Primary_HPV_Screening_LSIL_HSIL_Glandular_AIS_Clinical_Revision.txt",
-  "sections": [
-   {
-    "num": "01",
-    "title": "Topic / Clinical Overview",
-    "blocks": 13
-   },
-   {
-    "num": "02",
-    "title": "Definition",
-    "blocks": 12
-   },
-   {
-    "num": "03",
-    "title": "Incidence",
-    "blocks": 7
-   },
-   {
-    "num": "04",
-    "title": "Prevalence",
-    "blocks": 6
+    "blocks": 4
    },
    {
     "num": "05",
     "title": "Risk Factors",
     "blocks": 14
-   },
-   {
-    "num": "06",
-    "title": "Pathophysiology",
-    "blocks": 12
-   },
-   {
-    "num": "07",
-    "title": "Clinical Features",
-    "blocks": 10
-   },
-   {
-    "num": "08",
-    "title": "Diagnosis",
-    "blocks": 36
-   },
-   {
-    "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 16
-   },
-   {
-    "num": "10",
-    "title": "Management",
-    "blocks": 71
-   }
-  ],
-  "flowchartCount": 0
- },
- {
-  "num": "10",
-  "title": "CIN Treatment Modalities: Ablation, LEEP & Conization",
-  "sourceFile": "Module_10_CIN_Treatment_Modalities_Ablation_LEEP_Conization_Clinical_Revision.txt",
-  "sections": [
-   {
-    "num": "01",
-    "title": "Topic / Clinical Overview",
-    "blocks": 13
-   },
-   {
-    "num": "02",
-    "title": "Definition",
-    "blocks": 12
-   },
-   {
-    "num": "03",
-    "title": "Incidence",
-    "blocks": 8
-   },
-   {
-    "num": "04",
-    "title": "Prevalence",
-    "blocks": 5
-   },
-   {
-    "num": "05",
-    "title": "Risk Factors",
-    "blocks": 10
    },
    {
     "num": "06",
@@ -564,20 +538,86 @@
    {
     "num": "08",
     "title": "Diagnosis",
-    "blocks": 30
+    "blocks": 35
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 16
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 76
+    "blocks": 59
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
+ },
+ {
+  "num": "10",
+  "title": "CIN Treatment Modalities: Ablation, LEEP & Conization",
+  "sourceFile": "Module_10_CIN_Treatment_Modalities_Ablation_LEEP_Conization_Clinical_Revision.txt",
+  "sections": [
+   {
+    "num": "01",
+    "title": "Topic / Clinical Overview",
+    "blocks": 8
+   },
+   {
+    "num": "02",
+    "title": "Definition",
+    "blocks": 11
+   },
+   {
+    "num": "03",
+    "title": "Incidence",
+    "blocks": 5
+   },
+   {
+    "num": "04",
+    "title": "Prevalence",
+    "blocks": 4
+   },
+   {
+    "num": "05",
+    "title": "Risk Factors",
+    "blocks": 10
+   },
+   {
+    "num": "06",
+    "title": "Pathophysiology",
+    "blocks": 10
+   },
+   {
+    "num": "07",
+    "title": "Clinical Features",
+    "blocks": 8
+   },
+   {
+    "num": "08",
+    "title": "Diagnosis",
+    "blocks": 29
+   },
+   {
+    "num": "09",
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 16
+   },
+   {
+    "num": "10",
+    "title": "Management",
+    "blocks": 66
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
+   }
+  ]
  },
  {
   "num": "11",
@@ -587,7 +627,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 13
+    "blocks": 9
    },
    {
     "num": "02",
@@ -597,12 +637,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 6
+    "blocks": 3
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 7
+    "blocks": 4
    },
    {
     "num": "05",
@@ -626,16 +666,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 16
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 84
+    "blocks": 76
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "12",
@@ -645,7 +689,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 13
+    "blocks": 7
    },
    {
     "num": "02",
@@ -655,12 +699,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 6
+    "blocks": 4
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 6
+    "blocks": 4
    },
    {
     "num": "05",
@@ -670,7 +714,7 @@
    {
     "num": "06",
     "title": "Pathophysiology",
-    "blocks": 15
+    "blocks": 14
    },
    {
     "num": "07",
@@ -680,20 +724,24 @@
    {
     "num": "08",
     "title": "Diagnosis",
-    "blocks": 45
+    "blocks": 44
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 16
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 15
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 79
+    "blocks": 74
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "13",
@@ -703,7 +751,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 6
    },
    {
     "num": "02",
@@ -713,12 +761,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 5
+    "blocks": 3
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 5
+    "blocks": 2
    },
    {
     "num": "05",
@@ -742,16 +790,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 20
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 64
+    "blocks": 61
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "14",
@@ -761,7 +813,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 6
    },
    {
     "num": "02",
@@ -771,17 +823,17 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 14
+    "blocks": 13
    },
    {
     "num": "06",
@@ -800,16 +852,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 16
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 82
+    "blocks": 78
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "15",
@@ -819,7 +875,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 5
    },
    {
     "num": "02",
@@ -829,12 +885,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 6
+    "blocks": 5
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 4
+    "blocks": 3
    },
    {
     "num": "05",
@@ -858,16 +914,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 16
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 69
+    "blocks": 66
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "16",
@@ -877,7 +937,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 6
    },
    {
     "num": "02",
@@ -887,12 +947,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "05",
@@ -916,16 +976,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 16
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 72
+    "blocks": 69
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "17",
@@ -935,22 +999,22 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 6
    },
    {
     "num": "02",
     "title": "Definition",
-    "blocks": 5
+    "blocks": 8
    },
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 3
+    "blocks": 2
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 3
+    "blocks": 2
    },
    {
     "num": "05",
@@ -965,7 +1029,7 @@
    {
     "num": "07",
     "title": "Clinical Features",
-    "blocks": 8
+    "blocks": 9
    },
    {
     "num": "08",
@@ -974,16 +1038,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 16
    },
    {
     "num": "10",
     "title": "Management",
     "blocks": 55
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "18",
@@ -993,70 +1061,12 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 6
    },
    {
     "num": "02",
     "title": "Definition",
-    "blocks": 3
-   },
-   {
-    "num": "03",
-    "title": "Incidence",
-    "blocks": 3
-   },
-   {
-    "num": "04",
-    "title": "Prevalence",
-    "blocks": 3
-   },
-   {
-    "num": "05",
-    "title": "Risk Factors",
-    "blocks": 11
-   },
-   {
-    "num": "06",
-    "title": "Pathophysiology",
-    "blocks": 3
-   },
-   {
-    "num": "07",
-    "title": "Clinical Features",
-    "blocks": 11
-   },
-   {
-    "num": "08",
-    "title": "Diagnosis",
-    "blocks": 24
-   },
-   {
-    "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 17
-   },
-   {
-    "num": "10",
-    "title": "Management",
-    "blocks": 63
-   }
-  ],
-  "flowchartCount": 0
- },
- {
-  "num": "19",
-  "title": "HIV in Pregnancy & Postpartum: BHIVA 2025",
-  "sourceFile": "Module_19_HIV_in_Pregnancy_Postpartum_BHIVA_2025_Clinical_Revision.txt",
-  "sections": [
-   {
-    "num": "01",
-    "title": "Topic / Clinical Overview",
-    "blocks": 12
-   },
-   {
-    "num": "02",
-    "title": "Definition",
-    "blocks": 5
+    "blocks": 6
    },
    {
     "num": "03",
@@ -1066,7 +1076,7 @@
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 2
+    "blocks": 1
    },
    {
     "num": "05",
@@ -1076,7 +1086,7 @@
    {
     "num": "06",
     "title": "Pathophysiology",
-    "blocks": 3
+    "blocks": 2
    },
    {
     "num": "07",
@@ -1086,20 +1096,86 @@
    {
     "num": "08",
     "title": "Diagnosis",
+    "blocks": 24
+   },
+   {
+    "num": "09",
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 16
+   },
+   {
+    "num": "10",
+    "title": "Management",
+    "blocks": 63
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
+   }
+  ]
+ },
+ {
+  "num": "19",
+  "title": "HIV in Pregnancy & Postpartum: BHIVA 2025",
+  "sourceFile": "Module_19_HIV_in_Pregnancy_Postpartum_BHIVA_2025_Clinical_Revision.txt",
+  "sections": [
+   {
+    "num": "01",
+    "title": "Topic / Clinical Overview",
+    "blocks": 7
+   },
+   {
+    "num": "02",
+    "title": "Definition",
+    "blocks": 6
+   },
+   {
+    "num": "03",
+    "title": "Incidence",
+    "blocks": 1
+   },
+   {
+    "num": "04",
+    "title": "Prevalence",
+    "blocks": 1
+   },
+   {
+    "num": "05",
+    "title": "Risk Factors",
+    "blocks": 9
+   },
+   {
+    "num": "06",
+    "title": "Pathophysiology",
+    "blocks": 2
+   },
+   {
+    "num": "07",
+    "title": "Clinical Features",
+    "blocks": 14
+   },
+   {
+    "num": "08",
+    "title": "Diagnosis",
     "blocks": 32
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 19
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 60
+    "blocks": 72
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "20",
@@ -1109,7 +1185,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 14
+    "blocks": 9
    },
    {
     "num": "02",
@@ -1119,27 +1195,27 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 3
+    "blocks": 1
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 2
+    "blocks": 1
    },
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 8
+    "blocks": 7
    },
    {
     "num": "06",
     "title": "Pathophysiology",
-    "blocks": 3
+    "blocks": 2
    },
    {
     "num": "07",
     "title": "Clinical Features",
-    "blocks": 6
+    "blocks": 7
    },
    {
     "num": "08",
@@ -1148,16 +1224,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 58
+    "blocks": 63
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "21",
@@ -1167,7 +1247,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 12
+    "blocks": 7
    },
    {
     "num": "02",
@@ -1177,7 +1257,7 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 1
    },
    {
     "num": "04",
@@ -1187,7 +1267,7 @@
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 15
+    "blocks": 14
    },
    {
     "num": "06",
@@ -1206,16 +1286,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 62
+    "blocks": 58
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "22",
@@ -1225,17 +1309,17 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 12
+    "blocks": 7
    },
    {
     "num": "02",
     "title": "Definition",
-    "blocks": 28
+    "blocks": 29
    },
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "04",
@@ -1260,20 +1344,24 @@
    {
     "num": "08",
     "title": "Diagnosis",
-    "blocks": 51
+    "blocks": 52
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 104
+    "blocks": 98
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "23",
@@ -1283,7 +1371,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 13
+    "blocks": 8
    },
    {
     "num": "02",
@@ -1293,7 +1381,7 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "04",
@@ -1303,7 +1391,7 @@
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 12
+    "blocks": 11
    },
    {
     "num": "06",
@@ -1322,16 +1410,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 52
+    "blocks": 47
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "24",
@@ -1341,7 +1433,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 12
+    "blocks": 8
    },
    {
     "num": "02",
@@ -1351,7 +1443,7 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "04",
@@ -1361,7 +1453,7 @@
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 14
+    "blocks": 13
    },
    {
     "num": "06",
@@ -1380,16 +1472,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 63
+    "blocks": 49
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "25",
@@ -1399,7 +1495,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 6
    },
    {
     "num": "02",
@@ -1409,12 +1505,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 4
+    "blocks": 3
    },
    {
     "num": "05",
@@ -1438,16 +1534,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 66
+    "blocks": 63
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "26",
@@ -1457,7 +1557,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 6
    },
    {
     "num": "02",
@@ -1467,12 +1567,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "05",
@@ -1496,16 +1596,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 16
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 56
+    "blocks": 48
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "27",
@@ -1515,7 +1619,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 10
+    "blocks": 5
    },
    {
     "num": "02",
@@ -1525,12 +1629,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 3
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 3
+    "blocks": 1
    },
    {
     "num": "05",
@@ -1540,7 +1644,7 @@
    {
     "num": "06",
     "title": "Pathophysiology",
-    "blocks": 7
+    "blocks": 6
    },
    {
     "num": "07",
@@ -1554,16 +1658,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 15
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 61
+    "blocks": 51
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "28",
@@ -1573,7 +1681,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 6
    },
    {
     "num": "02",
@@ -1583,12 +1691,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 3
+    "blocks": 1
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 3
+    "blocks": 2
    },
    {
     "num": "05",
@@ -1603,25 +1711,29 @@
    {
     "num": "07",
     "title": "Clinical Features",
-    "blocks": 10
+    "blocks": 9
    },
    {
     "num": "08",
     "title": "Diagnosis",
-    "blocks": 21
+    "blocks": 20
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 59
+    "blocks": 50
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "29",
@@ -1631,7 +1743,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 10
+    "blocks": 5
    },
    {
     "num": "02",
@@ -1641,12 +1753,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 3
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 4
+    "blocks": 3
    },
    {
     "num": "05",
@@ -1670,16 +1782,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 22
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 20
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 54
+    "blocks": 50
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "30",
@@ -1689,7 +1805,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 13
+    "blocks": 8
    },
    {
     "num": "02",
@@ -1699,12 +1815,12 @@
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 6
+    "blocks": 5
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "05",
@@ -1714,7 +1830,7 @@
    {
     "num": "06",
     "title": "Pathophysiology",
-    "blocks": 18
+    "blocks": 19
    },
    {
     "num": "07",
@@ -1724,20 +1840,24 @@
    {
     "num": "08",
     "title": "Diagnosis",
-    "blocks": 29
+    "blocks": 28
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 18
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 79
+    "blocks": 76
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "31",
@@ -1747,22 +1867,22 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 13
+    "blocks": 8
    },
    {
     "num": "02",
     "title": "Definition",
-    "blocks": 8
+    "blocks": 7
    },
    {
     "num": "03",
     "title": "Incidence",
-    "blocks": 4
+    "blocks": 3
    },
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 4
+    "blocks": 3
    },
    {
     "num": "05",
@@ -1772,7 +1892,7 @@
    {
     "num": "06",
     "title": "Pathophysiology",
-    "blocks": 13
+    "blocks": 12
    },
    {
     "num": "07",
@@ -1786,16 +1906,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 19
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 45
+    "blocks": 42
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "32",
@@ -1805,12 +1929,12 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 6
    },
    {
     "num": "02",
     "title": "Definition",
-    "blocks": 7
+    "blocks": 6
    },
    {
     "num": "03",
@@ -1844,16 +1968,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
+    "title": "Laboratory Investigations and Imaging",
     "blocks": 18
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 75
+    "blocks": 69
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "33",
@@ -1863,7 +1991,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 11
+    "blocks": 6
    },
    {
     "num": "02",
@@ -1883,7 +2011,7 @@
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 15
+    "blocks": 13
    },
    {
     "num": "06",
@@ -1902,16 +2030,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 20
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 61
+    "blocks": 54
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "34",
@@ -1921,7 +2053,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 13
+    "blocks": 8
    },
    {
     "num": "02",
@@ -1941,7 +2073,7 @@
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 31
+    "blocks": 24
    },
    {
     "num": "06",
@@ -1951,25 +2083,29 @@
    {
     "num": "07",
     "title": "Clinical Features",
-    "blocks": 4
+    "blocks": 5
    },
    {
     "num": "08",
     "title": "Diagnosis",
-    "blocks": 17
+    "blocks": 16
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 27
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 19
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 52
+    "blocks": 43
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "35",
@@ -1979,7 +2115,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 13
+    "blocks": 9
    },
    {
     "num": "02",
@@ -1994,7 +2130,7 @@
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 3
+    "blocks": 2
    },
    {
     "num": "05",
@@ -2018,16 +2154,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 26
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 19
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 57
+    "blocks": 46
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "36",
@@ -2037,7 +2177,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 10
+    "blocks": 5
    },
    {
     "num": "02",
@@ -2076,16 +2216,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 23
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 62
+    "blocks": 51
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "37",
@@ -2095,7 +2239,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 9
+    "blocks": 7
    },
    {
     "num": "02",
@@ -2130,20 +2274,24 @@
    {
     "num": "08",
     "title": "Diagnosis",
-    "blocks": 26
+    "blocks": 24
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 39
+    "blocks": 35
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "38",
@@ -2153,7 +2301,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 9
+    "blocks": 5
    },
    {
     "num": "02",
@@ -2192,16 +2340,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 16
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 42
+    "blocks": 37
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "39",
@@ -2211,7 +2363,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 9
+    "blocks": 5
    },
    {
     "num": "02",
@@ -2226,12 +2378,12 @@
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 4
+    "blocks": 2
    },
    {
     "num": "05",
     "title": "Risk Factors",
-    "blocks": 14
+    "blocks": 13
    },
    {
     "num": "06",
@@ -2250,16 +2402,20 @@
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 17
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 46
+    "blocks": 39
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  },
  {
   "num": "40",
@@ -2269,7 +2425,7 @@
    {
     "num": "01",
     "title": "Topic / Clinical Overview",
-    "blocks": 9
+    "blocks": 4
    },
    {
     "num": "02",
@@ -2284,7 +2440,7 @@
    {
     "num": "04",
     "title": "Prevalence",
-    "blocks": 2
+    "blocks": 1
    },
    {
     "num": "05",
@@ -2304,19 +2460,23 @@
    {
     "num": "08",
     "title": "Diagnosis",
-    "blocks": 21
+    "blocks": 20
    },
    {
     "num": "09",
-    "title": "Laboratory Investigations",
-    "blocks": 18
+    "title": "Laboratory Investigations and Imaging",
+    "blocks": 15
    },
    {
     "num": "10",
     "title": "Management",
-    "blocks": 37
+    "blocks": 31
+   },
+   {
+    "num": "11",
+    "title": "Management Flowchart",
+    "blocks": 0
    }
-  ],
-  "flowchartCount": 0
+  ]
  }
 ]

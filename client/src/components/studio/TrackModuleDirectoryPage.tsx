@@ -51,6 +51,7 @@ import {
   type StudioTabId,
   type StudioTrackTheme,
 } from '@/data/studio';
+import { overviewForModule } from '@/data/studio/moduleOverviews';
 import type { TrackId } from '@/types/tracks';
 import { moduleOverrideSchema } from '@/types/content';
 import type { ZodIssue } from 'zod';
@@ -523,13 +524,6 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
     setTabsByModule((previous) => ({ ...previous, [moduleId]: tab }));
   };
 
-  const toggleTopic = (moduleId: string, topic: string): void => {
-    setTopicsByModule((previous) => ({
-      ...previous,
-      [moduleId]: previous[moduleId] === topic ? null : topic,
-    }));
-  };
-
   const startEditing = (): void => {
     if (!activeModule) return;
     const saved = moduleOverride;
@@ -684,6 +678,21 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
     storedTab && visibleTabs.some((entry) => entry.id === storedTab) ? storedTab : 'notes';
   const activeTab: StudioTabId = editing && currentTab === 'simulator' ? 'notes' : currentTab;
 
+  const activeOverview = activeModule ? overviewForModule(activeModule.id) : undefined;
+  const activeNumber = activeModule ? moduleNumberOf(mergedModules, activeModule.id) : '';
+  const activePercent = activeModule ? Math.round(progressFor(activeModule) * 100) : 0;
+  const overviewDescription = activeModule
+    ? (activeOverview?.description ?? activeModule.tagline ?? activeModule.summary)
+    : '';
+  const learningAreas = activeModule
+    ? (activeOverview?.learningAreas ?? topicTagsFor(activeModule).slice(0, 5))
+    : [];
+  const overviewGuideline = activeModule
+    ? (activeOverview?.guideline ?? activeModule.sourceTag)
+    : '';
+  const summaryText = activeModule ? `${activeModule.title} — ${overviewDescription}` : '';
+  const summarySaved = pearls.some((pearl) => pearl.text === summaryText);
+
   return activeModule ? (
     <motion.div
       key={`study-${activeModule.id}`}
@@ -705,14 +714,14 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
           editing && 'pb-[calc(var(--module-save-bar-height,7rem)+1rem)]',
         )}
       >
-        {/* Overview — summary, topic filters, Save Summary to Vault */}
+        {/* Overview — short introduction, key learning areas and compact metadata */}
         <section
-          className="glass-card overflow-hidden rounded-2xl p-4 sm:p-5 lg:p-6"
+          className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-white/[0.08] dark:bg-slate-950/50"
           aria-label={`${activeModule.title} overview`}
         >
-          <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
-            <div className="min-w-0 flex-1">
-              <div className="flex flex-wrap items-center gap-2">
+          <div className="px-4 py-3.5 sm:px-6 sm:py-5 lg:px-7 lg:py-6">
+            <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
                 <span
                   className={cn(
                     'inline-flex items-center rounded-md px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-[0.12em]',
@@ -722,12 +731,19 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
                 >
                   {theme.eyebrow}
                 </span>
-                <span className="text-[9.5px] font-semibold uppercase tracking-[0.16em] text-slate-400 dark:text-slate-500">
+                <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
+                  Module {activeNumber}
+                </span>
+                <span className="h-3 w-px bg-slate-900/10 dark:bg-white/15" aria-hidden="true" />
+                <span className="text-[9.5px] font-medium uppercase tracking-[0.15em] text-slate-400 dark:text-slate-500">
                   Module overview
                 </span>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-1.5">
                 {editUnlocked ? (
                   editing ? (
-                    <span className="ml-auto inline-flex items-center gap-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-2 py-0.5 text-[9px] font-semibold text-indigo-700 dark:border-indigo-400/30 dark:text-indigo-300">
+                    <span className="inline-flex items-center gap-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-2.5 py-1 text-[9.5px] font-semibold text-indigo-700 dark:border-indigo-400/30 dark:text-indigo-300">
                       <Pencil className="h-2.5 w-2.5" strokeWidth={2} aria-hidden="true" />
                       Editing
                     </span>
@@ -737,114 +753,115 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
                       onClick={startEditing}
                       disabled={moduleFetching}
                       title={moduleFetching ? 'Loading saved edits…' : 'Edit this module'}
-                      className="ml-auto inline-flex items-center gap-1 rounded-full border border-slate-900/[0.08] bg-white/70 px-2.5 py-1 text-[9.5px] font-semibold text-slate-600 transition-colors hover:text-slate-900 disabled:cursor-wait disabled:opacity-50 dark:border-white/[0.1] dark:bg-white/[0.05] dark:text-slate-300 dark:hover:text-white"
+                      className="inline-flex items-center gap-1 rounded-full border border-slate-200/80 bg-white px-2.5 py-1 text-[9.5px] font-semibold text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-900 disabled:cursor-wait disabled:opacity-50 dark:border-white/[0.1] dark:bg-white/[0.04] dark:text-slate-300 dark:hover:text-white"
                     >
                       <Pencil className="h-2.5 w-2.5" strokeWidth={2} aria-hidden="true" />
                       Edit module
                     </button>
                   )
                 ) : null}
-              </div>
-
-              <p className="mt-2.5 max-w-3xl text-[12.5px] leading-[1.7] text-slate-600 dark:text-slate-300 sm:text-[13.5px]">
-                {activeModule.summary}
-              </p>
-
-              <div className="mt-3.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[10px] font-medium text-slate-500 dark:text-slate-400 sm:text-[10.5px]">
-                <span className="inline-flex items-center gap-1.5">
-                  <Signal className={cn('h-3 w-3 shrink-0', theme.text)} strokeWidth={2.2} aria-hidden="true" />
-                  {activeModule.weightage}
-                </span>
-                <span className="hidden h-3 w-px shrink-0 bg-slate-900/10 dark:bg-white/15 sm:block" aria-hidden="true" />
-                <span className="inline-flex items-center gap-1.5">
-                  <Clock3 className="h-3 w-3 shrink-0" strokeWidth={2} aria-hidden="true" />
-                  {activeModule.durationMinutes} min read
-                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const saved = pearls.find((pearl) => pearl.text === summaryText);
+                    if (saved) {
+                      removePearl(saved.id);
+                      return;
+                    }
+                    savePearl({
+                      text: summaryText,
+                      query: `${activeModule.title} — module overview`,
+                      track: activeModule.track,
+                      sourceTag: `${overviewGuideline} · Module overview`,
+                      kind: 'summary',
+                      moduleId: activeModule.id,
+                    });
+                  }}
+                  aria-pressed={summarySaved}
+                  className={cn(
+                    'inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[9.5px] font-semibold transition-colors',
+                    summarySaved
+                      ? 'border-emerald-500/25 bg-emerald-500/10 text-emerald-700 dark:border-emerald-400/25 dark:text-emerald-300'
+                      : 'border-slate-200/80 bg-white text-slate-600 hover:border-slate-300 hover:text-slate-900 dark:border-white/[0.1] dark:bg-white/[0.04] dark:text-slate-300 dark:hover:text-white',
+                  )}
+                >
+                  {summarySaved ? (
+                    <BookmarkCheck className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
+                  ) : (
+                    <Bookmark className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
+                  )}
+                  <span className="hidden sm:inline">{summarySaved ? 'Saved to Vault' : 'Save overview to Vault'}</span>
+                  <span className="sm:hidden">{summarySaved ? 'Saved' : 'Save'}</span>
+                </button>
               </div>
             </div>
 
-            <button
-              type="button"
-              onClick={() => {
-                const summaryText = `${activeModule.title} — ${activeModule.summary}`;
-                const saved = pearls.find((pearl) => pearl.text === summaryText);
-                if (saved) {
-                  removePearl(saved.id);
-                  return;
-                }
-                savePearl({
-                  text: summaryText,
-                  query: `${activeModule.title} — module summary`,
-                  track: activeModule.track,
-                  sourceTag: `${activeModule.sourceTag} · Module summary`,
-                  kind: 'summary',
-                  moduleId: activeModule.id,
-                });
-              }}
-              aria-pressed={pearls.some((pearl) => pearl.text === `${activeModule.title} — ${activeModule.summary}`)}
-              className={cn(
-                'inline-flex shrink-0 items-center gap-1.5 self-start rounded-full border px-3 py-1.5 text-[10px] font-semibold transition-colors sm:text-[10.5px]',
-                pearls.some((pearl) => pearl.text === `${activeModule.title} — ${activeModule.summary}`)
-                  ? 'border-emerald-500/25 bg-emerald-500/10 text-emerald-700 dark:border-emerald-400/25 dark:text-emerald-300'
-                  : 'border-slate-900/[0.08] bg-white/70 text-slate-600 hover:text-slate-900 dark:border-white/[0.1] dark:bg-white/[0.05] dark:text-slate-300 dark:hover:text-white',
-              )}
-            >
-              {pearls.some((pearl) => pearl.text === `${activeModule.title} — ${activeModule.summary}`) ? (
-                <BookmarkCheck className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
-              ) : (
-                <Bookmark className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
-              )}
-              <span className="hidden sm:inline">
-                {pearls.some((pearl) => pearl.text === `${activeModule.title} — ${activeModule.summary}`)
-                  ? 'Saved to Vault'
-                  : 'Save Summary to Vault'}
-              </span>
-              <span className="sm:hidden">
-                {pearls.some((pearl) => pearl.text === `${activeModule.title} — ${activeModule.summary}`)
-                  ? 'Saved'
-                  : 'Save'}
-              </span>
-            </button>
-          </div>
+            <h2 className="mt-2.5 max-w-3xl text-[19px] font-semibold leading-snug tracking-[-0.015em] text-slate-900 dark:text-white sm:mt-3 sm:text-[22px] lg:text-[24px]">
+              {activeModule.title}
+            </h2>
 
-          <div className="mt-4 border-t border-slate-900/[0.07] pt-3.5 dark:border-white/[0.08]">
-            <div className="flex flex-wrap items-center gap-1.5">
-              <span className="mr-1.5 text-[9.5px] font-semibold uppercase tracking-[0.14em] text-slate-400 dark:text-slate-500">
-                Topics
-              </span>
-              <button
-                type="button"
-                onClick={() => setTopicsByModule((previous) => ({ ...previous, [activeModule.id]: null }))}
-                aria-pressed={(topicsByModule[activeModule.id] ?? null) === null}
-                className={cn(
-                  'rounded-full border px-2.5 py-1 text-[10px] font-medium transition-colors',
-                  (topicsByModule[activeModule.id] ?? null) === null
-                    ? cn(theme.border, theme.tint, theme.text)
-                    : 'border-slate-900/[0.06] bg-white/55 text-slate-500 hover:text-slate-800 dark:border-white/[0.07] dark:bg-white/[0.04] dark:text-slate-400 dark:hover:text-white',
-                )}
+            <p className="mt-2 max-w-2xl text-[13px] leading-[1.7] text-slate-600 dark:text-slate-300 sm:mt-2.5 sm:text-[14px]">
+              {overviewDescription}
+            </p>
+
+            <div className="mt-3 border-t border-slate-900/[0.06] pt-3 dark:border-white/[0.08] sm:mt-4 sm:pt-3.5">
+              <p
+                id={`${activeModule.id}-learning-areas`}
+                className="text-[9.5px] font-semibold uppercase tracking-[0.14em] text-slate-400 dark:text-slate-500"
               >
-                All
-              </button>
-              {topicTagsFor(activeModule).map((tag) => {
-                const active = (topicsByModule[activeModule.id] ?? null)?.toLowerCase() === tag.toLowerCase();
-                return (
-                  <button
-                    key={tag}
-                    type="button"
-                    onClick={() => toggleTopic(activeModule.id, tag)}
-                    aria-pressed={active}
-                    className={cn(
-                      'rounded-full border px-2.5 py-1 text-[10px] font-medium transition-colors',
-                      active
-                        ? cn(theme.border, theme.tint, theme.text)
-                        : 'border-slate-900/[0.06] bg-white/55 text-slate-500 hover:text-slate-800 dark:border-white/[0.07] dark:bg-white/[0.04] dark:text-slate-400 dark:hover:text-white',
-                    )}
+                Key learning areas
+              </p>
+              <ul
+                className="mt-2 flex flex-wrap gap-1.5"
+                aria-labelledby={`${activeModule.id}-learning-areas`}
+              >
+                {learningAreas.map((area) => (
+                  <li
+                    key={area}
+                    className="inline-flex items-center rounded-full border border-slate-200/80 bg-slate-50 px-2.5 py-1 text-[10.5px] font-medium leading-none text-slate-600 dark:border-white/[0.08] dark:bg-white/[0.04] dark:text-slate-300"
                   >
-                    {tag}
-                  </button>
-                );
-              })}
+                    {area}
+                  </li>
+                ))}
+              </ul>
             </div>
+
+            <dl className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-slate-900/[0.06] pt-3 text-[10.5px] leading-relaxed text-slate-600 sm:mt-4 sm:gap-x-5 sm:pt-3.5 dark:border-white/[0.08] dark:text-slate-300">
+              <div className="flex w-full min-w-0 flex-wrap items-baseline gap-x-1.5 gap-y-0.5 sm:w-auto">
+                <dt className="inline-flex shrink-0 items-center gap-1 font-semibold uppercase tracking-[0.1em] text-slate-400 dark:text-slate-500">
+                  <BookOpen className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
+                  Guideline / source
+                </dt>
+                <dd className="min-w-0 break-words font-medium text-slate-600 dark:text-slate-300">
+                  {overviewGuideline}
+                </dd>
+              </div>
+              <div className="inline-flex items-center gap-1.5">
+                <dt className="inline-flex items-center gap-1 font-semibold uppercase tracking-[0.1em] text-slate-400 dark:text-slate-500">
+                  <Clock3 className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
+                  Study time
+                </dt>
+                <dd className="font-medium text-slate-600 dark:text-slate-300">
+                  {activeModule.durationMinutes} min
+                </dd>
+              </div>
+              <div className="inline-flex items-center gap-1.5">
+                <dt className="inline-flex items-center gap-1 font-semibold uppercase tracking-[0.1em] text-slate-400 dark:text-slate-500">
+                  <Signal className={cn('h-3 w-3 shrink-0', theme.text)} strokeWidth={2.2} aria-hidden="true" />
+                  Yield
+                </dt>
+                <dd className="font-medium text-slate-600 dark:text-slate-300">{activeModule.weightage}</dd>
+              </div>
+              <div className="inline-flex items-center gap-1.5">
+                <dt className="inline-flex items-center gap-1 font-semibold uppercase tracking-[0.1em] text-slate-400 dark:text-slate-500">
+                  <GraduationCap className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
+                  Progress
+                </dt>
+                <dd className="font-medium tabular-nums text-slate-600 dark:text-slate-300">
+                  {activePercent}%
+                </dd>
+              </div>
+            </dl>
           </div>
         </section>
 

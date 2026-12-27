@@ -3,6 +3,8 @@ import { AlertCircle, BadgeCheck, Info, Loader2, ShieldAlert } from 'lucide-reac
 import type { FinalBlock, FinalModule } from '@/lib/finalModule';
 import { fetchFinalModule } from '@/lib/finalModule';
 import type { StudioModule } from '@/data/studio/types';
+import { MODULE_FLOWCHARTS } from '@/data/studio/moduleFlowcharts';
+import { ModuleFlowchart } from '@/components/studio/ModuleFlowchart';
 import { cn } from '@/lib/utils';
 
 const scrollToId = (id: string) => {
@@ -13,37 +15,62 @@ const scrollToId = (id: string) => {
  *  rows (#F5F8FC), teal accent, subtle horizontal rules only. */
 export function ClinicalTable({ rows, title }: { rows: string[][]; title?: string }) {
   const [head, ...rest] = rows;
+  const cols = head?.length ?? 0;
+  // Wide tables keep a readable minimum width and scroll inside their own
+  // container instead of squeezing columns into unreadable thin strips.
+  const minWidthClass =
+    cols >= 5 ? 'min-w-[820px]' : cols === 4 ? 'min-w-[720px]' : cols === 3 ? 'min-w-[580px]' : 'w-full';
   return (
-    <div className="mt-6 overflow-x-auto rounded-xl border border-[#E4EAF0] bg-white shadow-[0_1px_2px_rgba(32,59,94,0.05)]">
-      {title ? (
-        <p className="px-4 py-2 text-[12px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-          {title}
+    <div className="mt-5">
+      <div
+        data-clinical-table
+        tabIndex={0}
+        role="region"
+        aria-label={title || 'Clinical table (scroll horizontally if needed)'}
+        className="overflow-x-auto overscroll-x-contain rounded-xl border border-[#E4EAF0] bg-white shadow-[0_1px_2px_rgba(32,59,94,0.05)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#138F83]/50 dark:border-white/[0.1] dark:bg-slate-950/60"
+      >
+        {title ? (
+          <p className="px-3 py-2 text-[12px] font-semibold uppercase tracking-wider text-slate-500 sm:px-4 dark:text-slate-400">
+            {title}
+          </p>
+        ) : null}
+        <table className={cn('w-full border-collapse text-left text-[12.5px] leading-relaxed sm:text-[13px]', minWidthClass)}>
+          {head ? (
+            <thead>
+              <tr>
+                {head.map((c, i) => (
+                  <th
+                    key={i}
+                    scope="col"
+                    className="border-b-2 border-[#138F83] bg-[#203B5E] px-3 py-2.5 text-[11.5px] font-semibold uppercase tracking-[0.04em] text-white sm:px-4 sm:py-3 sm:text-[12px]"
+                  >
+                    {c}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+          ) : null}
+          <tbody>
+            {rest.map((row, r) => (
+              <tr key={r} className={r % 2 ? 'bg-[#F5F8FC] dark:bg-white/[0.03]' : 'bg-white dark:bg-transparent'}>
+                {row.map((c, i) => (
+                  <td
+                    key={i}
+                    className="break-words border-b border-[#E4EAF0] px-3 py-2.5 align-top text-[#263445] last:border-b-0 sm:px-4 sm:py-3 dark:border-white/[0.08] dark:text-slate-200"
+                  >
+                    {c}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {cols >= 4 ? (
+        <p className="mt-1.5 text-[11px] text-slate-400 lg:hidden dark:text-slate-500">
+          Swipe the table sideways to see all columns.
         </p>
       ) : null}
-      <table className="w-full border-collapse text-left text-[13px] leading-relaxed">
-        {head ? (
-          <thead>
-            <tr>
-              {head.map((c, i) => (
-                <th key={i} scope="col" className="sticky top-0 border-b-2 border-[#138F83] bg-[#203B5E] px-4 py-3 font-semibold text-white uppercase tracking-[0.05em] text-[12px]">
-                  {c}
-                </th>
-              ))}
-            </tr>
-          </thead>
-        ) : null}
-        <tbody>
-          {rest.map((row, r) => (
-            <tr key={r} className={r % 2 ? 'bg-[#F5F8FC]' : 'bg-white'}>
-              {row.map((c, i) => (
-                <td key={i} className="border-b border-[#E4EAF0] px-4 py-3 align-top text-[#263445] last:border-b-0">
-                  {c}
-                </td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
     </div>
   );
 }
@@ -68,7 +95,7 @@ function ClinicalAlert({ kind, title, children }: { kind: 'info' | 'caution' | '
           {title ? (
             <p className={`font-bold text-[13px] ${v.titleColor}`}>{title}</p>
           ) : null}
-          <p className={`mt-1 text-[13.5px] leading-relaxed ${v.text}`}>{children}</p>
+          <p className={`mt-1 break-words text-[13.5px] leading-relaxed ${v.text}`}>{children}</p>
         </div>
       </div>
     </div>
@@ -79,19 +106,19 @@ function BlockView({ block }: { block: FinalBlock }) {
   switch (block.type) {
     case 'heading':
       return (
-        <h3 className="mt-6 mb-2 flex items-baseline gap-2 text-[15px] font-bold text-slate-900 dark:text-white border-b border-[#E4EAF0] pb-1.5 dark:border-white/[0.08]">
+        <h3 className="mt-6 mb-2 flex items-baseline gap-2 break-words text-[15px] font-bold text-slate-900 dark:text-white border-b border-[#E4EAF0] pb-1.5 dark:border-white/[0.08]">
           {block.text}
         </h3>
       );
     case 'subheading':
       return (
-        <h4 className="mt-4 mb-1.5 text-[14px] font-semibold text-slate-800 dark:text-slate-200">
+        <h4 className="mt-4 mb-1.5 break-words text-[14px] font-semibold text-slate-800 dark:text-slate-200">
           {block.text}
         </h4>
       );
     case 'paragraph':
       return (
-        <p className="mt-3 mb-3 text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
+        <p className="mt-3 mb-3 break-words text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
           {block.text}
         </p>
       );
@@ -99,7 +126,7 @@ function BlockView({ block }: { block: FinalBlock }) {
       return (
         <ul className="mt-3 mb-4 space-y-2 list-disc pl-6">
           {block.items.map((item, i) => (
-            <li key={i} className="text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
+            <li key={i} className="break-words text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
               {item}
             </li>
           ))}
@@ -109,7 +136,7 @@ function BlockView({ block }: { block: FinalBlock }) {
       return (
         <ol className="mt-3 mb-4 space-y-2 list-decimal pl-6">
           {block.items.map((item, i) => (
-            <li key={i} className="text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
+            <li key={i} className="break-words text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
               {item}
             </li>
           ))}
@@ -137,10 +164,9 @@ interface VisualConceptNotesProps {
 
 /**
  * The single canonical Visual Concept Notes view: the finalized clinical
- * text rendered as one continuous professional notes page, followed by the
- * module's pearls and examiner traps migrated from the legacy bundled
- * notes. Diagram/flowchart cards are intentionally not rendered (removed
- * 2026-12-26; definitions archived in archive/diagram-definitions-backup.json).
+ * text rendered as one continuous professional notes page with 11 sections.
+ * Section 11 renders curated, clean top-down management flowcharts (no raw
+ * ASCII), followed by the module's pearls and examiner traps.
  */
 export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) {
   const moduleNum = Number.parseInt(String(number), 10);
@@ -178,6 +204,8 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
   // pearls and examiner traps (text content of the legacy notes is superseded
   // by the canonical finalized text above; legacy SVG diagrams are no longer
   // rendered in the student-facing notes).
+  const flowcharts = MODULE_FLOWCHARTS[String(moduleNum).padStart(2, '0')] ?? [];
+
   const pearls = [...new Set(module.notes.flatMap((n) => [...(n.pearls ?? [])]))];
   const trapMap = new Map<string, { title: string; body?: string }>();
   for (const n of module.notes) {
@@ -219,8 +247,25 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
           <h2 className="mt-4 mb-3 flex items-baseline gap-2 text-[18px] font-bold text-slate-900 dark:text-white border-b border-[#203B5E] pb-2 dark:border-white/[0.12]">
             <span className={cn('text-teal-600 dark:text-teal-300')}>{sec.num}.</span> {sec.title}
           </h2>
-          {sec.blocks.length === 0 ? (
-            <p className="mt-2 text-[13px] text-slate-400">No content recorded under this heading in the finalized text.</p>
+          {sec.num === '11' ? (
+            <>
+              {flowcharts.length ? (
+                <div className="mt-4 space-y-6">
+                  {flowcharts.map((chart, i) => (
+                    <ModuleFlowchart key={chart.title} chart={chart} index={i} total={flowcharts.length} />
+                  ))}
+                </div>
+              ) : (
+                <p className="mt-2 text-[13.5px] text-slate-500 dark:text-slate-400">
+                  Not established in the reviewed sources.
+                </p>
+              )}
+            </>
+          ) : null}
+          {sec.blocks.length === 0 && !(sec.num === '11' && flowcharts.length) ? (
+            <p className="mt-2 text-[13.5px] text-slate-500 dark:text-slate-400">
+              Not established in the reviewed sources.
+            </p>
           ) : (
             sec.blocks.map((b, i) => <BlockView key={i} block={b} />)
           )}
