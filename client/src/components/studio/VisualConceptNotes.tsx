@@ -21,7 +21,7 @@ export function ClinicalTable({ rows, title }: { rows: string[][]; title?: strin
   const minWidthClass =
     cols >= 5 ? 'min-w-[820px]' : cols === 4 ? 'min-w-[720px]' : cols === 3 ? 'min-w-[580px]' : 'w-full';
   return (
-    <div className="mt-5">
+    <div className="my-3">
       <div
         data-clinical-table
         tabIndex={0}
@@ -67,7 +67,7 @@ export function ClinicalTable({ rows, title }: { rows: string[][]; title?: strin
         </table>
       </div>
       {cols >= 4 ? (
-        <p className="mt-1.5 text-[11px] text-slate-400 lg:hidden dark:text-slate-500">
+        <p className="mt-1 text-[11px] text-slate-400 lg:hidden dark:text-slate-500">
           Swipe the table sideways to see all columns.
         </p>
       ) : null}
@@ -86,16 +86,16 @@ function ClinicalAlert({ kind, title, children }: { kind: 'info' | 'caution' | '
   const v = variants[kind];
   const Icon = kind === 'red-flag' ? AlertCircle : kind === 'caution' ? ShieldAlert : kind === 'high-yield' ? BadgeCheck : Info;
   return (
-    <div className={`mt-4 rounded-xl border ${v.bg} ${v.border} p-4`}>
-      <div className="flex gap-3">
+    <div className={`my-3 rounded-xl border ${v.bg} ${v.border} p-3.5`}>
+      <div className="flex gap-2.5">
         <div className={`shrink-0 ${v.icon}`}>
-          <Icon className="h-4 w-4" aria-hidden="true" />
+          <Icon className="mt-0.5 h-4 w-4" aria-hidden="true" />
         </div>
         <div className="min-w-0">
           {title ? (
             <p className={`font-bold text-[13px] ${v.titleColor}`}>{title}</p>
           ) : null}
-          <p className={`mt-1 break-words text-[13.5px] leading-relaxed ${v.text}`}>{children}</p>
+          <p className={`${title ? 'mt-0.5' : ''} break-words text-[13.5px] leading-[1.6] ${v.text}`}>{children}</p>
         </div>
       </div>
     </div>
@@ -106,27 +106,27 @@ function BlockView({ block }: { block: FinalBlock }) {
   switch (block.type) {
     case 'heading':
       return (
-        <h3 className="mt-6 mb-2 flex items-baseline gap-2 break-words text-[15px] font-bold text-slate-900 dark:text-white border-b border-[#E4EAF0] pb-1.5 dark:border-white/[0.08]">
+        <h3 className="mt-4 mb-1.5 flex items-baseline gap-2 break-words border-b border-[#E4EAF0] pb-1 text-[15px] font-bold text-slate-900 dark:border-white/[0.08] dark:text-white">
           {block.text}
         </h3>
       );
     case 'subheading':
       return (
-        <h4 className="mt-4 mb-1.5 break-words text-[14px] font-semibold text-slate-800 dark:text-slate-200">
+        <h4 className="mt-3 mb-1 break-words text-[14px] font-semibold text-slate-800 dark:text-slate-200">
           {block.text}
         </h4>
       );
     case 'paragraph':
       return (
-        <p className="mt-3 mb-3 break-words text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
+        <p className="my-2 break-words text-[14px] leading-[1.6] text-[#263445] dark:text-slate-300">
           {block.text}
         </p>
       );
     case 'bullets':
       return (
-        <ul className="mt-3 mb-4 space-y-2 list-disc pl-6">
+        <ul className="my-2 list-disc space-y-1.5 pl-5">
           {block.items.map((item, i) => (
-            <li key={i} className="break-words text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
+            <li key={i} className="break-words text-[14px] leading-[1.6] text-[#263445] dark:text-slate-300">
               {item}
             </li>
           ))}
@@ -134,9 +134,9 @@ function BlockView({ block }: { block: FinalBlock }) {
       );
     case 'numbered':
       return (
-        <ol className="mt-3 mb-4 space-y-2 list-decimal pl-6">
+        <ol className="my-2 list-decimal space-y-1.5 pl-5">
           {block.items.map((item, i) => (
-            <li key={i} className="break-words text-[14px] leading-relaxed text-[#263445] dark:text-slate-300">
+            <li key={i} className="break-words text-[14px] leading-[1.6] text-[#263445] dark:text-slate-300">
               {item}
             </li>
           ))}
@@ -148,7 +148,7 @@ function BlockView({ block }: { block: FinalBlock }) {
       return <ClinicalAlert kind={block.kind ?? 'info'} title={block.title} children={block.text} />;
     case 'pre':
       return (
-        <pre className="mt-4 mb-4 overflow-x-auto rounded-xl border border-slate-900/[0.08] bg-slate-950/[0.03] p-3 font-mono text-[11px] leading-relaxed text-slate-700 dark:border-white/[0.1] dark:bg-black/30 dark:text-slate-300">
+        <pre className="my-3 overflow-x-auto rounded-xl border border-slate-900/[0.08] bg-slate-950/[0.03] p-3 font-mono text-[11px] leading-relaxed text-slate-700 dark:border-white/[0.1] dark:bg-black/30 dark:text-slate-300">
           {block.text}
         </pre>
       );
@@ -226,7 +226,7 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
   const traps = [...trapMap.values()];
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-3">
       {/* Section navigation */}
       <nav aria-label="Module sections" className="sticky top-2 z-20 -mx-1 overflow-x-auto px-1 pb-1">
         <div className="flex w-max gap-1.5 rounded-2xl border border-slate-900/[0.07] bg-white/90 p-1.5 shadow-sm backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/85">
@@ -254,26 +254,26 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
           className="scroll-mt-32 rounded-2xl border border-slate-900/[0.07] bg-white/85 p-4 shadow-sm backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/75 sm:p-5"
           aria-label={sec.heading}
         >
-          <h2 className="mt-4 mb-3 flex items-baseline gap-2 text-[18px] font-bold text-slate-900 dark:text-white border-b border-[#203B5E] pb-2 dark:border-white/[0.12]">
+          <h2 className="mt-1 mb-2.5 flex items-baseline gap-2 border-b border-[#203B5E] pb-1.5 text-[18px] font-bold text-slate-900 dark:border-white/[0.12] dark:text-white">
             <span className={cn('text-teal-600 dark:text-teal-300')}>{sec.num}.</span> {sec.title}
           </h2>
           {sec.num === '11' ? (
             <>
               {flowcharts.length ? (
-                <div className="mt-4 space-y-6">
+                <div className="mt-3 space-y-4">
                   {flowcharts.map((chart, i) => (
                     <ModuleFlowchart key={chart.title} chart={chart} index={i} total={flowcharts.length} />
                   ))}
                 </div>
               ) : (
-                <p className="mt-2 text-[13.5px] text-slate-500 dark:text-slate-400">
+                <p className="mt-1.5 text-[13.5px] text-slate-500 dark:text-slate-400">
                   Not established in the reviewed sources.
                 </p>
               )}
             </>
           ) : null}
           {sec.blocks.length === 0 && !(sec.num === '11' && flowcharts.length) ? (
-            <p className="mt-2 text-[13.5px] text-slate-500 dark:text-slate-400">
+            <p className="mt-1.5 text-[13.5px] text-slate-500 dark:text-slate-400">
               Not established in the reviewed sources.
             </p>
           ) : (
@@ -289,15 +289,15 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
           className="rounded-2xl border border-slate-900/[0.07] bg-white/85 p-4 shadow-sm backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/75 sm:p-5"
         >
           <h2 className="text-[17px] font-bold text-slate-900 dark:text-white">Golden rules &amp; examiner pearls</h2>
-          <p className="mt-1 text-[12.5px] text-slate-500 dark:text-slate-400">
+          <p className="mt-0.5 text-[12.5px] text-slate-500 dark:text-slate-400">
             High-yield rules and examiner traps migrated from the interactive concept vault for this module.
           </p>
           {pearls.length ? (
-            <div className="mt-5">
+            <div className="mt-4">
               <h3 className="text-[13px] font-bold tracking-wide text-slate-800 uppercase dark:text-slate-100">Golden rules</h3>
-              <ul className="mt-2 space-y-1.5">
+              <ul className="mt-1.5 space-y-1">
                 {pearls.map((p, i) => (
-                  <li key={i} className="flex gap-2 text-[13.5px] leading-relaxed text-slate-700 dark:text-slate-300">
+                  <li key={i} className="flex gap-2 text-[13.5px] leading-[1.6] text-slate-700 dark:text-slate-300">
                     <span aria-hidden="true" className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500" />
                     <span>{p}</span>
                   </li>
@@ -306,13 +306,13 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
             </div>
           ) : null}
           {traps.length ? (
-            <div className="mt-5">
+            <div className="mt-4">
               <h3 className="text-[13px] font-bold tracking-wide text-slate-800 uppercase dark:text-slate-100">Examiner traps</h3>
-              <div className="mt-2 grid gap-2.5 sm:grid-cols-2">
+              <div className="mt-1.5 grid gap-2 sm:grid-cols-2">
                 {traps.map((t, i) => (
                   <div key={i} className="rounded-xl border border-rose-500/25 bg-rose-500/[0.06] p-3">
                     <p className="text-[13px] font-bold text-rose-700 dark:text-rose-300">{t.title}</p>
-                    {t.body ? <p className="mt-1 text-[12.5px] leading-relaxed text-slate-700 dark:text-slate-300">{t.body}</p> : null}
+                    {t.body ? <p className="mt-0.5 text-[12.5px] leading-[1.6] text-slate-700 dark:text-slate-300">{t.body}</p> : null}
                   </div>
                 ))}
               </div>
