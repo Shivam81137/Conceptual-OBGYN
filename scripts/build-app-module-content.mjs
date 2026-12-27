@@ -1,5 +1,5 @@
 // Parses the finalized 11-section TXT library in FINAL_MODULES/ into structured
-// JSON consumed by the localhost app (client/public/final-modules/module-NN.json).
+// JSON bundled directly into the app (client/src/data/final-modules/module-NN.json).
 // Each module JSON carries the exact 11 sections as parsed blocks (headings,
 // paragraphs, bullets, tables, diagrams) plus a node/edge graph extracted from
 // every ASCII diagram so the UI can render real visual flowcharts (with the
@@ -12,7 +12,7 @@ import { join } from 'node:path';
 
 const root = process.cwd();
 const srcDir = join(root, 'FINAL_MODULES');
-const outDir = join(root, 'client', 'public', 'final-modules');
+const outDir = join(root, 'client', 'src', 'data', 'final-modules');
 mkdirSync(outDir, { recursive: true });
 
 const HEADINGS = [

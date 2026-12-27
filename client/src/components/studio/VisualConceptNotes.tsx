@@ -171,6 +171,7 @@ interface VisualConceptNotesProps {
 export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) {
   const moduleNum = Number.parseInt(String(number), 10);
   const [data, setData] = useState<FinalModule | null | undefined>(undefined);
+  const [reloadKey, setReloadKey] = useState(0);
   const roots = useRef(new Map<string, HTMLElement | null>());
 
   useEffect(() => {
@@ -182,20 +183,29 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
     return () => {
       alive = false;
     };
-  }, [moduleNum]);
+  }, [moduleNum, reloadKey]);
 
   if (data === undefined) {
     return (
       <div className="flex items-center gap-2 rounded-2xl border border-slate-900/[0.07] bg-white/80 p-5 text-sm text-slate-600 dark:border-white/[0.09] dark:bg-slate-950/70 dark:text-slate-300">
-        <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> Loading the finalized 11-point clinical text…
+        <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> Loading module notes…
       </div>
     );
   }
   if (!data) {
     return (
-      <div className="rounded-2xl border border-slate-900/[0.07] bg-white/80 p-5 text-sm text-slate-600 dark:border-white/[0.09] dark:bg-slate-950/70 dark:text-slate-300">
-        No finalized 11-point text is available for this module yet. The Visual Concept Notes tab remains the
-        curated interactive version.
+      <div
+        role="alert"
+        className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-900/[0.07] bg-white/80 p-5 text-sm text-slate-600 dark:border-white/[0.09] dark:bg-slate-950/70 dark:text-slate-300"
+      >
+        <p>Module notes could not be loaded. Check your connection and try again.</p>
+        <button
+          type="button"
+          onClick={() => setReloadKey((n) => n + 1)}
+          className="rounded-full border border-slate-900/[0.12] bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:border-slate-900/20 hover:text-slate-900 dark:border-white/[0.12] dark:bg-white/[0.06] dark:text-slate-200 dark:hover:bg-white/[0.1]"
+        >
+          Retry
+        </button>
       </div>
     );
   }
