@@ -22,14 +22,17 @@ export const STUDIO_TRACK_THEME: Record<TrackId, StudioTrackTheme> = {
     label: 'PG',
     title: 'Clinical Vault',
     eyebrow: 'PG',
-    subtitle: 'Congenital infections and placental insufficiency — serology, Doppler staging and delivery timing.',
-    gradient: 'from-indigo-600 to-rose-500',
-    gradientText: 'from-indigo-600 to-rose-500 dark:from-indigo-300 dark:to-rose-300',
-    tint: 'bg-indigo-500/[0.08]',
-    text: 'text-indigo-700 dark:text-indigo-300',
-    border: 'border-indigo-500/30',
-    ring: 'stroke-indigo-500',
-    dot: 'bg-indigo-500',
-    chart: '#4F46E5',
+    subtitle:
+      'Guideline-grade clinical revision — serology, Doppler staging, delivery timing and examiner traps, sequenced module by module.',
+    /* Deep ink-navy into indigo: a restrained, professional vault palette.
+       Brass accents are layered in the PG directory styles (index.css). */
+    gradient: 'from-indigo-950 via-indigo-900 to-indigo-700',
+    gradientText: 'from-indigo-950 to-indigo-700 dark:from-indigo-100 dark:to-indigo-300',
+    tint: 'bg-indigo-500/[0.07]',
+    text: 'text-indigo-900 dark:text-indigo-200',
+    border: 'border-indigo-900/20 dark:border-indigo-300/25',
+    ring: 'stroke-indigo-800 dark:stroke-indigo-300',
+    dot: 'bg-indigo-800 dark:bg-indigo-300',
+    chart: '#312E81',
   },
 };

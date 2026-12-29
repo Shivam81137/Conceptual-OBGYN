@@ -37,7 +37,7 @@ const ORBS: readonly OrbSpec[] = [
   {
     key: 'google-blue',
     color: '#B9D2FF',
-    className: '-left-[14%] -top-[28%] h-[68vmax] w-[68vmax] blur-[110px] opacity-95 dark:opacity-[0.3]',
+    className: '-left-[14%] -top-[28%] h-[68vmax] w-[68vmax] blur-[72px] opacity-80 dark:opacity-[0.3]',
     ampX: 64,
     ampY: 42,
     phase: 0,
@@ -46,7 +46,7 @@ const ORBS: readonly OrbSpec[] = [
   {
     key: 'google-teal',
     color: '#A7DFD6',
-    className: 'right-[-16%] top-[-2%] h-[60vmax] w-[60vmax] blur-[115px] opacity-90 dark:opacity-[0.26]',
+    className: 'right-[-16%] top-[-2%] h-[60vmax] w-[60vmax] blur-[76px] opacity-75 dark:opacity-[0.26]',
     ampX: 54,
     ampY: 58,
     phase: 2.1,
@@ -55,7 +55,7 @@ const ORBS: readonly OrbSpec[] = [
   {
     key: 'soft-rose',
     color: '#F4D3E2',
-    className: 'right-[4%] bottom-[-30%] h-[54vmax] w-[54vmax] blur-[120px] opacity-80 dark:opacity-[0.2]',
+    className: 'right-[4%] bottom-[-30%] h-[54vmax] w-[54vmax] blur-[80px] opacity-65 dark:opacity-[0.2]',
     ampX: 46,
     ampY: 52,
     phase: 3.1,
@@ -64,7 +64,7 @@ const ORBS: readonly OrbSpec[] = [
   {
     key: 'google-green',
     color: '#D4EAC4',
-    className: 'bottom-[-30%] left-[8%] h-[62vmax] w-[62vmax] blur-[120px] opacity-85 dark:opacity-[0.24]',
+    className: 'bottom-[-30%] left-[8%] h-[62vmax] w-[62vmax] blur-[80px] opacity-70 dark:opacity-[0.24]',
     ampX: 72,
     ampY: 40,
     phase: 4.2,
@@ -85,7 +85,7 @@ function AuroraOrb({ spec, parallaxX, parallaxY, reduceMotion }: AuroraOrbProps)
   const omega = (2 * Math.PI) / LOOP_SECONDS;
 
   useAnimationFrame((time) => {
-    if (reduceMotion) return;
+    if (reduceMotion || document.hidden) return;
     const t = time / 1000;
     /* Figure-8: x oscillates at ω, y at 2ω. */
     x.set(Math.sin(omega * t + spec.phase) * spec.ampX - parallaxX.get() * spec.depth);
@@ -95,7 +95,7 @@ function AuroraOrb({ spec, parallaxX, parallaxY, reduceMotion }: AuroraOrbProps)
   return (
     <motion.div
       aria-hidden="true"
-      className={cn('absolute rounded-full will-change-transform', spec.className)}
+      className={cn('absolute rounded-full', spec.className)}
       style={{
         x,
         y,
@@ -113,7 +113,8 @@ export function AuroraGlassCanvas(): JSX.Element {
   const parallaxY = useSpring(targetY, { stiffness: 46, damping: 18, mass: 0.7 });
 
   useEffect(() => {
-    if (reduceMotion) return undefined;
+    /* Parallax is a fine-pointer nicety; touch scrolling must never pay for it. */
+    if (reduceMotion || !window.matchMedia('(pointer: fine)').matches) return undefined;
     const onPointerMove = (event: PointerEvent): void => {
       const nx = (event.clientX / window.innerWidth - 0.5) * 2;
       const ny = (event.clientY / window.innerHeight - 0.5) * 2;

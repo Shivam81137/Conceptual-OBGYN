@@ -7,7 +7,7 @@
  * genuinely exam-worthy, fully structured answer.
  *
  * Content rules mirror the system instruction: depth is split by track (UG =
- * NCERT + Dutta core; PG = Williams/Shaw + FOGSI/RCOG/ACOG/FIGO), sections are
+ * MBBS foundations + Dutta core; PG = Williams/Shaw + FOGSI/RCOG/ACOG/FIGO), sections are
  * 🎯 pearl / 🧠 core / ⚡ trap, and every number that examiners love is bolded.
  */
 
@@ -333,7 +333,7 @@ const CORE_OBGYN_TOPICS: readonly ObgynTopic[] = [
       PG: ['Action line crossed — augmentation vs caesarean: how do you decide?', 'Differentiate uterine inertia from obstruction at the bedside', 'WHO simplified partograph — what changed and why?'],
     },
     sourceTag: {
-      UG: 'Synthesized for UG • NCERT + Dutta aligned',
+      UG: 'Synthesized for UG • MBBS foundations + Dutta aligned',
       PG: 'Synthesized for PG • Williams 26e & WHO Labour Care Guide aligned',
     },
   },
@@ -359,7 +359,7 @@ const CORE_OBGYN_TOPICS: readonly ObgynTopic[] = [
       PG: ['Preeclampsia with severe features at 33 weeks — stabilise or deliver?', 'Aspirin prophylaxis: who, when, what dose?', 'HELLP vs severe preeclampsia — does the difference change management?'],
     },
     sourceTag: {
-      UG: 'Synthesized for UG • NCERT + Dutta aligned',
+      UG: 'Synthesized for UG • MBBS foundations + Dutta aligned',
       PG: 'Synthesized for PG • Williams 26e, RCOG GTG 21 & FOGSI aligned',
     },
   },
@@ -463,7 +463,7 @@ const CORE_OBGYN_TOPICS: readonly ObgynTopic[] = [
       PG: ['Anovulatory AUB — why does unopposed oestrogen cause hyperplasia?', 'Progesterone challenge test — what does a bleed prove?', 'Short cycles: follicular or luteal problem?'],
     },
     sourceTag: {
-      UG: 'Synthesized for UG • NCERT XI Human Reproduction aligned',
+      UG: 'Synthesized for UG • MBBS physiology + Dutta aligned',
       PG: 'Synthesized for PG • Williams 26e neuroendocrinology & Shaw 18e aligned',
     },
   },
@@ -495,15 +495,34 @@ export const detectObgynTopic = (haystack: string): ObgynTopic | null => {
      not the acute PPH management topic. Let module retrieval own that query. */
   const preventionQuery = /\bprevent(?:ion|ing)?\s+(?:of\s+)?(?:pph|postpartum h)|\b(?:pph|postpartum h)\s+prevention\b/.test(text);
 
+  /* Negative-context guards: shared vocabulary must not hijack a question
+     that belongs to another topic/subject.
+     - The FIGO vault topic is endometrial staging. "FIGO staging of cervical
+       (or ovarian/vulvar/vaginal) cancer" is a different staging system and
+       must not be answered with endometrial substages.
+     - Brachial plexus / Erb palsy without a delivery context is anatomy,
+       not shoulder dystocia. */
+  const nonEndometrialFigoSite =
+    /\b(?:cervical|cervix|ovarian|ovary|vulvar|vulva|vaginal|vagina|gestational trophoblastic)\b/.test(text) &&
+    !/endometri|corpus uteri/.test(text);
+  const brachialAnatomyContext =
+    /(?:brachial plexus|erb'?s? palsy)/.test(text) &&
+    !/(?:shoulder dystocia|dystocia|delivery|birth|labou?r|newborn|neonatal|obstetric)/.test(text);
+
   for (const topic of OBGYN_TOPICS) {
     if (topic.id === 'pph' && preventionQuery) continue;
+    if (topic.id === 'figo' && nonEndometrialFigoSite) continue;
+    if (topic.id === 'shoulder' && brachialAnatomyContext) continue;
     let score = 0;
     topic.matchers.forEach((matcher, index) => {
       if (!matches(text, matcher)) return;
       /* The first matcher is the topic's identity term (e.g. "pcos"); it must
-         outrank generic symptom words such as "ovulation" or "menstrual". */
+         outrank generic symptom words such as "ovulation" or "menstrual".
+         Short acronym matchers ("mgso4", "hellp", "gdm") are distinctive
+         topics in their own right, so they score like a long phrase. */
       if (index === 0) score += 5;
-      else score += matcher.length >= 8 ? 2 : 1;
+      else if (matcher.length >= 8 || (matcher.length <= 5 && !matcher.includes(' '))) score += 2;
+      else score += 1;
     });
     if (score > bestScore) {
       best = topic;
@@ -511,7 +530,11 @@ export const detectObgynTopic = (haystack: string): ObgynTopic | null => {
     }
   }
 
-  return best;
+  /* Relevance threshold: a lone weak generic matcher (score 1, e.g. the
+     word "atonic" with no other signal) must not claim the question for a
+     vault topic. Identity terms, acronyms, distinctive phrases and any
+     corroborating pair all clear this bar. */
+  return bestScore >= 2 ? best : null;
 };
 
 export const OBGYN_VAULT_LABELS: readonly string[] = OBGYN_TOPICS.map((topic) => topic.label);
@@ -546,10 +569,10 @@ ${vaultList}
 
 ${SECTION_TRAP}
 
-- Flip the track toggle and ask again to compare NCERT depth against Williams depth — same facts, different altitude.
+- Flip the track toggle and ask again to compare MBBS foundation depth against Williams depth — same facts, different altitude.
 - Convert whatever you already know into **three viva questions** before reading further; patches stick only where questions are asked first.
 
-*Track in focus: ${track === 'UG' ? 'UG - NCERT + core concepts' : 'PG - Williams, Shaw & guidelines'}.*`;
+*Track in focus: ${track === 'UG' ? 'UG - MBBS foundations + core concepts' : 'PG - Williams, Shaw & guidelines'}.*`;
 };
 
 /* =====================================================================

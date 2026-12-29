@@ -81,6 +81,12 @@ const envSchema = z.object({
     .transform((value) => value === '1' || value === 'true'),
   POLLINATIONS_MODEL: z.string().default('openai-fast'),
   POLLINATIONS_TIMEOUT_MS: z.coerce.number().int().min(1000).max(120_000).default(25_000),
+
+  /* Overall budget for the whole live-provider chain. The worst-case chain
+     (60+30+30+30+25s) outlives the client's ~90s request timeout, so the
+     service stops starting new providers once this deadline passes and
+     serves the curated/honest fallback instead. */
+  AI_PROVIDER_DEADLINE_MS: z.coerce.number().int().min(5_000).max(120_000).default(75_000),
 });
 
 const parsed = envSchema.safeParse(process.env);

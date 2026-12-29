@@ -20,7 +20,7 @@ Conceptual OBGYN is a distraction-free, keyboard-first revision surface for medi
 |---------|-------------|
 | **Landing (`/`)** | Glass bento workspace: capsule navbar, editorial header, two rich track portals (UG · PG), and three revision utilities — Daily Pearl (crossfade cycle), Visual Atlas (fan-out thumbnails), Revision Engine (7-day rhythm + offline pulse). Keyboard shortcuts: `1`/`2` spotlight a portal, `⌘K` opens quick recall. |
 | **Revision Studio (`/track/ug`, `/track/pg`)** | Three-pane glass workspace: searchable module navigator with completion rings and `🔥 High Yield` weightage; center canvas with Visual Concept Notes (causal flows, comparison tables, examiner traps), Active Recall Flashcards (3D flip, Again / Good / Easy), and — on UG modules — an Interactive Clinical Simulator (menstrual-cycle scrubber, partograph); a 3-question MCQ rail with instant feedback and an **Ask AI Why →** hand-off. |
-| **AI Studio** | Free OBGYN AI assistant + PDF/TXT summariser. Answers stream back as rich markdown (comparison tables, bold dosages) with a High-Yield Exam Pearl banner, follow-up chips, and one-tap **Save to Quick Recall (⌘K)**. Provider chain with curated-vault fallback — always answers. |
+| **Clinical AI Studio** | Medical-education AI assistant for MBBS, NEET-PG, INI-CET and MD/MS students across all subjects, specialised in OB-GYN via the 40-module library. Ask a doubt, summarise PDF/TXT notes, generate flashcards or MCQs, with UG/PG depth modes and conversation follow-ups. Rich markdown answers (comparison tables, bold dosages) with a High-Yield Exam Pearl, follow-up chips, source/grounding labels and one-tap **Save to Quick Recall (⌘K)**. Provider chain with curated OB-GYN vault fallback; when no live model is reachable, general-medicine questions get an honest unavailable notice rather than a fabricated answer. See `CLINICAL_AI_MEDICAL_EDUCATION_AUDIT.md`. |
 | **PWA shell** | Workbox service worker, runtime caching, `navigateFallback: /index.html` for deep links offline, auto-generated icons, install prompt. |
 | **Intelligence API** | Controller → service → repository layering, zod-validated contracts, SM-2 spaced repetition, RAG summarisation scaffolding (pluggable embedder + vector store, MMR summariser). |
 
@@ -159,7 +159,7 @@ Edits are stored as overrides and merged over the bundled modules. This version 
 | `GEMINI_API_KEY` / `GEMINI_MODEL` / `GEMINI_TIMEOUT_MS` | — / `gemini-3.8-flash` / `30000` | Lead provider for AI Studio |
 | `GROQ_API_KEY` / `GROQ_MODEL` / `GROQ_TIMEOUT_MS` | — / `openai/gpt-oss-120b` / `30000` | Groq GPT-OSS hop |
 | `OPENROUTER_API_KEY` / `OPENROUTER_MODEL` / `OPENROUTER_TIMEOUT_MS` | — / `google/gemma-4-31b-it:free` / `30000` | Open-source aggregator hop |
-| `POLLINATIONS_ENABLED` / `POLLINATIONS_MODEL` / `POLLINATIONS_TIMEOUT_MS` | `1` / `openai-fast` / `55000` | Keyless open-source text hop |
+| `POLLINATIONS_ENABLED` / `POLLINATIONS_MODEL` / `POLLINATIONS_TIMEOUT_MS` | `1` / `openai-fast` / `25000` | Keyless open-source text hop |
 
 Every AI hop is optional — a missing or failing provider is parked by a circuit breaker and the next one answers, ending at the curated clinical vault. `POST /ai/obgyn-assist` always responds.
 
@@ -176,7 +176,7 @@ Every AI hop is optional — a missing or failing provider is parked by a circui
 | `GET` | `/revision/modules` | Paginated revision vault filtered by track / difficulty / image-based |
 | `POST` | `/revision/reviews` | Record a review, returns the updated SM-2 schedule |
 | `POST` | `/ai/summarise` | RAG pipeline: retrieve → rank (MMR) → summarise with provenance |
-| `POST` | `/ai/obgyn-assist` | OBGYN AI Studio: clinical Q&A + PDF/TXT summarisation |
+| `POST` | `/ai/obgyn-assist` | Clinical AI Studio: medical Q&A (all subjects, OB-GYN grounded), PDF/TXT summarisation, flashcards, MCQs, conversation history |
 | `GET` | `/ai/obgyn-assist/status` | Provider + vault capabilities for the studio card |
 | `GET` | `/ai/search` | Semantic-ish search over the indexed corpus |
 | `GET` | `/health` | Service + database status (root, outside the prefix) |

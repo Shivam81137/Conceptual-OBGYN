@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Check, Layers3, RotateCcw, Sparkles, Zap } from 'lucide-react';
 import { useStudioStore } from '@/store/useStudioStore';
 import { useEditor } from '@/components/studio/editor/EditorContext';
+import { usePrefersReducedMotion } from '@/hooks/useEnvironment';
 import { FlashcardEditorList } from '@/components/studio/editor/FlashcardEditorList';
 import { cn } from '@/lib/utils';
 import type { FlashcardRating, StudioModule, StudioTrackTheme } from '@/data/studio';
@@ -58,6 +59,7 @@ export function FlashcardDeck({ module, theme }: FlashcardDeckProps): JSX.Elemen
   const rateCard = useStudioStore((state) => state.rateCard);
   const resetCards = useStudioStore((state) => state.resetCards);
   const editor = useEditor();
+  const reduceMotion = usePrefersReducedMotion();
 
   const cards = module.flashcards;
   const card = cards[Math.min(index, cards.length - 1)];
@@ -135,12 +137,21 @@ export function FlashcardDeck({ module, theme }: FlashcardDeckProps): JSX.Elemen
                 }}
                 aria-label={`Go to card ${cardIndex + 1}${rating ? `, rated ${rating}` : ''}`}
                 aria-current={isCurrent ? 'true' : undefined}
-                className={cn(
-                  'h-1.5 rounded-full transition-all duration-200',
-                  isCurrent ? 'w-5' : 'w-1.5',
-                  rating ? RATING_DOT[rating] : isCurrent ? 'bg-slate-400 dark:bg-slate-500' : 'bg-slate-900/15 dark:bg-white/15',
-                )}
-              />
+                className="group/dot grid h-6 min-w-6 place-items-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600/50"
+              >
+                <span
+                  aria-hidden="true"
+                  className={cn(
+                    'h-1.5 rounded-full transition-[width,background-color] duration-200 motion-reduce:transition-none',
+                    isCurrent ? 'w-5' : 'w-1.5 group-hover/dot:w-2.5',
+                    rating
+                      ? RATING_DOT[rating]
+                      : isCurrent
+                        ? 'bg-slate-500 dark:bg-slate-400'
+                        : 'bg-slate-900/20 dark:bg-white/20',
+                  )}
+                />
+              </button>
             );
           })}
         </div>
@@ -153,9 +164,9 @@ export function FlashcardDeck({ module, theme }: FlashcardDeckProps): JSX.Elemen
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={card.id}
-            initial={{ opacity: 0, x: 24, scale: 0.98 }}
+            initial={reduceMotion ? false : { opacity: 0, x: 24, scale: 0.98 }}
             animate={{ opacity: 1, x: 0, scale: 1 }}
-            exit={{ opacity: 0, x: -24, scale: 0.98 }}
+            exit={reduceMotion ? { opacity: 0 } : { opacity: 0, x: -24, scale: 0.98 }}
             transition={{ type: 'spring', stiffness: 320, damping: 30 }}
           >
             <motion.button
@@ -164,13 +175,13 @@ export function FlashcardDeck({ module, theme }: FlashcardDeckProps): JSX.Elemen
               aria-pressed={flipped}
               aria-label={flipped ? 'Hide answer' : 'Reveal answer'}
               animate={{ rotateY: flipped ? 180 : 0 }}
-              transition={{ type: 'spring', stiffness: 230, damping: 21 }}
+              transition={reduceMotion ? { duration: 0 } : { type: 'spring', stiffness: 230, damping: 21 }}
               style={{ transformStyle: 'preserve-3d' }}
-              className="relative block h-[232px] w-full cursor-pointer select-none rounded-2xl text-left focus-visible:outline-none"
+              className="relative block h-[232px] w-full cursor-pointer select-none rounded-2xl text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600/60 focus-visible:ring-offset-2 focus-visible:ring-offset-transparent"
             >
               {/* Front */}
               <div
-                className="absolute inset-0 flex flex-col overflow-hidden rounded-2xl border border-white/80 bg-white/70 p-4 shadow-[0_18px_40px_-24px_rgba(15,23,42,0.5)] backdrop-blur-xl dark:border-white/[0.12] dark:bg-white/[0.07]"
+                className="absolute inset-0 flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_18px_40px_-24px_rgba(15,23,42,0.45)] dark:border-white/[0.12] dark:bg-slate-900"
                 style={{ backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}
               >
                 <span className={cn('absolute inset-x-0 top-0 h-1 bg-gradient-to-r', theme.gradient)} aria-hidden="true" />

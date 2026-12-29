@@ -1,25 +1,30 @@
-import { useEffect, useId, useMemo, useRef, useState } from 'react';
-import type { ChangeEvent, DragEvent, FocusEvent, KeyboardEvent, ReactNode } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
+import type { ChangeEvent, DragEvent, KeyboardEvent, ReactNode } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
+  AlertTriangle,
   ArrowUp,
   ArrowUpRight,
-  CornerDownLeft,
   Bookmark,
   BookmarkCheck,
   BookOpen,
   Check,
+  ChevronDown,
   Copy,
+  CornerDownLeft,
   FileText,
   FileUp,
   GraduationCap,
   Library,
+  ListChecks,
   Loader2,
   MessageCircle,
   Paperclip,
+  Plus,
   RotateCcw,
   ShieldCheck,
   Sparkles,
+  Square,
   Stethoscope,
   WifiOff,
   X,
@@ -29,9 +34,14 @@ import {
 import { useAppStore } from '@/store/useAppStore';
 import { useRecallStore, type SavedPearl } from '@/store/useRecallStore';
 import { usePrefersReducedMotion } from '@/hooks/useEnvironment';
-import { EASE_OUT_EXPO } from '@/lib/motion';
 import { cn } from '@/lib/utils';
-import { requestObgynAssist, type ObgynAssistEngine, type ObgynAssistPayload } from '@/api/obgynAssist';
+import {
+  requestObgynAssist,
+  toObgynAssistMode,
+  truncateHistoryForRequest,
+  type ObgynAssistHistoryTurn,
+  type ObgynAssistPayload,
+} from '@/api/obgynAssist';
 import { StudioMarkdown } from '@/components/landing/StudioMarkdown';
 import {
   resolveStudioAnswer,
@@ -64,7 +74,7 @@ const STUDIO_MODES: readonly ModeConfig[] = [
     label: 'Ask a doubt',
     mobileLabel: 'Ask',
     icon: MessageCircle,
-    placeholder: 'Ask a clinical question — e.g. “MgSO4 regimen in eclampsia”',
+    placeholder: 'Ask a medical question — e.g. “MgSO4 regimen in eclampsia” or “Explain the cardiac cycle”',
     submitLabel: 'Ask',
   },
   {
@@ -72,7 +82,7 @@ const STUDIO_MODES: readonly ModeConfig[] = [
     label: 'Summarise PDF / notes',
     mobileLabel: 'Summarise',
     icon: FileText,
-    placeholder: 'Attach a lecture PDF or paste your notes to get the high-yield summary',
+    placeholder: 'Attach a lecture PDF or .txt notes, then ask for the high-yield summary',
     submitLabel: 'Summarise',
   },
   {
@@ -81,7 +91,15 @@ const STUDIO_MODES: readonly ModeConfig[] = [
     mobileLabel: 'Flashcards',
     icon: Zap,
     placeholder: 'Enter a topic — e.g. “Postpartum haemorrhage” — to get exam-ready flashcards',
-    submitLabel: 'Generate',
+    submitLabel: 'Generate flashcards',
+  },
+  {
+    id: 'mcq',
+    label: 'MCQs',
+    mobileLabel: 'MCQs',
+    icon: ListChecks,
+    placeholder: 'Topic for MCQs — e.g. 10 NEET-PG MCQs on preeclampsia',
+    submitLabel: 'Generate MCQs',
   },
 ];
 
@@ -90,10 +108,16 @@ const MAX_QUERY_CHARS = 2000;
 
 const TRACK_OPTIONS: readonly { id: StudioTrack; label: string; hint: string }[] = [
   { id: 'NEET_UG', label: 'UG', hint: 'MBBS depth' },
-  { id: 'NEET_PG', label: 'PG', hint: 'NEET-PG depth' },
+  { id: 'NEET_PG', label: 'PG', hint: 'NEET-PG / PG depth' },
 ];
 
-/** Browser connectivity — drives the "Offline · curated vault" status. */
+const DISCLAIMER =
+  'For exam revision only — AI can make mistakes. Verify every dose, cut-off and guideline against the current primary source before clinical use. In an emergency, seek urgent medical care.';
+
+const FOCUS_RING =
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b08d4f]/70 focus-visible:ring-offset-1 dark:focus-visible:ring-offset-[#141b34]';
+
+/** Browser connectivity — drives the online / offline-vault status chip. */
 function useOnline(): boolean {
   const [online, setOnline] = useState(() => (typeof navigator === 'undefined' ? true : navigator.onLine));
   useEffect(() => {
@@ -109,51 +133,37 @@ function useOnline(): boolean {
 }
 
 const ATTACHMENT_BADGES: Record<AttachmentKind, { label: string; className: string }> = {
-  pdf: { label: 'PDF', className: 'bg-gradient-to-br from-rose-500 to-red-600' },
-  image: { label: 'IMG', className: 'bg-gradient-to-br from-sky-500 to-indigo-600' },
-  text: { label: 'TXT', className: 'bg-gradient-to-br from-teal-500 to-emerald-600' },
+  pdf: { label: 'PDF', className: 'bg-[#7f1d2d]' },
+  image: { label: 'IMG', className: 'bg-[#2e3a63]' },
+  text: { label: 'TXT', className: 'bg-[#14532d]' },
 };
 
-/** Client mode → server mode mapping for POST /ai/obgyn-assist. */
-const MODE_TO_API: Record<AiStudioMode, 'ask' | 'summarize_pdf' | 'flashcards'> = {
-  ask: 'ask',
-  summarize: 'summarize_pdf',
-  flashcards: 'flashcards',
+/** Human label for whichever engine answered — one neutral style for all. */
+const ENGINE_LABELS: Record<string, string> = {
+  omniroute: 'OmniRoute',
+  gemini: 'Gemini',
+  openrouter: 'OpenRouter',
+  groq: 'Groq',
+  pollinations: 'Open-source model',
+  curated: 'Curated vault',
 };
+const engineLabelFor = (engine: string): string => ENGINE_LABELS[engine] ?? engine;
 
-/** Live-engine badge per provider the chain can answer from. */
-const ENGINE_BADGES: Record<ObgynAssistEngine, { label: string; className: string }> = {
-  omniroute: {
-    label: 'OmniRoute',
-    className: 'border-fuchsia-400/30 bg-fuchsia-500/[0.08] text-fuchsia-600 dark:border-fuchsia-300/25 dark:bg-fuchsia-400/10 dark:text-fuchsia-300',
-  },
-  gemini: {
-    label: 'Gemini',
-    className: 'border-[#1A73E8]/25 bg-[#1A73E8]/[0.07] text-[#1A73E8] dark:border-[#8AB4F8]/25 dark:bg-[#8AB4F8]/10 dark:text-[#8AB4F8]',
-  },
-  openrouter: {
-    label: 'OpenRouter',
-    className: 'border-violet-400/30 bg-violet-500/[0.08] text-violet-600 dark:border-violet-300/25 dark:bg-violet-400/10 dark:text-violet-300',
-  },
-  groq: {
-    label: 'Groq · GPT-OSS',
-    className: 'border-amber-400/30 bg-amber-500/[0.08] text-amber-600 dark:border-amber-300/25 dark:bg-amber-400/10 dark:text-amber-300',
-  },
-  pollinations: {
-    label: 'Open-Source AI',
-    className: 'border-teal-400/30 bg-teal-500/[0.08] text-teal-600 dark:border-teal-300/25 dark:bg-teal-400/10 dark:text-teal-300',
-  },
-  curated: {
-    label: 'Curated Vault',
-    className: 'border-slate-300/60 bg-slate-500/[0.06] text-slate-500 dark:border-white/15 dark:bg-white/[0.05] dark:text-slate-400',
-  },
-};
-
-/** What the drawer is currently showing. */
+/** What one assistant turn is showing. */
 type StudioResult =
   | { source: 'api'; payload: ObgynAssistPayload }
   | { source: 'local'; answer: StudioAnswer; /** Why the live engine was not used (shown to the student). */ fallbackReason?: string }
-  | { source: 'recall'; pearl: SavedPearl };
+  | { source: 'recall'; pearl: SavedPearl }
+  | { source: 'error'; message: string };
+
+interface ConversationTurn {
+  id: number;
+  request: StudioQuery;
+  /** Document sent with this turn, kept only so Retry can resend it. */
+  file: File | null;
+  /** Null while the answer is being prepared. */
+  result: StudioResult | null;
+}
 
 /* ---------------------------------------------------------------- helpers */
 
@@ -176,7 +186,6 @@ const formatSavedAt = (iso: string): string => {
   return new Date(parsed).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
 };
 
-/** Wall-clock stamp for a live answer, shown in the provenance row. */
 const formatGeneratedAt = (iso: string): string => {
   const parsed = Date.parse(iso);
   if (Number.isNaN(parsed)) return 'just now';
@@ -207,11 +216,34 @@ async function copyText(text: string): Promise<boolean> {
   }
 }
 
-const trackLabelFor = (track: StudioTrack): string =>
-  track === 'NEET_UG' ? 'UG · NCERT + Core' : 'PG · Williams + Shaw';
+/** Depth label for a track, from the request or from response meta. */
+const trackDepthLabel = (track: StudioTrack | 'UG' | 'PG'): string =>
+  track === 'NEET_UG' || track === 'UG' ? 'UG · MBBS depth' : 'PG · NEET-PG / PG depth';
 
 const modeLabelFor = (mode: AiStudioMode): string =>
-  STUDIO_MODES.find((entry) => entry.id === mode)?.label ?? 'Ask Clinical Doubt';
+  STUDIO_MODES.find((entry) => entry.id === mode)?.label ?? 'Ask a doubt';
+
+/** Human grounding label for the provenance chip. */
+const groundingLabelFor = (payload: ObgynAssistPayload): string => {
+  switch (payload.meta.grounding) {
+    case 'module':
+      return 'Grounded in OB-GYN module';
+    case 'vault':
+      return 'Curated vault (offline)';
+    case 'document':
+      return 'From your document';
+    case 'live-grounded':
+      return 'Live model · grounded';
+    case 'live-ungrounded':
+      return 'Live model';
+    case 'general':
+      return 'General reply';
+    case 'uncovered':
+      return 'Live model unavailable';
+    default:
+      return payload.meta.engine === 'curated' ? 'Curated vault (offline)' : 'Live model';
+  }
+};
 
 /** Attachment-only requests still need a prompt for the API. */
 const buildApiPrompt = (request: StudioQuery): string => {
@@ -220,16 +252,17 @@ const buildApiPrompt = (request: StudioQuery): string => {
   if (request.mode === 'flashcards') {
     return name ? `Generate rapid-fire flashcards from "${name}".` : 'Generate rapid-fire flashcards from the attached notes.';
   }
+  if (request.mode === 'mcq') {
+    return name ? `Generate MCQs with explanations from "${name}".` : 'Generate MCQs with explanations from the attached notes.';
+  }
   return name ? `Summarize the attached document "${name}".` : 'Summarize the attached document.';
 };
 
 const answerToPlainText = (request: StudioQuery, answer: StudioAnswer): string => {
-  const lines: string[] = [`Conceptual OBGYN · ${trackLabelFor(request.track)} · ${modeLabelFor(request.mode)}`];
-
+  const lines: string[] = [`Clinical AI Studio · ${trackDepthLabel(request.track)} · ${modeLabelFor(request.mode)}`];
   if (request.query) lines.push(`Q: ${request.query}`);
   if (request.attachment) lines.push(`Source: ${request.attachment.name}`);
-  lines.push('', `🎯 High-Yield NEET Pearl: ${answer.pearl}`, '');
-
+  lines.push('', `High-Yield Pearl: ${answer.pearl}`, '');
   for (const block of answer.blocks) {
     lines.push(`— ${block.title} —`);
     switch (block.kind) {
@@ -249,15 +282,14 @@ const answerToPlainText = (request: StudioQuery, answer: StudioAnswer): string =
     }
     lines.push('');
   }
-
-  lines.push(`Sources: ${answer.sources.join(' · ')}`);
+  lines.push(`Sources: ${answer.sources.join(' · ')}`, '', DISCLAIMER);
   return lines.join('\n');
 };
 
 /**
- * Live answers often repeat the pearl as a 🎯 block before the core section,
- * but the card already shows it in the banner. Drop the repeat so nothing is
- * read twice — the core concept stays untouched.
+ * Live answers often repeat the pearl as a block before the core section, but
+ * the card already shows it in the banner. Drop the repeat so nothing is read
+ * twice — the core concept stays untouched.
  */
 const stripRepeatedPearl = (markdown: string): string => {
   const match = markdown.match(/(\*\*)?(🧠|Core Clinical Concept)/);
@@ -268,70 +300,110 @@ const stripRepeatedPearl = (markdown: string): string => {
 };
 
 const apiPayloadToPlainText = (request: StudioQuery, payload: ObgynAssistPayload): string => {
-  const lines: string[] = [`Conceptual OBGYN · ${trackLabelFor(request.track)} · ${modeLabelFor(request.mode)}`];
+  const lines: string[] = [
+    `Clinical AI Studio · ${payload.meta.subject ? `${payload.meta.subject} · ` : ''}${trackDepthLabel(payload.meta.track)} · ${modeLabelFor(request.mode)}`,
+  ];
   if (request.query) lines.push(`Q: ${request.query}`);
   if (payload.meta.document) lines.push(`Source: ${payload.meta.document.name}`);
-  lines.push('', `🎯 High-Yield Exam Pearl: ${payload.highYieldPearl}`, '', stripRepeatedPearl(payload.answer), '');
+  if (payload.highYieldPearl.trim().length > 0) lines.push('', `High-Yield Pearl: ${payload.highYieldPearl}`);
+  lines.push('', stripRepeatedPearl(payload.answer), '');
   lines.push(`Sources: ${payload.sourceTag}`);
   if (payload.references.length > 0) {
     lines.push('References:');
     payload.references.forEach((reference) => lines.push(`• ${reference}`));
   }
+  lines.push('', DISCLAIMER);
   lines.push(
-    '',
-    'AI-generated for UG / PG revision - verify every dose, cut-off and guideline against the current primary source before clinical use.',
+    `Generated by: ${engineLabelFor(payload.meta.engine)}${payload.meta.model ? ` (${payload.meta.model})` : ''} · ${groundingLabelFor(payload)}`,
   );
-  const engine = ENGINE_BADGES[payload.meta.engine].label;
-  lines.push(`Generated by: ${engine}${payload.meta.model ? ` (${payload.meta.model})` : ''}`);
   return lines.join('\n');
 };
 
 const recallPearlToPlainText = (pearl: SavedPearl): string => {
-  const lines: string[] = [`Conceptual OBGYN · ${trackLabelFor(pearl.track)} · Offline Vault`, ''];
+  const lines: string[] = [`Clinical AI Studio · ${trackDepthLabel(pearl.track)} · Saved pearl`, ''];
   if (pearl.query) lines.push(`Q: ${pearl.query}`, '');
-  lines.push(`🎯 High-Yield Exam Pearl: ${pearl.text}`);
+  lines.push(`High-Yield Pearl: ${pearl.text}`);
   if (pearl.sourceTag) lines.push('', `Sources: ${pearl.sourceTag}`);
+  lines.push('', DISCLAIMER);
   return lines.join('\n');
+};
+
+/** Assistant-side text of a completed turn, for conversation history. */
+const turnAssistantText = (turn: ConversationTurn): string | null => {
+  if (!turn.result) return null;
+  switch (turn.result.source) {
+    case 'api':
+      return stripRepeatedPearl(turn.result.payload.answer);
+    case 'local':
+      return answerToPlainText(turn.request, turn.result.answer);
+    case 'recall':
+      return turn.result.pearl.text;
+    case 'error':
+      return null;
+  }
+};
+
+/** Prior turns → wire history (truncation happens in the API helper). */
+const historyFromTurns = (turns: readonly ConversationTurn[]): ObgynAssistHistoryTurn[] => {
+  const history: ObgynAssistHistoryTurn[] = [];
+  for (const turn of turns) {
+    const assistant = turnAssistantText(turn);
+    if (assistant === null) continue;
+    if (!turn.request.query && !turn.request.attachment) continue;
+    history.push({ role: 'user', content: buildApiPrompt(turn.request) });
+    history.push({ role: 'assistant', content: assistant });
+  }
+  return truncateHistoryForRequest(history);
+};
+
+/** The pearl a turn would save to the vault, if it has one. */
+const pearlOfTurn = (turn: ConversationTurn): { text: string; sourceTag: string | null } | null => {
+  if (!turn.result) return null;
+  switch (turn.result.source) {
+    case 'api':
+      /* Small-talk/clarification replies carry an empty pearl — no banner,
+         nothing to save to the vault. */
+      return turn.result.payload.highYieldPearl.trim().length > 0
+        ? { text: turn.result.payload.highYieldPearl, sourceTag: turn.result.payload.sourceTag }
+        : null;
+    case 'local':
+      return { text: turn.result.answer.pearl, sourceTag: turn.result.answer.sources[0] ?? null };
+    case 'recall':
+      return { text: turn.result.pearl.text, sourceTag: turn.result.pearl.sourceTag };
+    case 'error':
+      return null;
+  }
 };
 
 /* ------------------------------------------------------- answer rendering */
 
-/** Picks a single contextual emoji for a section heading — never decorative noise. */
-const titleEmoji = (title: string, fallback: string): string => {
-  const key = title.toLowerCase();
-  if (key.includes('trap') || key.includes('mistake') || key.includes('pitfall')) return '⚠️';
-  if (key.includes('viva') || key.includes('clinical') || key.includes('anchor') || key.includes('application')) return '🩺';
-  if (key.includes('rapid') || key.includes('recall') || key.includes('flash')) return '⚡';
-  if (key.includes(' vs ') || key.includes('compare') || key.includes('map') || key.includes('phase')) return '📊';
-  return fallback;
-};
-
-function BlockTitle({ children, icon }: { children: ReactNode; icon: string }): JSX.Element {
+function BlockTitle({ children }: { children: ReactNode }): JSX.Element {
   return (
     <div className="mb-2.5 flex items-center gap-2">
-      <span aria-hidden="true" className="text-[13px] leading-none">{icon}</span>
-      <h4 className="text-xs font-semibold tracking-wide text-slate-700 dark:text-slate-200">{children}</h4>
+      <span aria-hidden="true" className="h-1 w-4 shrink-0 rounded-full bg-gradient-to-r from-[#141b34] to-[#b08d4f] dark:from-[#a5b4fc] dark:to-[#d6bc8a]" />
+      <h4 className="text-xs font-semibold tracking-wide text-slate-800 dark:text-slate-100">{children}</h4>
     </div>
   );
 }
 
 function AnswerTable({ block }: { block: AnswerTableBlock }): JSX.Element {
   return (
-    <div className="overflow-x-auto rounded-xl border border-slate-200/70 bg-white/60 dark:border-white/10 dark:bg-white/[0.03]">
+    <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white dark:border-white/10 dark:bg-white/[0.03]">
       <table className="w-full min-w-[560px] border-collapse text-left text-[12.5px]">
         <thead>
-          <tr className="border-b border-slate-200/80 dark:border-white/10">
+          <tr className="border-b border-slate-200 dark:border-white/10">
             {block.columns.map((column) => (
               <th
                 key={column}
-                className="whitespace-nowrap px-3 py-2 font-mono text-[9.5px] font-semibold uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400"
+                scope="col"
+                className="whitespace-nowrap px-3 py-2 font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-slate-600 dark:text-slate-300"
               >
                 {column}
               </th>
             ))}
           </tr>
         </thead>
-        <tbody className="divide-y divide-slate-200/60 dark:divide-white/[0.06]">
+        <tbody className="divide-y divide-slate-200/70 dark:divide-white/[0.06]">
           {block.rows.map((row, rowIndex) => (
             <tr key={rowIndex}>
               {row.map((cell, cellIndex) => (
@@ -339,7 +411,7 @@ function AnswerTable({ block }: { block: AnswerTableBlock }): JSX.Element {
                   key={cellIndex}
                   className={cn(
                     'px-3 py-2.5 align-top leading-relaxed',
-                    cellIndex === 0 ? 'font-semibold text-slate-700 dark:text-slate-100' : 'text-slate-600 dark:text-slate-300',
+                    cellIndex === 0 ? 'font-semibold text-slate-800 dark:text-slate-100' : 'text-slate-700 dark:text-slate-300',
                   )}
                 >
                   {cell}
@@ -359,19 +431,19 @@ function AnswerFlashcards({ block }: { block: AnswerFlashcardsBlock }): JSX.Elem
       {block.items.map((card, index) => (
         <div
           key={card.q}
-          className="rounded-xl border border-slate-200/80 bg-white/70 p-3 shadow-sm dark:border-white/10 dark:bg-white/[0.05]"
+          className="rounded-xl border border-slate-200 bg-white p-3 shadow-sm dark:border-white/10 dark:bg-white/[0.05]"
         >
           <div className="flex items-start gap-2">
-            <span className="mt-0.5 grid h-5 min-w-[26px] shrink-0 place-items-center rounded-md bg-gradient-to-br from-blue-600 to-teal-500 px-1 font-mono text-[9px] font-bold text-white">
+            <span className="mt-0.5 grid h-5 min-w-[26px] shrink-0 place-items-center rounded-md bg-[#141b34] px-1 font-mono text-[9px] font-bold text-[#f8f7f2] dark:bg-[#2e3a63]">
               Q{index + 1}
             </span>
             <p className="text-[12.5px] font-semibold leading-snug text-slate-800 dark:text-slate-100">{card.q}</p>
           </div>
-          <div className="mt-2 flex items-start gap-2 border-t border-dashed border-slate-200/80 pt-2 dark:border-white/10">
-            <span className="mt-0.5 grid h-5 min-w-[26px] shrink-0 place-items-center rounded-md bg-slate-100 px-1 font-mono text-[9px] font-bold text-slate-500 dark:bg-white/10 dark:text-slate-400">
+          <div className="mt-2 flex items-start gap-2 border-t border-dashed border-slate-200 pt-2 dark:border-white/10">
+            <span className="mt-0.5 grid h-5 min-w-[26px] shrink-0 place-items-center rounded-md bg-[#faf3e0] px-1 font-mono text-[9px] font-bold text-[#8a6d35] dark:bg-[#b08d4f]/15 dark:text-[#d6bc8a]">
               A{index + 1}
             </span>
-            <p className="text-[12.5px] leading-relaxed text-slate-600 dark:text-slate-300">{card.a}</p>
+            <p className="text-[12.5px] leading-relaxed text-slate-700 dark:text-slate-300">{card.a}</p>
           </div>
         </div>
       ))}
@@ -384,11 +456,11 @@ function AnswerBlockView({ block }: { block: AnswerBlock }): JSX.Element {
     case 'bullets':
       return (
         <div>
-          <BlockTitle icon={titleEmoji(block.title, '🧠')}>{block.title}</BlockTitle>
+          <BlockTitle>{block.title}</BlockTitle>
           <ul className="space-y-2">
             {block.items.map((item) => (
-              <li key={item} className="flex gap-2.5 text-[13px] leading-relaxed text-slate-600 dark:text-slate-300">
-                <span aria-hidden="true" className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-gradient-to-br from-blue-500 to-teal-400" />
+              <li key={item} className="flex gap-2.5 text-[13px] leading-relaxed text-slate-700 dark:text-slate-300">
+                <span aria-hidden="true" className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#b08d4f]" />
                 <span>{item}</span>
               </li>
             ))}
@@ -398,11 +470,11 @@ function AnswerBlockView({ block }: { block: AnswerBlock }): JSX.Element {
     case 'steps':
       return (
         <div>
-          <BlockTitle icon="🪜">{block.title}</BlockTitle>
+          <BlockTitle>{block.title}</BlockTitle>
           <ol className="space-y-2.5">
             {block.items.map((item, index) => (
-              <li key={item} className="flex gap-2.5 text-[13px] leading-relaxed text-slate-600 dark:text-slate-300">
-                <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-gradient-to-br from-blue-600 to-teal-500 font-mono text-[10px] font-bold text-white">
+              <li key={item} className="flex gap-2.5 text-[13px] leading-relaxed text-slate-700 dark:text-slate-300">
+                <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#141b34] font-mono text-[10px] font-bold text-[#f8f7f2] dark:bg-[#2e3a63]">
                   {index + 1}
                 </span>
                 <span>{item}</span>
@@ -414,14 +486,14 @@ function AnswerBlockView({ block }: { block: AnswerBlock }): JSX.Element {
     case 'table':
       return (
         <div>
-          <BlockTitle icon="📊">{block.title}</BlockTitle>
+          <BlockTitle>{block.title}</BlockTitle>
           <AnswerTable block={block} />
         </div>
       );
     case 'flashcards':
       return (
         <div>
-          <BlockTitle icon="⚡">{block.title}</BlockTitle>
+          <BlockTitle>{block.title}</BlockTitle>
           <AnswerFlashcards block={block} />
         </div>
       );
@@ -430,26 +502,49 @@ function AnswerBlockView({ block }: { block: AnswerBlock }): JSX.Element {
 
 /* --------------------------------------------------------- composing status */
 
-/** One honest status line while the answer is composed — no fake source list. */
-function ThinkingPanel(): JSX.Element {
+const THINKING_STAGES: readonly { afterSeconds: number; text: string }[] = [
+  { afterSeconds: 0, text: 'Thinking through the guidelines…' },
+  { afterSeconds: 6, text: 'Checking doses, cut-offs and staging…' },
+  { afterSeconds: 15, text: 'Structuring the answer for revision…' },
+  { afterSeconds: 30, text: 'Still working — a live model can take a while…' },
+];
+
+/** Honest loading status: staged text + elapsed time, no fake streaming. */
+function ThinkingPanel({ onStop }: { onStop: () => void }): JSX.Element {
+  const [elapsed, setElapsed] = useState(0);
+  useEffect(() => {
+    const started = Date.now();
+    const timer = window.setInterval(() => setElapsed(Math.floor((Date.now() - started) / 1000)), 1000);
+    return () => window.clearInterval(timer);
+  }, []);
+  const stage = [...THINKING_STAGES].reverse().find((entry) => elapsed >= entry.afterSeconds) ?? THINKING_STAGES[0];
+
   return (
-    <div role="status" aria-live="polite" className="flex items-center gap-2.5 py-1.5">
-      <Loader2
-        className="h-4 w-4 shrink-0 animate-spin text-[#1A73E8] dark:text-[#8AB4F8]"
-        strokeWidth={2}
-        aria-hidden="true"
-      />
-      <p className="text-[12.5px] font-medium text-slate-600 dark:text-slate-300">
-        Preparing a guideline-checked answer…
-      </p>
+    <div className="flex flex-wrap items-center gap-3 py-1.5">
+      <div role="status" aria-live="polite" className="flex min-w-0 items-center gap-2.5">
+        <Loader2 className="h-4 w-4 shrink-0 animate-spin text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
+        <p className="text-[12.5px] font-medium text-slate-700 dark:text-slate-200">
+          {stage.text} <span className="tabular-nums text-slate-500 dark:text-slate-400">({elapsed}s)</span>
+        </p>
+      </div>
+      <button
+        type="button"
+        onClick={onStop}
+        className={cn(
+          'ai-chip inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[12px] font-semibold transition-colors',
+          FOCUS_RING,
+        )}
+      >
+        <Square className="h-3 w-3" strokeWidth={2.2} aria-hidden="true" />
+        Stop
+      </button>
     </div>
   );
 }
 
 /* ----------------------------------------------------------- answer panel */
 
-/** The signature emerald/indigo glass banner wrapping the 🎯 pearl. */
-/** Renders `**bold**` spans from model output without pulling in a markdown parser. */
+/** Renders `**bold**` spans from model output without a markdown parser. */
 function renderInlineBold(text: string): ReactNode[] {
   return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) =>
     part.startsWith('**') && part.endsWith('**') && part.length > 4 ? (
@@ -464,20 +559,11 @@ function renderInlineBold(text: string): ReactNode[] {
 
 function PearlBanner({ text, label = 'High-Yield Exam Pearl' }: { text: string; label?: string }): JSX.Element {
   return (
-    <div
-      role="note"
-      className="relative mt-3.5 overflow-hidden rounded-2xl border border-emerald-400/35 bg-gradient-to-br from-emerald-400/[0.14] via-teal-400/[0.08] to-indigo-500/[0.12] px-3.5 py-3 sm:px-4 dark:border-emerald-300/20"
-    >
-      <div
-        aria-hidden="true"
-        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-emerald-400/80 via-teal-300/70 to-indigo-400/80"
-      />
+    <div role="note" className="ai-pearl relative mt-3.5 overflow-hidden rounded-2xl px-3.5 py-3 sm:px-4">
       <div className="flex items-start gap-3">
-        <span aria-hidden="true" className="text-base leading-none">
-          🎯
-        </span>
+        <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={1.9} aria-hidden="true" />
         <div className="min-w-0">
-          <p className="font-mono text-[9.5px] font-semibold uppercase tracking-[0.16em] text-emerald-700 dark:text-emerald-300">
+          <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8a6d35] dark:text-[#d6bc8a]">
             {label}
           </p>
           <p className="mt-1 text-[13.5px] font-medium leading-relaxed text-slate-800 sm:text-[13px] dark:text-slate-100">
@@ -489,77 +575,56 @@ function PearlBanner({ text, label = 'High-Yield Exam Pearl' }: { text: string; 
   );
 }
 
-/** The 1-click deep-dive loop: 3 clickable glass pills under every answer. */
-const FOLLOW_UP_EMOJI = ['💬', '🔍', '📚'] as const;
-
-function FollowUpChips({ questions, onPick }: { questions: readonly string[]; onPick: (question: string) => void }): JSX.Element | null {
+function FollowUpChips({
+  questions,
+  onPick,
+}: {
+  questions: readonly string[];
+  onPick: (question: string) => void;
+}): JSX.Element | null {
   if (questions.length === 0) return null;
   return (
-    <div className="mt-4 border-t border-dashed border-slate-200/70 pt-3 dark:border-white/10">
-      <span className="inline-flex items-center gap-1.5 font-mono text-[9px] font-semibold uppercase tracking-[0.14em] text-slate-400 dark:text-slate-500">
-        <span aria-hidden="true" className="text-[11px] leading-none">🧭</span>
+    <div className="mt-4 border-t border-dashed border-slate-200 pt-3 dark:border-white/10">
+      <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
         Keep exploring
       </span>
       <div className="mt-2 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
-        {questions.map((question, index) => (
-          <motion.button
+        {questions.map((question) => (
+          <button
             key={question}
             type="button"
-            whileTap={{ scale: 0.97 }}
             onClick={() => onPick(question)}
-            className="chip-glass group flex min-h-[44px] w-full touch-manipulation items-start gap-2 rounded-xl px-3 py-2.5 text-left text-[12px] font-medium text-slate-600 transition-colors duration-150 hover:text-[#1A73E8] sm:inline-flex sm:min-h-0 sm:w-auto sm:items-center sm:gap-1.5 sm:rounded-full sm:py-1.5 sm:text-[11px] dark:text-slate-300 dark:hover:text-[#8AB4F8]"
+            className={cn(
+              'ai-chip group flex min-h-[40px] w-full touch-manipulation items-center gap-1.5 rounded-full px-3 py-2 text-left text-[12px] font-medium transition-colors sm:w-auto',
+              FOCUS_RING,
+            )}
           >
-            <span aria-hidden="true" className="mt-0.5 shrink-0 text-[12px] leading-none sm:mt-0">
-              {FOLLOW_UP_EMOJI[index % FOLLOW_UP_EMOJI.length]}
-            </span>
             <span className="line-clamp-2 min-w-0 flex-1 sm:line-clamp-1 sm:flex-none">{question}</span>
             <ArrowUpRight
-              className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-400 transition-transform duration-150 group-hover:-translate-y-px group-hover:translate-x-px group-hover:text-[#1A73E8] sm:mt-0 sm:h-3 sm:w-3 dark:group-hover:text-[#8AB4F8]"
+              className="h-3.5 w-3.5 shrink-0 text-slate-400 transition-transform duration-150 group-hover:-translate-y-px group-hover:translate-x-px motion-reduce:transition-none"
               strokeWidth={2}
               aria-hidden="true"
             />
-          </motion.button>
+          </button>
         ))}
       </div>
     </div>
   );
 }
 
-function EngineChip({ engine, model }: { engine: ObgynAssistEngine; model?: string | null }): JSX.Element {
-  const badge = ENGINE_BADGES[engine];
-  return (
-    <span
-      title={model ?? undefined}
-      className={cn(
-        'inline-flex items-center gap-1 rounded-full border px-2 py-0.5 font-mono text-[9px] font-semibold uppercase tracking-[0.08em]',
-        badge.className,
-      )}
-    >
-      <Zap className="h-2.5 w-2.5" strokeWidth={2.2} aria-hidden="true" />
-      {badge.label}
-    </span>
-  );
-}
-
-/** Real guideline / textbook citations the live engine returned alongside the answer. */
+/** Real guideline / textbook citations returned alongside the answer. */
 function ReferencesRow({ references }: { references: readonly string[] }): JSX.Element | null {
   if (references.length === 0) return null;
   return (
-    <div className="mt-4 rounded-xl border border-slate-200/70 bg-white/50 px-3 py-3 sm:px-3.5 dark:border-white/10 dark:bg-white/[0.03]">
-      <span className="inline-flex items-center gap-1.5 font-mono text-[9px] font-semibold uppercase tracking-[0.14em] text-slate-400 dark:text-slate-500">
+    <div className="mt-4 rounded-xl border border-slate-200 bg-[#fbfaf7] px-3 py-3 sm:px-3.5 dark:border-white/10 dark:bg-white/[0.03]">
+      <span className="inline-flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
         <Library className="h-3 w-3" aria-hidden="true" />
         Evidence &amp; references
       </span>
       <ul className="mt-2 space-y-1.5">
         {references.map((reference) => (
-          <li
-            key={reference}
-            className="flex items-start gap-2 text-[12px] leading-relaxed text-slate-600 sm:text-[11.5px] dark:text-slate-300"
-          >
-            <span
-              aria-hidden="true"
-              className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-gradient-to-r from-blue-500 to-teal-400"
-            />
+          <li key={reference} className="flex items-start gap-2 text-[12px] leading-relaxed text-slate-700 dark:text-slate-300">
+            <span aria-hidden="true" className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-[#b08d4f]" />
             <span className="min-w-0 break-words">{reference}</span>
           </li>
         ))}
@@ -568,214 +633,347 @@ function ReferencesRow({ references }: { references: readonly string[] }): JSX.E
   );
 }
 
-/** Professional revision caveat shown under every answer. */
-function ClinicalDisclaimer({ curated }: { curated: boolean }): JSX.Element {
+/** Fallback honesty banner: why this is not a live answer, plus Retry. */
+function FallbackBanner({
+  headline,
+  detail,
+  onRetry,
+}: {
+  headline: string;
+  detail?: string | null;
+  onRetry?: () => void;
+}): JSX.Element {
   return (
-    <p className="mt-3 flex items-start gap-1.5 text-[11px] leading-relaxed text-slate-400 sm:text-[10.5px] dark:text-slate-500">
-      <ShieldCheck className="mt-px h-3 w-3 shrink-0 text-teal-500 dark:text-teal-400" strokeWidth={2} aria-hidden="true" />
-      {curated
-        ? 'Curated from vetted textbooks and guidelines for UG / PG revision. Confirm every dose and cut-off against the current primary source before clinical use.'
-        : 'AI-assisted for UG / PG revision. Confirm every dose, cut-off and guideline against the current primary source before clinical use.'}
-    </p>
-  );
-}
-
-interface ActionBarProps {
-  copied: boolean;
-  saved: boolean;
-  onCopy: () => void;
-  onClear: () => void;
-  onToggleSave: () => void;
-}
-
-function ActionBar({ copied, saved, onCopy, onClear, onToggleSave }: ActionBarProps): JSX.Element {
-  return (
-    <div className="grid w-full grid-cols-3 gap-2 sm:flex sm:w-auto sm:shrink-0 sm:flex-wrap sm:items-center">
-      <button
-        type="button"
-        aria-pressed={saved}
-        onClick={onToggleSave}
-        className={cn(
-          'chip-glass inline-flex min-h-[42px] touch-manipulation items-center justify-center gap-1.5 rounded-full px-2 py-2 text-[11px] font-semibold transition-all duration-150 sm:min-h-0 sm:px-3 sm:py-1.5',
-          saved
-            ? 'text-emerald-600 dark:text-emerald-400'
-            : 'text-slate-600 hover:text-[#1A73E8] dark:text-slate-300 dark:hover:text-[#8AB4F8]',
-        )}
-      >
-        {saved ? (
-          <BookmarkCheck className="h-3.5 w-3.5 shrink-0" strokeWidth={2} aria-hidden="true" />
-        ) : (
-          <Bookmark className="h-3.5 w-3.5 shrink-0" strokeWidth={1.8} aria-hidden="true" />
-        )}
-        <span className="sm:hidden">{saved ? 'Saved' : 'Save'}</span>
-        <span className="hidden sm:inline">{saved ? 'Saved to Vault ✓' : 'Save to Vault (⌘K)'}</span>
-      </button>
-      <button
-        type="button"
-        onClick={onCopy}
-        className="chip-glass inline-flex min-h-[42px] touch-manipulation items-center justify-center gap-1.5 rounded-full px-2 py-2 text-[11px] font-semibold text-slate-600 transition-all duration-150 hover:text-[#1A73E8] sm:min-h-0 sm:px-3 sm:py-1.5 dark:text-slate-300 dark:hover:text-[#8AB4F8]"
-      >
-        {copied ? (
-          <Check className="h-3.5 w-3.5 shrink-0 text-emerald-500" strokeWidth={2.2} aria-hidden="true" />
-        ) : (
-          <Copy className="h-3.5 w-3.5 shrink-0" strokeWidth={1.8} aria-hidden="true" />
-        )}
-        <span className="sm:hidden">{copied ? 'Copied' : 'Copy'}</span>
-        <span className="hidden sm:inline">{copied ? 'Copied to Notes' : 'Copy to Revision Notes'}</span>
-      </button>
-      <button
-        type="button"
-        onClick={onClear}
-        className="chip-glass inline-flex min-h-[42px] touch-manipulation items-center justify-center gap-1.5 rounded-full px-2 py-2 text-[11px] font-semibold text-slate-600 transition-all duration-150 hover:text-slate-900 sm:min-h-0 sm:px-3 sm:py-1.5 dark:text-slate-300 dark:hover:text-white"
-      >
-        <RotateCcw className="h-3.5 w-3.5 shrink-0" strokeWidth={1.8} aria-hidden="true" />
-        <span className="sm:hidden">Clear</span>
-        <span className="hidden sm:inline">Clear / Ask Another</span>
-      </button>
+    <div
+      role="note"
+      className="mt-3.5 flex flex-wrap items-center gap-x-3 gap-y-2 rounded-xl border border-amber-600/35 bg-amber-50 px-3.5 py-2.5 dark:border-amber-300/25 dark:bg-amber-400/10"
+    >
+      <AlertTriangle className="h-4 w-4 shrink-0 text-amber-700 dark:text-amber-300" strokeWidth={2} aria-hidden="true" />
+      <p className="min-w-0 flex-1 text-[12.5px] font-medium leading-relaxed text-amber-900 dark:text-amber-100">
+        {headline}
+        {detail ? <span className="block text-[11.5px] font-normal text-amber-800 dark:text-amber-200">{detail}</span> : null}
+      </p>
+      {onRetry ? (
+        <button
+          type="button"
+          onClick={onRetry}
+          className={cn(
+            'inline-flex min-h-[40px] shrink-0 touch-manipulation items-center gap-1.5 rounded-full border border-amber-700/40 bg-white px-3.5 text-[12px] font-semibold text-amber-900 transition-colors hover:bg-amber-100 dark:bg-transparent dark:text-amber-100 dark:hover:bg-amber-400/15',
+            FOCUS_RING,
+          )}
+        >
+          <RotateCcw className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
+          Retry
+        </button>
+      ) : null}
     </div>
   );
 }
 
-interface ResultPanelProps {
-  request: StudioQuery;
-  result: StudioResult;
+const CHIP_CLASS =
+  'inline-flex items-center gap-1.5 rounded-full border border-slate-300/80 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-600 dark:border-white/15 dark:bg-white/[0.05] dark:text-slate-300';
+
+interface TurnPanelProps {
+  turn: ConversationTurn;
+  isLatest: boolean;
+  expanded: boolean;
   copied: boolean;
+  copyFailed: boolean;
   saved: boolean;
+  onToggleExpand: () => void;
   onCopy: () => void;
-  onClear: () => void;
-  onFollowUp: (question: string) => void;
   onToggleSave: () => void;
+  onFollowUp: (question: string, mode: AiStudioMode) => void;
+  onRetry: () => void;
+  onStop: () => void;
 }
 
-function ResultPanel({ request, result, copied, saved, onCopy, onClear, onFollowUp, onToggleSave }: ResultPanelProps): JSX.Element {
-  const TrackIcon = request.track === 'NEET_UG' ? GraduationCap : Stethoscope;
-  const heading =
-    result.source === 'recall'
-      ? result.pearl.query || 'Saved pearl'
-      : request.query || request.attachment?.name || 'Uploaded document';
-
-  /* One short, human line — the senior-resident voice, not decoration. */
-  const coachLine =
-    result.source === 'recall'
-      ? '🔖 Revisit this pearl whenever you have a spare minute — spaced recall wins.'
-      : request.mode === 'flashcards'
-        ? '⚡ Cover each answer, say it aloud, then check — active recall beats rereading.'
-        : request.mode === 'summarize'
-          ? '📄 Skim the bold lines first; they carry most of the marks.'
-          : request.track === 'NEET_UG'
-            ? '💪 You’ve got this — lock the pearl first, then the bold numbers.'
-            : '🩺 Exam-ready — focus on the bold numbers and the classic trap.';
+function TurnPanel({
+  turn,
+  isLatest,
+  expanded,
+  copied,
+  copyFailed,
+  saved,
+  onToggleExpand,
+  onCopy,
+  onToggleSave,
+  onFollowUp,
+  onRetry,
+  onStop,
+}: TurnPanelProps): JSX.Element {
+  const { request, result } = turn;
+  const userText = request.query || (request.attachment ? `Attached: ${request.attachment.name}` : '');
+  const pearl = pearlOfTurn(turn);
 
   return (
-    <div aria-live="polite">
-      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-[#1A73E8]/20 bg-[#1A73E8]/[0.07] px-2.5 py-1 font-mono text-[9.5px] font-semibold uppercase tracking-[0.1em] text-[#1A73E8] dark:border-[#8AB4F8]/25 dark:bg-[#8AB4F8]/10 dark:text-[#8AB4F8]">
-          <TrackIcon className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
-          {trackLabelFor(request.track)}
-        </span>
-        <span className="rounded-full border border-slate-200/80 bg-white/60 px-2.5 py-1 font-mono text-[9.5px] font-semibold uppercase tracking-[0.1em] text-slate-500 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-400">
-          {result.source === 'recall' ? 'Offline Vault' : modeLabelFor(request.mode)}
-        </span>
-        <span className="w-full min-w-0 text-[11.5px] leading-snug text-slate-500 sm:w-auto sm:flex-1 sm:truncate sm:text-xs dark:text-slate-400">
-          “{heading}”
-        </span>
-      </div>
-
-      <p className="mt-2.5 text-[11.5px] font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-        {coachLine}
-      </p>
-
-      {result.source === 'api' ? (
-        <>
-          <PearlBanner text={result.payload.highYieldPearl} />
-          <div className="mt-4 max-h-[56dvh] overflow-y-auto overscroll-contain pr-1 sm:max-h-[440px]">
-            <StudioMarkdown markdown={stripRepeatedPearl(result.payload.answer)} />
+    <div className="space-y-2.5">
+      {/* User bubble */}
+      {userText ? (
+        <div className="flex justify-end">
+          <div className="ai-user-bubble max-w-[88%] rounded-2xl rounded-br-md px-3.5 py-2.5 sm:max-w-[78%]">
+            <p className="whitespace-pre-wrap break-words text-[13px] leading-relaxed">{userText}</p>
+            <p className="mt-1 text-[10.5px] font-medium uppercase tracking-[0.08em] opacity-70">
+              {modeLabelFor(request.mode)} · {trackDepthLabel(request.track)}
+              {request.attachment && request.query ? ` · ${request.attachment.name}` : ''}
+            </p>
           </div>
-          <ReferencesRow references={result.payload.references} />
-          <FollowUpChips questions={result.payload.followUpQuestions} onPick={onFollowUp} />
+        </div>
+      ) : null}
 
-          <div className="mt-4 flex flex-col gap-3 border-t border-slate-200/70 pt-3.5 sm:flex-row sm:items-center sm:justify-between dark:border-white/10">
-            <div className="flex min-w-0 flex-wrap items-center gap-1.5">
-              <span className="inline-flex items-center gap-1 font-mono text-[9px] font-semibold uppercase tracking-[0.14em] text-slate-400 dark:text-slate-500">
-                <BookOpen className="h-3 w-3" aria-hidden="true" />
-                Sources
-              </span>
-              <span className="max-w-full rounded-full border border-slate-200/70 bg-white/60 px-2 py-0.5 text-[10px] leading-snug text-slate-500 break-words dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-400">
-                {result.payload.sourceTag}
-              </span>
-              <EngineChip engine={result.payload.meta.engine} model={result.payload.meta.model} />
-              <span className="rounded-full border border-slate-200/70 bg-white/60 px-2 py-0.5 font-mono text-[10px] tabular-nums text-slate-400 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-500">
-                {(result.payload.meta.durationMs / 1000).toFixed(1)}s · {formatGeneratedAt(result.payload.meta.generatedAtISO)}
-              </span>
-              {result.payload.meta.document ? (
-                <span className="max-w-full rounded-full border border-slate-200/70 bg-white/60 px-2 py-0.5 text-[10px] leading-snug text-slate-500 break-words dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-400">
-                  {result.payload.meta.document.name} · {result.payload.meta.document.characters.toLocaleString()} chars parsed
-                </span>
-              ) : null}
-            </div>
-            <ActionBar copied={copied} saved={saved} onCopy={onCopy} onClear={onClear} onToggleSave={onToggleSave} />
-          </div>
-        </>
-      ) : result.source === 'local' ? (
-        <>
-          <PearlBanner text={result.answer.pearl} label="High-Yield NEET Pearl" />
-          <div className="mt-4 max-h-[56dvh] space-y-5 overflow-y-auto overscroll-contain pr-1 sm:max-h-[440px]">
-            {result.answer.blocks.map((block, index) => (
-              <AnswerBlockView key={index} block={block} />
-            ))}
-          </div>
-
-          <div className="mt-4 flex flex-col gap-3 border-t border-slate-200/70 pt-3.5 sm:flex-row sm:items-center sm:justify-between dark:border-white/10">
-            <div className="flex min-w-0 flex-wrap items-center gap-1.5">
-              <span className="inline-flex items-center gap-1 font-mono text-[9px] font-semibold uppercase tracking-[0.14em] text-slate-400 dark:text-slate-500">
-                <BookOpen className="h-3 w-3" aria-hidden="true" />
-                Sources
-              </span>
-              {result.answer.sources.map((source) => (
-                <span
-                  key={source}
-                  className="max-w-full rounded-full border border-slate-200/70 bg-white/60 px-2 py-0.5 text-[10px] leading-snug text-slate-500 break-words dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-400"
-                >
-                  {source}
-                </span>
-              ))}
-              <EngineChip engine="curated" />
-            </div>
-            <ActionBar copied={copied} saved={saved} onCopy={onCopy} onClear={onClear} onToggleSave={onToggleSave} />
-          </div>
-        </>
-      ) : (
-        <>
-          <PearlBanner text={result.pearl.text} label="Saved in Offline Vault" />
-          <div className="mt-3.5 flex flex-wrap items-center gap-2 text-[11px] text-slate-500 dark:text-slate-400">
-            <span>Saved {formatSavedAt(result.pearl.savedAtISO)}</span>
-            {result.pearl.sourceTag ? (
-              <span className="rounded-full border border-slate-200/70 bg-white/60 px-2 py-0.5 text-[10px] text-slate-500 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-400">
-                {result.pearl.sourceTag}
-              </span>
+      {/* Assistant panel */}
+      <div
+        aria-live={isLatest ? 'polite' : undefined}
+        className={cn(
+          'rounded-2xl border bg-white p-3.5 sm:p-4 dark:bg-white/[0.03]',
+          isLatest ? 'border-slate-300/90 shadow-sm dark:border-white/15' : 'border-slate-200 dark:border-white/10',
+        )}
+      >
+        {result === null ? (
+          <ThinkingPanel onStop={onStop} />
+        ) : result.source === 'error' ? (
+          <div role="alert">
+            <p className="flex items-start gap-2 text-[13px] font-medium leading-relaxed text-slate-800 dark:text-slate-100">
+              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600 dark:text-amber-300" strokeWidth={2} aria-hidden="true" />
+              {result.message}
+            </p>
+            {isLatest ? (
+              <button
+                type="button"
+                onClick={onRetry}
+                className={cn(
+                  'mt-3 inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full bg-[#141b34] px-4 text-[12px] font-semibold text-[#f8f7f2] transition-colors hover:bg-[#2e3a63] dark:bg-[#d6bc8a] dark:text-[#141b34] dark:hover:bg-[#e3cf9f]',
+                  FOCUS_RING,
+                )}
+              >
+                <RotateCcw className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
+                Retry
+              </button>
             ) : null}
           </div>
-          <div className="mt-4 flex flex-col gap-3 border-t border-slate-200/70 pt-3.5 sm:flex-row sm:items-center sm:justify-between dark:border-white/10">
-            <div className="flex min-w-0 flex-wrap items-center gap-2">
-              {result.pearl.query ? (
+        ) : (
+          <>
+            {/* Meta chips: subject + depth + grounding */}
+            <div className="flex flex-wrap items-center gap-1.5">
+              {result.source === 'api' && result.payload.meta.subject ? (
+                <span className={cn(CHIP_CLASS, 'border-[#b08d4f]/50 bg-[#fdf9ef] font-semibold text-[#8a6d35] dark:bg-[#b08d4f]/10 dark:text-[#d6bc8a]')}>
+                  {result.payload.meta.subject}
+                </span>
+              ) : null}
+              <span className={CHIP_CLASS}>
+                {request.track === 'NEET_UG' ? (
+                  <GraduationCap className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
+                ) : (
+                  <Stethoscope className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
+                )}
+                {trackDepthLabel(result.source === 'api' ? result.payload.meta.track : request.track)}
+              </span>
+              <span className={CHIP_CLASS}>
+                {result.source === 'recall'
+                  ? 'Saved pearl'
+                  : result.source === 'api'
+                    ? groundingLabelFor(result.payload)
+                    : 'Curated vault (offline)'}
+              </span>
+              {!isLatest ? (
                 <button
                   type="button"
-                  onClick={() => onFollowUp(result.pearl.query)}
-                  className="chip-glass inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-semibold text-[#1A73E8] transition-colors duration-150 dark:text-[#8AB4F8]"
+                  aria-expanded={expanded}
+                  onClick={onToggleExpand}
+                  className={cn(
+                    'ai-chip ml-auto inline-flex min-h-[40px] touch-manipulation items-center gap-1 rounded-full px-3 text-[11.5px] font-semibold transition-colors',
+                    FOCUS_RING,
+                  )}
                 >
-                  <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
-                  Ask the full question
+                  {expanded ? 'Collapse' : 'Show full answer'}
+                  <ChevronDown
+                    className={cn('h-3.5 w-3.5 transition-transform motion-reduce:transition-none', expanded && 'rotate-180')}
+                    strokeWidth={2}
+                    aria-hidden="true"
+                  />
                 </button>
               ) : null}
             </div>
-            <ActionBar copied={copied} saved={saved} onCopy={onCopy} onClear={onClear} onToggleSave={onToggleSave} />
-          </div>
-        </>
-      )}
 
-      <ClinicalDisclaimer
-        curated={result.source !== 'api' || result.payload.meta.engine === 'curated'}
-      />
+            {/* Fallback honesty */}
+            {result.source === 'local' && result.fallbackReason ? (
+              <FallbackBanner
+                headline={
+                  result.answer.covered === false
+                    ? 'Live AI unavailable — this topic is not covered by the offline OB-GYN library. Reconnect or retry for a full medical answer.'
+                    : 'Live AI unavailable — showing curated offline answer.'
+                }
+                detail={result.fallbackReason}
+                onRetry={isLatest ? onRetry : undefined}
+              />
+            ) : null}
+            {result.source === 'api' && result.payload.meta.fallbackReason ? (
+              <FallbackBanner
+                headline="Live model unavailable — showing fallback answer."
+                detail={result.payload.meta.fallbackReason}
+                onRetry={isLatest ? onRetry : undefined}
+              />
+            ) : null}
+
+            {pearl ? (
+              <PearlBanner
+                text={pearl.text}
+                label={result.source === 'recall' ? 'Saved in Offline Vault' : 'High-Yield Exam Pearl'}
+              />
+            ) : null}
+
+            {expanded ? (
+              <>
+                {result.source === 'api' ? (
+                  <>
+                    <div className="mt-4">
+                      <StudioMarkdown markdown={stripRepeatedPearl(result.payload.answer)} />
+                    </div>
+                    <ReferencesRow references={result.payload.references} />
+                  </>
+                ) : result.source === 'local' ? (
+                  <div className="mt-4 space-y-5">
+                    {result.answer.blocks.map((block, index) => (
+                      <AnswerBlockView key={index} block={block} />
+                    ))}
+                  </div>
+                ) : (
+                  <p className="mt-3 text-[11.5px] text-slate-600 dark:text-slate-300">
+                    Saved {formatSavedAt(result.pearl.savedAtISO)}
+                    {result.pearl.sourceTag ? ` · ${result.pearl.sourceTag}` : ''}
+                  </p>
+                )}
+
+                {/* Provenance */}
+                <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1.5 border-t border-slate-200 pt-3 text-[11px] leading-relaxed text-slate-600 dark:border-white/10 dark:text-slate-300">
+                  <span className="inline-flex items-center gap-1 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
+                    <BookOpen className="h-3 w-3" aria-hidden="true" />
+                    Sources
+                  </span>
+                  {result.source === 'api' ? (
+                    <>
+                      <span className={CHIP_CLASS}>{result.payload.sourceTag}</span>
+                      <span>
+                        {engineLabelFor(result.payload.meta.engine)}
+                        {result.payload.meta.model ? ` · ${result.payload.meta.model}` : ''} ·{' '}
+                        {(result.payload.meta.durationMs / 1000).toFixed(1)}s ·{' '}
+                        {formatGeneratedAt(result.payload.meta.generatedAtISO)}
+                      </span>
+                      {result.payload.meta.document ? (
+                        <span>
+                          {result.payload.meta.document.name}
+                          {result.payload.meta.document.pages ? ` · ${result.payload.meta.document.pages} pages` : ''} ·{' '}
+                          {result.payload.meta.document.characters.toLocaleString()} characters parsed
+                          {result.payload.meta.document.truncated
+                            ? ' · document was truncated — only part of it was read'
+                            : ''}
+                        </span>
+                      ) : null}
+                    </>
+                  ) : result.source === 'local' ? (
+                    result.answer.sources.map((source) => (
+                      <span key={source} className={CHIP_CLASS}>
+                        {source}
+                      </span>
+                    ))
+                  ) : result.pearl.sourceTag ? (
+                    <span className={CHIP_CLASS}>{result.pearl.sourceTag}</span>
+                  ) : null}
+                </div>
+              </>
+            ) : null}
+
+            {/* Actions: save / copy per turn */}
+            <div className="mt-3.5 flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                aria-pressed={saved}
+                onClick={onToggleSave}
+                className={cn(
+                  'ai-chip inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[11.5px] font-semibold transition-colors',
+                  saved && 'border-[#b08d4f]/60 text-[#8a6d35] dark:text-[#d6bc8a]',
+                  FOCUS_RING,
+                )}
+              >
+                {saved ? (
+                  <BookmarkCheck className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
+                ) : (
+                  <Bookmark className="h-3.5 w-3.5" strokeWidth={1.8} aria-hidden="true" />
+                )}
+                {saved ? 'Saved to Vault' : 'Save pearl to Vault'}
+              </button>
+              <button
+                type="button"
+                onClick={onCopy}
+                className={cn(
+                  'ai-chip inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[11.5px] font-semibold transition-colors',
+                  FOCUS_RING,
+                )}
+              >
+                {copied ? (
+                  <Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" strokeWidth={2.2} aria-hidden="true" />
+                ) : (
+                  <Copy className="h-3.5 w-3.5" strokeWidth={1.8} aria-hidden="true" />
+                )}
+                {copied ? 'Copied' : 'Copy answer'}
+              </button>
+              <span aria-live="polite" className="text-[11.5px] font-medium text-slate-600 dark:text-slate-300">
+                {copied ? 'Answer copied to clipboard.' : copyFailed ? 'Copy failed — select the text manually.' : ''}
+              </span>
+            </div>
+
+            {/* Follow-ups + quick actions on the latest answer */}
+            {isLatest && expanded ? (
+              <>
+                {result.source === 'api' ? (
+                  <FollowUpChips questions={result.payload.followUpQuestions} onPick={(q) => onFollowUp(q, 'ask')} />
+                ) : null}
+                {/* Quick actions act on a clinical answer — hide them on
+                    small-talk/clarification ("general") replies. */}
+                {result.source === 'api' && result.payload.meta.grounding === 'general' ? null : (
+                <div className="mt-3 flex flex-wrap gap-2">
+                  <button
+                    type="button"
+                    onClick={() => onFollowUp('Explain that more simply, step by step.', 'ask')}
+                    className={cn('ai-chip inline-flex min-h-[40px] touch-manipulation items-center rounded-full px-3.5 text-[12px] font-medium transition-colors', FOCUS_RING)}
+                  >
+                    Explain simpler
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onFollowUp('Convert the previous answer into exam flashcards.', 'flashcards')}
+                    className={cn('ai-chip inline-flex min-h-[40px] touch-manipulation items-center rounded-full px-3.5 text-[12px] font-medium transition-colors', FOCUS_RING)}
+                  >
+                    Convert to flashcards
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onFollowUp('Generate MCQs with explanations from the previous answer.', 'mcq')}
+                    className={cn('ai-chip inline-flex min-h-[40px] touch-manipulation items-center rounded-full px-3.5 text-[12px] font-medium transition-colors', FOCUS_RING)}
+                  >
+                    Generate MCQs on this
+                  </button>
+                  {result.source === 'recall' && result.pearl.query ? (
+                    <button
+                      type="button"
+                      onClick={() => onFollowUp(result.pearl.query, 'ask')}
+                      className={cn('ai-chip inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[12px] font-semibold transition-colors', FOCUS_RING)}
+                    >
+                      Ask the full question
+                      <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
+                    </button>
+                  ) : null}
+                </div>
+                )}
+                <p className="mt-3.5 flex items-start gap-1.5 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
+                  <ShieldCheck className="mt-px h-3.5 w-3.5 shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
+                  {DISCLAIMER}
+                </p>
+              </>
+            ) : null}
+          </>
+        )}
+      </div>
     </div>
   );
 }
@@ -783,21 +981,22 @@ function ResultPanel({ request, result, copied, saved, onCopy, onClear, onFollow
 /* ------------------------------------------------------------------- card */
 
 /**
- * ObgynAiStudioCard
+ * ObgynAiStudioCard — Clinical AI Studio.
  * ---------------------------------------------------------------------------
- * The flagship "Free OBGYN AI Assistant & PDF Summarizer" glass studio that
- * sits under the UG / PG portals: an omnibox composer (mode pills,
- * drag-and-drop PDF zone, auto-expanding input), one-tap clinical starter
- * prompts, and an expandable frosted answer drawer with a compact composing
- * status, 🎯 pearl banner, markdown comparison tables, 1-click follow-up
- * pills and Save-to-Quick-Recall.
- *
- * Answers come from POST /api/v1/ai/obgyn-assist (multipart when a PDF is
- * attached, JSON otherwise); every network failure silently degrades to the
- * deterministic on-device vault so the studio never stalls empty-handed.
+ * Advanced medical-education assistant for MBBS / NEET-PG / INI-CET / MD-MS:
+ * ask doubts across subjects, summarise PDF/notes, generate flashcards and
+ * MCQs, in a session-only conversation (history is sent with follow-ups but
+ * never persisted). Answers come from POST /api/v1/ai/obgyn-assist; when the
+ * live model is unreachable the curated offline OB-GYN vault answers instead,
+ * with the fallback stated plainly. No streaming — loading is an honest
+ * staged status with a Stop button.
  */
 export function ObgynAiStudioCard({ className }: { className?: string }): JSX.Element {
-  const fileInputId = useId();
+  const uid = useId().replace(/[^a-zA-Z0-9]/g, '');
+  const fileInputId = `ai-file-${uid}`;
+  const panelId = `ai-panel-${uid}`;
+  const tabIdFor = (id: AiStudioMode): string => `ai-tab-${uid}-${id}`;
+
   const spotlightTrack = useAppStore((state) => state.spotlightTrack);
   const spotlightNonce = useAppStore((state) => state.spotlightNonce);
   const revealPearl = useRecallStore((state) => state.revealPearl);
@@ -817,36 +1016,38 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
   const [attachmentText, setAttachmentText] = useState<string | null>(null);
   const [attachError, setAttachError] = useState<string | null>(null);
   const [isDragging, setIsDragging] = useState(false);
-  const [composerFocused, setComposerFocused] = useState(false);
   const [summarizeHint, setSummarizeHint] = useState(false);
-  const [phase, setPhase] = useState<'idle' | 'thinking' | 'ready'>('idle');
-  const [pending, setPending] = useState<StudioQuery | null>(null);
-  const [result, setResult] = useState<StudioResult | null>(null);
-  const [copied, setCopied] = useState(false);
+  const [turns, setTurns] = useState<ConversationTurn[]>([]);
+  const [expandedTurnIds, setExpandedTurnIds] = useState<ReadonlySet<number>>(new Set());
+  const [copiedTurnId, setCopiedTurnId] = useState<number | null>(null);
+  const [copyFailedTurnId, setCopyFailedTurnId] = useState<number | null>(null);
 
   const dragDepthRef = useRef(0);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const attachmentFileRef = useRef<File | null>(null);
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
-  const drawerRef = useRef<HTMLDivElement | null>(null);
   const sectionRef = useRef<HTMLElement | null>(null);
+  const transcriptRef = useRef<HTMLDivElement | null>(null);
+  const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const runIdRef = useRef(0);
   const abortRef = useRef<AbortController | null>(null);
+  const turnSeqRef = useRef(0);
 
-  const isThinking = phase === 'thinking';
-  const canSubmit = (query.trim().length >= 3 || attachment !== null) && !isThinking;
+  const isThinking = turns.some((turn) => turn.result === null);
+  /* Short prompts are valid: greetings ("hi") get a friendly reply and
+     acronym topics ("PPH") are real questions — the API intent gate routes. */
+  const canSubmit = (query.trim().length >= 1 || attachment !== null) && !isThinking;
   const activeMode = STUDIO_MODES.find((entry) => entry.id === mode) ?? STUDIO_MODES[0];
-  const starterPrompts = STUDIO_STARTER_PROMPTS.filter((prompt) => prompt.mode === (mode === 'summarize' ? 'ask' : mode));
-  const auraActive = composerFocused || isDragging || isThinking;
+  const starterPrompts = STUDIO_STARTER_PROMPTS.filter((prompt) => prompt.mode === mode);
 
-  /* The portal spotlight steers the studio's clinical depth (portal → AI only);
-     the nonce re-announces repeat clicks on the already-spotlit portal. */
+  /* The portal spotlight steers the studio's depth (portal → AI only); the
+     nonce re-announces repeat clicks on the already-spotlit portal. */
   useEffect(() => {
     if (spotlightTrack) setTrack(spotlightTrack);
   }, [spotlightTrack, spotlightNonce]);
 
-  /* “Ask AI Why →” from the Revision Studio hands the question over here:
-     fill the composer, surface the card and focus the input without auto-running. */
+  /* “Ask AI Why” from the Revision Studio hands the question over here: fill
+     the composer, surface the card and focus the input without auto-running. */
   useEffect(() => {
     if (!aiPrefill) return undefined;
     setMode('ask');
@@ -860,14 +1061,21 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
     return () => window.clearTimeout(timer);
   }, [aiPrefill, consumeAiPrefill, reduceMotion]);
 
-  /* A pearl handed over from the ⌘K palette expands straight into the drawer. */
+  /* A pearl handed over from the ⌘K palette opens as a conversation turn. */
   useEffect(() => {
     if (!revealPearl) return;
     setTrack(revealPearl.track);
-    setPending({ query: revealPearl.query, mode: 'ask', track: revealPearl.track, attachment: null, attachmentText: null });
-    setResult({ source: 'recall', pearl: revealPearl });
-    setCopied(false);
-    setPhase('ready');
+    turnSeqRef.current += 1;
+    const id = turnSeqRef.current;
+    setTurns([
+      {
+        id,
+        request: { query: revealPearl.query, mode: 'ask', track: revealPearl.track, attachment: null, attachmentText: null },
+        file: null,
+        result: { source: 'recall', pearl: revealPearl },
+      },
+    ]);
+    setExpandedTurnIds(new Set([id]));
     setRevealPearl(null);
   }, [revealPearl, setRevealPearl]);
 
@@ -888,96 +1096,145 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
     element.style.height = `${Math.min(element.scrollHeight, 152)}px`;
   }, [query]);
 
-  /* The transient dropzone highlight after picking Summarize mode. */
+  /* The transient dropzone highlight after picking Summarise mode. */
   useEffect(() => {
     if (!summarizeHint) return undefined;
     const timer = window.setTimeout(() => setSummarizeHint(false), 2600);
     return () => window.clearTimeout(timer);
   }, [summarizeHint]);
 
-  /* Nudge the drawer into view once the answer lands. */
+  /* Keep the newest turn in view inside the transcript's own scroll area. */
   useEffect(() => {
-    if (phase !== 'ready') return undefined;
-    const timer = window.setTimeout(() => {
-      drawerRef.current?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest' });
-    }, 80);
-    return () => window.clearTimeout(timer);
-  }, [phase, reduceMotion]);
+    const element = transcriptRef.current;
+    if (!element || turns.length === 0) return;
+    element.scrollTo({ top: element.scrollHeight, behavior: reduceMotion ? 'auto' : 'smooth' });
+  }, [turns, reduceMotion]);
 
-  const executeStudio = async (request: StudioQuery, file: File | null, runId: number, signal: AbortSignal): Promise<void> => {
+  const clearAttachment = (): void => {
+    setAttachment(null);
+    setAttachmentText(null);
+    attachmentFileRef.current = null;
+  };
+
+  const executeTurn = async (
+    turnId: number,
+    request: StudioQuery,
+    file: File | null,
+    history: ObgynAssistHistoryTurn[],
+    runId: number,
+    signal: AbortSignal,
+  ): Promise<void> => {
     const apiEligible = request.query.length > 0 || file !== null;
-
     let outcome: StudioResult;
+
     if (apiEligible) {
       try {
         const payload = await requestObgynAssist({
           prompt: buildApiPrompt(request),
-          mode: MODE_TO_API[request.mode],
+          mode: toObgynAssistMode(request.mode),
           track: request.track,
+          history,
           file,
           signal,
         });
         outcome = { source: 'api', payload };
       } catch (error) {
         if (runId !== runIdRef.current) return;
-        /* Degrade to the on-device vault, but tell the student it is not a live answer. */
-        const offline = typeof navigator !== 'undefined' && !navigator.onLine;
-        const status = (error as { status?: number }).status;
-        outcome = {
-          source: 'local',
-          answer: resolveStudioAnswer(request),
-          fallbackReason: offline
-            ? 'You are offline — showing a curated answer from the on-device vault.'
+        if (signal.aborted) {
+          outcome = { source: 'error', message: 'Request stopped. Retry when you are ready.' };
+        } else {
+          const local = resolveStudioAnswer(request);
+          const offline = typeof navigator !== 'undefined' && !navigator.onLine;
+          const status = (error as { status?: number }).status;
+          const reason = offline
+            ? 'You appear to be offline.'
             : status === 429
-              ? 'The live AI is busy (rate limit) — showing a curated answer. Try again in a minute.'
-              : 'The live AI is unavailable right now — showing a curated answer from the on-device vault.',
-        };
+              ? 'The live AI is busy (rate limit) — try again in a minute.'
+              : 'The live AI could not be reached.';
+          if (file && local.covered === false) {
+            /* No honest local answer for an unparsed document: error + Retry. */
+            outcome = {
+              source: 'error',
+              message: `Live AI unavailable — ${reason.charAt(0).toLowerCase()}${reason.slice(1)} Your document cannot be parsed offline, so no summary was generated.`,
+            };
+          } else {
+            outcome = { source: 'local', answer: local, fallbackReason: reason };
+          }
+        }
       }
     } else {
       outcome = { source: 'local', answer: resolveStudioAnswer(request) };
     }
 
     if (runId !== runIdRef.current) return;
-
-    setResult(outcome);
-    setPhase('ready');
+    setTurns((prev) => prev.map((turn) => (turn.id === turnId ? { ...turn, result: outcome } : turn)));
+    /* The attachment belongs to the turn it was sent with: clear it after a
+       successful send so follow-ups never silently resend the document. */
+    if (outcome.source !== 'error' && request.attachment) clearAttachment();
   };
 
-  const runStudio = (
-    rawQuery: string,
-    options: { track?: StudioTrack; useAttachment?: boolean; mode?: AiStudioMode } = {},
-  ): void => {
-    const trimmed = rawQuery.trim();
-    const useAttachment = options.useAttachment ?? true;
-    const requestMode = options.mode ?? mode;
-    const activeAttachment = useAttachment ? attachment : null;
-    if (!trimmed && !activeAttachment) return;
-    const activeTrack = options.track ?? track;
-    if (options.track) setTrack(options.track);
-
-    const request: StudioQuery = {
-      query: trimmed,
-      mode: requestMode,
-      track: activeTrack,
-      attachment: activeAttachment,
-      attachmentText: useAttachment ? attachmentText : null,
-    };
-
-    /* Images stay on-device; PDFs and .txt notes travel to the API. */
-    const file = activeAttachment && activeAttachment.kind !== 'image' ? attachmentFileRef.current : null;
-
+  /** Append a turn and run it, with history from the turns before it. */
+  const runRequest = (request: StudioQuery, file: File | null, priorTurns: readonly ConversationTurn[]): void => {
+    turnSeqRef.current += 1;
+    const turnId = turnSeqRef.current;
     const runId = runIdRef.current + 1;
     runIdRef.current = runId;
     abortRef.current?.abort();
     const controller = new AbortController();
     abortRef.current = controller;
 
-    setPending(request);
-    setResult(null);
-    setCopied(false);
-    setPhase('thinking');
+    setTurns((prev) => [...prev.filter((turn) => turn.result !== null), { id: turnId, request, file, result: null }]);
+    setExpandedTurnIds(new Set([turnId]));
+    setCopiedTurnId(null);
+    setCopyFailedTurnId(null);
+    void executeTurn(turnId, request, file, historyFromTurns(priorTurns), runId, controller.signal);
+  };
 
-    void executeStudio(request, file, runId, controller.signal);
+  const runStudio = (
+    rawQuery: string,
+    options: { useAttachment?: boolean; mode?: AiStudioMode } = {},
+  ): void => {
+    const trimmed = rawQuery.trim();
+    const useAttachment = options.useAttachment ?? true;
+    const requestMode = options.mode ?? mode;
+    const activeAttachment = useAttachment ? attachment : null;
+    if (!trimmed && !activeAttachment) return;
+    if (options.mode) setMode(options.mode);
+
+    const request: StudioQuery = {
+      query: trimmed,
+      mode: requestMode,
+      track,
+      attachment: activeAttachment,
+      attachmentText: useAttachment ? attachmentText : null,
+    };
+    /* PDFs and .txt notes travel to the API; images never get this far. */
+    const file = activeAttachment && activeAttachment.kind !== 'image' ? attachmentFileRef.current : null;
+    setQuery('');
+    runRequest(request, file, turns);
+  };
+
+  const retryTurn = (turn: ConversationTurn): void => {
+    const priorTurns = turns.filter((entry) => entry.id < turn.id);
+    setTurns((prev) => prev.filter((entry) => entry.id !== turn.id));
+    runRequest(turn.request, turn.file, priorTurns);
+  };
+
+  const stopThinking = (): void => {
+    abortRef.current?.abort();
+  };
+
+  const newConversation = (): void => {
+    runIdRef.current += 1;
+    abortRef.current?.abort();
+    setTurns([]);
+    setExpandedTurnIds(new Set());
+    setQuery('');
+    clearAttachment();
+    setAttachError(null);
+    setCopiedTurnId(null);
+    setCopyFailedTurnId(null);
+    textareaRef.current?.focus();
   };
 
   const acceptFiles = async (files: FileList | null): Promise<void> => {
@@ -988,10 +1245,14 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
       return;
     }
     const kind = resolveAttachmentKind(file);
-    /* Guard the drag-and-drop path (the picker's accept=.pdf,.txt,.png,.jpg
-       only filters the dialog): anything else would be uploaded verbatim to the
-       API and then rejected by the server's 415 file filter. */
-    if (kind !== 'image' && !/\.(pdf|txt)$/i.test(file.name)) {
+    if (kind === 'image') {
+      /* Honest limit: no OCR yet, so never pretend to read a picture. */
+      setAttachError(
+        'Image OCR is not available yet, so the studio cannot read pictures. Attach the same notes as a PDF or .txt file, or type the question instead.',
+      );
+      return;
+    }
+    if (!/\.(pdf|txt)$/i.test(file.name)) {
       setAttachError('Attach a .pdf or .txt document — other formats are not parsed.');
       return;
     }
@@ -1006,58 +1267,53 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
     if (nextMode === 'summarize' && !attachment) setSummarizeHint(true);
   };
 
-  const resetStudio = (): void => {
-    runIdRef.current += 1;
-    abortRef.current?.abort();
-    setPhase('idle');
-    setResult(null);
-    setPending(null);
-    setQuery('');
-    setAttachment(null);
-    setAttachmentText(null);
-    attachmentFileRef.current = null;
-    setAttachError(null);
-    setCopied(false);
-    textareaRef.current?.focus();
+  /* Arrow-key navigation across the mode tabs (roving tabindex). */
+  const handleTabKeyDown = (event: KeyboardEvent<HTMLDivElement>): void => {
+    const currentIndex = STUDIO_MODES.findIndex((entry) => entry.id === mode);
+    let nextIndex: number | null = null;
+    if (event.key === 'ArrowRight') nextIndex = (currentIndex + 1) % STUDIO_MODES.length;
+    else if (event.key === 'ArrowLeft') nextIndex = (currentIndex - 1 + STUDIO_MODES.length) % STUDIO_MODES.length;
+    else if (event.key === 'Home') nextIndex = 0;
+    else if (event.key === 'End') nextIndex = STUDIO_MODES.length - 1;
+    if (nextIndex === null) return;
+    event.preventDefault();
+    selectMode(STUDIO_MODES[nextIndex].id);
+    tabRefs.current[nextIndex]?.focus();
   };
 
-  /* The pearl currently on screen → the entry the Offline Vault saves. */
-  const activePearl = useMemo(() => {
-    if (!result) return null;
-    if (result.source === 'api') return { text: result.payload.highYieldPearl, sourceTag: result.payload.sourceTag };
-    if (result.source === 'local') return { text: result.answer.pearl, sourceTag: result.answer.sources[0] ?? null };
-    return { text: result.pearl.text, sourceTag: result.pearl.sourceTag };
-  }, [result]);
-
-  const savedPearl = activePearl ? savedPearls.find((pearl) => pearl.text === activePearl.text) ?? null : null;
-
-  const toggleSavePearl = (): void => {
-    if (!activePearl || !pending) return;
-    if (savedPearl) {
-      removePearl(savedPearl.id);
+  const toggleSavePearl = (turn: ConversationTurn): void => {
+    const pearl = pearlOfTurn(turn);
+    if (!pearl) return;
+    const existing = savedPearls.find((entry) => entry.text === pearl.text);
+    if (existing) {
+      removePearl(existing.id);
       return;
     }
     savePearl({
-      text: activePearl.text,
-      query: pending.query,
-      track: pending.track,
-      sourceTag: activePearl.sourceTag,
+      text: pearl.text,
+      query: turn.request.query,
+      track: turn.request.track,
+      sourceTag: pearl.sourceTag,
       kind: 'ai',
     });
   };
 
-  const handleCopy = async (): Promise<void> => {
-    if (!result || !pending) return;
+  const handleCopy = async (turn: ConversationTurn): Promise<void> => {
+    if (!turn.result || turn.result.source === 'error') return;
     const text =
-      result.source === 'api'
-        ? apiPayloadToPlainText(pending, result.payload)
-        : result.source === 'local'
-          ? answerToPlainText(pending, result.answer)
-          : recallPearlToPlainText(result.pearl);
+      turn.result.source === 'api'
+        ? apiPayloadToPlainText(turn.request, turn.result.payload)
+        : turn.result.source === 'local'
+          ? answerToPlainText(turn.request, turn.result.answer)
+          : recallPearlToPlainText(turn.result.pearl);
     const copiedOk = await copyText(text);
     if (copiedOk) {
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 1800);
+      setCopiedTurnId(turn.id);
+      setCopyFailedTurnId(null);
+      window.setTimeout(() => setCopiedTurnId((current) => (current === turn.id ? null : current)), 2400);
+    } else {
+      setCopyFailedTurnId(turn.id);
+      setCopiedTurnId(null);
     }
   };
 
@@ -1066,10 +1322,6 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
       event.preventDefault();
       if (canSubmit) runStudio(query);
     }
-  };
-
-  const handleComposerBlur = (event: FocusEvent<HTMLFormElement>): void => {
-    if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setComposerFocused(false);
   };
 
   const handleFileInput = (event: ChangeEvent<HTMLInputElement>): void => {
@@ -1101,136 +1353,186 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
   };
 
   const attachmentBadge = attachment ? ATTACHMENT_BADGES[attachment.kind] : null;
+  const latestTurnId = turns.length > 0 ? turns[turns.length - 1].id : null;
 
   return (
     <section
       ref={sectionRef}
-      aria-label="Free OBGYN AI assistant and PDF summarizer"
+      aria-label="Clinical AI Studio — medical education assistant for MBBS, NEET-PG, INI-CET and MD/MS"
       onDragEnter={handleDragEnter}
       onDragOver={handleDragOver}
       onDragLeave={handleDragLeave}
       onDrop={handleDrop}
       className={cn('relative', className)}
     >
-      {/* ─── Ambient bioluminescent aura · brightens on focus / drag / thinking ── */}
-      <motion.div
-        aria-hidden="true"
-        initial={false}
-        animate={{ opacity: isThinking && !reduceMotion ? [0.55, 1, 0.55] : auraActive ? 1 : 0.45 }}
-        transition={
-          isThinking && !reduceMotion
-            ? { duration: 2.4, repeat: Infinity, ease: 'easeInOut' }
-            : { duration: 0.45, ease: 'easeOut' }
-        }
-        className="pointer-events-none absolute -inset-3 rounded-[46px] bg-gradient-to-r from-sky-500/20 via-teal-400/20 to-indigo-500/20 blur-3xl"
-      />
-
-      {/* ─── Animated gradient hairline that wraps the glass card ─────────────── */}
-      <div className="relative rounded-[28px] bg-gradient-to-br from-[#4285F4]/35 via-[#14B8A6]/30 to-[#6366F1]/35 p-px sm:rounded-[36px]">
-        <div
-          className="relative overflow-hidden rounded-[27px] border border-white/70 bg-white/75 p-4 shadow-[0_30px_80px_-40px_rgba(30,64,175,0.4),0_10px_28px_-20px_rgba(15,23,42,0.18),inset_0_1px_0_rgba(255,255,255,0.95)] backdrop-blur-2xl backdrop-saturate-[190%] transition-all duration-500 sm:rounded-[35px] sm:p-5 md:p-6 dark:border-white/10 dark:bg-[#0F1423]/75 dark:shadow-[0_30px_80px_-34px_rgba(0,0,0,0.55),inset_0_1px_0_rgba(255,255,255,0.06)]"
-          style={{
-            backgroundImage:
-              'radial-gradient(95% 85% at 0% 0%, rgba(66,133,244,0.09), transparent 55%), radial-gradient(90% 85% at 100% 0%, rgba(20,184,166,0.1), transparent 52%), radial-gradient(90% 80% at 50% 100%, rgba(99,102,241,0.06), transparent 58%)',
-          }}
-        >
-          {/* ─── Header ─────────────────────────────────────────────────────────── */}
-          <div className="relative mb-4 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+      <div className="ai-studio-card relative overflow-hidden rounded-[24px] sm:rounded-[28px]">
+        <div aria-hidden="true" className="ai-studio-hairline h-[3px] w-full" />
+        <div className="p-4 sm:p-5 md:p-6">
+          {/* ─── Header ─────────────────────────────────────────────────────── */}
+          <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
             <div className="flex min-w-0 items-start gap-3">
               <span
-                className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-[#1A73E8] via-[#2563EB] to-[#0D9488] text-white shadow-[0_12px_24px_-12px_rgba(37,99,235,0.75),inset_0_1px_0_rgba(255,255,255,0.35)]"
+                className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#141b34] text-[#d6bc8a] dark:bg-[#2e3a63]"
                 aria-hidden="true"
               >
-                <Sparkles className="h-[19px] w-[19px]" strokeWidth={1.8} />
+                <Stethoscope className="h-[19px] w-[19px]" strokeWidth={1.8} />
               </span>
               <div className="min-w-0">
-                <div className="flex flex-wrap items-center gap-2">
-                  <h2 className="font-display text-[17px] font-bold tracking-[-0.025em] text-slate-900 sm:text-xl dark:text-white">
+                <p className="ai-studio-eyebrow">Medical education assistant</p>
+                <div className="mt-0.5 flex flex-wrap items-center gap-2">
+                  <h2 className="font-serif text-[22px] leading-tight tracking-[-0.01em] text-slate-900 sm:text-2xl dark:text-white">
                     Clinical AI Studio
                   </h2>
                   <span
                     className={cn(
-                      'inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-[10px] font-semibold',
+                      'inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-[10.5px] font-semibold',
                       online
-                        ? 'border-emerald-500/20 bg-emerald-50/80 text-emerald-700 dark:border-emerald-400/20 dark:bg-emerald-400/10 dark:text-emerald-300'
-                        : 'border-amber-500/20 bg-amber-50/80 text-amber-700 dark:border-amber-400/20 dark:bg-amber-400/10 dark:text-amber-300',
+                        ? 'border-emerald-700/25 bg-emerald-50 text-emerald-800 dark:border-emerald-300/25 dark:bg-emerald-400/10 dark:text-emerald-200'
+                        : 'border-amber-700/30 bg-amber-50 text-amber-800 dark:border-amber-300/25 dark:bg-amber-400/10 dark:text-amber-200',
                     )}
                   >
                     {online ? (
-                      <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
-                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-50 motion-reduce:animate-none" />
-                        <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
-                      </span>
+                      <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-emerald-600 dark:bg-emerald-300" />
                     ) : (
                       <WifiOff className="h-3 w-3" aria-hidden="true" />
                     )}
                     {online ? 'Online' : 'Offline · curated vault'}
                   </span>
                 </div>
-                <p className="mt-1 max-w-md text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-                  Ask clinical questions, summarise lecture PDFs or generate flashcards — answers include an exam pearl and references.
+                <p className="mt-1 max-w-md text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                  For MBBS, NEET-PG, INI-CET and MD/MS revision — ask doubts in any subject, summarise
+                  PDF notes, or generate flashcards and MCQs with an exam pearl and references.
                 </p>
               </div>
             </div>
 
-            <div
-              role="radiogroup"
-              aria-label="Answer depth"
-              className="flex shrink-0 items-center gap-1 self-start rounded-full border border-slate-200/80 bg-white/70 p-1 shadow-[inset_0_1px_2px_rgba(15,23,42,0.04)] backdrop-blur-sm dark:border-white/10 dark:bg-white/[0.06]"
-            >
-              {TRACK_OPTIONS.map((option) => (
+            <div className="flex shrink-0 flex-wrap items-center gap-2 self-start">
+              {turns.length > 0 ? (
                 <button
-                  key={option.id}
                   type="button"
-                  role="radio"
-                  aria-checked={track === option.id}
-                  title={option.hint}
-                  onClick={() => setTrack(option.id)}
+                  onClick={newConversation}
                   className={cn(
-                    'h-7 rounded-full px-3 text-[11px] font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40',
-                    track === option.id
-                      ? 'bg-slate-900 text-white shadow-[0_6px_14px_-8px_rgba(15,23,42,0.6)] dark:bg-white dark:text-slate-900'
-                      : 'text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white',
+                    'ai-chip inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[12px] font-semibold transition-colors',
+                    FOCUS_RING,
                   )}
                 >
-                  {option.label}
+                  <Plus className="h-3.5 w-3.5" strokeWidth={2.2} aria-hidden="true" />
+                  New conversation
                 </button>
-              ))}
+              ) : null}
+              <div
+                role="radiogroup"
+                aria-label="Answer depth"
+                className="flex items-center gap-1 rounded-full border border-slate-300/80 bg-white p-1 dark:border-white/15 dark:bg-white/[0.05]"
+              >
+                {TRACK_OPTIONS.map((option) => (
+                  <button
+                    key={option.id}
+                    type="button"
+                    role="radio"
+                    aria-checked={track === option.id}
+                    aria-label={`${option.label} — ${option.hint}`}
+                    title={option.hint}
+                    onClick={() => setTrack(option.id)}
+                    className={cn(
+                      'inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[12px] font-semibold transition-colors',
+                      FOCUS_RING,
+                      track === option.id
+                        ? 'bg-[#141b34] text-[#f8f7f2] dark:bg-[#d6bc8a] dark:text-[#141b34]'
+                        : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white',
+                    )}
+                  >
+                    {option.label}
+                    <span className={cn('hidden text-[10.5px] font-medium lg:inline', track === option.id ? 'opacity-75' : 'text-slate-500 dark:text-slate-400')}>
+                      {option.hint}
+                    </span>
+                  </button>
+                ))}
+              </div>
             </div>
           </div>
 
-          {/* ─── Composer ───────────────────────────────────────────────────────── */}
+          {/* ─── Conversation transcript ────────────────────────────────────── */}
+          {turns.length > 0 ? (
+            <div
+              ref={transcriptRef}
+              aria-label="Conversation"
+              className="ai-transcript mb-4 max-h-[560px] space-y-4 overflow-y-auto overscroll-contain rounded-2xl border border-slate-200 bg-[#fbfaf7] p-3 sm:p-4 dark:border-white/10 dark:bg-black/20"
+            >
+              {turns.map((turn) => {
+                const pearl = pearlOfTurn(turn);
+                return (
+                  <TurnPanel
+                    key={turn.id}
+                    turn={turn}
+                    isLatest={turn.id === latestTurnId}
+                    expanded={expandedTurnIds.has(turn.id)}
+                    copied={copiedTurnId === turn.id}
+                    copyFailed={copyFailedTurnId === turn.id}
+                    saved={pearl !== null && savedPearls.some((entry) => entry.text === pearl.text)}
+                    onToggleExpand={() =>
+                      setExpandedTurnIds((prev) => {
+                        const next = new Set(prev);
+                        if (next.has(turn.id)) next.delete(turn.id);
+                        else next.add(turn.id);
+                        return next;
+                      })
+                    }
+                    onCopy={() => void handleCopy(turn)}
+                    onToggleSave={() => toggleSavePearl(turn)}
+                    onFollowUp={(question, followUpMode) =>
+                      runStudio(question, { useAttachment: false, mode: followUpMode })
+                    }
+                    onRetry={() => retryTurn(turn)}
+                    onStop={stopThinking}
+                  />
+                );
+              })}
+            </div>
+          ) : null}
+
+          {/* ─── Composer ───────────────────────────────────────────────────── */}
           <form
             noValidate
             onSubmit={(event) => {
               event.preventDefault();
               if (canSubmit) runStudio(query);
             }}
-            onFocus={() => setComposerFocused(true)}
-            onBlur={handleComposerBlur}
             className={cn(
-              'relative rounded-[20px] border border-slate-200/70 bg-white/90 px-3.5 pb-3 pt-2.5 shadow-[0_12px_36px_-26px_rgba(15,23,42,0.35),inset_0_1px_0_rgba(255,255,255,1)] backdrop-blur-xl transition-all duration-300 focus-within:border-teal-500/45 focus-within:shadow-[0_18px_44px_-24px_rgba(13,148,136,0.3),0_0_0_3px_rgba(20,184,166,0.08)] sm:px-4',
-              'dark:border-white/10 dark:bg-[#0E1322]/90 dark:focus-within:shadow-[0_18px_44px_-24px_rgba(20,184,166,0.35),0_0_0_3px_rgba(45,212,191,0.08)]',
-              summarizeHint && !attachment && 'border-teal-500 shadow-[0_18px_44px_-24px_rgba(13,148,136,0.3),0_0_0_3px_rgba(20,184,166,0.08)]',
+              'relative rounded-2xl border bg-white px-3.5 pb-3 pt-2.5 shadow-sm transition-colors focus-within:border-[#b08d4f]/70 sm:px-4 dark:bg-[#0e1322]',
+              summarizeHint && !attachment
+                ? 'border-[#b08d4f]'
+                : 'border-slate-300/80 dark:border-white/15',
             )}
           >
-            {/* Mode switch — what the studio should do with the input */}
-            <div role="tablist" aria-label="Assistant mode" className="flex w-full gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-              {STUDIO_MODES.map((entry) => {
+            <div
+              role="tablist"
+              aria-label="Assistant mode"
+              onKeyDown={handleTabKeyDown}
+              className="flex w-full gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            >
+              {STUDIO_MODES.map((entry, index) => {
                 const isActive = mode === entry.id;
                 const Icon = entry.icon;
                 return (
                   <button
                     key={entry.id}
+                    ref={(element) => {
+                      tabRefs.current[index] = element;
+                    }}
+                    id={tabIdFor(entry.id)}
                     role="tab"
                     type="button"
                     aria-selected={isActive}
+                    aria-controls={panelId}
+                    tabIndex={isActive ? 0 : -1}
                     onClick={() => selectMode(entry.id)}
                     className={cn(
-                      'inline-flex h-8 shrink-0 touch-manipulation items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40',
+                      'inline-flex min-h-[40px] shrink-0 touch-manipulation items-center gap-1.5 rounded-lg px-3 text-[12.5px] font-medium transition-colors',
+                      FOCUS_RING,
                       isActive
-                        ? 'bg-gradient-to-r from-teal-500/15 via-sky-500/10 to-blue-500/10 text-teal-800 ring-1 ring-inset ring-teal-500/15 dark:from-teal-400/15 dark:via-sky-400/10 dark:to-blue-400/10 dark:text-teal-200 dark:ring-teal-300/15'
-                        : 'text-slate-500 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/5 dark:hover:text-white',
+                        ? 'bg-[#141b34] text-[#f8f7f2] dark:bg-[#d6bc8a] dark:text-[#141b34]'
+                        : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-white',
                     )}
                   >
                     <Icon className="h-3.5 w-3.5" strokeWidth={1.9} aria-hidden="true" />
@@ -1241,189 +1543,178 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
               })}
             </div>
 
-            {/* Attachment preview chip */}
-            <AnimatePresence initial={false}>
-              {attachment && attachmentBadge ? (
-                <motion.div
-                  key={attachment.name}
-                  initial={reduceMotion ? false : { opacity: 0, y: -4, scale: 0.98 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: -4, scale: 0.98 }}
-                  transition={{ duration: 0.18, ease: 'easeOut' }}
-                  className="mt-2.5 flex w-fit max-w-full items-center gap-2.5 rounded-xl border border-slate-200/80 bg-white/75 px-2.5 py-1.5 shadow-sm backdrop-blur-md dark:border-white/10 dark:bg-white/[0.06]"
-                >
-                  <span className={cn('grid h-6 w-7 shrink-0 place-items-center rounded-md font-mono text-[8px] font-bold tracking-wide text-white', attachmentBadge.className)}>
-                    {attachmentBadge.label}
-                  </span>
-                  <span className="min-w-0 flex-1 truncate text-xs font-medium text-slate-700 dark:text-slate-200">{attachment.name}</span>
-                  <span className="shrink-0 font-mono text-[10px] tabular-nums text-slate-400 dark:text-slate-500">{formatBytes(attachment.sizeBytes)}</span>
-                  <button
-                    type="button"
-                    aria-label={`Remove ${attachment.name}`}
-                    onClick={() => {
-                      setAttachment(null);
-                      setAttachmentText(null);
-                      attachmentFileRef.current = null;
-                    }}
-                    className="grid h-7 w-7 shrink-0 touch-manipulation place-items-center rounded-full text-slate-400 transition-colors duration-150 hover:bg-slate-900/5 hover:text-slate-700 sm:h-5 sm:w-5 dark:hover:bg-white/10 dark:hover:text-white"
+            <div role="tabpanel" id={panelId} aria-labelledby={tabIdFor(mode)}>
+              {/* Attachment preview chip */}
+              <AnimatePresence initial={false}>
+                {attachment && attachmentBadge ? (
+                  <motion.div
+                    key={attachment.name}
+                    initial={reduceMotion ? false : { opacity: 0, y: -4 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -4 }}
+                    transition={{ duration: reduceMotion ? 0 : 0.18, ease: 'easeOut' }}
+                    className="mt-2.5 flex w-fit max-w-full flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-slate-300/80 bg-[#fbfaf7] py-1 pl-2.5 pr-1 dark:border-white/15 dark:bg-white/[0.05]"
                   >
-                    <X className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
-                  </button>
-                </motion.div>
+                    <span className={cn('grid h-6 w-7 shrink-0 place-items-center rounded-md font-mono text-[8px] font-bold tracking-wide text-white', attachmentBadge.className)}>
+                      {attachmentBadge.label}
+                    </span>
+                    <span className="min-w-0 truncate text-xs font-medium text-slate-800 dark:text-slate-100">{attachment.name}</span>
+                    <span className="shrink-0 font-mono text-[10.5px] tabular-nums text-slate-500 dark:text-slate-400">
+                      {formatBytes(attachment.sizeBytes)}
+                    </span>
+                    <span className="text-[11px] text-slate-500 dark:text-slate-400">
+                      Sent with your next message only, then cleared.
+                    </span>
+                    <button
+                      type="button"
+                      aria-label={`Remove ${attachment.name}`}
+                      onClick={clearAttachment}
+                      className={cn(
+                        'grid h-10 w-10 shrink-0 touch-manipulation place-items-center rounded-full text-slate-500 transition-colors hover:bg-slate-900/5 hover:text-slate-800 dark:hover:bg-white/10 dark:hover:text-white',
+                        FOCUS_RING,
+                      )}
+                    >
+                      <X className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
+                    </button>
+                  </motion.div>
+                ) : null}
+              </AnimatePresence>
+
+              <textarea
+                ref={textareaRef}
+                value={query}
+                rows={2}
+                maxLength={MAX_QUERY_CHARS}
+                onChange={(event) => setQuery(event.target.value)}
+                onKeyDown={handleComposerKeyDown}
+                placeholder={turns.length > 0 ? 'Ask a follow-up…' : activeMode.placeholder}
+                aria-label={turns.length > 0 ? 'Ask a follow-up question' : activeMode.label}
+                className="mt-2 max-h-[152px] min-h-[52px] w-full resize-none bg-transparent px-1 text-base leading-relaxed text-slate-800 outline-none placeholder:text-slate-500 sm:text-sm dark:text-slate-100 dark:placeholder:text-slate-400"
+              />
+
+              <div className="mt-2 flex items-center gap-2 border-t border-slate-200 pt-2.5 dark:border-white/10">
+                <button
+                  type="button"
+                  onClick={() => fileInputRef.current?.click()}
+                  title="Attach a PDF or .txt (max 10 MB). Image OCR is not available yet."
+                  className={cn(
+                    'inline-flex min-h-[40px] shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full px-3 text-xs font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:text-slate-200 dark:hover:bg-white/10 dark:hover:text-white',
+                    FOCUS_RING,
+                  )}
+                >
+                  <Paperclip className="h-4 w-4 sm:h-3.5 sm:w-3.5" strokeWidth={1.8} aria-hidden="true" />
+                  <span>Attach</span>
+                </button>
+
+                <span className="ml-auto hidden items-center gap-1 text-[11px] text-slate-500 md:inline-flex dark:text-slate-400">
+                  <CornerDownLeft className="h-3 w-3" aria-hidden="true" /> Enter to send · Shift + Enter for a new line
+                </span>
+                {query.length > MAX_QUERY_CHARS * 0.8 ? (
+                  <span className="font-mono text-[10.5px] tabular-nums text-slate-500">
+                    {query.length}/{MAX_QUERY_CHARS}
+                  </span>
+                ) : null}
+
+                <button
+                  type="submit"
+                  disabled={!canSubmit}
+                  className={cn(
+                    'ml-auto inline-flex min-h-[40px] shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full bg-[#141b34] px-4 text-xs font-semibold text-[#f8f7f2] transition-colors hover:bg-[#2e3a63] disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500 md:ml-2 dark:bg-[#d6bc8a] dark:text-[#141b34] dark:hover:bg-[#e3cf9f] dark:disabled:bg-white/15 dark:disabled:text-slate-500',
+                    FOCUS_RING,
+                  )}
+                >
+                  {isThinking ? (
+                    <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={2} aria-hidden="true" />
+                  ) : (
+                    <ArrowUp className="h-3.5 w-3.5" strokeWidth={2.2} aria-hidden="true" />
+                  )}
+                  <span>{isThinking ? 'Working…' : activeMode.submitLabel}</span>
+                </button>
+              </div>
+
+              {attachError ? (
+                <p role="alert" className="mt-2 text-[11.5px] font-medium leading-relaxed text-rose-700 dark:text-rose-300">
+                  {attachError}
+                </p>
               ) : null}
-            </AnimatePresence>
-
-            {/* Auto-expanding input */}
-            <textarea
-              ref={textareaRef}
-              value={query}
-              rows={2}
-              maxLength={MAX_QUERY_CHARS}
-              onChange={(event) => setQuery(event.target.value)}
-              onKeyDown={handleComposerKeyDown}
-              placeholder={activeMode.placeholder}
-              aria-label={activeMode.label}
-              className="mt-2 max-h-[152px] min-h-[52px] w-full resize-none bg-transparent px-1 text-base leading-relaxed text-slate-800 outline-none placeholder:text-slate-400 sm:text-sm dark:text-slate-100 dark:placeholder:text-slate-500"
-            />
-
-            {/* Action rail */}
-            <div className="mt-2 flex items-center gap-2 border-t border-slate-100 pt-2.5 dark:border-white/5">
-              <button
-                type="button"
-                onClick={() => fileInputRef.current?.click()}
-                title="Attach a PDF or .txt (max 10 MB)"
-                className="inline-flex h-9 shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full px-3 text-xs font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40 dark:text-slate-300 dark:hover:bg-white/10 dark:hover:text-white"
-              >
-                <Paperclip className="h-4 w-4 sm:h-3.5 sm:w-3.5" strokeWidth={1.8} aria-hidden="true" />
-                <span>Attach</span>
-              </button>
-
-              <span className="ml-auto hidden items-center gap-1 text-[10.5px] text-slate-400 md:inline-flex dark:text-slate-500">
-                <CornerDownLeft className="h-3 w-3" aria-hidden="true" /> Enter to send · Shift + Enter for a new line
-              </span>
-              {query.length > MAX_QUERY_CHARS * 0.8 ? (
-                <span className="font-mono text-[10px] tabular-nums text-slate-400">{query.length}/{MAX_QUERY_CHARS}</span>
-              ) : null}
-
-              <button
-                type="submit"
-                disabled={!canSubmit}
-                className="ml-auto inline-flex h-9 shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full bg-gradient-to-r from-[#1A73E8] to-[#0D9488] px-4 text-xs font-semibold text-white shadow-[0_10px_20px_-10px_rgba(13,148,136,0.65),inset_0_1px_0_rgba(255,255,255,0.25)] transition-all duration-200 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/50 disabled:cursor-not-allowed disabled:bg-none disabled:bg-slate-300 disabled:shadow-none md:ml-2 dark:disabled:bg-white/15 dark:disabled:text-slate-500"
-              >
-                {isThinking ? (
-                  <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={2} aria-hidden="true" />
-                ) : (
-                  <ArrowUp className="h-3.5 w-3.5" strokeWidth={2.2} aria-hidden="true" />
-                )}
-                <span>{isThinking ? 'Working…' : activeMode.submitLabel}</span>
-              </button>
             </div>
-
-            {attachError ? <p className="mt-2 text-[11px] font-medium text-rose-500">{attachError}</p> : null}
           </form>
 
           <input
             ref={fileInputRef}
             id={fileInputId}
             type="file"
-            accept=".pdf,.txt,.png,.jpg"
-            aria-label="Attach a PDF, text or image file"
+            accept=".pdf,.txt,.png,.jpg,.jpeg,.webp"
+            aria-label="Attach a PDF or text file (image OCR is not available yet)"
             className="hidden"
             aria-hidden="true"
             tabIndex={-1}
             onChange={handleFileInput}
           />
 
-          {/* ─── Suggestions (per mode) ─────────────────────────────────────────── */}
-          {mode === 'summarize' && !attachment ? (
-            <p className="mt-3 flex items-center gap-1.5 text-[11.5px] text-slate-500 dark:text-slate-400">
-              <FileUp className="h-3.5 w-3.5 text-teal-600 dark:text-teal-300" aria-hidden="true" />
-              Drag a PDF or .txt anywhere onto this card, or use Attach (max 10 MB).
-            </p>
-          ) : (
-            <div className="-mx-1 mt-3 flex snap-x items-center gap-2 overflow-x-auto px-1 pb-1 no-scrollbar">
-              <span className="shrink-0 text-[11px] font-medium text-slate-400 dark:text-slate-500">Try</span>
-              {starterPrompts.map((prompt) => (
-                <button
-                  key={prompt.id}
-                  type="button"
-                  onClick={() => runStudio(prompt.query, { track: prompt.track, useAttachment: false, mode: prompt.mode })}
-                  className="inline-flex h-8 shrink-0 touch-manipulation snap-start items-center gap-1.5 whitespace-nowrap rounded-full border border-slate-200/70 bg-white/70 px-3 text-[11.5px] font-medium text-slate-600 shadow-[0_1px_0_rgba(255,255,255,0.8)] transition-all hover:border-teal-500/30 hover:bg-white hover:text-slate-900 hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-300 dark:shadow-none dark:hover:bg-white/10 dark:hover:text-white"
-                >
-                  {mode === 'flashcards' ? (
-                    <Zap className="h-3 w-3 text-amber-500" strokeWidth={2} aria-hidden="true" />
-                  ) : (
-                    <Stethoscope className="h-3 w-3 text-teal-600 dark:text-teal-300" strokeWidth={2} aria-hidden="true" />
-                  )}
-                  <span>{prompt.label}</span>
-                </button>
-              ))}
-            </div>
-          )}
+          {/* ─── Suggestions (per mode, before the first turn) ──────────────── */}
+          {turns.length === 0 ? (
+            mode === 'summarize' ? (
+              <p className="mt-3 flex items-center gap-1.5 text-[11.5px] text-slate-600 dark:text-slate-300">
+                <FileUp className="h-3.5 w-3.5 shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]" aria-hidden="true" />
+                Drag a PDF or .txt anywhere onto this card, or use Attach (max 10 MB). Image OCR is not
+                available yet — attach notes as PDF/TXT.
+              </p>
+            ) : (
+              <div className="-mx-1 mt-3 flex snap-x items-center gap-2 overflow-x-auto px-1 pb-1 no-scrollbar">
+                <span className="shrink-0 text-[11px] font-medium text-slate-500 dark:text-slate-400">Try</span>
+                {starterPrompts.map((prompt) => (
+                  <button
+                    key={prompt.id}
+                    type="button"
+                    disabled={isThinking}
+                    onClick={() => runStudio(prompt.query, { useAttachment: false, mode: prompt.mode })}
+                    className={cn(
+                      'ai-chip inline-flex min-h-[40px] shrink-0 touch-manipulation snap-start items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 text-[11.5px] font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-60',
+                      FOCUS_RING,
+                    )}
+                  >
+                    {mode === 'flashcards' ? (
+                      <Zap className="h-3 w-3 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
+                    ) : mode === 'mcq' ? (
+                      <ListChecks className="h-3 w-3 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
+                    ) : (
+                      <Stethoscope className="h-3 w-3 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
+                    )}
+                    <span>{prompt.label}</span>
+                  </button>
+                ))}
+              </div>
+            )
+          ) : null}
 
-          <p className="mt-2 flex items-center gap-1.5 text-[10.5px] text-slate-400 dark:text-slate-500">
-            <ShieldCheck className="h-3 w-3" aria-hidden="true" />
-            For exam revision. AI can make mistakes — verify against current guidelines before clinical use.
+          <p className="mt-3 flex items-start gap-1.5 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
+            <ShieldCheck className="mt-px h-3.5 w-3.5 shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
+            {DISCLAIMER}
           </p>
-
-          {/* ─── Expandable glass response drawer ──────────────────────────────── */}
-          <AnimatePresence initial={false}>
-            {phase !== 'idle' ? (
-              <motion.div
-                key="studio-drawer"
-                layout
-                initial={reduceMotion ? false : { opacity: 0, height: 0 }}
-                animate={{ opacity: 1, height: 'auto' }}
-                exit={{ opacity: 0, height: 0 }}
-                transition={
-                  reduceMotion
-                    ? { duration: 0 }
-                    : { height: { type: 'tween', duration: 0.42, ease: EASE_OUT_EXPO }, opacity: { duration: 0.24, ease: 'easeOut' } }
-                }
-                className="overflow-hidden"
-              >
-                <div ref={drawerRef} className="pt-4 sm:pt-5">
-                  <div className="rounded-[20px] border border-white/70 bg-white/65 p-3.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.8)] backdrop-blur-xl sm:p-4 md:p-5 dark:border-white/10 dark:bg-white/[0.04]">
-                    {isThinking ? (
-                      <ThinkingPanel />
-                    ) : result && pending ? (
-                      <ResultPanel
-                        request={pending}
-                        result={result}
-                        copied={copied}
-                        saved={savedPearl !== null}
-                        onCopy={() => void handleCopy()}
-                        onClear={resetStudio}
-                        onFollowUp={(question) => runStudio(question, { useAttachment: false, mode: 'ask', track: pending.track })}
-                        onToggleSave={toggleSavePearl}
-                      />
-                    ) : null}
-                  </div>
-                </div>
-              </motion.div>
-            ) : null}
-          </AnimatePresence>
-
-          {/* ─── Full-card dropzone overlay ────────────────────────────────────── */}
-          <AnimatePresence>
-            {isDragging ? (
-              <motion.div
-                key="studio-dropzone"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 0.15, ease: 'easeOut' }}
-                className="pointer-events-none absolute inset-0 z-30 grid place-items-center rounded-[24px] border-2 border-dashed border-blue-400/60 bg-blue-500/[0.08] backdrop-blur-sm sm:rounded-[32px]"
-              >
-                <div className="chip-glass flex flex-col items-center gap-1.5 rounded-2xl px-6 py-4">
-                  <FileUp className="h-5 w-5 text-[#1A73E8] dark:text-[#8AB4F8]" strokeWidth={1.8} aria-hidden="true" />
-                  <p className="text-sm font-semibold text-slate-700 dark:text-slate-100">Drop to attach PDF / notes</p>
-                  <p className="font-mono text-[10px] tracking-[0.08em] text-slate-400">.PDF · .TXT · .PNG · .JPG</p>
-                </div>
-              </motion.div>
-            ) : null}
-          </AnimatePresence>
         </div>
+
+        {/* ─── Full-card dropzone overlay ─────────────────────────────────── */}
+        <AnimatePresence>
+          {isDragging ? (
+            <motion.div
+              key="studio-dropzone"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: reduceMotion ? 0 : 0.15, ease: 'easeOut' }}
+              className="pointer-events-none absolute inset-0 z-30 grid place-items-center border-2 border-dashed border-[#b08d4f]/70 bg-[#141b34]/[0.06] dark:bg-[#d6bc8a]/[0.06]"
+            >
+              <div className="flex flex-col items-center gap-1.5 rounded-2xl border border-slate-300/80 bg-white px-6 py-4 shadow-lg dark:border-white/15 dark:bg-[#141b34]">
+                <FileUp className="h-5 w-5 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={1.8} aria-hidden="true" />
+                <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">Drop to attach PDF / notes</p>
+                <p className="font-mono text-[10px] tracking-[0.08em] text-slate-500 dark:text-slate-400">
+                  .PDF · .TXT · MAX 10 MB
+                </p>
+              </div>
+            </motion.div>
+          ) : null}
+        </AnimatePresence>
       </div>
     </section>
   );

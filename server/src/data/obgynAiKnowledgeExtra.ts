@@ -93,7 +93,7 @@ export const ECTOPIC: ObgynTopic = {
     PG: ['PUL with a plateauing β-hCG — next step?', 'Salpingostomy vs salpingectomy — how do you choose?', 'Caesarean-scar ectopic — management options'],
   },
   sourceTag: {
-    UG: 'Synthesized for UG • Dutta + NCERT aligned',
+    UG: 'Synthesized for UG • Dutta + MBBS foundations aligned',
     PG: 'Synthesized for PG • Williams 26e, RCOG GTG 21 & FOGSI aligned',
   },
 };
@@ -184,7 +184,7 @@ export const SHOULDER: ObgynTopic = {
     PG: ['HELPERR step by step', 'Posterior-arm delivery — technique and risks', 'How do you document shoulder dystocia?'],
   },
   sourceTag: {
-    UG: 'Synthesized for UG • Dutta + NCERT aligned',
+    UG: 'Synthesized for UG • Dutta + MBBS foundations aligned',
     PG: 'Synthesized for PG • RCOG GTG 42, ACOG & Williams aligned',
   },
 };
@@ -268,7 +268,7 @@ export const PCOS: ObgynTopic = {
     PG: ['Letrozole vs clomiphene — the evidence', 'How do you protect the endometrium in PCOS?', 'PCOS in pregnancy — what are the risks?'],
   },
   sourceTag: {
-    UG: 'Synthesized for UG • Dutta + NCERT aligned',
+    UG: 'Synthesized for UG • Dutta + MBBS foundations aligned',
     PG: 'Synthesized for PG • ESHRE 2023, Williams & Shaw aligned',
   },
 };
@@ -350,7 +350,7 @@ export const FIBROID: ObgynTopic = {
     PG: ['FIGO fibroid classification 0-8', 'GnRH agonist before myomectomy — benefits and limits', 'UAE vs myomectomy — how do you counsel?'],
   },
   sourceTag: {
-    UG: 'Synthesized for UG • Dutta + NCERT aligned',
+    UG: 'Synthesized for UG • Dutta + MBBS foundations aligned',
     PG: 'Synthesized for PG • Williams 26e, FIGO & RCOG aligned',
   },
 };
@@ -431,7 +431,7 @@ export const GDM: ObgynTopic = {
     PG: ['IADPSG vs DIPSI — which do you use?', 'Metformin vs insulin in GDM', 'Delivery timing in GDM on insulin'],
   },
   sourceTag: {
-    UG: 'Synthesized for UG • Dutta + NCERT aligned',
+    UG: 'Synthesized for UG • Dutta + MBBS foundations aligned',
     PG: 'Synthesized for PG • WHO 2013, FIGO & Dutta aligned',
   },
 };
@@ -509,7 +509,7 @@ const OVARIAN_TORSION: ObgynTopic = {
     PG: ['Ovarian torsion vs ectopic pregnancy — how do you distinguish?', 'When is oophorectomy indicated in torsion?', 'When should oophoropexy be considered?'],
   },
   sourceTag: {
-    UG: 'Synthesized for UG • Dutta + NCERT aligned',
+    UG: 'Synthesized for UG • Dutta + MBBS foundations aligned',
     PG: "Synthesized for PG • Williams, Shaw's & gynaecological emergency guidance aligned",
   },
 };
@@ -590,7 +590,7 @@ const MEDICAL_ABORTION: ObgynTopic = {
     PG: ['Medical vs surgical evacuation — how do you choose?', 'Misoprostol-only regimen and dosing', 'Rh-negative prophylaxis after medical abortion'],
   },
   sourceTag: {
-    UG: 'Synthesized for UG • Dutta + NCERT aligned',
+    UG: 'Synthesized for UG • Dutta + MBBS foundations aligned',
     PG: 'Synthesized for PG • WHO Abortion Care Guideline & FIGO aligned',
   },
 };
@@ -677,7 +677,7 @@ const SECONDARY_AMENORRHOEA: ObgynTopic = {
     PG: ['Secondary amenorrhoea with high FSH — next steps?', 'How do you investigate suspected Asherman syndrome?', 'When is pituitary MRI indicated?'],
   },
   sourceTag: {
-    UG: 'Synthesized for UG • Dutta + NCERT aligned',
+    UG: 'Synthesized for UG • Dutta + MBBS foundations aligned',
     PG: "Synthesized for PG • Williams, Speroff's & ESHRE aligned",
   },
 };
@@ -762,7 +762,7 @@ const APGAR: ObgynTopic = {
     PG: ['How does Apgar differ from a cord pH assessment?', 'What changes the Apgar score besides hypoxia?', 'When do you repeat the Apgar score?'],
   },
   sourceTag: {
-    UG: 'Synthesized for UG • Dutta + NCERT aligned',
+    UG: 'Synthesized for UG • Dutta + MBBS foundations aligned',
     PG: 'Synthesized for PG • Williams Obstetrics, ACOG & WHO newborn guidance aligned',
   },
 };

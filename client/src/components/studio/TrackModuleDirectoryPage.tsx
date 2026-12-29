@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { useQueryClient } from '@tanstack/react-query';
 import {
@@ -10,7 +10,9 @@ import {
   BookOpen,
   Check,
   Clock3,
+  Flame,
   GraduationCap,
+  Layers,
   Pencil,
   Search,
   Signal,
@@ -42,7 +44,6 @@ import { applyIndexEntry, applyModuleOverride } from '@/lib/contentOverrides';
 import { clearDraft, readDraft, saveDraft } from '@/lib/editDraftCache';
 import { consumeEditParam, isEditUnlocked } from '@/lib/editMode';
 import { navigate, useLocation } from '@/lib/router';
-import { withFilterTween } from '@/lib/motion';
 import { cn } from '@/lib/utils';
 import {
   STUDIO_TRACK_THEME,
@@ -56,18 +57,18 @@ import type { TrackId } from '@/types/tracks';
 import { moduleOverrideSchema } from '@/types/content';
 import type { ZodIssue } from 'zod';
 
-const TABS: readonly { id: StudioTabId; label: string; short: string; emoji: string }[] = [
-  { id: 'notes', label: 'Visual Concept Notes', short: 'Notes', emoji: '📖' },
-  { id: 'simulator', label: 'Interactive Clinical Simulator', short: 'Simulator', emoji: '📈' },
-  { id: 'flashcards', label: 'Flashcards & Rapid MCQs', short: 'Cards & MCQs', emoji: '🃏' },
+const TABS: readonly { id: StudioTabId; label: string; short: string; icon: typeof BookOpen }[] = [
+  { id: 'notes', label: 'Visual Concept Notes', short: 'Notes', icon: BookOpen },
+  { id: 'simulator', label: 'Interactive Clinical Simulator', short: 'Simulator', icon: Activity },
+  { id: 'flashcards', label: 'Flashcards & Rapid MCQs', short: 'Cards & MCQs', icon: Layers },
 ];
 
 /** PG clinical vaults ship notes + active recall only — no simulator tab. */
-const PG_TABS: readonly { id: StudioTabId; label: string; short: string; emoji: string }[] = TABS.filter(
+const PG_TABS: readonly { id: StudioTabId; label: string; short: string; icon: typeof BookOpen }[] = TABS.filter(
   (entry) => entry.id !== 'simulator',
 );
 
-function tabsFor(trackId: TrackId): readonly { id: StudioTabId; label: string; short: string; emoji: string }[] {
+function tabsFor(trackId: TrackId): readonly { id: StudioTabId; label: string; short: string; icon: typeof BookOpen }[] {
   return trackId === 'NEET_PG' ? PG_TABS : TABS;
 }
 
@@ -167,6 +168,23 @@ function moduleHaystack(module: StudioModule): string {
     .toLowerCase();
 }
 
+/*
+ * Search haystacks join every note, card and MCQ of a module — far too much
+ * string work to redo on each keystroke. Cache per module object (WeakMap,
+ * so edited/replaced modules are naturally re-indexed) and build lazily on
+ * the first search only.
+ */
+const haystackCache = new WeakMap<StudioModule, string>();
+
+function cachedHaystack(module: StudioModule): string {
+  let haystack = haystackCache.get(module);
+  if (haystack === undefined) {
+    haystack = moduleHaystack(module);
+    haystackCache.set(module, haystack);
+  }
+  return haystack;
+}
+
 function moduleNumberOf(modules: readonly StudioModule[], moduleId: string): string {
   return String(modules.findIndex((entry) => entry.id === moduleId) + 1).padStart(2, '0');
 }
@@ -175,6 +193,180 @@ function moduleNumberOf(modules: readonly StudioModule[], moduleId: string): str
 function topicTagsFor(module: StudioModule): readonly string[] {
   return module.tags.filter((tag) => !/yield/i.test(tag));
 }
+
+interface ModuleRowProps {
+  module: StudioModule;
+  number: string;
+  percent: number;
+  searchTerm: string;
+  theme: StudioTrackTheme;
+  isPg: boolean;
+  index: number;
+  onOpen: (moduleId: string) => void;
+}
+
+/**
+ * One directory row. Memoized so background syncs and unrelated state
+ * changes never re-render the whole 40-module list; the entrance stagger
+ * only ever plays for the first screenful.
+ */
+const ModuleRow = memo(function ModuleRow({
+  module,
+  number,
+  percent,
+  searchTerm,
+  theme,
+  isPg,
+  index,
+  onOpen,
+}: ModuleRowProps): JSX.Element {
+  const tags = isPg ? topicTagsFor(module).slice(0, 3) : [];
+  return (
+    <article
+      className={cn(
+        'module-row-in group relative overflow-hidden rounded-2xl border bg-white dark:bg-slate-950/50',
+        isPg
+          ? 'pg-row border-indigo-950/[0.09] dark:border-indigo-200/[0.12]'
+          : 'border-slate-200/70 transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md motion-reduce:transition-none motion-reduce:hover:translate-y-0 dark:border-white/10 dark:hover:border-white/20',
+      )}
+      style={{ animationDelay: `${Math.min(index, 6) * 35}ms` }}
+    >
+      <button
+        type="button"
+        onClick={() => onOpen(module.id)}
+        aria-label={`Open ${module.title}`}
+        className="relative flex w-full items-start gap-4 p-4 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-600/60 sm:gap-5 sm:p-5"
+      >
+        {isPg ? (
+          <span className="flex w-10 shrink-0 flex-col items-center pt-0.5" aria-hidden="true">
+            <span className="font-serif text-[22px] leading-none text-indigo-950 dark:text-indigo-100">
+              {number}
+            </span>
+            <span className="mt-2 h-px w-6 bg-gradient-to-r from-transparent via-[#b08d4f] to-transparent" />
+          </span>
+        ) : (
+          <span
+            className={cn(
+              'grid h-10 w-10 shrink-0 place-items-center rounded-lg text-[12px] font-bold shadow-sm',
+              theme.tint,
+              theme.text,
+            )}
+            aria-hidden="true"
+          >
+            {number}
+          </span>
+        )}
+
+        <div className="min-w-0 flex-1">
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
+            <h3
+              className={cn(
+                'font-semibold leading-snug tracking-tight text-slate-900 dark:text-white',
+                isPg ? 'text-[15px] sm:text-[16px]' : 'text-[13.5px] sm:text-[14.5px]',
+              )}
+            >
+              <span className="sm:hidden">
+                <Highlight text={module.shortTitle} term={searchTerm} />
+              </span>
+              <span className="hidden sm:inline">
+                <Highlight text={module.title} term={searchTerm} />
+              </span>
+            </h3>
+            {module.highYield ? (
+              <span className="inline-flex items-center gap-1 rounded-full border border-[#b08d4f]/35 bg-[#b08d4f]/[0.08] px-2 py-[2px] text-[9.5px] font-semibold uppercase tracking-[0.06em] text-[#7c5c22] dark:border-[#d6bc8a]/30 dark:bg-[#d6bc8a]/10 dark:text-[#e3cf9f]">
+                <Flame className="h-2.5 w-2.5" strokeWidth={2.2} aria-hidden="true" />
+                {module.weightage}
+              </span>
+            ) : null}
+            {percent >= 100 ? (
+              <span className="inline-flex items-center gap-1 rounded-full border border-emerald-200 bg-emerald-50 px-2 py-[2px] text-[9.5px] font-semibold uppercase tracking-[0.06em] text-emerald-800 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300">
+                <Check className="h-2.5 w-2.5" strokeWidth={2.5} aria-hidden="true" />
+                Completed
+              </span>
+            ) : percent > 0 ? (
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-indigo-200 bg-indigo-50 px-2 py-[2px] text-[9.5px] font-semibold uppercase tracking-[0.06em] text-indigo-800 dark:border-indigo-300/25 dark:bg-indigo-300/10 dark:text-indigo-200">
+                <span className="h-1 w-1 rounded-full bg-indigo-600 dark:bg-indigo-300" aria-hidden="true" />
+                In progress
+              </span>
+            ) : null}
+          </div>
+
+          <p
+            className={cn(
+              'mt-1.5 line-clamp-2 leading-relaxed text-slate-600 dark:text-slate-300',
+              isPg ? 'text-[12.5px]' : 'text-[11.5px] sm:line-clamp-1',
+            )}
+          >
+            <Highlight text={module.tagline ?? module.summary} term={searchTerm} />
+          </p>
+
+          {tags.length > 0 ? (
+            <ul className="mt-2.5 hidden flex-wrap gap-1.5 sm:flex" aria-label="Topics">
+              {tags.map((tag) => (
+                <li
+                  key={tag}
+                  className="rounded-full border border-slate-200 bg-slate-50 px-2 py-[2px] text-[10px] font-medium text-slate-600 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-300"
+                >
+                  {tag}
+                </li>
+              ))}
+            </ul>
+          ) : null}
+
+          <div className="mt-3 flex items-center justify-between gap-3">
+            <div className="flex min-w-0 flex-1 items-center gap-2.5">
+              <div
+                className="h-1 w-full max-w-[220px] overflow-hidden rounded-full bg-slate-100 dark:bg-white/10"
+                role="progressbar"
+                aria-label={`${module.shortTitle} progress`}
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={percent}
+              >
+                <div
+                  className={cn(
+                    'h-full rounded-full bg-gradient-to-r transition-[width] duration-500 ease-out motion-reduce:transition-none',
+                    theme.gradient,
+                  )}
+                  style={{ width: `${percent}%` }}
+                />
+              </div>
+              <span className="w-8 shrink-0 text-[10.5px] font-semibold tabular-nums text-slate-600 dark:text-slate-300">
+                {percent}%
+              </span>
+            </div>
+            <span className="hidden shrink-0 items-center gap-1 text-[10.5px] font-medium tabular-nums text-slate-500 dark:text-slate-400 min-[420px]:inline-flex">
+              <Clock3 className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
+              {module.durationMinutes} min
+              <span aria-hidden="true">·</span>
+              {module.flashcards.length} cards
+              <span aria-hidden="true">·</span>
+              {module.mcqs.length} MCQs
+            </span>
+          </div>
+        </div>
+
+        <span className="flex shrink-0 items-center self-center">
+          <span
+            className={cn(
+              'inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[10.5px] font-semibold transition-colors duration-200',
+              isPg
+                ? 'bg-indigo-950 text-white shadow-[0_8px_16px_-10px_rgba(30,27,75,0.8)] group-hover:bg-indigo-800 dark:bg-indigo-100 dark:text-indigo-950 dark:group-hover:bg-white'
+                : cn('border shadow-sm', theme.border, theme.tint, theme.text),
+            )}
+          >
+            <span className="hidden sm:inline">{percent > 0 ? 'Continue' : 'Explore'}</span>
+            <ArrowRight
+              className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none"
+              strokeWidth={2.2}
+              aria-hidden="true"
+            />
+          </span>
+        </span>
+      </button>
+    </article>
+  );
+});
 
 /** Picks the right bespoke simulator for a module, with an honest fallback. */
 function ModuleSimulator({ module, theme }: { module: StudioModule; theme: StudioTrackTheme }): JSX.Element {
@@ -231,7 +423,7 @@ function ModuleStudyHeader({
   const percent = Math.round(progress * 100);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-40 border-b border-slate-200/70 bg-white/85 pt-[env(safe-area-inset-top)] backdrop-blur-xl dark:border-white/[0.08] dark:bg-slate-900/85">
+    <header className="fixed inset-x-0 top-0 z-40 border-b border-slate-200/70 bg-white/90 pt-[env(safe-area-inset-top)] backdrop-blur-md dark:border-white/[0.08] dark:bg-slate-900/90">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-2.5 px-4 sm:h-16 sm:gap-4 sm:px-6">
         {/* Back */}
         <button
@@ -297,6 +489,7 @@ function ModuleStudyHeader({
  * returns to the directory and restores the exact scroll position.
  */
 export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPageProps): JSX.Element {
+  const isPg = trackId === 'NEET_PG';
   const theme = STUDIO_TRACK_THEME[trackId];
   const tabs = tabsFor(trackId);
   const { modules, isFetching } = useStudioModules(trackId);
@@ -436,10 +629,12 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
     setSpotlightTrack(trackId);
   }, [trackId, setSpotlightTrack]);
 
-  /* Remember the module the student last opened. */
+  /* Remember the module the student last opened. Keyed by id only: while
+     editing, `activeModule` is a fresh object on every keystroke, and this
+     must not write to the persisted store each time. */
   useEffect(() => {
-    if (activeModule) openModule(activeModule.id, trackId);
-  }, [activeModule, trackId, openModule]);
+    if (activeModuleId) openModule(activeModuleId, trackId);
+  }, [activeModuleId, trackId, openModule]);
 
   /* Study pages open at the top; returning restores the directory scroll. */
   useEffect(() => {
@@ -500,22 +695,29 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
   const totalCards = mergedModules.reduce((total, module) => total + module.flashcards.length, 0);
   const totalMcqs = mergedModules.reduce((total, module) => total + module.mcqs.length, 0);
 
+  /* Filtering runs on a deferred copy of the query so typing stays at
+     full frame rate even while the 40-module list re-renders. */
+  const deferredSearch = useDeferredValue(search);
   const filtered = useMemo(() => {
-    const term = search.trim().toLowerCase();
+    const term = deferredSearch.trim().toLowerCase();
     if (!term) return mergedModules;
-    return mergedModules.filter((module) => moduleHaystack(module).includes(term));
-  }, [mergedModules, search]);
+    return mergedModules.filter((module) => cachedHaystack(module).includes(term));
+  }, [mergedModules, deferredSearch]);
 
-  const openStudy = (moduleId: string): void => {
-    directoryScrollRef.current = window.scrollY;
-    restoreScrollRef.current = false;
-    setFocusSection(null);
-    setActiveModuleId(moduleId);
-    navigate(`${basePath}?module=${encodeURIComponent(moduleId)}`);
-  };
+  const openStudy = useCallback(
+    (moduleId: string): void => {
+      directoryScrollRef.current = window.scrollY;
+      restoreScrollRef.current = false;
+      setFocusSection(null);
+      setActiveModuleId(moduleId);
+      navigate(`${basePath}?module=${encodeURIComponent(moduleId)}`);
+    },
+    [basePath],
+  );
 
-  /* One guard for every in-app way out of an edited module. */
-  const leaveEditing = (): boolean => {
+  /* One guard for every in-app way out of an edited module. Stable identity
+     keeps the deep-link effect below from re-running on every render. */
+  const leaveEditing = useCallback((): boolean => {
     const session = useContentEditStore.getState();
     if (!session.moduleId) return true;
     if (selectIsDirty(session)) {
@@ -527,7 +729,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
     }
     endEdit();
     return true;
-  };
+  }, [endEdit]);
 
   const backToModules = (): void => {
     if (!leaveEditing()) return;
@@ -797,9 +999,15 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
       >
         {/* Overview — short introduction, key learning areas and compact metadata */}
         <section
-          className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-white/[0.08] dark:bg-slate-950/50"
+          className={cn(
+            'overflow-hidden rounded-[24px]',
+            isPg
+              ? 'pg-surface'
+              : 'border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-white/[0.08] dark:bg-slate-950/50',
+          )}
           aria-label={`${activeModule.title} overview`}
         >
+          {isPg ? <div className="pg-hairline h-[3px] w-full" aria-hidden="true" /> : null}
           <div className="px-4 py-3.5 sm:px-6 sm:py-5 lg:px-7 lg:py-6">
             <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
               <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
@@ -877,7 +1085,14 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
               </div>
             </div>
 
-            <h2 className="mt-2.5 max-w-3xl text-[19px] font-semibold leading-snug tracking-[-0.015em] text-slate-900 dark:text-white sm:mt-3 sm:text-[22px] lg:text-[24px]">
+            <h2
+              className={cn(
+                'mt-2.5 max-w-3xl leading-snug text-slate-900 dark:text-white sm:mt-3',
+                isPg
+                  ? 'font-serif text-[26px] font-normal tracking-[-0.01em] text-indigo-950 dark:text-white sm:text-[32px]'
+                  : 'text-[19px] font-semibold tracking-[-0.015em] sm:text-[22px] lg:text-[24px]',
+              )}
+            >
               {activeModule.title}
             </h2>
 
@@ -957,25 +1172,43 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
           role="tablist"
           aria-label={`${activeModule.title} views`}
           className={cn(
-            'relative mt-4 grid gap-0.5 rounded-2xl border border-slate-900/[0.07] bg-white/80 p-1 shadow-sm backdrop-blur-xl dark:border-white/[0.09] dark:bg-slate-950/80 sm:p-1.5',
+            'relative mt-4 grid gap-0.5 rounded-2xl border border-slate-900/[0.07] bg-white p-1 shadow-sm dark:border-white/[0.09] dark:bg-slate-950 sm:p-1.5',
+            isPg && 'border-indigo-950/[0.1] dark:border-indigo-200/[0.14]',
           )}
           style={{ gridTemplateColumns: `repeat(${visibleTabs.length}, minmax(0, 1fr))` }}
         >
-          {visibleTabs.map((entry) => {
+          {visibleTabs.map((entry, tabIndex) => {
             const active = activeTab === entry.id;
+            const Icon = entry.icon;
             return (
               <button
                 key={entry.id}
                 type="button"
                 role="tab"
+                id={`module-tab-btn-${entry.id}`}
                 aria-selected={active}
+                aria-controls="module-tab-panel"
                 aria-label={entry.label}
+                tabIndex={active ? 0 : -1}
                 onClick={() => setTab(activeModule.id, entry.id)}
+                onKeyDown={(event) => {
+                  const last = visibleTabs.length - 1;
+                  let nextIndex: number | null = null;
+                  if (event.key === 'ArrowRight') nextIndex = tabIndex === last ? 0 : tabIndex + 1;
+                  if (event.key === 'ArrowLeft') nextIndex = tabIndex === 0 ? last : tabIndex - 1;
+                  if (event.key === 'Home') nextIndex = 0;
+                  if (event.key === 'End') nextIndex = last;
+                  if (nextIndex === null) return;
+                  event.preventDefault();
+                  const nextTab = visibleTabs[nextIndex];
+                  setTab(activeModule.id, nextTab.id);
+                  document.getElementById(`module-tab-btn-${nextTab.id}`)?.focus();
+                }}
                 className={cn(
-                  'relative rounded-xl px-2 py-2.5 text-[10.5px] font-semibold transition-colors duration-150 sm:text-[11.5px]',
+                  'relative rounded-xl px-2 py-2.5 text-[11px] font-semibold transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-600/60 sm:text-[12px]',
                   active
                     ? 'text-white'
-                    : 'text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white',
+                    : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white',
                 )}
               >
                 {active ? (
@@ -986,9 +1219,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
                   />
                 ) : null}
                 <span className="relative z-10 inline-flex items-center justify-center gap-2">
-                  <span className="text-[13px] leading-none" aria-hidden="true">
-                    {entry.emoji}
-                  </span>
+                  <Icon className="h-3.5 w-3.5 shrink-0" strokeWidth={2} aria-hidden="true" />
                   <span className="hidden sm:inline">{entry.label}</span>
                   <span className="sm:hidden">{entry.short}</span>
                 </span>
@@ -1000,9 +1231,12 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
         {/* Active tab canvas */}
         <motion.div
           key={`${activeModule.id}:${activeTab}`}
-          initial={reduceMotion ? false : { opacity: 0, y: 8, filter: 'blur(4px)' }}
-          animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-          transition={withFilterTween({ duration: 0.24, ease: 'easeOut' })}
+          role="tabpanel"
+          id="module-tab-panel"
+          aria-labelledby={`module-tab-btn-${activeTab}`}
+          initial={reduceMotion ? false : { opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
           className="mt-4"
         >
           <EditorProvider value={editing ? { draft, setAt } : null}>
@@ -1123,9 +1357,9 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
       <Navbar />
       <main className="relative mx-auto max-w-6xl px-3 pb-14 pt-[calc(1.25rem_+_env(safe-area-inset-top))] sm:px-5 sm:pt-[calc(1.75rem_+_env(safe-area-inset-top))] lg:px-8">
         <motion.header
-          initial={reduceMotion ? false : { opacity: 0, y: 12, filter: 'blur(6px)' }}
-          animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-          transition={withFilterTween({ type: 'spring', stiffness: 260, damping: 26 })}
+          initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ type: 'spring', stiffness: 260, damping: 28 }}
           className="px-1"
         >
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-900/[0.07] pb-3 dark:border-white/[0.08]">
@@ -1164,27 +1398,48 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
             </span>
           </div>
 
-          <div className="mt-4 flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between lg:gap-8">
+          <div className="mt-6 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-10">
             <div className="min-w-0 max-w-2xl">
-              <h1 className="flex items-start gap-2.5 text-[23px] font-semibold leading-[1.15] tracking-[-0.022em] text-slate-900 dark:text-white sm:text-[27px]">
-                <span
-                  className={cn(
-                    'mt-[3px] h-[25px] w-[3px] shrink-0 rounded-full bg-gradient-to-b sm:h-[29px]',
-                    theme.gradient,
-                  )}
-                  aria-hidden="true"
-                />
-                {theme.title}
-              </h1>
-              <p className="mt-2 max-w-xl pl-[13px] text-[12.5px] leading-relaxed text-slate-500 dark:text-slate-400">
-                {theme.subtitle}
-              </p>
+              {isPg ? (
+                <>
+                  <p className="pg-eyebrow">Postgraduate · Obstetrics &amp; Gynaecology</p>
+                  <h1 className="mt-2 font-serif text-[40px] font-normal leading-[1.05] tracking-[-0.01em] text-indigo-950 dark:text-white sm:text-[52px]">
+                    The Clinical <span className="italic text-indigo-800 dark:text-indigo-200">Vault</span>
+                  </h1>
+                  <p className="mt-3 max-w-xl text-[13.5px] leading-relaxed text-slate-600 dark:text-slate-300">
+                    {theme.subtitle}
+                  </p>
+                </>
+              ) : (
+                <>
+                  <h1 className="flex items-start gap-2.5 text-[23px] font-semibold leading-[1.15] tracking-[-0.022em] text-slate-900 dark:text-white sm:text-[27px]">
+                    <span
+                      className={cn(
+                        'mt-[3px] h-[25px] w-[3px] shrink-0 rounded-full bg-gradient-to-b sm:h-[29px]',
+                        theme.gradient,
+                      )}
+                      aria-hidden="true"
+                    />
+                    {theme.title}
+                  </h1>
+                  <p className="mt-2 max-w-xl pl-[13px] text-[12.5px] leading-relaxed text-slate-600 dark:text-slate-300">
+                    {theme.subtitle}
+                  </p>
+                </>
+              )}
             </div>
 
             {mergedModules.length > 0 ? (
-              <div className="w-full shrink-0 rounded-2xl border border-slate-900/[0.07] bg-white/60 p-3.5 backdrop-blur-xl dark:border-white/[0.08] dark:bg-white/[0.04] lg:w-[300px]">
+              <div
+                className={cn(
+                  'w-full shrink-0 rounded-2xl p-4 lg:w-[308px]',
+                  isPg
+                    ? 'pg-surface'
+                    : 'border border-slate-900/[0.07] bg-white/60 backdrop-blur-xl dark:border-white/[0.08] dark:bg-white/[0.04]',
+                )}
+              >
               <div className="flex items-center justify-between gap-2">
-                <p className="text-[8.5px] font-semibold uppercase tracking-[0.14em] text-slate-400 dark:text-slate-500">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
                   Track completion
                 </p>
                 <span className="text-[13px] font-bold tabular-nums text-slate-900 dark:text-white">
@@ -1192,11 +1447,15 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
                 </span>
               </div>
               <div
-                className="mt-2 h-1.5 overflow-hidden rounded-full bg-slate-900/[0.06] dark:bg-white/[0.08]"
-                role="presentation"
+                className="mt-2.5 h-1.5 overflow-hidden rounded-full bg-slate-900/[0.07] dark:bg-white/[0.1]"
+                role="progressbar"
+                aria-label="Track completion"
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={Math.round(overallProgress * 100)}
               >
                 <div
-                  className={cn('h-full rounded-full bg-gradient-to-r transition-[width] duration-500', theme.gradient)}
+                  className={cn('h-full rounded-full bg-gradient-to-r transition-[width] duration-500 ease-out motion-reduce:transition-none', theme.gradient)}
                   style={{ width: `${Math.round(overallProgress * 100)}%` }}
                 />
               </div>
@@ -1210,7 +1469,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
                     key={stat.label}
                     className="rounded-lg border border-slate-900/[0.05] bg-white/50 px-2 py-1.5 dark:border-white/[0.06] dark:bg-white/[0.03]"
                   >
-                    <dt className="text-[8px] font-semibold uppercase tracking-[0.1em] text-slate-400 dark:text-slate-500">
+                    <dt className="text-[9.5px] font-semibold uppercase tracking-[0.1em] text-slate-500 dark:text-slate-400">
                       {stat.label}
                     </dt>
                     <dd className="mt-0.5 text-[12.5px] font-semibold leading-none tabular-nums text-slate-900 dark:text-white">
@@ -1225,13 +1484,19 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
         </motion.header>
 
         <motion.section
-          initial={reduceMotion ? false : { opacity: 0, y: 14, filter: 'blur(5px)' }}
-          animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-          transition={{ ...withFilterTween({ type: 'spring', stiffness: 250, damping: 28 }), delay: 0.05 }}
-          className="glass-card glass-card-rigid mt-5 overflow-hidden rounded-[26px]"
+          initial={reduceMotion ? false : { opacity: 0, y: 14 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ type: 'spring', stiffness: 250, damping: 30, delay: 0.05 }}
+          className={cn(
+            'mt-6 overflow-hidden rounded-[24px]',
+            isPg ? 'pg-surface' : 'glass-card glass-card-rigid',
+          )}
           aria-label={`${theme.label} module directory`}
         >
-          <div className={cn('h-1 w-full bg-gradient-to-r', theme.gradient)} aria-hidden="true" />
+          <div
+            className={cn('h-[3px] w-full', isPg ? 'pg-hairline' : cn('bg-gradient-to-r', theme.gradient))}
+            aria-hidden="true"
+          />
 
           {/* ── Directory masthead ────────────────────────────────────────── */}
           <div className="border-b border-slate-900/[0.06] px-4 pb-4 pt-4 dark:border-white/[0.06] sm:px-6 sm:pb-5 sm:pt-5">
@@ -1261,23 +1526,43 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
                   </svg>
                 </span>
                 <div className="min-w-0">
-                  <p className="eyebrow text-[9.5px] tracking-[0.2em]">Module Directory</p>
-                  <h2 className="mt-0.5 text-[17px] font-semibold leading-tight tracking-tight text-slate-900 dark:text-white">
+                  <p className={isPg ? 'pg-eyebrow' : 'eyebrow text-[10px] tracking-[0.2em]'}>
+                    Module Directory
+                  </p>
+                  <h2
+                    className={cn(
+                      'mt-1 leading-tight text-slate-900 dark:text-white',
+                      isPg
+                        ? 'font-serif text-[26px] font-normal tracking-[-0.01em] text-indigo-950 dark:text-white'
+                        : 'text-[17px] font-semibold tracking-tight',
+                    )}
+                  >
                     High-Yield Map
                   </h2>
-                  <p className="mt-1 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
-                    {trackId === 'NEET_PG'
-                      ? 'Guideline-grade modules, sequenced for clinical revision.'
+                  <p className="mt-1 text-[12px] leading-relaxed text-slate-600 dark:text-slate-300">
+                    {isPg
+                      ? `${mergedModules.length} guideline-grade modules, sequenced for clinical revision.`
                       : 'NCERT foundations, sequenced for concept-first revision.'}
                   </p>
                 </div>
               </div>
+              {mergedModules.length > 0 ? (
+                <p
+                  className="shrink-0 text-[11px] font-medium tabular-nums text-slate-500 dark:text-slate-400"
+                  role="status"
+                  aria-live="polite"
+                >
+                  {deferredSearch.trim()
+                    ? `${filtered.length} of ${mergedModules.length} modules`
+                    : `${mergedModules.length} modules`}
+                </p>
+              ) : null}
             </div>
 
             {mergedModules.length > 0 ? (
               <div className="relative mt-4">
                 <Search
-                  className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400"
+                  className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500 dark:text-slate-400"
                   strokeWidth={1.8}
                   aria-hidden="true"
                 />
@@ -1286,9 +1571,22 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
                   type="search"
                   value={search}
                   onChange={(event) => setSearch(event.target.value)}
+                  onKeyDown={(event) => {
+                    if (event.key === 'Escape' && search) {
+                      event.preventDefault();
+                      setSearch('');
+                    }
+                  }}
                   placeholder="Search modules, topics, guidelines…"
                   aria-label="Filter modules"
-                  className="h-10 w-full rounded-xl border border-slate-900/[0.07] bg-white/70 pl-9 pr-24 text-base text-slate-700 placeholder:text-slate-400 focus:border-slate-300 focus:bg-white focus:outline-none focus:ring-2 focus:ring-slate-900/[0.04] sm:text-[12.5px] dark:border-white/[0.08] dark:bg-white/[0.05] dark:text-slate-200 dark:placeholder:text-slate-500 dark:focus:border-white/20 dark:focus:bg-white/[0.08] dark:focus:ring-white/[0.06]"
+                  autoComplete="off"
+                  spellCheck={false}
+                  className={cn(
+                    'h-11 w-full rounded-full border bg-white pl-10 pr-24 text-base text-slate-800 shadow-[inset_0_1px_2px_rgba(15,23,42,0.04)] transition-[border-color,box-shadow] duration-200 placeholder:text-slate-500 focus:outline-none sm:text-[13px] dark:bg-white/[0.05] dark:text-slate-100 dark:placeholder:text-slate-400',
+                    isPg
+                      ? 'border-indigo-950/[0.12] focus:border-indigo-700/50 focus:ring-4 focus:ring-indigo-600/[0.12] dark:border-indigo-200/[0.16] dark:focus:border-indigo-300/50 dark:focus:ring-indigo-300/[0.14]'
+                      : 'border-slate-900/[0.09] focus:border-slate-400 focus:ring-4 focus:ring-slate-900/[0.05] dark:border-white/[0.1] dark:focus:border-white/25 dark:focus:ring-white/[0.07]',
+                  )}
                 />
                 {search.trim() ? (
                   <button
@@ -1345,125 +1643,20 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
               </button>
             </div>
           ) : (
-            <div className="space-y-2 p-2.5 sm:space-y-2.5 sm:p-3.5">
-              {filtered.map((module, index) => {
-                const progress = progressFor(module);
-                const percent = Math.round(progress * 100);
-                const number = moduleNumberOf(mergedModules, module.id);
-                return (
-                  <article
-                    key={module.id}
-                    className="module-row-in group relative overflow-hidden rounded-xl border border-slate-200/60 bg-white transition-all duration-300 hover:border-slate-300/80 hover:-translate-y-1 hover:shadow-lg dark:border-white/10 dark:bg-slate-950/40 dark:hover:border-white/20 dark:hover:-translate-y-1 dark:hover:shadow-xl"
-                    style={{ animationDelay: `${Math.min(index, 6) * 35}ms` }}
-                  >
-
-                    <button
-                      type="button"
-                      onClick={() => openStudy(module.id)}
-                      aria-label={`Open ${module.title}`}
-                      className="relative flex w-full items-start gap-3.5 p-4 text-left sm:gap-4 sm:p-5"
-                    >
-                      <span
-                        className={cn(
-                          'grid h-10 w-10 shrink-0 place-items-center rounded-lg',
-                          theme.tint,
-                          'text-[12px] font-bold',
-                          theme.text,
-                          'shadow-sm',
-                        )}
-                        aria-hidden="true"
-                      >
-                        {number}
-                      </span>
-
-                      <div className="min-w-0 flex-1">
-                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
-                          <h3 className="text-[13.5px] font-semibold leading-snug tracking-tight text-slate-900 dark:text-white sm:text-[14.5px]">
-                            <span className="sm:hidden">
-                              <Highlight text={module.shortTitle} term={search} />
-                            </span>
-                            <span className="hidden sm:inline">
-                              <Highlight text={module.title} term={search} />
-                            </span>
-                          </h3>
-                          {percent >= 100 ? (
-                            <span className="inline-flex items-center gap-1 rounded-full border border-emerald-200/60 bg-emerald-50 px-2 py-[1px] text-[9px] font-semibold uppercase tracking-[0.04em] text-emerald-700 dark:border-emerald-900/20 dark:bg-emerald-900/10 dark:text-emerald-400">
-                              <Check className="h-2.5 w-2.5" strokeWidth={2.5} aria-hidden="true" />
-                              Completed
-                            </span>
-                          ) : percent > 0 ? (
-                            <span className="inline-flex items-center gap-1 rounded-full border border-sky-200/60 bg-sky-50 px-2 py-[1px] text-[9px] font-semibold uppercase tracking-[0.04em] text-sky-700 dark:border-sky-900/20 dark:bg-sky-900/10 dark:text-sky-400">
-                              <span className="h-1 w-1 rounded-full bg-sky-500 dark:bg-sky-400" aria-hidden="true" />
-                              In progress
-                            </span>
-                          ) : null}
-                        </div>
-
-                        <p className="mt-2 line-clamp-2 sm:line-clamp-1 text-[11.5px] leading-snug text-slate-500 dark:text-slate-400">
-                          <Highlight text={module.tagline ?? module.summary} term={search} />
-                        </p>
-
-                        <div className="mt-3 flex items-center justify-between gap-3 min-w-0">
-                          <div className="flex flex-1 items-center gap-2 min-w-0">
-                            <div
-                              className="h-1 w-full overflow-hidden rounded-full bg-slate-100/60 dark:bg-white/10"
-                              role="presentation"
-                            >
-                              <div
-                                className={cn(
-                                  'h-full rounded-full transition-[width] duration-500',
-                                  theme.text,
-                                )}
-                                style={{ width: `${percent}%` }}
-                              />
-                            </div>
-                            <span className="w-8 shrink-0 text-right text-[9px] font-semibold tabular-nums text-slate-400 dark:text-slate-500">
-                              {percent}%
-                            </span>
-                          </div>
-                          <span className="inline-flex items-center gap-1 text-[9px] font-medium tabular-nums text-slate-400 dark:text-slate-500">
-                            <Clock3 className="h-2.5 w-2.5" strokeWidth={2} aria-hidden="true" />
-                            {module.durationMinutes} min
-                            <span aria-hidden="true">·</span>
-                            {module.flashcards.length} cards
-                            <span aria-hidden="true">·</span>
-                            {module.mcqs.length} MCQs
-                          </span>
-                        </div>
-                      </div>
-
-                      <span className="flex shrink-0 items-center self-center">
-                        <span
-                          className={cn(
-                            'inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-[10px] font-semibold transition-all duration-200',
-                            'border-slate-200/60 bg-white text-slate-600 shadow-sm',
-                            'dark:border-white/10 dark:bg-slate-900/60 dark:text-slate-300',
-                            'group-hover:border-slate-300/80 group-hover:-translate-y-px group-hover:shadow-md',
-                            percent > 0
-                              ? cn(
-                                  'border-emerald-200/60 bg-emerald-50 text-emerald-700',
-                                  'dark:border-emerald-900/20 dark:bg-emerald-900/10 dark:text-emerald-400',
-                                  'group-hover:border-emerald-300/60',
-                                )
-                              : cn(
-                                  'border-indigo-200/60 bg-indigo-50 text-indigo-700',
-                                  'dark:border-indigo-900/20 dark:bg-indigo-900/10 dark:text-indigo-400',
-                                  'group-hover:border-indigo-300/60',
-                                ),
-                          )}
-                        >
-                          <span className="hidden sm:inline">{percent > 0 ? 'Continue' : 'Explore'}</span>
-                          <ArrowRight
-                            className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5"
-                            strokeWidth={2.2}
-                            aria-hidden="true"
-                          />
-                        </span>
-                      </span>
-                    </button>
-                  </article>
-                );
-              })}
+            <div className={cn('space-y-2.5 sm:space-y-3', isPg ? 'p-3 sm:p-5' : 'p-2.5 sm:p-3.5')}>
+              {filtered.map((module, index) => (
+                <ModuleRow
+                  key={module.id}
+                  module={module}
+                  number={moduleNumberOf(mergedModules, module.id)}
+                  percent={Math.round(progressFor(module) * 100)}
+                  searchTerm={deferredSearch}
+                  theme={theme}
+                  isPg={isPg}
+                  index={index}
+                  onOpen={openStudy}
+                />
+              ))}
             </div>
           )}
         </motion.section>

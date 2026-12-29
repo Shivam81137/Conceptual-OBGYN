@@ -29,7 +29,7 @@ import {
  */
 
 /** Bumped whenever the system instruction or evidence contract changes. */
-export const PROMPT_VERSION = 'grounded-v3.2026-12';
+export const PROMPT_VERSION = 'medical-v4.2026-12';
 
 /**
  * Real, mainstream sources only. A generated citation must start with one of
@@ -65,6 +65,22 @@ export const APPROVED_REFERENCE_PREFIXES = [
   'asccp',
   'endotext',
   'statpearls',
+  'cdc',
+  'centers for disease control and prevention',
+  'nih',
+  'national institutes of health',
+  'aha',
+  'american heart association',
+  'acc',
+  'american college of cardiology',
+  'kdigo',
+  'ada',
+  'american diabetes association',
+  'gold',
+  'gina',
+  'idsa',
+  'aap',
+  'american academy of pediatrics',
 ] as const;
 
 const TOPIC_REFERENCES: Record<ObgynTopic['id'], readonly string[]> = {
@@ -102,7 +118,7 @@ const TOPIC_REFERENCES: Record<ObgynTopic['id'], readonly string[]> = {
 };
 
 const TRACK_REFERENCES: Record<ObgynTrack, readonly string[]> = {
-  UG: ["Dutta's Textbook of Obstetrics", "Dutta's Textbook of Gynaecology", 'NCERT Class 12 Biology'],
+  UG: ["Dutta's Textbook of Obstetrics", "Dutta's Textbook of Gynaecology"],
   PG: ['Williams Obstetrics', "Shaw's Textbook of Gynaecology", 'FIGO guideline', 'WHO guideline'],
 };
 

@@ -315,7 +315,13 @@ describe('honest fallback for questions outside the verified corpus', () => {
     );
 
     const result = await ask('What is the treatment for Martian fever?');
-    expect(result.answer.toLowerCase()).toContain('not covered');
+    /* Honest-fallback wording intentionally changed: a general question is
+       never framed as "not covered"/rejected — the live model is unavailable
+       and the OB-GYN vault doesn't cover it. */
+    expect(result.answer.toLowerCase()).toContain('live model is unavailable');
+    expect(result.answer.toLowerCase()).not.toContain('not covered');
+    expect(result.meta.grounding).toBe('uncovered');
+    expect(result.meta.fallbackReason).toBe('live-providers-unavailable');
     expect(result.answer).not.toMatch(/Structure .*the examiner/i);
     expect(result.answer).not.toMatch(/curated vault in this build/i);
     expect(result.references).toEqual([]);

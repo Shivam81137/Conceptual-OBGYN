@@ -14,7 +14,7 @@ import type { TrackId } from '@/types/tracks';
  * `SummariseResponse` without touching `ObgynAiStudioCard`.
  */
 
-export type AiStudioMode = 'ask' | 'summarize' | 'flashcards';
+export type AiStudioMode = 'ask' | 'summarize' | 'flashcards' | 'mcq';
 export type StudioTrack = TrackId;
 export type AttachmentKind = 'pdf' | 'image' | 'text';
 
@@ -57,6 +57,8 @@ export interface StudioAnswer {
   pearl: string;
   blocks: readonly AnswerBlock[];
   sources: readonly string[];
+  /** False when the offline library has no curated answer for the topic. */
+  covered?: boolean;
 }
 
 export interface StudioQuery {
@@ -73,20 +75,27 @@ export interface StarterPrompt {
   query: string;
   /** Which composer mode the suggestion belongs to. */
   mode: AiStudioMode;
-  /** Starter prompts that carry a depth badge also switch the studio track. */
+  /** @deprecated Chips run in the currently selected track; kept for shape compatibility. */
   track?: StudioTrack;
 }
 
 /** Suggestions shown under the composer, per mode. Labels are plain text (icons come from the UI). */
 export const STUDIO_STARTER_PROMPTS: readonly StarterPrompt[] = [
-  { id: 'aph-table', mode: 'ask', label: 'Previa vs abruptio', query: 'Placenta previa vs abruptio placentae comparison' },
-  { id: 'pph-protocol', mode: 'ask', label: 'PPH management', query: 'Postpartum haemorrhage stepwise management protocol', track: 'NEET_PG' },
-  { id: 'figo-endometrial', mode: 'ask', label: 'FIGO endometrial staging', query: 'FIGO endometrial cancer staging summary' },
-  { id: 'menstrual-axis', mode: 'ask', label: 'Menstrual hormonal axis', query: 'Explain the menstrual hormonal axis', track: 'NEET_UG' },
+  { id: 'ask-preeclampsia', mode: 'ask', label: 'Preeclampsia management', query: 'Explain preeclampsia management' },
+  { id: 'ask-aph', mode: 'ask', label: 'Praevia vs abruption', query: 'Differentiate placenta praevia and abruption' },
+  { id: 'ask-cardiac-cycle', mode: 'ask', label: 'The cardiac cycle', query: 'Explain the cardiac cycle' },
+  { id: 'ask-nephritic', mode: 'ask', label: 'Nephritic vs nephrotic', query: 'Compare nephritic and nephrotic syndrome' },
+  { id: 'ask-figo', mode: 'ask', label: 'FIGO endometrial staging', query: 'FIGO endometrial cancer staging' },
+  { id: 'ask-mgso4', mode: 'ask', label: 'MgSO4 in eclampsia', query: 'MgSO4 regimen in eclampsia' },
+  { id: 'ask-brachial', mode: 'ask', label: 'Brachial plexus lesions', query: 'Brachial plexus lesions in anatomy' },
   { id: 'fc-pph', mode: 'flashcards', label: 'Postpartum haemorrhage', query: 'Postpartum haemorrhage' },
   { id: 'fc-figo', mode: 'flashcards', label: 'FIGO staging', query: 'FIGO endometrial cancer staging' },
-  { id: 'fc-axis', mode: 'flashcards', label: 'Menstrual cycle', query: 'Menstrual hormonal axis', track: 'NEET_UG' },
-  { id: 'fc-aph', mode: 'flashcards', label: 'Antepartum haemorrhage', query: 'Placenta previa vs abruptio placentae' },
+  { id: 'fc-axis', mode: 'flashcards', label: 'Menstrual cycle', query: 'Menstrual hormonal axis' },
+  { id: 'fc-aph', mode: 'flashcards', label: 'Antepartum haemorrhage', query: 'Placenta praevia vs abruptio placentae' },
+  { id: 'mcq-pharma', mode: 'mcq', label: 'NEET-PG pharmacology MCQs', query: 'Generate NEET-PG MCQs on pharmacology' },
+  { id: 'mcq-preeclampsia', mode: 'mcq', label: 'Preeclampsia MCQs', query: '10 NEET-PG MCQs on preeclampsia' },
+  { id: 'mcq-aph', mode: 'mcq', label: 'APH MCQs', query: 'MCQs on placenta praevia vs abruptio placentae' },
+  { id: 'mcq-figo', mode: 'mcq', label: 'FIGO staging MCQs', query: 'MCQs on FIGO endometrial cancer staging' },
 ];
 
 /* --------------------------------------------------------------- topic kits */
@@ -758,15 +767,16 @@ const buildUploadAnswer = (request: StudioQuery): StudioAnswer => {
         title: 'Studio Note',
         items: [
           attachment?.kind === 'image'
-            ? 'Image OCR streams in with the AI release — meanwhile use Ask mode for any line in the picture.'
-            : 'Full PDF text extraction streams in with the AI release — meanwhile type a doubt in Ask mode or drop a .txt export of your notes.',
+            ? 'Image OCR is not available yet, so the studio cannot read pictures. Attach the same notes as a PDF or .txt file, or type the question in Ask mode.'
+            : 'The live model could not be reached, and PDFs are not parsed on-device. Reconnect and retry, or attach a .txt export of your notes for an offline summary.',
         ],
       },
     ],
     sources: [
       name,
-      attachment?.kind === 'image' ? 'Image OCR · arrives with the AI release' : 'PDF extraction · arrives with the AI release',
+      attachment?.kind === 'image' ? 'Image OCR · not available yet' : 'PDF parsing · needs the live model',
     ],
+    covered: false,
   };
 };
 
@@ -898,22 +908,22 @@ const buildScaffoldAnswer = (request: StudioQuery): StudioAnswer => {
   if (request.attachment) {
     blocks.push({
       kind: 'bullets',
-      title: 'Grounded in Your Upload',
+      title: 'Attached Document',
       items: [
         `Context attached: ${request.attachment.name} (${request.attachment.kind.toUpperCase()}).`,
-        'Switch to Summarize mode to distil it into key lines, or keep asking follow-up doubts here.',
+        'Switch to Summarise PDF / notes mode to distil it into key lines, or keep asking follow-up doubts here.',
       ],
     });
   }
 
   blocks.push({
     kind: 'bullets',
-    title: 'This Topic Is Not Covered in the On-Device Vault',
+    title: 'Not Covered by the Offline Library',
     items: [
-      `The studio could not reach the live clinical AI and no verified on-device source covers “${topic}”.`,
-      'Rather than guess a dose, threshold or staging detail, it has stopped short.',
-      'Try again when online, or upload your notes in Summarize mode.',
-      'Covered on-device: previa vs abruptio, PPH protocol, menstrual axis, FIGO 2023 endometrial staging, ovarian torsion, medical abortion, secondary amenorrhoea and the Apgar score.',
+      `The offline curated library covers OB-GYN topics, and it has no verified entry for \u201c${topic}\u201d.`,
+      'General medical questions — and anything outside the curated OB-GYN set — are answered by the live model, which could not be reached just now.',
+      'Reconnect and retry for a full medical answer, or attach your notes as a PDF / .txt in Summarise mode.',
+      'Covered offline: placenta praevia vs abruption, PPH protocol, menstrual axis, FIGO 2023 endometrial staging, ovarian torsion, medical abortion, secondary amenorrhoea and the Apgar score.',
     ],
   });
 
@@ -921,7 +931,34 @@ const buildScaffoldAnswer = (request: StudioQuery): StudioAnswer => {
   return {
     pearl: 'An ungrounded guess is a wrong answer waiting to happen — confirm unfamiliar topics against a named guideline or textbook.',
     blocks,
-    sources: [`Not covered in the on-device vault (${trackLabel})`],
+    sources: [`Not covered by the offline curated library (${trackLabel})`],
+    covered: false,
+  };
+};
+
+/* ------------------------------------------------- offline MCQ practice -- */
+
+/**
+ * Offline MCQ fallback: the curated deck for a covered OB-GYN topic, framed
+ * honestly as recall practice. Full MCQs with options and explanations come
+ * from the live model.
+ */
+const buildMcqAnswer = (topic: TopicId, track: StudioTrack): StudioAnswer => {
+  const deck = buildFlashcardAnswer(topic, track);
+  return {
+    pearl: deck.pearl,
+    blocks: [
+      {
+        kind: 'bullets',
+        title: 'Offline Practice — Read This First',
+        items: [
+          'The live model is unavailable, so here is the curated recall deck for this topic instead of full MCQs.',
+          'Cover each answer, commit to an option aloud, then check. Reconnect and retry for MCQs with options and explanations.',
+        ],
+      },
+      ...deck.blocks,
+    ],
+    sources: deck.sources,
   };
 };
 
@@ -930,6 +967,11 @@ const buildScaffoldAnswer = (request: StudioQuery): StudioAnswer => {
 export function resolveStudioAnswer(request: StudioQuery): StudioAnswer {
   const normalised = request.query.toLowerCase();
   const topic = detectTopic(normalised);
+
+  if (request.mode === 'mcq') {
+    if (topic) return buildMcqAnswer(topic, request.track);
+    return buildScaffoldAnswer(request);
+  }
 
   if (request.mode === 'flashcards') {
     if (topic) return buildFlashcardAnswer(topic, request.track);

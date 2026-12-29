@@ -82,7 +82,10 @@ const normaliseFields: RequestHandler = (req, _res, next) => {
  * The provider chain (OmniRoute → Gemini → OpenRouter → Groq → Pollinations →
  * curated clinical vault) is orchestrated inside `obgynAiService`; this layer owns transport concerns
  * only: upload limits, request normalisation, schema validation and the success
- * envelope shared by every endpoint in the API.
+ * envelope shared by every endpoint in the API. Multipart bodies may carry
+ * `subject` as a string field and `history` as a JSON-string field; both are
+ * parsed/validated by `obgynAssistRequestSchema` (invalid history JSON is
+ * ignored with a log line, never a crash).
  */
 export const createObgynAiRouter = (aiLimiter: RequestHandler): Router => {
   const router = Router();

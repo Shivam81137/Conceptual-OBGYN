@@ -53,12 +53,19 @@ export const useStudioStore = create<StudioState>()(
           return { mcqAnswers: { ...state.mcqAnswers, [key]: optionIndex } };
         }),
       openModule: (moduleId, track) =>
-        set((state) => ({
-          openedModules: state.openedModules[moduleId]
-            ? state.openedModules
-            : { ...state.openedModules, [moduleId]: new Date().toISOString() },
-          lastModuleByTrack: { ...state.lastModuleByTrack, [track]: moduleId },
-        })),
+        set((state) => {
+          /* No-op when nothing changes, so repeat calls never trigger a
+             persisted localStorage write or a subscriber re-render. */
+          if (state.openedModules[moduleId] && state.lastModuleByTrack[track] === moduleId) {
+            return state;
+          }
+          return {
+            openedModules: state.openedModules[moduleId]
+              ? state.openedModules
+              : { ...state.openedModules, [moduleId]: new Date().toISOString() },
+            lastModuleByTrack: { ...state.lastModuleByTrack, [track]: moduleId },
+          };
+        }),
       resetCards: (cardIds) =>
         set((state) => {
           const next = { ...state.cardRatings };

@@ -6,8 +6,8 @@ import { cn } from '@/lib/utils';
 /**
  * StudioMarkdown
  * ---------------------------------------------------------------------------
- * Glass-styled GFM renderer for live studio answers. Comparison tables get the
- * frosted shell used across the card, bold clinical keywords stay crisp, and
+ * Calm ivory/ink-styled GFM renderer for live studio answers. Comparison tables get the
+ * solid shell used across the card, bold clinical keywords stay crisp, and
  * blockquotes read as clinical statements (used by auto-generated MCQs).
  * Raw HTML is intentionally left un-parsed — model output only ever renders
  * as safe markdown nodes.
@@ -27,9 +27,9 @@ const MARKDOWN_COMPONENTS: Components = {
   ),
   strong: ({ children }) => <strong className="font-semibold text-slate-900 dark:text-white">{children}</strong>,
   em: ({ children }) => <em className="italic">{children}</em>,
-  ul: ({ children }) => <ul className="my-2 list-disc space-y-1.5 pl-4 marker:text-blue-500 sm:pl-5 dark:marker:text-[#8AB4F8]">{children}</ul>,
+  ul: ({ children }) => <ul className="my-2 list-disc space-y-1.5 pl-4 marker:text-[#b08d4f] sm:pl-5 dark:marker:text-[#d6bc8a]">{children}</ul>,
   ol: ({ children }) => (
-    <ol className="my-2 list-decimal space-y-1.5 pl-4 marker:font-semibold marker:text-[#1A73E8] sm:pl-5 dark:marker:text-[#8AB4F8]">
+    <ol className="my-2 list-decimal space-y-1.5 pl-4 marker:font-semibold marker:text-[#8a6d35] sm:pl-5 dark:marker:text-[#d6bc8a]">
       {children}
     </ol>
   ),
@@ -39,7 +39,7 @@ const MARKDOWN_COMPONENTS: Components = {
     </li>
   ),
   blockquote: ({ children }) => (
-    <blockquote className="my-2.5 rounded-r-xl border-l-2 border-indigo-400/70 bg-indigo-500/[0.06] px-2.5 py-2 text-[13px] text-slate-600 sm:px-3 sm:text-[12.5px] dark:bg-indigo-400/[0.08] dark:text-slate-300 [&>p]:my-0 [&>p]:italic">
+    <blockquote className="my-2.5 rounded-r-xl border-l-2 border-[#b08d4f]/70 bg-[#b08d4f]/[0.07] px-2.5 py-2 text-[13px] text-slate-600 sm:px-3 sm:text-[12.5px] dark:bg-[#b08d4f]/[0.1] dark:text-slate-300 [&>p]:my-0 [&>p]:italic">
       {children}
     </blockquote>
   ),
@@ -49,7 +49,7 @@ const MARKDOWN_COMPONENTS: Components = {
       href={href}
       target="_blank"
       rel="noopener noreferrer nofollow"
-      className="text-[#1A73E8] underline-offset-2 hover:underline dark:text-[#8AB4F8]"
+      className="text-[#2e3a63] underline decoration-[#b08d4f]/60 underline-offset-2 hover:decoration-[#b08d4f] dark:text-[#c7d2fe]"
     >
       {children}
     </a>
@@ -75,7 +75,10 @@ const MARKDOWN_COMPONENTS: Components = {
     <tr className="border-b border-slate-200/80 last:border-b-0 dark:border-white/10">{children}</tr>
   ),
   th: ({ children }) => (
-    <th className="whitespace-nowrap px-2.5 py-2 font-mono text-[9.5px] font-semibold uppercase tracking-[0.12em] text-slate-500 sm:px-3 dark:text-slate-400">
+    <th
+      scope="col"
+      className="whitespace-nowrap px-2.5 py-2 text-left font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-slate-600 sm:px-3 dark:text-slate-300"
+    >
       {children}
     </th>
   ),
@@ -89,7 +92,7 @@ const MARKDOWN_COMPONENTS: Components = {
 function Heading({ level, children }: { level: 1 | 2 | 3 | 4; children?: React.ReactNode }): JSX.Element {
   return (
     <div className={cn('flex items-center gap-2', level === 1 ? 'mb-2 mt-4 first:mt-0' : 'mb-1.5 mt-3.5 first:mt-0')}>
-      <span aria-hidden="true" className="h-1 w-4 shrink-0 rounded-full bg-gradient-to-r from-blue-500 to-teal-400" />
+      <span aria-hidden="true" className="h-1 w-4 shrink-0 rounded-full bg-gradient-to-r from-[#141b34] to-[#b08d4f] dark:from-[#a5b4fc] dark:to-[#d6bc8a]" />
       <h3
         className={cn(
           'font-semibold tracking-tight text-slate-800 dark:text-slate-100',

@@ -590,11 +590,45 @@ export interface ObgynModuleMatch {
  * title/alias matches strongly enough, so unsupported topics can be flagged
  * rather than answered with an unrelated module.
  */
+/**
+ * Negative-context guards: aliases that are shared vocabulary with other
+ * subjects only count when the question carries the module's own context.
+ * Without these, "dexamethasone dose in COVID" retrieves the antenatal
+ * corticosteroid module, "ACS management" (acute coronary syndrome) does
+ * the same, and "sentinel lymph node biopsy in breast cancer" retrieves the
+ * gynae-oncology follow-up module.
+ */
+const CONTEXTUAL_ALIASES: Record<string, { aliases: ReadonlySet<string>; context: RegExp }> = {
+  '16': {
+    aliases: new Set(['acs', 'dexamethasone', 'betamethasone']),
+    context: /antenatal|pregnan|fetal|foetal|preterm|labou?r|gestation|lung maturity|rcog|gtg/,
+  },
+  '12': {
+    aliases: new Set(['sentinel lymph node', 'sentinel node biopsy', 'sln']),
+    context: /endometri|gynae|gyne|uterine|uterus|cervical|ovarian|vulvar|esgo|follow up/,
+  },
+  '19': {
+    aliases: new Set(['hiv']),
+    context: /pregnan|perinatal|postpartum|bhiva|vertical|mother to child|breastfeed/,
+  },
+  '20': {
+    aliases: new Set(['hepatitis b', 'hbv']),
+    context: /pregnan|perinatal|postpartum|hbsag|vertical|mother to child|newborn|neonatal/,
+  },
+};
+
+const aliasCountsInContext = (moduleNum: string, alias: string, normalisedQuery: string): boolean => {
+  const guard = CONTEXTUAL_ALIASES[moduleNum];
+  if (!guard || !guard.aliases.has(alias)) return true;
+  return guard.context.test(normalisedQuery);
+};
+
 export const retrieveObgynModule = (query: string): ObgynModuleMatch | null => {
   const normalisedQuery = normalise(query);
   if (!normalisedQuery) return null;
 
-  const queryTokens = tokenise(query, STOPWORDS);
+  /* Dedupe query tokens so a repeated word cannot inflate the title score. */
+  const queryTokens = [...new Set(tokenise(query, STOPWORDS))];
   let best: ObgynModuleMatch | null = null;
 
   for (const { indexed } of INDEX) {
@@ -603,6 +637,7 @@ export const retrieveObgynModule = (query: string): ObgynModuleMatch | null => {
 
     for (const alias of indexed.aliases) {
       if (!phraseMatches(normalisedQuery, alias)) continue;
+      if (!aliasCountsInContext(indexed.module.num, alias, normalisedQuery)) continue;
       score += alias.includes(' ') ? 12 : 8;
       matchedAliases.push(alias);
     }
@@ -987,7 +1022,7 @@ const scoreGroups = (
   return scored.filter((entry) => entry.score > 0);
 };
 
-const buildCoreContent = (module: ObgynCorpusModule, query: string): string => {
+const buildCoreContent = (module: ObgynCorpusModule, query: string, track: ObgynTrack = 'PG'): string => {
   const wantsDiagnosis = DIAGNOSIS_INTENT_RE.test(query) && !MANAGEMENT_INTENT_RE.test(query);
   const focus: 'management' | 'diagnosis' | 'general' = wantsDiagnosis ? 'diagnosis' : MANAGEMENT_INTENT_RE.test(query) ? 'management' : 'general';
   const section = sectionByNum(module, focus === 'diagnosis' ? '08' : '10');
@@ -1001,9 +1036,25 @@ const buildCoreContent = (module: ObgynCorpusModule, query: string): string => {
     focus,
   );
 
-  const limits: RenderLimits = { ...DEFAULT_LIMITS, maxItems: 3, maxItemChars: 240, maxTextChars: 340, maxTableRows: 5, maxCellChars: 130 };
+  /* Genuine UG/PG depth split: UG gets the definition + core steps in a
+     tighter budget; PG gets the fuller management / criteria / traps. */
+  const limits: RenderLimits =
+    track === 'UG'
+      ? { ...DEFAULT_LIMITS, maxItems: 2, maxItemChars: 200, maxTextChars: 280, maxTableRows: 4, maxCellChars: 110 }
+      : { ...DEFAULT_LIMITS, maxItems: 3, maxItemChars: 240, maxTextChars: 340, maxTableRows: 5, maxCellChars: 130 };
   const introText = intro ? renderGroup(intro, limits) : '';
-  const budget = focus === 'diagnosis' ? 4000 : focus === 'management' ? 6000 : 4800;
+  const budget =
+    track === 'UG'
+      ? focus === 'diagnosis'
+        ? 2200
+        : focus === 'management'
+          ? 3200
+          : 2600
+      : focus === 'diagnosis'
+        ? 4000
+        : focus === 'management'
+          ? 6000
+          : 4800;
   const parts = [introText, pickGroupsByBudget(selected, budget, limits)].filter((part) => part.length > 0);
   return parts.join('\n\n');
 };
@@ -1044,15 +1095,15 @@ const buildFollowUps = (module: ObgynCorpusModule): string[] => {
 };
 
 const composeAskAnswer = (module: ObgynCorpusModule, track: ObgynTrack, query: string): ModuleAnswerDraft => {
-  const definition = extractDefinition(module);
-  const core = buildCoreContent(module, query);
+  const definition = extractDefinition(module, track === 'UG' ? 450 : 750);
+  const core = buildCoreContent(module, query, track);
   const trapItems = extractTrapItems(module);
   const pearl = pickPearl(module, trapItems);
   const trapText =
     trapItems.length > 0
       ? trapItems
-          .slice(0, 3)
-          .map((item) => `- ${item.trap ? '**Trap to avoid:** ' : ''}${truncate(item.text, 220)}`)
+          .slice(0, track === 'UG' ? 2 : 3)
+          .map((item) => `- ${item.trap ? '**Trap to avoid:** ' : ''}${truncate(item.text, track === 'UG' ? 180 : 220)}`)
           .join('\n')
       : `- Focus on the exact thresholds and first-line steps above — they are the highest-yield facts in this module.`;
 
@@ -1084,8 +1135,9 @@ const buildModuleFlashcards = (module: ObgynCorpusModule, track: ObgynTrack): Mo
 
   const section = sectionByNum(module, '10');
   const groups = groupSection(section).filter((group) => group.heading !== null && !META_HEADING_RE.test(group.heading));
+  const maxCards = track === 'UG' ? 5 : 8;
   for (const group of groups) {
-    if (rows.length >= 8) break;
+    if (rows.length >= maxCards) break;
     const heading = cleanHeading(group.heading ?? '');
     const firstBlock = group.blocks.find((block) => block.type !== 'heading');
     if (!firstBlock) continue;
@@ -1099,13 +1151,13 @@ const buildModuleFlashcards = (module: ObgynCorpusModule, track: ObgynTrack): Mo
 
   if (rows.length < 5) {
     for (const item of extractTrapItems(module)) {
-      if (rows.length >= 8) break;
+      if (rows.length >= maxCards) break;
       rows.push({ question: 'True or false / exam trap', reveal: truncate(item.text, 190) });
     }
   }
 
   const table = rows
-    .slice(0, 8)
+    .slice(0, maxCards)
     .map((row, index) => `| ${index + 1} | ${row.question.replace(/\|/g, '\\|')} | ${row.reveal.replace(/\|/g, '\\|')} |`)
     .join('\n');
 
@@ -1146,8 +1198,8 @@ export const buildModuleEvidenceMarkdown = (
   query = '',
 ): string => {
   const { module } = match;
-  const definition = extractDefinition(module, 900);
-  const core = buildCoreContent(module, query);
+  const definition = extractDefinition(module, track === 'UG' ? 600 : 900);
+  const core = buildCoreContent(module, query, track);
   const traps = extractTrapItems(module)
     .slice(0, 4)
     .map((item) => `- ${item.trap ? 'Trap to avoid: ' : ''}${truncate(item.text, 260)}`)
