@@ -35,10 +35,12 @@ interface StackedGlassProps {
 /** Three offset sheets of chip glass behind a frosted widget face. */
 function StackedGlass({ children, className }: StackedGlassProps): JSX.Element {
   return (
-    <div className={cn('relative w-44', className)}>
-      <span aria-hidden="true" className="chip-glass absolute -left-2 -top-2 h-full w-full rounded-2xl opacity-60" />
-      <span aria-hidden="true" className="chip-glass absolute -left-1 -top-1 h-full w-full rounded-2xl opacity-80" />
-      <div className="chip-glass relative rounded-2xl px-3 py-2.5 backdrop-blur-md">{children}</div>
+    <div className={cn('relative w-48', className)}>
+      <span aria-hidden="true" className="chip-glass absolute -left-2 -top-2 h-full w-full rounded-[18px] opacity-55" />
+      <span aria-hidden="true" className="chip-glass absolute -left-1 -top-1 h-full w-full rounded-[18px] opacity-80" />
+      <div className="relative overflow-hidden rounded-[18px] border border-white/85 bg-white/85 px-3.5 py-2.5 shadow-[0_16px_32px_-20px_rgba(15,23,42,0.45),inset_0_1px_0_rgba(255,255,255,0.9)] backdrop-blur-md dark:border-white/10 dark:bg-slate-900/75 dark:shadow-[0_16px_32px_-18px_rgba(0,0,0,0.7),inset_0_1px_0_rgba(255,255,255,0.06)]">
+        {children}
+      </div>
     </div>
   );
 }
@@ -53,12 +55,12 @@ export function HormonalPulseWidget({ className }: { className?: string }): JSX.
   return (
     <StackedGlass className={className}>
       <div className="flex items-center justify-between gap-2">
-        <span className="font-mono text-[9px] font-semibold tracking-[0.14em] text-emerald-600 dark:text-emerald-400">
+        <span className="font-mono text-[8.5px] font-semibold tracking-[0.13em] text-emerald-700 dark:text-emerald-300">
           GNRH → LH SURGE
         </span>
         <LiveDot tone="emerald" />
       </div>
-      <svg viewBox="0 0 124 30" fill="none" className="mt-1.5 h-8 w-full overflow-visible" aria-hidden="true">
+      <svg viewBox="0 0 124 30" fill="none" className="mt-1.5 h-9 w-full overflow-visible" aria-hidden="true">
         <defs>
           <linearGradient id="ugStrokeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" stopColor="#10B981" />
@@ -106,12 +108,12 @@ export function PartographWidget({ className }: { className?: string }): JSX.Ele
   return (
     <StackedGlass className={className}>
       <div className="flex items-center justify-between gap-2">
-        <span className="font-mono text-[9px] font-semibold tracking-[0.14em] text-indigo-600 dark:text-indigo-400">
+        <span className="font-mono text-[8.5px] font-semibold tracking-[0.13em] text-indigo-700 dark:text-indigo-300">
           PARTOGRAPH • ACTIVE
         </span>
         <LiveDot tone="rose" />
       </div>
-      <svg viewBox="0 0 124 30" fill="none" className="mt-1.5 h-8 w-full overflow-visible" aria-hidden="true">
+      <svg viewBox="0 0 124 30" fill="none" className="mt-1.5 h-9 w-full overflow-visible" aria-hidden="true">
         <defs>
           <linearGradient id="pgStrokeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" stopColor="#4F46E5" />
