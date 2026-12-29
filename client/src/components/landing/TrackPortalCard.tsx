@@ -65,6 +65,8 @@ const TILT = 3.5;
  *   6. the content column — emblem + eyebrow and live trace widget, editorial
  *      title block, coverage chips, module stat, and the themed action button.
  *
+ * The entire card is a link to its track studio; the CTA is its visual anchor.
+ *
  * Every colour is derived from four RGB tokens passed by the landing page, so
  * the PG (indigo/rose) and UG (emerald/teal) cards share one structure but each
  * carries a distinct identity in light and dark themes.
@@ -75,7 +77,7 @@ const TILT = 3.5;
  * cheap to paint and never distracts from the content.
  */
 export function TrackPortalCard({ data }: TrackPortalCardProps): JSX.Element {
-  const cardRef = useRef<HTMLDivElement | null>(null);
+  const cardRef = useRef<HTMLAnchorElement | null>(null);
   const pointerX = useMotionValue(0);
   const pointerY = useMotionValue(0);
   const spotlightOpacity = useSpring(0, { stiffness: 260, damping: 30 });
@@ -102,7 +104,7 @@ export function TrackPortalCard({ data }: TrackPortalCardProps): JSX.Element {
     '--track-cta-glow-rgb': data.ctaGlowRgb,
   };
 
-  const trackPointer = (event: ReactPointerEvent<HTMLDivElement>): void => {
+  const trackPointer = (event: ReactPointerEvent<HTMLAnchorElement>): void => {
     if (!interactive) return;
     const rect = cardRef.current?.getBoundingClientRect();
     if (!rect) return;
@@ -121,19 +123,21 @@ export function TrackPortalCard({ data }: TrackPortalCardProps): JSX.Element {
   };
 
   return (
-    <motion.div
+    <motion.a
       ref={cardRef}
+      href={data.href}
+      onClick={(event) => interceptNavigation(event, data.href)}
       onPointerMove={trackPointer}
       onPointerEnter={() => {
         if (interactive) spotlightOpacity.set(1);
       }}
       onPointerLeave={resetPointer}
-      role="region"
-      aria-label={`${data.title} track portal`}
+      aria-label={`Enter ${data.title} Studio`}
       style={interactive ? { ...themeStyle, rotateX, rotateY, transformPerspective: 1400 } : themeStyle}
       className={cn(
-        'track-card group relative flex h-full flex-col overflow-hidden rounded-[30px] text-left',
+        'track-card group relative flex h-full cursor-pointer flex-col overflow-hidden rounded-[30px] text-left',
         'min-h-[356px] p-5 sm:min-h-[376px] sm:p-7 md:p-8',
+        'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285F4] focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-[#8AB4F8] dark:focus-visible:ring-offset-slate-950',
       )}
     >
       <SheenSweep />
@@ -290,24 +294,19 @@ export function TrackPortalCard({ data }: TrackPortalCardProps): JSX.Element {
               </span>
             </span>
 
-            <motion.a
-              href={data.href}
-              onClick={(event) => interceptNavigation(event, data.href)}
+            <motion.span
               whileTap={reduceMotion ? undefined : { scale: 0.985 }}
-              className={cn(
-                'track-card-cta group/cta inline-flex h-11 w-full items-center justify-between overflow-hidden rounded-full pl-5 pr-1.5 text-[12.5px] font-semibold tracking-[-0.01em] text-white sm:ml-auto sm:w-auto sm:min-w-[200px] sm:text-[13px]',
-                'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285F4] focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-[#8AB4F8] dark:focus-visible:ring-offset-slate-950',
-              )}
+              className="track-card-cta inline-flex h-11 w-full items-center justify-between overflow-hidden rounded-full pl-5 pr-1.5 text-[12.5px] font-semibold tracking-[-0.01em] text-white sm:ml-auto sm:w-auto sm:min-w-[200px] sm:text-[13px]"
             >
               <span className="relative z-10 flex-1 whitespace-nowrap pr-2 text-center">{data.studioButtonText}</span>
-              <span className="relative z-10 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white/15 ring-1 ring-inset ring-white/25 transition-all duration-300 group-hover/cta:translate-x-0.5 group-hover/cta:bg-white/25 motion-reduce:transition-none">
+              <span className="relative z-10 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white/15 ring-1 ring-inset ring-white/25 transition-all duration-300 group-hover:translate-x-0.5 group-hover:bg-white/25 motion-reduce:transition-none">
                 <ArrowRight className="h-4 w-4" strokeWidth={2.1} aria-hidden="true" />
               </span>
-            </motion.a>
+            </motion.span>
           </div>
         </div>
       </div>
-    </motion.div>
+    </motion.a>
   );
 }
 
