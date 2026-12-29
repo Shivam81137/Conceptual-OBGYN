@@ -1,37 +1,108 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Fragment, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import type { KeyboardEvent as ReactKeyboardEvent } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Bookmark, CornerDownLeft, Trash2 } from 'lucide-react';
+import {
+  Bookmark,
+  BookOpen,
+  CornerDownLeft,
+  FileText,
+  Layers,
+  ListChecks,
+  Loader2,
+  Search,
+  Trash2,
+  type LucideIcon,
+} from 'lucide-react';
 import { useAppStore } from '@/store/useAppStore';
 import { useRecallStore, type SavedPearl } from '@/store/useRecallStore';
 import { navigate } from '@/lib/router';
 import { withFilterTween } from '@/lib/motion';
-import type { TrackId } from '@/types/tracks';
+import {
+  buildSnippet,
+  matchesSearchText,
+  normalizeSearchText,
+  rankSearchEntries,
+  searchEntryHref,
+  type SearchEntry,
+  type SearchEntryKind,
+  type SearchResult,
+} from '@/lib/search';
+import {
+  getBaseSearchEntries,
+  loadSectionSearchEntries,
+  peekSectionSearchEntries,
+} from '@/lib/searchCorpus';
 
-interface RecallSuggestion {
+interface QuickTopic {
   label: string;
   hint: string;
-  track: TrackId;
+  query: string;
 }
 
-/** The three curated instant tags, plus nothing else. */
-const SUGGESTIONS: readonly RecallSuggestion[] = [
-  { label: 'MgSO4 Toxicity', hint: 'Reflexes → respiration · calcium gluconate', track: 'NEET_PG' },
-  { label: 'FIGO Cervical Staging', hint: 'IB1 → IIIC1 · parametrium, nodes', track: 'NEET_PG' },
-  { label: 'Ovulation Curve', hint: 'LH surge 36h before ovulation', track: 'NEET_UG' },
+/** Idle-state starter searches — clicking one fills the query and shows live matches. */
+const QUICK_TOPICS: readonly QuickTopic[] = [
+  { label: 'Magnesium sulfate', hint: 'FGR neuroprotection · antenatal protocols', query: 'magnesium sulfate' },
+  { label: 'IgG avidity', hint: 'TORCH serology · timing recent infection', query: 'IgG avidity' },
+  { label: 'Placenta accreta spectrum', hint: 'PAS diagnosis · surgical planning', query: 'placenta accreta spectrum' },
+  { label: 'HPV screening', hint: 'Cervical screening · HSIL follow-up', query: 'HPV screening' },
 ];
 
-type RecallItem = { kind: 'pearl'; pearl: SavedPearl } | { kind: 'suggestion'; suggestion: RecallSuggestion };
+const KIND_META: Record<SearchEntryKind, { label: string; icon: LucideIcon }> = {
+  module: { label: 'Module', icon: BookOpen },
+  section: { label: 'Notes', icon: FileText },
+  pearls: { label: 'Pearls', icon: Bookmark },
+  flashcard: { label: 'Flashcard', icon: Layers },
+  mcq: { label: 'MCQ', icon: ListChecks },
+};
+
+type SelectableItem =
+  | { type: 'entry'; result: SearchResult }
+  | { type: 'pearl'; pearl: SavedPearl }
+  | { type: 'suggestion'; suggestion: QuickTopic };
+
+interface ResultGroup {
+  key: string;
+  label: string;
+  items: SelectableItem[];
+}
+
+function escapeRegExp(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function HighlightedText({ text, tokens }: { text: string; tokens: readonly string[] }): JSX.Element {
+  if (tokens.length === 0) return <>{text}</>;
+  const pattern = new RegExp(`(${tokens.map(escapeRegExp).join('|')})`, 'gi');
+  const parts = text.split(pattern);
+  return (
+    <>
+      {parts.map((part, index) =>
+        index % 2 === 1 ? (
+          <mark
+            key={index}
+            className="rounded bg-amber-300/60 px-0.5 text-inherit dark:bg-amber-400/30"
+          >
+            {part}
+          </mark>
+        ) : (
+          <span key={index}>{part}</span>
+        ),
+      )}
+    </>
+  );
+}
 
 /**
  * QuickRecallModal
  * ---------------------------------------------------------------------------
- * Google Spotlight-style ⌘K palette. Opens from the navbar pill or
- * Cmd/Ctrl + K and searches two sources: the curated instant tags and every
- * pearl saved from the AI studio (persisted in localStorage). Selecting a
- * saved pearl hands it back to the studio card, which expands it in the glass
- * drawer so the student lands directly inside the full answer. Escape is
- * captured before the page shortcuts so closing the palette never navigates
- * away.
+ * Google Spotlight-style ⌘K palette. Opens from the navbar pill, the landing
+ * hero search bar, or Cmd/Ctrl + K. It searches the complete Revision Studio
+ * corpus — all 40 PG modules, their 11 finalized note sections (tables,
+ * alerts and flowcharts included), golden rules/traps, flashcards, MCQs — plus
+ * every pearl saved in the Offline Vault. Selecting a result deep-links to the
+ * module and, when applicable, scrolls to the matched section or opens the
+ * flashcards tab. Escape is captured before the page shortcuts so closing the
+ * palette never navigates away.
  */
 export function QuickRecallModal(): JSX.Element {
   const open = useAppStore((state) => state.commandOpen);
@@ -40,6 +111,16 @@ export function QuickRecallModal(): JSX.Element {
   const removePearl = useRecallStore((state) => state.removePearl);
   const setRevealPearl = useRecallStore((state) => state.setRevealPearl);
   const [query, setQuery] = useState('');
+  const [selectedIndex, setSelectedIndex] = useState(0);
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  const baseEntries = useMemo(() => getBaseSearchEntries(), []);
+  const [sectionEntries, setSectionEntries] = useState<SearchEntry[]>(
+    () => peekSectionSearchEntries() ?? [],
+  );
+  const [indexStatus, setIndexStatus] = useState<'idle' | 'loading' | 'ready' | 'partial'>(
+    () => (peekSectionSearchEntries() ? 'ready' : 'idle'),
+  );
 
   /* Global ⌘K / Ctrl+K toggle. */
   useEffect(() => {
@@ -58,6 +139,7 @@ export function QuickRecallModal(): JSX.Element {
   useEffect(() => {
     if (!open) return undefined;
     setQuery('');
+    setSelectedIndex(0);
     const onKeyDown = (event: KeyboardEvent): void => {
       if (event.key === 'Escape') {
         event.stopImmediatePropagation();
@@ -73,51 +155,217 @@ export function QuickRecallModal(): JSX.Element {
     };
   }, [open, setOpen]);
 
-  const visibleSaved = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const matches = pearls.filter(
-      (pearl) =>
-        pearl.text.toLowerCase().includes(q) ||
-        pearl.query.toLowerCase().includes(q) ||
-        (pearl.sourceTag?.toLowerCase().includes(q) ?? false),
-    );
-    /* Idle state stays quiet: the six freshest pearls, then the curated tags. */
-    return q.length === 0 ? matches.slice(0, 6) : matches.slice(0, 8);
-  }, [pearls, query]);
+  /* Load the finalized note sections once per session; base entries are already
+     searchable while the chunks stream in. */
+  useEffect(() => {
+    if (!open) return undefined;
+    const cached = peekSectionSearchEntries();
+    if (cached) {
+      setSectionEntries(cached);
+      setIndexStatus('ready');
+      return undefined;
+    }
+    let alive = true;
+    setIndexStatus('loading');
+    loadSectionSearchEntries()
+      .then((result) => {
+        if (!alive) return;
+        setSectionEntries(result.entries);
+        setIndexStatus(result.failed > 0 ? 'partial' : 'ready');
+      })
+      .catch((error: unknown) => {
+        console.error('Failed to build the full module search index', error);
+        if (alive) setIndexStatus('partial');
+      });
+    return () => {
+      alive = false;
+    };
+  }, [open]);
 
-  const visibleSuggestions = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (q.length === 0) return SUGGESTIONS;
-    return SUGGESTIONS.filter(
-      (suggestion) =>
-        suggestion.label.toLowerCase().includes(q) || suggestion.hint.toLowerCase().includes(q),
-    );
-  }, [query]);
-
-  const visibleItems = useMemo<RecallItem[]>(
-    () => [
-      ...visibleSaved.map((pearl) => ({ kind: 'pearl' as const, pearl })),
-      ...visibleSuggestions.map((suggestion) => ({ kind: 'suggestion' as const, suggestion })),
-    ],
-    [visibleSaved, visibleSuggestions],
+  const allEntries = useMemo(
+    () => (sectionEntries.length > 0 ? [...sectionEntries, ...baseEntries] : baseEntries),
+    [sectionEntries, baseEntries],
   );
 
-  const choose = (item: RecallItem): void => {
-    setOpen(false);
-    if (item.kind === 'suggestion') {
-      navigate(item.suggestion.track === 'NEET_UG' ? '/track/ug' : '/track/pg');
+  const deferredQuery = useDeferredValue(query);
+  const queryNorm = normalizeSearchText(deferredQuery);
+  const highlightTokens = useMemo(
+    () => [...new Set(queryNorm.split(' ').filter(Boolean))].sort((a, b) => b.length - a.length),
+    [queryNorm],
+  );
+
+  useEffect(() => {
+    setSelectedIndex(0);
+  }, [deferredQuery, open]);
+
+  const ranked = useMemo(
+    () => (queryNorm ? rankSearchEntries(allEntries, deferredQuery) : []),
+    [allEntries, deferredQuery, queryNorm],
+  );
+
+  const noteResults = useMemo<SearchResult[]>(
+    () =>
+      ranked
+        .filter(({ entry }) => entry.kind === 'module' || entry.kind === 'section' || entry.kind === 'pearls')
+        .slice(0, 8)
+        .map(({ entry, score }) => ({
+          entry,
+          score,
+          snippet: buildSnippet(entry.body, deferredQuery),
+        })),
+    [ranked, deferredQuery],
+  );
+
+  const cardResults = useMemo<SearchResult[]>(
+    () =>
+      ranked
+        .filter(({ entry }) => entry.kind === 'flashcard' || entry.kind === 'mcq')
+        .slice(0, 4)
+        .map(({ entry, score }) => ({
+          entry,
+          score,
+          snippet: buildSnippet(entry.body, deferredQuery),
+        })),
+    [ranked, deferredQuery],
+  );
+
+  const savedMatches = useMemo(() => {
+    if (!queryNorm) return pearls.slice(0, 6);
+    return pearls
+      .filter((pearl) =>
+        matchesSearchText([pearl.text, pearl.query, pearl.sourceTag ?? ''].join(' '), deferredQuery),
+      )
+      .slice(0, 4);
+  }, [pearls, queryNorm, deferredQuery]);
+
+  const groups = useMemo<ResultGroup[]>(() => {
+    if (!queryNorm) {
+      const idleGroups: ResultGroup[] = [];
+      if (savedMatches.length > 0) {
+        idleGroups.push({
+          key: 'saved',
+          label: `Offline Vault · ${savedMatches.length}`,
+          items: savedMatches.map((pearl) => ({ type: 'pearl', pearl })),
+        });
+      }
+      idleGroups.push({
+        key: 'topics',
+        label: 'Quick topics',
+        items: QUICK_TOPICS.map((suggestion) => ({ type: 'suggestion', suggestion })),
+      });
+      return idleGroups;
+    }
+
+    const resultGroups: ResultGroup[] = [];
+    if (noteResults.length > 0) {
+      resultGroups.push({
+        key: 'notes',
+        label: `Modules & notes · ${noteResults.length}`,
+        items: noteResults.map((result) => ({ type: 'entry', result })),
+      });
+    }
+    if (cardResults.length > 0) {
+      resultGroups.push({
+        key: 'cards',
+        label: `Flashcards & MCQs · ${cardResults.length}`,
+        items: cardResults.map((result) => ({ type: 'entry', result })),
+      });
+    }
+    if (savedMatches.length > 0) {
+      resultGroups.push({
+        key: 'saved',
+        label: `Saved pearls · ${savedMatches.length}`,
+        items: savedMatches.map((pearl) => ({ type: 'pearl', pearl })),
+      });
+    }
+    return resultGroups;
+  }, [queryNorm, savedMatches, noteResults, cardResults]);
+
+  const indexedGroups = useMemo(() => {
+    let index = 0;
+    return groups.map((group) => ({
+      ...group,
+      items: group.items.map((item) => ({ item, index: index++ })),
+    }));
+  }, [groups]);
+
+  const selectableItems = useMemo(
+    () => indexedGroups.flatMap((group) => group.items.map((item) => item.item)),
+    [indexedGroups],
+  );
+  const safeIndex =
+    selectableItems.length === 0 ? -1 : Math.min(selectedIndex, selectableItems.length - 1);
+
+  const sectionCount = useMemo(
+    () => allEntries.reduce((count, entry) => (entry.kind === 'section' ? count + 1 : count), 0),
+    [allEntries],
+  );
+  const cardCount = useMemo(
+    () =>
+      allEntries.reduce(
+        (count, entry) =>
+          entry.kind === 'flashcard' || entry.kind === 'mcq' ? count + 1 : count,
+        0,
+      ),
+    [allEntries],
+  );
+
+  const focusInput = (): void => {
+    window.requestAnimationFrame(() => inputRef.current?.focus());
+  };
+
+  const activate = (item: SelectableItem | undefined): void => {
+    if (!item) return;
+    if (item.type === 'suggestion') {
+      setQuery(item.suggestion.query);
+      setSelectedIndex(0);
+      focusInput();
       return;
     }
-    /* Hand the pearl to the studio card, which expands it in the glass drawer. */
-    setRevealPearl(item.pearl);
-    navigate('/');
+    setOpen(false);
+    if (item.type === 'pearl') {
+      /* Hand the pearl to the studio card, which expands it in the glass drawer. */
+      setRevealPearl(item.pearl);
+      navigate('/');
+      return;
+    }
+    navigate(searchEntryHref(item.result.entry));
   };
+
+  const onDialogKeyDown = (event: ReactKeyboardEvent<HTMLDivElement>): void => {
+    const target = event.target as HTMLElement | null;
+    if (!target || target.tagName !== 'INPUT') return;
+    if (selectableItems.length === 0) return;
+    if (event.key === 'ArrowDown') {
+      event.preventDefault();
+      setSelectedIndex((safeIndex + 1) % selectableItems.length);
+    } else if (event.key === 'ArrowUp') {
+      event.preventDefault();
+      setSelectedIndex((safeIndex - 1 + selectableItems.length) % selectableItems.length);
+    } else if (event.key === 'Enter') {
+      event.preventDefault();
+      activate(selectableItems[safeIndex]);
+    }
+  };
+
+  const loadingNotes = indexStatus === 'loading';
+  const footerText = queryNorm
+    ? `${selectableItems.length} result${selectableItems.length === 1 ? '' : 's'}${
+        loadingNotes ? ' · loading notes…' : indexStatus === 'partial' ? ' · some notes unavailable' : ''
+      }`
+    : loadingNotes
+      ? 'Indexing all 40 modules…'
+      : indexStatus === 'partial'
+        ? `${sectionCount} sections · ${pearls.length} saved · some notes unavailable`
+        : sectionCount > 0
+          ? `${sectionCount} sections · ${cardCount} cards & MCQs · ${pearls.length} saved`
+          : `${pearls.length} saved`;
 
   return (
     <AnimatePresence>
       {open ? (
         <motion.div
-          className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto px-3 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[10vh] sm:px-4 sm:pt-[16vh]"
+          className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto px-3 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[10vh] sm:px-4 sm:pt-[14vh]"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -132,107 +380,194 @@ export function QuickRecallModal(): JSX.Element {
           <motion.div
             role="dialog"
             aria-modal="true"
-            aria-label="Quick recall"
+            aria-label="Search modules, notes and saved pearls"
             initial={{ opacity: 0, y: 10, scale: 0.98, filter: 'blur(6px)' }}
             animate={{ opacity: 1, y: 0, scale: 1, filter: 'blur(0px)' }}
             exit={{ opacity: 0, y: 6, scale: 0.98 }}
             transition={withFilterTween({ type: 'spring', stiffness: 260, damping: 24 })}
-            className="glass-capsule relative flex max-h-[calc(100dvh_-_2rem)] w-full max-w-lg flex-col rounded-3xl p-2"
-            onKeyDown={(event) => {
-              if (event.key === 'Enter' && visibleItems[0]) choose(visibleItems[0]);
-            }}
+            className="glass-capsule relative flex max-h-[calc(100dvh_-_2rem)] w-full max-w-xl flex-col rounded-3xl p-2"
+            onKeyDown={onDialogKeyDown}
           >
             <div className="flex shrink-0 items-center gap-2.5 px-3 pb-2 pt-2.5">
               <svg className="h-4 w-4 shrink-0 text-[#4285F4]" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                 <path fillRule="evenodd" d="M9 3.5a5.5 5.5 0 100 11 5.5 5.5 0 000-11zM2 9a7 7 0 1112.452 4.391l3.328 3.329a.75.75 0 11-1.06 1.06l-3.329-3.328A7 7 0 012 9z" clipRule="evenodd" />
               </svg>
               <input
+                ref={inputRef}
                 autoFocus
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="Search pearls, 'MgSO4 toxicity', 'FIGO'…"
-                aria-label="Search recall topics"
+                placeholder="Search all topics, notes, cards & MCQs…"
+                aria-label="Search all topics and module contents"
+                aria-controls="search-results"
+                aria-activedescendant={safeIndex >= 0 ? `search-option-${safeIndex}` : undefined}
                 className="h-8 w-full flex-1 bg-transparent text-base text-slate-800 outline-none placeholder:text-slate-400 sm:text-sm dark:text-slate-100"
               />
+              {loadingNotes ? (
+                <Loader2 className="h-3.5 w-3.5 shrink-0 animate-spin text-slate-400" aria-hidden="true" />
+              ) : null}
               <kbd className="kbd">ESC</kbd>
             </div>
 
             <div className="mx-2 h-px shrink-0 bg-white/70 dark:bg-white/10" />
 
-            <ul className="max-h-[clamp(150px,calc(100dvh_-_15rem),330px)] min-h-0 flex-1 overflow-y-auto overscroll-contain p-2">
-              {visibleSaved.length > 0 ? (
-                <li aria-hidden="true" className="flex items-center gap-1.5 px-3 pb-1 pt-1.5 font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-slate-400 dark:text-slate-500">
-                  <Bookmark className="h-3 w-3" strokeWidth={2} />
-                  Offline Vault · {visibleSaved.length}
-                </li>
-              ) : null}
-              {visibleSaved.map((pearl) => (
-                <li key={pearl.id}>
-                  <div className="group flex w-full items-center gap-2.5 rounded-2xl px-3 py-2.5 transition-colors duration-150 hover:bg-white/70 dark:hover:bg-white/[0.06]">
-                    <button
-                      type="button"
-                      onClick={() => choose({ kind: 'pearl', pearl })}
-                      className="min-w-0 flex-1 text-left"
-                    >
-                      <span className="block truncate text-sm font-medium text-slate-800 dark:text-slate-100">
-                        {pearl.query || pearl.text}
-                      </span>
-                      <span className="block truncate text-xs text-slate-400">{pearl.text}</span>
-                    </button>
-                    <span className="chip-glass shrink-0 rounded-full px-2 py-0.5 font-mono text-[10px] text-slate-500 dark:text-slate-400">
-                      {pearl.track === 'NEET_UG' ? 'UG' : 'PG'}
-                    </span>
-                    <button
-                      type="button"
-                      aria-label="Remove saved pearl"
-                      onClick={() => removePearl(pearl.id)}
-                      className="grid h-6 w-6 shrink-0 place-items-center rounded-full text-slate-300 transition-colors duration-150 hover:bg-rose-500/10 hover:text-rose-500 dark:text-slate-600 dark:hover:text-rose-400"
-                    >
-                      <Trash2 className="h-3.5 w-3.5" strokeWidth={1.8} aria-hidden="true" />
-                    </button>
-                  </div>
-                </li>
-              ))}
-
-              {visibleSuggestions.length > 0 ? (
-                <li aria-hidden="true" className="px-3 pb-1 pt-2 font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-slate-400 dark:text-slate-500">
-                  Curated tags
-                </li>
-              ) : null}
-              {visibleSuggestions.map((suggestion) => (
-                <li key={suggestion.label}>
-                  <button
-                    type="button"
-                    onClick={() => choose({ kind: 'suggestion', suggestion })}
-                    className="flex w-full items-center justify-between gap-3 rounded-2xl px-3 py-2.5 text-left transition-colors duration-150 hover:bg-white/70 dark:hover:bg-white/[0.06]"
+            <ul
+              id="search-results"
+              role="listbox"
+              aria-label="Search results"
+              className="max-h-[clamp(220px,calc(100dvh_-_14rem),430px)] min-h-0 flex-1 overflow-y-auto overscroll-contain p-2"
+            >
+              {indexedGroups.map((group) => (
+                <Fragment key={group.key}>
+                  <li
+                    role="presentation"
+                    aria-hidden="true"
+                    className="flex items-center gap-1.5 px-3 pb-1 pt-1.5 font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-slate-400 dark:text-slate-500"
                   >
-                    <span className="min-w-0">
-                      <span className="block truncate text-sm font-medium text-slate-800 dark:text-slate-100">
-                        {suggestion.label}
-                      </span>
-                      <span className="block truncate text-xs text-slate-400">{suggestion.hint}</span>
-                    </span>
-                    <span className="chip-glass shrink-0 rounded-full px-2 py-0.5 font-mono text-[10px] text-slate-500 dark:text-slate-400">
-                      {suggestion.track === 'NEET_UG' ? 'UG' : 'PG'}
-                    </span>
-                  </button>
-                </li>
+                    {group.key === 'saved' ? <Bookmark className="h-3 w-3" strokeWidth={2} /> : null}
+                    {group.label}
+                  </li>
+                  {group.items.map(({ item, index }) => {
+                    const active = index === safeIndex;
+                    const optionId = `search-option-${index}`;
+                    if (item.type === 'pearl') {
+                      const pearl = item.pearl;
+                      return (
+                        <li key={`pearl:${pearl.id}`} role="presentation">
+                          <div
+                            onMouseEnter={() => setSelectedIndex(index)}
+                            className={`group flex w-full items-center gap-2.5 rounded-2xl px-3 py-2.5 transition-colors duration-150 ${
+                              active
+                                ? 'bg-white/75 ring-1 ring-inset ring-[#4285F4]/25 dark:bg-white/[0.08] dark:ring-[#8AB4F8]/30'
+                                : 'hover:bg-white/70 dark:hover:bg-white/[0.06]'
+                            }`}
+                          >
+                            <button
+                              type="button"
+                              id={optionId}
+                              role="option"
+                              aria-selected={active}
+                              onClick={() => activate(item)}
+                              className="min-w-0 flex-1 text-left"
+                            >
+                              <span className="block truncate text-sm font-medium text-slate-800 dark:text-slate-100">
+                                {pearl.query || pearl.text}
+                              </span>
+                              <span className="block truncate text-xs text-slate-400">{pearl.text}</span>
+                            </button>
+                            <span className="chip-glass shrink-0 rounded-full px-2 py-0.5 font-mono text-[10px] text-slate-500 dark:text-slate-400">
+                              {pearl.track === 'NEET_UG' ? 'UG' : 'PG'}
+                            </span>
+                            <button
+                              type="button"
+                              aria-label="Remove saved pearl"
+                              onClick={() => removePearl(pearl.id)}
+                              className="grid h-6 w-6 shrink-0 place-items-center rounded-full text-slate-300 transition-colors duration-150 hover:bg-rose-500/10 hover:text-rose-500 dark:text-slate-600 dark:hover:text-rose-400"
+                            >
+                              <Trash2 className="h-3.5 w-3.5" strokeWidth={1.8} aria-hidden="true" />
+                            </button>
+                          </div>
+                        </li>
+                      );
+                    }
+
+                    if (item.type === 'suggestion') {
+                      const suggestion = item.suggestion;
+                      return (
+                        <li key={`topic:${suggestion.label}`} role="presentation">
+                          <button
+                            type="button"
+                            id={optionId}
+                            role="option"
+                            aria-selected={active}
+                            onMouseEnter={() => setSelectedIndex(index)}
+                            onClick={() => activate(item)}
+                            className={`flex w-full items-center justify-between gap-3 rounded-2xl px-3 py-2.5 text-left transition-colors duration-150 ${
+                              active
+                                ? 'bg-white/75 ring-1 ring-inset ring-[#4285F4]/25 dark:bg-white/[0.08] dark:ring-[#8AB4F8]/30'
+                                : 'hover:bg-white/70 dark:hover:bg-white/[0.06]'
+                            }`}
+                          >
+                            <span className="min-w-0">
+                              <span className="block truncate text-sm font-medium text-slate-800 dark:text-slate-100">
+                                {suggestion.label}
+                              </span>
+                              <span className="block truncate text-xs text-slate-400">{suggestion.hint}</span>
+                            </span>
+                            <span className="chip-glass inline-flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 font-mono text-[10px] text-slate-500 dark:text-slate-400">
+                              <Search className="h-2.5 w-2.5" strokeWidth={2} aria-hidden="true" />
+                              search
+                            </span>
+                          </button>
+                        </li>
+                      );
+                    }
+
+                    const { entry, snippet } = item.result;
+                    const meta = KIND_META[entry.kind];
+                    const KindIcon = meta.icon;
+                    return (
+                      <li key={`entry:${entry.id}:${index}`} role="presentation">
+                        <button
+                          type="button"
+                          id={optionId}
+                          role="option"
+                          aria-selected={active}
+                          onMouseEnter={() => setSelectedIndex(index)}
+                          onClick={() => activate(item)}
+                          className={`flex w-full items-start gap-2.5 rounded-2xl px-3 py-2.5 text-left transition-colors duration-150 ${
+                            active
+                              ? 'bg-white/75 ring-1 ring-inset ring-[#4285F4]/25 dark:bg-white/[0.08] dark:ring-[#8AB4F8]/30'
+                              : 'hover:bg-white/70 dark:hover:bg-white/[0.06]'
+                          }`}
+                        >
+                          <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-xl border border-slate-900/[0.06] bg-white/70 text-[9px] font-bold tabular-nums text-slate-500 dark:border-white/[0.08] dark:bg-white/[0.05] dark:text-slate-300">
+                            {entry.moduleNumber}
+                          </span>
+                          <span className="min-w-0 flex-1">
+                            <span className="flex items-center gap-2">
+                              <span className="truncate font-mono text-[9px] font-semibold uppercase tracking-[0.1em] text-slate-400 dark:text-slate-500">
+                                {entry.context}
+                              </span>
+                              <span className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full border border-slate-900/[0.06] bg-white/70 px-1.5 py-px text-[9px] font-semibold text-slate-500 dark:border-white/[0.08] dark:bg-white/[0.05] dark:text-slate-400">
+                                <KindIcon className="h-2.5 w-2.5" strokeWidth={2} aria-hidden="true" />
+                                {meta.label}
+                              </span>
+                            </span>
+                            <span className="mt-0.5 block line-clamp-1 text-[13px] font-semibold leading-snug text-slate-800 dark:text-slate-100">
+                              <HighlightedText text={entry.title} tokens={highlightTokens} />
+                            </span>
+                            <span className="mt-0.5 block line-clamp-2 text-[11.5px] leading-[1.5] text-slate-500 dark:text-slate-400">
+                              <HighlightedText text={snippet} tokens={highlightTokens} />
+                            </span>
+                          </span>
+                        </button>
+                      </li>
+                    );
+                  })}
+                </Fragment>
               ))}
 
-              {visibleItems.length === 0 ? (
-                <li className="px-3 py-5 text-center text-sm text-slate-400">
-                  No instant match — try another term.
+              {indexedGroups.length === 0 ? (
+                <li role="presentation" className="px-3 py-6 text-center text-sm text-slate-400">
+                  {loadingNotes ? (
+                    <span className="inline-flex items-center gap-2">
+                      <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />
+                      Loading all 40 module notes…
+                    </span>
+                  ) : (
+                    'No match across all 40 modules — try another term.'
+                  )}
                 </li>
               ) : null}
             </ul>
 
-            <div className="flex shrink-0 items-center justify-between px-4 pb-2 pt-0.5 font-mono text-[10px] text-slate-400">
-              <span className="inline-flex items-center gap-1">
-                <CornerDownLeft className="h-3 w-3" strokeWidth={1.5} aria-hidden="true" /> open
+            <div className="flex shrink-0 items-center justify-between gap-3 px-4 pb-2 pt-0.5 font-mono text-[10px] text-slate-400">
+              <span className="inline-flex shrink-0 items-center gap-1">
+                <CornerDownLeft className="h-3 w-3" strokeWidth={1.5} aria-hidden="true" />
+                ↑↓ select · ↵ open
               </span>
-              <span>
-                {pearls.length} saved · {SUGGESTIONS.length} curated tags
-              </span>
+              <span className="truncate text-right">{footerText}</span>
             </div>
           </motion.div>
         </motion.div>

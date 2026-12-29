@@ -157,9 +157,17 @@ function BlockView({ block }: { block: FinalBlock }) {
   }
 }
 
+export interface NotesFocusTarget {
+  /** "01"–"11" for a finalized section, or "pearls" for golden rules/traps. */
+  num: string;
+  /** Changes on every search jump so re-selecting the same section still scrolls. */
+  nonce: number;
+}
+
 interface VisualConceptNotesProps {
   module: StudioModule;
   number: number | string;
+  focusSection?: NotesFocusTarget | null;
 }
 
 /**
@@ -168,7 +176,7 @@ interface VisualConceptNotesProps {
  * Section 11 renders curated, clean top-down management flowcharts (no raw
  * ASCII), followed by the module's pearls and examiner traps.
  */
-export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) {
+export function VisualConceptNotes({ module, number, focusSection }: VisualConceptNotesProps) {
   const moduleNum = Number.parseInt(String(number), 10);
   const [data, setData] = useState<FinalModule | null | undefined>(undefined);
   const [reloadKey, setReloadKey] = useState(0);
@@ -184,6 +192,20 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
       alive = false;
     };
   }, [moduleNum, reloadKey]);
+
+  /* Deep links from the ⌘K search: wait for the notes DOM, then scroll to the
+     matched section (or the golden-rules/traps block). */
+  useEffect(() => {
+    if (!data || !focusSection) return undefined;
+    const targetId = focusSection.num === 'pearls' ? 'fm-pearls' : `fm-s${focusSection.num}`;
+    const timer = window.setTimeout(() => {
+      const target = document.getElementById(targetId);
+      if (!target) return;
+      const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+      target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    }, 80);
+    return () => window.clearTimeout(timer);
+  }, [data, focusSection]);
 
   if (data === undefined) {
     return (
@@ -285,8 +307,9 @@ export function VisualConceptNotes({ module, number }: VisualConceptNotesProps) 
       {/* Migrated pearls and examiner traps */}
       {pearls.length || traps.length ? (
         <section
+          id="fm-pearls"
           aria-label="Golden rules and examiner pearls"
-          className="rounded-2xl border border-slate-900/[0.07] bg-white/85 p-4 shadow-sm backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/75 sm:p-5"
+          className="scroll-mt-32 rounded-2xl border border-slate-900/[0.07] bg-white/85 p-4 shadow-sm backdrop-blur dark:border-white/[0.09] dark:bg-slate-950/75 sm:p-5"
         >
           <h2 className="text-[17px] font-bold text-slate-900 dark:text-white">Golden rules &amp; examiner pearls</h2>
           <p className="mt-0.5 text-[12.5px] text-slate-500 dark:text-slate-400">

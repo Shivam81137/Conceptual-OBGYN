@@ -153,7 +153,7 @@ export function LandingPage(): JSX.Element {
               <button
                 type="button"
                 onClick={() => setCommandOpen(true)}
-                aria-label="Open ⌘K quick recall search"
+                aria-label="Open search across all topics and modules (⌘K)"
                 className="group flex h-10 w-full max-w-md items-center justify-between rounded-full border border-slate-200/80 bg-white/75 px-4 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.06)] backdrop-blur-md transition-all duration-200 hover:border-[#4285F4]/40 hover:bg-white/90 hover:shadow-[0_8px_28px_-6px_rgba(66,133,244,0.18)] dark:border-white/[0.12] dark:bg-white/[0.06] dark:hover:border-white/25 dark:hover:bg-white/[0.10]"
               >
                 <div className="flex min-w-0 items-center gap-2.5 text-slate-400 dark:text-slate-400">

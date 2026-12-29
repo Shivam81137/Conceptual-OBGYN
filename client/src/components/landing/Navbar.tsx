@@ -157,7 +157,7 @@ export function Navbar(): JSX.Element {
             <button
               type="button"
               onClick={() => setCommandOpen(true)}
-              aria-label="Open quick recall search"
+              aria-label="Open search across all modules"
               className="flex h-9 items-center gap-2 rounded-full border border-slate-200/80 bg-white/70 px-2.5 text-[12px] text-slate-500 shadow-sm transition-all duration-150 hover:border-[#4285F4]/30 hover:bg-white hover:text-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285F4]/40 sm:px-3 dark:border-white/[0.10] dark:bg-white/[0.06] dark:text-slate-400 dark:hover:border-white/20 dark:hover:bg-white/[0.10] dark:hover:text-white"
             >
               <Search className="h-3.5 w-3.5 shrink-0 text-[#4285F4]" strokeWidth={2} aria-hidden="true" />

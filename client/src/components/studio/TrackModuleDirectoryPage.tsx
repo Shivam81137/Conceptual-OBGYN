@@ -41,7 +41,7 @@ import { writeModuleCache } from '@/lib/contentCache';
 import { applyIndexEntry, applyModuleOverride } from '@/lib/contentOverrides';
 import { clearDraft, readDraft, saveDraft } from '@/lib/editDraftCache';
 import { consumeEditParam, isEditUnlocked } from '@/lib/editMode';
-import { navigate } from '@/lib/router';
+import { navigate, useLocation } from '@/lib/router';
 import { withFilterTween } from '@/lib/motion';
 import { cn } from '@/lib/utils';
 import {
@@ -310,17 +310,36 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
   const reduceMotion = usePrefersReducedMotion();
 
   /* Directory ↔ dedicated study page routing. A vault deep link
-     (`/track/pg?module=<id>`) opens the module that saved the item. */
+     (`/track/pg?module=<id>`) opens the module that saved the item, and
+     search deep links may also request a note section (`section=05`) or tab
+     (`tab=flashcards`). */
+  const basePath = trackId === 'NEET_UG' ? '/track/ug' : '/track/pg';
   const [activeModuleId, setActiveModuleId] = useState<string | null>(() => {
     if (typeof window === 'undefined') return null;
     return new URLSearchParams(window.location.search).get('module');
   });
-  const [tabsByModule, setTabsByModule] = useState<Record<string, StudioTabId>>({});
+  const [tabsByModule, setTabsByModule] = useState<Record<string, StudioTabId>>(() => {
+    if (typeof window === 'undefined') return {};
+    const params = new URLSearchParams(window.location.search);
+    const moduleId = params.get('module');
+    const tab = params.get('tab');
+    if (moduleId && (tab === 'notes' || tab === 'simulator' || tab === 'flashcards')) {
+      return { [moduleId]: tab };
+    }
+    return {};
+  });
+  const [focusSection, setFocusSection] = useState<{ num: string; nonce: number } | null>(() => {
+    if (typeof window === 'undefined') return null;
+    const section = new URLSearchParams(window.location.search).get('section');
+    return section ? { num: section, nonce: 0 } : null;
+  });
   const [topicsByModule, setTopicsByModule] = useState<Record<string, string | null>>({});
   const [search, setSearch] = useState('');
   const directoryScrollRef = useRef(0);
   const restoreScrollRef = useRef(false);
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const location = useLocation();
+  const handledLocationNonceRef = useRef(location.nonce);
 
   /* Saved edits: the curated bundle is always the base, the override patches it. */
   const { index: contentIndex } = useContentIndex(trackId);
@@ -490,7 +509,9 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
   const openStudy = (moduleId: string): void => {
     directoryScrollRef.current = window.scrollY;
     restoreScrollRef.current = false;
+    setFocusSection(null);
     setActiveModuleId(moduleId);
+    navigate(`${basePath}?module=${encodeURIComponent(moduleId)}`);
   };
 
   /* One guard for every in-app way out of an edited module. */
@@ -511,14 +532,74 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
   const backToModules = (): void => {
     if (!leaveEditing()) return;
     restoreScrollRef.current = true;
+    setFocusSection(null);
     setActiveModuleId(null);
+    navigate(basePath);
   };
 
   const goToModule = (moduleId: string): void => {
     if (!leaveEditing()) return;
     setSearch('');
+    setFocusSection(null);
     setActiveModuleId(moduleId);
+    navigate(`${basePath}?module=${encodeURIComponent(moduleId)}`);
   };
+
+  /* Search results, the Offline Vault and browser back/forward all change
+     `/track/pg?module=…&section=…&tab=…`; apply those deep links to the live
+     workspace without remounting the page. */
+  useEffect(() => {
+    if (location.nonce === handledLocationNonceRef.current) return;
+    handledLocationNonceRef.current = location.nonce;
+    const params = new URLSearchParams(location.search);
+    const requestedModule = params.get('module');
+    const requestedSection = params.get('section');
+    const requestedTab = params.get('tab');
+
+    const restoreCurrentUrl = (): void => {
+      const restore = activeModuleId
+        ? `${basePath}?module=${encodeURIComponent(activeModuleId)}`
+        : basePath;
+      window.history.replaceState(null, '', restore);
+    };
+
+    if (!requestedModule) {
+      if (activeModuleId !== null) {
+        if (!leaveEditing()) {
+          restoreCurrentUrl();
+          return;
+        }
+        restoreScrollRef.current = true;
+        setActiveModuleId(null);
+        setSearch('');
+      }
+      setFocusSection(null);
+      return;
+    }
+
+    if (requestedModule !== activeModuleId) {
+      if (!mergedModules.some((module) => module.id === requestedModule)) return;
+      if (!leaveEditing()) {
+        restoreCurrentUrl();
+        return;
+      }
+      restoreScrollRef.current = false;
+      setActiveModuleId(requestedModule);
+    }
+
+    if (requestedTab === 'notes' || requestedTab === 'simulator' || requestedTab === 'flashcards') {
+      setTabsByModule((previous) =>
+        previous[requestedModule] === requestedTab
+          ? previous
+          : { ...previous, [requestedModule]: requestedTab },
+      );
+    }
+    if (requestedSection) {
+      setFocusSection((previous) => ({ num: requestedSection, nonce: (previous?.nonce ?? 0) + 1 }));
+    } else {
+      setFocusSection(null);
+    }
+  }, [location.nonce, location.search, activeModuleId, basePath, mergedModules, leaveEditing]);
 
   const setTab = (moduleId: string, tab: StudioTabId): void => {
     setTabsByModule((previous) => ({ ...previous, [moduleId]: tab }));
@@ -935,7 +1016,11 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
           ) : null}
 
           {activeTab === 'notes' && !editing ? (
-            <VisualConceptNotes module={activeModule} number={moduleNumberOf(mergedModules, activeModule.id)} />
+            <VisualConceptNotes
+              module={activeModule}
+              number={moduleNumberOf(mergedModules, activeModule.id)}
+              focusSection={focusSection}
+            />
           ) : null}
 
           {activeTab === 'simulator' ? (
