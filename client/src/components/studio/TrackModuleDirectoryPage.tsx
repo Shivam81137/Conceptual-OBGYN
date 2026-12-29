@@ -53,6 +53,7 @@ import {
   type StudioTrackTheme,
 } from '@/data/studio';
 import { overviewForModule } from '@/data/studio/moduleOverviews';
+import { extraPracticeCounts, fetchPracticeBank, type PracticeBank } from '@/data/studio/practiceBank';
 import type { TrackId } from '@/types/tracks';
 import { moduleOverrideSchema } from '@/types/content';
 import type { ZodIssue } from 'zod';
@@ -339,9 +340,9 @@ const ModuleRow = memo(function ModuleRow({
               <Clock3 className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
               {module.durationMinutes} min
               <span aria-hidden="true">·</span>
-              {module.flashcards.length} cards
+              {module.flashcards.length + (isPg ? extraPracticeCounts(number).flashcards : 0)} cards
               <span aria-hidden="true">·</span>
-              {module.mcqs.length} MCQs
+              {module.mcqs.length + (isPg ? extraPracticeCounts(number).mcqs : 0)} MCQs
             </span>
           </div>
         </div>
@@ -681,10 +682,24 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
         const answered = module.mcqs.filter(
           (mcq) => mcqAnswers[studioModuleKey(module.id, mcq.id)] !== undefined,
         ).length;
-        const total = module.flashcards.length + module.mcqs.length;
-        return total === 0 ? 0 : (rated + answered) / total;
+        /* PG modules carry a lazy extra practice bank; its items are counted
+           via static counts + their id prefixes so progress stays accurate
+           without loading every bank chunk. */
+        const num = moduleNumberOf(mergedModules, module.id);
+        const extra = isPg ? extraPracticeCounts(num) : { flashcards: 0, mcqs: 0 };
+        const extraRated = Math.min(
+          extra.flashcards,
+          Object.keys(cardRatings).filter((id) => id.startsWith(`pg${num}-xf`)).length,
+        );
+        const extraAnswered = Math.min(
+          extra.mcqs,
+          Object.keys(mcqAnswers).filter((key) => key.startsWith(`${module.id}:pg${num}-xq`)).length,
+        );
+        const total =
+          module.flashcards.length + extra.flashcards + module.mcqs.length + extra.mcqs;
+        return total === 0 ? 0 : (rated + extraRated + answered + extraAnswered) / total;
       },
-    [cardRatings, mcqAnswers],
+    [cardRatings, mcqAnswers, mergedModules, isPg],
   );
 
   const overallProgress = useMemo(() => {
@@ -692,8 +707,20 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
     return mergedModules.reduce((total, module) => total + progressFor(module), 0) / mergedModules.length;
   }, [mergedModules, progressFor]);
 
-  const totalCards = mergedModules.reduce((total, module) => total + module.flashcards.length, 0);
-  const totalMcqs = mergedModules.reduce((total, module) => total + module.mcqs.length, 0);
+  const totalCards = mergedModules.reduce(
+    (total, module, index) =>
+      total +
+      module.flashcards.length +
+      (isPg ? extraPracticeCounts(String(index + 1).padStart(2, '0')).flashcards : 0),
+    0,
+  );
+  const totalMcqs = mergedModules.reduce(
+    (total, module, index) =>
+      total +
+      module.mcqs.length +
+      (isPg ? extraPracticeCounts(String(index + 1).padStart(2, '0')).mcqs : 0),
+    0,
+  );
 
   /* Filtering runs on a deferred copy of the query so typing stays at
      full frame rate even while the 40-module list re-renders. */
@@ -960,6 +987,50 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
   const currentTab: StudioTabId =
     storedTab && visibleTabs.some((entry) => entry.id === storedTab) ? storedTab : 'notes';
   const activeTab: StudioTabId = editing && currentTab === 'simulator' ? 'notes' : currentTab;
+
+  /* Extra PG practice bank: lazy per-module chunk merged into the
+     Flashcards & Rapid MCQs tab. Never merged while editing, so bank items
+     cannot leak into saved content overrides. */
+  const [practiceBank, setPracticeBank] = useState<{
+    moduleId: string;
+    bank: PracticeBank | null;
+  } | null>(null);
+  const practiceBankLoading =
+    isPg &&
+    !editing &&
+    activeTab === 'flashcards' &&
+    activeModule !== null &&
+    practiceBank?.moduleId !== activeModule.id;
+  useEffect(() => {
+    if (!practiceBankLoading || !activeModule) return undefined;
+    let alive = true;
+    const moduleId = activeModule.id;
+    void fetchPracticeBank(moduleNumberOf(mergedModules, moduleId)).then((bank) => {
+      if (alive) setPracticeBank({ moduleId, bank });
+    });
+    return () => {
+      alive = false;
+    };
+  }, [practiceBankLoading, activeModule, mergedModules]);
+  const practiceModule: StudioModule | null = useMemo(() => {
+    if (!activeModule) return null;
+    if (editing || !isPg || practiceBank?.moduleId !== activeModule.id || !practiceBank.bank) {
+      return activeModule;
+    }
+    const cardIds = new Set(activeModule.flashcards.map((card) => card.id));
+    const mcqIds = new Set(activeModule.mcqs.map((mcq) => mcq.id));
+    return {
+      ...activeModule,
+      flashcards: [
+        ...activeModule.flashcards,
+        ...practiceBank.bank.flashcards.filter((card) => !cardIds.has(card.id)),
+      ],
+      mcqs: [
+        ...activeModule.mcqs,
+        ...practiceBank.bank.mcqs.filter((mcq) => !mcqIds.has(mcq.id)),
+      ],
+    };
+  }, [activeModule, editing, isPg, practiceBank]);
 
   const activeOverview = activeModule ? overviewForModule(activeModule.id) : undefined;
   const activeNumber = activeModule ? moduleNumberOf(mergedModules, activeModule.id) : '';
@@ -1268,7 +1339,7 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
                   <Trophy className="h-2.5 w-2.5" strokeWidth={2} aria-hidden="true" />
                   Mastered{' '}
                   {
-                    activeModule.flashcards.filter((card) => {
+                    (practiceModule ?? activeModule).flashcards.filter((card) => {
                       const rating = cardRatings[card.id]?.rating;
                       return rating === 'good' || rating === 'easy';
                     }).length
@@ -1277,15 +1348,25 @@ export function TrackModuleDirectoryPage({ trackId }: TrackModuleDirectoryPagePr
                 <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/25 bg-amber-500/[0.09] px-2 py-0.5 text-[9px] font-semibold text-amber-700 dark:text-amber-300">
                   <Clock3 className="h-2.5 w-2.5" strokeWidth={2} aria-hidden="true" />
                   Needs review{' '}
-                  {activeModule.flashcards.filter((card) => cardRatings[card.id]?.rating === 'again').length}
+                  {(practiceModule ?? activeModule).flashcards.filter((card) => cardRatings[card.id]?.rating === 'again').length}
                 </span>
                 <span className="ml-auto text-[9px] text-slate-400">Saved locally · conceptual-obgyn:studio-v1</span>
               </div>
 
-              <FlashcardDeck module={activeModule} theme={theme} />
+              {practiceBankLoading ? (
+                <p className="text-[11px] text-slate-500 dark:text-slate-400" role="status">
+                  Loading extra practice bank…
+                </p>
+              ) : isPg && !editing && practiceBank?.moduleId === activeModule.id && !practiceBank.bank ? (
+                <p className="text-[11px] text-slate-500 dark:text-slate-400" role="status">
+                  Extra practice bank could not be loaded — showing the bundled cards and MCQs.
+                </p>
+              ) : null}
+
+              <FlashcardDeck module={practiceModule ?? activeModule} theme={theme} />
 
               <div className="border-t border-slate-900/[0.06] pt-3 dark:border-white/[0.06]">
-                <McqRail module={activeModule} theme={theme} variant="inline" />
+                <McqRail module={practiceModule ?? activeModule} theme={theme} variant="inline" />
               </div>
             </div>
           ) : null}

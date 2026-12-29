@@ -1,0 +1,302 @@
+{
+  "module": "16",
+  "flashcards": [
+    {
+      "id": "pg16-xf01",
+      "front": "How do antenatal corticosteroids improve fetal lung function?",
+      "back": "They cross the placenta and accelerate structural lung maturation and surfactant production by type II alveolar pneumocytes, reducing respiratory distress syndrome and need for respiratory support when birth follows within the effective window.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg16-xf02",
+      "front": "What other prematurity outcomes improve with ACS before 34 weeks?",
+      "back": "Perinatal and neonatal death and intraventricular haemorrhage fall, with reported reductions in necrotising enterocolitis, need for respiratory support and neonatal unit admission in preterm populations.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg16-xf03",
+      "front": "Why is the 7-day window a probability decision rather than a guarantee?",
+      "back": "Benefit is greatest when birth occurs between 24 hours and 7 days after treatment, but clinicians estimate likelihood from dilatation, contractions, membranes, bleeding and fetal condition. Low likelihood is a reason to withhold and reassess.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg16-xf04",
+      "front": "Which clinical features estimate likelihood of birth within 7 days?",
+      "back": "Cervical dilatation, contraction frequency, membrane status, bleeding and fetal condition, together with whether labour is established, membranes have ruptured, or planned indicated birth is intended.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg16-xf05",
+      "front": "Why does attendance at a preterm labour assessment unit not itself indicate ACS?",
+      "back": "Established labour means regular contractions with cervical change. Contractions without cervical change imply low probability of birth within 7 days, so ACS may be withheld and the decision revisited if the picture changes.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg16-xf06",
+      "front": "What dose is used in twin pregnancy?",
+      "back": "The same standard regimen totalling 24 mg; there is no routine dose doubling for twins or multiple pregnancy. Doubling the dose is a recognised prescribing trap.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg16-xf07",
+      "front": "Which routes are not equivalent substitutes for intramuscular ACS?",
+      "back": "Oral or topical routes are not equivalent; the route is intramuscular for both betamethasone and dexamethasone regimens. No tapering schedule is required for a standard antenatal course.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg16-xf08",
+      "front": "How should glucose be monitored after ACS in diabetes?",
+      "back": "Check glucose before treatment, increase capillary monitoring and adjust insulin during and for several days after the course, because hyperglycaemia rises after each dose and may persist. Involve diabetes and neonatal teams.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg16-xf09",
+      "front": "What extra vigilance does type 1 diabetes require during ACS?",
+      "back": "Close monitoring for hyperglycaemia and ketoacidosis during and after the course, with ketones or blood gas if symptoms suggest ketoacidosis. Nausea, vomiting and abdominal pain are warning features needing urgent management.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg16-xf10",
+      "front": "How does pre-eclampsia modify ACS monitoring?",
+      "back": "Corticosteroids can cause fluid retention and worsen oedema or hypertension, so blood pressure, fluid balance and oedema are monitored. Planned delivery for severe pre-eclampsia still takes maternal safety priority.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg16-xf11",
+      "front": "What is the role of ACS when chorioamnionitis is suspected?",
+      "back": "Corticosteroids do not treat infection. Continue appropriate antibiotics and do not delay birth for untreated chorioamnionitis; steroids must never be used instead of antibiotics or delivery.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg16-xf12",
+      "front": "Why are routine serial ACS courses avoided?",
+      "back": "Cumulative exposure may reduce fetal growth and has uncertain long-term effects without clear additional benefit. Weekly courses until birth and tocolysis solely to complete another course are not appropriate.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg16-xf13",
+      "front": "What must be documented when ACS is prescribed or incomplete?",
+      "back": "Indication, gestational age, drug, dose, site, times of doses, planned remaining doses and reason if incomplete, plus the discussion and decision. The neonatal team is informed so hypoglycaemia and respiratory status are anticipated.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg16-xf14",
+      "front": "Does a standard ACS course preclude breastfeeding?",
+      "back": "No. Counselling should explain that a standard antenatal course does not preclude breastfeeding, alongside the purpose, timing principle, partial-course possibility and neonatal hypoglycaemia monitoring.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg16-xf15",
+      "front": "Why is earlier elective caesarean itself a respiratory risk?",
+      "back": "Earlier elective delivery increases respiratory morbidity and neonatal unit admission, which is why planned caesarean should not routinely occur before 39+0 weeks without a clinical indication, whatever the ACS discussion.",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg16-xq01",
+      "stem": "A woman in established preterm labour at 28 weeks is likely to birth within 24 hours. What is correct?",
+      "options": [
+        "Withhold ACS because birth is too soon to help",
+        "Delay birth until the course completes",
+        "Give oral dexamethasone instead",
+        "Give ACS and do not delay birth to complete the course"
+      ],
+      "answerIndex": 3,
+      "explanation": "Established preterm labour within the window with birth likely soon is an indication; a partial course may still help and birth must never be delayed. Oral routes are not equivalent to intramuscular treatment.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg16-xq02",
+      "stem": "PPROM occurs at 30 weeks with anticipated birth within 7 days. What is the ACS decision?",
+      "options": [
+        "Offer ACS as appropriate",
+        "Withhold because membranes have ruptured",
+        "Double the dose",
+        "Wait until labour is established in all cases"
+      ],
+      "answerIndex": 0,
+      "explanation": "PPROM with anticipated birth within 7 days is one of the classic indications in the 24+0 to 34+6 week window. Dose is not doubled, and rupture does not remove the indication.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg16-xq03",
+      "stem": "Severe pre-eclampsia at 31 weeks requires planned delivery. How is ACS handled?",
+      "options": [
+        "Withhold because of hypertension",
+        "Delay delivery for steroids whatever the maternal condition",
+        "Offer ACS if birth is expected within 7 days, with maternal safety priority and fluid monitoring",
+        "Give weekly courses until delivery"
+      ],
+      "answerIndex": 2,
+      "explanation": "Planned medically indicated preterm birth is an indication if birth is expected within 7 days, but maternal and fetal safety take priority and blood pressure, fluid balance and oedema need monitoring for fluid retention.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg16-xq04",
+      "stem": "A twin pregnancy needs ACS. Which dose principle applies?",
+      "options": [
+        "Double the total dose",
+        "Half dose per fetus",
+        "Oral treatment for twins",
+        "Same standard regimen totalling 24 mg"
+      ],
+      "answerIndex": 3,
+      "explanation": "Multiple pregnancy uses the same regimen with no dose doubling; both standard regimens total 24 mg intramuscularly. Oral substitution is not equivalent.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg16-xq05",
+      "stem": "A woman with gestational diabetes needs ACS. What accompanies treatment?",
+      "options": [
+        "Withhold ACS because of diabetes",
+        "No glucose monitoring needed",
+        "Increased glucose monitoring and insulin adjustment for several days",
+        "Stop insulin during the course"
+      ],
+      "answerIndex": 2,
+      "explanation": "Diabetes is not an absolute contraindication; hyperglycaemia is predictable, rises after each dose and may persist several days, requiring monitoring and insulin adjustment with diabetes team input.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg16-xq06",
+      "stem": "Suspected chorioamnionitis complicates PPROM. What takes priority?",
+      "options": [
+        "Steroids instead of antibiotics",
+        "Delaying birth to complete ACS",
+        "Serial weekly courses",
+        "Antibiotics and birth as indicated; steroids do not treat infection"
+      ],
+      "answerIndex": 3,
+      "explanation": "Corticosteroids do not treat infection; appropriate antibiotics continue and untreated chorioamnionitis must not delay birth. Steroids never substitute for antibiotics or delivery.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg16-xq07",
+      "stem": "Labour stops after assessment and birth within 7 days now looks unlikely. What should happen?",
+      "options": [
+        "Give ACS anyway because she attended assessment",
+        "Reassess and withhold or revisit the decision if the picture changes",
+        "Start weekly courses",
+        "Use tocolysis to justify steroids"
+      ],
+      "answerIndex": 1,
+      "explanation": "Attendance alone is not an indication; if birth within 7 days is unlikely, ACS may be withheld and revisited if the situation changes. Serial courses and tocolysis to buy steroid time are not recommended.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg16-xq08",
+      "stem": "Which statement about repeat ACS is correct?",
+      "options": [
+        "Weekly courses until birth are standard",
+        "Tocolysis should buy time for another course",
+        "A rescue course needs initial course before 26+0 weeks, new imminent indication and senior review",
+        "Any previous course entitles her to another"
+      ],
+      "answerIndex": 2,
+      "explanation": "Routine repeat or serial courses are not recommended. The narrow rescue exception requires an initial course before 26+0 weeks, a genuine new imminent-birth indication and mandatory senior obstetric review.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg16-xq09",
+      "stem": "A planned caesarean at 37 weeks is requested for convenience without indication. What is correct?",
+      "options": [
+        "Planned caesarean should not routinely occur before 39+0 weeks without indication",
+        "Schedule it with routine ACS",
+        "ACS removes respiratory risk entirely",
+        "No discussion is needed"
+      ],
+      "answerIndex": 0,
+      "explanation": "Earlier elective delivery increases respiratory morbidity and neonatal admission, so planned caesarean is not routine before 39+0 weeks without indication. ACS does not eliminate respiratory morbidity.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg16-xq10",
+      "stem": "What counselling point applies to late-preterm ACS?",
+      "options": [
+        "Benefit is as certain as before 34 weeks",
+        "Hypoglycaemia need not be mentioned",
+        "Weigh uncertain respiratory benefit against neonatal hypoglycaemia and birth likelihood",
+        "Give routinely at 36 weeks"
+      ],
+      "answerIndex": 2,
+      "explanation": "Late-preterm ACS is individualised: respiratory-support benefit may occur in selected populations but evidence varies and neonatal hypoglycaemia is an important concern, so routine treatment at 36 weeks is wrong.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg16-xq11",
+      "stem": "Birth occurs soon after a first ACS dose. How is the partial course viewed?",
+      "options": [
+        "It can have no benefit",
+        "It may still provide benefit; document incompleteness and inform neonatal team",
+        "Birth should have been delayed",
+        "A double dose should follow immediately"
+      ],
+      "answerIndex": 1,
+      "explanation": "A single dose or incomplete course may still provide benefit when birth is imminent. Birth is never delayed to complete it; document incompleteness and inform the neonatal team.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg16-xq12",
+      "stem": "Which maternal effects besides hyperglycaemia may follow ACS?",
+      "options": [
+        "Fluid retention, transient insomnia, mood change and dyspepsia",
+        "Ketoacidosis in every woman",
+        "Permanent hypertension",
+        "No maternal effects occur"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fluid retention may worsen oedema or hypertension in pre-eclampsia, and transient insomnia, mood change and dyspepsia may occur. Ketoacidosis is a specific vigilance issue in type 1 diabetes, not universal.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg16-xq13",
+      "stem": "What test confirms the need for ACS?",
+      "options": [
+        "A blood biomarker",
+        "Ultrasound alone",
+        "No blood test; eligibility is clinical by gestation, indication and birth likelihood",
+        "Glucose level"
+      ],
+      "answerIndex": 2,
+      "explanation": "No blood test confirms ACS need; eligibility rests on gestational age, indication and probability of birth within 7 days. Ultrasound is for clinical indications, not required solely to prescribe ACS.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg16-xq14",
+      "stem": "A woman asks whether ACS stops her breastfeeding. What is correct?",
+      "options": [
+        "Yes, breastfeeding is precluded",
+        "A standard course does not preclude breastfeeding",
+        "Only after serial courses",
+        "Breastfeeding depends on neonatal glucose alone"
+      ],
+      "answerIndex": 1,
+      "explanation": "Counselling explains a standard antenatal course does not preclude breastfeeding, alongside timing, partial-course and neonatal hypoglycaemia information and documentation of the discussion.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg16-xq15",
+      "stem": "Why inform the neonatal team of ACS exposure?",
+      "options": [
+        "To arrange serial maternal courses",
+        "So hypoglycaemia and respiratory status are anticipated and monitored",
+        "To delay birth",
+        "To replace cord gases in all cases"
+      ],
+      "answerIndex": 1,
+      "explanation": "The neonatal team is informed so hypoglycaemia and respiratory status are anticipated, with neonatal glucose monitoring especially after late-preterm or early-term exposure.",
+      "sourceSection": "09"
+    }
+  ]
+}

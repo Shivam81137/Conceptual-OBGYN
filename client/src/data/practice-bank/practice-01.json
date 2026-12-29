@@ -1,0 +1,304 @@
+{
+  "flashcards": [
+    {
+      "back": "Toxoplasma gondii is a protozoan parasite; rubella is an ssRNA Togaviridae virus; CMV is a dsDNA virus; parvovirus B19 is an ssDNA Parvoviridae virus; Treponema pallidum is a spirochaete bacterium. VZV, the other herpesvirus in the group, is dsDNA.",
+      "front": "Match the TORCH agents to organism type: toxoplasma, rubella, CMV, parvovirus B19 and Treponema pallidum.",
+      "id": "pg01-xf01",
+      "sourceSection": "02"
+    },
+    {
+      "back": "It indicates recent infection of less than 10 days. Confirm and date the infection and assess fetal risk; IgM marks recent maternal infection only and, because it does not cross the placenta, never proves fetal infection.",
+      "front": "Paired serology shows IgM positive and IgG negative. How is this pattern read and what follows?",
+      "id": "pg01-xf02",
+      "sourceSection": "02"
+    },
+    {
+      "back": "PCR confirms fetal infection, not fetal disease or its severity. Prognosis comes from serial fetal imaging, especially brain findings; conversely a negative PCR does not exclude infection because sensitivity is never 100%.",
+      "front": "Why does a positive amniotic-fluid PCR not by itself predict how badly the fetus is affected?",
+      "id": "pg01-xf03",
+      "sourceSection": "08"
+    },
+    {
+      "back": "It is contraindicated in HIV-positive and HBsAg-positive mothers because the needle can seed the fetus with maternal virus. This is a procedural risk, separate from the serological question being asked.",
+      "front": "In which mothers is amniocentesis for TORCH PCR contraindicated, and why?",
+      "id": "pg01-xf04",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Cook meat to 63-74 C, refrigerate meat for at least 72 hours, avoid unpasteurised goat milk, bare-hand meat handling, skinning animals without gloves, and cat faeces or soil and water contaminated by oocysts. There is no vaccine.",
+      "front": "What exposure-avoidance advice prevents toxoplasmosis in a non-immune pregnant woman?",
+      "id": "pg01-xf05",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Continue spiramycin. The switch to pyrimethamine plus sulfadiazine plus folinic acid is driven by a positive PCR and/or positive ultrasound after 18 weeks, not by the calendar alone; if both are negative, spiramycin continues.",
+      "front": "A woman started spiramycin early for toxoplasmosis; later PCR and ultrasound are both negative. Continue or switch?",
+      "id": "pg01-xf06",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Up to 27+6 weeks a single 2.4 MU IM dose is used. From 28 weeks to term, 2.4 MU IM is given on Day 1 and Day 8, with careful neonatal assessment at birth, because late treatment leaves less margin before delivery.",
+      "front": "How does benzathine penicillin dosing for early syphilis change late in pregnancy?",
+      "id": "pg01-xf07",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Possible: untreated or inadequately treated mother plus positive infant RPR. Probable: possible case plus physical or long-bone X-ray signs, or RPR titre more than 4x normal. Confirmed: probable case plus Treponema on dark-field microscopy or positive PCR.",
+      "front": "What defines possible, probable and confirmed congenital syphilis in the neonatal case ladder?",
+      "id": "pg01-xf08",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Retreat if prior therapy was inadequate or if RPR/VDRL titres fail to achieve a fourfold drop. Titres are therefore followed to assess treatment response, not merely to make the initial diagnosis.",
+      "front": "When is retreatment for syphilis in pregnancy indicated on serological grounds?",
+      "id": "pg01-xf09",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Incubation is 14 days, with a range of 12-23 days. Infectivity runs from 7 days before rash onset to 7-10 days after rash onset, which is why exposure dating around the rash matters for fetal risk.",
+      "front": "What is the rubella infectivity window and incubation period?",
+      "id": "pg01-xf10",
+      "sourceSection": "06"
+    },
+    {
+      "back": "The primary source is saliva and urine of young children, and the virus remains dormant lifelong in salivary glands. Maternal primary infection is asymptomatic in 85-90% and symptomatic in only 10-15%, typically a mononucleosis-like illness.",
+      "front": "Where does maternal CMV usually come from, and how often is primary infection symptomatic?",
+      "id": "pg01-xf11",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Periventricular calcifications with microcephaly point to CMV, reflecting tropism for neural progenitor cells. Toxoplasmosis instead gives scattered intracranial calcifications with hydrocephalus and bilateral progressive ventricular dilatation.",
+      "front": "Which cranial ultrasound pattern points to CMV rather than toxoplasmosis?",
+      "id": "pg01-xf12",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Primary infection is treated for 7-10 days and recurrent infection for 3-5 days, using oral acyclovir 400 mg every 8 h or oral valaciclovir 500 mg-1 g every 12 h. Severe or disseminated disease needs IV acyclovir instead.",
+      "front": "How long is acute oral antiviral therapy for primary versus recurrent genital HSV in pregnancy?",
+      "id": "pg01-xf13",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Maternal IgM has a 20-40% false-negative rate, so it must be paired with IgG and PCR. Fetal risk is then tracked with serial MCA-PSV, since hydrops from severe anaemia can develop within 4-6 weeks.",
+      "front": "Why can a negative maternal parvovirus B19 IgM not reassure you on its own?",
+      "id": "pg01-xf14",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Delay delivery by 5-7 days after rash onset when possible so maternal antibody can cross, isolate mother and baby if lesions are active, and give the neonate VZIG and/or IV acyclovir. Beyond 36 weeks fetal infection risk is 50%.",
+      "front": "A non-immune woman develops chickenpox near term. What delivery and neonatal steps follow?",
+      "id": "pg01-xf15",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "IgM positive with IgG negative means recent infection of less than 10 days. IgM does not cross the placenta, so it never proves fetal infection; past immunity is IgG positive and IgM negative, and double negative means susceptible.",
+      "id": "pg01-xq01",
+      "options": [
+        "Past infection with established immunity",
+        "Recent infection of less than 10 days",
+        "Fetal infection is proven",
+        "Infection is excluded and she is susceptible"
+      ],
+      "sourceSection": "02",
+      "stem": "A pregnant woman has paired serology showing IgM positive and IgG negative for a TORCH agent. What is the correct interpretation?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Congenital toxoplasmosis does not alter timing or mode of delivery and breastfeeding is not contraindicated, with caution only if nipples are cracked or bleeding. Caesarean and early induction are classic distractors.",
+      "id": "pg01-xq02",
+      "options": [
+        "Elective caesarean is required",
+        "Breastfeeding is contraindicated",
+        "Delivery timing and mode are unchanged and breastfeeding is not contraindicated",
+        "Delivery must be induced early to start neonatal therapy"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman with confirmed fetal toxoplasmosis asks about delivery and feeding. Which advice is correct?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "Parvovirus B19 is an ssDNA Parvoviridae virus. Rubella is an ssRNA Togaviridae virus, toxoplasma is a protozoan parasite and Treponema pallidum is a spirochaete bacterium.",
+      "id": "pg01-xq03",
+      "options": [
+        "Toxoplasma gondii - spirochaete bacterium",
+        "Treponema pallidum - protozoan parasite",
+        "Rubella virus - dsDNA herpesvirus",
+        "Parvovirus B19 - ssDNA virus of Parvoviridae"
+      ],
+      "sourceSection": "02",
+      "stem": "Which pairing of organism and type is correct?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Amniocentesis is contraindicated in HIV-positive and HBsAg-positive mothers because the needle can seed the fetus with maternal virus. Maternal IgM cannot prove fetal infection in any case.",
+      "id": "pg01-xq04",
+      "options": [
+        "Amniocentesis is contraindicated because the needle can seed the fetus with maternal virus",
+        "Replace amniocentesis with maternal IgM testing to prove fetal infection",
+        "Proceed, as PCR is the most reliable test",
+        "Proceed only after maternal serology is repeated"
+      ],
+      "sourceSection": "10",
+      "stem": "A pregnant woman who is HBsAg-positive is referred for amniocentesis to test for fetal TORCH infection. What is the correct position?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Prevention is exposure avoidance: cook meat to 63-74 C, refrigerate meat, and avoid unpasteurised goat milk, bare-hand meat handling and cat faeces. There is no human-to-human or breastfeeding transmission and no prophylactic spiramycin.",
+      "id": "pg01-xq05",
+      "options": [
+        "Take spiramycin prophylactically throughout pregnancy",
+        "Cook meat to 63-74 C and avoid unpasteurised goat milk and cat faeces",
+        "Stop breastfeeding any older child immediately",
+        "Avoid all contact with other people, as human-to-human spread is usual"
+      ],
+      "sourceSection": "10",
+      "stem": "A non-immune pregnant woman asks how to avoid toxoplasmosis. Which advice is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "From 28 weeks to term early syphilis receives benzathine penicillin G 2.4 MU IM on Day 1 and Day 8 with careful neonatal assessment. A single dose applies up to 27+6 weeks; three weekly doses are for late disease.",
+      "id": "pg01-xq06",
+      "options": [
+        "Procaine penicillin with probenecid for neurosyphilis cover",
+        "2.4 MU IM as a single dose only",
+        "2.4 MU IM on Day 1 and Day 8",
+        "2.4 MU IM weekly on Days 1, 8 and 15"
+      ],
+      "sourceSection": "10",
+      "stem": "Early syphilis is diagnosed at 28 weeks to term. Which benzathine penicillin regimen applies?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "A possible case is an untreated or inadequately treated mother plus positive infant RPR; adding physical or long-bone X-ray signs, or an RPR titre more than 4x normal, makes it probable. Confirmation needs dark-field microscopy or PCR.",
+      "id": "pg01-xq07",
+      "options": [
+        "Confirmed congenital syphilis",
+        "No-risk neonate",
+        "Possible congenital syphilis only",
+        "Probable congenital syphilis"
+      ],
+      "sourceSection": "08",
+      "stem": "An infant born to an inadequately treated mother has a positive RPR plus long-bone X-ray signs. How is this classified?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "Rubella incubation is 14 days, range 12-23 days, and infectivity spans 7 days before rash onset to 7-10 days after. Exposure before the rash therefore still counts when dating fetal risk.",
+      "id": "pg01-xq08",
+      "options": [
+        "Incubation is 14 days and infectivity runs from 7 days before to 7-10 days after rash onset",
+        "Infectivity ends on the day the rash fades",
+        "Rubella is infectious only through the placenta",
+        "Infectivity begins only when the rash appears"
+      ],
+      "sourceSection": "06",
+      "stem": "Which statement about rubella infectivity is correct?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "CMV comes mainly from saliva and urine of young children, remains dormant lifelong in salivary glands, and is asymptomatic in 85-90% of mothers. Maternal symptoms never prove fetal infection; that needs PCR.",
+      "id": "pg01-xq09",
+      "options": [
+        "Most primary CMV infections are severely symptomatic",
+        "Saliva and urine of young children are the primary source, and 85-90% of maternal infections are asymptomatic",
+        "CMV is cleared completely after primary infection with no latency",
+        "Symptomatic maternal disease proves fetal infection"
+      ],
+      "sourceSection": "06",
+      "stem": "A toddler-attending pregnant woman develops a mononucleosis-like illness and primary CMV is suspected. Which statement is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Periventricular calcifications with microcephaly are the CMV pattern. Toxoplasmosis gives scattered calcifications with hydrocephalus, parvovirus gives anaemia and hydrops, and rubella gives deafness, cataract and cardiac defects.",
+      "id": "pg01-xq10",
+      "options": [
+        "Rubella",
+        "Toxoplasmosis",
+        "Cytomegalovirus",
+        "Parvovirus B19"
+      ],
+      "sourceSection": "06",
+      "stem": "Fetal ultrasound shows periventricular calcifications with microcephaly. Which infection does this pattern favour?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Recurrent genital HSV is treated orally for 3-5 days, whereas a primary episode needs 7-10 days. IV acyclovir is reserved for severe or disseminated maternal herpes.",
+      "id": "pg01-xq11",
+      "options": [
+        "7-10 days, as for a primary episode",
+        "No antiviral is ever given for recurrence",
+        "IV acyclovir for every recurrence",
+        "3-5 days of oral acyclovir or valaciclovir"
+      ],
+      "sourceSection": "10",
+      "stem": "A pregnant woman has a recurrent genital HSV episode. What acute oral treatment duration is used?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Parvovirus IgM misses 20-40% of infections, so IgG and PCR are paired with it and the fetus is followed with serial MCA-PSV. A negative IgM excludes neither maternal infection nor fetal anaemia.",
+      "id": "pg01-xq12",
+      "options": [
+        "IgM has a 20-40% false-negative rate, so pair it with IgG and PCR",
+        "Fetal anaemia is excluded",
+        "VZIG should be given",
+        "Infection is excluded"
+      ],
+      "sourceSection": "08",
+      "stem": "Maternal parvovirus B19 IgM returns negative after a significant exposure. What is the correct next interpretation?"
+    },
+    {
+      "answerIndex": 1,
+      "explanation": "Positive PCR confirms fetal infection, not disease or severity; imaging guides prognosis. Likewise a negative PCR does not exclude infection because sensitivity is never 100%.",
+      "id": "pg01-xq13",
+      "options": [
+        "It proves the neonate will be symptomatic",
+        "It confirms fetal infection but not necessarily fetal disease severity",
+        "It grades organ damage accurately",
+        "It makes serial ultrasound unnecessary"
+      ],
+      "sourceSection": "08",
+      "stem": "Which statement about a positive amniotic-fluid TORCH PCR is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Failure to achieve a fourfold drop in RPR/VDRL titre, or inadequate prior therapy, is an indication for retreatment. Syphilis does not confer lifelong immunity, so reinfection remains possible.",
+      "id": "pg01-xq14",
+      "options": [
+        "Syphilis immunity is now lifelong",
+        "Cure is confirmed",
+        "Retreatment is indicated",
+        "The neonate needs no assessment"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman treated for syphilis in pregnancy has RPR titres that fail to fall fourfold. What does this indicate?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "MMR is live-attenuated and contraindicated in pregnancy, but it is given postpartum to non-immune women before discharge, is safe during breastfeeding, and conception is avoided for 1 month afterwards.",
+      "id": "pg01-xq15",
+      "options": [
+        "MMR should have been given during pregnancy",
+        "No vaccine is needed once she has delivered",
+        "MMR must be avoided while breastfeeding",
+        "Give MMR postpartum before discharge; it is safe in breastfeeding and conception should be avoided for 1 month"
+      ],
+      "sourceSection": "10",
+      "stem": "A non-immune woman is found postpartum to lack rubella immunity. Which vaccination advice is correct?"
+    }
+  ],
+  "module": "01"
+}

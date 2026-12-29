@@ -1,0 +1,303 @@
+{
+  "module": "14",
+  "flashcards": [
+    {
+      "id": "pg14-xf01",
+      "front": "Which patient factors predict excessive ovarian response and OHSS risk?",
+      "back": "Polycystic ovary syndrome, high antral follicle count or anti-Mullerian hormone, previous OHSS and predicted excessive response to gonadotrophins. Many recruited follicles produce large amounts of VEGF after hCG exposure.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg14-xf02",
+      "front": "Why does an hCG trigger carry more OHSS risk than a GnRH-agonist trigger?",
+      "back": "An hCG trigger has a longer half-life and more sustained gonadotrophin-receptor activation than a GnRH-agonist trigger in an antagonist cycle, producing greater and more prolonged VEGF release and capillary leak.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg14-xf03",
+      "front": "Which prevention measures are not reliable stand-alone strategies?",
+      "back": "Reduced-dose hCG trigger alone is not reliable, routine albumin prophylaxis is not recommended, and routine coasting is not a preferred primary strategy. Prevention rests on protocol, dose, trigger, cabergoline and freeze-all decisions.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg14-xf04",
+      "front": "How does cabergoline help prevent OHSS?",
+      "back": "Cabergoline around the time of the trigger reduces VEGF-mediated endothelial permeability in at-risk cycles, targeting the central capillary-leak mechanism rather than merely treating third-space fluid after it accumulates.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg14-xf05",
+      "front": "Why does freeze-all reduce late OHSS risk?",
+      "back": "Freeze-all avoids the additional endogenous hCG exposure of a fresh transfer pregnancy and allows the ovaries to recover before interval frozen embryo replacement, removing the driver of prolonged late OHSS.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg14-xf06",
+      "front": "What urine output should prompt review before the formal severe cutoff?",
+      "back": "Urine output under 1000 mL/24 h warrants clinical review even before formal oliguria under 300 mL/day or 30 mL/hour. Missing oliguria because the patient looks comfortable is a dangerous pitfall.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg14-xf07",
+      "front": "Which biochemical pattern marks severe OHSS?",
+      "back": "Sodium under 135 mmol/L, osmolality under 282 mOsm/kg, potassium over 5.0 mmol/L or albumin under 35 g/L, alongside haematocrit over 0.45, clinical ascites or hydrothorax and oliguria. No single value replaces overall assessment.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg14-xf08",
+      "front": "Why must grading be repeated during an OHSS episode?",
+      "back": "Categories overlap and severity can progress rapidly over hours to days, so grading is a snapshot. Serial haematocrit, electrolytes, renal function and urine output guide escalation and repeat assessment.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg14-xf09",
+      "front": "Which history details are most useful when OHSS is suspected?",
+      "back": "Trigger date and type, stimulation protocol and gonadotrophin dose, follicle and oocyte numbers, fresh versus frozen transfer and pregnancy possibility, plus previous OHSS, polycystic ovary syndrome and high ovarian reserve.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg14-xf10",
+      "front": "When is CT imaging appropriate in suspected OHSS?",
+      "back": "Ultrasound is first-line for ovarian size, ascites and free fluid. CT pulmonary angiography or ventilation-perfusion imaging is reserved for suspected pulmonary embolism; CT is not first-line for uncomplicated OHSS.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg14-xf11",
+      "front": "Why can D-dimer not exclude pulmonary embolism in OHSS?",
+      "back": "D-dimer must not be used as a stand-alone rule-out test in pregnancy or OHSS. Suspected thrombosis needs appropriate imaging such as limb Doppler, CT pulmonary angiography or ventilation-perfusion imaging within a diagnostic pathway.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg14-xf12",
+      "front": "What safety-netting must accompany outpatient OHSS care?",
+      "back": "Reliable contact, a 24-hour advice route, written return precautions and a clear admission pathway, with review often every 2 to 3 days. Return urgently for breathlessness, vomiting, reduced urine, chest pain or leg swelling.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg14-xf13",
+      "front": "What is the role of cautious IV crystalloid in OHSS?",
+      "back": "Cautious IV crystalloid only for genuine intravascular depletion or dehydration, not for third-space overload. Oliguria reflects intravascular depletion, and forcing large volumes does not correct the shift and can worsen discomfort.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg14-xf14",
+      "front": "What aftercare follows paracentesis for OHSS?",
+      "back": "Ultrasound-guided transabdominal drainage is followed by reassessment of symptoms, urine output, fluid balance and haematocrit, with colloid or volume support if a large volume is drained or depletion occurs.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg14-xf15",
+      "front": "What should be documented after a high-risk stimulation cycle?",
+      "back": "The risk assessment, trigger choice and freeze-all decision in the cycle notes, plus trigger date and type, because previous OHSS predicts recurrence and the trigger detail interprets later symptoms.",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg14-xq01",
+      "stem": "A woman with polycystic ovary syndrome and high antral follicle count starts stimulation. What prevention principle applies?",
+      "options": [
+        "Standard high gonadotrophin dose for all",
+        "Long agonist protocol preferred",
+        "Routine albumin prophylaxis",
+        "Individualised dose with antagonist protocol and agonist trigger planning"
+      ],
+      "answerIndex": 3,
+      "explanation": "High reserve and polycystic ovary syndrome predict excessive response; prevention uses antagonist protocol, individualised dosing, agonist trigger where appropriate, cabergoline and freeze-all. Long agonist protocol and routine albumin are not preferred.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg14-xq02",
+      "stem": "Early OHSS develops before embryo transfer in a high-response cycle. What transfer decision follows?",
+      "options": [
+        "Proceed with fresh transfer",
+        "Add hCG support",
+        "Avoid fresh transfer and consider freeze-all",
+        "Cancel all future frozen replacement"
+      ],
+      "answerIndex": 2,
+      "explanation": "If early OHSS develops before transfer, avoid fresh transfer and consider freeze-all with interval frozen replacement, avoiding pregnancy hCG that would drive late OHSS and prolong the course.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg14-xq03",
+      "stem": "A patient with OHSS has urine output under 1000 mL/24 h but above the severe cutoff. What is correct?",
+      "options": [
+        "No review needed until anuria",
+        "Clinical review is warranted already",
+        "Give routine diuretics",
+        "Discharge without safety-netting"
+      ],
+      "answerIndex": 1,
+      "explanation": "Urine output under 1000 mL/24 h warrants review even before oliguria under 300 mL/day or 30 mL/hour. Routine diuretics may worsen hypovolaemia and are not recommended.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg14-xq04",
+      "stem": "Sudden unilateral severe pain develops during OHSS. What must happen first?",
+      "options": [
+        "Escalate analgesia and assume worsening OHSS",
+        "Start diuretics",
+        "Order D-dimer alone",
+        "Exclude torsion, ruptured cyst, ectopic pregnancy and infection with imaging"
+      ],
+      "answerIndex": 3,
+      "explanation": "Severe pain requires exclusion of torsion, ruptured cyst, ectopic pregnancy, pelvic infection and appendicitis before escalating the OHSS label; escalating analgesia without imaging can miss a surgical emergency.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg14-xq05",
+      "stem": "Which finding grades OHSS as severe rather than moderate?",
+      "options": [
+        "Ovaries usually 8 to 12 cm",
+        "Ultrasound ascites alone",
+        "Haematocrit over 0.45 with clinical ascites",
+        "Haematocrit under 0.40"
+      ],
+      "answerIndex": 2,
+      "explanation": "Severe OHSS includes clinical ascites or hydrothorax and haematocrit over 0.45, with biochemical and urine-output criteria. Moderate disease has ultrasound ascites and haematocrit under 0.45; ovarian size alone never grades severity.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg14-xq06",
+      "stem": "A breathless patient with OHSS has pleuritic pain and a negative D-dimer. What is correct?",
+      "options": [
+        "Pulmonary embolism is excluded",
+        "Give NSAIDs for pain",
+        "Force oral fluids to a fixed volume",
+        "D-dimer alone cannot exclude it; arrange appropriate imaging"
+      ],
+      "answerIndex": 3,
+      "explanation": "D-dimer is not a stand-alone rule-out in pregnancy or OHSS; suspected pulmonary embolism needs CT pulmonary angiography or ventilation-perfusion imaging. NSAIDs are avoided and fluids are drunk to thirst.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg14-xq07",
+      "stem": "Which outpatient plan is safe for moderate OHSS?",
+      "options": [
+        "No contact route if pain is controlled",
+        "Review only if she requests it weeks later",
+        "Stable observations, adequate intake, written precautions and review every 2 to 3 days",
+        "Fixed forced fluid volume at home"
+      ],
+      "answerIndex": 2,
+      "explanation": "Outpatient care needs controlled pain, adequate drinking, stable observations, urine recording where feasible, reliable contact, written precautions and review every 2 to 3 days. Fluids are to thirst, not a fixed forced volume.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg14-xq08",
+      "stem": "Vomiting prevents a woman with OHSS keeping fluids down. What setting is needed?",
+      "options": [
+        "Admission",
+        "Outpatient care without review",
+        "Routine diuretics at home",
+        "Albumin prophylaxis"
+      ],
+      "answerIndex": 0,
+      "explanation": "Admission is indicated when nausea or vomiting prevents sufficient oral intake, pain is uncontrolled, markers worsen, follow-up cannot be assured, or severe, critical or organ complications occur.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg14-xq09",
+      "stem": "Why are routine diuretics dangerous in OHSS with ascites and oliguria?",
+      "options": [
+        "They may worsen intravascular hypovolaemia",
+        "They correct capillary leak",
+        "They replace thromboprophylaxis",
+        "They prevent ARDS"
+      ],
+      "answerIndex": 0,
+      "explanation": "Oliguria reflects intravascular depletion despite third-space overload; routine diuretics may worsen hypovolaemia. They are considered only with multidisciplinary monitoring after volume replacement and drainage.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg14-xq10",
+      "stem": "What is the rationale for cabergoline around the trigger?",
+      "options": [
+        "It blocks hCG production by pregnancy",
+        "It reduces VEGF-mediated permeability",
+        "It replaces freeze-all in all cycles",
+        "It is routine albumin prophylaxis"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cabergoline reduces VEGF-mediated endothelial permeability in at-risk cycles around the trigger, addressing the central leak mechanism. It complements, rather than replaces, protocol, trigger and freeze-all planning.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg14-xq11",
+      "stem": "A pregnant woman with late OHSS asks when thromboprophylaxis can stop as ascites settles. What is correct?",
+      "options": [
+        "Stop immediately when ascites resolves",
+        "Use warfarin instead in early pregnancy",
+        "LMWH continues through the first trimester under the individualised plan",
+        "No prophylaxis is needed in pregnancy"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pregnancy-associated OHSS requires LMWH through the first trimester, individualised to severity and risk; do not stop merely because ascites resolves. Warfarin is inappropriate in early pregnancy.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg14-xq12",
+      "stem": "Which imaging is first-line for uncomplicated suspected OHSS?",
+      "options": [
+        "CT abdomen as first test",
+        "Pelvic and abdominal ultrasound for ovarian size and ascites",
+        "CT pulmonary angiography routinely",
+        "No imaging ever"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ultrasound is first-line for ovarian size, ascites and free fluid, with Doppler for suspected torsion or thrombosis. CT pulmonary angiography is for suspected pulmonary embolism, not routine OHSS.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg14-xq13",
+      "stem": "Haematocrit rises while weight and girth increase. How is this explained?",
+      "options": [
+        "Total-body overload with intravascular depletion from capillary leak",
+        "Dehydration without third-space shift",
+        "Ovarian size alone grading severity",
+        "A laboratory error by definition"
+      ],
+      "answerIndex": 0,
+      "explanation": "VEGF-mediated leak shifts fluid to third spaces, so weight, ascites and oedema rise while intravascular depletion causes haemoconcentration, tachycardia and oliguria. Ovarian size does not grade severity.",
+      "sourceSection": "06",
+      "caseBased": true
+    },
+    {
+      "id": "pg14-xq14",
+      "stem": "Which prevention claim is unreliable?",
+      "options": [
+        "Antagonist protocol reduces risk versus long agonist protocol",
+        "Freeze-all avoids fresh-transfer hCG exposure",
+        "Reduced-dose hCG alone reliably prevents OHSS",
+        "Individualised dosing matches predicted response"
+      ],
+      "answerIndex": 2,
+      "explanation": "Reduced-dose hCG alone is not a reliable stand-alone prevention strategy, just as routine albumin and coasting are not preferred. Antagonist protocol, individualised dose, agonist trigger, cabergoline and freeze-all form structured prevention.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg14-xq15",
+      "stem": "After large-volume paracentesis, what monitoring is essential?",
+      "options": [
+        "No reassessment needed",
+        "Symptoms, urine output, fluid balance and haematocrit, with volume support if depleted",
+        "Immediate diuretics for all",
+        "Discharge without precautions"
+      ],
+      "answerIndex": 1,
+      "explanation": "After drainage, reassess symptoms, urine output, fluid balance and haematocrit; colloid or volume support may be needed if a large volume is drained or depletion occurs, because paracentesis can cause depletion.",
+      "sourceSection": "10",
+      "caseBased": true
+    }
+  ]
+}

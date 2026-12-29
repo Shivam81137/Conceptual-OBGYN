@@ -1,0 +1,303 @@
+{
+  "flashcards": [
+    {
+      "back": "Repeated testing is unnecessary for transient, resolving problems such as decreased fetal movement once the episode has resolved. Surveillance is instead scheduled for chronic high-risk conditions weekly, or twice weekly or more where rapid deterioration is possible.",
+      "front": "When is repeated surveillance unnecessary despite an earlier concerning episode?",
+      "id": "pg38-xf01",
+      "sourceSection": "01"
+    },
+    {
+      "back": "Maternal metabolic derangement from diabetes or fever can alter fetal findings, and results often improve when the maternal condition is treated and testing repeated. Correcting reversible maternal factors is part of interpreting surveillance in clinical context.",
+      "front": "Why should maternal diabetes or fever be treated before concluding the fetus is compromised?",
+      "id": "pg38-xf02",
+      "sourceSection": "01"
+    },
+    {
+      "back": "Moderate variability has an amplitude of 6-25 beats per minute. Variability reflects autonomic function and is interpreted alongside accelerations, decelerations, gestational age, fetal sleep and maternal drugs rather than alone.",
+      "front": "What amplitude defines moderate fetal heart rate variability?",
+      "id": "pg38-xf03",
+      "sourceSection": "02"
+    },
+    {
+      "back": "A reduced middle cerebral artery pulsatility index reflects brain-sparing vasodilatation in hypoxaemia, as blood flow is redistributed to vital organs. Routine addition is not suggested because of lack of outcome evidence.",
+      "front": "What does a low middle cerebral artery pulsatility index mean, and should it be added routinely?",
+      "id": "pg38-xf04",
+      "sourceSection": "02"
+    },
+    {
+      "back": "A stillbirth incidence greater than 0.8 per 1000 with relative risk or odds ratio greater than 2.0 is the level above which surveillance should be considered, not the measured incidence in a clinic population. Converting a threshold into a quoted local rate misleads counselling.",
+      "front": "Why must the surveillance risk threshold not be quoted as a local stillbirth rate?",
+      "id": "pg38-xf05",
+      "sourceSection": "03"
+    },
+    {
+      "back": "Previous preterm delivery for preeclampsia or fetal growth restriction, cholestasis, post-term pregnancy, abnormal serum markers, chronic abruption, vasa previa, velamentous cord, polyhydramnios, single umbilical artery and oligohydramnios, alongside maternal and fetal indications.",
+      "front": "What obstetric indications for surveillance are listed beyond previous stillbirth?",
+      "id": "pg38-xf06",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Fetal breathing is lost first, then body movement, then tone. The amniotic fluid component correlates with lower pH than short-term markers such as the non-stress test or breathing, and the score falls as acidaemia progresses.",
+      "front": "In what order are fetal behaviours lost as compromise progresses in the biophysical profile?",
+      "id": "pg38-xf07",
+      "sourceSection": "06"
+    },
+    {
+      "back": "There is a linear relationship between score and cord pH: scores of 8-10 are associated with normal cord pH, while a score of 0 corresponds to a mean pH of about 7.07 and needs urgent delivery. The score guides management with gestational age and clinical picture.",
+      "front": "How does biophysical profile score relate to cord pH?",
+      "id": "pg38-xf08",
+      "sourceSection": "06"
+    },
+    {
+      "back": "The non-stress test reflects short-term acid-base status, while amniotic fluid volume reflects long-term placental function, because hypoxaemia redistributes blood flow, reduces renal perfusion and may cause oligohydramnios. If either component is abnormal, the modified profile is abnormal.",
+      "front": "What is the rationale for combining non-stress testing with amniotic fluid in the modified profile?",
+      "id": "pg38-xf09",
+      "sourceSection": "06"
+    },
+    {
+      "back": "A decrease in fetal heart rate after a contraction, lasting at least 30 seconds, with delayed onset and a nadir after the contraction peak. Late decelerations suggest compromised oxygenation and are counted against the number of adequate contractions.",
+      "front": "How is a late deceleration defined on contraction stress testing?",
+      "id": "pg38-xf10",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Up to 50% of fetuses are nonreactive from 24 weeks and 15% at 28-32 weeks, because of immaturity rather than hypoxia. Starting surveillance before 32 weeks is therefore relatively contraindicated, and a nonreactive result is not equivalent to fetal acidosis.",
+      "front": "How common is a nonreactive non-stress test in preterm fetuses, and why?",
+      "id": "pg38-xf11",
+      "sourceSection": "07"
+    },
+    {
+      "back": "Fetal breathing: at least one episode of at least 30 seconds within 30 minutes. Gross body movement: at least 3 movements within 30 minutes. Tone: at least one extension-flexion movement. Amniotic fluid: single deepest vertical pocket greater than 2 cm. Each scores 2 or 0.",
+      "front": "What are the sonographic component definitions in the biophysical profile?",
+      "id": "pg38-xf12",
+      "sourceSection": "08"
+    },
+    {
+      "back": "The systolic/diastolic ratio, resistance index and pulsatility index. In placental insufficiency impedance rises, progressing to absent end-diastolic flow and then reversed end-diastolic flow, which indicate increased perinatal mortality and morbidity in suspected growth restriction.",
+      "front": "Which umbilical artery Doppler indices are used, and how do waveforms progress?",
+      "id": "pg38-xf13",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Apply ALARA, as low as reasonably achievable, and monitor the thermal index. Ultrasound exposure risk is a recognised harm of surveillance, balanced against the benefit of detecting hypoxaemia before acidosis progresses.",
+      "front": "What ultrasound safety principle applies during surveillance?",
+      "id": "pg38-xf14",
+      "sourceSection": "09"
+    },
+    {
+      "back": "Five randomised controlled trials including more than 450,000 fetuses showed no difference in perinatal outcome, with slight increases in preterm birth, induction and caesarean birth. A qualitative decrease in movement is more predictive than a fixed count.",
+      "front": "What did kick-count trials show about perinatal outcome?",
+      "id": "pg38-xf15",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Maternal fever or diabetes can alter fetal findings, which often improve when the maternal condition is treated and testing repeated. Results are interpreted in clinical context and reversible maternal factors corrected first.",
+      "id": "pg38-xq01",
+      "options": [
+        "Proceed directly to delivery in all cases",
+        "Treat the maternal fever and repeat testing, as findings often improve",
+        "Repeat kick counts only",
+        "Stop all surveillance"
+      ],
+      "sourceSection": "01",
+      "stem": "A woman with fever has a non-reassuring surveillance test. What should be done before concluding fetal compromise?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "A qualitative overall decrease in movement is more predictive than a fixed count, and reduced perception often precedes fetal demise by days. If the pattern is not reassuring, proceed to non-stress test, contraction stress test or biophysical profile.",
+      "id": "pg38-xq02",
+      "options": [
+        "Reassuring, because the fixed count was reached",
+        "Irrelevant before 32 weeks in all cases",
+        "Concerning, because a qualitative decrease is more predictive than a fixed count",
+        "Proof of fetal acidosis"
+      ],
+      "sourceSection": "07",
+      "stem": "A woman reports a qualitative overall decrease in fetal movements but reaches the fixed kick count. How should this be viewed?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Contraction stress testing should be avoided when labor or vaginal delivery is contraindicated, such as placenta praevia or previous classical caesarean, because contractions could provoke haemorrhage or rupture and unnecessary delivery. Use extension, stimulation or biophysical profile instead.",
+      "id": "pg38-xq03",
+      "options": [
+        "Biophysical profile",
+        "Extended non-stress test with vibroacoustic stimulation",
+        "Amniotic fluid assessment",
+        "Contraction stress test"
+      ],
+      "sourceSection": "08",
+      "stem": "A woman with placenta praevia has a nonreactive non-stress test. Which confirmatory test should be avoided?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Intermittent late decelerations or prolonged variable decelerations make the test suspicious. Negative means no late or variable decelerations, positive means late decelerations after at least 50% of contractions, and unsatisfactory means fewer than 3 contractions in 10 minutes.",
+      "id": "pg38-xq04",
+      "options": [
+        "Suspicious",
+        "Negative",
+        "Positive",
+        "Unsatisfactory"
+      ],
+      "sourceSection": "08",
+      "stem": "A contraction stress test shows intermittent late decelerations. How is it classified?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "Decelerations more often than every 2 minutes or lasting more than 90 seconds are classified as equivocal, reflecting excessive contraction frequency rather than a clear positive result. Reactive is non-stress test terminology, not a contraction stress category.",
+      "id": "pg38-xq05",
+      "options": [
+        "Negative",
+        "Positive",
+        "Equivocal",
+        "Reactive"
+      ],
+      "sourceSection": "08",
+      "stem": "Decelerations on contraction stress testing occur more often than every 2 minutes. How is this classified?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "A score of 2 is abnormal and delivery is recommended in most cases; it should not be repeated if delivery is not being considered. A score of 0 is severe with mean cord pH about 7.07 and needs urgent delivery.",
+      "id": "pg38-xq06",
+      "options": [
+        "Do not repeat a profile of 2 if delivery is not being planned",
+        "Repeat it immediately",
+        "Repeat only the amniotic fluid component",
+        "Repeat after kick counts"
+      ],
+      "sourceSection": "08",
+      "stem": "A biophysical profile scores 2 and delivery is not being considered. What does guidance advise about repeating it?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "The amniotic fluid component correlates with lower pH than short-term markers such as the non-stress test or breathing, because it reflects long-term placental function and renal perfusion. Forgetting this is an examiner trap.",
+      "id": "pg38-xq07",
+      "options": [
+        "Fetal breathing",
+        "Fetal tone",
+        "Gross body movement",
+        "Amniotic fluid volume"
+      ],
+      "sourceSection": "06",
+      "stem": "Which biophysical profile component correlates most with acidaemia?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Variable decelerations under 30 seconds and non-recurring generally need no intervention, but repetitive decelerations, 3 within 20 minutes, or prolonged ones of at least 1 minute need further testing such as a biophysical profile.",
+      "id": "pg38-xq08",
+      "options": [
+        "No intervention is ever needed for variable decelerations",
+        "Further testing such as a biophysical profile",
+        "Immediate contraction stress test in all cases",
+        "Discharge without follow-up"
+      ],
+      "sourceSection": "10",
+      "stem": "A non-stress test shows repetitive variable decelerations, 3 within 20 minutes. What is advised?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "Left lateral or semi-Fowler positioning is used, with patient preference considered, avoiding the supine position because of aortocaval compression. Contraction stress testing uses lateral recumbent positioning.",
+      "id": "pg38-xq09",
+      "options": [
+        "Left lateral or semi-Fowler, avoiding supine aortocaval compression",
+        "Supine, to compress the vena cava",
+        "Standing throughout",
+        "Prone positioning"
+      ],
+      "sourceSection": "10",
+      "stem": "What position is advised for the non-stress test, and why?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Nipple stimulation or intravenous oxytocin may induce contractions if spontaneous contractions are inadequate, aiming for at least 3 contractions in 10 minutes each lasting at least 40 seconds. Vibroacoustic stimulation elicits accelerations during a non-stress test.",
+      "id": "pg38-xq10",
+      "options": [
+        "Vibroacoustic stimulation",
+        "Maternal fever induction",
+        "Kick counting",
+        "Nipple stimulation or intravenous oxytocin"
+      ],
+      "sourceSection": "09",
+      "stem": "Spontaneous contractions are inadequate during a contraction stress test. How can contractions be induced?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Umbilical artery Doppler assesses placental vascular resistance in suspected growth restriction and is not valuable in normally grown fetuses. Middle cerebral artery Doppler is also not added routinely for lack of outcome evidence.",
+      "id": "pg38-xq11",
+      "options": [
+        "Routine Doppler is recommended for all fetuses",
+        "It is not clinically valuable in normally grown fetuses and is reserved for suspected growth restriction",
+        "It replaces the non-stress test in low-risk pregnancy",
+        "It should be combined routinely with middle cerebral artery Doppler"
+      ],
+      "sourceSection": "10",
+      "stem": "A normally grown fetus has no growth concern. What is the role of umbilical artery Doppler?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Persistent isolated oligohydramnios without rupture should be delivered at 36 0/7 weeks or more, after evaluation including for premature rupture of membranes. Before 36 weeks, weigh deterioration against prematurity with serial fluid, non-stress and growth assessment.",
+      "id": "pg38-xq12",
+      "options": [
+        "Routine follow-up only",
+        "Repeat testing only if movements decrease",
+        "Delivery",
+        "Contraction stress test as definitive treatment"
+      ],
+      "sourceSection": "10",
+      "stem": "Isolated oligohydramnios persists without membrane rupture at 36 0/7 weeks. What is recommended?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Tobacco smoking decreases fetal heart rate accelerations, as do narcotics, phenobarbital, magnesium sulfate and beta-blockers. Extend the test, use vibroacoustic stimulation and confirm with contraction stress test or biophysical profile rather than acting on one tracing.",
+      "id": "pg38-xq13",
+      "options": [
+        "Smoking decreases accelerations and must be considered alongside sleep and drugs before acting",
+        "Smoking increases accelerations, so acidosis is certain",
+        "Smoking has no effect on reactivity",
+        "The test should be repeated supine"
+      ],
+      "sourceSection": "07",
+      "stem": "A woman who smokes has reduced accelerations on non-stress testing. How should this be interpreted?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "Normal results are reassuring because of low false-negative rates, but a normal test assesses one time point and may miss acute events such as abruption or cord accidents, which surveillance cannot reliably predict or prevent.",
+      "id": "pg38-xq14",
+      "options": [
+        "It guarantees well-being until delivery",
+        "It excludes cord accidents",
+        "It removes the need to report decreased movements",
+        "It is reassuring with a low false-negative rate but may miss acute distress such as abruption"
+      ],
+      "sourceSection": "01",
+      "stem": "Which counselling point about a normal surveillance result is correct?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Weekly testing suits chronic high-risk conditions, while twice weekly or more is used for conditions with potential rapid deterioration or abnormal findings. Transient resolving indications, by contrast, do not need repeated testing.",
+      "id": "pg38-xq15",
+      "options": [
+        "Stop testing once abnormal",
+        "From weekly to twice weekly or more for rapid deterioration or abnormal findings",
+        "To monthly testing",
+        "Repeat only for transient indications"
+      ],
+      "sourceSection": "10",
+      "stem": "A chronic high-risk condition is stable, but findings become abnormal. How should testing frequency change?"
+    }
+  ],
+  "module": "38"
+}

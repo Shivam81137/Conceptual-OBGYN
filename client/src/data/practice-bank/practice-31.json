@@ -1,0 +1,300 @@
+{
+  "module": "31",
+  "flashcards": [
+    {
+      "id": "pg31-xf01",
+      "front": "How do left and right heart failure differ in their congestion pattern?",
+      "back": "Left failure causes pulmonary congestion and low forward output with dyspnoea, orthopnoea and fatigue. Right failure causes systemic venous congestion with raised jugular venous pressure, hepatomegaly and oedema; both ventricles may be affected.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg31-xf02",
+      "front": "Why does acute versus chronic presentation change heart failure management?",
+      "back": "Acute decompensation is an emergency needing urgent specialist treatment, while chronic heart failure needs preconception or early optimisation and surveillance for exacerbations. Ventricle involved and individual factors also determine treatment.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg31-xf03",
+      "front": "What haemodynamic shifts make delivery and the immediate postpartum period hazardous?",
+      "back": "Labour surges output and blood pressure, then relief of uteroplacental shunting and uterine autotransfusion abruptly raise preload. A vulnerable ventricle may decompensate before fluid shifts and diuresis restore baseline over weeks to months.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg31-xf04",
+      "front": "Why can severe pulmonary arterial hypertension cause right heart failure in pregnancy?",
+      "back": "The right ventricle cannot raise output against fixed high pulmonary vascular resistance as pregnancy demands increase. Right failure, arrhythmia and sudden peripartum deterioration may follow.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg31-xf05",
+      "front": "Which symptoms suggest acute decompensation rather than physiological breathlessness?",
+      "back": "Severe breathlessness at rest, orthopnoea, frothy sputum or pulmonary oedema, syncope, chest pain, cyanosis, shock or arrhythmia need urgent evaluation. New postpartum dyspnoea or oedema after discharge must not be dismissed.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg31-xf06",
+      "front": "What examination signs support heart failure in pregnancy?",
+      "back": "Tachypnoea, tachycardia, hypoxaemia, crackles, raised jugular venous pressure, hepatomegaly, dependent oedema, cool peripheries or hypotension in low-output states. Fetal growth restriction may be an additional clue.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg31-xf07",
+      "front": "What is the central confirmatory test for reduced ejection fraction heart failure?",
+      "back": "Echocardiography confirms systolic dysfunction, quantifies ejection fraction and identifies ventricle involved, valve disease and pulmonary pressures. It also informs counselling when severe left ventricular dysfunction is in question.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg31-xf08",
+      "front": "How should natriuretic peptides be interpreted in pregnant breathlessness?",
+      "back": "BNP or NT-proBNP is a useful adjunct, but pregnancy-related changes and clinical context affect interpretation. It supports, rather than replaces, history, examination, electrocardiogram and echocardiography.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg31-xf09",
+      "front": "Which baseline tests accompany initial heart failure evaluation?",
+      "back": "Electrocardiogram, echocardiography, full blood count, renal and liver function, electrolytes, glucose, urinalysis for proteinuria and thyroid function are part of assessment, with troponin or iron studies when indicated.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg31-xf10",
+      "front": "Why is fetal growth surveillance part of maternal heart failure care?",
+      "back": "Maternal heart disease increases low birthweight, preterm birth, lower Apgar scores and fetal or neonatal death. Serial growth assessment and labour monitoring help detect fetal effects of maternal limitation or treatment.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg31-xf11",
+      "front": "What intrapartum monitoring principles apply in heart failure?",
+      "back": "Use continuous clinical assessment, careful fluid balance, cardiopulmonary monitoring where indicated and fetal monitoring, following the multidisciplinary plan. No single intrapartum drug protocol fits every ventricle or acuity pattern.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg31-xf12",
+      "front": "Why must medication changes in pregnancy be discussed rather than self-directed?",
+      "back": "Stopping unsafe classes and continuing beta-blockers must be balanced against maternal decompensation, alternatives such as hydralazine and breastfeeding plans. All changes should be discussed with the care provider and cardiology team.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg31-xf13",
+      "front": "What neonatal effects of continued beta-blockers need monitoring?",
+      "back": "Beta-blockers may be associated with fetal growth restriction and neonatal bradycardia or hypoglycaemia. Growth surveillance and neonatal status review accompany continuation because maternal benefit usually requires treatment.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg31-xf14",
+      "front": "How should contraception be approached when pregnancy risk is prohibitive?",
+      "back": "Individualise choice with cardiac input and use effective, safe contraception under specialist advice. Future pregnancy after peripartum cardiomyopathy also needs recurrence counselling even when heart failure has resolved.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg31-xf15",
+      "front": "Why is equity part of heart failure care in pregnancy?",
+      "back": "Heart disease deaths fall disproportionately on non-Hispanic Black individuals, reflecting social, structural and access inequities as well as clinical risk. Equitable access to team-based care and follow-up is therefore a safety issue.",
+      "sourceSection": "01"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg31-xq01",
+      "stem": "A postpartum woman reports orthopnoea, crackles and raised jugular venous pressure. Which syndrome is most likely?",
+      "options": [
+        "Heart failure with pulmonary and systemic congestion needing urgent evaluation",
+        "Only anaemia in every case",
+        "Only asthma",
+        "Normal recovery requiring no assessment"
+      ],
+      "answerIndex": 0,
+      "explanation": "Orthopnoea and crackles suggest pulmonary congestion, while raised venous pressure suggests systemic congestion; postpartum heart failure must be assessed urgently.",
+      "sourceSection": "07",
+      "caseBased": true
+    },
+    {
+      "id": "pg31-xq02",
+      "stem": "Which feature points more to right than left heart failure?",
+      "options": [
+        "Pulmonary oedema with frothy sputum",
+        "Hepatomegaly, raised jugular venous pressure and peripheral oedema",
+        "Low forward output alone",
+        "Orthopnoea alone"
+      ],
+      "answerIndex": 1,
+      "explanation": "Right failure produces systemic venous congestion, whereas left failure chiefly produces pulmonary congestion and reduced forward perfusion.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg31-xq03",
+      "stem": "Why is the immediate postpartum period a decompensation window?",
+      "options": [
+        "Fluid shifts end at birth",
+        "Preload falls permanently at delivery",
+        "Autotransfusion and relief of uteroplacental shunting abruptly increase preload",
+        "Cardiac output stops rising in labour"
+      ],
+      "answerIndex": 2,
+      "explanation": "Delivery abruptly increases preload through autotransfusion and shunt relief, stressing a vulnerable ventricle before gradual normalisation.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg31-xq04",
+      "stem": "A woman with known heart failure is planning pregnancy but feels well. What consultation is recommended?",
+      "options": [
+        "Only delivery planning without cardiology",
+        "Counselling only if ejection fraction is severely reduced",
+        "None until symptoms develop",
+        "Preconception or early-pregnancy consultation to categorise risk regardless of severity"
+      ],
+      "answerIndex": 3,
+      "explanation": "All known heart failure warrants preconception or early consultation, not only severe disease, to identify maternal and perinatal risks.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg31-xq05",
+      "stem": "Which test best quantifies ejection fraction and identifies the ventricle involved?",
+      "options": [
+        "Chest examination alone",
+        "Echocardiography",
+        "Urinalysis alone",
+        "Fetal ultrasound alone"
+      ],
+      "answerIndex": 1,
+      "explanation": "Echocardiography is central for systolic dysfunction, ejection fraction, ventricle involved, valves and pulmonary pressures.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg31-xq06",
+      "stem": "Breathlessness in pregnancy has a raised natriuretic peptide. Best interpretation?",
+      "options": [
+        "It excludes pre-eclampsia",
+        "It alone proves the exact cause",
+        "It supports heart failure assessment but needs clinical context, electrocardiogram and echocardiography",
+        "Pregnancy makes the test meaningless in every case"
+      ],
+      "answerIndex": 2,
+      "explanation": "Natriuretic peptides are adjuncts whose interpretation requires pregnancy context and confirmatory cardiac assessment.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg31-xq07",
+      "stem": "Which differential should be considered alongside heart failure in a breathless pregnant woman?",
+      "options": [
+        "Only reflux",
+        "Only anxiety",
+        "Only normal pregnancy",
+        "Pre-eclampsia with pulmonary oedema, thromboembolism, arrhythmia, valve disease, anaemia or respiratory infection"
+      ],
+      "answerIndex": 3,
+      "explanation": "Breathlessness overlaps normal pregnancy but also pre-eclampsia, embolism, arrhythmia, cardiomyopathy, anaemia, sepsis and respiratory disease.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg31-xq08",
+      "stem": "Fetal growth restriction is found in a woman with heart failure. Which response fits guidance?",
+      "options": [
+        "Continue serial growth assessment and coordinate maternal cardiac and obstetric surveillance",
+        "Stop beta-blockers immediately without discussion",
+        "Plan caesarean for growth restriction alone in every case",
+        "Ignore fetal findings"
+      ],
+      "answerIndex": 0,
+      "explanation": "Maternal heart disease raises low birthweight and preterm risks, so growth surveillance accompanies maternal care; drug changes need provider discussion.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg31-xq09",
+      "stem": "During labour in heart failure, which plan is most appropriate?",
+      "options": [
+        "Avoid anaesthesia and cardiology input",
+        "No fluid balance recording",
+        "Careful fluid balance, clinical and cardiopulmonary monitoring where indicated, fetal monitoring and team plan",
+        "Routine caesarean for every patient"
+      ],
+      "answerIndex": 2,
+      "explanation": "Intrapartum care follows the multidisciplinary plan with fluid balance and monitoring; vaginal birth is preferred unless obstetric indications require caesarean.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg31-xq10",
+      "stem": "A woman wants to stop all heart medicines because she is pregnant. Best counselling?",
+      "options": [
+        "Continue every drug unchanged",
+        "Replace all treatment with rest alone",
+        "Stop everything immediately",
+        "Discuss each drug: unsafe classes stop, beta-blockers continue and alternatives are planned with the provider"
+      ],
+      "answerIndex": 3,
+      "explanation": "Medication reconciliation distinguishes classes to stop from beta-blockers to continue, with hydralazine as an alternative and specialist discussion.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg31-xq11",
+      "stem": "Which neonatal monitoring follows continued maternal beta-blocker therapy?",
+      "options": [
+        "Watch fetal growth and neonatal bradycardia or hypoglycaemia",
+        "Check only maternal pulse",
+        "Avoid fetal growth scans",
+        "No monitoring is needed"
+      ],
+      "answerIndex": 0,
+      "explanation": "Continued beta-blockers require growth surveillance and neonatal awareness of bradycardia or hypoglycaemia.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg31-xq12",
+      "stem": "After discharge, a woman with heart failure develops swelling and breathlessness. What advice should she have received?",
+      "options": [
+        "Wait for routine review months later",
+        "Seek urgent review because deterioration and deaths often occur after discharge",
+        "Assume normal postpartum change",
+        "Stop all medicines"
+      ],
+      "answerIndex": 1,
+      "explanation": "Close monitoring must extend beyond discharge because many cardiovascular deaths and severe illnesses occur then; new symptoms need urgent review.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg31-xq13",
+      "stem": "Which statement about resolved peripartum cardiomyopathy is correct?",
+      "options": [
+        "Contraception is never discussed",
+        "Cardiology follow-up ends at delivery",
+        "Recurrence is impossible once resolved",
+        "Future pregnancy needs individualised counselling on recurrence rate and severity even after resolution"
+      ],
+      "answerIndex": 3,
+      "explanation": "Resolved heart failure still carries recurrence concern, so counselling and contraception planning continue with cardiac input.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg31-xq14",
+      "stem": "Why should services audit heart failure outcomes by race and access?",
+      "options": [
+        "Deaths disproportionately affect non-Hispanic Black individuals, so equitable team access must be ensured",
+        "Only lesion type matters",
+        "Follow-up after discharge is optional",
+        "Disparities are irrelevant to safety"
+      ],
+      "answerIndex": 0,
+      "explanation": "Equity is part of safety because burden is disproportionate and access to specialised, postpartum care affects outcomes.",
+      "sourceSection": "01"
+    },
+    {
+      "id": "pg31-xq15",
+      "stem": "A woman with acute decompensation and shock needs which setting?",
+      "options": [
+        "Routine antenatal clinic without escalation",
+        "Urgent specialist management in an appropriate unit with multidisciplinary team",
+        "Home monitoring alone",
+        "Delayed review after delivery"
+      ],
+      "answerIndex": 1,
+      "explanation": "Acute heart failure or cardiogenic shock requires specialist drugs and unit care, determined by ventricle, acuity and individual factors.",
+      "sourceSection": "10",
+      "caseBased": true
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "module": "28",
+  "flashcards": [
+    {
+      "id": "pg28-xf01",
+      "front": "Why can physiological breast changes delay cancer diagnosis in pregnancy?",
+      "back": "Enlargement, nodularity and tenderness can mask a lump or lead to reassurance without assessment. Hormonally driven hyperplasia, vascularity and milk changes increase density, making small masses harder to palpate and image.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg28-xf02",
+      "front": "Which breast symptoms besides a lump require prompt assessment in pregnancy?",
+      "back": "Nipple retraction, skin change, bloody nipple discharge, axillary mass and inflammatory change all require evaluation. A persistent or suspicious lump must not be dismissed as a normal pregnancy change.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg28-xf03",
+      "front": "What does core biopsy add beyond confirming malignancy?",
+      "back": "Core needle biopsy provides histology and receptor status for oestrogen receptor, progesterone receptor and HER2, which guide treatment. Fine-needle aspiration alone may be insufficient for complete diagnosis and biomarker assessment.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg28-xf04",
+      "front": "When is mammography useful despite ultrasound being first-line?",
+      "back": "Mammography is reserved for assessing extent of known cancer or a specific diagnostic question after specialist review, with dose optimisation. Fetal exposure is very low because the fetus is outside the primary beam.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg28-xf05",
+      "front": "How should staging investigations be chosen in pregnancy-associated breast cancer?",
+      "back": "Tailor staging to symptoms and stage, avoid ionising radiation when a suitable alternative exists, but do not withhold essential staging when maternal benefit outweighs fetal risk. Radiology and maternal-fetal medicine coordination matters.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg28-xf06",
+      "front": "When is breast-conserving surgery an option in pregnancy?",
+      "back": "It is an option in selected patients when postoperative radiotherapy can be appropriately scheduled after delivery. Mastectomy is chosen for tumour extent, multifocal disease, genetic or risk factors, patient choice or unsuitable radiotherapy timing.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg28-xf07",
+      "front": "What anaesthetic and fetal planning accompanies breast surgery in pregnancy?",
+      "back": "Consider positioning, aspiration risk, airway and venous thromboembolism prevention. Assess the fetus before and after surgery by gestation and local policy, consider intraoperative monitoring when viable and feasible, and plan for preterm labour.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg28-xf08",
+      "front": "Why are blue dyes avoided for sentinel node mapping in pregnancy?",
+      "back": "Isosulfan or Patent Blue and methylene blue are generally avoided because of maternal and fetal safety concerns and potential adverse reactions. Technetium radiocolloid may be used in selected patients with dose optimisation.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg28-xf09",
+      "front": "How is chemotherapy dosed in pregnancy when it is indicated after the first trimester?",
+      "back": "Dosing generally uses actual body weight rather than empiric dose reduction solely because of pregnancy, with specialist review and maternal-fetal monitoring. Selected regimens are chosen by tumour biology and gestation.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg28-xf10",
+      "front": "Which later-pregnancy chemotherapy risks need counselling?",
+      "back": "Growth restriction, prematurity, transient neonatal myelosuppression, infection and regimen-specific effects may occur. Long-term child follow-up is important where available, and delivery should avoid the maternal nadir.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg28-xf11",
+      "front": "When might antenatal radiotherapy ever be considered?",
+      "back": "Only in exceptional selected cases after specialist dosimetry and medical physics input show fetal exposure below an accepted threshold. Routine practice is deferral until after delivery because scattered radiation can reach the fetus.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg28-xf12",
+      "front": "What contraception and washout advice applies to tamoxifen?",
+      "back": "Use reliable contraception during endocrine therapy because tamoxifen is contraindicated in pregnancy. It has prolonged elimination, and some guidance recommends stopping well before conception, with the exact interval confirmed by oncology.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg28-xf13",
+      "front": "How does breastfeeding from the affected breast differ after surgery or radiotherapy?",
+      "back": "Milk production, anatomy or pain may limit feeding from the affected breast. Feeding from the unaffected breast may be possible if no contraindicated systemic therapy or other restriction applies, with support and without pressure.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg28-xf14",
+      "front": "Why should unnecessary preterm delivery be avoided solely to start postpartum therapy?",
+      "back": "When safe treatment can continue during pregnancy, early delivery adds prematurity risk without clear benefit. Timing instead avoids chemotherapy nadir, allows maternal recovery and follows obstetric or oncological indications.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg28-xf15",
+      "front": "What follow-up does a neonate need after antenatal chemotherapy?",
+      "back": "Plan assessment of blood counts and clinical wellbeing because transient myelosuppression and infection can occur, especially if birth coincides with marrow suppression. Long-term child follow-up is important where available.",
+      "sourceSection": "09"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg28-xq01",
+      "stem": "A pregnant woman reports bloody nipple discharge and skin change. What is the best approach?",
+      "options": [
+        "Arrange prompt breast assessment with examination and ultrasound-led investigation",
+        "Delay assessment until after delivery",
+        "Use fine-needle aspiration alone and stop if cytology is benign",
+        "Reassure her that pregnancy explains all breast change"
+      ],
+      "answerIndex": 0,
+      "explanation": "Skin change and bloody discharge are warning features requiring prompt evaluation. Delay and FNA alone risk missing cancer and receptor status.",
+      "sourceSection": "07",
+      "caseBased": true
+    },
+    {
+      "id": "pg28-xq02",
+      "stem": "Which team should coordinate pregnancy-associated breast cancer care?",
+      "options": [
+        "Obstetrics alone",
+        "Breast surgery, oncology, obstetrics, radiology, pathology, anaesthesia, neonatology and fertility services as needed",
+        "Radiology alone",
+        "Neonatology alone"
+      ],
+      "answerIndex": 1,
+      "explanation": "Care balances maternal treatment and fetal protection through a multidisciplinary team guided by gestation, tumour biology, stage and maternal preference.",
+      "sourceSection": "01"
+    },
+    {
+      "id": "pg28-xq03",
+      "stem": "A core biopsy confirms cancer. Which results most directly guide systemic treatment choices?",
+      "options": [
+        "Gestation alone without tumour biology",
+        "Maternal preference without pathology",
+        "Oestrogen receptor, progesterone receptor and HER2 status",
+        "Breast size alone"
+      ],
+      "answerIndex": 2,
+      "explanation": "Receptor status from core biopsy guides endocrine and HER2-directed decisions, alongside stage, gestation and preference.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg28-xq04",
+      "stem": "Which statement about mammography in pregnancy is correct?",
+      "options": [
+        "It is absolutely contraindicated in all circumstances",
+        "It replaces core biopsy",
+        "It is first-line for every palpable lump",
+        "It may assess extent or a specific question after specialist review, with very low fetal exposure"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ultrasound is first-line; mammography is selective with dose optimisation. It does not replace histology and receptor testing.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg28-xq05",
+      "stem": "A woman needs breast surgery during pregnancy. Which plan is appropriate?",
+      "options": [
+        "Postpone all surgery until after delivery automatically",
+        "Proceed when clinically required, with anaesthetic planning and fetal assessment around surgery",
+        "Avoid venous thromboembolism prevention",
+        "Ignore preterm labour planning"
+      ],
+      "answerIndex": 1,
+      "explanation": "Surgery can be performed in any trimester when required; delay may allow progression. Positioning, aspiration, airway, VTE and fetal assessment need planning.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg28-xq06",
+      "stem": "Which axillary staging approach fits clinically node-negative early cancer in pregnancy?",
+      "options": [
+        "Methylene blue as preferred agent",
+        "Blue dye alone",
+        "Sentinel node biopsy with radiocolloid in selected patients and dose optimisation, avoiding blue dye",
+        "No axillary assessment ever"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sentinel node biopsy is an important option for clinically node-negative disease; radiocolloid may be used selectively while blue dyes are generally avoided.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg28-xq07",
+      "stem": "Chemotherapy is planned after the first trimester. Which dosing principle applies?",
+      "options": [
+        "Stop all monitoring of fetal growth",
+        "Give chemotherapy during expected delivery nadir",
+        "Reduce dose empirically solely because she is pregnant",
+        "Generally use actual body weight with specialist review and maternal-fetal monitoring"
+      ],
+      "answerIndex": 3,
+      "explanation": "Empiric dose reduction solely for pregnancy is avoided. Actual body weight, selected regimens, monitoring and nadir-aware delivery timing are used.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg28-xq08",
+      "stem": "Which fetal risk is linked to chemotherapy close to delivery?",
+      "options": [
+        "Neonatal myelosuppression because marrow recovery may not occur before birth",
+        "Guaranteed major malformation at every gestation",
+        "No neonatal blood count assessment is needed",
+        "Permanent infertility in every newborn"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chemotherapy near birth can leave maternal and fetal marrow suppressed, causing neonatal myelosuppression and infection risk. Blood counts and wellbeing need assessment.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg28-xq09",
+      "stem": "A woman receiving trastuzumab asks about breastfeeding. Best advice?",
+      "options": [
+        "No discussion is needed",
+        "Breastfeeding is encouraged during trastuzumab",
+        "Breastfeeding is generally not advised during trastuzumab or cytotoxic targeted therapy",
+        "Only the affected breast is restricted by drug exposure"
+      ],
+      "answerIndex": 2,
+      "explanation": "Cytotoxic chemotherapy, tamoxifen, trastuzumab and many targeted agents are incompatible with breastfeeding during treatment. Unaffected-breast feeding depends on therapy and restrictions.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg28-xq10",
+      "stem": "Which delivery mode is generally appropriate in pregnancy-associated breast cancer?",
+      "options": [
+        "Preterm caesarean solely to start radiotherapy sooner",
+        "Delivery during chemotherapy nadir",
+        "Caesarean is mandatory for every patient",
+        "Vaginal birth is generally possible unless obstetric or oncological indication requires caesarean"
+      ],
+      "answerIndex": 3,
+      "explanation": "Caesarean is not mandatory for breast cancer. Avoid unnecessary preterm delivery and schedule birth away from the chemotherapy nadir.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg28-xq11",
+      "stem": "A survivor previously treated with anthracycline plans pregnancy. Which assessment may be indicated?",
+      "options": [
+        "Cardiac function assessment, alongside oncology and fertility review",
+        "No follow-up because treatment has ended",
+        "Immediate tamoxifen restart in pregnancy",
+        "Avoid all obstetric follow-up"
+      ],
+      "answerIndex": 0,
+      "explanation": "Prior anthracycline or trastuzumab exposure warrants cardiac assessment when indicated. Future pregnancy timing also depends on recurrence risk, treatment and fertility goals.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg28-xq12",
+      "stem": "Which statement about pregnancy after treated early breast cancer is balanced?",
+      "options": [
+        "It always worsens recurrence risk",
+        "Observational data have not consistently shown worsened recurrence, but individual risk differs",
+        "A universal waiting rule fits every survivor",
+        "Endocrine therapy can be interrupted without specialist discussion"
+      ],
+      "answerIndex": 1,
+      "explanation": "Recurrence data are reassuring overall but individualised. Endocrine interruption, subtype, stage, age and ovarian reserve need specialist discussion.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg28-xq13",
+      "stem": "Essential staging is proposed but involves ionising radiation. Best principle?",
+      "options": [
+        "Use gadolinium MRI routinely instead",
+        "Stage only after delivery in every case",
+        "Withhold it even if maternal benefit is large",
+        "Tailor to symptoms and stage, prefer alternatives when suitable, but do not withhold essential staging when benefit outweighs fetal risk"
+      ],
+      "answerIndex": 3,
+      "explanation": "Staging is tailored and radiation minimised, yet essential investigations should not be withheld when maternal benefit outweighs fetal risk.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg28-xq14",
+      "stem": "Which counselling point addresses diagnostic delay?",
+      "options": [
+        "Physiological nodularity can mask cancer, so persistent or suspicious features need imaging and biopsy",
+        "Tenderness excludes malignancy",
+        "Axillary mass is always physiological",
+        "Persistent lump can be watched until lactation ends"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pregnancy breast changes can mask or mimic malignancy. Persistent lump, retraction, skin change, discharge or axillary mass require prompt assessment.",
+      "sourceSection": "01"
+    },
+    {
+      "id": "pg28-xq15",
+      "stem": "Fertility preservation should be discussed at which point?",
+      "options": [
+        "Only after gonadotoxic therapy is complete",
+        "Before gonadotoxic therapy when possible, with fertility services in the team",
+        "Never in pregnancy-associated cancer",
+        "Only if breastfeeding is planned"
+      ],
+      "answerIndex": 1,
+      "explanation": "Gonadotoxic therapy warrants fertility-preservation discussion before treatment when possible, alongside oncology, obstetric and neonatal planning.",
+      "sourceSection": "10"
+    }
+  ]
+}

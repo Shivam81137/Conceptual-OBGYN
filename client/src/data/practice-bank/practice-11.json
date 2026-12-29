@@ -1,0 +1,304 @@
+{
+  "module": "11",
+  "flashcards": [
+    {
+      "id": "pg11-xf01",
+      "front": "What does total pain mean in cancer pain assessment?",
+      "back": "Pain assessment covers mechanism, intensity, site, radiation, onset, duration, triggers, breakthrough episodes, functional effect, previous treatment and adverse effects, plus emotional, social, cognitive and spiritual context. Inadequate assessment causes inappropriate escalation and missed reversible causes.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg11-xf02",
+      "front": "Distinguish breakthrough pain from ECS-CP incident pain.",
+      "back": "Breakthrough pain is a transient exacerbation over relatively controlled background pain, spontaneous or triggered by movement, defaecation, urination or a procedure. ECS-CP incident pain is a transient moderate-to-severe flare over background pain no worse than moderate.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg11-xf03",
+      "front": "Why does opioid-induced constipation persist rather than settle?",
+      "back": "Peripheral mu-opioid receptors reduce propulsive motility, delay gastric emptying, reduce intestinal secretion and increase sphincter tone. Unlike some opioid effects it persists throughout treatment, so preventive bowel regimen starts with the first regular opioid.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg11-xf04",
+      "front": "How should the analgesic ladder be used at higher steps?",
+      "back": "The ladder matches analgesia to severity and mechanism, not a rigid staircase. Paracetamol and NSAIDs continue at higher steps when beneficial and safe for renal, gastric, cardiovascular and bleeding risk, and adjuvants remain important at every step.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg11-xf05",
+      "front": "Why is codeine response unpredictable?",
+      "back": "Codeine is a weak opioid prodrug requiring CYP2D6 conversion to morphine, so response varies between patients. It is also avoided in significant renal impairment when alternatives exist.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg11-xf06",
+      "front": "What extra risks does tramadol carry beyond opioid effects?",
+      "back": "Tramadol has mu-opioid plus serotonergic and noradrenergic actions; it lowers seizure threshold and carries serotonin toxicity risk, and is avoided in significant renal impairment when alternatives exist. A seizure history or serotonergic interactions matter.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg11-xf07",
+      "front": "When should modified-release morphine not be used?",
+      "back": "Modified-release morphine takes several hours to reach peak effect and is not preferred for initial titration when pain is unstable or rapidly changing. Convert only after the 24-hour requirement is stable, keeping immediate-release rescue available.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg11-xf08",
+      "front": "Which parenteral route is preferred when the oral route fails, and why?",
+      "back": "Subcutaneous morphine is the practical parenteral option when the oral route is unsuitable and is generally preferable to painful intramuscular injection in palliative care. Intravenous morphine does not necessarily offer a major advantage for many patients.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg11-xf09",
+      "front": "What rough teaching conversion relates parenteral to oral morphine?",
+      "back": "Parenteral morphine is broadly one-half to one-third of the oral dose as a rough teaching concept. Exact conversion requires local tables and clinical context, so the fraction must not be treated as a precise prescription.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg11-xf10",
+      "front": "When is naloxone indicated, and what can reversal precipitate?",
+      "back": "Naloxone is emergency reversal for clinically significant opioid-induced respiratory or CNS depression, not routine treatment for constipation or ordinary drowsiness. Reversal can precipitate acute pain and withdrawal.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg11-xf11",
+      "front": "Why should delirium in advanced cancer not be blamed on opioids alone?",
+      "back": "Delirium is multifactorial: opioid toxicity, infection, dehydration, hypoxia, renal failure, electrolyte abnormalities, drug interactions and disease progression all contribute. Potentially reversible causes should be sought before attributing it to one drug.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg11-xf12",
+      "front": "How is lower-limb lymphoedema managed palliatively?",
+      "back": "Skin care, infection prevention, compression and specialist physiotherapy with manual lymphatic drainage. It follows lymphadenectomy, nodal irradiation or tumour obstruction, may not be fully reversible, and needs early recognition and consistent therapy.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg11-xf13",
+      "front": "What options exist for vaginal bleeding from a necrotic tumour?",
+      "back": "Palliative radiotherapy, tranexamic acid, vaginal packing and selective arterial embolisation, depending on severity and local resources. Major haemorrhage needs urgent multidisciplinary management with comfort-focused measures consistent with goals of care.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg11-xf14",
+      "front": "What must precede ureteric stent or nephrostomy for obstructive renal failure?",
+      "back": "A goals-of-care assessment weighing performance status, prognosis, symptoms, renal function and patient goals against procedural burden and complication risk. A feasible stent still requires that discussion; decompression is never automatic.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg11-xf15",
+      "front": "How can pain threshold be raised without escalating opioids?",
+      "back": "Address sleeplessness, depression, anxiety, uncertainty and isolation, which amplify suffering and lower pain threshold. Counselling, reassurance, relaxation and exploring the pain narrative are therapeutic alongside analgesia.",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg11-xq01",
+      "stem": "A patient has both nociceptive and neuropathic pain mechanisms. How does ECS-CP classify mechanism?",
+      "options": [
+        "As nociceptive, because it came first",
+        "The neuropathic component determines classification",
+        "As insufficient information automatically",
+        "As a score out of 10"
+      ],
+      "answerIndex": 1,
+      "explanation": "When mechanisms coexist, the neuropathic component determines ECS-CP classification, because neuropathic pain predicts difficulty achieving analgesia. ECS-CP is a categorical profile, not an intensity score.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq02",
+      "stem": "A patient has a remote history of substance use but no current addictive behaviour. How is the ECS-CP addictive domain coded?",
+      "options": [
+        "Present, based on history alone",
+        "Insufficient information in all such cases",
+        "Absent; remote history alone does not establish current behaviour",
+        "Severe cognitive impairment"
+      ],
+      "answerIndex": 2,
+      "explanation": "Remote history of substance use alone does not establish current addictive behaviour in ECS-CP; the domain records current behaviour. Coding it present on history alone would misclassify pain complexity.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq03",
+      "stem": "A patient is unresponsive and cannot give a meaningful pain history. Which ECS-CP cognitive category fits?",
+      "options": [
+        "No impairment",
+        "Partial impairment affecting reporting",
+        "Insufficient information only",
+        "Severe impairment or unresponsiveness preventing meaningful history"
+      ],
+      "answerIndex": 3,
+      "explanation": "ECS-CP cognitive categories separate no impairment, partial impairment affecting reporting, and severe impairment or unresponsiveness preventing meaningful history. Unresponsiveness fits the severe category.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq04",
+      "stem": "A patient with rapidly changing severe cancer pain needs a strong opioid and can swallow. What is preferred?",
+      "options": [
+        "Oral immediate-release morphine with early reassessment",
+        "Modified-release morphine for initial titration",
+        "A fentanyl patch for rapid control",
+        "Intramuscular morphine as first choice"
+      ],
+      "answerIndex": 0,
+      "explanation": "Oral immediate-release morphine is first choice when the oral route suits, starting low with early reassessment. Modified-release and patches suit stable requirements, not unstable pain, and subcutaneous beats intramuscular parenterally.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq05",
+      "stem": "A patient needs rescue doses very frequently despite a regular opioid. What does this signal?",
+      "options": [
+        "Rescue dosing should simply continue unchanged",
+        "Reassess baseline regimen and pain mechanism",
+        "Stop the opioid abruptly",
+        "Add a second weak opioid casually"
+      ],
+      "answerIndex": 1,
+      "explanation": "More than occasional rescue use triggers reassessment of the baseline regimen and the cause and mechanism of breakthrough pain. Abrupt stopping risks withdrawal, and stacking opioids casually is avoided.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq06",
+      "stem": "A patient with a seizure history on serotonergic medication is offered tramadol. What is the concern?",
+      "options": [
+        "Tramadol has no opioid action",
+        "Tramadol only causes constipation",
+        "It lowers seizure threshold and risks serotonin toxicity",
+        "It is the safest opioid in renal impairment"
+      ],
+      "answerIndex": 2,
+      "explanation": "Tramadol combines mu-opioid with serotonergic and noradrenergic actions, lowers seizure threshold and risks serotonin toxicity. It is also avoided in significant renal impairment when alternatives exist.",
+      "sourceSection": "06",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq07",
+      "stem": "A dehydrated patient with poor gut motility on opioids is given bulk-forming fibre. What may happen?",
+      "options": [
+        "Symptoms may worsen",
+        "Obstruction is excluded",
+        "PAMORA becomes unnecessary forever",
+        "Central analgesia is reversed"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bulk-forming agents may be unhelpful or worsen symptoms with low fluid intake, poor motility or obstruction risk. They do not exclude obstruction, which must be assessed separately.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq08",
+      "stem": "Which statement about PAMORAs is correct?",
+      "options": [
+        "They are interchangeable in dose and route",
+        "They reverse central analgesia",
+        "They replace laxatives as first-line prevention",
+        "Methylnaltrexone, naloxegol and naldemedine differ in route and adjustments"
+      ],
+      "answerIndex": 3,
+      "explanation": "PAMORAs antagonise peripheral mu receptors while generally preserving central analgesia, but are not interchangeable in dose, route, renal adjustment or interactions. They escalate after laxatives, not replace prevention.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg11-xq09",
+      "stem": "A patient on morphine is ordinarily drowsy but breathing comfortably. What is correct about naloxone?",
+      "options": [
+        "Give naloxone routinely for drowsiness",
+        "Naloxone is for significant respiratory or CNS depression, not ordinary drowsiness",
+        "Naloxone treats opioid constipation",
+        "Naloxone prevents withdrawal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Naloxone is emergency reversal for clinically significant respiratory or CNS depression, not routine drowsiness or constipation, and reversal can precipitate acute pain and withdrawal.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq10",
+      "stem": "An advanced cancer patient becomes delirious. What is the best approach?",
+      "options": [
+        "Attribute it to opioids and stop all analgesia abruptly",
+        "Give naloxone immediately regardless of breathing",
+        "Search for infection, dehydration, hypoxia, renal failure and drug causes",
+        "Complete a pain tool and defer assessment"
+      ],
+      "answerIndex": 2,
+      "explanation": "Delirium is multifactorial, so infection, dehydration, hypoxia, renal failure, electrolytes, interactions and progression should be sought. Abrupt opioid cessation risks withdrawal and pain crisis.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq11",
+      "stem": "A woman develops leg lymphoedema after nodal irradiation. Which management set is appropriate?",
+      "options": [
+        "Skin care, infection prevention, compression and manual lymphatic drainage",
+        "Diuretics alone with no skin care",
+        "PAMORA therapy",
+        "Immediate nephrostomy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lymphoedema after lymphadenectomy or nodal irradiation is managed with skin care, infection prevention, compression and specialist physiotherapy or manual lymphatic drainage, accepting it may not fully reverse.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq12",
+      "stem": "A patient has vaginal bleeding from a necrotic tumour. Which option set is recognised?",
+      "options": [
+        "Only observation, whatever the severity",
+        "Palliative radiotherapy, tranexamic acid, packing or selective embolisation",
+        "Bulk-forming laxatives",
+        "Fentanyl patch titration"
+      ],
+      "answerIndex": 1,
+      "explanation": "Vaginal bleeding options include palliative radiotherapy, tranexamic acid, packing and selective arterial embolisation by severity and resources; major haemorrhage needs urgent multidisciplinary, goals-consistent care.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq13",
+      "stem": "Hydronephrosis from ureteric compression is found in a deteriorating patient. What guides stenting?",
+      "options": [
+        "Technical feasibility alone",
+        "A rule that every obstruction is decompressed",
+        "Goals of care, prognosis, symptoms and procedural burden versus benefit",
+        "The ESAS-r total alone"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ureteric stent or nephrostomy follows evaluation of performance status, prognosis, symptoms, renal function and patient goals, weighing burden against benefit. Feasibility alone never mandates decompression.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg11-xq14",
+      "stem": "What does a CT performed within 30 days of death signify as a quality marker?",
+      "options": [
+        "Proof of poor care in every case",
+        "A stand-alone quality metric",
+        "That palliative care was integrated early",
+        "A possible marker of burdensome end-of-life care, context-dependent"
+      ],
+      "answerIndex": 3,
+      "explanation": "CT within 30 days of death is a possible marker of burdensome end-of-life care, but it is context-dependent and not a stand-alone quality metric or proof of poor care in an individual case.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg11-xq15",
+      "stem": "Choosing a neuropathic adjuvant for an older patient should weigh which factors?",
+      "options": [
+        "Age, renal function, falls risk, cognition, cardiac history and interactions",
+        "Only the opioid dose",
+        "Only the tumour stage",
+        "Whether a PAMORA is available"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gabapentin, pregabalin, duloxetine or a tricyclic is chosen according to age, renal function, falls risk, cognition, cardiac history and interactions, because adjuvants cause sedation, dizziness, falls and conduction effects.",
+      "sourceSection": "10"
+    }
+  ]
+}

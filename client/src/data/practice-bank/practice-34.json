@@ -1,0 +1,303 @@
+{
+  "flashcards": [
+    {
+      "back": "Conflict, climate change, COVID-19 and cost-of-living. They deepen vulnerability alongside survival gaps between high- and low-income settings, which is why preterm birth prevention needs intersectoral and policy action, not clinic care alone.",
+      "front": "What are the four Cs that deepen vulnerability to preterm birth?",
+      "id": "pg34-xf01",
+      "sourceSection": "01"
+    },
+    {
+      "back": "Screening, health promotion, and intervention or referral, applied at every health-system contact in the reproductive years. Because more than half of pregnancies are unplanned, care is offered opportunistically at contraception, gynaecology, primary care and postnatal visits.",
+      "front": "What are the three axes of preconception care, and where should they be applied?",
+      "id": "pg34-xf02",
+      "sourceSection": "01"
+    },
+    {
+      "back": "Spontaneous preterm birth follows spontaneous labour or preterm prelabour rupture of membranes before 37 weeks. Iatrogenic or indicated preterm birth is delivery before 37 weeks for maternal or fetal indications, for example early preeclampsia, so prevention differs, including aspirin risk assessment.",
+      "front": "How do spontaneous and iatrogenic preterm birth differ?",
+      "id": "pg34-xf03",
+      "sourceSection": "02"
+    },
+    {
+      "back": "Early preterm birth is birth before 32 weeks, used for ART, short interpregnancy interval and heavy smoking estimates. Extremely preterm birth is birth before 28 weeks, used for obesity, homelessness and intimate partner violence estimates. Preterm birth overall is before 37 completed weeks.",
+      "front": "What gestational thresholds define early and extremely preterm birth in this guidance?",
+      "id": "pg34-xf04",
+      "sourceSection": "02"
+    },
+    {
+      "back": "Preterm birth is birth before 37 weeks, whereas low birth weight is below 2500 g. They overlap but are not the same outcome; smoking, alcohol and infection are linked to both, so the examiner expects the gestation-based and weight-based definitions kept separate.",
+      "front": "Why are preterm birth and low birth weight not synonymous?",
+      "id": "pg34-xf05",
+      "sourceSection": "02"
+    },
+    {
+      "back": "Paternal age over 40 is linked to miscarriage, delayed conception, single-gene mutations and low birth weight, through increased de novo mutations. Missing paternal age and paternal exposures is a recognised diagnostic pitfall in preconception assessment.",
+      "front": "What risks are linked to paternal age over 40 in preconception counselling?",
+      "id": "pg34-xf06",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Fresh embryo transfer carries higher preterm birth risk than frozen embryo transfer. ART should be limited to situations where less invasive methods fail, embryo manipulation minimised, and single embryo transfer preferred because multiple gestation is the dominant driver of risk.",
+      "front": "How do fresh and frozen embryo transfer compare for preterm birth risk, and what limits ART risk?",
+      "id": "pg34-xf07",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Preterm birth is more frequent with pregestational than gestational diabetes, although gestational diabetes still raises preterm birth in singleton and twin pregnancies. Preconception care in diabetes may reduce preterm delivery by 15%, through glucose optimisation before conception.",
+      "front": "How do pregestational and gestational diabetes compare for preterm birth, and what can preconception care achieve?",
+      "id": "pg34-xf08",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Iron deficiency and anemia carry a relative risk of 1.56 for preterm birth, rising to 1.65 in early pregnancy, with an adjusted odds ratio of 2.69 in a case-control study. It is a treatable risk factor, so screening and iron are core preconception interventions.",
+      "front": "What is the association between iron deficiency or anemia and preterm birth?",
+      "id": "pg34-xf09",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Any exercise during pregnancy has a hazard ratio of 0.82 for preterm birth in a Danish cohort, with no dose-response found. Exercise appears protective through metabolic and vascular pathways and should be encouraged alongside healthy diet and weight optimisation.",
+      "front": "What does the evidence say about exercise and preterm birth?",
+      "id": "pg34-xf10",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Hepatitis B increases preterm birth risk by 16%, rising to 21% if both HBsAg and HBeAg are positive. Preconception care includes screening and immunisation of non-immune women, since hepatitis B immunisation is a listed evidence-based intervention.",
+      "front": "By how much does hepatitis B increase preterm birth risk, and what is the preconception action?",
+      "id": "pg34-xf11",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Infection activates pattern-recognition receptors and releases pro-inflammatory cytokines and prostaglandins, driving cervical ripening, membrane remodelling, ruptured membranes and myometrial contraction. Ureaplasma and oral pathogens are specifically linked to chorioamnionitis.",
+      "front": "How does ascending genital tract infection lead to preterm birth?",
+      "id": "pg34-xf12",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Preeclampsia, chronic hypertension, lupus, renal disease, smoking, cocaine and obesity impair spiral artery remodelling and placental perfusion, causing fetal growth restriction, placental abruption and indicated or spontaneous preterm birth. Early preeclampsia is a main cause of iatrogenic preterm birth.",
+      "front": "How does uteroplacental insufficiency cause preterm birth?",
+      "id": "pg34-xf13",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Subclinical hypothyroidism, anti-thyroid peroxidase positivity, iron deficiency, unrecognised short cervical length, uterine anomaly on pelvic ultrasound and a short interpregnancy interval may all be silent. Structured enquiry and screening at every reproductive contact therefore matter more than waiting for symptoms.",
+      "front": "Why can preconception risk be entirely asymptomatic, and what examples matter?",
+      "id": "pg34-xf14",
+      "sourceSection": "07"
+    },
+    {
+      "back": "Treat fibroids before pregnancy only if symptomatic, intracavitary, or submucosal with infertility or miscarriage. Avoid unnecessary surgery for asymptomatic fibroids; pelvic ultrasound is used where clinically indicated to identify structural contributors.",
+      "front": "When should fibroids be treated before pregnancy, and when is surgery avoided?",
+      "id": "pg34-xf15",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Maternal age risk is U-shaped, lowest at 30-34 years, with adolescents at higher risk from preeclampsia, PPROM, anemia, sexually transmitted infections and late antenatal care; the youngest teens are at highest risk. Counselling is advised below 19 years and above 35 years.",
+      "id": "pg34-xq01",
+      "options": [
+        "Age risk is lowest in adolescence and rises steadily thereafter",
+        "Adolescents face higher risks of preeclampsia, PPROM, anemia, sexually transmitted infections and late antenatal care",
+        "Only women aged 50 or older need age counselling",
+        "Adolescent risk is explained solely by uterine anomalies"
+      ],
+      "sourceSection": "05",
+      "stem": "An adolescent planning pregnancy asks why her age raises preterm birth risk. Which explanation best fits the guidance?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "An interpregnancy interval under 5 months carries odds ratio 1.82 for preterm birth before 32 weeks and 1.64 before 37 weeks compared with 24-29 months, likely through incomplete nutrient repletion. The 20.6 figure is PPROM recurrence and 2.71 follows caesarean at full dilatation.",
+      "id": "pg34-xq02",
+      "options": [
+        "No excess risk if she takes folic acid",
+        "Odds ratio 20.6 for preterm delivery",
+        "Odds ratio 1.82 before 32 weeks and 1.64 before 37 weeks versus 24-29 months",
+        "Relative risk 2.71 for second-trimester loss"
+      ],
+      "sourceSection": "05",
+      "stem": "A woman conceives less than 5 months after her last birth. What preterm birth risk does this interval carry?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Uterine anomalies are evaluated with 3D ultrasound or MRI; hysteroscopic metroplasty is described for a septate uterus, with cervical length monitoring and progesterone or cerclage as indicated. Double embryo transfer and omega-3 do not treat the anomaly.",
+      "id": "pg34-xq03",
+      "options": [
+        "No imaging or follow-up is needed",
+        "Recommend double embryo transfer to overcome the anomaly",
+        "Start omega-3 supplementation as definitive treatment",
+        "Evaluate with 3D ultrasound or MRI and consider hysteroscopic metroplasty, with cervical length monitoring"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman planning pregnancy is found to have a septate uterus. What management does the guidance describe?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Cone length predicts preterm birth after cervical surgery, and part of the risk comes from the underlying dysplasia itself. Obtain the procedure and cone-length history, assess cervical length early and mid-pregnancy, consider progesterone or cerclage, and refer to maternal-fetal medicine for significant excision.",
+      "id": "pg34-xq04",
+      "options": [
+        "Cone length, with early and mid-pregnancy transvaginal cervical length assessment",
+        "Her blood group, with no cervical surveillance",
+        "Her partner age only, with reassurance",
+        "Avoiding all future cervical screening"
+      ],
+      "sourceSection": "05",
+      "stem": "A woman who had cervical excision surgery plans pregnancy. Which detail and plan are most important?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Current guidance endorses assessing carbohydrate intolerance where there is a family history of diabetes, using fasting glucose and/or HbA1c. Routine thrombophilia testing is not recommended, and preconception interventions cannot simply be deferred to antenatal booking.",
+      "id": "pg34-xq05",
+      "options": [
+        "Order broad thrombophilia testing",
+        "Start levothyroxine without thyroid testing",
+        "Assess carbohydrate intolerance with glucose or HbA1c testing",
+        "Defer all testing until antenatal booking"
+      ],
+      "sourceSection": "08",
+      "stem": "A woman planning pregnancy has a strong family history of diabetes. What assessment is specifically endorsed?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Overt and subclinical hypothyroidism, isolated hypothyroxinaemia and anti-thyroid peroxidase antibodies all raise preterm birth risk. Treatment may help antibody-positive women, but universal levothyroxine is not yet supported, so testing and targeted treatment are the approach.",
+      "id": "pg34-xq06",
+      "options": [
+        "Treatment may help antibody-positive women, but universal levothyroxine is not yet supported",
+        "Universal levothyroxine is firmly supported for all such women",
+        "Thyroid dysfunction has no link to preterm birth",
+        "Only overt hyperthyroidism raises preterm birth risk"
+      ],
+      "sourceSection": "05",
+      "stem": "A woman planning pregnancy has subclinical hypothyroidism with anti-thyroid peroxidase antibodies. Which statement is correct?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Heavy smoking of at least 10 cigarettes daily has adjusted odds ratio 1.39 for preterm birth before 32 weeks through impaired placental function and oxygenation, and stopping reduces risk towards baseline. The 0.82 hazard ratio relates to exercise, not smoking.",
+      "id": "pg34-xq07",
+      "options": [
+        "No risk until she reaches 37 weeks",
+        "Hazard ratio 0.82, so smoking is protective",
+        "Risk is removed by omega-3 supplementation",
+        "Adjusted odds ratio 1.39 before 32 weeks; cessation reduces risk towards baseline"
+      ],
+      "sourceSection": "05",
+      "stem": "A woman who smokes heavily, at least 10 cigarettes daily, plans pregnancy. What is her preterm birth risk and advice?"
+    },
+    {
+      "answerIndex": 1,
+      "explanation": "Trichomonas vaginalis causes low birth weight, preterm birth and premature rupture of membranes, with bacterial vaginosis co-infection in 40-60%, and is easy to diagnose and treat. The other infections act through different routes and are not described this way.",
+      "id": "pg34-xq08",
+      "options": [
+        "Cytomegalovirus",
+        "Trichomonas vaginalis",
+        "Toxoplasmosis",
+        "Malaria"
+      ],
+      "sourceSection": "05",
+      "stem": "Which infection is described as easy to diagnose and treat, with bacterial vaginosis co-infection in 40-60%?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "Toxoplasmosis seroconversion before 20 weeks has odds ratio 4.71 for preterm birth, so serology is based on local prevalence with risk-mitigation counselling. The other thresholds define extremely preterm, early preterm and preterm birth itself.",
+      "id": "pg34-xq09",
+      "options": [
+        "Before 20 weeks",
+        "Before 28 weeks",
+        "Before 32 weeks",
+        "Before 37 weeks"
+      ],
+      "sourceSection": "05",
+      "stem": "Toxoplasmosis seroconversion before which gestation carries an odds ratio of 4.71 for preterm birth?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Homelessness is associated with extreme preterm birth before 28 weeks at 34.3 versus 10.8 per 1000, adjusted odds ratio 2.76, through stress pathways and barriers to care. Housing should be asked about safely with referral to support services.",
+      "id": "pg34-xq10",
+      "options": [
+        "One in 10 babies, with no excess risk",
+        "Odds ratio 20.6 for birth before 28 weeks",
+        "Relative risk 1.61 for birth before 37 weeks",
+        "34.3 versus 10.8 per 1000 for birth before 28 weeks, adjusted odds ratio 2.76"
+      ],
+      "sourceSection": "05",
+      "stem": "A homeless woman planning pregnancy asks about extreme preterm birth risk. Which figures apply?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Isotretinoin is highly teratogenic, so effective contraception during treatment is essential and conception must be planned around stopping it with specialist advice. Folic acid prevents neural tube defects but does not neutralise isotretinoin teratogenicity.",
+      "id": "pg34-xq11",
+      "options": [
+        "Continue isotretinoin through conception",
+        "Effective contraception during treatment because isotretinoin is highly teratogenic",
+        "Replace isotretinoin with folic acid alone",
+        "Stop contraception immediately and conceive"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman taking isotretinoin wishes to conceive. What does the evidence-based intervention table advise?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "A low-phenylalanine diet is the listed intervention for phenylketonuria and prevents maternal PKU embryopathy. Immunisation, embryo transfer choices and weight loss address other risk factors in the same table, not phenylketonuria.",
+      "id": "pg34-xq12",
+      "options": [
+        "Hepatitis B immunisation",
+        "Single embryo transfer",
+        "Low-phenylalanine diet",
+        "Weight loss alone"
+      ],
+      "sourceSection": "10",
+      "stem": "What preconception intervention prevents maternal phenylketonuria embryopathy?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Fibroids are treated before pregnancy only if symptomatic, intracavitary, or submucosal with infertility or miscarriage; unnecessary surgery for asymptomatic fibroids is avoided. The 18-24 month interval is the recommended interpregnancy interval, not a fibroid rule.",
+      "id": "pg34-xq13",
+      "options": [
+        "Avoid unnecessary surgery for asymptomatic fibroids",
+        "Routine myomectomy before conception",
+        "Delay pregnancy for 18-24 months because of the fibroid",
+        "Start progesterone to shrink the fibroid"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman planning pregnancy has an asymptomatic fibroid that is not intracavitary. What is advised?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "HIV carries 3-4 times preterm birth risk, and timely treatment reduces vertical transmission and improves maternal health. Protease-inhibitor antiretroviral therapy remains controversial for preterm birth and vaginal progesterone is still under study, not proven.",
+      "id": "pg34-xq14",
+      "options": [
+        "HIV has no association with preterm birth",
+        "Vaginal progesterone is proven treatment for HIV-related preterm birth",
+        "Protease-inhibitor therapy is settled as harmless for preterm birth",
+        "HIV carries 3-4 times preterm birth risk and timely treatment is a core intervention"
+      ],
+      "sourceSection": "05",
+      "stem": "Which statement about HIV and preterm birth is correct?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Ordering broad thrombophilia testing in recurrent pregnancy loss is a diagnostic pitfall; routine thrombophilia testing is not recommended. Assessment should instead cover obstetric, medical, lifestyle, infection, mental health and social domains with targeted confirmatory tests.",
+      "id": "pg34-xq15",
+      "options": [
+        "Broad thrombophilia testing is routinely recommended",
+        "Routine thrombophilia testing is not recommended",
+        "Thrombophilia testing replaces genetic counselling",
+        "Testing should be repeated at every contact"
+      ],
+      "sourceSection": "08",
+      "stem": "A woman with recurrent pregnancy loss requests broad thrombophilia testing before conception. What does the guidance state?"
+    }
+  ],
+  "module": "34"
+}

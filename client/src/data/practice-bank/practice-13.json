@@ -1,0 +1,302 @@
+{
+  "module": "13",
+  "flashcards": [
+    {
+      "id": "pg13-xf01",
+      "front": "What departures move a cyst out of the strict simple category?",
+      "back": "Simple requires unilateral, unilocular, thin smooth wall, anechoic contents, no solid or papillary component and no suspicious ascites or metastases. Any departure, such as multilocularity, bilaterality or interval growth, makes it complex or suspicious.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg13-xf02",
+      "front": "Why should a new postmenopausal adnexal mass not be called functional?",
+      "back": "Functional cysts are physiological ovulatory or luteal cysts. After menopause follicular activity ceases, so a new or persistent mass deserves careful assessment until proven otherwise rather than assumption of a functional cyst.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg13-xf03",
+      "front": "Why does risk-reducing surgery in BRCA carriers address tubes as well as ovaries?",
+      "back": "Many epithelial ovarian cancers are thought to arise from the distal fallopian tube fimbria rather than the ovarian surface alone. BRCA1 and BRCA2 loss impairs homologous-recombination repair, causing genomic instability in tubal and ovarian epithelium.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg13-xf04",
+      "front": "Which cancers cluster in Lynch syndrome besides ovarian cancer?",
+      "back": "Lynch syndrome from mismatch-repair deficiency is associated with colorectal, endometrial, gastric, small bowel, urinary tract, hepatobiliary and selected skin cancers, so multiple relatives with colorectal or endometrial cancers across generations should prompt referral.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg13-xf05",
+      "front": "What is the Goff symptom index persistence threshold and its role?",
+      "back": "Persistent abdominal or pelvic pain, urinary urgency or frequency, increased abdominal size or bloating, and early satiety occurring more than 12 days per month within the last year warrant evaluation. It prompts assessment; it is not a diagnostic test.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg13-xf06",
+      "front": "Describe the stepwise TVUS assessment of a postmenopausal cyst.",
+      "back": "Assess laterality, locularity, wall, contents, then papillary projections and solid areas measuring the largest solid component, then look beyond the ovary for ascites, peritoneal nodules and deposits, before classifying simple or complex.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg13-xf07",
+      "front": "What are the roles of MRI and CT in postmenopausal cyst assessment?",
+      "back": "TVUS is first-line. MRI is second-line problem-solving when ultrasound is inconclusive or anatomy difficult, not routine for simple cysts. CT abdomen and pelvis is for suspected malignancy staging, specifically when RMI I is 200 or more.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg13-xf08",
+      "front": "What caveats limit HE4 as a routine primary marker?",
+      "back": "HE4 may be elevated in epithelial ovarian cancer and is used in ROMA in some settings, but it is not cancer-specific, renal impairment and age influence it, and RCOG does not recommend it as a routine primary marker for all postmenopausal cysts.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg13-xf09",
+      "front": "How should a variant of uncertain significance be handled?",
+      "back": "A VUS is not equivalent to a pathogenic variant and should not drive risk-reducing surgery by itself or reassure relatives that they are unaffected. Genetic counselling must explain positive, negative and uncertain results.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg13-xf10",
+      "front": "How is a negative predictive test in an unaffected relative interpreted?",
+      "back": "Only in light of whether the familial pathogenic variant is known and whether the correct test was performed, after genetic counselling. A negative result without that context should not be interpreted as excluding hereditary risk.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg13-xf11",
+      "front": "Why is salpingo-oophorectomy commonly considered at oophorectomy after menopause?",
+      "back": "Because the fallopian tube is a site of origin for some serous carcinomas. Bilateral salpingo-oophorectomy may also be discussed for hereditary risk or contralateral disease, within specialist advice and patient preference.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg13-xf12",
+      "front": "How does ovarian torsion present and what does it demand?",
+      "back": "Sudden severe pelvic pain with nausea or vomiting suggests torsion, ruptured haemorrhagic cyst or other surgical emergency. It requires urgent surgical assessment rather than assumption of simple cyst pain.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg13-xf13",
+      "front": "How can a gastrointestinal primary mimic ovarian cancer?",
+      "back": "Metastasis to the ovaries can produce a complex or bilateral mass with ascites and elevated markers. Bowel symptoms, iron deficiency, weight loss and raised CEA or CA19-9 should prompt gastrointestinal imaging, endoscopy when indicated and histology.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg13-xf14",
+      "front": "What does a CA-125 to CEA ratio greater than 25 to 1 actually tell you?",
+      "back": "It is described as favouring an ovarian primary over a gastrointestinal primary, but it does not exclude a gastrointestinal primary and must not be used alone or replace imaging, endoscopy when indicated, or histopathology.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg13-xf15",
+      "front": "Which family-history patterns prompt genetics referral?",
+      "back": "Two or more related relatives with ovarian cancer, one person with both breast and ovarian cancer, ovarian cancer with young-onset breast cancer in a relative, or multiple colorectal and endometrial cancers suggesting Lynch syndrome, from either parental side.",
+      "sourceSection": "05"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg13-xq01",
+      "stem": "A postmenopausal woman has a small multilocular cyst with a papillary projection and normal CA-125. What is correct?",
+      "options": [
+        "Reassure because it is small and CA-125 is normal",
+        "Apply the no-follow-up rule for simple cysts",
+        "Specialist assessment; complexity overrides size and normal CA-125",
+        "Aspirate and accept benign cytology as definitive"
+      ],
+      "answerIndex": 2,
+      "explanation": "A small complex lesion with papillary components is more concerning than a larger simple cyst, and normal CA-125 does not exclude cancer. The size pathway applies only to asymptomatic simple cysts, and aspiration is not definitive.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg13-xq02",
+      "stem": "At an RMI I threshold of 200, what performance does RCOG report?",
+      "options": [
+        "Sensitivity and specificity both complete",
+        "No false negatives occur",
+        "Performance is identical at 250",
+        "Sensitivity around 78 percent and specificity around 87 percent"
+      ],
+      "answerIndex": 3,
+      "explanation": "At 200, RCOG reports sensitivity around 78 percent and specificity around 87 percent. Using 250 lowers sensitivity and raises specificity, and below threshold is lower risk, not zero risk.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg13-xq03",
+      "stem": "A centre uses an RMI I threshold of 250 instead of 200. What is the trade-off?",
+      "options": [
+        "Higher sensitivity, lower specificity",
+        "Lower sensitivity, higher specificity",
+        "No change in either",
+        "Cancer is diagnosed histologically"
+      ],
+      "answerIndex": 1,
+      "explanation": "Some centres use 250, which lowers sensitivity and raises specificity compared with the RCOG-recommended 200. RMI I remains a triage tool, never a histological diagnosis.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg13-xq04",
+      "stem": "A woman has persistent bloating and early satiety more than 12 days per month for a year with a simple-looking cyst. What next?",
+      "options": [
+        "Evaluation is warranted; symptoms override the size pathway",
+        "Discharge because morphology is simple",
+        "Repeat aspiration",
+        "Ignore symptoms if CA-125 is normal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Goff-index symptoms more than 12 days per month within the last year are persistent and warrant evaluation. Symptomatic cysts require assessment regardless of size or simple appearance.",
+      "sourceSection": "07",
+      "caseBased": true
+    },
+    {
+      "id": "pg13-xq05",
+      "stem": "Which marker pattern should prompt a gastrointestinal source search?",
+      "options": [
+        "Raised CEA with bowel symptoms, iron deficiency and weight loss",
+        "Normal CA-125 alone",
+        "HE4 measured routinely",
+        "A CA-125 to CEA ratio used alone"
+      ],
+      "answerIndex": 0,
+      "explanation": "Raised CEA or CA19-9 with bowel symptoms, iron deficiency and weight loss should prompt consideration of a gastrointestinal primary, with imaging, endoscopy when warranted and histology. The ratio alone never excludes a gastrointestinal primary.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg13-xq06",
+      "stem": "A genetic report shows a variant of uncertain significance. What should it drive?",
+      "options": [
+        "Immediate risk-reducing surgery",
+        "Reassurance of all relatives",
+        "Genetic counselling; it is not a pathogenic variant",
+        "Discharge from follow-up"
+      ],
+      "answerIndex": 2,
+      "explanation": "A VUS is not equivalent to a pathogenic variant and should not alone justify risk-reducing surgery or reassure relatives. Counselling explains uncertain results and implications for the family.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg13-xq07",
+      "stem": "An unaffected relative tests negative, but the familial variant is unknown. What is correct?",
+      "options": [
+        "Hereditary risk is excluded",
+        "The result needs interpretation knowing whether the familial variant and correct test were used",
+        "Risk-reducing surgery is mandatory",
+        "No counselling was needed"
+      ],
+      "answerIndex": 1,
+      "explanation": "Predictive testing follows counselling, and a negative result in an unaffected relative must be interpreted by whether the familial variant is known and the correct test performed.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg13-xq08",
+      "stem": "Sudden severe pelvic pain with vomiting occurs in a woman with a known cyst. What must be excluded urgently?",
+      "options": [
+        "Ovarian torsion or rupture",
+        "Simple cyst pain by assumption",
+        "Functional cyst resolution",
+        "Lynch syndrome"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sudden severe pain with nausea or vomiting requires exclusion of torsion, ruptured haemorrhagic cyst and other surgical emergencies with urgent assessment, not assumption of simple cyst pain.",
+      "sourceSection": "07",
+      "caseBased": true
+    },
+    {
+      "id": "pg13-xq09",
+      "stem": "Why is CT not the first test for a simple postmenopausal cyst?",
+      "options": [
+        "CT gives histology",
+        "TVUS is first-line; CT is for suspected malignancy staging",
+        "CT cannot image the pelvis",
+        "MRI is mandatory for every simple cyst"
+      ],
+      "answerIndex": 1,
+      "explanation": "TVUS is the single most effective first-line test with high-resolution detail and no ionising radiation. CT is for staging when malignancy is suspected or RMI I is 200 or more; MRI is second-line problem-solving.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg13-xq10",
+      "stem": "A cyst under observation enlarges and changes morphology. What should happen?",
+      "options": [
+        "Continue reassurance on the size pathway",
+        "Aspirate routinely",
+        "Reassess and move to specialist or surgical evaluation",
+        "Discharge after one year regardless"
+      ],
+      "answerIndex": 2,
+      "explanation": "Interval growth or changing morphology warrants reassessment rather than continued reassurance, and enlarging, symptomatic or morphologically changed cysts move to specialist or surgical evaluation.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg13-xq11",
+      "stem": "Which statement about HE4 under RCOG guidance is correct?",
+      "options": [
+        "It is routine first-line for every cyst",
+        "It is cancer-specific",
+        "Renal impairment does not affect it",
+        "It is not recommended as a routine primary marker for all cysts"
+      ],
+      "answerIndex": 3,
+      "explanation": "HE4 is not cancer-specific, is influenced by renal impairment and age, and RCOG recommends CA-125 as the only routine primary marker to allow RMI calculation; other markers are selective.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg13-xq12",
+      "stem": "Family history is taken only from the maternal side. What is wrong?",
+      "options": [
+        "Paternal relatives also matter for BRCA and Lynch patterns",
+        "Family history is irrelevant after menopause",
+        "Only breast cancer history counts",
+        "Genetics referral is never indicated"
+      ],
+      "answerIndex": 0,
+      "explanation": "Family history must cover both maternal and paternal sides, because hereditary breast, ovarian, colorectal and endometrial patterns can be inherited through either parent and prompt genetic referral.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg13-xq13",
+      "stem": "A solid component under 7 mm is seen in an adnexal mass. What is the nuance?",
+      "options": [
+        "It proves malignancy",
+        "It can be a benign IOTA feature, but overall pattern and vascularity still matter",
+        "It makes the cyst simple by definition",
+        "It removes the need for expert assessment"
+      ],
+      "answerIndex": 1,
+      "explanation": "A solid component under 7 mm can be a benign IOTA feature, yet the overall pattern and vascularity still matter, and any solid or papillary component takes the cyst out of the strict simple category.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg13-xq14",
+      "stem": "What must histopathology provide that imaging and markers cannot?",
+      "options": [
+        "RMI calculation",
+        "Symptom assessment",
+        "Definitive diagnosis of malignancy and subtype",
+        "Menopausal status"
+      ],
+      "answerIndex": 2,
+      "explanation": "Histopathology is required to confirm malignancy and subtype; imaging and biomarkers are triage tools only, and aspiration cytology has limited sensitivity and can miss malignancy.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg13-xq15",
+      "stem": "A symptomatic benign-appearing cyst causes urinary frequency and pressure. What may be appropriate?",
+      "options": [
+        "Symptoms never justify surgery",
+        "Aspiration is definitive",
+        "Discharge because RMI is low",
+        "Surgery may be warranted even when malignancy risk is low"
+      ],
+      "answerIndex": 3,
+      "explanation": "Surgical fitness and preference influence decisions, and a symptomatic benign cyst may warrant surgery even when malignancy risk is low. A low RMI does not overrule symptoms or suspicious morphology.",
+      "sourceSection": "10",
+      "caseBased": true
+    }
+  ]
+}

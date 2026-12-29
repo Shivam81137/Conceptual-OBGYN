@@ -1,0 +1,301 @@
+{
+  "flashcards": [
+    {
+      "back": "Obesity with peripheral aromatase conversion, chronic anovulation, early menarche, late menopause, nulliparity, oestrogen-secreting ovarian tumours and unopposed HRT. Tamoxifen adds about a 2-3x relative risk through partial endometrial agonism.",
+      "front": "Which exposures drive unopposed-oestrogen endometrial cancer risk?",
+      "id": "pg04-xf01",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Pregnancy and multiparity, combined oral contraceptives, breastfeeding and healthy body weight are protective. Smoking shows an inverse association in the notes but must never be recommended as prevention.",
+      "front": "Which factors are protectively associated with endometrial cancer, and what is the smoking trap?",
+      "id": "pg04-xf02",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Direct extension to myometrium, serosa, cervix and adnexa; lymphatic spread to pelvic and para-aortic nodes; trans-tubal peritoneal dissemination in aggressive histotypes; and haematogenous spread, where lungs are commonest, then liver, brain and bone.",
+      "front": "List the routes of spread of endometrial carcinoma and the commonest distant site.",
+      "id": "pg04-xf03",
+      "sourceSection": "06"
+    },
+    {
+      "back": "A serous component may behave aggressively even alongside an endometrioid component, so the worst component is never overlooked when judging behaviour and adjuvant need.",
+      "front": "What is the highest-risk component rule in a mixed endometrial tumour?",
+      "id": "pg04-xf04",
+      "sourceSection": "06"
+    },
+    {
+      "back": "No. Malignant washings are reported and interpreted with the whole pathological picture, but positive peritoneal cytology does not independently upstage disease in FIGO 2009 or FIGO 2023.",
+      "front": "Does positive peritoneal cytology upstage endometrial cancer?",
+      "id": "pg04-xf05",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Only cervical stromal invasion defines cervical spread, FIGO IIA in 2023 for low-grade endometrioid tumours. Glandular involvement alone is not stromal invasion and does not make stage II disease.",
+      "front": "Glandular involvement of the cervix versus cervical stromal invasion: which defines spread?",
+      "id": "pg04-xf06",
+      "sourceSection": "08"
+    },
+    {
+      "back": "CA-125 is not a diagnostic substitute for histology and no routine serum tumour marker confirms or excludes endometrial carcinoma. Diagnosis requires endometrial tissue; molecular tests are prognostic and predictive, not screening tests.",
+      "front": "Why is CA-125 not used to diagnose or exclude endometrial carcinoma?",
+      "id": "pg04-xf07",
+      "sourceSection": "08"
+    },
+    {
+      "back": "It samples diffuse pathology well but may miss focal polyps or focal carcinoma, and inadequate samples occur especially with atrophy or cervical stenosis, with inadequate or failure rates up to 42% in some settings.",
+      "front": "What are the main limitations of Pipelle office sampling?",
+      "id": "pg04-xf08",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Stage IIB. FIGO 2023 upstages low-grade endometrioid carcinoma with substantial LVSI, defined as at least 5 vessels or spaces, into stage II even without cervical stromal invasion.",
+      "front": "What FIGO 2023 stage is a low-grade endometrioid tumour with substantial LVSI but no cervical invasion?",
+      "id": "pg04-xf09",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Stage IVB is peritoneal metastasis beyond the pelvis, whereas stage IVC is distant metastasis. Stage IVA remains bladder or intestinal mucosal invasion, separating pelvic peritoneal spread in IIIB2 from extrapelvic disease.",
+      "front": "How do FIGO 2023 stages IVB and IVC differ?",
+      "id": "pg04-xf10",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Low risk is under 8%, intermediate 8-14%, high-intermediate 15-24% and high risk 25% or more. Detailed allocation still uses the full ESGO matrix of stage, histology, LVSI and molecular class.",
+      "front": "What five-year recurrence-risk shorthand accompanies the ESGO risk groups?",
+      "id": "pg04-xf11",
+      "sourceSection": "08"
+    },
+    {
+      "back": "EBRT lowers locoregional recurrence, including in high-intermediate subsets, but gives no clear overall-survival benefit in the studied early-stage populations. Automatic EBRT for every low-risk patient is therefore avoided.",
+      "front": "What did PORTEC-1 and GOG-99 together establish about pelvic EBRT in early disease?",
+      "id": "pg04-xf12",
+      "sourceSection": "10"
+    },
+    {
+      "back": "In high-risk stage I or II disease, pelvic radiotherapy gave better pelvic and para-aortic nodal control than vaginal brachytherapy plus 3 cycles of carboplatin and paclitaxel, with no relapse-free or overall-survival gain and more acute toxicity from chemotherapy.",
+      "front": "What did GOG-249 show for vaginal brachytherapy plus chemotherapy versus pelvic radiotherapy?",
+      "id": "pg04-xf13",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Test HER2 in advanced or recurrent p53abn, serous or carcinosarcoma disease. If HER2-positive, trastuzumab with carboplatin and paclitaxel may be considered; trastuzumab is not for all endometrioid cancers regardless of HER2 status.",
+      "front": "When does HER2 testing matter in endometrial carcinoma, and what treatment follows?",
+      "id": "pg04-xf14",
+      "sourceSection": "10"
+    },
+    {
+      "back": "It has no established survival benefit in early-stage disease and adds morbidity. Sentinel-node mapping with ultrastaging is used instead, with side-specific lymphadenectomy only after mapping failure and removal of suspicious nodes.",
+      "front": "Why is routine systematic lymphadenectomy not part of early-stage surgery?",
+      "id": "pg04-xf15",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Obesity, chronic anovulation and nulliparity all increase unopposed oestrogen exposure, the classic Type I pathway with PTEN and PI3K alterations. Histology is still mandatory to confirm carcinoma.",
+      "id": "pg04-xq01",
+      "options": [
+        "Unopposed oestrogen exposure, including peripheral aromatisation in obesity",
+        "Progesterone excess",
+        "HPV-driven transformation",
+        "Androgen deprivation"
+      ],
+      "sourceSection": "05",
+      "stem": "A woman with obesity, chronic anovulation and nulliparity develops postmenopausal bleeding. Which mechanism links her profile to endometrial cancer?"
+    },
+    {
+      "answerIndex": 1,
+      "explanation": "Pregnancy, combined oral contraceptives, breastfeeding and healthy weight are protective. The inverse smoking association must never be turned into prevention advice, and unopposed HRT is a risk factor.",
+      "id": "pg04-xq02",
+      "options": [
+        "Smoking should be recommended for prevention",
+        "Multiparity, combined oral contraceptives, breastfeeding and healthy weight are protectively associated; smoking must never be recommended",
+        "Nulliparity is protective",
+        "Unopposed HRT is protective"
+      ],
+      "sourceSection": "05",
+      "stem": "Which counselling about protective factors is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "Lungs are the commonest extra-pelvic haematogenous site, followed by liver, brain and bone. Pelvic and para-aortic nodes are the lymphatic route and peritoneal spread is trans-tubal.",
+      "id": "pg04-xq03",
+      "options": [
+        "Bone",
+        "Brain",
+        "Lungs, followed by liver, brain and bone",
+        "Skin"
+      ],
+      "sourceSection": "06",
+      "stem": "Haematogenous metastasis from endometrial carcinoma most commonly involves which site?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "The highest-risk component rule means a serous component is never overlooked, even beside endometrioid carcinoma, because it can drive aggressive behaviour and adjuvant decisions.",
+      "id": "pg04-xq04",
+      "options": [
+        "Classify by the endometrioid component only",
+        "Treat as hyperplasia",
+        "Ignore it if it is the smaller component",
+        "Apply the highest-risk component rule, as serous disease may behave aggressively alongside endometrioid tumour"
+      ],
+      "sourceSection": "06",
+      "stem": "Pathology shows mixed endometrioid and serous carcinoma. How should the serous component be handled?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Positive peritoneal cytology is documented and weighed with the whole picture but does not independently upstage endometrial cancer under either FIGO system.",
+      "id": "pg04-xq05",
+      "options": [
+        "Cytology is reported but does not independently upstage in FIGO 2009 or 2023",
+        "It converts the tumour to stage II",
+        "It mandates chemotherapy in all cases",
+        "Automatic stage IV disease"
+      ],
+      "sourceSection": "08",
+      "stem": "Peritoneal washings are positive in an otherwise uterus-confined tumour. What is the staging effect?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Only cervical stromal invasion defines cervical spread, FIGO 2023 IIA for low-grade endometrioid tumours. Glandular involvement alone does not upstage to stage II.",
+      "id": "pg04-xq06",
+      "options": [
+        "This is cervical stromal spread",
+        "Glandular involvement alone is not stromal invasion and does not define stage II spread",
+        "It is stage IVA disease",
+        "It proves a cervical primary"
+      ],
+      "sourceSection": "08",
+      "stem": "Tumour involves cervical glands without stromal invasion. Which statement is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "The cited figures are sensitivity 96.2%, NPV 99.3% and specificity 51.5%. TVS is triage, not histology, so persistent bleeding still needs tissue assessment despite a thin stripe.",
+      "id": "pg04-xq07",
+      "options": [
+        "Perfect sensitivity and specificity",
+        "Negative predictive value below 50%",
+        "Sensitivity 96.2%, negative predictive value 99.3%, specificity 51.5%",
+        "Sensitivity 51.5% and specificity 96.2%"
+      ],
+      "sourceSection": "08",
+      "stem": "At the 5-mm TVS threshold in postmenopausal bleeding, which performance figures are quoted?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Blind sampling can miss focal polyps or carcinoma and inadequate samples are common with atrophy or stenosis. Hysteroscopy-directed biopsy is the next step; CA-125 never substitutes for histology.",
+      "id": "pg04-xq08",
+      "options": [
+        "Measure CA-125 instead of histology",
+        "Repeat TVS in a year",
+        "Reassure and discharge",
+        "Proceed to hysteroscopy-directed biopsy, as blind sampling misses focal disease and inadequate rates reach up to 42% in some settings"
+      ],
+      "sourceSection": "08",
+      "stem": "A Pipelle sample is inadequate in a woman with persistent postmenopausal bleeding and a focal lesion on scan. What is correct?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "FIGO 2023 stage IIB is low-grade endometrioid carcinoma with substantial LVSI, at least 5 vessels or spaces. IIA is cervical stromal invasion and IIIC1 requires pelvic nodal metastasis.",
+      "id": "pg04-xq09",
+      "options": [
+        "IIB",
+        "IIIC1",
+        "IA2",
+        "IB"
+      ],
+      "sourceSection": "08",
+      "stem": "Low-grade endometrioid carcinoma has substantial LVSI in at least 5 vessels, without cervical invasion. What is the FIGO 2023 stage?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Stage IVB is peritoneal metastasis beyond the pelvis and IVC is distant metastasis. IIIB2 is pelvic peritoneal metastasis and IVA is bladder or bowel mucosal invasion.",
+      "id": "pg04-xq10",
+      "options": [
+        "IVA",
+        "IVB",
+        "IVC",
+        "IIIB2"
+      ],
+      "sourceSection": "08",
+      "stem": "Peritoneal metastasis is found beyond the pelvis without distant organ spread. Which FIGO 2023 stage applies?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "The shorthand is low under 8%, intermediate 8-14%, high-intermediate 15-24% and high 25% or more, with final allocation from the full ESGO matrix.",
+      "id": "pg04-xq11",
+      "options": [
+        "Under 8%",
+        "8-14%",
+        "15-24%",
+        "25% or more"
+      ],
+      "sourceSection": "08",
+      "stem": "Which recurrence-risk band corresponds to the ESGO high-intermediate group in the shorthand?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "Both trials show better locoregional control with EBRT but no established overall-survival advantage, so low-risk patients should not receive automatic pelvic EBRT.",
+      "id": "pg04-xq12",
+      "options": [
+        "EBRT has no effect on recurrence",
+        "Observation is superior for high-intermediate risk",
+        "EBRT improves overall survival in all early-stage patients",
+        "EBRT lowers locoregional recurrence without a clear overall-survival benefit in studied early-stage populations"
+      ],
+      "sourceSection": "10",
+      "stem": "Which conclusion best summarises PORTEC-1 and GOG-99?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "Pelvic radiotherapy gave better pelvic and para-aortic nodal control; the brachytherapy plus chemotherapy arm had no relapse-free or overall-survival improvement and more acute toxicity.",
+      "id": "pg04-xq13",
+      "options": [
+        "Worse pelvic and para-aortic nodal control, no survival gain and more acute toxicity",
+        "Identical toxicity and control",
+        "It replaced surgery",
+        "Better nodal control and survival"
+      ],
+      "sourceSection": "10",
+      "stem": "In GOG-249, how did vaginal brachytherapy plus 3 cycles of carboplatin and paclitaxel compare with pelvic radiotherapy?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "HER2 testing in advanced or recurrent p53abn, serous or carcinosarcoma disease can identify patients for trastuzumab plus carboplatin and paclitaxel. It requires HER2-positive disease in an appropriate setting.",
+      "id": "pg04-xq14",
+      "options": [
+        "No systemic therapy is possible",
+        "Trastuzumab with carboplatin and paclitaxel",
+        "Trastuzumab for every endometrial cancer regardless of HER2",
+        "Endocrine therapy alone in all cases"
+      ],
+      "sourceSection": "10",
+      "stem": "Advanced serous carcinoma is HER2-positive. Which systemic option may be considered?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Failed mapping prompts side-specific lymphadenectomy according to risk, with removal of suspicious nodes. Routine systematic lymphadenectomy has no established survival benefit in early-stage disease and adds morbidity.",
+      "id": "pg04-xq15",
+      "options": [
+        "Give pelvic EBRT to all such patients",
+        "Perform routine systematic lymphadenectomy in every patient",
+        "Consider side-specific lymphadenectomy according to risk and remove suspicious nodes",
+        "Abandon nodal assessment entirely"
+      ],
+      "sourceSection": "10",
+      "stem": "Sentinel-node mapping fails on one side during staging of presumed uterus-confined disease. What is correct?"
+    }
+  ],
+  "module": "04"
+}

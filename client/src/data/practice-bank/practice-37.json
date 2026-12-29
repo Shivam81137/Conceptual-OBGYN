@@ -1,0 +1,301 @@
+{
+  "flashcards": [
+    {
+      "back": "A fetus can be assessed only indirectly, through maternal perception of fetal movements, fetal heart rate patterns and sonography. The task is to distinguish fetuses that are well from those in gradual decline before asphyxia or stillbirth occurs.",
+      "front": "Why is antenatal fetal assessment described as indirect, and what three routes are used?",
+      "id": "pg37-xf01",
+      "sourceSection": "01"
+    },
+    {
+      "back": "Pregnant individuals with or without maternal, fetal or pregnancy-associated risk factors. Options range from basic to advanced testing according to risk, balancing benefit against harm, so surveillance is a risk-stratified pathway rather than a routine package for every pregnancy.",
+      "front": "Who is the target population for antenatal fetal health surveillance, and how is testing chosen?",
+      "id": "pg37-xf02",
+      "sourceSection": "01"
+    },
+    {
+      "back": "The evidence search covered Medline, PubMed, Embase and Cochrane to January 2022, and GRADE was used. Statements are graded by strength, strong or conditional, and quality, high, moderate or low; limited high-quality research means recommendations often rely on expert opinion.",
+      "front": "How was the evidence for this guideline gathered and graded?",
+      "id": "pg37-xf03",
+      "sourceSection": "01"
+    },
+    {
+      "back": "Gestational age follows the WHO convention, in which day 0 of week 0 is the first day of the last menstrual period. Using a consistent convention matters when applying thresholds such as movement monitoring from 26 weeks.",
+      "front": "How is gestational age counted in this guideline?",
+      "id": "pg37-xf04",
+      "sourceSection": "01"
+    },
+    {
+      "back": "The biophysical profile includes a non-stress test plus sonographic components, whereas the modified biophysical profile uses the non-stress test plus amniotic fluid assessment. Both are non-routine modalities reserved for a clear indication or increased risk of fetal hypoxaemia.",
+      "front": "How do the biophysical profile and modified biophysical profile differ?",
+      "id": "pg37-xf05",
+      "sourceSection": "02"
+    },
+    {
+      "back": "The stillbirth rate of about 7-8 per 1000 pregnancies is a population outcome rate, not the incidence of new fetal compromise or abnormal surveillance over a defined period. The guideline supplies no event rates for reduced movements or abnormal test results.",
+      "front": "Why is the stillbirth rate not an incidence figure for fetal compromise?",
+      "id": "pg37-xf06",
+      "sourceSection": "03"
+    },
+    {
+      "back": "Prior pregnancy factors, fetal factors, maternal factors and familial factors, reviewed and documented at the initial visit and updated throughout pregnancy. Multiple risk factors may coexist, producing a complex estimate of risk that needs an individualised plan.",
+      "front": "What four domains structure perinatal risk-factor review?",
+      "id": "pg37-xf07",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Maternal factors include chronic hypertension, pre-existing or gestational diabetes, renal, autoimmune and thyroid disease, obesity, advanced maternal age and substance use. Fetal factors include growth restriction, multiple gestation, fetal anomaly, reduced movements and abnormal growth or amniotic fluid assessment.",
+      "front": "Give examples of maternal and fetal risk factors that should trigger further assessment.",
+      "id": "pg37-xf08",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Blood flow is redistributed to vital organs, renal perfusion and urine output fall so amniotic fluid may decline, accelerations with movement diminish, variability may fall and biophysical profile components may be lost. If the insult persists, acidaemia progresses toward asphyxia and stillbirth.",
+      "front": "How does developing uteroplacental insufficiency change fetal physiology stepwise?",
+      "id": "pg37-xf09",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Assessment is a single-point measurement, so a normal test does not exclude acute events such as abruption or cord accidents, and an abnormal test does not always mean the fetus is acidotic. Clinical context, serial assessment where indicated and clear escalation are essential.",
+      "front": "Why does a normal surveillance test not exclude an acute fetal event?",
+      "id": "pg37-xf10",
+      "sourceSection": "06"
+    },
+    {
+      "back": "True fetal compromise, physiological fetal sleep cycling, technical factors and the inherent false-positive rate of testing. A low-risk pregnancy tested without indication may yield a false positive, while a single normal test in a high-risk pregnancy may give false reassurance.",
+      "front": "What is the differential diagnosis of an abnormal surveillance finding?",
+      "id": "pg37-xf11",
+      "sourceSection": "07"
+    },
+    {
+      "back": "Basic surveillance is risk-factor review and updating, routine visits with fetal heart tones, uterine size, concerns, plan and discussion, symphysis-fundal height measurement and movement monitoring advice. Advanced surveillance is non-stress test, biophysical profile, amniotic fluid and growth assessment and Doppler for indicated pregnancies.",
+      "front": "What counts as basic versus advanced surveillance in this guideline?",
+      "id": "pg37-xf12",
+      "sourceSection": "08"
+    },
+    {
+      "back": "No laboratory test is specified for fetal well-being, and there is no single confirmatory test for fetal compromise. An abnormal non-routine finding is evaluated with the whole clinical picture and local protocol, using sonographic profile and non-stress testing as part of assessment.",
+      "front": "What laboratory and confirmatory tests does this guideline specify for fetal well-being?",
+      "id": "pg37-xf13",
+      "sourceSection": "09"
+    },
+    {
+      "back": "Reinterpret it in clinical context, avoid reflexive intervention, use shared decision-making and document the rationale. The high false-positive rate can otherwise cause unnecessary intervention, parental anxiety, premature or operative birth and increased resource use.",
+      "front": "How should a suspected false-positive surveillance result be managed?",
+      "id": "pg37-xf14",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Reassure her that routine care and movement awareness are appropriate and non-routine testing is not automatically required. Explain benefits and harms, including the high false-positive rate and single-time-point limitation, and document the discussion and plan of care.",
+      "front": "What should a low-risk patient be counselled about surveillance testing?",
+      "id": "pg37-xf15",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Non-stress test, biophysical profile and Doppler are reserved for a clear indication or finding associated with increased risk of fetal hypoxaemia. Routine testing in low-risk pregnancy risks false positives, anxiety and unnecessary intervention, and no test guarantees well-being.",
+      "id": "pg37-xq01",
+      "options": [
+        "Routine non-stress testing is recommended for all pregnancies",
+        "Non-routine modalities are used only with a clear indication or increased risk of fetal hypoxaemia",
+        "Testing should start from 16-20 weeks in low-risk women",
+        "A normal test guarantees ongoing fetal well-being"
+      ],
+      "sourceSection": "08",
+      "stem": "A low-risk woman with no risk factors requests routine non-stress testing at every visit. What is the guideline position?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Modalities assess the fetus at one time point and may poorly predict ongoing well-being, so new reduced movements need immediate presentation and reassessment regardless of a previous reassuring result or counting technique.",
+      "id": "pg37-xq02",
+      "options": [
+        "Reassure her based on yesterday result and review next week",
+        "Ask her to repeat a counting technique at home first",
+        "Immediate presentation and reassessment, since tests assess a single time point",
+        "Wait until the next day to see if movements recover"
+      ],
+      "sourceSection": "07",
+      "stem": "A woman had a reassuring test yesterday but now reports reduced fetal movements. What should happen?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Loss of variability most often reflects a fetal sleep cycle but may indicate compromise, so the non-stress test must be interpreted by trained staff within the whole clinical picture rather than in isolation.",
+      "id": "pg37-xq03",
+      "options": [
+        "Certain fetal acidaemia requiring immediate delivery",
+        "A laboratory test will confirm fetal compromise",
+        "The result proves the fetus is well for the rest of pregnancy",
+        "A fetal sleep cycle is common; interpret with the whole clinical picture"
+      ],
+      "sourceSection": "06",
+      "stem": "During a non-stress test, variability is reduced but then recovers. What is the most likely explanation and action?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "Basic surveillance includes risk review, fetal heart tones, uterine size, symphysis-fundal height, movement advice from 26 weeks and a documented plan. Doppler and biophysical profiles are non-routine advanced modalities for indicated pregnancies.",
+      "id": "pg37-xq04",
+      "options": [
+        "Symphysis-fundal height measurement and movement monitoring advice",
+        "Doppler studies",
+        "Biophysical profile",
+        "Modified biophysical profile"
+      ],
+      "sourceSection": "08",
+      "stem": "Which assessment belongs to basic routine surveillance rather than advanced testing?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "The amniotic fluid criterion is a single deepest pocket of at least 2 cm x 1 cm on transabdominal sonography. Using amniotic fluid index instead, or the vertical pocket alone without the 1 cm width, does not follow this guideline.",
+      "id": "pg37-xq05",
+      "options": [
+        "Amniotic fluid should never be assessed sonographically",
+        "Only the vertical dimension matters, without width",
+        "The guideline specifies a single deepest pocket of at least 2 cm x 1 cm",
+        "Fluid assessment is a laboratory test"
+      ],
+      "sourceSection": "08",
+      "stem": "A clinician uses amniotic fluid index instead of a single deepest pocket for the biophysical profile fluid component. Why is this a trap here?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "Regular visits include fetal heart tones, uterine size, pregnancy concerns and risk factors, the plan of care and discussion, with risk factors updated throughout pregnancy. Non-routine testing and laboratory fetal tests are not routine components.",
+      "id": "pg37-xq06",
+      "options": [
+        "Fetal heart tones, uterine size, concerns and risk factors, plan of care and discussion",
+        "Routine Doppler and biophysical profile for everyone",
+        "Laboratory testing for fetal well-being",
+        "Only symphysis-fundal height, with no risk review"
+      ],
+      "sourceSection": "08",
+      "stem": "What should regular prenatal visits include under this guideline?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Risk factors across prior pregnancy, fetal, maternal and familial domains are documented at the initial visit and updated, with advice on local resources and transfer of care. Ongoing early identification allows an individualised surveillance plan.",
+      "id": "pg37-xq07",
+      "options": [
+        "Wait for reduced movements before assessing risk",
+        "Start routine testing without documenting risk factors",
+        "Reassure her that prior outcomes do not affect surveillance",
+        "Review and document risk factors at the initial visit, advise on local resources and transfer, and agree an individualised plan"
+      ],
+      "sourceSection": "05",
+      "stem": "A woman with chronic hypertension and a previous growth-restricted baby is newly pregnant. What is the first surveillance step?"
+    },
+    {
+      "answerIndex": 1,
+      "explanation": "Sonography evaluates amniotic fluid, estimated fetal weight, biophysical or modified biophysical profile and Doppler in pregnancies at risk of morbidity, adding behaviour, vascular physiology, fluid and growth information.",
+      "id": "pg37-xq08",
+      "options": [
+        "Only symphysis-fundal height",
+        "Amniotic fluid, estimated fetal weight, biophysical profile and Doppler",
+        "Histopathology and cytology",
+        "Molecular genetic testing"
+      ],
+      "sourceSection": "09",
+      "stem": "Which sonographic assessments does the guideline list for pregnancies at risk of morbidity?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Abnormal findings require escalation according to local protocol, clear communication and documentation using accepted terminology, and shared decision-making about further testing, transfer or delivery. Safety is framed around systems and provider support, not blame alone.",
+      "id": "pg37-xq09",
+      "options": [
+        "Escalate per local protocol, communicate and document clearly, and discuss further testing, transfer or delivery",
+        "File the result without communicating it",
+        "Repeat the same test indefinitely without a plan",
+        "Blame the individual provider rather than reviewing systems"
+      ],
+      "sourceSection": "10",
+      "stem": "An abnormal surveillance finding occurs in a high-risk pregnancy. What is the correct response?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "Surveillance in people with identified risk factors may reduce adverse outcomes, but the high false-positive rate can cause unnecessary intervention, parental anxiety, premature or operative birth and increased resource use, so benefit is balanced against harm.",
+      "id": "pg37-xq10",
+      "options": [
+        "It guarantees prevention of stillbirth without downside",
+        "Harms occur only in high-risk pregnancies",
+        "Benefit is proven for routine testing in every pregnancy",
+        "It may reduce adverse outcomes but false positives can cause anxiety and premature or operative birth"
+      ],
+      "sourceSection": "01",
+      "stem": "Why can surveillance both help and harm in pregnancies with risk factors?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "With uteroplacental insufficiency, blood flow is redistributed to vital organs, renal perfusion and urine output fall, and amniotic fluid volume may decline, while accelerations diminish and variability may fall as compromise progresses.",
+      "id": "pg37-xq11",
+      "options": [
+        "Increased renal perfusion and rising amniotic fluid",
+        "Falling renal perfusion and urine output with declining amniotic fluid",
+        "More frequent accelerations with movement",
+        "Loss of all risk factors"
+      ],
+      "sourceSection": "06",
+      "stem": "A fetus with developing uteroplacental insufficiency is assessed. Which change reflects redistribution of blood flow?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "Trained administration and interpretation of the non-stress test is a strong recommendation with high-quality evidence. By contrast, movement monitoring from 26 weeks is conditional with low-quality evidence, and immediate presentation for reduced movements is strong with low-quality evidence.",
+      "id": "pg37-xq12",
+      "options": [
+        "Conditional, low",
+        "Strong, low",
+        "Strong, high",
+        "Conditional, moderate"
+      ],
+      "sourceSection": "08",
+      "stem": "What grade is given to the recommendation that non-stress testing be done and interpreted by trained professionals?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Local protocols for communicating and documenting fetal-status changes and escalation are recommended, with clear interprofessional communication using accepted, defined terminology and regional protocols for testing, consultation and transfer.",
+      "id": "pg37-xq13",
+      "options": [
+        "Local protocols to communicate and document fetal-status changes and escalation of care",
+        "Routine testing of every low-risk pregnancy",
+        "Abolishing documentation to save time",
+        "Using undefined terminology between professionals"
+      ],
+      "sourceSection": "08",
+      "stem": "A unit wants to improve fetal surveillance safety. Which system measure does the guideline recommend?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "A single reassuring test should not discourage reassessment when concern persists, movements decrease or a new risk factor appears. Reassess and repeat or escalate per local protocol; no laboratory test confirms fetal well-being.",
+      "id": "pg37-xq14",
+      "options": [
+        "Rely on the single normal result and stop surveillance",
+        "Tell the patient surveillance guarantees well-being",
+        "Order a laboratory test for fetal well-being",
+        "Reassess risk and repeat or escalate according to local protocol"
+      ],
+      "sourceSection": "10",
+      "stem": "Concern persists despite a normal surveillance test in a high-risk pregnancy. What should be done?"
+    },
+    {
+      "answerIndex": 1,
+      "explanation": "Evidence on modality, timing, frequency and test effectiveness is limited and recommendations often rely on expert opinion. The stillbirth rate has not significantly declined over 30 years despite widespread surveillance, and false-positive prevalence is not quantified.",
+      "id": "pg37-xq15",
+      "options": [
+        "High-quality evidence defines modality, timing and frequency precisely",
+        "High-quality research on modality, timing, frequency and effectiveness is limited, so recommendations often rely on expert opinion",
+        "Stillbirth has fallen sharply because of surveillance",
+        "False-positive rates are precisely quantified for every modality"
+      ],
+      "sourceSection": "01",
+      "stem": "Which statement best captures the evidence limitation behind this guideline?"
+    }
+  ],
+  "module": "37"
+}

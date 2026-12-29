@@ -1,0 +1,300 @@
+{
+  "module": "25",
+  "flashcards": [
+    {
+      "id": "pg25-xf01",
+      "front": "What anatomical impaction pattern is commonest in shoulder dystocia, and what is the rarer alternative?",
+      "back": "Anterior impaction is common: the anterior shoulder lodges behind the maternal symphysis pubis. Less commonly the posterior shoulder impacts against the sacral promontory, so failure to progress should not be assumed to be anterior only.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg25-xf02",
+      "front": "Why does a prolonged head-to-body interval threaten fetal oxygenation?",
+      "back": "The head is delivered while the chest remains compressed in the vagina or uterus and the cord can be compressed. Ventilation and oxygenation are impaired, so hypoxaemia and acidosis can progress to hypoxic-ischaemic injury, seizures or death if prolonged.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg25-xf03",
+      "front": "What is the size paradox in shoulder dystocia?",
+      "back": "Many affected babies are not extremely large and many large babies deliver without dystocia. Absence of macrosomia therefore does not exclude the diagnosis, and size alone cannot reliably predict every case.",
+      "sourceSection": "03"
+    },
+    {
+      "id": "pg25-xf04",
+      "front": "How do diabetes and macrosomia mechanistically raise shoulder dystocia risk?",
+      "back": "They increase shoulder girth and alter fetal body proportions, enlarging the bisacromial diameter relative to the pelvis. The head may deliver while the wider shoulders fail to rotate and descend beneath the symphysis.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg25-xf05",
+      "front": "What immediate actions accompany recognition of shoulder dystocia before manoeuvres?",
+      "back": "Announce the emergency, note the time of head delivery, call for senior obstetric, midwifery, anaesthetic and neonatal help, and ask the mother to stop pushing briefly if that helps manoeuvres. Avoid delay, fundal pressure and excessive neck traction.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg25-xf06",
+      "front": "How does the McRoberts manoeuvre release the anterior shoulder?",
+      "back": "Hyperflexing the maternal hips with knees toward the abdomen straightens the lumbosacral angle and rotates the symphysis pubis cephalad. This change in pelvic geometry may free the anterior shoulder impacted behind the symphysis.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg25-xf07",
+      "front": "Where and how is suprapubic pressure applied, and what does it achieve?",
+      "back": "Pressure is applied just above the maternal pubic bone, continuously or with rocking according to protocol. It dislodges and adducts the impacted shoulder, reducing the bisacromial diameter, and is usually combined with McRoberts.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg25-xf08",
+      "front": "What traction must be avoided during shoulder dystocia and why?",
+      "back": "Avoid excessive downward, lateral or rotational traction on the fetal head and neck, and do not twist the neck during internal manoeuvres. Forced traction stretches the brachial plexus and can worsen injury without releasing bony impaction.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg25-xf09",
+      "front": "What distinguishes Woods screw from reverse Woods screw?",
+      "back": "Woods screw applies pressure to the anterior surface of the posterior shoulder to rotate the fetus like a screw. Reverse Woods screw applies pressure in the opposite direction to achieve rotation when the first direction fails.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg25-xf10",
+      "front": "What are the safe steps for delivering the posterior arm?",
+      "back": "Identify the posterior arm in the sacral hollow, trace it to the elbow, flex the elbow if needed, then sweep the forearm across the fetal chest or face and deliver the hand over the perineum. Avoid pulling on the humerus, which may fracture.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg25-xf11",
+      "front": "Which maternal and neonatal injuries must be actively sought after delivery?",
+      "back": "Examine the mother for postpartum haemorrhage, third- or fourth-degree perineal injury, vaginal tears and cervical laceration, including sphincter assessment. Examine the baby for arm asymmetry, clavicle or humeral fracture and respiratory or neurological problems.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg25-xf12",
+      "front": "Why do cord gases and Apgar scores not prove excessive traction occurred?",
+      "back": "They document neonatal status after birth but do not establish how traction was applied. Brachial plexus injury can occur without documented shoulder dystocia, so injury alone does not prove excessive traction; contemporaneous records matter.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg25-xf13",
+      "front": "How should recurrence risk be counselled after a previous shoulder dystocia?",
+      "back": "Previous dystocia raises recurrence risk, but it does not mandate caesarean for every subsequent birth. Discuss the circumstances of the previous event, diabetes, estimated fetal weight accuracy, maternal preference and local guidance.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg25-xf14",
+      "front": "What is the role of posterior axillary traction among rescue options?",
+      "back": "It is a last-resort option that may be used by trained teams according to local protocol after standard manoeuvres fail. Choice among rescue procedures depends on anatomy, operator skill and the sequence already attempted, with senior expertise.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg25-xf15",
+      "front": "Why is shoulder dystocia described as a preparedness problem rather than a prediction problem?",
+      "back": "Most cases cannot be predicted reliably, yet harm rises as the head-to-body interval lengthens. Preparedness means risk awareness, staff training, a clear call-for-help system, neonatal resuscitation capability and a calm stepwise manoeuvre sequence.",
+      "sourceSection": "01"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg25-xq01",
+      "stem": "A woman with gestational diabetes is counselled antenatally about shoulder dystocia. Which statement best reflects prediction?",
+      "options": [
+        "Risk is raised, but prediction is poor and many cases occur without extreme fetal size",
+        "A normal estimated fetal weight excludes dystocia",
+        "Risk factors allow every case to be identified before birth",
+        "Diabetes makes dystocia certain if vaginal birth is attempted"
+      ],
+      "answerIndex": 0,
+      "explanation": "Diabetes and macrosomia raise probability but are not sufficiently predictive to identify every case, and many affected babies are not extremely large. Certainty, exclusion by normal weight, and complete prediction are all false reassurances.",
+      "sourceSection": "05",
+      "caseBased": true
+    },
+    {
+      "id": "pg25-xq02",
+      "stem": "During a vaginal cephalic birth the head delivers, restitution is absent and gentle axial traction fails. What is the best immediate response?",
+      "options": [
+        "Apply fundal pressure to expel the shoulders",
+        "Announce the emergency, note head delivery time and call for help",
+        "Use stronger lateral traction on the neck",
+        "Wait for the turtle sign before acting"
+      ],
+      "answerIndex": 1,
+      "explanation": "Failed gentle axial traction is itself the clinical diagnosis; help and timing come first. Waiting for the turtle sign delays care, fundal pressure worsens impaction, and strong neck traction risks plexus injury.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg25-xq03",
+      "stem": "Which mechanism explains loss of restitution in shoulder dystocia?",
+      "options": [
+        "Maternal pushing rotates the head back",
+        "The perineum grips the chin",
+        "Shoulder impaction prevents trunk rotation that normally produces external rotation of the head",
+        "The cord is too short for the head to turn"
+      ],
+      "answerIndex": 2,
+      "explanation": "Impacted shoulders prevent normal rotational movement of the trunk, so external rotation of the head is absent. The other options are not the described mechanism.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg25-xq04",
+      "stem": "A team performs McRoberts with suprapubic pressure without success. Which next category is appropriate?",
+      "options": [
+        "Routine episiotomy alone to release the shoulder",
+        "Repeat fundal pressure with more force",
+        "Last-resort cleidotomy immediately",
+        "Internal rotational manoeuvres or posterior arm delivery with adequate access"
+      ],
+      "answerIndex": 3,
+      "explanation": "After external manoeuvres, internal rotation and posterior arm delivery follow in the stepwise sequence. Cleidotomy is last-resort, episiotomy only gives access, and fundal pressure is never used.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg25-xq05",
+      "stem": "Which statement about episiotomy in shoulder dystocia is correct?",
+      "options": [
+        "It is routine before McRoberts",
+        "It may create access for internal manoeuvres when the perineum limits access",
+        "It replaces suprapubic pressure",
+        "It releases the bony impaction behind the symphysis"
+      ],
+      "answerIndex": 1,
+      "explanation": "Episiotomy does not release bony impaction; its role is access for internal manoeuvres when needed, and it is not routine. It does not replace external manoeuvres.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg25-xq06",
+      "stem": "A baby is born after shoulder dystocia with reduced arm movement. Which interpretation is correct?",
+      "options": [
+        "Fracture need not be considered",
+        "Injury alone proves excessive traction was used",
+        "Brachial plexus injury can occur without documented dystocia and needs paediatric follow-up",
+        "No examination is needed if Apgar scores recover"
+      ],
+      "answerIndex": 2,
+      "explanation": "Injury does not by itself prove excessive traction, and plexus injury may occur without documented dystocia. Arm asymmetry, fracture and follow-up must still be assessed.",
+      "sourceSection": "07",
+      "caseBased": true
+    },
+    {
+      "id": "pg25-xq07",
+      "stem": "Which maternal complication pattern follows shoulder dystocia?",
+      "options": [
+        "Isolated urinary retention only",
+        "No maternal injury if the baby recovers",
+        "Cervical laceration cannot occur",
+        "Postpartum haemorrhage from atony or trauma, with possible severe perineal injury"
+      ],
+      "answerIndex": 3,
+      "explanation": "Maternal harm includes haemorrhage from atony or trauma, third- or fourth-degree injury, vaginal tears and cervical laceration. Focusing only on the baby misses maternal trauma.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg25-xq08",
+      "stem": "A clinician considers all-fours positioning during a deteriorating shoulder dystocia. Which principle applies?",
+      "options": [
+        "It is an adjunct for a mobile mother and must not delay effective manoeuvres",
+        "It substitutes for internal manoeuvres in every case",
+        "Monitoring concerns never matter",
+        "It must always precede McRoberts"
+      ],
+      "answerIndex": 0,
+      "explanation": "All-fours can alter pelvic dimensions in a suitable mobile mother, but it is an adjunct and should not delay definitive manoeuvres in deterioration.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg25-xq09",
+      "stem": "Which description matches the Rubin manoeuvre?",
+      "options": [
+        "Twisting the fetal neck until shoulders rotate",
+        "Dividing the symphysis pubis",
+        "Pressure on the posterior aspect of the anterior shoulder to adduct and rotate the girdle",
+        "Fundal pressure directed toward the pelvis"
+      ],
+      "answerIndex": 2,
+      "explanation": "Rubin pressure adducts the shoulder girdle and rotates it toward an oblique diameter. Fundal pressure and neck twisting are harmful, and symphysiotomy is a rare last-resort operation.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg25-xq10",
+      "stem": "After delivery, which documentation set is most complete?",
+      "options": [
+        "Only the baby weight and Apgar scores",
+        "Only whether fundal pressure was avoided",
+        "A brief retrospective summary stating dystocia occurred",
+        "Head and body times, manoeuvres in order with success, traction, episiotomy, staff, neonatal and maternal findings"
+      ],
+      "answerIndex": 3,
+      "explanation": "Contemporaneous documentation includes head-to-body interval, position, staff, manoeuvre order and outcome, traction, episiotomy, resuscitation and maternal injury. A summary without the sequence is poor documentation.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg25-xq11",
+      "stem": "Which statement about ultrasound estimated fetal weight near term is correct?",
+      "options": [
+        "It has meaningful error, especially at high weights, so decisions are individualised",
+        "It diagnoses shoulder dystocia antenatally",
+        "A low estimate guarantees safe shoulder delivery",
+        "It is precise enough to act as a stand-alone caesarean rule"
+      ],
+      "answerIndex": 0,
+      "explanation": "Estimated fetal weight has meaningful error at high weights and is not a diagnostic or automatic rule. Birth options require individualised discussion.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg25-xq12",
+      "stem": "A woman with a previous shoulder dystocia asks whether caesarean is compulsory next time. Best advice?",
+      "options": [
+        "Yes, previous dystocia always mandates caesarean",
+        "No; discuss recurrence risk and previous circumstances, then individualise birth options",
+        "Vaginal birth is risk free after one dystocia",
+        "Diabetes and fetal size are irrelevant to planning"
+      ],
+      "answerIndex": 1,
+      "explanation": "Previous dystocia raises recurrence risk but does not mandate caesarean for every subsequent birth. Diabetes, prior circumstances, weight estimate accuracy and preference inform planning.",
+      "sourceSection": "05",
+      "caseBased": true
+    },
+    {
+      "id": "pg25-xq13",
+      "stem": "Which finding suggests posterior rather than anterior impaction?",
+      "options": [
+        "Anterior shoulder behind the symphysis pubis",
+        "Turtle sign alone",
+        "Absent restitution alone",
+        "Posterior shoulder impacted against the sacral promontory"
+      ],
+      "answerIndex": 3,
+      "explanation": "Posterior impaction is impaction of the posterior shoulder at the sacral promontory and is less common. Turtle sign and absent restitution warn of dystocia but do not localise impaction.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg25-xq14",
+      "stem": "Which sequence reflects escalating manoeuvre categories correctly?",
+      "options": [
+        "External manoeuvres, internal rotation or posterior arm, then last-resort rescue if standard measures fail",
+        "Last-resort rescue, external manoeuvres, then documentation",
+        "Episiotomy, fundal pressure, then McRoberts",
+        "All-fours only, then caesarean without manoeuvres"
+      ],
+      "answerIndex": 0,
+      "explanation": "Management starts externally, moves to internal rotation or posterior arm delivery, and reserves Zavanelli, cleidotomy, symphysiotomy or posterior axillary traction for failed standard manoeuvres with senior expertise.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg25-xq15",
+      "stem": "Parents ask why their baby has a clavicle fracture after a difficult shoulder delivery. Which response is most appropriate?",
+      "options": [
+        "Blame the attendant before review",
+        "Explain in clear non-blaming language, arrange neonatal assessment and offer debrief",
+        "Say fractures never occur in shoulder dystocia",
+        "Avoid discussion until litigation is mentioned"
+      ],
+      "answerIndex": 1,
+      "explanation": "Clavicle and humeral fractures are recognised complications. Parents need clear non-blaming explanation, neonatal follow-up and debrief, alongside team review.",
+      "sourceSection": "10",
+      "caseBased": true
+    }
+  ]
+}

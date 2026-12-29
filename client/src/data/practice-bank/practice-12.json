@@ -1,0 +1,302 @@
+{
+  "module": "12",
+  "flashcards": [
+    {
+      "id": "pg12-xf01",
+      "front": "What is PIFU not, even when a patient is low risk?",
+      "back": "PIFU is not discharge without a safety net, not appropriate for every cancer type, stage or patient, and not a substitute for planned surveillance or toxicity review where those are required. It needs a named contact and rapid re-entry.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg12-xf02",
+      "front": "When may CA-125 reasonably be used in ovarian follow-up?",
+      "back": "Only in context, if it was informative at baseline and the patient wishes to use it. It is not a stand-alone trigger for chemotherapy in an asymptomatic patient, and a rise may be biochemical relapse or a false positive.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg12-xf03",
+      "front": "How do microRNAs regulate gene expression?",
+      "back": "They are short non-coding RNAs that bind target messenger RNA after transcription, promoting degradation or inhibiting translation. One miRNA can regulate multiple targets and one target may be regulated by multiple miRNAs, fine-tuning networks.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg12-xf04",
+      "front": "Why do miRNA results vary so much between studies?",
+      "back": "Assay method, specimen type such as tissue, blood or exosomes, tumour subtype, study population, platform and normalisation all affect results. Association does not prove causation, and no signature is universally validated for routine screening.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg12-xf05",
+      "front": "Which warning symptoms must a PIFU patient be taught to report?",
+      "back": "New or persistent abdominal or pelvic pain, distension, early satiety, weight loss, fatigue, vaginal bleeding or discharge, bowel or bladder symptoms, persistent cough, leg swelling, a new lesion or lump, bone pain or neurological symptoms.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg12-xf06",
+      "front": "Why can routine examination alone miss ovarian recurrence?",
+      "back": "Ovarian cancer commonly recurs within the peritoneum and examination alone may be insufficient to detect recurrence in some contexts, so follow-up should be risk- and symptom-directed with targeted investigations rather than examination only.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg12-xf07",
+      "front": "What does a positive sliding sign mean, and what limits interpretation?",
+      "back": "Positive sliding means adjacent structures glide freely relative to each other; negative sliding suggests fixation, adhesions and possible pouch-of-Douglas obliteration. Technique, probe pressure, position and operator experience affect it, and it is not histological proof.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg12-xf08",
+      "front": "Which IETA elements beyond thickness belong in a structured report?",
+      "back": "Midline, morphology and echogenicity, endometrial-myometrial junction, vascularity and Doppler pattern, intracavitary fluid, focal lesions and whether the endometrium was fully visualised, alongside double-layer thickness in millimetres.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg12-xf09",
+      "front": "Why does persistent postmenopausal bleeding need evaluation despite a thin endometrium?",
+      "back": "A thin, clearly visualised endometrium lowers cancer probability but does not end assessment when bleeding persists or recurs, or when risk factors, a focal lesion or inadequate visualisation are present. Histology remains central.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg12-xf10",
+      "front": "How do IOTA Simple Rules and ADNEX differ in output?",
+      "back": "Simple Rules are rule-based morphology giving benign, malignant or inconclusive. ADNEX is a multivariable model giving probabilities across five tumour categories. Neither replaces histopathology, and ADNEX needs correct inputs.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg12-xf11",
+      "front": "Is CA-125 mandatory for calculating ADNEX?",
+      "back": "No. CA-125 is an optional ADNEX variable and the model may be calculated with or without it depending on version and setting. Assuming it is always required is a recognised pitfall.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg12-xf12",
+      "front": "Why is restricted diffusion on WB-DWI not synonymous with malignancy?",
+      "back": "Densely cellular tumours restrict diffusion, but inflammation and benign cellular lesions can also restrict, ADC values overlap, small lesions may be missed and artefact degrades images. DWI is read with conventional sequences and does not replace histology.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg12-xf13",
+      "front": "What is ultrastaging and why is it requested after SLN removal?",
+      "back": "Ultrastaging is enhanced pathology with additional serial sections and immunohistochemistry when appropriate, detecting low-volume micrometastases and isolated tumour cells and improving nodal staging accuracy beyond routine sections.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg12-xf14",
+      "front": "Why must a grossly suspicious node be removed even if it does not map?",
+      "back": "Mapping identifies sentinel drainage but a suspicious or enlarged node may harbour disease regardless of tracer uptake. The algorithm requires removing all mapped nodes and all suspicious nodes, with side-specific management on failed mapping.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg12-xf15",
+      "front": "How should follow-up imaging be requested in survivorship care?",
+      "back": "Imaging should answer a defined clinical question, not be a fixed routine panel. Repeated scans without indication generate false positives and unnecessary procedures, and a normal scan does not exclude microscopic disease.",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg12-xq01",
+      "stem": "A survivor on PIFU develops persistent pelvic pain and early satiety. What is the correct interpretation?",
+      "options": [
+        "Proof of recurrence",
+        "A reason for triaged clinical assessment, not proof of recurrence",
+        "Ignore until routine review",
+        "Reassure without examination"
+      ],
+      "answerIndex": 1,
+      "explanation": "Warning symptoms are not proof of recurrence but are a reason for appropriate assessment: triage by the named team, review history, examine and arrange targeted tests, with histology if recurrence is suspected.",
+      "sourceSection": "07",
+      "caseBased": true
+    },
+    {
+      "id": "pg12-xq02",
+      "stem": "Which patient is unsuitable for PIFU despite completing treatment?",
+      "options": [
+        "Clinically well, understands warning symptoms, can access care",
+        "Agrees after informed discussion",
+        "Has unresolved toxicity needing scheduled assessment",
+        "Has a named contact and rapid re-entry"
+      ],
+      "answerIndex": 2,
+      "explanation": "PIFU requires completed treatment, clinical wellness, no toxicity needing scheduled assessment, understanding of symptoms and ability to access care. Unresolved complications or late effects require scheduled review.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg12-xq03",
+      "stem": "A miRNA is reduced in tumours and normally promotes cell-cycle arrest and apoptosis via p53 pathways. Which is it?",
+      "options": [
+        "miR-21",
+        "CA-125",
+        "An isolated tumour cell marker",
+        "miR-34a"
+      ],
+      "answerIndex": 3,
+      "explanation": "miR-34a is a p53-linked tumour-suppressor miRNA promoting cell-cycle arrest and apoptosis, with reduced expression in several malignancies. miR-21 is the oncomiR, and CA-125 is a serum marker, not a miRNA.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg12-xq04",
+      "stem": "An adnexal mass has acoustic shadows and ascites. How is IOTA interpreted?",
+      "options": [
+        "Inconclusive, because benign and malignant features coexist",
+        "Benign, because shadows dominate",
+        "Malignant, because ascites dominates",
+        "Benign if CA-125 is normal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Acoustic shadows are a benign feature and ascites a malignant feature; both together, or neither, means inconclusive, needing expert ultrasound, ADNEX or MRI rather than forcing a category.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg12-xq05",
+      "stem": "A mass has a solid component under 7 mm and no malignant features. Which feature is this?",
+      "options": [
+        "Malignant feature M1",
+        "Benign feature B2",
+        "Inconclusive by definition",
+        "An ADNEX-only variable"
+      ],
+      "answerIndex": 1,
+      "explanation": "A solid component with largest diameter less than 7 mm is benign feature B2; forgetting this is a pitfall. With benign features only and no malignant features, Simple Rules classify the mass as benign.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg12-xq06",
+      "stem": "Which ADNEX input set is correct?",
+      "options": [
+        "Only CA-125 and age",
+        "Only the five malignant features",
+        "Age, centre type, lesion and solid size, papillary count, locules, shadows, ascites, optional CA-125",
+        "Endometrial thickness and sliding sign"
+      ],
+      "answerIndex": 2,
+      "explanation": "ADNEX uses age, centre type, maximum lesion diameter, largest solid component, papillary projections, more than 10 locules, acoustic shadows, ascites and optional CA-125 to estimate five-category probabilities.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg12-xq07",
+      "stem": "A sentinel node deposit measures up to 0.2 mm. How should it be regarded?",
+      "options": [
+        "Macrometastasis",
+        "Micrometastasis",
+        "Proof that ultrastaging was omitted",
+        "Isolated tumour cells, whose significance varies by tumour type and stage"
+      ],
+      "answerIndex": 3,
+      "explanation": "Deposits up to 0.2 mm are isolated tumour cells; micrometastasis is greater than 0.2 mm up to 2 mm and macrometastasis greater than 2 mm. ITCs must not be equated automatically with macrometastatic disease.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg12-xq08",
+      "stem": "During SLN mapping a grossly enlarged node does not fluoresce. What should happen?",
+      "options": [
+        "Remove it regardless of mapping",
+        "Leave it because it is not sentinel",
+        "Stop the procedure",
+        "Record it as bilateral mapping"
+      ],
+      "answerIndex": 0,
+      "explanation": "All suspicious or enlarged nodes are removed regardless of mapping, alongside all mapped nodes. Ignoring a suspicious node because it did not map is a recognised algorithm failure.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg12-xq09",
+      "stem": "A normal-appearing groin node on vulvar ultrasound is reported. What remains possible?",
+      "options": [
+        "Microscopic nodal disease is excluded",
+        "Micrometastasis can still be present; imaging cannot exclude it",
+        "Biopsy is never needed for suspicious nodes",
+        "PIFU becomes suitable"
+      ],
+      "answerIndex": 1,
+      "explanation": "A normal-appearing node can still contain micrometastasis; groin ultrasound assesses nodes and guides sampling of suspicious nodes but cannot exclude microscopic nodal disease.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg12-xq10",
+      "stem": "Which modality best answers local parametrial invasion in cervical cancer?",
+      "options": [
+        "CT, for pelvic soft-tissue contrast",
+        "PET-CT, because inflammation never mimics tumour",
+        "MRI, for soft-tissue detail of stromal and parametrial extent",
+        "WB-DWI alone without conventional sequences"
+      ],
+      "answerIndex": 2,
+      "explanation": "MRI gives the best soft-tissue detail for tumour size, stromal extent, parametrial invasion and adjacent organs. CT has lower pelvic contrast, PET-CT inflammatory uptake mimics malignancy, and DWI is not read alone.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg12-xq11",
+      "stem": "A postmenopausal woman has recurrent bleeding after one reassuring thin endometrial measurement. What next?",
+      "options": [
+        "Reassure permanently",
+        "Repeat Karlsson ratio instead of sampling",
+        "Report the endometrium as non-measurable retrospectively",
+        "Further evaluation with sampling or hysteroscopy as indicated"
+      ],
+      "answerIndex": 3,
+      "explanation": "Persistent or recurrent postmenopausal bleeding requires further evaluation even if one thickness measurement is reassuring; the Karlsson ratio is historical and never substitutes for sampling when indicated.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg12-xq12",
+      "stem": "What does an ADNEX result actually provide?",
+      "options": [
+        "Probabilities across five categories, not a histological diagnosis",
+        "A tissue diagnosis",
+        "Proof of stage",
+        "A decision that biopsy is unnecessary"
+      ],
+      "answerIndex": 0,
+      "explanation": "ADNEX estimates probabilities for benign, borderline, stage I, stage II-IV and secondary metastatic tumours. It supports referral discussions but is not histology and does not remove the need for tissue confirmation.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg12-xq13",
+      "stem": "A WB-DWI lesion shows low ADC. What is the correct conclusion?",
+      "options": [
+        "Malignancy is diagnosed",
+        "Restricted diffusion alone is not malignancy; correlate morphology and consider biopsy",
+        "Small lesions cannot be missed on DWI",
+        "Conventional sequences are unnecessary"
+      ],
+      "answerIndex": 1,
+      "explanation": "Low ADC reflects restricted diffusion, also seen in inflammation and benign cellular lesions, with ADC overlap. DWI is interpreted with conventional MRI and never replaces tissue confirmation when required.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg12-xq14",
+      "stem": "Why is routine vaginal vault cytology criticised in follow-up?",
+      "options": [
+        "It is too sensitive for recurrence",
+        "It replaces speculum examination",
+        "It is not a substitute for clinical assessment",
+        "It is mandatory in PIFU"
+      ],
+      "answerIndex": 2,
+      "explanation": "Routine vaginal vault cytology is not a substitute for clinical assessment in follow-up; history, examination when indicated and symptom-directed investigations guide care instead.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg12-xq15",
+      "stem": "A patient prefers scheduled appointments over PIFU. What is correct?",
+      "options": [
+        "Preference is irrelevant if she is low risk",
+        "She must accept PIFU to save capacity",
+        "She is discharged without a safety net",
+        "Preference for scheduled review is a valid reason to continue it"
+      ],
+      "answerIndex": 3,
+      "explanation": "Shared decision-making is part of PIFU eligibility; patient preference for scheduled appointments is a valid reason to continue scheduled review, and PIFU is never discharge without a safety net.",
+      "sourceSection": "10",
+      "caseBased": true
+    }
+  ]
+}

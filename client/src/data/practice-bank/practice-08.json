@@ -1,0 +1,299 @@
+{
+  "flashcards": [
+    {
+      "back": "E1 is the viral DNA replication helicase that initiates replication. E4 supports productive infection, epithelial differentiation and virion release late in the cycle. E5 contributes growth signalling and immune modulation, varying by genotype.",
+      "front": "What do HPV E1, E4 and E5 each do?",
+      "id": "pg08-xf01",
+      "sourceSection": "06"
+    },
+    {
+      "back": "L1 is the major capsid protein, self-assembles into virus-like particles and is the licensed vaccine antigen. L2 is the minor capsid protein assisting genome packaging and entry, not the principal vaccine antigen.",
+      "front": "How do L1 and L2 capsid proteins differ in vaccine relevance?",
+      "id": "pg08-xf02",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Low-risk HPV 6 and 11 cause most anogenital condylomata and are the classic cause of recurrent respiratory papillomatosis. They have much weaker p53 and pRB transforming activity than carcinogenic types.",
+      "front": "Which HPV types cause most genital warts and recurrent respiratory papillomatosis?",
+      "id": "pg08-xf03",
+      "sourceSection": "02"
+    },
+    {
+      "back": "More than 200 genotypes are recognised, of which about 12-14 are carcinogenic. Quoting about 100 fully sequenced types is outdated, and total genotypes must not be confused with carcinogenic types.",
+      "front": "How many HPV genotypes are recognised and how many are carcinogenic?",
+      "id": "pg08-xf04",
+      "sourceSection": "03"
+    },
+    {
+      "back": "HPV 16 and 18 together account for approximately 78% of cervical cancers. Types 31, 33, 45, 52 and 58 add about a further 18%, which is why they are the extra types in the nonavalent vaccine.",
+      "front": "What share of cervical cancers do HPV 16 and 18 cause, and what do the next five types add?",
+      "id": "pg08-xf05",
+      "sourceSection": "03"
+    },
+    {
+      "back": "About 30% of CIN3 progressed to invasion over roughly 30 years in untreated historical cohorts. It does not justify observing CIN3, which remains a direct precursor generally treated outside specific situations such as pregnancy.",
+      "front": "What is the historical untreated CIN3 progression estimate and its correct use?",
+      "id": "pg08-xf06",
+      "sourceSection": "02"
+    },
+    {
+      "back": "A second prevalence peak may reflect reactivation of latent infection with immunosenescence rather than new acquisition. A positive test in an older woman is therefore not evidence of recent sexual behaviour change.",
+      "front": "Why may HPV prevalence peak again in older women?",
+      "id": "pg08-xf07",
+      "sourceSection": "04"
+    },
+    {
+      "back": "Tobacco smoking, young age at first full-term birth, high parity, long-term oral contraceptive use and immunosuppression from HIV or transplantation. Smoking impairs Langerhans-cell antigen presentation and local immunity.",
+      "front": "Which cofactors besides persistent HPV raise cervical cancer risk?",
+      "id": "pg08-xf08",
+      "sourceSection": "05"
+    },
+    {
+      "back": "They interfere with antigen presentation and interferon signalling, favouring persistence in the basal reservoir. Impaired cell-mediated immunity from HIV or transplantation further reduces viral clearance.",
+      "front": "How do E5, E6 and E7 help HPV evade immunity?",
+      "id": "pg08-xf09",
+      "sourceSection": "05"
+    },
+    {
+      "back": "No. Absolute viral load is not routinely useful for individual progression prediction, although HPV16 shows a stronger genotype-linked association. Genotype and persistence matter more than a load number.",
+      "front": "Is absolute HPV viral load useful for predicting individual progression?",
+      "id": "pg08-xf10",
+      "sourceSection": "06"
+    },
+    {
+      "back": "No routine serology diagnoses genital HPV infection. Infection is detected by HPV DNA or RNA testing, while precancer and cancer require cytology, colposcopy and histology.",
+      "front": "Is there a serological test that diagnoses genital HPV infection in practice?",
+      "id": "pg08-xf11",
+      "sourceSection": "08"
+    },
+    {
+      "back": "When it is atypical, pigmented, ulcerated, fixed or treatment-resistant, or the patient is immunosuppressed, to exclude intraepithelial neoplasia, carcinoma or other mimics. Typical warts are a clinical diagnosis.",
+      "front": "When should a presumed genital wart be biopsied?",
+      "id": "pg08-xf12",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Injection-site pain, redness and swelling with transient headache or fever are common, and syncope can occur in adolescents. Anaphylaxis is rare; severe allergy to a previous dose or component is the contraindication.",
+      "front": "What common and rare reactions follow HPV vaccination, and what is the contraindication?",
+      "id": "pg08-xf13",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Pregnancy is a precaution, not an indication for termination after inadvertent administration. Counsel her, manage the pregnancy normally and follow national policy for remaining doses.",
+      "front": "A woman was vaccinated before realising she was pregnant. What is correct?",
+      "id": "pg08-xf14",
+      "sourceSection": "10"
+    },
+    {
+      "back": "The guideline and date being applied, age at first dose, and immune status. Schedules differ between WHO 2022, the October 2026 SAGE advice and national policy, and immunocompromised people are excluded from single-dose simplification.",
+      "front": "What three facts make any HPV vaccine dose question answerable?",
+      "id": "pg08-xf15",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 0,
+      "explanation": "E1 is the replication helicase and initiation enzyme, not a transforming oncoprotein. E6 targets p53, E7 targets pRB and L2 is the minor capsid protein.",
+      "id": "pg08-xq01",
+      "options": [
+        "E1",
+        "E6",
+        "E7",
+        "L2"
+      ],
+      "sourceSection": "06",
+      "stem": "Which HPV gene encodes the viral replication helicase?"
+    },
+    {
+      "answerIndex": 1,
+      "explanation": "Licensed vaccines use recombinant L1 virus-like particles with no viral genome. L2 is the minor capsid protein and not the principal vaccine antigen.",
+      "id": "pg08-xq02",
+      "options": [
+        "L2 is the vaccine antigen",
+        "L1 is the major capsid protein forming virus-like particles; L2 is minor and assists packaging and entry",
+        "L1 contains the viral genome",
+        "Neither protein is in the virion"
+      ],
+      "sourceSection": "06",
+      "stem": "Which statement about capsid proteins is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "HPV 6 and 11 cause most condylomata and recurrent respiratory papillomatosis, with weak transforming activity. HPV 16 and 18 dominate cervical cancer causation.",
+      "id": "pg08-xq03",
+      "options": [
+        "HPV 45 and 52",
+        "HPV 16 and 18",
+        "Low-risk HPV 6 and 11, also causing most genital warts",
+        "HPV 31 and 33"
+      ],
+      "sourceSection": "02",
+      "stem": "A child has hoarseness and stridor from laryngeal papillomas. Which HPV types are classically responsible?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "More than 200 HPV genotypes are recognised and about 12-14 are carcinogenic. The older count of about 100 fully sequenced types is outdated.",
+      "id": "pg08-xq04",
+      "options": [
+        "Only 9 genotypes exist",
+        "Every genotype causes cancer",
+        "About 100 genotypes, all carcinogenic",
+        "More than 200 genotypes recognised, about 12-14 carcinogenic"
+      ],
+      "sourceSection": "03",
+      "stem": "Which genotype count is current?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "HPV 16 and 18 cause about 78% of cervical cancers and the five additional nonavalent types add about 18%. They are carcinogenic types, not low-risk wart types.",
+      "id": "pg08-xq05",
+      "options": [
+        "About 18%, beyond the approximately 78% from HPV 16 and 18",
+        "About 78% on their own",
+        "None, as they are low-risk types",
+        "All remaining cancers in every population"
+      ],
+      "sourceSection": "03",
+      "stem": "Types 31, 33, 45, 52 and 58 together add approximately what share of cervical cancers beyond HPV 16 and 18?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "The roughly 30% progression over 30 years comes from untreated historical cohorts. CIN3 is a direct precursor generally treated, with deferral only in specific situations such as pregnancy.",
+      "id": "pg08-xq06",
+      "options": [
+        "The figure applies to CIN 1",
+        "About 30% progressed over roughly 30 years untreated, but this does not justify observing CIN3 in practice",
+        "CIN3 never progresses",
+        "CIN3 always progresses within a year"
+      ],
+      "sourceSection": "02",
+      "stem": "A clinician cites the historical CIN3 progression figure to justify observation. What is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Latency and reactivation with waning immunity may underlie the second peak in older women. A positive test is a risk marker needing protocol follow-up, not proof of new acquisition or cancer.",
+      "id": "pg08-xq07",
+      "options": [
+        "The test must be wrong",
+        "It proves recent infidelity",
+        "Reactivation of latent infection with immunosenescence may explain a second prevalence peak",
+        "It proves cervical cancer"
+      ],
+      "sourceSection": "04",
+      "stem": "An older woman tests HPV-positive after years of negative tests. Which explanation should be offered sensitively?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "Smoking alters local epithelial immunity and reduces Langerhans-cell antigen presentation, with a stronger association for squamous carcinoma than adenocarcinoma. Cessation reduces risk but does not erase existing lesions.",
+      "id": "pg08-xq08",
+      "options": [
+        "HPV vaccination",
+        "Condom use",
+        "Screening attendance",
+        "Tobacco smoking"
+      ],
+      "sourceSection": "05",
+      "stem": "Which cofactor is linked to squamous cervical cancer through impaired Langerhans-cell presentation?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "E5, E6 and E7 immune evasion helps HPV persist in basal cells. HIV and transplantation compound this by impairing T-cell-mediated clearance.",
+      "id": "pg08-xq09",
+      "options": [
+        "By interfering with antigen presentation and interferon signalling in the basal reservoir",
+        "By clearing infected keratinocytes",
+        "By producing neutralising antibody",
+        "By increasing interferon signalling"
+      ],
+      "sourceSection": "05",
+      "stem": "How do viral E5, E6 and E7 favour persistence?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Viral load does not routinely predict individual progression. Persistent same-type carcinogenic infection and genotype, especially HPV16, define the risk state.",
+      "id": "pg08-xq10",
+      "options": [
+        "Viral load precisely predicts progression",
+        "Absolute viral load is not routinely useful for individual prediction; genotype and persistence matter more",
+        "Viral load replaces biopsy",
+        "Viral load diagnoses CIN3"
+      ],
+      "sourceSection": "06",
+      "stem": "A laboratory offers absolute HPV viral load to predict one woman's progression. What is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "Infection is shown by molecular HPV testing; no routine serology is useful. Precancer and cancer still need cytology, colposcopy and histology.",
+      "id": "pg08-xq11",
+      "options": [
+        "Visual inspection of the cervix alone",
+        "HPV serology",
+        "HPV DNA or RNA detection in a clinical specimen",
+        "Antibody titre after vaccination"
+      ],
+      "sourceSection": "08",
+      "stem": "Which test diagnoses genital HPV infection in routine practice?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Atypical, pigmented, ulcerated, fixed or resistant lesions, and lesions in immunosuppressed patients, need biopsy. Typical warts are clinical, and vaccination does not treat existing lesions.",
+      "id": "pg08-xq12",
+      "options": [
+        "Vaccinate as treatment",
+        "Attribute it to HPV 16 without histology",
+        "Reassure without sampling",
+        "Biopsy it to exclude intraepithelial neoplasia, carcinoma or another mimic"
+      ],
+      "sourceSection": "08",
+      "stem": "A pigmented, fixed, treatment-resistant genital lesion is assumed to be a wart in an immunosuppressed patient. What is correct?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Syncope is a recognised adolescent reaction managed by seated vaccination, observation and supine positioning. Common reactions are local pain and transient headache or fever; anaphylaxis is rare.",
+      "id": "pg08-xq13",
+      "options": [
+        "Syncope can occur in adolescents; vaccinate seated, observe briefly and position supine if vasovagal",
+        "Anaphylaxis is the usual reaction",
+        "She must never be vaccinated again for any vaccine",
+        "This proves vaccine-induced infertility"
+      ],
+      "sourceSection": "10",
+      "stem": "An adolescent feels faint after HPV vaccination. What is correct management and counselling?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Inadvertent administration in pregnancy is not an indication for termination; counsel and manage the pregnancy normally. Reviewed evidence also does not support infertility or premature ovarian insufficiency concerns.",
+      "id": "pg08-xq14",
+      "options": [
+        "Termination is indicated",
+        "Pregnancy is a precaution and inadvertent vaccination is not grounds for termination",
+        "The pregnancy must be screened for HPV daily",
+        "Vaccination treats fetal HPV infection"
+      ],
+      "sourceSection": "10",
+      "stem": "Inadvertent HPV vaccination occurred in early pregnancy. What advice is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "Schedules are date-stamped and depend on age at first dose and immune status, with immunocompromised people excluded from single-dose simplification. HPV testing is not required before vaccination.",
+      "id": "pg08-xq15",
+      "options": [
+        "Test HPV status to decide",
+        "Assume one dose for everyone",
+        "The question is unanswerable without guideline and date, age at first dose and immune status",
+        "Assume three doses for everyone"
+      ],
+      "sourceSection": "10",
+      "stem": "A dose-schedule question gives no guideline date, age at first dose or immune status. What is correct?"
+    }
+  ],
+  "module": "08"
+}

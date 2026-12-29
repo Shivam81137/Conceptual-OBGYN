@@ -1,0 +1,301 @@
+{
+  "module": "10",
+  "flashcards": [
+    {
+      "id": "pg10-xf01",
+      "front": "Distinguish therapeutic from diagnostic excision of the cervix.",
+      "back": "Therapeutic excision removes a known high-grade lesion. Diagnostic excision is done when invasion, glandular disease such as AIS, or unexplained cytology-histology discordance must be excluded or defined; there the specimen itself is the diagnosis.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg10-xf02",
+      "front": "Do LEEP and LLETZ mean different operations?",
+      "back": "They are often used interchangeably; LLETZ explicitly describes large loop excision of the transformation zone, while LEEP is loop electrosurgical excision procedure. Both remove the transformation zone and provide a specimen for grade and margins.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg10-xf03",
+      "front": "Why does the word laser not tell you whether a specimen exists?",
+      "back": "CO2 laser vaporization destroys tissue and is ablative, giving no specimen. Laser conization cuts out a specimen and is excisional. The modality name must be specified before assuming margins or occult invasion can be assessed.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg10-xf04",
+      "front": "How does cryotherapy kill cervical tissue, and which temperatures matter?",
+      "back": "Freezing causes intracellular ice crystal formation, cell dehydration and vascular stasis leading to coagulative necrosis. Probe temperature, about -65 to -85 degrees C, is not tissue lethal temperature, about -20 to -30 degrees C; the endpoint is the ice ball extending beyond the probe edge.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg10-xf05",
+      "front": "What is the carefully constrained Type 2 transformation zone caveat for ablation?",
+      "back": "Standard ablation eligibility requires a Type 1 TZ. Selected small Type 2 TZs may be a bridging option only where the probe truly reaches the whole lesion and follow-up is assured; this is not routine Type 1 eligibility and must not be generalised.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg10-xf06",
+      "front": "What is the commonest serious mistake in CIN treatment selection?",
+      "back": "Ablating a lesion that harbours occult invasive cancer or AIS. Prevention requires careful history, prior histology review and colposcopic assessment for atypical vessels, ulceration or exophytic components before any ablation.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg10-xf07",
+      "front": "Why is a fully visible ectocervical lesion not sufficient to make ablation safe?",
+      "back": "Visibility is necessary but not sufficient. Ablation also requires no suspicion of invasion or glandular disease, no endocervical extension, a fully visible transformation zone and lesion, and a Type 1 TZ, with the probe covering the entire lesion.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg10-xf08",
+      "front": "How should an excision specimen be handled when margins matter?",
+      "back": "Avoid fragmentation; a single oriented piece is essential. Orient, fix and send it as one intact piece with a diagram so ectocervical, endocervical and deep margins, fragmentation and any microinvasion can be reported reliably.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg10-xf09",
+      "front": "How is thermal artefact at LEEP margins avoided?",
+      "back": "Use cutting or blended current for the loop excision and reserve coagulation for haemostasis. Excessive coagulation current produces thermal artefact that obscures margins and makes management decisions unreliable.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg10-xf10",
+      "front": "Classify CIN treatment complications by timing.",
+      "back": "Immediate: bleeding, pain and vasovagal reaction, with infection later. Early: discharge, secondary haemorrhage and cervical stenosis. Late: recurrence or residual disease, stenosis, cervical insufficiency and preterm birth.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg10-xf11",
+      "front": "How may cervical stenosis present after excision?",
+      "back": "Stenosis may cause dysmenorrhoea, haematometra, retained menses or difficulty with future cervical assessment, procedures or pregnancy. It is related to deep or repeat excision and perhaps ablation of the canal, and needs prompt assessment.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg10-xf12",
+      "front": "Why can bleeding after LEEP or cone be delayed, and what advice follows?",
+      "back": "Secondary haemorrhage may be delayed, often around eschar sloughing. Patients should be warned before discharge and reviewed urgently if heavy bleeding occurs, with examination and packing, sutures or cautery as appropriate.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg10-xf13",
+      "front": "Does CIN or a prior cone determine mode of delivery?",
+      "back": "No. Mode of delivery is not determined by CIN or prior cone alone; obstetric review is individualised. Treatment of CIN2/3 is generally deferred in pregnancy, and excision is reserved for suspected cancer that cannot otherwise be excluded.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg10-xf14",
+      "front": "How does post-treatment surveillance differ in women living with HIV?",
+      "back": "After CIN2/3 or AIS, HPV testing is done at 12 months and again at 12 months if negative before returning to the routine interval, because HIV prolongs persistence and recurrence risk depends on immune status.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg10-xf15",
+      "front": "What trade-off should be explained when counselling ablation versus excision?",
+      "back": "Ablation is simpler, shorter and lower-resource in eligible cases but provides no histology. Excision diagnoses and treats in one procedure with interpretable margins, but carries bleeding, stenosis and obstetric risk; failure and recurrence must be discussed for either.",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg10-xq01",
+      "stem": "A woman with CIN2 and a small Type 2 transformation zone is considered for ablation. Which condition must hold?",
+      "options": [
+        "The probe truly reaches the whole lesion and follow-up is assured",
+        "Type 2 TZ is routine ablation eligibility",
+        "Follow-up is unnecessary after ablation",
+        "Endocervical extension is acceptable if the lesion looks small"
+      ],
+      "answerIndex": 0,
+      "explanation": "Selected small Type 2 TZ ablation is only a constrained bridging option where the probe reaches the whole lesion and follow-up is assured; it is not routine Type 1 eligibility, and endocervical extension or absent follow-up disqualify it.",
+      "sourceSection": "06",
+      "caseBased": true
+    },
+    {
+      "id": "pg10-xq02",
+      "stem": "During LEEP the operator uses heavy coagulation current throughout the loop pass. What is the main harm?",
+      "options": [
+        "The specimen becomes too large",
+        "Thermal artefact obscures the margins",
+        "The transformation zone cannot be excised",
+        "Cryotherapy becomes necessary"
+      ],
+      "answerIndex": 1,
+      "explanation": "Excessive coagulation produces thermal artefact at margins; cutting or blended current should excise and coagulation be reserved for haemostasis. The harm is uninterpretable margins, not specimen size.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg10-xq03",
+      "stem": "A woman returns with heavy bleeding some time after cone excision, around eschar sloughing. What is this called?",
+      "options": [
+        "Vasovagal reaction",
+        "Cervical stenosis",
+        "Secondary haemorrhage needing urgent review",
+        "Expected watery discharge only"
+      ],
+      "answerIndex": 2,
+      "explanation": "Delayed heavy bleeding after cone or LEEP is secondary haemorrhage, often around eschar sloughing, and needs urgent examination and haemostasis. Watery discharge is expected, but heavy bleeding is a warning sign.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg10-xq04",
+      "stem": "Which finding before treatment should stop ablation and prompt biopsy or excision?",
+      "options": [
+        "A fully visible Type 1 transformation zone",
+        "A probe that covers the whole lesion",
+        "No endocervical extension",
+        "Atypical vessels with an ulcerated exophytic lesion"
+      ],
+      "answerIndex": 3,
+      "explanation": "Atypical vessels, ulceration or an exophytic component suggest invasion and are contraindications to ablation; biopsy or excision and referral are required. The other findings support, rather than stop, ablation eligibility.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg10-xq05",
+      "stem": "In properly selected CIN2+ lesions, how do ablation and excision compare?",
+      "options": [
+        "Well-performed ablation and excision have comparable cure rates",
+        "Ablation is always inferior and should never be used",
+        "Excision guarantees no recurrence",
+        "Ablation also provides margin status"
+      ],
+      "answerIndex": 0,
+      "explanation": "In properly selected CIN2+ lesions, well-performed ablation and excision have comparable cure rates. Excision does not guarantee freedom from recurrence because HPV field change persists, and ablation gives no margins.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg10-xq06",
+      "stem": "A woman planning pregnancy needs excision for CIN3. Which counselling point is most accurate?",
+      "options": [
+        "Deeper excision is always better",
+        "Adequate treatment is not maximal excision; depth and repeats raise preterm risk",
+        "Obstetric risk is unrelated to cone volume",
+        "Repeat excision removes obstetric risk"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cone depth and volume and repeat procedures increase stenosis, insufficiency and preterm birth risk, so adequate treatment is not maximal excision. Deeper or repeated excision worsens, rather than removes, obstetric risk.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg10-xq07",
+      "stem": "After AIS excision, endocervical sampling above the excision bed is done in a non-pregnant patient. Why?",
+      "options": [
+        "To replace margin assessment",
+        "To stage parametrial disease",
+        "To help detect residual AIS in the canal",
+        "To avoid surveillance"
+      ],
+      "answerIndex": 2,
+      "explanation": "Endocervical sampling above the excision bed helps detect residual AIS in the canal in non-pregnant patients. It complements, and does not replace, margin assessment or long-term surveillance.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg10-xq08",
+      "stem": "Which statement about imaging in routine CIN treatment planning is correct?",
+      "options": [
+        "Pelvic MRI replaces histological diagnosis",
+        "Imaging is required before every ablation",
+        "Ultrasound determines margin status",
+        "Imaging is for suspected invasion or staging, not routine precancer planning"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pelvic imaging does not replace histology and is not part of routine precancer treatment planning; it is used when invasion or adjacent-organ disease is suspected or for staging confirmed cancer.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg10-xq09",
+      "stem": "A pregnant woman with CIN2 asks whether she needs a caesarean because of the lesion. What is correct?",
+      "options": [
+        "Mode of delivery is not determined by CIN alone; review is individualised",
+        "Caesarean is mandatory for CIN2",
+        "Ablation in pregnancy will allow vaginal birth",
+        "Excision must precede delivery"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mode of delivery is not determined by CIN or prior cone alone and obstetric review is individualised. Ablation is not performed in pregnancy and CIN2/3 treatment is generally deferred.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg10-xq10",
+      "stem": "Which WHO 2014 preference pairing is correct?",
+      "options": [
+        "Cold-knife conization preferred for CIN2+ over LEEP",
+        "LEEP preferred over cold-knife conization for CIN2+, cold-knife preferred for AIS",
+        "Cryotherapy preferred for AIS",
+        "Laser vaporization preferred for microinvasion"
+      ],
+      "answerIndex": 1,
+      "explanation": "WHO 2014 suggested LEEP over cold-knife conization for CIN2+ when both are suitable, and conditionally cold-knife conization over LEEP for AIS. Cryotherapy and vaporization are never for AIS or microinvasion.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg10-xq11",
+      "stem": "A screen-and-treat programme cannot cover a lesion with any available cryoprobe. What should happen?",
+      "options": [
+        "Proceed with partial freezing",
+        "Freeze for longer to compensate",
+        "Choose excision or refer; do not proceed with cryotherapy",
+        "Remove the probe before thaw to check coverage"
+      ],
+      "answerIndex": 2,
+      "explanation": "If the probe cannot cover the whole lesion, cryotherapy must not proceed; excision or referral is chosen. Partial coverage means incomplete treatment, and the probe must not be removed before complete thaw.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg10-xq12",
+      "stem": "Which post-ablation course is expected rather than an emergency?",
+      "options": [
+        "Heavy persistent bleeding",
+        "Fever with offensive discharge",
+        "Inability to void",
+        "Cramping with copious watery discharge for days to weeks"
+      ],
+      "answerIndex": 3,
+      "explanation": "Cramping and copious watery or blood-stained discharge for days to weeks are expected after cryotherapy or thermal ablation. Heavy bleeding, fever with offensive discharge or retention need urgent assessment.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg10-xq13",
+      "stem": "A woman with HIV treated for CIN3 has a negative HPV test at 12 months. What next under the WHO HIV pathway?",
+      "options": [
+        "Repeat HPV again at 12 months before returning to routine interval",
+        "Stop surveillance permanently",
+        "Return to routine interval immediately with no repeat",
+        "Annual cone excision"
+      ],
+      "answerIndex": 0,
+      "explanation": "In HIV, post-treatment HPV is tested at 12 months and again at 12 months if negative before routine interval, reflecting prolonged persistence risk. One negative test does not end surveillance.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg10-xq14",
+      "stem": "Why does recurrence occur despite complete-looking treatment?",
+      "options": [
+        "Treatment removes HPV from the whole genital tract",
+        "HPV persistence and field change remain after the lesion is removed",
+        "Margins are irrelevant to recurrence",
+        "Immune status does not affect recurrence"
+      ],
+      "answerIndex": 1,
+      "explanation": "Treatment removes the visible lesion, not HPV infection or field change. Residual or recurrent disease depends on margin status, HPV persistence, immune status, grade and completeness of excision.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg10-xq15",
+      "stem": "A fragmented top-hat specimen is received after excision for AIS. What is the problem?",
+      "options": [
+        "Margins are easier to assess",
+        "Invasion is excluded more reliably",
+        "Margin interpretation is unreliable",
+        "Surveillance can stop"
+      ],
+      "answerIndex": 2,
+      "explanation": "Fragmentation, including top-hat fragmentation for AIS, makes margin interpretation unreliable and cannot exclude invasion. A single intact cone is required when margins decide management.",
+      "sourceSection": "05",
+      "caseBased": true
+    }
+  ]
+}

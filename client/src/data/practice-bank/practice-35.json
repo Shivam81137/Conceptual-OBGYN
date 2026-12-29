@@ -1,0 +1,305 @@
+{
+  "flashcards": [
+    {
+      "back": "Ask: Would you like to get pregnant in the coming year? Almost half of pregnancies are unplanned, so the question opens risk assessment for all people of reproductive age, ideally before contraception is stopped, rather than only those actively planning pregnancy.",
+      "front": "What pivot question opens preconception care in this guideline, and why?",
+      "id": "pg35-xf01",
+      "sourceSection": "01"
+    },
+    {
+      "back": "It is an expert consensus guideline following AGREE II, developed by the SSGO Quality Assurance Committee with a panel of 20 experts plus a patient organisation representative. Evidence uses Oxford levels and recommendation strength A-D, as strong, conditional or good-practice points.",
+      "front": "How was this preconception guideline developed and graded?",
+      "id": "pg35-xf02",
+      "sourceSection": "01"
+    },
+    {
+      "back": "A risk constellation is the combination of multiple factors, for example obesity plus diabetes plus teratogenic medication, determining overall preconception risk. Interpregnancy care applies preconception care after a birth using the previous outcome, whereas antenatal care starts after pregnancy is confirmed and cannot substitute for earlier optimisation.",
+      "front": "What is a risk constellation, and how does interpregnancy care differ from antenatal care?",
+      "id": "pg35-xf03",
+      "sourceSection": "02"
+    },
+    {
+      "back": "Antiphospholipid syndrome requires clinical criteria plus two laboratory tests 12 weeks apart showing persistent antiphospholipid antibodies. A single antibody test is insufficient, and missing this is an examiner trap; confirmed disease is treated with aspirin plus low-molecular-weight heparin.",
+      "front": "How is antiphospholipid syndrome confirmed in recurrent pregnancy loss?",
+      "id": "pg35-xf04",
+      "sourceSection": "02"
+    },
+    {
+      "back": "Consanguinity carries about 5-7% risk of a child with disability from recessive disorders. Offer a three-generation pedigree or genetic counselling, but consanguinity alone is not by itself an indication for genetic testing.",
+      "front": "What does consanguinity imply for preconception counselling and testing?",
+      "id": "pg35-xf05",
+      "sourceSection": "05"
+    },
+    {
+      "back": "A 10% BMI reduction lowers gestational diabetes, pre-eclampsia, macrosomia and fetal demise by 10%. Obesity above BMI 30 also raises nutritional deficiency, infertility, miscarriage, contraceptive failure and preterm birth, so weight loss and HbA1c screening are preconception priorities.",
+      "front": "What benefit follows a 10% reduction in BMI before pregnancy in obesity?",
+      "id": "pg35-xf06",
+      "sourceSection": "05"
+    },
+    {
+      "back": "At least 150 minutes per week of moderate activity is recommended. The highest activity level reduces gestational diabetes risk by 55% preconceptionally, through improved insulin sensitivity, alongside healthy diet and weight optimisation.",
+      "front": "What physical activity is recommended before pregnancy, and what benefit is reported?",
+      "id": "pg35-xf07",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Vitamin D 600 IU daily is standard, with 800 IU possibly indicated preconceptionally and higher need with vegetarian diet, dark skin and low sun exposure. Iodine is 150 micrograms in some guidelines, 200 micrograms by EFSA and 200-250 micrograms in DACH guidance, via iodised salt or supplement.",
+      "front": "What are the vitamin D and iodine recommendations before pregnancy?",
+      "id": "pg35-xf08",
+      "sourceSection": "05"
+    },
+    {
+      "back": "What is the risk of the disease to pregnancy, what is the effect of pregnancy on the disease, and what are the drug risks? For example, poorly controlled diabetes can cause heart defects, pregnancy can worsen renal insufficiency, and antiepileptics raise neural tube defect risk.",
+      "front": "What three questions structure assessment of pre-existing medical disease before pregnancy?",
+      "id": "pg35-xf09",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Folic acid deficiency impairs nucleotide synthesis and methylation during neurulation. Periconceptional folic acid reduces neural tube defects by up to 70%, and flour fortification reduces them by 30-46%, which is why supplementation must start before conception.",
+      "front": "How does folic acid deficiency cause neural tube defects, and how effective is prevention?",
+      "id": "pg35-xf10",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Iron deficiency and anaemia should be excluded and documented first, because undirected supplementation can cause harm and high haemoglobin has been linked to low birth weight. Treat documented deficiency and recheck ferritin and full blood count to confirm repletion.",
+      "front": "Why must iron not be given blindly before pregnancy?",
+      "id": "pg35-xf11",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Untreated periodontitis, which raises preterm birth and fetal growth restriction risk, and subclinical thyroid disease, which may be silent. Dental checking and treatment and thyroid detection before pregnancy are therefore part of systematic preconception assessment.",
+      "front": "Which asymptomatic conditions should be actively checked before pregnancy?",
+      "id": "pg35-xf12",
+      "sourceSection": "07"
+    },
+    {
+      "back": "Screen HbA1c in women with BMI above 30, with normal below 5.7%. Identifying dysglycaemia before conception matters because hyperglycaemia is teratogenic and pre-existing diabetes increases malformations, miscarriage and obstetric complications.",
+      "front": "What HbA1c threshold is used when screening women with obesity before pregnancy?",
+      "id": "pg35-xf13",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Screen at-risk ethnic groups with full blood count, haemoglobin analysis and iron studies. SOGC suggests screening all except Japanese, Korean, Caucasian and Northern European groups, with genetic counselling where a condition or carrier state is found.",
+      "front": "How is haemoglobinopathy screening done before pregnancy, and who may be excepted?",
+      "id": "pg35-xf14",
+      "sourceSection": "09"
+    },
+    {
+      "back": "Women with prior pre-eclampsia have a 3-4 fold higher long-term risk of hypertension, coronary heart disease and stroke. Recurrence is about 15%, up to 50% if the index pre-eclampsia occurred before 28 weeks, so next-pregnancy screening and aspirin planning are needed.",
+      "front": "What long-term maternal risks follow pre-eclampsia, beyond recurrence?",
+      "id": "pg35-xf15",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "A 10% BMI reduction lowers gestational diabetes, pre-eclampsia, macrosomia and fetal demise by 10%. GLP-1 agonists are contraindicated in pregnancy and require contraception, and HbA1c should be screened in obesity with normal below 5.7%.",
+      "id": "pg35-xq01",
+      "options": [
+        "Weight loss has no effect once BMI exceeds 30",
+        "A 10% BMI reduction lowers gestational diabetes, pre-eclampsia, macrosomia and fetal demise by 10%",
+        "GLP-1 agonists can be continued into pregnancy to aid weight loss",
+        "HbA1c screening is unnecessary if she feels well"
+      ],
+      "sourceSection": "05",
+      "stem": "A woman with obesity planning pregnancy asks what weight loss would achieve. Which statement is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "A vegan or vegetarian diet is feasible with attention to folate, vitamin B12, iron, DHA, calcium, iodine and zinc; check holotranscobalamin if B12 deficiency is suspected. Calcium is supplemented only if dietary intake is clearly insufficient, and retinoid excess is teratogenic.",
+      "id": "pg35-xq02",
+      "options": [
+        "Only folic acid, with no other checks",
+        "Vitamin A excess as the main supplement",
+        "Folate, vitamin B12, iron, DHA, calcium, iodine and zinc",
+        "Calcium supplements routinely regardless of diet"
+      ],
+      "sourceSection": "10",
+      "stem": "A vegan woman planning pregnancy is concerned about micronutrients. Which set needs attention?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "GLP-1 receptor agonists are contraindicated in pregnancy and require contraception, with medication review and planning before conception. Folic acid remains separately indicated, and teratogen exposure needs urgent counselling rather than reassurance.",
+      "id": "pg35-xq03",
+      "options": [
+        "Continue it until a positive pregnancy test, then stop",
+        "It replaces folic acid supplementation",
+        "It is safe because weight loss outweighs any risk",
+        "It is contraindicated in pregnancy and effective contraception is required"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman planning pregnancy takes a GLP-1 agonist for weight management. What advice is correct?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Abrupt opioid cessation can cause withdrawal and endanger the pregnancy. Optimise methadone or buprenorphine agonist therapy before conception with specialist and addiction support, using non-judgemental language and the 5A method.",
+      "id": "pg35-xq04",
+      "options": [
+        "Avoid abrupt cessation and optimise methadone or buprenorphine therapy before conception",
+        "Stop abruptly to avoid neonatal abstinence syndrome",
+        "Replace opioids with alcohol for withdrawal symptoms",
+        "No specialist referral is needed"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman with opioid dependence plans pregnancy and wants to stop abruptly. What is advised?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Chagas disease should be screened for and treated in women from endemic areas before pregnancy because treatment is contraindicated in pregnancy. Toxoplasmosis, by contrast, is managed by risk-mitigation counselling rather than routine screening.",
+      "id": "pg35-xq05",
+      "options": [
+        "Defer screening until antenatal booking",
+        "Screen only if she develops symptoms in pregnancy",
+        "Screen and treat before pregnancy, since treatment is contraindicated in pregnancy",
+        "Give routine toxoplasmosis screening instead"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman from a Chagas-endemic area plans pregnancy. What is the correct approach?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "CMV serology is advised for women with close contact with children under 4 years, with hygiene advice, because CMV is an important cause of congenital infection. Toxoplasmosis is counselled rather than routinely screened, and live vaccines are avoided in pregnancy.",
+      "id": "pg35-xq06",
+      "options": [
+        "CMV serology and hygiene advice",
+        "Routine toxoplasmosis screening",
+        "Live vaccine during pregnancy",
+        "No infection counselling is needed"
+      ],
+      "sourceSection": "09",
+      "stem": "A childcare worker with close contact with children under 4 years plans pregnancy. Which infection step applies?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "Listeria prevention means avoiding unpasteurised dairy and soft cheeses, deli meats, pates, smoked fish and raw or undercooked meat, fish and eggs unless reheated steaming hot. Iodised salt and omega-3 intake are encouraged, not avoided.",
+      "id": "pg35-xq07",
+      "options": [
+        "All cooked vegetables",
+        "Iodised salt",
+        "Fish providing EPA and DHA in any form",
+        "Unpasteurised dairy, soft cheeses, deli meats, pates and smoked fish"
+      ],
+      "sourceSection": "10",
+      "stem": "Which foods should be avoided to reduce Listeria risk around conception and pregnancy?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Varicella immunity should be checked or 2 doses given at least 4 weeks apart before conception, and live vaccines are avoided during pregnancy and for at least 1 month before conception. Inactivated vaccines can generally be given when indicated.",
+      "id": "pg35-xq08",
+      "options": [
+        "1 dose during the first trimester",
+        "2 doses at least 4 weeks apart, completed at least 1 month before conception",
+        "2 doses on consecutive days, then conceive immediately",
+        "Vaccination only after delivery"
+      ],
+      "sourceSection": "10",
+      "stem": "A non-immune woman needs varicella vaccination before planned pregnancy. What schedule and timing apply?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Gestational diabetes recurs in up to 48%, so high-risk women need early first-trimester fasting glucose or HbA1c and OGTT at 24-28 weeks. Assuming a single test is enough in high-risk women is an examiner trap.",
+      "id": "pg35-xq09",
+      "options": [
+        "Early first-trimester fasting glucose or HbA1c, then OGTT at 24-28 weeks",
+        "No testing until symptoms develop",
+        "OGTT only after delivery",
+        "HbA1c alone at 24-28 weeks with no earlier test"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman with previous gestational diabetes plans another pregnancy. What glucose follow-up is planned?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "After previous preterm birth, vaginal progesterone is used only with a short cervix, history-indicated cerclage reduces preterm birth, and a pessary is not supported. Recurrence is about 30%, higher after repeated early spontaneous births.",
+      "id": "pg35-xq10",
+      "options": [
+        "A pessary is supported for prevention",
+        "Progesterone is given to all women regardless of cervical length",
+        "No surveillance is needed after preterm birth",
+        "Vaginal progesterone is used only with a short cervix, and cerclage is discussed for history indications"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman with a previous late preterm birth asks about prevention in the next pregnancy. Which statement is correct?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "After late fetal demise, screen for antiphospholipid syndrome and thyroid disease and arrange FMF screening, without a general coagulation work-up. Routine thrombophilia testing is not recommended in this setting.",
+      "id": "pg35-xq11",
+      "options": [
+        "General coagulation work-up for all such women",
+        "Screen for antiphospholipid syndrome and thyroid disease, with FMF screening and no general coagulation work-up",
+        "Routine thrombophilia testing as the only test",
+        "No screening because recurrence cannot be modified"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman had a late fetal demise and plans pregnancy. What work-up and screening are described?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "LEEP and conization raise preterm birth risk, so overtreatment should be avoided in women who have not completed childbearing while managing dysplasia to screening guidelines and checking HPV vaccination. Treatment should not simply be abandoned or replaced by vaccination.",
+      "id": "pg35-xq12",
+      "options": [
+        "Excise widely to avoid any recurrence",
+        "Delay all treatment until after menopause",
+        "Avoid overtreatment, since LEEP raises preterm birth risk, and check HPV vaccination",
+        "HPV vaccination replaces treatment of dysplasia"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman who has not completed childbearing has cervical dysplasia needing treatment. What principle applies?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "A balanced chromosomal abnormality is found in 2-5% of couples with recurrent pregnancy loss, which is why parental karyotype is part of the work-up. The other figures are fetal growth restriction recurrence, gestational diabetes recurrence and unknown fetal anomaly mixed risk.",
+      "id": "pg35-xq13",
+      "options": [
+        "2-5%",
+        "20-30%",
+        "Up to 48%",
+        "5-9%"
+      ],
+      "sourceSection": "04",
+      "stem": "What proportion of couples with recurrent pregnancy loss have a balanced chromosomal abnormality?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Untreated periodontitis is often asymptomatic but raises preterm birth and fetal growth restriction risk through local and systemic inflammation, so dental health should be checked and treated before pregnancy.",
+      "id": "pg35-xq14",
+      "options": [
+        "Dental disease has no pregnancy relevance",
+        "It only matters if she develops fever",
+        "It is treated by folic acid supplementation",
+        "It raises preterm birth and fetal growth restriction risk and should be treated before pregnancy"
+      ],
+      "sourceSection": "07",
+      "stem": "A woman planning pregnancy has untreated periodontitis but no symptoms. Why does it matter?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Retinoids including beauty and online isotretinoin products are teratogenic; warn the woman, ensure effective contraception during treatment, and stop with adequate washout before conception. Pregnancy testing is needed before teratogenic drugs.",
+      "id": "pg35-xq15",
+      "options": [
+        "Continue the product until conception, then stop",
+        "Warn about teratogenicity, ensure contraception during treatment and stop with washout before conception",
+        "Add calcium supplements to offset the risk",
+        "Replace contraception with folic acid"
+      ],
+      "sourceSection": "09",
+      "stem": "A woman taking an online isotretinoin product plans pregnancy. What must happen first?"
+    }
+  ],
+  "module": "35"
+}

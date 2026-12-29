@@ -1,0 +1,301 @@
+{
+  "module": "27",
+  "flashcards": [
+    {
+      "id": "pg27-xf01",
+      "front": "How should BMI be obtained and interpreted at booking?",
+      "back": "Use measured height and booking weight where possible rather than self-reported weight. Interpret BMI in population context and remember risk is continuous, modified by age, parity, diabetes, hypertension, smoking, history, weight trajectory and access to care.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg27-xf02",
+      "front": "Why is obesity described as a continuous risk multiplier rather than a single category?",
+      "back": "Risk rises across the BMI range and is modified by comorbidity and previous history, so one threshold does not create uniform risk. Care is therefore risk-based and individualised rather than dictated by BMI alone.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg27-xf03",
+      "front": "What booking history beyond BMI shapes safe care in obesity?",
+      "back": "Ask about obstructive sleep apnoea, reflux, mobility, back pain and previous anaesthetic problems, alongside diabetes, hypertension, obstetric history and bariatric surgery. These details drive anaesthetic, equipment and surveillance planning.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg27-xf04",
+      "front": "Why can blood pressure be overestimated in women with obesity?",
+      "back": "An undersized cuff overestimates readings. Appropriately sized cuffs and monitoring equipment must be checked antenatally and intrapartum so hypertension is neither missed nor falsely diagnosed.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg27-xf05",
+      "front": "What preconception lifestyle advice is appropriate, and what must be avoided in pregnancy?",
+      "back": "Encourage sustainable nutrition and physical activity and optimise metabolic health without unnecessarily delaying fertility care. Crash diets and weight-loss medicines are not appropriate during pregnancy.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg27-xf06",
+      "front": "Which checks should precede aspirin prophylaxis for pre-eclampsia?",
+      "back": "Confirm the overall risk profile indicates aspirin, then check allergy, bleeding risk, peptic ulcer history and other contraindications. Obesity alone is not an automatic indication in every guideline system, and protocols should not be mixed.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg27-xf07",
+      "front": "Why does VTE risk need repeated assessment rather than booking assessment alone?",
+      "back": "Risk changes with admission, immobility, infection, pre-eclampsia, caesarean and the puerperium. Formal assessment at booking, whenever circumstances change and postpartum allows LMWH and duration to match total risk.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg27-xf08",
+      "front": "What practical intrapartum equipment planning matters in obesity?",
+      "back": "Check appropriately sized blood pressure cuff, bed, operating table, transfer equipment and fetal monitoring, and plan for difficult intravenous access and regional anaesthesia. Ultrasound can confirm fetal position when examination is uncertain.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg27-xf09",
+      "front": "When is continuous fetal monitoring recommended in labour with obesity?",
+      "back": "It may be recommended when standard risks, induction or augmentation, diabetes or other concerns indicate it, using suitable equipment. External monitoring can be technically limited, and a scalp electrode is used only when clinically appropriate and safe.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg27-xf10",
+      "front": "What wound complications follow caesarean in obesity and how are they reduced?",
+      "back": "Infection, seroma and dehiscence are more likely with deep subcutaneous tissue. Skin preparation, meticulous haemostasis, careful tissue handling, weight-adjusted antibiotics before incision, closure consideration and dressing or wound review help.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg27-xf11",
+      "front": "Are drains or negative-pressure dressings mandatory after caesarean in obesity?",
+      "back": "No. Drains, negative-pressure dressings and similar measures are individualised rather than mandatory for every patient. Decisions follow wound risk, operative findings and local protocol alongside VTE prophylaxis and early mobilisation.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg27-xf12",
+      "front": "What symptoms after bariatric surgery need specific enquiry in pregnancy?",
+      "back": "Ask about dumping, hypoglycaemia and abdominal pain suggesting internal hernia, plus protein and overall nutritional intake. These symptoms change screening, nutrition follow-up and urgency of assessment.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg27-xf13",
+      "front": "Why should reduced fetal movements prompt prompt assessment in obesity?",
+      "back": "Obesity is associated with stillbirth and fetal monitoring or imaging can be technically difficult, so reduced movements must not be dismissed. Prompt assessment is part of risk-based surveillance alongside tailored growth assessment.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg27-xf14",
+      "front": "What postpartum monitoring is needed after birth with obesity?",
+      "back": "Reassess VTE risk and LMWH need, support breastfeeding and safe mobilisation, and check blood pressure, glucose and wound healing according to risk. Contraception, interpregnancy advice and sensitive weight support follow recovery.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg27-xf15",
+      "front": "How should weight be discussed to keep care non-stigmatising?",
+      "back": "Ask permission before discussing weight, focus on safety and available support, preserve dignity and avoid assumptions about mobility. Respectful communication is part of high-risk care, not an optional extra.",
+      "sourceSection": "01"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg27-xq01",
+      "stem": "A woman with obesity and hypertension books for antenatal care. Which interpretation of risk is best?",
+      "options": [
+        "Risk is continuous and modified by hypertension, history and other factors, so care is individualised",
+        "Hypertension is irrelevant once BMI is recorded",
+        "Obesity mandates caesarean",
+        "BMI alone fully determines her risk"
+      ],
+      "answerIndex": 0,
+      "explanation": "Obesity risk rises across BMI and is modified by comorbidity, parity, history and access to care. It does not by itself mandate caesarean or induction for every patient.",
+      "sourceSection": "05",
+      "caseBased": true
+    },
+    {
+      "id": "pg27-xq02",
+      "stem": "Which booking action best supports accurate risk classification?",
+      "options": [
+        "Use self-reported weight when measured weight is available",
+        "Measure height and weight, record blood pressure with a fitting cuff and assess comorbidity",
+        "Record BMI without asking about anaesthetic problems",
+        "Avoid discussing weight even with permission"
+      ],
+      "answerIndex": 1,
+      "explanation": "Measured values are preferred, cuff size affects blood pressure accuracy, and booking should capture diabetes, hypertension, sleep apnoea and previous anaesthetic problems.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg27-xq03",
+      "stem": "A woman with obesity asks about crash dieting and weight-loss medicines in pregnancy. Best advice?",
+      "options": [
+        "Delay all antenatal care until weight falls",
+        "Both are recommended for rapid risk reduction",
+        "Avoid crash diets and weight-loss medicines; encourage sustainable nutrition and activity",
+        "Stop folic acid while dieting"
+      ],
+      "answerIndex": 2,
+      "explanation": "Crash diets and weight-loss medicines are not appropriate in pregnancy. Sustainable nutrition, activity and metabolic optimisation are the safe approach.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg27-xq04",
+      "stem": "Which statement about GDM screening in obesity is correct?",
+      "options": [
+        "GDM testing is never needed without diabetes symptoms",
+        "Only women with previous GDM need testing",
+        "A normal early fasting glucose removes the need for later GDM testing",
+        "Plan GDM testing by national or local criteria because obesity is an important risk factor"
+      ],
+      "answerIndex": 3,
+      "explanation": "Omitting GDM testing because early fasting glucose was normal is a pitfall. Obesity is a risk factor and testing follows applicable criteria.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg27-xq05",
+      "stem": "Anomaly scan views are incomplete in a woman with obesity. What should happen?",
+      "options": [
+        "Accept incomplete views without discussion",
+        "Optimise equipment and operator expertise, discuss limitations and repeat imaging if views remain incomplete",
+        "Assume anomaly is excluded",
+        "Replace ultrasound with blood pressure checks"
+      ],
+      "answerIndex": 1,
+      "explanation": "Imaging may be technically difficult; limitations should be discussed, expertise optimised and imaging repeated when views are incomplete.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg27-xq06",
+      "stem": "Which fetal surveillance plan fits obesity without other risk factors?",
+      "options": [
+        "Daily scans for every woman",
+        "Universal intensive surveillance for obesity alone",
+        "Tailor growth assessment and surveillance to coexisting risks, with prompt review for reduced movements",
+        "No fetal assessment is ever needed"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is no uniform intensive schedule for obesity alone. Surveillance is tailored to diabetes, hypertension and other risks, while reduced movements need prompt assessment.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg27-xq07",
+      "stem": "A woman is admitted with infection and reduced mobility during pregnancy. What risk assessment must be repeated?",
+      "options": [
+        "Only BMI classification",
+        "Only anomaly screening",
+        "No reassessment until after discharge",
+        "VTE risk assessment, because circumstances have changed"
+      ],
+      "answerIndex": 3,
+      "explanation": "VTE assessment is repeated at booking, with admission or immobility and postpartum. Infection, caesarean and pre-eclampsia also change total risk and prophylaxis decisions.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg27-xq08",
+      "stem": "Which anaesthetic planning point is specific to higher BMI with airway or mobility concerns?",
+      "options": [
+        "Assess airway, sleep apnoea, positioning, venous access, cuff fit, transfer aids and bed or theatre capacity",
+        "Assume regional anaesthesia is always impossible",
+        "Avoid early epidural discussion in every case",
+        "No equipment check is needed"
+      ],
+      "answerIndex": 0,
+      "explanation": "Early anaesthetic and moving-and-handling assessment plans airway, neuraxial feasibility, access, equipment and staffing while preserving dignity.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg27-xq09",
+      "stem": "During labour, external fetal monitoring is technically difficult. Which approach is appropriate?",
+      "options": [
+        "Use an undersized blood pressure cuff to save time",
+        "Abandon fetal assessment",
+        "Use suitable equipment, consider ultrasound for position and scalp electrode only when clinically appropriate and safe",
+        "Proceed to caesarean for obesity alone"
+      ],
+      "answerIndex": 2,
+      "explanation": "Monitoring and imaging can be limited by habitus; suitable equipment, position confirmation and selective scalp electrode use are appropriate. Obesity alone is not a caesarean indication.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg27-xq10",
+      "stem": "After caesarean, which wound plan is most appropriate in obesity?",
+      "options": [
+        "No wound review if antibiotics were given",
+        "Stop VTE prophylaxis at discharge without reassessment",
+        "Routine drains for every patient",
+        "Review wound for infection, seroma or dehiscence and individualise dressing or drain decisions"
+      ],
+      "answerIndex": 3,
+      "explanation": "Wound complications need active review; drains and negative-pressure dressings are individualised, not mandatory. Postpartum VTE risk also needs reassessment.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg27-xq11",
+      "stem": "A pregnant woman after malabsorptive bariatric surgery reports severe abdominal pain. What must be considered?",
+      "options": [
+        "Internal hernia requiring urgent specialist assessment",
+        "Normal pregnancy change needing no review",
+        "Only constipation in every case",
+        "Dumping as the sole explanation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Abdominal pain after bariatric surgery may suggest internal hernia and needs urgent assessment. Dumping and hypoglycaemia are separate symptoms to ask about.",
+      "sourceSection": "07",
+      "caseBased": true
+    },
+    {
+      "id": "pg27-xq12",
+      "stem": "Which statement about stillbirth counselling in obesity is correct?",
+      "options": [
+        "Every stillbirth in obesity is caused by obesity alone",
+        "Stillbirth risk is raised but must not be attributed to obesity alone; other causes still matter",
+        "Obesity protects against stillbirth",
+        "Reduced movements can be ignored"
+      ],
+      "answerIndex": 1,
+      "explanation": "Guidance warns against attributing every stillbirth to obesity alone. Risk assessment, surveillance and prompt review of reduced movements remain important.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg27-xq13",
+      "stem": "What is the correct approach to postpartum LMWH duration in obesity?",
+      "options": [
+        "Stop automatically at discharge for everyone",
+        "Continue indefinitely without review",
+        "Identical duration for every woman",
+        "Risk-based duration after reassessment, including caesarean and new complications"
+      ],
+      "answerIndex": 3,
+      "explanation": "Postpartum duration is risk-based and reassessed after caesarean, admission or complications rather than stopped automatically or made uniform.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg27-xq14",
+      "stem": "A woman with obesity and pre-existing diabetes asks about congenital anomaly risk. Best explanation?",
+      "options": [
+        "Congenital anomaly risk is especially linked to pre-existing diabetes, so screening limitations and glycaemic care matter",
+        "Anomaly screening is unnecessary",
+        "Obesity alone explains all anomalies",
+        "Diabetes lowers anomaly risk"
+      ],
+      "answerIndex": 0,
+      "explanation": "Congenital anomaly is a fetal risk especially with pre-existing diabetes and poor glycaemic control. Imaging limitations should also be discussed.",
+      "sourceSection": "06",
+      "caseBased": true
+    },
+    {
+      "id": "pg27-xq15",
+      "stem": "Which communication approach best supports safe obesity care?",
+      "options": [
+        "Discuss weight without permission and assume limited mobility",
+        "Ask permission, focus on safety and support, preserve dignity and plan equipment without assumptions",
+        "Avoid all risk discussion to prevent offence",
+        "Use stigma to motivate weight loss in pregnancy"
+      ],
+      "answerIndex": 1,
+      "explanation": "Respectful, non-stigmatising care asks permission, focuses on safety and support and avoids mobility assumptions while still planning anaesthetic and handling needs.",
+      "sourceSection": "01"
+    }
+  ]
+}

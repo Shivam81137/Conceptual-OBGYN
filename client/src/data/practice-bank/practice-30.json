@@ -1,0 +1,300 @@
+{
+  "module": "30",
+  "flashcards": [
+    {
+      "id": "pg30-xf01",
+      "front": "What changed for endocarditis prophylaxis at delivery in the newer ESC guidance?",
+      "back": "Prophylactic endocarditis antibiotics at delivery were previously not recommended, but may now be considered in women at high risk, such as prosthetic valve, prior endocarditis or transplant with valve defect.",
+      "sourceSection": "01"
+    },
+    {
+      "id": "pg30-xf02",
+      "front": "How should natriuretic peptides be used in women with heart failure planning pregnancy?",
+      "back": "Consider BNP or NT-proBNP before pregnancy in heart failure of any aetiology, including previous peripartum cardiomyopathy, cardiomyopathy, congenital disease or pulmonary arterial hypertension, and monitor during pregnancy in clinical context.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg30-xf03",
+      "front": "Why are adverse pregnancy outcomes cardiovascular risk signals?",
+      "back": "Hypertensive disorders, preterm birth, gestational diabetes and growth restriction mark future maternal cardiovascular risk through shared cardiometabolic and endothelial pathways. Risk assessment, counselling and healthy lifestyle follow an adverse outcome.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg30-xf04",
+      "front": "Which CARPREG II modifiers carry the highest point weight?",
+      "back": "Prior cardiac event or arrhythmia, baseline NYHA class III or IV or cyanosis, and mechanical valve carry the highest weight. Ventricular dysfunction, high-risk valve disease, pulmonary hypertension, coronary disease and high-risk aortopathy carry intermediate weight.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg30-xf05",
+      "front": "Why does pulmonary arterial hypertension decompensate around delivery?",
+      "back": "Fixed raised pulmonary vascular resistance cannot accommodate increased right ventricular output from pregnancy, labour and postpartum fluid shifts. Right heart failure, arrhythmia and sudden death may occur, especially peripartum.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg30-xf06",
+      "front": "How does hypertrophic cardiomyopathy with severe outflow obstruction limit pregnancy adaptation?",
+      "back": "Severe left ventricular outflow obstruction limits ability to raise cardiac output and can cause pulmonary oedema, presyncope or syncope, worsened by tachycardia or reduced preload. Beta-blockers help when symptomatic from obstruction or arrhythmia.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg30-xf07",
+      "front": "Which antiarrhythmic approach is preferred in arrhythmogenic right ventricular cardiomyopathy?",
+      "back": "Flecainide plus beta-blocker is the antiarrhythmic of choice. Sotalol is possible only with QTc and fetal bradycardia monitoring, reflecting maternal rhythm benefit balanced against fetal effects.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg30-xf08",
+      "front": "What is the role of wearable cardioverter-defibrillator after peripartum cardiomyopathy?",
+      "back": "It may be considered when left ventricular ejection fraction remains severely reduced, alongside heart failure therapy, recurrence counselling, contraception advice and genetic counselling or testing.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg30-xf09",
+      "front": "Why is bromocriptine paired with anticoagulation in peripartum cardiomyopathy?",
+      "back": "Bromocriptine may be added to enhance recovery, and guidance pairs it with at least prophylactic low-molecular-weight heparin. Heart failure therapy continues long after complete recovery because early withdrawal risks relapse.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg30-xf10",
+      "front": "What imaging surveillance fits moderate to high risk aortopathy in pregnancy?",
+      "back": "Echocardiography is repeated frequently through pregnancy until months postpartum, with cardiac magnetic resonance without gadolinium if no recent imaging exists. The entire aorta should be imaged before pregnancy.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg30-xf11",
+      "front": "Which severe hypertension treatments are options in pregnancy with cardiovascular disease?",
+      "back": "Intravenous labetalol, urapidil or nicardipine, or oral short-acting nifedipine or methyldopa, are options; intravenous hydralazine is second-line. Blood pressure control is especially strict in aortopathy.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg30-xf12",
+      "front": "How is chest pain evaluated when coronary disease is possible in pregnancy?",
+      "back": "Exclude pulmonary embolism, acute coronary syndrome including spontaneous coronary artery dissection, and acute aortic syndrome. Dual antiplatelet therapy after stent follows non-pregnant practice, and statins may continue in established atherosclerotic disease.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg30-xf13",
+      "front": "What postpartum fluid-shift risks require monitoring after delivery?",
+      "back": "Relief of uteroplacental shunting and autotransfusion abruptly raise preload, risking hypertension, heart failure and stroke. Highest-risk women may need intensive monitoring, early ambulation and continued review after discharge.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg30-xf14",
+      "front": "What cardiac arrest adaptations apply in later pregnancy?",
+      "back": "Use continuous manual left uterine displacement to relieve aortocaval compression, establish intravenous access above the diaphragm, follow standard algorithms and do not withhold resuscitation drugs for fear of teratogenicity.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg30-xf15",
+      "front": "Why is a bioprosthetic valve preferred for many young women contemplating pregnancy?",
+      "back": "It avoids lifetime therapeutic anticoagulation required by a mechanical valve, with its thrombosis, bleeding, monitoring and fetal risks. Mechanical valve care still needs a documented anticoagulant strategy and frequent monitoring.",
+      "sourceSection": "05"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg30-xq01",
+      "stem": "A woman with a prosthetic valve is planning delivery. Which endocarditis prophylaxis statement fits newer guidance?",
+      "options": [
+        "It may be considered because she is at high risk",
+        "It replaces anticoagulation planning",
+        "It is required for every low-risk delivery",
+        "Prophylaxis is never considered"
+      ],
+      "answerIndex": 0,
+      "explanation": "High-risk women, including prosthetic valve or prior endocarditis, may be considered for delivery prophylaxis, a change from previous non-recommendation.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg30-xq02",
+      "stem": "Which investigation pairing is first-line for new unexplained cardiovascular signs in pregnancy?",
+      "options": [
+        "Endomyocardial biopsy",
+        "Electrocardiogram and transthoracic echocardiography",
+        "D-dimer alone",
+        "Chest radiograph before any other test in every case"
+      ],
+      "answerIndex": 1,
+      "explanation": "ECG and echocardiography are first-line for new signs; natriuretic peptides, magnetic resonance or catheterisation are targeted additions.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg30-xq03",
+      "stem": "A woman had pre-eclampsia and preterm birth. What long-term cardiovascular action is recommended?",
+      "options": [
+        "Avoid blood pressure review",
+        "No follow-up because pregnancy has ended",
+        "Cardiovascular risk assessment, counselling and healthy lifestyle advice",
+        "Immediate heart failure drugs for all"
+      ],
+      "answerIndex": 2,
+      "explanation": "Adverse pregnancy outcomes mark later cardiovascular risk and should trigger assessment, counselling and lifestyle support.",
+      "sourceSection": "01",
+      "caseBased": true
+    },
+    {
+      "id": "pg30-xq04",
+      "stem": "Which modifier adds the greatest CARPREG II weight?",
+      "options": [
+        "No prior indicated intervention",
+        "Posterior placenta",
+        "Late pregnancy assessment",
+        "Mechanical valve"
+      ],
+      "answerIndex": 3,
+      "explanation": "Mechanical valve, prior cardiac event or arrhythmia, and NYHA III or IV or cyanosis carry the highest modifier weight; late assessment carries the lowest.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg30-xq05",
+      "stem": "A woman with hypertrophic cardiomyopathy develops exertional dyspnoea and presyncope. What mechanism is likely?",
+      "options": [
+        "Normal pregnancy excludes cardiac cause",
+        "Severe outflow obstruction limiting cardiac output rise",
+        "Fixed pulmonary resistance only",
+        "Aortic dissection in every case"
+      ],
+      "answerIndex": 1,
+      "explanation": "Severe outflow obstruction prevents output rising with demand and can cause dyspnoea, pulmonary oedema or syncope, especially with tachycardia or low preload.",
+      "sourceSection": "07",
+      "caseBased": true
+    },
+    {
+      "id": "pg30-xq06",
+      "stem": "Which drug approach fits arrhythmogenic right ventricular cardiomyopathy in pregnancy?",
+      "options": [
+        "Disopyramide without regard to uterine contraction",
+        "Stop all antiarrhythmics",
+        "Flecainide plus beta-blocker as choice, with sotalol only under monitoring",
+        "Myosin inhibitor as first-line"
+      ],
+      "answerIndex": 2,
+      "explanation": "Flecainide with beta-blocker is preferred in this condition; sotalol needs QTc and fetal bradycardia monitoring. Myosin inhibitors are not recommended in hypertrophic cardiomyopathy.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg30-xq07",
+      "stem": "After peripartum cardiomyopathy recovery, which counselling remains essential?",
+      "options": [
+        "Stop therapy immediately on recovery",
+        "Avoid future cardiology review",
+        "Recurrence need not be discussed if ejection fraction recovered",
+        "Counsel recurrence and contraception in all cases, continue heart failure therapy after recovery and offer genetic assessment"
+      ],
+      "answerIndex": 3,
+      "explanation": "Recurrence counselling applies even after recovery, therapy continues after complete recovery to reduce relapse, and genetic counselling or testing is recommended.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg30-xq08",
+      "stem": "Which aortopathy surveillance principle is correct?",
+      "options": [
+        "Image the entire aorta before pregnancy and repeat echocardiography by risk through postpartum",
+        "No surveillance if blood pressure is normal once",
+        "Gadolinium magnetic resonance is preferred routinely",
+        "Image only the aortic root after delivery"
+      ],
+      "answerIndex": 0,
+      "explanation": "Entire-aorta imaging precedes pregnancy; surveillance frequency follows risk and continues postpartum, using magnetic resonance without gadolinium when needed.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg30-xq09",
+      "stem": "Severe hypertension develops in a woman with aortopathy. Which treatment statement is correct?",
+      "options": [
+        "Blood pressure control is unimportant in aortopathy",
+        "Intravenous hydralazine is the only first-line option",
+        "Labetalol, urapidil or nicardipine intravenously, or oral nifedipine or methyldopa, with hydralazine second-line",
+        "Avoid treatment to protect the fetus"
+      ],
+      "answerIndex": 2,
+      "explanation": "Strict control matters in aortopathy and hypertension; listed agents are options and intravenous hydralazine is second-line.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg30-xq10",
+      "stem": "A pregnant woman has chest pain. Which differential must be actively excluded?",
+      "options": [
+        "Only normal pregnancy discomfort",
+        "Only anaemia",
+        "Only reflux",
+        "Pulmonary embolism, acute coronary syndrome including spontaneous dissection, and acute aortic syndrome"
+      ],
+      "answerIndex": 3,
+      "explanation": "Chest pain requires exclusion of embolism, coronary syndrome including spontaneous dissection, and aortic syndrome rather than dismissal as physiological.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg30-xq11",
+      "stem": "Which delivery mode principle applies to most women with cardiovascular disease?",
+      "options": [
+        "Vaginal delivery is recommended in most, with caesarean for obstetric or specified cardiac indications",
+        "Routine early induction for stable disease",
+        "Delivery location need not follow risk class",
+        "Caesarean for every cardiac diagnosis"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vaginal birth suits most women; caesarean is for obstetric indications, severe heart failure, uncontrolled arrhythmia, severe outflow obstruction or labour on vitamin K antagonists.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg30-xq12",
+      "stem": "A high-risk anticoagulated woman approaches planned delivery. Which neuraxial principle is safest?",
+      "options": [
+        "Neuraxial block immediately after therapeutic heparin",
+        "Convert and time anticoagulation so clotting assessment is normal before regional anaesthesia",
+        "Deliver vaginally while fully anticoagulated with warfarin",
+        "Stop monitoring anti-Xa or INR"
+      ],
+      "answerIndex": 1,
+      "explanation": "Peripartum switching balances thrombosis and bleeding; high-risk conversion to intravenous heparin and normal clotting assessment precede regional anaesthesia.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg30-xq13",
+      "stem": "Why can deterioration occur after discharge following delivery?",
+      "options": [
+        "Monitoring causes decompensation",
+        "Early ambulation is prohibited",
+        "Haemodynamic risk ends at birth",
+        "Postpartum fluid shifts and dissection or heart failure risk persist beyond delivery"
+      ],
+      "answerIndex": 3,
+      "explanation": "Autotransfusion and fluid shifts risk hypertension, heart failure and stroke postpartum, and most dissections occur postpartum, so vigilance continues after discharge.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg30-xq14",
+      "stem": "During maternal cardiac arrest in later pregnancy, which action is correct?",
+      "options": [
+        "Manual left uterine displacement, access above the diaphragm and standard resuscitation drugs",
+        "Tilt and delay compressions",
+        "Avoid obstetric involvement",
+        "Withhold resuscitation drugs for teratogenicity"
+      ],
+      "answerIndex": 0,
+      "explanation": "Displacement relieves aortocaval compression, access above the diaphragm aids drug delivery, and teratogenicity fears must not withhold resuscitation drugs.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg30-xq15",
+      "stem": "Which contraception counselling point fits high thromboembolic risk cardiovascular disease?",
+      "options": [
+        "Combined pill is preferred",
+        "Long-acting reversible methods are safest and most effective, with progestin-only options considered",
+        "Emergency contraception need not be discussed",
+        "Counselling starts only after pregnancy"
+      ],
+      "answerIndex": 1,
+      "explanation": "Counselling starts from menarche; intrauterine devices and implant are safest, while combined pills carry thrombotic and hypertensive risks in many lesions.",
+      "sourceSection": "10"
+    }
+  ]
+}

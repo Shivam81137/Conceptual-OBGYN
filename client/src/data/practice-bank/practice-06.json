@@ -1,0 +1,303 @@
+{
+  "flashcards": [
+    {
+      "back": "The basement membrane. All dysplastic change in CIN remains above an intact basement membrane; penetration through it into stroma defines invasive carcinoma, whatever the grade of atypia above it.",
+      "front": "What single histological feature separates CIN from invasive cervical carcinoma?",
+      "id": "pg06-xf01",
+      "sourceSection": "02"
+    },
+    {
+      "back": "An estimated 10-12 years on average from precursor to invasive carcinoma, with wide individual variation. HPV 16 and 18 together cause approximately 78% of cervical cancers globally.",
+      "front": "How long does precursor-to-invasive progression take on average, and which types dominate cancer causation?",
+      "id": "pg06-xf02",
+      "sourceSection": "03"
+    },
+    {
+      "back": "About 60% regress, 25% persist, 11% progress to CIN 2 or worse and about 2% progress to CIN 3 or worse. That is why observation, not routine ablation or excision, is usual for CIN 1.",
+      "front": "State the natural-history split for CIN 1 from the meta-analytic update.",
+      "id": "pg06-xf03",
+      "sourceSection": "03"
+    },
+    {
+      "back": "CIN 3 persists in about 67% and regresses in only about 28%, making it a committed precursor needing treatment in non-pregnant women. CIN 2 regresses in about 55%, especially in younger women, so overtreatment is avoided in selected cases.",
+      "front": "How does CIN 3 natural history differ from CIN 2?",
+      "id": "pg06-xf04",
+      "sourceSection": "03"
+    },
+    {
+      "back": "Repeated detection of the same high-risk type over 6-12 months. A single positive test is not persistence, since about 90% of incident infections clear within 2 years.",
+      "front": "What defines persistent HPV infection, as opposed to a single positive test?",
+      "id": "pg06-xf05",
+      "sourceSection": "02"
+    },
+    {
+      "back": "DNMT3L is a regulatory cofactor without catalytic activity that facilitates DNMT3A and 3B. DNMT1 maintains existing methylation during replication, while DNMT3A and 3B establish new de novo methylation patterns.",
+      "front": "What is DNMT3L, and how does it differ from DNMT1 and DNMT3A or 3B?",
+      "id": "pg06-xf06",
+      "sourceSection": "02"
+    },
+    {
+      "back": "FAM19A4, miR-124-2, PAX1, CADM1, MAL and EPB41L3 promoter methylation indicate transforming disease and are promising triage markers, but they do not yet replace validated screening or histology.",
+      "front": "Name host methylation biomarkers under study and their current status.",
+      "id": "pg06-xf07",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Adjudicating morphologic CIN 2, separating HSIL from mimics, resolving pathologist disagreement where high-grade disease is in the differential, and biopsies of CIN 1 or less after high-risk cytology to seek a missed focal high-grade lesion.",
+      "front": "List the approved indications for tissue p16 immunohistochemistry.",
+      "id": "pg06-xf08",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Routinely on unequivocal negative, unequivocal CIN 1 or unequivocal CIN 3 biopsies. It is an adjunct for equivocal morphology and never upgrades unequivocal CIN 1 to HSIL on staining alone.",
+      "front": "When is tissue p16 immunohistochemistry not recommended?",
+      "id": "pg06-xf09",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Immature squamous metaplasia, atrophy, reparative atypia and tangential sectioning. Block-positive p16 supports HSIL only when H and E morphology is compatible with CIN 2 or CIN 3.",
+      "front": "Which histological mimics of HSIL can p16 help distinguish?",
+      "id": "pg06-xf10",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Primary HPV DNA screening starts at age 25 and repeats every 3-5 years. Extended genotyping is not specifically recommended for women living with HIV because the evidence is unassessed.",
+      "front": "What screening schedule applies to women living with HIV, and what is not recommended?",
+      "id": "pg06-xf11",
+      "sourceSection": "04"
+    },
+    {
+      "back": "No genotyping gives a pooled carcinogenic result; limited genotyping separates HPV 16 and 18 with or without 45; extended genotyping adds risk groups for remaining types; full genotyping reports each high-risk type separately.",
+      "front": "What are the four levels of HPV genotyping output?",
+      "id": "pg06-xf12",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Simpler screen-and-treat approaches, such as treating all carcinogenic HPV-positive women or treating groups 1a and 1b directly, minimise loss to follow-up when completion falls below 60% at any step.",
+      "front": "What strategy suits a low follow-up capacity screening programme?",
+      "id": "pg06-xf13",
+      "sourceSection": "10"
+    },
+    {
+      "back": "The lesion must cover less than 75% of the ectocervix with no vaginal extension, the whole transformation zone and upper lesion limit fully visible, and no suspicion of invasive or microinvasive carcinoma.",
+      "front": "What lesion-size limit applies to ablative treatment eligibility?",
+      "id": "pg06-xf14",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Treatment is generally deferred until after delivery, including for CIN 3, because pregnancy does not worsen CIN in the short term. Colposcopy with directed biopsy excludes invasion when suspected, and endocervical curettage is unacceptable.",
+      "front": "How is CIN managed during pregnancy?",
+      "id": "pg06-xf15",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Atypia through more than two-thirds to full thickness with intact basement membrane is CIN 3. Stromal penetration through the membrane would define invasive carcinoma.",
+      "id": "pg06-xq01",
+      "options": [
+        "Adenocarcinoma in situ",
+        "Invasive squamous carcinoma",
+        "CIN 3, a high-grade precursor above the basement membrane",
+        "LSIL"
+      ],
+      "sourceSection": "02",
+      "stem": "Biopsy shows full-thickness atypia with an intact basement membrane. What is the diagnosis category?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "HPV 16 and 18 account for approximately 78% of cervical cancers, with an estimated 10-12 year average latency. Persistence needs repeated same-type detection over 6-12 months and vaccination is prophylactic only.",
+      "id": "pg06-xq02",
+      "options": [
+        "Most cancers arise within months of infection",
+        "A single HPV-positive test equals persistence",
+        "Vaccination treats established CIN",
+        "HPV 16 and 18 cause about 78% of cervical cancers and precursor-to-invasion averages 10-12 years"
+      ],
+      "sourceSection": "03",
+      "stem": "Which statement about cervical cancer causation and latency is correct?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "CIN 1 is productive infection with about 60% regression, 25% persistence and about 2% progression to CIN 3 or worse, so observation is usual and routine treatment is overtreatment.",
+      "id": "pg06-xq03",
+      "options": [
+        "Observation with surveillance, as about 60% regress and only about 2% reach CIN 3 or worse",
+        "Thermal ablation in every case",
+        "Hysterectomy",
+        "Routine excision"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman has biopsy-confirmed CIN 1 and no high-risk features. What is the usual management?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "CIN 3 is a committed high-grade precursor with about 67% persistence and 28% regression. CIN 2 regresses in about 55%, especially in younger women, allowing selected observation.",
+      "id": "pg06-xq04",
+      "options": [
+        "It always regresses",
+        "It persists in about 67% and regresses in only about 28%, unlike the more regressive CIN 2",
+        "It is a productive infection only",
+        "It never progresses"
+      ],
+      "sourceSection": "03",
+      "stem": "How does CIN 3 behaviour justify treatment in a non-pregnant woman?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Persistence is repeated same-type detection over 6-12 months and drives E6 and E7 transforming activity. A single positive test usually clears, with about 90% clearing within 2 years.",
+      "id": "pg06-xq05",
+      "options": [
+        "Vaccine failure in all cases",
+        "Transient productive infection",
+        "Persistent infection, the state leading to transforming infection and HSIL",
+        "Invasive carcinoma"
+      ],
+      "sourceSection": "02",
+      "stem": "The same high-risk HPV type is detected repeatedly over 6-12 months. What does this define?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "DNMT3L lacks catalytic activity and facilitates DNMT3A and 3B. DNMT1 maintains methylation and DNMT3A and 3B create de novo patterns.",
+      "id": "pg06-xq06",
+      "options": [
+        "DNMT3B",
+        "DNMT1",
+        "DNMT3A",
+        "DNMT3L"
+      ],
+      "sourceSection": "02",
+      "stem": "Which enzyme is a non-catalytic regulatory cofactor rather than a methyltransferase?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "Host methylation biomarkers signal transforming disease but remain triage or monitoring tools. Diagnosis of CIN stays histological with colposcopy-directed biopsy.",
+      "id": "pg06-xq07",
+      "options": [
+        "Promising triage markers for transforming disease that do not yet replace validated screening or histology",
+        "It diagnoses invasion directly",
+        "It is the WHO 2026 genotyping test",
+        "It replaces histology"
+      ],
+      "sourceSection": "06",
+      "stem": "A methylation panel including FAM19A4 and PAX1 is proposed instead of biopsy. What is its status?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "p16 adjudicates equivocal CIN 2 and HSIL mimics such as immature metaplasia, atrophy and reparative atypia. Block positivity supports HSIL only with compatible morphology and never proves invasion.",
+      "id": "pg06-xq08",
+      "options": [
+        "It is contraindicated",
+        "It is indicated to adjudicate equivocal CIN 2 and separate HSIL from mimics",
+        "It replaces H and E morphology entirely",
+        "It proves stromal invasion"
+      ],
+      "sourceSection": "08",
+      "stem": "Morphology is equivocal between CIN 2 and immature squamous metaplasia. What is the role of p16 immunohistochemistry?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "p16 is not recommended routinely for unequivocal negative, CIN 1 or CIN 3 biopsies; it is reserved for equivocal cases. Invasion is judged by basement-membrane breach, not p16.",
+      "id": "pg06-xq09",
+      "options": [
+        "p16 distinguishes CIN 3 from invasion",
+        "p16 is mandatory before treatment",
+        "Routine p16 is not recommended for unequivocal CIN 3",
+        "Negative p16 would downgrade it to LSIL automatically"
+      ],
+      "sourceSection": "08",
+      "stem": "A biopsy is unequivocal CIN 3 on morphology. What is correct about p16 staining?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Women living with HIV start primary HPV DNA screening at age 25 every 3-5 years. Extended genotyping is not specifically recommended for this group because evidence is unassessed.",
+      "id": "pg06-xq10",
+      "options": [
+        "No screening is needed on antiretroviral therapy",
+        "Extended genotyping is specifically recommended for her group",
+        "Cytology only after symptoms develop",
+        "Start at age 25 with primary HPV DNA testing every 3-5 years"
+      ],
+      "sourceSection": "04",
+      "stem": "A woman living with HIV asks about cervical screening. Which schedule applies?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "Limited genotyping separates HPV 16 and 18, with or without 45, and pools other carcinogenic types. Extended genotyping adds risk groups and full genotyping reports every type.",
+      "id": "pg06-xq11",
+      "options": [
+        "Limited genotyping",
+        "Extended genotyping",
+        "Full genotyping",
+        "No genotyping"
+      ],
+      "sourceSection": "08",
+      "stem": "An assay separately identifies HPV 16 and 18 and pools the remaining carcinogenic types. What level of genotyping is this?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Below 60% completion at any step is low follow-up capacity, favouring screen-and-treat to minimise loss to follow-up. High-capacity programmes can genotype and triage group 1d.",
+      "id": "pg06-xq12",
+      "options": [
+        "Complex genotyping triage with many visits",
+        "Simpler screen-and-treat, such as treating all carcinogenic HPV-positive women or groups 1a and 1b directly",
+        "Stopping screening",
+        "Treating only group 1d"
+      ],
+      "sourceSection": "10",
+      "stem": "A programme completes under 60% of women at the treatment step. Which approach does the framework favour?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Ablation requires a lesion under 75% of the ectocervix, no vaginal extension, full visualisation and no invasion suspicion. Larger lesions need excision or referral.",
+      "id": "pg06-xq13",
+      "options": [
+        "Thermal ablation",
+        "Cryotherapy",
+        "Excisional treatment or referral, as the lesion exceeds the ablation size limit",
+        "Observation without histology"
+      ],
+      "sourceSection": "10",
+      "stem": "A fully visible HSIL lesion covers more than 75% of the ectocervix. What treatment route applies?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "CIN treatment, including CIN 3, is generally deferred in pregnancy; colposcopy and directed biopsy exclude invasion when suspected. Endocervical curettage is unacceptable in pregnancy.",
+      "id": "pg06-xq14",
+      "options": [
+        "Thermal ablation now",
+        "Endocervical curettage to stage the lesion",
+        "Immediate excision",
+        "Defer treatment until after delivery, with colposcopy to exclude invasion and no endocervical curettage"
+      ],
+      "sourceSection": "10",
+      "stem": "CIN 3 is diagnosed during pregnancy without suspicion of invasion. What is correct?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "CIN is usually asymptomatic and invisible; a visible exophytic, ulcerated or friable lesion suggests invasion and needs biopsy with oncology referral. Suspected invasion is an absolute contraindication to ablation.",
+      "id": "pg06-xq15",
+      "options": [
+        "Suspicion of invasive carcinoma requiring biopsy and referral, never ablation",
+        "Normal transformation zone",
+        "A screening result that needs no histology",
+        "Typical asymptomatic CIN needing ablation"
+      ],
+      "sourceSection": "07",
+      "stem": "A visible friable exophytic cervical lesion with contact bleeding is found. What is the correct interpretation?"
+    }
+  ],
+  "module": "06"
+}

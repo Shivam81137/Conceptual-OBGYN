@@ -1,0 +1,305 @@
+{
+  "flashcards": [
+    {
+      "back": "All negative means susceptible, so offer vaccination. HBsAg positive with total anti-HBc positive means current infection. HBsAg negative with anti-HBs and total anti-HBc positive means immunity after natural infection, whereas anti-HBs positive with anti-HBc negative means vaccine-induced immunity.",
+      "front": "How are the four main triple-panel patterns interpreted?",
+      "id": "pg20-xf01",
+      "sourceSection": "08"
+    },
+    {
+      "back": "HBsAg negative, anti-HBs negative and total anti-HBc positive is an indeterminate pattern. It is not automatically immunity or susceptibility and needs specialist interpretation and referral rather than labelling as vaccine immunity.",
+      "front": "What does isolated total anti-HBc mean and what should happen next?",
+      "id": "pg20-xf02",
+      "sourceSection": "08"
+    },
+    {
+      "back": "HBeAg often correlates with active replication and higher infectivity, but quantitative HBV DNA is the key marker for prophylaxis decisions. IgM anti-HBc supports recent or acute infection when acute hepatitis is suspected; anti-HBe may appear after HBeAg seroconversion and is read with the full profile.",
+      "front": "What do HBeAg and IgM anti-HBc each contribute to assessment?",
+      "id": "pg20-xf03",
+      "sourceSection": "02"
+    },
+    {
+      "back": "Baseline liver function tests, quantitative HBV DNA and HBeAg; assessment for cirrhosis, portal hypertension or advanced liver disease; testing for HIV, HCV and HDV; hepatitis A immunity with vaccination if susceptible; review of alcohol, medicines and hepatotoxic exposures; and referral to hepatology or infectious diseases.",
+      "front": "What evaluation follows a positive HBsAg in pregnancy?",
+      "id": "pg20-xf04",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Yes. Offer vaccination during pregnancy to people without serological immunity or a documented vaccination history; pregnancy is not a contraindication or a reason to withhold it. Vaccination prevents infection in a susceptible person and is not treatment for established HBsAg-positive infection.",
+      "front": "Should a susceptible pregnant person be offered hepatitis B vaccination?",
+      "id": "pg20-xf05",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Continue tenofovir alafenamide through pregnancy according to SMFM guidance, rather than switching solely because of pregnancy. Choice between formulations otherwise uses shared decision-making with specialist input, considering renal and bone risk, prior treatment and likely long-term therapy.",
+      "front": "What if a woman is already taking tenofovir alafenamide before pregnancy?",
+      "id": "pg20-xf06",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Repeat liver function tests and HBV DNA in the early third trimester at 28 to 32 weeks. This rechecks both maternal liver status and whether the perinatal prophylaxis threshold has been reached, instead of starting tenofovir at booking for prevention alone.",
+      "front": "If tenofovir is not started and there is no maternal treatment indication, what repeat testing is done?",
+      "id": "pg20-xf07",
+      "sourceSection": "09"
+    },
+    {
+      "back": "By informed shared decision-making, not absolute prohibition. Discuss the theoretical transmission risk from fetal exposure to maternal blood, particularly with a high viral load, against the value of the procedure.",
+      "front": "How are amniocentesis and chorionic villus sampling approached in maternal hepatitis B?",
+      "id": "pg20-xf08",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Standard infection-prevention precautions only. No routine special isolation or separate labour pathway is required, and routine intrapartum care is not altered solely because of chronic hepatitis B.",
+      "front": "What infection-control precautions apply in labour for chronic hepatitis B?",
+      "id": "pg20-xf09",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Discard milk from the affected breast until it heals, while continuing to feed or express from the unaffected breast. Breastfeeding itself is not contraindicated once the infant has received immunoprophylaxis at birth.",
+      "front": "What should a breast-feeding mother with hepatitis B do if a nipple is bleeding or cracked?",
+      "id": "pg20-xf10",
+      "sourceSection": "05"
+    },
+    {
+      "back": "Assess household and sexual contacts for infection and immunity and vaccinate susceptible contacts. Counsel against sharing razors, toothbrushes or other blood-contaminated items; ordinary social contact and shared meals are not reasons for isolation.",
+      "front": "What household and sexual contact measures follow maternal hepatitis B diagnosis?",
+      "id": "pg20-xf11",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Fatigue, jaundice, right upper quadrant pain and rising ALT, although a flare can be asymptomatic and detected only on laboratory monitoring. Stopping treatment and the postpartum immune transition can cause flares during the first 6 months.",
+      "front": "How may a hepatitis flare present after stopping tenofovir, and when is the risk window?",
+      "id": "pg20-xf12",
+      "sourceSection": "07"
+    },
+    {
+      "back": "Ongoing hepatitis B care with fibrosis assessment, hepatocellular carcinoma surveillance when indicated, liver follow-up especially postpartum and after stopping prophylaxis, and preconception counselling. Chronic infection is often asymptomatic until cirrhosis develops, so follow-up is not symptom-led alone.",
+      "front": "What long-term maternal follow-up does every HBsAg-positive patient need?",
+      "id": "pg20-xf13",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Test again on admission when there is clinical hepatitis or a risk factor for acute hepatitis B, even if earlier status is unavailable. Unknown status at any presentation for care should also be tested at that presentation.",
+      "front": "When is hepatitis B testing repeated on admission for delivery?",
+      "id": "pg20-xf14",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Give vaccine and HBIG at separate injection sites or limbs within 12 hours of birth, arranging both before delivery because the birth dose is time-critical. Record the exact time, product, dose, batch and injection site in the newborn record and on the neonatal handover.",
+      "front": "How should neonatal vaccine and HBIG administration be documented and given?",
+      "id": "pg20-xf15",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Isolated total anti-HBc is indeterminate, not automatically immunity or susceptibility. Anti-HBc indicates natural exposure and is never produced by vaccination, so it cannot prove vaccine immunity.",
+      "id": "pg20-xq01",
+      "options": [
+        "Indeterminate isolated anti-HBc needing specialist interpretation",
+        "Vaccine-induced immunity",
+        "Current infection requiring tenofovir prophylaxis",
+        "Susceptible with no further assessment needed"
+      ],
+      "sourceSection": "08",
+      "stem": "A pregnant woman is HBsAg negative, anti-HBs negative and total anti-HBc positive. How is this pattern classified?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "An all-negative panel means susceptible, and vaccination is offered in pregnancy. Tenofovir prophylaxis is for high HBV DNA in the third trimester, not for a susceptible uninfected person.",
+      "id": "pg20-xq02",
+      "options": [
+        "HBIG during pregnancy",
+        "Hepatitis B vaccination; pregnancy is not a contraindication",
+        "Tenofovir prophylaxis from booking",
+        "No action until after delivery"
+      ],
+      "sourceSection": "10",
+      "stem": "A pregnant woman has an all-negative triple panel and no documented complete vaccine history. What is offered?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Someone already on tenofovir alafenamide continues it through pregnancy. Vaccination is prevention for susceptible people, not treatment for established HBsAg-positive infection.",
+      "id": "pg20-xq03",
+      "options": [
+        "Stop it immediately at booking",
+        "Switch automatically to no treatment",
+        "Continue tenofovir alafenamide through pregnancy",
+        "Replace it with vaccination"
+      ],
+      "sourceSection": "08",
+      "stem": "A woman with chronic hepatitis B was already taking tenofovir alafenamide before pregnancy. What is the SMFM position?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "With bleeding nipples, discard milk from the affected breast until healed while continuing from the unaffected side. Breastfeeding overall is not contraindicated after neonatal immunoprophylaxis.",
+      "id": "pg20-xq04",
+      "options": [
+        "Stop breast feeding permanently",
+        "Continue feeding from the bleeding side without change",
+        "Discard all milk from both breasts",
+        "Discard milk from the affected breast until healed and continue the other side"
+      ],
+      "sourceSection": "10",
+      "stem": "A breast-feeding mother with hepatitis B develops a bleeding cracked nipple on one side. What advice is correct?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Contacts are screened and susceptible contacts vaccinated, with advice against sharing razors or toothbrushes. Ordinary social contact and shared meals do not require isolation.",
+      "id": "pg20-xq05",
+      "options": [
+        "Assess for infection and immunity and vaccinate susceptible contacts",
+        "Isolate the mother from shared meals",
+        "Give every contact HBIG regardless of immunity",
+        "No contact assessment is needed"
+      ],
+      "sourceSection": "10",
+      "stem": "After a maternal hepatitis B diagnosis, what is correct for household and sexual contacts?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Invasive prenatal procedures need informed shared decision-making rather than absolute prohibition, particularly considering viral load. Caesarean is not performed solely to prevent hepatitis B transmission.",
+      "id": "pg20-xq06",
+      "options": [
+        "Absolute prohibition because of hepatitis B",
+        "Shared decision-making weighing transmission risk against the value of the procedure",
+        "Caesarean afterwards to cancel the risk",
+        "Tenofovir at booking solely to permit the procedure"
+      ],
+      "sourceSection": "10",
+      "stem": "A woman with hepatitis B and a high viral load is considering amniocentesis. What approach is recommended?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Invasive procedures may theoretically increase exposure, so necessity is assessed, but indicated obstetric care is not denied solely for hepatitis B. Standard precautions apply without special isolation.",
+      "id": "pg20-xq07",
+      "options": [
+        "Deny it solely because of hepatitis B",
+        "Use isolation precautions beyond standard practice",
+        "Assess clinical necessity and do not deny indicated care for hepatitis B alone",
+        "Perform caesarean instead in all such cases"
+      ],
+      "sourceSection": "10",
+      "stem": "A fetal scalp electrode is clinically indicated in labour for a woman with chronic hepatitis B. What is correct?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "On admission for delivery, test again when there is clinical hepatitis or a risk factor for acute hepatitis B. Screening is universal in every pregnancy, not risk-factor only.",
+      "id": "pg20-xq08",
+      "options": [
+        "Wait until the postnatal visit to test",
+        "Rely on risk-factor screening alone",
+        "Test only if she requests it",
+        "Test again on admission for delivery"
+      ],
+      "sourceSection": "08",
+      "stem": "A woman is admitted for delivery with clinical hepatitis and no available hepatitis B status. What testing action is correct?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Positive HBsAg at post-vaccination serology identifies infection and requires specialist assessment. Protective anti-HBs confirms success, and anti-HBc is not used routinely in infants.",
+      "id": "pg20-xq09",
+      "options": [
+        "Infection requiring specialist assessment",
+        "Passive maternal transfer only; ignore it",
+        "Protective immunity confirmed",
+        "A reason to check anti-HBc routinely"
+      ],
+      "sourceSection": "08",
+      "stem": "Post-vaccination serology in an infant shows positive HBsAg. What does this mean?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "A protective anti-HBs level confirms successful response, while positive HBsAg would indicate infection. The infant panel uses only HBsAg and anti-HBs.",
+      "id": "pg20-xq10",
+      "options": [
+        "Current infection",
+        "Immunoprophylaxis success confirmed",
+        "Indeterminate isolated anti-HBc pattern",
+        "Vaccine series must restart automatically"
+      ],
+      "sourceSection": "09",
+      "stem": "Post-vaccination serology shows HBsAg negative with a protective anti-HBs level. What is the interpretation?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Stopping tenofovir and the postpartum immune transition can cause flares in the first 6 months, presenting with fatigue, jaundice, pain and rising ALT. Prompt review is needed, with HBV DNA and ALT monitoring.",
+      "id": "pg20-xq11",
+      "options": [
+        "Normal postpartum recovery needing no review",
+        "Vaccine-induced immunity",
+        "Hepatitis flare requiring prompt reassessment",
+        "An indication to check infant anti-HBc"
+      ],
+      "sourceSection": "07",
+      "stem": "Weeks after stopping prevention-only tenofovir, a woman develops fatigue, jaundice and right upper quadrant pain with rising ALT. What is the concern?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Evaluation includes HIV, HCV and HDV testing, hepatitis A immunity with vaccination if susceptible, liver tests, HBV DNA and HBeAg. HBV DNA is the key quantitative marker for decisions.",
+      "id": "pg20-xq12",
+      "options": [
+        "HBeAg alone without HBV DNA",
+        "No co-infection testing in pregnancy",
+        "Infant anti-HBc testing",
+        "HIV, HCV and HDV testing plus hepatitis A immunity"
+      ],
+      "sourceSection": "08",
+      "stem": "A newly identified HBsAg-positive pregnant woman is being evaluated. Which co-infection and immunity assessment is included?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "HBeAg often correlates with active replication and higher infectivity, yet eligibility for third-trimester tenofovir is set by quantitative HBV DNA above 200,000 IU/mL.",
+      "id": "pg20-xq13",
+      "options": [
+        "HBeAg correlates with replication and infectivity, but HBV DNA is the key quantitative marker",
+        "HBeAg positivity proves the DNA threshold is met",
+        "HBeAg replaces quantitative HBV DNA",
+        "HBeAg indicates vaccine immunity"
+      ],
+      "sourceSection": "02",
+      "stem": "Which statement about HBeAg is correct for perinatal prophylaxis decisions?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Without a maternal indication or prophylaxis, repeat liver function tests and HBV DNA at 28 to 32 weeks. This checks whether thresholds or liver status have changed.",
+      "id": "pg20-xq14",
+      "options": [
+        "No further liver or viral testing",
+        "Liver function tests and HBV DNA in the early third trimester at 28 to 32 weeks",
+        "Infant anti-HBc before birth",
+        "HBsAg only after delivery"
+      ],
+      "sourceSection": "09",
+      "stem": "A woman with hepatitis B has no maternal treatment indication and tenofovir is not started. What repeat testing is planned?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "Prophylaxis is time-critical within 12 hours and must not wait for an unknown maternal result. Separate sites, advance arrangement and full recording are correct practice.",
+      "id": "pg20-xq15",
+      "options": [
+        "Vaccine and HBIG at separate injection sites",
+        "Recording time, product, dose, batch and site",
+        "Waiting for an unknown maternal result before protecting the newborn",
+        "Arranging vaccine and HBIG before delivery"
+      ],
+      "sourceSection": "10",
+      "stem": "Which of the following is NOT part of correct neonatal immunoprophylaxis practice?"
+    }
+  ],
+  "module": "20"
+}

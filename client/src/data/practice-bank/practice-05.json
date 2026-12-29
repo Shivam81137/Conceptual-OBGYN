@@ -1,0 +1,306 @@
+{
+  "flashcards": [
+    {
+      "back": "MMRd, because the hierarchy gives POLEmut dominance over MMRd and p53abn, and MMRd dominance over p53abn. The dominant genomic driver determines the group, interpreted alongside stage, grade and LVSI.",
+      "front": "A tumour is both MMR-deficient and p53-abnormal. Which molecular group is assigned?",
+      "id": "pg05-xf01",
+      "sourceSection": "08"
+    },
+    {
+      "back": "MLH1 and PMS2 function as a heterodimer, so loss of MLH1 commonly produces coordinate loss of both stains. Likewise MSH2 and MSH6 pair together, while isolated PMS2 or MSH6 loss points to those genes.",
+      "front": "Why does MLH1 loss usually come with PMS2 loss on immunohistochemistry?",
+      "id": "pg05-xf02",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Internal non-neoplastic controls in stroma, lymphocytes and normal glands must stain satisfactorily. Weak, heterogeneous or equivocal tumour staining needs expert pathology review and possibly additional molecular or MSI testing.",
+      "front": "What must be satisfactory before MMR protein loss can be interpreted?",
+      "id": "pg05-xf03",
+      "sourceSection": "06"
+    },
+    {
+      "back": "No. MLH1 methylation is relevant only when MLH1 is lost. MSH2 and MSH6 loss, isolated MSH6 loss or isolated PMS2 loss follow the hereditary-cancer pathway according to the loss pattern.",
+      "front": "IHC shows MSH2 and MSH6 loss. Is MLH1 promoter methylation the reflex test?",
+      "id": "pg05-xf04",
+      "sourceSection": "08"
+    },
+    {
+      "back": "No. Only a pathogenic exonuclease-domain POLE mutation defines POLEmut, producing proofreading failure and an ultramutated phenotype. Variants of unknown significance should not be treated as POLEmut for de-escalation.",
+      "front": "Does any POLE variant make a tumour POLEmut?",
+      "id": "pg05-xf05",
+      "sourceSection": "09"
+    },
+    {
+      "back": "No. Advanced-stage POLEmut is an evidence-limited, uncertain-risk area. Observation is supported only in defined stage I-II low-risk categories, and complex cases need individualised MDT discussion.",
+      "front": "Can early-stage POLEmut de-escalation be extrapolated to advanced-stage POLEmut disease?",
+      "id": "pg05-xf06",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Consider vaginal brachytherapy to reduce vaginal-vault recurrence, with observation an alternative in selected patients, especially younger women with low-grade tumours, after discussing recurrence risk and salvage options.",
+      "front": "What are the adjuvant options in intermediate-risk endometrial carcinoma?",
+      "id": "pg05-xf07",
+      "sourceSection": "10"
+    },
+    {
+      "back": "EBRT with concurrent or adjuvant chemotherapy, or sequential chemotherapy followed by radiotherapy; chemotherapy with or without vaginal brachytherapy is an alternative in selected patients. EBRT controls the pelvis and chemotherapy treats occult distant disease.",
+      "front": "What adjuvant treatment defines the high-risk group?",
+      "id": "pg05-xf08",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Adjuvant chemotherapy combined with an immune-checkpoint inhibitor, with or without EBRT, should be considered as an MDT decision. MMRd hypermutation and neoantigen load underlie checkpoint-inhibitor responsiveness.",
+      "front": "What extra adjuvant option is considered in selected stage IIIm-IVAm MMRd cancer?",
+      "id": "pg05-xf09",
+      "sourceSection": "10"
+    },
+    {
+      "back": "HER2 assessment is considered in advanced or recurrent p53abn disease and in serous carcinoma or carcinosarcoma. An IHC 2+ or equivocal result requires in-situ hybridisation to resolve HER2 status.",
+      "front": "When is HER2 in-situ hybridisation needed after immunohistochemistry?",
+      "id": "pg05-xf10",
+      "sourceSection": "08"
+    },
+    {
+      "back": "NSMP is heterogeneous and intermediate in outcome. Grade and oestrogen-receptor expression refine risk, and ER positivity also predicts likelihood of response to endocrine therapy in advanced or recurrent disease.",
+      "front": "Why must NSMP tumours not be treated as one uniform risk group?",
+      "id": "pg05-xf11",
+      "sourceSection": "08"
+    },
+    {
+      "back": "It combined glandular architecture and nuclear atypia into simple, complex, simple with atypia and complex with atypia. WHO 2014 replaced it with two categories based on cytological atypia alone, since architecture is not the defining split.",
+      "front": "What did the WHO 1994 hyperplasia system use, and why is it obsolete?",
+      "id": "pg05-xf12",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Progression to atypical hyperplasia, no histological regression after 12 months, relapse after treatment, persistent bleeding, or inability to comply with treatment or surveillance, in a woman not preserving fertility. It is not first-line therapy.",
+      "front": "When does hyperplasia without atypia warrant hysterectomy rather than continued progestogen?",
+      "id": "pg05-xf13",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Ablation cannot guarantee complete persistent destruction and intrauterine adhesions compromise future histological surveillance, risking obscured persistent or occult carcinoma. Biopsy follow-up must remain possible.",
+      "front": "Why is endometrial ablation avoided in endometrial hyperplasia?",
+      "id": "pg05-xf14",
+      "sourceSection": "10"
+    },
+    {
+      "back": "Tamoxifen is a partial oestrogen agonist in the uterus and long-term exposure increases polyps, hyperplasia and carcinoma. Aromatase inhibitors are not known to increase endometrial hyperplasia or cancer risk in the same way.",
+      "front": "How do aromatase inhibitors compare with tamoxifen for endometrial risk?",
+      "id": "pg05-xf15",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "The hierarchy is POLEmut over MMRd and p53abn, and MMRd over p53abn. Without a pathogenic POLE mutation this tumour is classified MMRd.",
+      "id": "pg05-xq01",
+      "options": [
+        "p53abn",
+        "MMRd, as MMRd dominates p53abn in the hierarchy",
+        "NSMP",
+        "POLEmut"
+      ],
+      "sourceSection": "08",
+      "stem": "A tumour shows both MMR deficiency and abnormal p53 staining, without a POLE mutation. Which group is assigned?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "MLH1-PMS2 and MSH2-MSH6 are heterodimer pairs. Paired MLH1 and PMS2 loss triggers MLH1 promoter methylation testing and does not by itself prove Lynch syndrome.",
+      "id": "pg05-xq02",
+      "options": [
+        "It indicates POLE mutation",
+        "They are the same protein",
+        "MLH1 and PMS2 function as a heterodimer, so MLH1 loss commonly removes both stains",
+        "It proves Lynch syndrome"
+      ],
+      "sourceSection": "06",
+      "stem": "IHC shows coordinate loss of MLH1 and PMS2. What best explains the paired loss?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Loss can only be read when stromal, lymphocyte and normal gland controls stain properly. Weak or heterogeneous patterns need expert pathology review and additional molecular or MSI testing.",
+      "id": "pg05-xq03",
+      "options": [
+        "Proceed straight to germline testing as proven Lynch syndrome",
+        "Ignore MMR status entirely",
+        "Report definite MMR deficiency",
+        "Interpretation requires satisfactory internal controls; equivocal patterns need expert review and possibly MSI testing"
+      ],
+      "sourceSection": "06",
+      "stem": "MMR IHC shows weak heterogeneous staining and poor internal control staining. What is correct?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "MLH1 methylation is only for MLH1 loss. Isolated MSH6 loss can indicate MSH6-related deficiency and follows the germline evaluation pathway.",
+      "id": "pg05-xq04",
+      "options": [
+        "Hereditary-cancer pathway for possible MSH6-related deficiency, not MLH1 methylation",
+        "POLE sequencing only",
+        "No further assessment",
+        "MLH1 promoter methylation testing"
+      ],
+      "sourceSection": "08",
+      "stem": "IHC shows isolated MSH6 loss. Which reflex pathway is correct?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "POLEmut requires a pathogenic exonuclease-domain mutation causing proofreading failure. Variants of unknown significance must not be treated as POLEmut.",
+      "id": "pg05-xq05",
+      "options": [
+        "Classify as POLEmut and omit adjuvant therapy",
+        "Only pathogenic exonuclease-domain mutations define POLEmut; a variant of unknown significance should not drive de-escalation",
+        "Classify as p53abn",
+        "Repeat hysterectomy"
+      ],
+      "sourceSection": "09",
+      "stem": "Sequencing finds a POLE variant of unknown significance outside a proven pathogenic exonuclease pattern. How is it handled?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Excellent POLEmut prognosis and observation apply to defined early-stage groups. Advanced-stage disease is an uncertain-risk area where safe de-escalation cannot be assumed.",
+      "id": "pg05-xq06",
+      "options": [
+        "No surgery was needed either",
+        "Yes, POLEmut always needs no adjuvant therapy",
+        "No; advanced POLEmut is evidence-limited and de-escalation is defined only for stage I-II low-risk categories, needing MDT discussion",
+        "Yes, if grade is low"
+      ],
+      "sourceSection": "10",
+      "stem": "A patient with advanced-stage POLEmut carcinoma asks whether adjuvant therapy can simply be omitted as in early disease. What is correct?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Intermediate risk is managed by considering vaginal brachytherapy for vault control, or observation in selected patients after discussing recurrence and salvage. Chemoradiation belongs to high-risk disease.",
+      "id": "pg05-xq07",
+      "options": [
+        "No follow-up is needed",
+        "Pelvic EBRT for every patient",
+        "Mandatory chemoradiation",
+        "Consider vaginal brachytherapy, with observation an option in selected younger low-grade cases"
+      ],
+      "sourceSection": "10",
+      "stem": "Intermediate-risk endometrial carcinoma has been resected. Which adjuvant approach fits?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "High-risk disease receives combined locoregional and systemic treatment: EBRT plus chemotherapy or sequential chemotherapy and radiotherapy. Brachytherapy alone does not treat pelvic nodes equivalently.",
+      "id": "pg05-xq08",
+      "options": [
+        "EBRT with concurrent or adjuvant chemotherapy, or sequential chemotherapy and radiotherapy",
+        "Vaginal brachytherapy alone for pelvic nodal control",
+        "Endocrine therapy alone for all histologies",
+        "Observation alone"
+      ],
+      "sourceSection": "10",
+      "stem": "High-risk endometrial carcinoma after surgery needs adjuvant therapy. Which combination is standard in the framework?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "For selected stage IIIm-IVAm MMRd cancers, chemotherapy plus checkpoint inhibition with or without EBRT should be considered. MMRd is not uniformly low risk; stage and other features still matter.",
+      "id": "pg05-xq09",
+      "options": [
+        "Prophylactic LNG-IUS",
+        "Chemotherapy plus an immune-checkpoint inhibitor, with or without EBRT",
+        "Tamoxifen alone",
+        "No systemic therapy because MMRd is always low risk"
+      ],
+      "sourceSection": "10",
+      "stem": "Selected stage IIIm MMRd carcinoma is discussed at MDT. Which adjuvant addition should be considered?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "HER2 IHC 2+ or equivocal results require in-situ hybridisation. HER2 assessment is considered in advanced or recurrent p53abn, serous carcinoma and carcinosarcoma.",
+      "id": "pg05-xq10",
+      "options": [
+        "Test MLH1 methylation instead",
+        "Report HER2-negative",
+        "Perform in-situ hybridisation to resolve HER2 status",
+        "Start trastuzumab without confirmation in all cases"
+      ],
+      "sourceSection": "08",
+      "stem": "HER2 IHC in recurrent serous carcinoma returns 2+ and equivocal. What follows?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "NSMP is a heterogeneous intermediate group; grade and ER expression refine prognosis and treatment prediction rather than treating every NSMP tumour alike.",
+      "id": "pg05-xq11",
+      "options": [
+        "ER status is irrelevant in NSMP",
+        "NSMP status alone mandates chemotherapy",
+        "All NSMP tumours carry identical risk",
+        "Grade and ER status refine NSMP risk, and ER predicts endocrine-therapy responsiveness"
+      ],
+      "sourceSection": "08",
+      "stem": "Two NSMP tumours differ in grade and oestrogen-receptor expression. How should risk be judged?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "WHO 2014 replaced the 1994 simple and complex system with hyperplasia without atypia versus atypical hyperplasia, based on cytological atypia rather than glandular complexity.",
+      "id": "pg05-xq12",
+      "options": [
+        "WHO 2014 two categories based on cytological atypia; architecture is not the defining split",
+        "EIN is a benign diagnosis needing no follow-up",
+        "Architecture alone determines hysterectomy",
+        "WHO 1994 four-category system remains preferred"
+      ],
+      "sourceSection": "08",
+      "stem": "A report describes complex hyperplasia without atypia using architectural language. Which modern classification applies?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Hysterectomy is indicated for progression, no regression after 12 months, relapse, persistent bleeding or non-compliance. Cyclical progestogens are less effective and ablation compromises surveillance.",
+      "id": "pg05-xq13",
+      "options": [
+        "Continue indefinitely without biopsy",
+        "Reconsider hysterectomy, as no regression at 12 months is an indication",
+        "Switch to cyclical progestogen",
+        "Perform endometrial ablation"
+      ],
+      "sourceSection": "10",
+      "stem": "Hyperplasia without atypia shows no histological regression after 12 months of progestogen in a woman not seeking fertility. What is appropriate?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "Ablation risks incomplete destruction, recurrence and Asherman-type adhesions that obscure later sampling, leaving persistent or occult carcinoma undetected. Histological surveillance must remain possible.",
+      "id": "pg05-xq14",
+      "options": [
+        "It replaces biopsy follow-up",
+        "It cures hyperplasia too effectively",
+        "Destruction may be incomplete and adhesions compromise future histological surveillance",
+        "It prevents all future bleeding permanently"
+      ],
+      "sourceSection": "10",
+      "stem": "Why is endometrial ablation not recommended in hyperplasia?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Tamoxifen partially agonises the uterus, increasing polyps, hyperplasia and carcinoma with dose and duration. Aromatase inhibitors do not show the same endometrial risk signal, and routine prophylactic LNG-IUS is not recommended for tamoxifen users.",
+      "id": "pg05-xq15",
+      "options": [
+        "Both require routine prophylactic LNG-IUS",
+        "Tamoxifen protects the endometrium",
+        "Aromatase inhibitors carry the identical uterine agonist risk",
+        "Aromatase inhibitors are not known to increase hyperplasia or cancer risk in the way tamoxifen does"
+      ],
+      "sourceSection": "10",
+      "stem": "A breast-cancer patient on an aromatase inhibitor worries about the same endometrial risk as tamoxifen. What is correct?"
+    }
+  ],
+  "module": "05"
+}

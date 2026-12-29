@@ -1,0 +1,301 @@
+{
+  "module": "32",
+  "flashcards": [
+    {
+      "id": "pg32-xf01",
+      "front": "Why can structured screening prevent maternal cardiovascular deaths?",
+      "back": "A California toolkit algorithm applied antepartum and postpartum could have flagged most maternal deaths in the cited review. Considering cardiovascular disease in the differential could prevent a quarter or more of deaths.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg32-xf02",
+      "front": "How do plasma volume and red cell mass changes produce physiological anaemia?",
+      "back": "Plasma volume rises more than red cell mass, diluting haemoglobin despite increased red cells. This normal adaptation must be distinguished from pathological anaemia when breathlessness or fatigue is assessed.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg32-xf03",
+      "front": "Why does blood pressure rise again several days postpartum?",
+      "back": "Fluid shifts after delivery can raise blood pressure in the early puerperium, after the mid-pregnancy fall and labour surges. Postpartum hypertension therefore still needs review alongside cardiac symptoms.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg32-xf04",
+      "front": "Which normal late-pregnancy echocardiographic findings should not be overcalled as disease?",
+      "back": "Chamber enlargement, mild regurgitation, small pericardial effusion and diastolic dysfunction can be normal late in pregnancy. Interpretation needs symptoms, ejection fraction and lesion context, especially when peripartum cardiomyopathy is suspected.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg32-xf05",
+      "front": "How should exercise testing be adapted in pregnancy?",
+      "back": "Exercise testing helps known heart disease planning pregnancy; in asymptomatic women already pregnant, submaximal testing is used. It complements echocardiography and natriuretic peptide assessment in dilated cardiomyopathy.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg32-xf06",
+      "front": "Why is D-dimer not a routine test in pregnant cardiac assessment?",
+      "back": "Routine D-dimer is not recommended; chest pain instead needs troponin and electrocardiogram, with imaging targeted to embolism, dissection or ventricular function. A normal troponin in pre-eclampsia also needs cautious interpretation.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg32-xf07",
+      "front": "What fetal cardiac investigation follows maternal congenital heart disease?",
+      "back": "Fetal echocardiography is prompted by maternal congenital heart disease, alongside genetic counselling for syndromes and serial growth assessment because growth restriction is common in maternal cardiac disease.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg32-xf08",
+      "front": "Which obstetric drugs need caution in coronary or hypertensive cardiac disease?",
+      "back": "Carboprost and methylergonovine can cause vasospasm and hypertension, terbutaline can cause tachycardia or ischaemia, oxytocin needs slow titration, magnesium can cause hypotension and steroids cause fluid retention.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg32-xf09",
+      "front": "How does dilated cardiomyopathy risk present in pregnancy?",
+      "back": "Major cardiac events are common and mainly heart failure, even when ejection fraction is only moderately reduced. Baseline natriuretic peptide, echocardiography and exercise testing help stratify risk before or early in pregnancy.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg32-xf10",
+      "front": "What arrhythmia patterns have specific pregnancy clues?",
+      "back": "Paroxysmal supraventricular tachycardia is usually atrioventricular nodal re-entry, right ventricular outflow tract tachycardia responds to beta-blockers or verapamil, and long QT risk is highest postpartum so beta-blockers continue throughout.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg32-xf11",
+      "front": "Why must structural disease be excluded in any pregnancy arrhythmia?",
+      "back": "Arrhythmia may reveal congenital, valvular or cardiomyopathic disease that changes risk class, delivery planning and drug safety. History, electrocardiogram, echocardiography and Holter monitoring are targeted to symptoms.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg32-xf12",
+      "front": "What distinguishes takotsubo cardiomyopathy in the acute coronary differential?",
+      "back": "Takotsubo is an important differential when chest pain and troponin rise occur, especially postpartum, alongside coronary dissection. Stable patients with preserved ventricular function may follow a noninvasive approach with specialist input.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg32-xf13",
+      "front": "What anaesthetic approach is generally favoured for cardiac delivery?",
+      "back": "Antenatal anaesthesia consultation, epidural for vaginal delivery and neuraxial anaesthesia for caesarean where possible, because fewer arrhythmias occur. Caution is needed with outflow obstruction or cyanotic disease and anticoagulant timing.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg32-xf14",
+      "front": "Why is breastfeeding not automatically discouraged in peripartum cardiomyopathy?",
+      "back": "Feeding decisions are individualised by maternal stability and medication compatibility rather than diagnosis alone. Postpartum cardiology review should reconcile heart failure drugs with infant feeding plans.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg32-xf15",
+      "front": "What long-term follow-up follows hypertensive or adverse pregnancy outcomes?",
+      "back": "Cardiovascular risk factor management, blood pressure review and preconception counselling for future pregnancies are important. Risk persists beyond the early puerperium, so discharge does not end surveillance.",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg32-xq01",
+      "stem": "A breathless postpartum woman is reassured without cardiac screening. Which system change addresses this failure?",
+      "options": [
+        "Structured antepartum and postpartum cardiovascular screening with Pregnancy Heart Team referral when suspected",
+        "Routine D-dimer for every woman",
+        "Delay review until months after birth",
+        "Avoid troponin in chest pain"
+      ],
+      "answerIndex": 0,
+      "explanation": "Structured screening could flag most deaths, and suspected disease needs team assessment and risk classification rather than reassurance.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg32-xq02",
+      "stem": "Which blood pressure pattern is physiological in pregnancy?",
+      "options": [
+        "Severe hypertension is normal at term",
+        "Fall by mid-pregnancy, rise with contractions and possible rise days postpartum from fluid shifts",
+        "Steady fall until months postpartum",
+        "No change in labour"
+      ],
+      "answerIndex": 1,
+      "explanation": "Blood pressure falls mid-pregnancy, surges with contractions and may rise again with postpartum fluid shifts; severe values still need treatment.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg32-xq03",
+      "stem": "Echocardiography late in pregnancy shows chamber enlargement and mild regurgitation. Best interpretation?",
+      "options": [
+        "No follow-up is ever needed",
+        "Always severe valve disease",
+        "These can be normal late-pregnancy findings and need clinical and functional context",
+        "Peripartum cardiomyopathy is proven"
+      ],
+      "answerIndex": 2,
+      "explanation": "Chamber enlargement, mild regurgitation, small effusion and diastolic dysfunction may be physiological; reduced ejection fraction or symptoms change interpretation.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg32-xq04",
+      "stem": "Which test is not recommended routinely to exclude cardiac disease in pregnancy?",
+      "options": [
+        "Echocardiography for suspected cardiomyopathy",
+        "Electrocardiogram for chest pain",
+        "Troponin for chest pain",
+        "Routine D-dimer"
+      ],
+      "answerIndex": 3,
+      "explanation": "D-dimer is not routine; chest pain needs troponin and electrocardiogram, with targeted imaging and echocardiography as indicated.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg32-xq05",
+      "stem": "A woman with congenital heart disease is pregnant. Which fetal plan is appropriate?",
+      "options": [
+        "No fetal cardiac assessment",
+        "Fetal echocardiography, genetic counselling where relevant and serial growth assessment",
+        "Only maternal electrocardiogram",
+        "Avoid growth scans"
+      ],
+      "answerIndex": 1,
+      "explanation": "Maternal congenital disease prompts fetal echocardiography; syndromic risk needs counselling and growth restriction is common.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg32-xq06",
+      "stem": "Which drug caution is correct in coronary vasospasm risk?",
+      "options": [
+        "Oxytocin should be given as a rapid bolus in every cardiac patient",
+        "Methylergonovine and carboprost are preferred",
+        "Carboprost and methylergonovine need caution because of vasospasm and hypertension",
+        "Terbutaline prevents ischaemia"
+      ],
+      "answerIndex": 2,
+      "explanation": "Vasospasm and hypertension make carboprost and methylergonovine hazardous in susceptible patients; terbutaline risks tachycardia and oxytocin needs slow titration.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg32-xq07",
+      "stem": "Dilated cardiomyopathy with moderately reduced ejection fraction is found before pregnancy. Best counselling?",
+      "options": [
+        "ACE inhibitors should continue unchanged",
+        "Delivery planning can wait until labour",
+        "Risk is negligible unless ejection fraction is severely reduced",
+        "Major events, mainly heart failure, remain common and baseline peptide, echo and exercise assessment help stratify"
+      ],
+      "answerIndex": 3,
+      "explanation": "Moderate impairment still carries higher risk, with heart failure the main event; baseline assessment and team planning are needed.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg32-xq08",
+      "stem": "Palpitations with syncope occur in pregnancy. Which evaluation is most appropriate?",
+      "options": [
+        "Electrocardiogram, echocardiography to exclude structural disease and Holter monitoring as indicated",
+        "D-dimer alone",
+        "No cardiology referral",
+        "Assume normal pregnancy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Any arrhythmia requires search for structural disease; Holter helps palpitations, lightheadedness or syncope.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg32-xq09",
+      "stem": "Postpartum chest pain with troponin rise is evaluated. Which differential pair is key?",
+      "options": [
+        "Only mastitis",
+        "Only normal involution",
+        "Coronary artery dissection and takotsubo cardiomyopathy",
+        "Only reflux and anxiety"
+      ],
+      "answerIndex": 2,
+      "explanation": "Coronary dissection is the commonest pregnancy acute coronary cause, usually early postpartum, and takotsubo is an important differential.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg32-xq10",
+      "stem": "Which anaesthetic plan generally fits stable cardiac disease for caesarean?",
+      "options": [
+        "General anaesthesia for every cardiac patient",
+        "Ignore arrhythmia risk",
+        "No antenatal consultation",
+        "Neuraxial where possible after anticoagulant timing checks, with caution in outflow obstruction or cyanosis"
+      ],
+      "answerIndex": 3,
+      "explanation": "Neuraxial techniques are favoured where possible and may reduce arrhythmias, but lesion physiology and anticoagulant washout govern safety.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg32-xq11",
+      "stem": "A woman with peripartum cardiomyopathy wishes to breastfeed. Best advice?",
+      "options": [
+        "Individualise by stability and medication compatibility with cardiology review",
+        "Stop all cardiac drugs to breastfeed",
+        "No postpartum review is needed",
+        "Breastfeeding is always prohibited by the diagnosis"
+      ],
+      "answerIndex": 0,
+      "explanation": "Breastfeeding need not be discouraged in peripartum cardiomyopathy; medication compatibility and maternal status guide the plan.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg32-xq12",
+      "stem": "Which postpartum follow-up timing fits heart disease rather than hypertensive disorders alone?",
+      "options": [
+        "Discharge ends cardiac risk",
+        "Review in the early weeks after birth, sooner than routine late review, with vigilance for months",
+        "No review until the next pregnancy",
+        "Review only if caesarean occurred"
+      ],
+      "answerIndex": 1,
+      "explanation": "Heart disease review is early postpartum and risk persists through the early puerperium and beyond, with hospitalisations rising after birth.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg32-xq13",
+      "stem": "Severe hypertension is present in a woman with cardiac disease. Which principle applies?",
+      "options": [
+        "Ignore blood pressure if breathlessness is absent",
+        "Use methylergonovine freely",
+        "Avoid echocardiography when pulmonary oedema is possible",
+        "Treat severe-range blood pressure and assess for pulmonary oedema or cardiac decompensation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Severe hypertension needs treatment, and echocardiography helps distinguish cardiogenic from noncardiogenic pulmonary oedema, especially with pre-eclampsia.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg32-xq14",
+      "stem": "Which counselling point applies to aortic size in Marfan pregnancy?",
+      "options": [
+        "No aortic size guarantees safety; surveillance and delivery mode follow diameter thresholds and team advice",
+        "Surveillance is unnecessary if asymptomatic",
+        "Vaginal delivery is mandatory at every diameter",
+        "A small aorta guarantees safe pregnancy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Risk rises with diameter but no size guarantees safety; surveillance frequency and delivery thresholds are diameter based.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg32-xq15",
+      "stem": "A high-risk cardiac patient asks about future pregnancy after an adverse outcome. Best plan?",
+      "options": [
+        "Conceive without review",
+        "Prepregnancy cardiology review, risk factor optimisation, medication review and contraception until planning is complete",
+        "Stop beta-blockers for long QT before review",
+        "Avoid genetic counselling in congenital disease"
+      ],
+      "answerIndex": 1,
+      "explanation": "Future pregnancy needs hazard estimation, optimisation and specialist review; drugs should not be stopped before review and genetic risks addressed.",
+      "sourceSection": "10",
+      "caseBased": true
+    }
+  ]
+}

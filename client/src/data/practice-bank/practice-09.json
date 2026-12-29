@@ -1,0 +1,301 @@
+{
+  "module": "09",
+  "flashcards": [
+    {
+      "id": "pg09-xf01",
+      "front": "Distinguish screening, triage and diagnostic confirmation in primary HPV screening.",
+      "back": "Screening tests an asymptomatic population with the HPV DNA primary test to find increased risk. Triage is a second test on a positive screen, such as reflex cytology, to select who needs colposcopy. Diagnosis is colposcopy with directed biopsy and sampling where indicated; HPV and cytology do not establish tissue architecture.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg09-xf02",
+      "front": "What do NILM and ASC-US mean, and what trap follows a NILM result?",
+      "back": "NILM means negative for intraepithelial lesion or malignancy, but the HPV result may still be positive, so NILM must not neutralise HPV16/18 positivity or persistence. ASC-US means atypical squamous cells of undetermined significance and requires HPV or risk-based triage.",
+      "sourceSection": "02"
+    },
+    {
+      "id": "pg09-xf03",
+      "front": "Why does repeated detection of the same HPV type matter more than a single positive result?",
+      "back": "Persistence of the same type over about 24 months signals sustained oncogenic infection and is more concerning than a single non-16/18 positive result, so it triggers escalation to colposcopy and biopsy rather than continued reassurance.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg09-xf04",
+      "front": "Which co-factors promote HPV persistence and progression besides genotype?",
+      "back": "Smoking is an established co-factor for persistence and progression. HIV, transplantation and immunosuppressive therapy prolong persistence and alter disease course, which is why screening starts earlier and is more frequent in immunosuppression.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg09-xf05",
+      "front": "How do E6 and E7 drive transforming HPV infection?",
+      "back": "In transforming infection, viral integration and overexpression of E6/E7 occur: E6 degrades p53 and E7 inactivates retinoblastoma protein, driving cell-cycle progression, genomic instability and loss of differentiation, producing HSIL/CIN2-3.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg09-xf06",
+      "front": "Contrast productive with transforming HPV infection.",
+      "back": "Productive infection, seen in LSIL/CIN1, is virus-producing with a typically episomal genome and high spontaneous regression; it is not an immediate cancer precursor. Transforming infection produces HSIL/CIN2-3, and CIN3 is the direct precursor of squamous cell carcinoma.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg09-xf07",
+      "front": "Why can a normal-looking ectocervix still harbour AIS?",
+      "back": "AIS arises in the endocervical canal, is often multifocal and frequently has skip lesions extending deeply, so the ectocervix may look normal and a directed biopsy cannot define endocervical extent or margins or exclude invasion.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg09-xf08",
+      "front": "What is the symptom-override rule in cervical screening?",
+      "back": "A visible lesion, postcoital bleeding or a suspicious appearance requires diagnostic assessment regardless of screening recall or a reassuring screening result. Symptoms and signs override the routine screening interval.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg09-xf09",
+      "front": "What are the advantages and limits of reflex liquid-based cytology and self-collected samples?",
+      "back": "Reflex LBC uses the original clinician-collected sample where the assay allows, avoiding a second visit, but must not delay a referral already required. A self-collected positive HPV result still needs triage, and clinician-collected LBC may be required.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg09-xf10",
+      "front": "How should atypical endometrial cells on cytology be handled?",
+      "back": "Atypical endometrial cells require endometrial evaluation as the central step; the work-up must not be limited to the cervix, because AGC-type abnormalities may reflect endometrial hyperplasia or carcinoma rather than cervical disease.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg09-xf11",
+      "front": "Is there a blood biomarker or imaging test that diagnoses CIN or AIS?",
+      "back": "No. No routine blood test establishes CIN/AIS and CA-125 is not part of this pathway. Diagnosis is colposcopic and histological; pelvic imaging is not a substitute for biopsy or excision, and staging imaging belongs to the pathway when invasion is suspected.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg09-xf12",
+      "front": "Which triage tests does WHO 2026 suggest in programme algorithms, and with what caveat?",
+      "back": "WHO 2026 suggests VIA or colposcopic impression rather than cytology or dual-stain cytology for triage, regardless of programme capacity. The recommendations are conditional and low-certainty, so they should not be quoted as absolute rules.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg09-xf13",
+      "front": "How does management differ in a low follow-up capacity programme?",
+      "back": "Low capacity means below 60% completion at any single step; one weak link makes the whole programme low-capacity. Such programmes favour broader treat-all-positive or simplified algorithms to reduce loss to follow-up, after visually assessing ablation eligibility.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg09-xf14",
+      "front": "What criteria must all be met for fertility-sparing management of AIS?",
+      "back": "Fertility sparing is allowed only with negative excision margins, negative endocervical sampling, specialist counselling and strict long-term HPV-based surveillance. Positive margins instead favour repeat excision when feasible to exclude invasion and reduce residual disease.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg09-xf15",
+      "front": "When is routine vaginal screening not needed after hysterectomy?",
+      "back": "After benign hysterectomy with no history of CIN2+ or other relevant cervical or vaginal cancer risk, routine vaginal screening is not needed. This contrasts with hysterectomy for CIN2/3 or AIS, where vaginal and HPV-based surveillance continues.",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg09-xq01",
+      "stem": "A woman has HPV16 plus HPV39 detected on extended genotyping. How should the result be classified?",
+      "options": [
+        "In the lowest applicable risk group",
+        "By whichever type the assay lists first",
+        "In the highest applicable risk group",
+        "As an invalid result needing repeat sampling"
+      ],
+      "answerIndex": 2,
+      "explanation": "If a result matches more than one WHO 2026 group, classify it in the highest applicable risk group; HPV16 is group 1a, so it determines management. Lowest-group or order-based classification would under-triage the highest-risk genotype.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg09-xq02",
+      "stem": "A woman returns a validated self-collected vaginal sample that is HPV positive. What is the correct interpretation?",
+      "options": [
+        "Assessment is incomplete; she needs triage, possibly with clinician-collected cytology",
+        "Self-collection completes assessment and she can return to routine recall",
+        "The result is invalid because only clinician-collected samples are acceptable",
+        "She should proceed straight to ablation without triage"
+      ],
+      "answerIndex": 0,
+      "explanation": "Self-collection is acceptable for validated HPV DNA assays, but a positive result needs triage and clinician-collected LBC may be required. It neither completes assessment nor justifies treatment without triage, and it is not invalid.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg09-xq03",
+      "stem": "A younger woman with AGC cytology has chronic anovulation and obesity. Which sampling is indicated besides colposcopy and endocervical sampling?",
+      "options": [
+        "No further sampling because she is below the age threshold",
+        "Endometrial sampling, because risk factors lower the threshold",
+        "Serum CA-125 instead of tissue sampling",
+        "Repeat HPV testing only"
+      ],
+      "answerIndex": 1,
+      "explanation": "Endometrial sampling is recommended at age 35 or older, and in younger patients with abnormal bleeding, chronic anovulation, obesity or other endometrial risk factors. Age alone does not exempt her, and CA-125 is not part of this pathway.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg09-xq04",
+      "stem": "A woman with CIN2 has a fully visible lesion but unreliable follow-up and declines observation. What is preferred?",
+      "options": [
+        "Observation regardless of her preference",
+        "Discharge to routine screening",
+        "Repeat cytology only, indefinitely",
+        "Treatment, because observation criteria are not met"
+      ],
+      "answerIndex": 3,
+      "explanation": "CIN2 observation requires a fully visible lesion and transformation zone, no invasion or endocervical disease, reliable follow-up and informed preference. Unreliable follow-up and refusal of observation mean treatment is preferred; discharge would ignore persistence/progression risk.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg09-xq05",
+      "stem": "After diagnostic excision for AIS, margins are positive and repeat excision is feasible. What is preferred?",
+      "options": [
+        "Ablation of the excision bed",
+        "Fertility-sparing surveillance without further excision",
+        "Repeat excision to exclude invasion and reduce residual disease",
+        "Routine screening recall"
+      ],
+      "answerIndex": 2,
+      "explanation": "Positive margins carry higher residual disease risk; repeat excision is preferred when feasible to exclude invasion and reduce residual disease. Ablation gives no specimen, and fertility sparing requires negative margins.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg09-xq06",
+      "stem": "A pregnant woman has a suspicious visible cervical lesion. What is the correct approach?",
+      "options": [
+        "Urgent specialist colposcopy, with directed biopsy if invasion is suspected",
+        "Defer all assessment until after delivery",
+        "Perform endocervical curettage to exclude canal disease",
+        "Ablate the lesion during pregnancy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pregnancy changes which procedures are safe, not whether a suspicious lesion must be assessed. Experienced colposcopy and directed biopsy when invasion is suspected are appropriate; ECC and ablation are avoided in pregnancy.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg09-xq07",
+      "stem": "Which statement about WHO 2026 extended genotyping in women living with HIV is correct?",
+      "options": [
+        "It is recommended preferentially in this group",
+        "It was not extended to this group because outcomes had not been evaluated",
+        "It replaces triage entirely in this group",
+        "It allows stopping screening after one negative result"
+      ],
+      "answerIndex": 1,
+      "explanation": "WHO 2026 did not extend extended genotyping to women living with HIV because outcomes there had not been evaluated; limited genotyping, colposcopy, VIA or cytology triage continue. It does not replace triage or end screening.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg09-xq08",
+      "stem": "What do the WHO elimination framework ages 35 and 45 represent?",
+      "options": [
+        "The only acceptable screening ages for every programme",
+        "Ages at which screening should stop",
+        "Ages for endometrial sampling in AGC",
+        "Two key lifetime screening ages in the 90-70-90 coverage target"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ages 35 and 45 are the two key lifetime screening ages in the 90-70-90 elimination framework, a coverage target rather than the only acceptable schedule. They are not stopping ages or sampling thresholds.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg09-xq09",
+      "stem": "An equivocal cervical biopsy around CIN2 shows patchy p16 staining. What does this support?",
+      "options": [
+        "A lower grade rather than HSIL",
+        "Definite HSIL requiring no further review",
+        "AIS of the endocervical canal",
+        "That p16 should be used as a screening test"
+      ],
+      "answerIndex": 0,
+      "explanation": "Block-positive p16 supports HSIL when morphology is equivocal, particularly around CIN2; patchy or negative staining may support a lower grade. p16 is a diagnostic adjunct, not a screening test, and does not diagnose AIS.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg09-xq10",
+      "stem": "Which statement about ablation for AIS is correct?",
+      "options": [
+        "Ablation is preferred when margins look clear",
+        "Ablation is acceptable in pregnancy",
+        "Ablation is never appropriate because no specimen excludes invasion or assesses margins",
+        "Ablation replaces diagnostic excision if hysterectomy is planned"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ablation destroys tissue in situ and provides no specimen, so it can never exclude invasive adenocarcinoma or assess margins in AIS. An intact diagnostic excision is required even when hysterectomy is planned.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg09-xq11",
+      "stem": "In a WHO public-health programme, what follows treatment of CIN2/3?",
+      "options": [
+        "HPV-based tests at 6, 18 and 30 months",
+        "No follow-up if margins are negative",
+        "Vaginal screening only after hysterectomy",
+        "HPV DNA testing at 12 months, then routine interval if negative"
+      ],
+      "answerIndex": 3,
+      "explanation": "WHO advises HPV DNA at 12 months after treatment and return to the routine interval if negative. The 6, 18 and 30 month schedule is ASCCP; the two systems must not be blended into a hybrid rule.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg09-xq12",
+      "stem": "A woman had a benign hysterectomy with no CIN2+ history and asks about vaginal screening. What is correct?",
+      "options": [
+        "Annual vaginal cytology for life",
+        "No routine vaginal screening is needed",
+        "HPV testing every 3 years for at least 25 years",
+        "Colposcopy at 12 months"
+      ],
+      "answerIndex": 1,
+      "explanation": "Benign hysterectomy without CIN2+ or other relevant risk needs no routine vaginal screening. Long-term 25-year surveillance applies after hysterectomy for CIN2/3 or AIS, not after benign hysterectomy.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg09-xq13",
+      "stem": "A woman with postcoital bleeding and a visible cervical lesion had a recent negative HPV screen. What should happen?",
+      "options": [
+        "Diagnostic assessment now; symptoms override screening recall",
+        "Reassurance until the next routine screen",
+        "Repeat HPV testing at the routine interval only",
+        "Reflex cytology without examination"
+      ],
+      "answerIndex": 0,
+      "explanation": "Symptom override means a visible lesion or postcoital bleeding requires diagnostic assessment regardless of screening recall. A negative screen does not neutralise a suspicious lesion, and examination cannot be replaced by repeat testing.",
+      "sourceSection": "07",
+      "caseBased": true
+    },
+    {
+      "id": "pg09-xq14",
+      "stem": "A woman with CIN1 has persistent high-grade cytology and a Type 3 transformation zone. What changes?",
+      "options": [
+        "Nothing; CIN1 always means observation only",
+        "Immediate hysterectomy",
+        "Reassessment with endocervical sampling and possible diagnostic excision",
+        "Ablation without further assessment"
+      ],
+      "answerIndex": 2,
+      "explanation": "CIN1 is usually observed, but persistent high-grade cytology, a Type 3 transformation zone, prior treatment or unreliable follow-up are exceptions prompting reassessment, endocervical sampling and possible diagnostic excision. Hysterectomy is not the response.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg09-xq15",
+      "stem": "Which pairing of genotype group and types is correct?",
+      "options": [
+        "Group 1b: HPV31, 33, 35, 52, 58",
+        "Group 1c: HPV18 and HPV45",
+        "Group 1d: HPV16 alone",
+        "Group 1c: HPV31, 33, 35, 52, 58"
+      ],
+      "answerIndex": 3,
+      "explanation": "WHO 2026 group 1c is the intermediate-risk group HPV31, 33, 35, 52 and 58. Group 1a is HPV16, group 1b is HPV18/45 and group 1d is HPV39, 51, 56 and 59, so the other pairings misplace types.",
+      "sourceSection": "08"
+    }
+  ]
+}

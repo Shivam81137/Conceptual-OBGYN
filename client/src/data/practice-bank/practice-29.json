@@ -1,0 +1,300 @@
+{
+  "module": "29",
+  "flashcards": [
+    {
+      "id": "pg29-xf01",
+      "front": "Why is bladder pain syndrome often misattributed before diagnosis?",
+      "back": "Painful bladder symptoms are frequently blamed on recurrent urinary tract infection, genital atrophy, endometriosis or chronic cystitis. That leads to repeated antibiotics and delayed recognition of the pain-bladder syndrome.",
+      "sourceSection": "01"
+    },
+    {
+      "id": "pg29-xf02",
+      "front": "What proposed urothelial mechanism contributes to bladder pain syndrome?",
+      "back": "Urothelial barrier or glycosaminoglycan layer dysfunction may let urinary solutes reach suburothelial nerves, with mast cell activation, inflammation and neurogenic up-regulation. The sensitised bladder then hurts during stretch and filling.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg29-xf03",
+      "front": "How does central sensitisation explain overlapping pain syndromes in BPS?",
+      "back": "Chronic bladder and pelvic floor input amplifies spinal and brain pain processing, causing hyperalgesia and allodynia beyond the bladder. This helps explain overlap with bowel, vulvar, widespread pain, migraine, fatigue, anxiety and sleep disturbance.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg29-xf04",
+      "front": "Why may frequency in BPS be behavioural rather than due to a full bladder?",
+      "back": "Patients may void frequently to pre-empt or avoid pain as the bladder fills, rather than because the bladder is truly full. Frequency therefore reflects pain avoidance as well as sensory urgency.",
+      "sourceSection": "07"
+    },
+    {
+      "id": "pg29-xf05",
+      "front": "What history domains make BPS assessment trauma-informed and complete?",
+      "back": "Ask about pain relation to filling and voiding, urinary and sexual symptoms, bowel and menstrual features, triggers, previous surgery, infection, catheterisation and trauma, plus sleep, work, mood, function and patient goals.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg29-xf06",
+      "front": "How should pelvic examination be conducted in suspected BPS?",
+      "back": "With consent and a targeted approach, assess atrophy, vulvovaginal conditions, pelvic floor tenderness or hypertonicity, trigger points, prolapse and adnexal pathology. Avoid painful or repeated examinations without clear purpose.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg29-xf07",
+      "front": "When are urine cytology and imaging indicated in suspected BPS?",
+      "back": "Cytology and haematuria pathway assessment are used when age, risk factors or visible or persistent microscopic haematuria indicate. Ultrasound or other imaging is for suspected stones, obstruction, mass or structural disease, not every typical case.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg29-xf08",
+      "front": "Why is biopsy not routine in BPS?",
+      "back": "Biopsy is reserved for suspicious lesions or another specific indication. BPS has no single confirmatory histological test, and diagnosis remains clinical after exclusion of infection and other causes.",
+      "sourceSection": "08"
+    },
+    {
+      "id": "pg29-xf09",
+      "front": "How should dietary trigger advice be individualised?",
+      "back": "Use a symptom or food diary and trial single-trigger reductions rather than imposing a highly restrictive diet on everyone. Caffeine, alcohol, citrus, acidic or spicy foods and sweeteners affect patients differently.",
+      "sourceSection": "05"
+    },
+    {
+      "id": "pg29-xf10",
+      "front": "What fluid and bladder-training advice is safe in BPS?",
+      "back": "Avoid both dehydration and excessive intake, and individualise fluids. Bladder training may help frequency but should not force prolonged holding when filling causes severe pain.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg29-xf11",
+      "front": "Which adverse effects need review with amitriptyline and hydroxyzine?",
+      "back": "Sedation is key with both, and amitriptyline also causes dry mouth and constipation. Review daytime sedation, driving, falls risk and anticholinergic co-medications at follow-up.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg29-xf12",
+      "front": "What interaction concern accompanies cimetidine in BPS?",
+      "back": "Cimetidine has drug interactions, including cytochrome P450 effects, so other medicines must be reviewed before and during use. It is one oral option depending on guideline, availability and patient profile.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg29-xf13",
+      "front": "Which intravesical options may be offered to selected patients?",
+      "back": "Lidocaine, heparin, dimethyl sulfoxide or other local treatments may be used depending on availability and guideline. They require specialist setting and counselling and are not first-line for every patient.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg29-xf14",
+      "front": "When should neuromodulation or botulinum toxin be considered?",
+      "back": "These invasive specialist options are reserved for selected refractory patients with specialist counselling. Referral is appropriate when symptoms are severe or refractory or invasive treatment is being considered.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg29-xf15",
+      "front": "How is success measured in BPS follow-up?",
+      "back": "Review pain, urinary frequency, sleep, medication effects, diary findings and functional goals rather than expecting a cure test. Success is symptom control and quality of life in a chronic fluctuating condition.",
+      "sourceSection": "10"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "pg29-xq01",
+      "stem": "A woman has repeated culture-negative dysuria treated with antibiotics. Which next step is most appropriate?",
+      "options": [
+        "Reassess for BPS and mimics with history, examination, urinalysis and culture rather than repeating antibiotics blindly",
+        "Perform cystoscopy on every first visit",
+        "Start long-term opioids",
+        "Label every culture-negative dysuria as BPS immediately"
+      ],
+      "answerIndex": 0,
+      "explanation": "Culture-negative dysuria is not automatically BPS; infection, stone, malignancy, sexually transmitted infection, atrophy, endometriosis and pelvic floor pain must be considered.",
+      "sourceSection": "02",
+      "caseBased": true
+    },
+    {
+      "id": "pg29-xq02",
+      "stem": "Which mechanism best explains pain worsening as the bladder fills?",
+      "options": [
+        "Normal bladder capacity always causes severe pain",
+        "Mechanosensitivity of a sensitised bladder wall during stretch",
+        "Bacterial growth in urine in every case",
+        "Urethral obstruction by stone in every case"
+      ],
+      "answerIndex": 1,
+      "explanation": "Filling stretches an irritated, sensitised bladder wall, while voiding removes stretch and may temporarily relieve pain.",
+      "sourceSection": "06"
+    },
+    {
+      "id": "pg29-xq03",
+      "stem": "A patient voids very frequently but says she is trying to avoid pain. How should this be interpreted?",
+      "options": [
+        "Bladder training should force prolonged holding despite severe pain",
+        "Frequency excludes BPS",
+        "Pre-emptive voiding to avoid filling pain is a recognised BPS pattern",
+        "She must have overactive bladder only"
+      ],
+      "answerIndex": 2,
+      "explanation": "Frequency may be behavioural pain avoidance. Forcing prolonged holding during severe filling pain is inappropriate.",
+      "sourceSection": "07",
+      "caseBased": true
+    },
+    {
+      "id": "pg29-xq04",
+      "stem": "Which examination approach is best in severe bladder pain?",
+      "options": [
+        "No examination or history is needed",
+        "Examination only for prolapse",
+        "Aggressive repeated pelvic examination",
+        "Consented targeted examination, avoiding painful repetition without clear purpose"
+      ],
+      "answerIndex": 3,
+      "explanation": "Trauma-informed examination assesses pelvic floor, atrophy and pathology while avoiding distressing repetition that adds little information.",
+      "sourceSection": "08",
+      "caseBased": true
+    },
+    {
+      "id": "pg29-xq05",
+      "stem": "Urine culture is positive with typical acute symptoms in a woman being assessed for BPS. What should happen?",
+      "options": [
+        "Diagnose BPS and ignore the culture",
+        "Treat infection and reassess before labelling symptoms as BPS",
+        "Start pentosan polysulfate immediately",
+        "Use glomerulations to confirm BPS"
+      ],
+      "answerIndex": 1,
+      "explanation": "Absence of infection is part of the BPS definition. Positive culture with typical symptoms should be treated and symptoms reassessed.",
+      "sourceSection": "09",
+      "caseBased": true
+    },
+    {
+      "id": "pg29-xq06",
+      "stem": "Which test has no role as a routine confirmatory test for BPS?",
+      "options": [
+        "Sexually transmitted infection testing when indicated",
+        "Urine culture to exclude infection",
+        "A single definitive blood test confirming every case",
+        "Pregnancy test when pregnancy is possible"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is no single definitive blood, urine or cystoscopic test for BPS. Culture, pregnancy and infection testing exclude mimics.",
+      "sourceSection": "09"
+    },
+    {
+      "id": "pg29-xq07",
+      "stem": "A patient identifies coffee as a flare trigger in her diary. Best dietary advice?",
+      "options": [
+        "Stop all fluids",
+        "Ignore diary findings",
+        "Impose a severe universal restriction diet",
+        "Trial individual trigger reduction, changing one thing at a time and reviewing response"
+      ],
+      "answerIndex": 3,
+      "explanation": "Triggers vary, so diary-guided single changes are preferred to universal severe restriction. Fluids should avoid dehydration and excess.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg29-xq08",
+      "stem": "Which pain strategy fits BPS principles?",
+      "options": [
+        "Simple analgesia when safe, neuropathic strategies under supervision, sleep and mood care, avoiding long-term opioid escalation",
+        "Psychological support instead of any physical assessment",
+        "No review of sedating medicines",
+        "Escalate long-term opioids as first-line"
+      ],
+      "answerIndex": 0,
+      "explanation": "Management is multimodal: analgesia, neuropathic approaches, sleep and mood treatment, with psychological support as an adjunct and opioid escalation avoided.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg29-xq09",
+      "stem": "A woman on amitriptyline reports daytime sedation and constipation. What should be reviewed?",
+      "options": [
+        "Eye symptoms as the expected amitriptyline effect",
+        "No medication review is needed",
+        "Driving, falls risk, anticholinergic burden and whether benefit outweighs effects",
+        "Only bladder diary colour"
+      ],
+      "answerIndex": 2,
+      "explanation": "Amitriptyline can cause sedation, dry mouth and constipation. Follow-up reviews tolerability, driving, falls and interacting sedating medicines.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg29-xq10",
+      "stem": "Which statement about intravesical therapy is correct?",
+      "options": [
+        "It cures all BPS permanently",
+        "It removes the need to treat comorbid pain",
+        "It is first-line for every patient at diagnosis",
+        "Selected patients may receive lidocaine, heparin or dimethyl sulfoxide in a specialist setting"
+      ],
+      "answerIndex": 3,
+      "explanation": "Intravesical options are selective specialist treatments, not universal first-line or curative therapy. Comorbidities still need care.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg29-xq11",
+      "stem": "Severe refractory BPS persists despite multimodal care. What is appropriate?",
+      "options": [
+        "Refer to urology or urogynaecology for specialist and possible invasive options",
+        "Attribute all symptoms to anxiety",
+        "Repeat antibiotics without culture",
+        "Force bladder holding for longer periods"
+      ],
+      "answerIndex": 0,
+      "explanation": "Severe or refractory symptoms, diagnostic uncertainty, suspected Hunner lesion or invasive treatment consideration warrant specialist referral.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg29-xq12",
+      "stem": "Which comorbidity-directed principle is correct in BPS?",
+      "options": [
+        "Treat only the bladder and ignore bowel or vulvar pain",
+        "Manage irritable bowel syndrome, endometriosis, vulvodynia, pelvic floor pain or fibromyalgia alongside bladder care",
+        "Coexistence proves the bladder is the only pain source",
+        "Bowel care is irrelevant"
+      ],
+      "answerIndex": 1,
+      "explanation": "Overlapping conditions may contribute to pain and need coordinated care; coexistence does not prove a single source.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg29-xq13",
+      "stem": "An older woman has bladder pain with vaginal atrophy. Which additional consideration applies?",
+      "options": [
+        "Atrophy excludes BPS assessment",
+        "Cystoscopy is mandatory before any history",
+        "Antibiotics are always required",
+        "Assess genitourinary syndrome of menopause and pelvic floor dysfunction; topical vaginal therapy may help atrophy"
+      ],
+      "answerIndex": 3,
+      "explanation": "Older women need assessment for atrophy and pelvic floor dysfunction, with topical therapy considered when atrophy is present.",
+      "sourceSection": "10",
+      "caseBased": true
+    },
+    {
+      "id": "pg29-xq14",
+      "stem": "Which follow-up finding should trigger diagnostic reconsideration?",
+      "options": [
+        "New fever, weight loss, mass or recurrent culture-positive infection",
+        "Trigger reduction helping symptoms",
+        "Pelvic floor relaxation reducing pain",
+        "Stable diary with improving sleep"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fever, weight loss, new mass, haematuria, recurrent positive cultures or neurological symptoms are not typical BPS flares and need re-evaluation.",
+      "sourceSection": "10"
+    },
+    {
+      "id": "pg29-xq15",
+      "stem": "How should prognosis be counselled in BPS?",
+      "options": [
+        "A single drug cures everyone",
+        "It is chronic and fluctuating; many improve with multimodal care but relapses are common and review continues",
+        "Malignant progression is expected",
+        "Symptoms never vary with stress or menstruation"
+      ],
+      "answerIndex": 1,
+      "explanation": "BPS is not universally curable and has no established malignant progression. Goals are pain, urinary function, sleep and quality of life with long-term review.",
+      "sourceSection": "10"
+    }
+  ]
+}

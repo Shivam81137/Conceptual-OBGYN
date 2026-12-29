@@ -1,0 +1,300 @@
+{
+  "flashcards": [
+    {
+      "back": "Reserve cells sit beneath columnar epithelium and proliferate under acid exposure, differentiating into immature squamous metaplasia and then mature squamous epithelium. Their advancing front forms the new SCJ, leaving the transformation zone behind it.",
+      "front": "What are reserve cells and how do they create the transformation zone?",
+      "id": "pg07-xf01",
+      "sourceSection": "02"
+    },
+    {
+      "back": "Oestrogen-driven eversion of columnar epithelium onto the ectocervix occurs at puberty, in pregnancy and with combined oral contraceptives. The red granular appearance is physiological columnar epithelium, not a precancerous lesion.",
+      "front": "When is ectropion seen, and why is it not dysplasia?",
+      "id": "pg07-xf02",
+      "sourceSection": "02"
+    },
+    {
+      "back": "Whether the examination is adequate or inadequate, and if inadequate, why: bleeding, inflammation, scarring, atrophy, stenosis or another cause. An inadequate examination is a distinct finding, not a normal one.",
+      "front": "What must an IFCPC report state about examination adequacy?",
+      "id": "pg07-xf03",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Clock-face position, quadrants involved, percentage of cervix covered and relationship to the transformation zone, inside or outside it, alongside adequacy, SCJ visibility and TZ type recorded separately.",
+      "front": "Which lesion descriptors belong in a colposcopy report besides grade?",
+      "id": "pg07-xf04",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Thin acetowhite epithelium, fine mosaic, fine punctation and irregular or geographic borders. They carry lower probability of high-grade disease, though biopsy decisions still depend on overall risk.",
+      "front": "Name the IFCPC Grade 1 or minor colposcopic features.",
+      "id": "pg07-xf05",
+      "sourceSection": "02"
+    },
+    {
+      "back": "Before acetic acid, to accentuate the vascular pattern and improve recognition of punctation and mosaic. Acetic acid is then applied and reassessed after about one minute for acetowhite density and margins.",
+      "front": "When is the green filter used and what does it show?",
+      "id": "pg07-xf06",
+      "sourceSection": "06"
+    },
+    {
+      "back": "Acetic acid reversibly coagulates protein and alters light scattering in cells with increased nuclear density. High-grade lesions therefore whiten densely, opaquely and persistently, while low-grade change is thin and translucent.",
+      "front": "Why does acetic acid whiten high-grade lesions more densely?",
+      "id": "pg07-xf07",
+      "sourceSection": "06"
+    },
+    {
+      "back": "At 25% to under 60% immediate risk, expedited treatment or colposcopy with biopsy are both acceptable in selected non-pregnant patients aged 25 years or more. At 60% or more, expedited treatment is preferred after counselling.",
+      "front": "At what immediate CIN3+ risk is expedited treatment acceptable, and when is it preferred?",
+      "id": "pg07-xf08",
+      "sourceSection": "08"
+    },
+    {
+      "back": "With immediate risk under 4%, a 5-year CIN3+ risk of 0.55% or more means 1-year surveillance, 0.15% to under 0.55% means 3-year surveillance, and under 0.15% returns to routine 5-year screening.",
+      "front": "How is a patient below the colposcopy threshold followed by 5-year risk?",
+      "id": "pg07-xf09",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Less than HSIL cytology, no HPV 16 or 18, a completely normal colposcopic impression and a fully visualised SCJ. Outside this group, targeted biopsies sample all acetowhite areas.",
+      "front": "Who forms the lowest-risk group in whom random biopsy is not recommended?",
+      "id": "pg07-xf10",
+      "sourceSection": "08"
+    },
+    {
+      "back": "ECC is preferred at age 40 years or more, for indications such as high-grade cytology, HPV 16 or 18, prior treatment or an unvisualised SCJ. It remains unacceptable in pregnancy at any age.",
+      "front": "At what age is endocervical curettage preferred when indicated?",
+      "id": "pg07-xf11",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Colposcopy may be less revealing for adenocarcinoma in situ or adenocarcinoma, so endocervical sampling or excision is required to assess the canal and margins rather than relying on ectocervical appearance.",
+      "front": "Why does glandular abnormality follow a dedicated colposcopy pathway?",
+      "id": "pg07-xf12",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Four criteria scored 0 to 2 give a total of 0-8: 0-2 suggests low grade, 3-5 intermediate and 6-8 high grade. Lesion size is not a Reid parameter and histology remains decisive.",
+      "front": "Give the Reid Colposcopic Index teaching bands.",
+      "id": "pg07-xf13",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Five parameters total 0-10: 0-4 normal or CIN 1, 5-6 CIN 2 or CIN 3, and 7-10 CIN 3 or suspected cancer. Size scores 0 under 5 mm, 1 at 5-15 mm and 2 above 15 mm or undefined endocervical extent.",
+      "front": "Give the Swede score teaching bands and its size scoring.",
+      "id": "pg07-xf14",
+      "sourceSection": "08"
+    },
+    {
+      "back": "Scores standardise assessment and guide biopsy site but never establish histology or justify treatment alone. A low score cannot override high-risk history, an unvisualised TZ or suspected invasion.",
+      "front": "What are the limits of colposcopic scores in decision-making?",
+      "id": "pg07-xf15",
+      "sourceSection": "08"
+    }
+  ],
+  "mcqs": [
+    {
+      "answerIndex": 3,
+      "explanation": "Subcolumnar reserve cells proliferate and mature into squamous epithelium, creating the new SCJ and transformation zone. Deciduosis is a pregnancy finding that can mimic lesions.",
+      "id": "pg07-xq01",
+      "options": [
+        "Goblet cells",
+        "Decidual cells",
+        "Langerhans cells",
+        "Reserve cells responding to acid exposure"
+      ],
+      "sourceSection": "02",
+      "stem": "Which cells proliferate beneath columnar epithelium to form squamous metaplasia?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Ectropion is oestrogen-driven columnar eversion seen at puberty, in pregnancy and with combined oral contraceptives. It is physiological, though directed biopsy is still used if invasion is suspected.",
+      "id": "pg07-xq02",
+      "options": [
+        "Physiological ectropion, common in pregnancy and with oestrogen exposure",
+        "Invasive carcinoma",
+        "A Type 3 transformation zone",
+        "HSIL until proven otherwise"
+      ],
+      "sourceSection": "07",
+      "stem": "A pregnant woman has a red granular cervix from everted columnar epithelium. What is this?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Adequacy and its reason, such as bleeding, inflammation, scarring, atrophy or stenosis, are recorded separately from SCJ visibility and TZ type. Inadequate is not normal.",
+      "id": "pg07-xq03",
+      "options": [
+        "As a normal examination",
+        "As inadequate, stating the reason, separately from SCJ visibility and TZ type",
+        "As Grade 1 change",
+        "It need not be documented"
+      ],
+      "sourceSection": "08",
+      "stem": "Colposcopy is limited by bleeding and atrophy so the SCJ cannot be assessed. How should this be reported?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "Grade 1 is thin, fine and geographic. Dense coarse sharply bordered change is Grade 2, and atypical vessels with ulceration suggest invasion.",
+      "id": "pg07-xq04",
+      "options": [
+        "Inner border and ridge signs",
+        "Dense acetowhite, coarse mosaic, sharp borders",
+        "Thin acetowhite epithelium, fine mosaic and punctation, geographic borders",
+        "Atypical vessels and ulceration"
+      ],
+      "sourceSection": "02",
+      "stem": "Which set of features is Grade 1 or minor change?"
+    },
+    {
+      "answerIndex": 3,
+      "explanation": "The green filter precedes acetic acid to highlight vessels; acetic acid 3-5% is then assessed after about one minute, followed by Lugol iodine and targeted sampling.",
+      "id": "pg07-xq05",
+      "options": [
+        "Acetic acid only, with no vascular inspection",
+        "Biopsy before any inspection",
+        "Lugol iodine first, then green filter",
+        "Green filter before acetic acid to accentuate punctation and mosaic, then acetic acid reassessed after about one minute"
+      ],
+      "sourceSection": "08",
+      "stem": "What is the correct colposcopy sequence for vascular assessment?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "Acetowhitening reflects reversible protein coagulation in high nuclear-density cells, dense and persistent in HSIL and thin or translucent in low-grade change. Iodine binding to glycogen is the Lugol mechanism.",
+      "id": "pg07-xq06",
+      "options": [
+        "Protein coagulation and altered light scattering in cells with increased nuclear density",
+        "Columnar eversion",
+        "Reserve-cell proliferation",
+        "Iodine binding to glycogen"
+      ],
+      "sourceSection": "06",
+      "stem": "Why does a high-grade lesion whiten densely with acetic acid?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "At 60% or more immediate risk expedited treatment is preferred; at 25% to under 60% treatment or colposcopy with biopsy are both acceptable. Expedited treatment is never used in pregnancy.",
+      "id": "pg07-xq07",
+      "options": [
+        "Routine screening",
+        "Expedited treatment after counselling",
+        "Random biopsy only",
+        "Surveillance in 5 years"
+      ],
+      "sourceSection": "08",
+      "stem": "A non-pregnant patient aged over 25 years has immediate CIN3+ risk of 60% or more. What is preferred?"
+    },
+    {
+      "answerIndex": 2,
+      "caseBased": true,
+      "explanation": "Below the colposcopy threshold, 5-year risk of 0.55% or more means 1-year surveillance, 0.15% to under 0.55% means 3 years, and under 0.15% returns to routine screening.",
+      "id": "pg07-xq08",
+      "options": [
+        "Expedited treatment",
+        "Routine 5-year screening",
+        "1-year surveillance",
+        "3-year surveillance"
+      ],
+      "sourceSection": "08",
+      "stem": "Immediate CIN3+ risk is under 4% and 5-year risk is 0.55% or more. What follow-up applies?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "The lowest-risk group needs no random biopsy. Patients outside it receive at least 2 and up to 4 targeted biopsies from acetowhite areas.",
+      "id": "pg07-xq09",
+      "options": [
+        "Endocervical curettage in every case",
+        "Excision of the transformation zone",
+        "Four random biopsies",
+        "No random biopsy; this is the lowest-risk group managed by risk-based surveillance"
+      ],
+      "sourceSection": "08",
+      "stem": "Cytology is below HSIL, HPV 16 and 18 are absent, colposcopy is completely normal and the SCJ is fully seen. What sampling is correct?"
+    },
+    {
+      "answerIndex": 0,
+      "explanation": "ECC is preferred at age 40 years or more for indications including high-grade cytology, HPV 16 or 18, prior treatment and unvisualised SCJ, and is unacceptable in pregnancy.",
+      "id": "pg07-xq10",
+      "options": [
+        "40 years or more",
+        "Only after menopause is confirmed by blood tests",
+        "Age never matters",
+        "Under 25 years"
+      ],
+      "sourceSection": "08",
+      "stem": "Endocervical curettage is indicated in a non-pregnant patient. At what age is it preferred?"
+    },
+    {
+      "answerIndex": 1,
+      "caseBased": true,
+      "explanation": "Glandular lesions may be hidden in the canal and colposcopy can be less revealing, so endocervical assessment or excision is required rather than reassurance or ablation.",
+      "id": "pg07-xq11",
+      "options": [
+        "Discharge as normal colposcopy",
+        "Follow the dedicated glandular pathway with endocervical sampling or excision",
+        "Ablate the transformation zone",
+        "Repeat cytology in 5 years"
+      ],
+      "sourceSection": "08",
+      "stem": "Cytology suggests a glandular abnormality but the ectocervix looks unremarkable. What is correct?"
+    },
+    {
+      "answerIndex": 2,
+      "explanation": "Reid bands are 0-2 low, 3-5 intermediate and 6-8 high grade probability across margin, colour, vessels and iodine. Size is a Swede parameter and no score replaces biopsy.",
+      "id": "pg07-xq12",
+      "options": [
+        "Lesion size was included in the score",
+        "Proven invasive cancer",
+        "High-grade probability estimate that still requires histology for diagnosis",
+        "Low-grade disease"
+      ],
+      "sourceSection": "08",
+      "stem": "A Reid Colposcopic Index totals in the 6-8 band. What does this mean?"
+    },
+    {
+      "answerIndex": 3,
+      "caseBased": true,
+      "explanation": "Swede size scores 0 under 5 mm, 1 at 5-15 mm and 2 above 15 mm, three to four quadrants or undefined endocervical extent. Bands 7-10 suggest CIN 3 or suspected cancer.",
+      "id": "pg07-xq13",
+      "options": [
+        "Size is not scored",
+        "0 points",
+        "1 point",
+        "2 points, as for three to four quadrants or undefined endocervical extent"
+      ],
+      "sourceSection": "08",
+      "stem": "A lesion measures over 15 mm at colposcopy. How does Swede score size?"
+    },
+    {
+      "answerIndex": 0,
+      "caseBased": true,
+      "explanation": "Scores are adjuncts for standardisation and biopsy choice. A negative impression or low score does not neutralise high-grade cytology, HPV 16 or 18, or possible occult canal disease.",
+      "id": "pg07-xq14",
+      "options": [
+        "The score cannot override high-risk history or an unvisualised TZ; endocervical assessment is needed",
+        "Ablate the visible cervix",
+        "Repeat screening in 5 years",
+        "Discharge on the score"
+      ],
+      "sourceSection": "08",
+      "stem": "A low colposcopic score is recorded but cytology is high-grade and the SCJ is unvisualised. What is correct?"
+    },
+    {
+      "answerIndex": 1,
+      "explanation": "The IFCPC framework records adequacy, SCJ visibility and TZ type separately, plus lesion site and extent, grade or invasion suspicion, scores if used, sampling and plan.",
+      "id": "pg07-xq15",
+      "options": [
+        "Impression only",
+        "Adequacy, SCJ visibility, TZ type, lesion clock position, quadrants, percentage covered, relation to TZ, grade and sampling performed",
+        "TZ type only",
+        "Score only"
+      ],
+      "sourceSection": "10",
+      "stem": "Which documentation set is complete for an abnormal colposcopy?"
+    }
+  ],
+  "module": "07"
+}
