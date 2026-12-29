@@ -9,10 +9,28 @@ import {
   formatModuleNumber,
   normalizeSearchText,
   rankSearchEntries,
+  searchClosestEntries,
   searchEntries,
   searchEntryHref,
   type SearchEntry,
 } from '@/lib/search';
+
+function makeEntry(input: { id: string; title: string; body: string }): SearchEntry {
+  return {
+    id: input.id,
+    kind: 'section',
+    track: 'NEET_PG',
+    moduleId: 'test-module',
+    moduleNumber: '99',
+    moduleTitle: 'Test module',
+    title: input.title,
+    context: 'Module 99 · Test',
+    body: input.body,
+    tab: 'notes',
+    titleNorm: normalizeSearchText(input.title),
+    bodyNorm: normalizeSearchText(input.body),
+  };
+}
 
 const pgModules = modulesForTrack('NEET_PG');
 
@@ -99,6 +117,51 @@ describe('module search index', () => {
   it('requires every query token to match and returns no results for nonsense', () => {
     expect(searchEntries(entries, 'TORCH zzz-not-present')).toEqual([]);
     expect(searchEntries(entries, 'zzzznotarealterm')).toEqual([]);
+  });
+
+  it('tolerates clinical typos and returns the corrected query for closest matches', () => {
+    const typo = searchClosestEntries(entries, 'preeclamsia');
+    expect(typo.correctedQuery).toBe('preeclampsia');
+    expect(typo.results.length).toBeGreaterThan(0);
+    expect(
+      typo.results.some((result) =>
+        `${result.entry.titleNorm} ${result.entry.bodyNorm}`.includes('preeclampsia'),
+      ),
+    ).toBe(true);
+
+    const multi = searchClosestEntries(entries, 'mangnesium sulfat');
+    expect(multi.correctedQuery).toBe('magnesium sulfate');
+    expect(multi.results.length).toBeGreaterThan(0);
+    expect(multi.results[0].entry.bodyNorm).toContain('magnesium sulfate');
+
+    const transposed = searchClosestEntries(entries, 'endometrosis');
+    expect(transposed.correctedQuery).toBe('endometriosis');
+    expect(transposed.results.length).toBeGreaterThan(0);
+  });
+
+  it('falls back to partial closest matches when query framing words are absent', () => {
+    const sample = [
+      makeEntry({
+        id: 'eclampsia',
+        title: 'Eclampsia management',
+        body: 'Magnesium sulfate infusion for seizure prophylaxis and blood pressure control.',
+      }),
+      makeEntry({
+        id: 'unrelated',
+        title: 'Ovarian cyst',
+        body: 'Simple adnexal cyst follow-up with ultrasound.',
+      }),
+    ];
+
+    const closest = searchClosestEntries(sample, 'drug of choice for eclampsia');
+    expect(closest.correctedQuery).toBeNull();
+    expect(closest.results.map((result) => result.entry.id)).toEqual(['eclampsia']);
+  });
+
+  it('keeps nonsense and unknown conditions empty in closest matching', () => {
+    expect(searchClosestEntries(entries, 'zzzznotarealterm').results).toEqual([]);
+    expect(searchClosestEntries(entries, 'TORCH zzz-not-present').results).toEqual([]);
+    expect(searchClosestEntries(entries, 'management of Martian fever').results).toEqual([]);
   });
 
   it('searches curated Section 11 flowchart text', () => {

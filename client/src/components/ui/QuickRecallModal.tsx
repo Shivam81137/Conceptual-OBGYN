@@ -22,6 +22,7 @@ import {
   matchesSearchText,
   normalizeSearchText,
   rankSearchEntries,
+  searchClosestEntries,
   searchEntryHref,
   type SearchEntry,
   type SearchEntryKind,
@@ -189,10 +190,6 @@ export function QuickRecallModal(): JSX.Element {
 
   const deferredQuery = useDeferredValue(query);
   const queryNorm = normalizeSearchText(deferredQuery);
-  const highlightTokens = useMemo(
-    () => [...new Set(queryNorm.split(' ').filter(Boolean))].sort((a, b) => b.length - a.length),
-    [queryNorm],
-  );
 
   useEffect(() => {
     setSelectedIndex(0);
@@ -203,30 +200,49 @@ export function QuickRecallModal(): JSX.Element {
     [allEntries, deferredQuery, queryNorm],
   );
 
+  /* Only pay for spelling repair / partial matching when exact search is empty. */
+  const closest = useMemo(
+    () =>
+      queryNorm && ranked.length === 0 ? searchClosestEntries(allEntries, deferredQuery) : null,
+    [allEntries, deferredQuery, queryNorm, ranked.length],
+  );
+  const showingClosest =
+    queryNorm.length > 0 && ranked.length === 0 && (closest?.results.length ?? 0) > 0;
+  const closestCorrection = showingClosest ? (closest?.correctedQuery ?? null) : null;
+
+  const highlightTokens = useMemo(() => {
+    if (!queryNorm) return [];
+    const highlightSource = closestCorrection ?? deferredQuery;
+    return [...new Set(normalizeSearchText(highlightSource).split(' ').filter(Boolean))].sort(
+      (a, b) => b.length - a.length,
+    );
+  }, [queryNorm, closestCorrection, deferredQuery]);
+
+  const resultPool = useMemo<SearchResult[]>(() => {
+    if (ranked.length > 0) {
+      return ranked.map(({ entry, score }) => ({
+        entry,
+        score,
+        snippet: buildSnippet(entry.body, deferredQuery),
+      }));
+    }
+    return closest?.results ?? [];
+  }, [ranked, closest, deferredQuery]);
+
   const noteResults = useMemo<SearchResult[]>(
     () =>
-      ranked
+      resultPool
         .filter(({ entry }) => entry.kind === 'module' || entry.kind === 'section' || entry.kind === 'pearls')
-        .slice(0, 8)
-        .map(({ entry, score }) => ({
-          entry,
-          score,
-          snippet: buildSnippet(entry.body, deferredQuery),
-        })),
-    [ranked, deferredQuery],
+        .slice(0, 8),
+    [resultPool],
   );
 
   const cardResults = useMemo<SearchResult[]>(
     () =>
-      ranked
+      resultPool
         .filter(({ entry }) => entry.kind === 'flashcard' || entry.kind === 'mcq')
-        .slice(0, 4)
-        .map(({ entry, score }) => ({
-          entry,
-          score,
-          snippet: buildSnippet(entry.body, deferredQuery),
-        })),
-    [ranked, deferredQuery],
+        .slice(0, 4),
+    [resultPool],
   );
 
   const savedMatches = useMemo(() => {
@@ -260,14 +276,18 @@ export function QuickRecallModal(): JSX.Element {
     if (noteResults.length > 0) {
       resultGroups.push({
         key: 'notes',
-        label: `Modules & notes · ${noteResults.length}`,
+        label: showingClosest
+          ? `Closest matches · modules & notes · ${noteResults.length}`
+          : `Modules & notes · ${noteResults.length}`,
         items: noteResults.map((result) => ({ type: 'entry', result })),
       });
     }
     if (cardResults.length > 0) {
       resultGroups.push({
         key: 'cards',
-        label: `Flashcards & MCQs · ${cardResults.length}`,
+        label: showingClosest
+          ? `Closest matches · flashcards & MCQs · ${cardResults.length}`
+          : `Flashcards & MCQs · ${cardResults.length}`,
         items: cardResults.map((result) => ({ type: 'entry', result })),
       });
     }
@@ -279,7 +299,7 @@ export function QuickRecallModal(): JSX.Element {
       });
     }
     return resultGroups;
-  }, [queryNorm, savedMatches, noteResults, cardResults]);
+  }, [queryNorm, savedMatches, noteResults, cardResults, showingClosest]);
 
   const indexedGroups = useMemo(() => {
     let index = 0;
@@ -350,9 +370,9 @@ export function QuickRecallModal(): JSX.Element {
 
   const loadingNotes = indexStatus === 'loading';
   const footerText = queryNorm
-    ? `${selectableItems.length} result${selectableItems.length === 1 ? '' : 's'}${
-        loadingNotes ? ' · loading notes…' : indexStatus === 'partial' ? ' · some notes unavailable' : ''
-      }`
+    ? `${showingClosest ? 'Closest matches · ' : ''}${selectableItems.length} result${
+        selectableItems.length === 1 ? '' : 's'
+      }${loadingNotes ? ' · loading notes…' : indexStatus === 'partial' ? ' · some notes unavailable' : ''}`
     : loadingNotes
       ? 'Indexing all 40 modules…'
       : indexStatus === 'partial'
@@ -410,6 +430,44 @@ export function QuickRecallModal(): JSX.Element {
             </div>
 
             <div className="mx-2 h-px shrink-0 bg-white/70 dark:bg-white/10" />
+
+            {showingClosest ? (
+              <div
+                role="status"
+                aria-live="polite"
+                className="mx-2 mt-2 flex shrink-0 items-start gap-2 rounded-2xl border border-amber-300/50 bg-amber-50/75 px-3 py-2 text-[11.5px] leading-snug text-amber-900 dark:border-amber-400/20 dark:bg-amber-400/10 dark:text-amber-100"
+              >
+                <Search
+                  className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-600 dark:text-amber-300"
+                  strokeWidth={2}
+                  aria-hidden="true"
+                />
+                <span>
+                  No exact match — showing closest matches
+                  {closestCorrection ? (
+                    <>
+                      {' '}for{' '}
+                      <button
+                        type="button"
+                        onClick={() => {
+                          if (!closestCorrection) return;
+                          setQuery(closestCorrection);
+                          setSelectedIndex(0);
+                          focusInput();
+                        }}
+                        title="Search this corrected term"
+                        className="font-semibold underline decoration-amber-500/70 decoration-dotted underline-offset-2 hover:text-amber-950 dark:hover:text-amber-50"
+                      >
+                        “{closestCorrection}”
+                      </button>
+                      .
+                    </>
+                  ) : (
+                    '.'
+                  )}
+                </span>
+              </div>
+            ) : null}
 
             <ul
               id="search-results"
@@ -556,7 +614,7 @@ export function QuickRecallModal(): JSX.Element {
                       Loading all 40 module notes…
                     </span>
                   ) : (
-                    'No match across all 40 modules — try another term.'
+                    'No exact or close match across all 40 modules — try another term.'
                   )}
                 </li>
               ) : null}
