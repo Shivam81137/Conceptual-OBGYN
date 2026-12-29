@@ -11,7 +11,6 @@ import {
 } from '@/components/landing/BioluminescentTypewriter';
 import { DailyPearlCard } from '@/components/landing/DailyPearlCard';
 import { VisualAtlasCard } from '@/components/landing/VisualAtlasCard';
-import { RevisionEngineCard } from '@/components/landing/RevisionEngineCard';
 import { ObgynAiStudioCard } from '@/components/landing/ObgynAiStudioCard';
 import { useAppStore } from '@/store/useAppStore';
 import { usePrefersReducedMotion } from '@/hooks/useEnvironment';
@@ -92,7 +91,7 @@ function CascadeDiv({ order, reduceMotion, className, children }: CascadeDivProp
  * LandingPage
  * ---------------------------------------------------------------------------
  * One bento workspace: the capsule navbar, an editorial header, two track
- * portals (tier 2), and three revision utilities (tier 3). Text stays
+ * portals (tier 2), and two revision utilities (tier 3). Text stays
  * minimal — the layered glass, mini-widgets and spring physics carry the
  * richness. Keyboard: 1 → /ug, 2 → /pg, ⌘K → quick recall.
  */
@@ -189,15 +188,12 @@ export function LandingPage(): JSX.Element {
           </CascadeDiv>
 
           {/* ─── Revision utilities ──────────────────────────────────────── */}
-          <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
             <CascadeDiv order={4} reduceMotion={reduceMotion} className="min-w-0">
               <DailyPearlCard />
             </CascadeDiv>
             <CascadeDiv order={5} reduceMotion={reduceMotion} className="min-w-0">
               <VisualAtlasCard />
-            </CascadeDiv>
-            <CascadeDiv order={6} reduceMotion={reduceMotion} className="min-w-0 md:col-span-2 xl:col-span-1">
-              <RevisionEngineCard />
             </CascadeDiv>
           </div>
         </div>

@@ -3,7 +3,6 @@ import { QueryClientProvider } from '@tanstack/react-query';
 import { AuroraGlassCanvas } from '@/components/canvas/AuroraGlassCanvas';
 import { ErrorBoundary } from '@/components/ui/ErrorBoundary';
 import { QuickRecallModal } from '@/components/ui/QuickRecallModal';
-import { OfflineVaultModal } from '@/components/ui/OfflineVaultModal';
 import { AuthDialog } from '@/components/auth/AuthDialog';
 import { HistoryDialog } from '@/components/auth/HistoryDialog';
 import { LandingPage } from '@/components/landing/LandingPage';
@@ -64,7 +63,6 @@ export default function App(): JSX.Element {
             <LandingPage />
           )}
           <QuickRecallModal />
-          <OfflineVaultModal />
           <AuthDialog />
           <HistoryDialog />
         </QueryClientProvider>
