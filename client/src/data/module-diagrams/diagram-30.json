@@ -1,0 +1,95 @@
+[
+ {
+  "title": "Haemodynamic load across pregnancy and delivery",
+  "kind": "timeline",
+  "section": "06",
+  "caption": "Tracks rising volume and output through labour and the abrupt preload shifts after delivery.",
+  "source": "Module 30 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Pregnancy",
+    "detail": "Plasma volume, cardiac output and heart rate rise; systemic vascular resistance falls"
+   },
+   {
+    "label": "Labour",
+    "detail": "Each contraction adds further surges in cardiac output and blood pressure"
+   },
+   {
+    "label": "Delivery",
+    "detail": "Relief of utero-placental shunting and autotransfusion increase preload abruptly"
+   },
+   {
+    "label": "Following days",
+    "detail": "Fluid shifts and diuresis follow; peaks of risk are peripartum and postpartum"
+   },
+   {
+    "label": "Over months",
+    "detail": "Haemodynamic changes normalise over months"
+   }
+  ]
+ },
+ {
+  "title": "mWHO 2.0 classes from I to IV",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "Orders the five mWHO 2.0 risk classes with their risk descriptors and example conditions.",
+  "source": "Module 30 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Class I",
+    "detail": "No detectable increased maternal mortality · isolated ectopics, simple repaired lesions"
+   },
+   {
+    "label": "Class II",
+    "detail": "Small increased risk · unoperated ASD/VSD, most SVTs, mild LV impairment EF >45%"
+   },
+   {
+    "label": "Class II-III",
+    "detail": "Intermediate risk · HCM without complications, mild mitral stenosis, moderate aortic stenosis"
+   },
+   {
+    "label": "Class III",
+    "detail": "Significantly increased risk · EF 30-45%, uncomplicated mechanical valve, moderate mitral stenosis"
+   },
+   {
+    "label": "Class IV",
+    "detail": "Extremely high risk · EF <30% or NYHA III/IV, PAH, Eisenmenger, vascular Ehlers-Danlos"
+   }
+  ]
+ },
+ {
+  "title": "Delivery planning in cardiovascular disease",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Delivery decisions complementing risk classification: mode, timing and postpartum surveillance.",
+  "source": "Module 30 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Plan location by mWHO class",
+    "detail": "Class III and IV: expert centre, care led by the Pregnancy Heart Team"
+   },
+   {
+    "label": "Caesarean indication present?",
+    "detail": "YES: severe HF, uncontrolled arrhythmia, severe HCM obstruction or labour on VKAs"
+   },
+   {
+    "label": "Otherwise plan vaginal delivery",
+    "detail": "Vaginal delivery is recommended in most women with cardiovascular disease"
+   },
+   {
+    "label": "Timing in stable disease",
+    "detail": "No routine induction before 39 weeks; planned delivery around 39 weeks on therapeutic LMWH"
+   },
+   {
+    "label": "Postpartum surveillance",
+    "detail": "Fluid shifts risk hypertension, HF and stroke; consider ICU for 24-48 h at highest HF risk"
+   }
+  ],
+  "edgeLabels": [
+   "assess",
+   "NO",
+   "then",
+   "then"
+  ]
+ }
+]

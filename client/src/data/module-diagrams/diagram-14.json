@@ -1,0 +1,97 @@
+[
+ {
+  "title": "VEGF capillary leak and compartment paradox",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "OHSS is a systemic capillary-leak syndrome: fluid leaves the intravascular space for third spaces, so total-body overload and intravascular depletion coexist.",
+  "source": "Module 14 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Ovarian stimulation + hCG exposure",
+    "detail": "Excessive ovarian response triggers vasoactive mediator release"
+   },
+   {
+    "label": "VEGF increases endothelial permeability",
+    "detail": "Cabergoline reduces VEGF-mediated permeability around the trigger"
+   },
+   {
+    "label": "Fluid shifts to third spaces",
+    "detail": "Peritoneal ascites, pleural effusion, rarely pericardial effusion"
+   },
+   {
+    "label": "Intravascular volume depletion",
+    "detail": "Haemoconcentration, tachycardia, oliguria and hypotension despite weight gain and oedema"
+   },
+   {
+    "label": "Organ consequences",
+    "detail": "Thrombosis from raised viscosity · renal impairment · diaphragmatic restriction, ARDS"
+   }
+  ],
+  "edgeLabels": [
+   "mediators",
+   "leak",
+   "depletion",
+   "complications"
+  ]
+ },
+ {
+  "title": "OHSS severity grades mild to critical",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "RCOG/HFEA grading combines symptoms, ascites, haematocrit and organ criteria; categories overlap and grading must be repeated as severity can escalate abruptly.",
+  "source": "Module 14 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Mild",
+    "detail": "Mild pain/bloating · ovaries usually under 8 cm · haematocrit under 0.40"
+   },
+   {
+    "label": "Moderate",
+    "detail": "Moderate pain, nausea ± vomiting, ultrasound ascites · ovaries usually 8 to 12 cm · haematocrit under 0.45"
+   },
+   {
+    "label": "Severe",
+    "detail": "Clinical ascites/hydrothorax · haematocrit over 0.45 · sodium under 135 mmol/L · oliguria under 300 mL/day"
+   },
+   {
+    "label": "Critical",
+    "detail": "Tense ascites or pleural effusions · haematocrit over 0.55 · WCC over 25,000 · anuria, thrombosis or ARDS"
+   }
+  ]
+ },
+ {
+  "title": "OHSS prevention in high-risk cycles",
+  "kind": "cascade",
+  "section": "10",
+  "caption": "Prevention is layered for predicted high responders, combining protocol, trigger and transfer strategy rather than any single measure.",
+  "source": "Module 14 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Identify high-risk cycle",
+    "detail": "PCOS, high antral follicle count or AMH, previous OHSS, predicted excessive response"
+   },
+   {
+    "label": "GnRH-antagonist protocol",
+    "detail": "Reduces risk compared with a long GnRH-agonist protocol; individualise gonadotrophin dose"
+   },
+   {
+    "label": "GnRH-agonist trigger",
+    "detail": "Instead of hCG where appropriate; substantially lowers risk in high-risk cycles"
+   },
+   {
+    "label": "Cabergoline around trigger",
+    "detail": "Reduces VEGF-mediated permeability in at-risk cycles; local protocol for dose and timing"
+   },
+   {
+    "label": "Freeze-all strategy",
+    "detail": "Avoids fresh-transfer hCG exposure; ovaries recover before frozen embryo replacement"
+   }
+  ],
+  "edgeLabels": [
+   "stratify",
+   "protocol",
+   "trigger",
+   "permeability"
+  ]
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "title": "HPG axis activation and negative feedback",
+  "kind": "cycle",
+  "section": "06",
+  "caption": "Waning central inhibition allows kisspeptin neurons to generate GnRH pulses, driving gonadotropins and sex steroids. Negative feedback then keeps hormone levels stable.",
+  "source": "Module 40 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "CNS inhibition of GnRH wanes",
+    "detail": "About 1 year before puberty"
+   },
+   {
+    "label": "Kisspeptin neurons release NKB and dynorphin",
+    "detail": "Arcuate nucleus neurons generate GnRH pulses"
+   },
+   {
+    "label": "Pulsatile GnRH stimulates pituitary",
+    "detail": "Earliest sign is pulsatile LH release during sleep"
+   },
+   {
+    "label": "LH and FSH act on the gonads",
+    "detail": "Leydig and Sertoli cells in testes; theca and granulosa cells in ovaries"
+   },
+   {
+    "label": "Sex steroids and gametogenesis rise",
+    "detail": "Secondary sexual characteristics, growth spurt and reproductive maturation"
+   },
+   {
+    "label": "Negative feedback stabilises levels",
+    "detail": "Gonadal feedback keeps the axis regulated"
+   }
+  ]
+ },
+ {
+  "title": "Female pubertal sequence and timing",
+  "kind": "timeline",
+  "section": "07",
+  "caption": "In girls thelarche is first and menarche is a late event, with ovulation following months later. Pubic hair alone reflects adrenarche and does not by itself prove central puberty.",
+  "source": "Module 40 · Section 07 (Clinical Features)",
+  "nodes": [
+   {
+    "label": "Thelarche at about 9-10 years",
+    "detail": "First sign in girls; oestrogen develops lactiferous ducts"
+   },
+   {
+    "label": "Pubarche about 6 months after thelarche",
+    "detail": "Adrenal androgens produce coarse, thick, dark pubic hair"
+   },
+   {
+    "label": "Axillary hair about 2 years after pubarche",
+    "detail": "Mediated by testosterone"
+   },
+   {
+    "label": "Menarche 1.5-3 years after thelarche",
+    "detail": "About 12.8 years in White girls; a late event, not the first sign"
+   },
+   {
+    "label": "First ovulation 6-9 months after menarche",
+    "detail": "Positive-feedback mechanism is initially immature"
+   }
+  ]
+ },
+ {
+  "title": "Evaluating delayed puberty by LH and FSH",
+  "kind": "algorithm",
+  "section": "08",
+  "caption": "Delayed puberty is separated into low-gonadotropin central causes and high-gonadotropin gonadal failure, with constitutional delay eventually progressing spontaneously. Anosmia, visual defects or rapid virilisation are red flags for specialist assessment.",
+  "source": "Module 40 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Delayed puberty threshold met?",
+    "detail": "No breast growth by 13 years in girls; no testicular growth by 14 years in boys"
+   },
+   {
+    "label": "History, Tanner stage, growth and bone age",
+    "detail": "Check smell, fundi and skin; delayed bone age suggests constitutional delay"
+   },
+   {
+    "label": "LH and FSH low or high?",
+    "detail": "Low = hypogonadotropic · high = hypergonadotropic gonadal failure"
+   },
+   {
+    "label": "Targeted tests as indicated",
+    "detail": "Karyotype for Turner or Klinefelter; MRI if CNS suspected; thyroid and systemic tests"
+   },
+   {
+    "label": "Treat cause and refer for induction",
+    "detail": "Correct systemic, nutritional or thyroid disease; specialist-directed hormone therapy"
+   }
+  ],
+  "edgeLabels": [
+   "YES",
+   "assess",
+   "then",
+   "plan"
+  ]
+ }
+]

@@ -1,0 +1,95 @@
+[
+ {
+  "title": "Order of biophysical behaviour loss in compromise",
+  "kind": "cascade",
+  "section": "06",
+  "caption": "Fetal behaviours are lost in a characteristic sequence as compromise progresses, so the biophysical profile score falls in a predictable direction. Amniotic fluid reflects longer-term placental function.",
+  "source": "Module 38 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Hypoxaemia progresses",
+    "detail": "Blood flow redistributed; renal perfusion falls and oligohydramnios may develop"
+   },
+   {
+    "label": "Fetal breathing lost first",
+    "detail": "Earliest biophysical component to disappear"
+   },
+   {
+    "label": "Gross body movement lost next",
+    "detail": "Activity decreases as neurological reflexes alter"
+   },
+   {
+    "label": "Fetal tone lost later",
+    "detail": "Later marker in the sequence of compromise"
+   },
+   {
+    "label": "BPP score falls toward 0",
+    "detail": "8-10 is normal; a score of 0 has mean cord pH about 7.07"
+   }
+  ]
+ },
+ {
+  "title": "Biophysical profile scores and actions",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "BPP scores are ordered from most abnormal to normal, with delivery thresholds that also depend on gestational age. Each of the five components scores 2 or 0, for a maximum of 10.",
+  "source": "Module 38 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "BPP 0: severe",
+    "detail": "Mean cord pH about 7.07; urgent delivery"
+   },
+   {
+    "label": "BPP 2: abnormal",
+    "detail": "Delivery recommended in most; do not repeat if delivery is not being considered"
+   },
+   {
+    "label": "BPP 4: abnormal",
+    "detail": "Delivery at 32 weeks or more; extended monitoring may be considered before 32 weeks"
+   },
+   {
+    "label": "BPP 6: equivocal",
+    "detail": "Consider delivery at 37 0/7 weeks or more; repeat within 24 hours if less than 37 weeks"
+   },
+   {
+    "label": "BPP 8-10: normal",
+    "detail": "Normal cord pH; routine follow-up"
+   }
+  ]
+ },
+ {
+  "title": "Nonreactive NST confirmation and escalation",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "A nonreactive NST is not equivalent to fetal acidosis, especially before 32 weeks or with sleep and sedating drugs. Confirmation and correction of maternal factors precede delivery decisions, while acute abruption or cord prolapse bypass surveillance.",
+  "source": "Module 38 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "NST nonreactive?",
+    "detail": "Reactive at term: two accelerations >=15 bpm for >=15 seconds; >=10 bpm at 24-32 weeks"
+   },
+   {
+    "label": "Extend to 40 minutes and stimulate",
+    "detail": "Vibroacoustic stimulation; treat maternal diabetes or fever and repeat"
+   },
+   {
+    "label": "Still nonreactive?",
+    "detail": "YES = confirm with contraction stress test or biophysical profile"
+   },
+   {
+    "label": "CST or BPP abnormal?",
+    "detail": "Positive CST: late decelerations after at least 50% of contractions"
+   },
+   {
+    "label": "Escalate and decide delivery timing",
+    "detail": "Avoid CST if labour or vaginal delivery is contraindicated; abruption or cord prolapse needs urgent evaluation"
+   }
+  ],
+  "edgeLabels": [
+   "YES",
+   "then",
+   "YES",
+   "YES"
+  ]
+ }
+]

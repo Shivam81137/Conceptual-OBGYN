@@ -1,0 +1,87 @@
+[
+ {
+  "title": "Why a vulnerable ventricle decompensates",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Links pregnancy volume load and postpartum autotransfusion to decompensation in reduced systolic function.",
+  "source": "Module 31 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Pregnancy volume load rises",
+    "detail": "Plasma volume, heart rate and cardiac output increase; vascular resistance falls"
+   },
+   {
+    "label": "Reduced ventricle cannot compensate",
+    "detail": "HFrEF cannot generate the required stroke volume under sustained demand"
+   },
+   {
+    "label": "Labour surges add load",
+    "detail": "Intermittent surges in cardiac output and blood pressure"
+   },
+   {
+    "label": "Postpartum autotransfusion",
+    "detail": "Relief of uteroplacental shunting and uterine autotransfusion raise preload abruptly"
+   },
+   {
+    "label": "Congestion and decompensation",
+    "detail": "Pulmonary or systemic congestion; risk continues after hospital discharge"
+   }
+  ],
+  "edgeLabels": [
+   "demands more output",
+   "then",
+   "then",
+   "precipitates"
+  ]
+ },
+ {
+  "title": "Heart failure by ventricle involved",
+  "kind": "classification",
+  "section": "08",
+  "caption": "Classifies heart failure by the ventricle affected and the congestion pattern each produces.",
+  "source": "Module 31 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Left heart failure",
+    "detail": "Pulmonary congestion and reduced forward output · dyspnoea, orthopnoea, oedema, fatigue"
+   },
+   {
+    "label": "Right heart failure",
+    "detail": "Systemic venous congestion · raised JVP, hepatomegaly, oedema; consider pulmonary hypertension"
+   },
+   {
+    "label": "Biventricular failure",
+    "detail": "Both ventricles affected · higher acuity and complexity; individualise care"
+   },
+   {
+    "label": "Severe LV dysfunction: EF <30%",
+    "detail": "Offer abortion care; if continuing, Pregnancy Heart Team at a specialised centre"
+   }
+  ]
+ },
+ {
+  "title": "Heart failure drugs: stop, continue, substitute",
+  "kind": "comparison",
+  "section": "10",
+  "caption": "Contrasts drug classes to stop in pregnancy with beta-blockers to continue and hydralazine as an alternative.",
+  "source": "Module 31 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Stop in pregnancy",
+    "detail": "SGLT2 inhibitors · spironolactone · ACE inhibitors · ARBs · ARNI"
+   },
+   {
+    "label": "Continue in pregnancy",
+    "detail": "Metoprolol, carvedilol or bisoprolol · monitor fetal growth; neonatal bradycardia/hypoglycaemia"
+   },
+   {
+    "label": "Alternative vasodilator",
+    "detail": "Hydralazine used instead of stopped RAAS-blocking therapy, under specialist advice"
+   },
+   {
+    "label": "Breastfeeding caution",
+    "detail": "ACE inhibitors, ARBs, aldosterone antagonists and SGLT2 inhibitors: use with caution"
+   }
+  ]
+ }
+]

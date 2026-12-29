@@ -1,0 +1,81 @@
+[
+ {
+  "title": "Transformation zone types and visibility",
+  "kind": "classification",
+  "section": "06",
+  "caption": "TZ type determines whether the whole lesion can be seen and covered, and therefore whether ablation is eligible or excision is required.",
+  "source": "Module 10 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Type 1 TZ",
+    "detail": "Fully visible, ectocervical · standard ablation eligibility requires a Type 1 TZ"
+   },
+   {
+    "label": "Type 2 TZ",
+    "detail": "Endocervical component but fully visualised · only a constrained bridging option for ablation, not routine"
+   },
+   {
+    "label": "Type 3 TZ",
+    "detail": "Upper limit not fully visible in canal · standard ablation precluded; excision or referral required"
+   }
+  ]
+ },
+ {
+  "title": "Ablative versus excisional modalities",
+  "kind": "comparison",
+  "section": "02",
+  "caption": "The defining distinction is the specimen: ablation destroys tissue in situ, while excision removes the transformation zone for grading, margins and occult invasion.",
+  "source": "Module 10 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Cryotherapy",
+    "detail": "Ablative · destroys tissue in situ · no specimen, margins or invasion assessment"
+   },
+   {
+    "label": "Thermal ablation",
+    "detail": "Ablative · thermocoagulation, a hot method · no specimen"
+   },
+   {
+    "label": "CO2 laser vaporization",
+    "detail": "Ablative · destroys tissue · laser conization, by contrast, is excisional"
+   },
+   {
+    "label": "LEEP / LLETZ",
+    "detail": "Excisional · loop removes transformation zone · specimen for grade, margins, microinvasion"
+   },
+   {
+    "label": "Cold-knife conization",
+    "detail": "Excisional · intact cone, clean margins, minimal thermal artefact · reference for AIS/microinvasion"
+   }
+  ]
+ },
+ {
+  "title": "Post-treatment HPV surveillance timeline",
+  "kind": "timeline",
+  "section": "09",
+  "caption": "HPV-based test of cure and surveillance follow treatment regardless of modality, on WHO or ASCCP schedules.",
+  "source": "Module 10 · Section 09 (Laboratory Investigations and Imaging)",
+  "nodes": [
+   {
+    "label": "Treatment completed",
+    "detail": "Ablation or excision; check delayed bleeding and stenosis after cone/LEEP"
+   },
+   {
+    "label": "6, 18, 30 months (ASCCP)",
+    "detail": "Post-treatment HPV DNA testing at each of these points"
+   },
+   {
+    "label": "12 months (WHO)",
+    "detail": "WHO post-treatment HPV DNA testing point"
+   },
+   {
+    "label": "Then 3-yearly, at least 25 years",
+    "detail": "ASCCP long-term surveillance; continues after hysterectomy for CIN2/3 or AIS"
+   },
+   {
+    "label": "Any abnormal HPV/cytology",
+    "detail": "Examination, colposcopy and biopsy as indicated; new symptoms also trigger review"
+   }
+  ]
+ }
+]

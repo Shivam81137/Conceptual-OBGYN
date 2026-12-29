@@ -1,0 +1,95 @@
+[
+ {
+  "title": "FIGO haemoglobin severity bands",
+  "kind": "threshold-scale",
+  "section": "02",
+  "caption": "FIGO uses one anaemia threshold in all trimesters and postpartum, with severity graded by haemoglobin. Bands are ordered from lowest to highest haemoglobin.",
+  "source": "Module 33 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Severe: Hb <7.0 g/dL",
+    "detail": "Urgent evaluation; transfusion if severe, symptomatic, near term or bleeding"
+   },
+   {
+    "label": "Moderate: Hb 7.0-9.9 g/dL",
+    "detail": "Treat actively, identify cause and recheck Hb"
+   },
+   {
+    "label": "Mild: Hb 10.0-10.9 g/dL",
+    "detail": "Usually asymptomatic; confirm cause and treat iron deficiency"
+   },
+   {
+    "label": "No anaemia: Hb >=11.0 g/dL",
+    "detail": "FIGO universal threshold is Hb <11.0 g/dL in all trimesters and postpartum"
+   }
+  ]
+ },
+ {
+  "title": "Anaemia to postpartum haemorrhage vicious cycle",
+  "kind": "cycle",
+  "section": "06",
+  "caption": "Antepartum anaemia reduces tolerance of blood loss and promotes atony, so bleeding then worsens anaemia. Correcting anaemia before delivery is therefore a PPH-prevention strategy.",
+  "source": "Module 33 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Inadequate stores or increased loss",
+    "detail": "Up to 40% of women start pregnancy with depleted iron stores"
+   },
+   {
+    "label": "Iron-deficient erythropoiesis",
+    "detail": "Demand rises as plasma volume, fetus and placenta expand requirements"
+   },
+   {
+    "label": "Anaemia: reduced oxygen carriage",
+    "detail": "Low viscosity and haematocrit with compensatory tachycardia"
+   },
+   {
+    "label": "Uterine hypoxia and fragile clots",
+    "detail": "Impaired myometrial contractility; clots more susceptible to fibrinolysis"
+   },
+   {
+    "label": "Atony and increased bleeding",
+    "detail": "Uterine atony is the commonest cause of PPH"
+   },
+   {
+    "label": "Poor tolerance of PPH",
+    "detail": "Severe anaemia: 250 mL may compromise; healthy women tolerate about 1000 mL"
+   }
+  ]
+ },
+ {
+  "title": "Escalation beyond oral iron therapy",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Oral iron failure, intolerance or severe disease triggers parenteral iron or transfusion rather than continued oral therapy alone. Transfusion is rescue therapy, not a substitute for iron.",
+  "source": "Module 33 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Start oral iron and reassess response",
+    "detail": "Treatment is 60-120 mg/day until Hb >=11.0 g/dL"
+   },
+   {
+    "label": "Hb rise <1 g/dL at 2 weeks or <2 g/dL at 4 weeks?",
+    "detail": "YES = oral failure; also escalate for intolerance, non-compliance or malabsorption"
+   },
+   {
+    "label": "Parenteral iron after first trimester",
+    "detail": "Also for moderate-severe IDA or IDA within 4-6 weeks of anticipated delivery"
+   },
+   {
+    "label": "Severe, symptomatic or bleeding?",
+    "detail": "Severe anaemia near term, acute severe bleeding or haemodynamic compromise"
+   },
+   {
+    "label": "Transfuse and escalate urgently",
+    "detail": "Senior obstetric, haematology and anaesthetic involvement; correct the cause"
+   }
+  ],
+  "edgeLabels": [
+   "assess",
+   "YES",
+   "escalate if",
+   "YES"
+  ]
+ }
+]

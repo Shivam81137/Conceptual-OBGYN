@@ -1,0 +1,73 @@
+[
+ {
+  "title": "Breech types by hip and knee attitude",
+  "kind": "classification",
+  "section": "02",
+  "caption": "Classifies breech by fetal attitude and presenting part, highlighting the cord-prolapse risk of footling breech.",
+  "source": "Module 26 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Frank breech",
+    "detail": "Hips flexed, knees extended · buttocks present, feet near the head"
+   },
+   {
+    "label": "Complete breech",
+    "detail": "Hips and knees flexed · buttocks and feet present"
+   },
+   {
+    "label": "Footling / incomplete breech",
+    "detail": "One or both feet below the buttocks · higher risk of cord prolapse"
+   },
+   {
+    "label": "Kneeling breech",
+    "detail": "Knees present · uncommon"
+   }
+  ]
+ },
+ {
+  "title": "What favours or blocks successful ECV",
+  "kind": "comparison",
+  "section": "05",
+  "caption": "Contrasts predictors of ECV success with factors that reduce it and conditions where ECV should not be attempted.",
+  "source": "Module 26 · Section 05 (Risk Factors)",
+  "nodes": [
+   {
+    "label": "Favours success",
+    "detail": "Multiparity · unengaged breech · adequate liquor · posterior placenta · easily palpable head"
+   },
+   {
+    "label": "Reduces success",
+    "detail": "Nulliparity · engaged breech · low fluid · high BMI or tense abdominal wall · uterine abnormality"
+   },
+   {
+    "label": "Do not attempt",
+    "detail": "Placenta praevia covering the os · non-reassuring fetus · abruption or significant bleeding · ruptured membranes"
+   }
+  ]
+ },
+ {
+  "title": "ECV timing by parity",
+  "kind": "timeline",
+  "section": "10",
+  "caption": "Shows when ECV is offered by parity and why earlier routine attempts are avoided in uncomplicated singletons.",
+  "source": "Module 26 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Before 36 weeks: not routine",
+    "detail": "Spontaneous version still likely; ECV not routinely performed in uncomplicated singletons"
+   },
+   {
+    "label": "From 36+0 weeks: nulliparous",
+    "detail": "Offer ECV; confirm singleton breech by ultrasound and obtain informed consent"
+   },
+   {
+    "label": "From 37+0 weeks: multiparous",
+    "detail": "Offer ECV where ultrasound, fetal monitoring and urgent caesarean access are available"
+   },
+   {
+    "label": "After failed ECV",
+    "detail": "Persistent breech needs a birth-mode discussion; spontaneous version may still occur"
+   }
+  ]
+ }
+]

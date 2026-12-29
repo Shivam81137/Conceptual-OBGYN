@@ -1,0 +1,91 @@
+[
+ {
+  "title": "How pregnancy changes mask breast cancer",
+  "kind": "cascade",
+  "section": "06",
+  "caption": "Shows the diagnostic-delay mechanism: physiological breast changes obscure a lump until disease progresses.",
+  "source": "Module 28 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Pregnancy breast changes",
+    "detail": "Enlargement, nodularity and tenderness develop"
+   },
+   {
+    "label": "Lump masked or dismissed",
+    "detail": "Reassurance without assessment; lump attributed to pregnancy"
+   },
+   {
+    "label": "Diagnostic delay",
+    "detail": "Delay in diagnosis is a recognised harm in pregnancy-associated breast cancer"
+   },
+   {
+    "label": "Tumour progression",
+    "detail": "Delay in diagnosis or treatment can allow tumour progression"
+   },
+   {
+    "label": "Do not postpone assessment",
+    "detail": "Persistent or suspicious lump needs imaging and biopsy; surgery not automatically deferred"
+   }
+  ],
+  "edgeLabels": [
+   "can mask",
+   "leads to",
+   "allows",
+   "so"
+  ]
+ },
+ {
+  "title": "Imaging and biopsy choices in pregnancy",
+  "kind": "comparison",
+  "section": "09",
+  "caption": "Compares first-line ultrasound, selective mammography, gadolinium MRI and core biopsy for a breast lump in pregnancy.",
+  "source": "Module 28 · Section 09 (Laboratory Investigations and Imaging)",
+  "nodes": [
+   {
+    "label": "Breast ultrasound",
+    "detail": "First-line in pregnancy · assesses the palpable lesion · guides biopsy"
+   },
+   {
+    "label": "Mammography",
+    "detail": "Extent of known cancer or a specific question · very low fetal exposure, fetus outside primary beam"
+   },
+   {
+    "label": "Gadolinium MRI",
+    "detail": "Generally avoided unless compelling specialist indication · gadolinium crosses the placenta"
+   },
+   {
+    "label": "Core needle biopsy",
+    "detail": "Confirmatory · histology plus ER, PR and HER2 · FNA alone may be insufficient"
+   }
+  ]
+ },
+ {
+  "title": "Cancer treatment timing by gestation",
+  "kind": "timeline",
+  "section": "10",
+  "caption": "Maps surgery, chemotherapy and deferred therapies against trimester and delivery timing.",
+  "source": "Module 28 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Any trimester: surgery",
+    "detail": "Breast surgery can be performed when required; do not automatically postpone until delivery"
+   },
+   {
+    "label": "First trimester: no cytotoxic chemotherapy",
+    "detail": "Contraindicated during organogenesis; higher miscarriage and major malformation risk"
+   },
+   {
+    "label": "Second/third trimester: selected chemotherapy",
+    "detail": "Selected regimens with maternal-fetal monitoring; anthracyclines have longest experience"
+   },
+   {
+    "label": "About 35 weeks / within 2 weeks of delivery",
+    "detail": "Generally no chemotherapy beyond about 35 weeks or within 2 weeks of anticipated delivery"
+   },
+   {
+    "label": "Postpartum: deferred therapies",
+    "detail": "Radiotherapy generally deferred postpartum; tamoxifen and trastuzumab avoided in pregnancy"
+   }
+  ]
+ }
+]

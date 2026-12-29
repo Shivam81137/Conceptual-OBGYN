@@ -1,0 +1,103 @@
+[
+ {
+  "title": "Stages and phases of normal labor",
+  "kind": "timeline",
+  "section": "02",
+  "caption": "Labor progresses from latent and active first stage through birth of the neonate and placenta, with an optional fourth stage for monitoring. Dilatation and duration thresholds separate normal from prolonged labor.",
+  "source": "Module 36 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Latent phase: 0 to 4-6 cm",
+    "detail": "Slow dilatation; ACOG prolonged latent phase is >16 hours"
+   },
+   {
+    "label": "Active phase: 6 cm to 10 cm",
+    "detail": "95% of women dilate 1-2 cm per hour"
+   },
+   {
+    "label": "Second stage: full dilatation to neonate",
+    "detail": "Prolonged pushing: >3 hours nulliparous, >2 hours multiparous"
+   },
+   {
+    "label": "Third stage: fetus to placenta, 5-30 minutes",
+    "detail": "Beyond 30 minutes raises PPH concern and possible accreta"
+   },
+   {
+    "label": "Fourth stage: first 1-3 hours",
+    "detail": "Bonding, early breastfeeding and monitoring for bleeding"
+   }
+  ]
+ },
+ {
+  "title": "Seven cardinal movements of labor",
+  "kind": "cascade",
+  "section": "06",
+  "caption": "The fetal head negotiates a pelvis whose inlet is widest transversely by flexing, rotating internally, then extending under the pubic bone. Restitution realigns the head with the shoulders before expulsion.",
+  "source": "Module 36 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Engagement",
+    "detail": "Widest presenting diameter passes through the pelvic inlet"
+   },
+   {
+    "label": "Flexion",
+    "detail": "Head presents its smallest suboccipitobregmatic diameter"
+   },
+   {
+    "label": "Descent",
+    "detail": "Presenting part moves down through the pelvis"
+   },
+   {
+    "label": "Internal rotation",
+    "detail": "Head rotates from transverse to anteroposterior"
+   },
+   {
+    "label": "Extension",
+    "detail": "Head is delivered beneath the pubic bone"
+   },
+   {
+    "label": "External rotation (restitution)",
+    "detail": "Head realigns with the shoulders"
+   },
+   {
+    "label": "Expulsion",
+    "detail": "Body is delivered after external rotation"
+   }
+  ]
+ },
+ {
+  "title": "Diagnosing active-phase arrest of labor",
+  "kind": "algorithm",
+  "section": "08",
+  "caption": "Arrest must not be diagnosed before 6 cm or without ruptured membranes and a defined period without cervical change. Persistent arrest requires escalation rather than indefinite observation.",
+  "source": "Module 36 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Dilatation >=6 cm with ruptured membranes?",
+    "detail": "NO = not active-phase arrest; prolonged latent phase alone is not a caesarean indication"
+   },
+   {
+    "label": "No cervical change for >=4 hours?",
+    "detail": "With adequate contractions: >=200 Montevideo units on IUPC"
+   },
+   {
+    "label": "Or >=6 hours despite oxytocin?",
+    "detail": "With inadequate contractions despite oxytocin"
+   },
+   {
+    "label": "Active-phase arrest diagnosed",
+    "detail": "Reassess position and presentation; consider oxytocin, amniotomy and position change"
+   },
+   {
+    "label": "Arrest persists or fetal compromise?",
+    "detail": "YES = prepare for operative delivery and urgent senior review"
+   }
+  ],
+  "edgeLabels": [
+   "YES",
+   "or",
+   "YES",
+   "escalate if"
+  ]
+ }
+]

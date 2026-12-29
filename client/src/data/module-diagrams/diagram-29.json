@@ -1,0 +1,96 @@
+[
+ {
+  "title": "The bladder pain, sleep and mood cycle",
+  "kind": "cycle",
+  "section": "06",
+  "caption": "Shows how peripheral bladder sensitivity, central amplification and sleep/mood disturbance maintain chronic pain.",
+  "source": "Module 29 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Urothelial sensitivity",
+    "detail": "Barrier dysfunction lets urinary solutes reach suburothelial nerves; mast cell activation"
+   },
+   {
+    "label": "Pain on bladder filling",
+    "detail": "Pain rises with filling and may ease after voiding; frequent pre-emptive voiding"
+   },
+   {
+    "label": "Avoidance and sleep fragmentation",
+    "detail": "Avoidance of intimacy, fragmented sleep, anxiety and depression"
+   },
+   {
+    "label": "Central sensitisation",
+    "detail": "Amplified spinal and brain pain processing; hyperalgesia and allodynia"
+   },
+   {
+    "label": "Lowered pain threshold",
+    "detail": "Stress, poor sleep and menstruation trigger flares, restarting the loop"
+   }
+  ]
+ },
+ {
+  "title": "BPS versus its closest mimics",
+  "kind": "comparison",
+  "section": "02",
+  "caption": "Distinguishes bladder pain syndrome from overactive bladder and acute bacterial cystitis by the defining role of pain.",
+  "source": "Module 29 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Bladder pain syndrome",
+    "detail": "Bladder-related pain, pressure or discomfort · urgency and frequency · no infection or other cause"
+   },
+   {
+    "label": "Overactive bladder",
+    "detail": "Urgency and frequency · typically without primary bladder pain · pain is the discriminator"
+   },
+   {
+    "label": "Acute bacterial cystitis",
+    "detail": "Acute dysuria and frequency · positive urine culture · exclude before calling symptoms BPS"
+   },
+   {
+    "label": "Pain relief on voiding",
+    "detail": "Reported in about 90% of BPS patients · a pattern clue, not a required criterion"
+   }
+  ]
+ },
+ {
+  "title": "Stepwise multimodal BPS management ladder",
+  "kind": "cascade",
+  "section": "10",
+  "caption": "Escalates from self-care and pelvic floor down-training to oral, intravesical and refractory specialist options.",
+  "source": "Module 29 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Education and self-care",
+    "detail": "Bladder diary, individual trigger reduction, fluid balance, bowel care"
+   },
+   {
+    "label": "Pelvic floor physiotherapy",
+    "detail": "Myofascial release, relaxation and down-training; avoid automatic Kegels if hypertonic"
+   },
+   {
+    "label": "Pain, sleep and mood care",
+    "detail": "Simple analgesia, neuropathic strategies under supervision, treat sleep/mood disturbance"
+   },
+   {
+    "label": "Oral therapies",
+    "detail": "Amitriptyline, hydroxyzine, cimetidine or pentosan polysulfate by patient profile"
+   },
+   {
+    "label": "Intravesical / cystoscopic options",
+    "detail": "Lidocaine, heparin or DMSO in selected patients; cystoscopic treatment for Hunner lesion"
+   },
+   {
+    "label": "Refractory: specialist referral",
+    "detail": "Neuromodulation or botulinum toxin; refer if severe/refractory or haematuria — never assume a flare"
+   }
+  ],
+  "edgeLabels": [
+   "then",
+   "then",
+   "then",
+   "then",
+   "then"
+  ]
+ }
+]

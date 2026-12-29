@@ -1,0 +1,87 @@
+[
+ {
+  "title": "Placental edge distance from the internal os",
+  "kind": "threshold-scale",
+  "section": "02",
+  "caption": "Modern terminology beyond 16 weeks is defined purely by edge-to-os distance; Grade I-IV and minor/major are obsolete.",
+  "source": "Module 03 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Placenta praevia: covers os (0 mm)",
+    "detail": "Placenta lies directly over the internal cervical os"
+   },
+   {
+    "label": "Low-lying placenta: edge 1-19 mm",
+    "detail": "Edge does not cover os but lies < 20 mm from it"
+   },
+   {
+    "label": "Normal placenta: edge >= 20 mm",
+    "detail": "Normal placental location beyond 16 weeks"
+   }
+  ]
+ },
+ {
+  "title": "PAS pathogenesis: from caesarean scar to invasion",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "How a hysterotomy scar removes the decidual barrier and lets trophoblast invade progressively deeper.",
+  "source": "Module 03 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Previous caesarean scar (niche)",
+    "detail": "Re-epithelialisation failure and defective decidualisation"
+   },
+   {
+    "label": "Absent decidua basalis and Nitabuch layer",
+    "detail": "No fibrinoid barrier or cleavage plane between villi and myometrium"
+   },
+   {
+    "label": "Deep extravillous trophoblast invasion",
+    "detail": "Villi attach to, then invade, myometrium"
+   },
+   {
+    "label": "Arterial remodelling, serosal neovascularity",
+    "detail": "Radial/arcuate/vesical vessels remodel; chaotic serosal vessels"
+   },
+   {
+    "label": "Grade 1 accreta to grade 3c percreta",
+    "detail": "Progression through serosa to bladder, then parametrium/pelvic sidewall"
+   }
+  ],
+  "edgeLabels": [
+   "causes",
+   "allows",
+   "drives",
+   "marks"
+  ]
+ },
+ {
+  "title": "FIGO grades of placenta accreta spectrum",
+  "kind": "classification",
+  "section": "08",
+  "caption": "Depth of villous invasion defines the FIGO grade; scar dehiscence without villous invasion is not PAS.",
+  "source": "Module 03 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Grade 1: accreta",
+    "detail": "Villi attach to superficial myometrium · no muscle invasion · serosa normal"
+   },
+   {
+    "label": "Grade 2: increta",
+    "detail": "Villi invade deeply into myometrium · serosa not breached · Dimple Sign"
+   },
+   {
+    "label": "Grade 3a: percreta, serosal",
+    "detail": "Villi breach uterine serosa only · bladder lumen intact"
+   },
+   {
+    "label": "Grade 3b: percreta, vesical",
+    "detail": "Villi invade urinary bladder · haematuria in ~25% of bladder-invasive cases"
+   },
+   {
+    "label": "Grade 3c: percreta, pelvic",
+    "detail": "Broad ligament, parametrium, pelvic sidewall, cervix or bowel invaded"
+   }
+  ]
+ }
+]

@@ -1,0 +1,83 @@
+[
+ {
+  "title": "Hyperplasia to carcinoma: the endometrioid pathway",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Traces glandular proliferation under unopposed oestrogen through atypia to endometrioid carcinoma.",
+  "source": "Module 21 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Unopposed oestrogen",
+    "detail": "Drives glandular proliferation and architectural crowding"
+   },
+   {
+    "label": "Hyperplasia without atypia",
+    "detail": "Increased gland-to-stroma ratio; substantially lower progression risk"
+   },
+   {
+    "label": "Atypical hyperplasia / EIN",
+    "detail": "Crowded glands with cytology differing from background; premalignant"
+   },
+   {
+    "label": "Exclude concurrent carcinoma",
+    "detail": "Adequate sampling must exclude a coexisting endometrioid carcinoma"
+   },
+   {
+    "label": "Endometrioid carcinoma",
+    "detail": "PI3K/PTEN-pathway alteration is part of the classic Type I picture"
+   }
+  ],
+  "edgeLabels": [
+   "proliferation",
+   "acquisition of atypia",
+   "sampling",
+   "progression"
+  ]
+ },
+ {
+  "title": "FIGO architectural grade by solid growth",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "Bands endometrioid carcinoma grade by the proportion of solid non-squamous growth, excluding squamous areas.",
+  "source": "Module 21 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Grade 1: 5% or less",
+    "detail": "Solid non-squamous growth 5% or less; low-grade"
+   },
+   {
+    "label": "Grade 2: 6-50%",
+    "detail": "Solid non-squamous growth 6-50%; intermediate"
+   },
+   {
+    "label": "Grade 3: more than 50%",
+    "detail": "Solid non-squamous growth more than 50%; high-grade"
+   }
+  ]
+ },
+ {
+  "title": "Biphasic uterine tumours: benign or malignant glands?",
+  "kind": "comparison",
+  "section": "02",
+  "caption": "Compares biphasic lesions by whether the epithelial and stromal components are benign or malignant, which decides the name.",
+  "source": "Module 21 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Adenomyoma",
+    "detail": "Benign endometrial glands and stroma within a smooth-muscle-rich lesion · benign"
+   },
+   {
+    "label": "Atypical polypoid adenomyoma",
+    "detail": "Atypical endometrioid glands · smooth-muscle/myofibromatous stroma · may coexist with hyperplasia or carcinoma"
+   },
+   {
+    "label": "Adenosarcoma",
+    "detail": "Benign-appearing glands · malignant mesenchymal stroma · sarcomatous overgrowth at least 25% worsens prognosis"
+   },
+   {
+    "label": "Carcinosarcoma",
+    "detail": "Malignant epithelial component · malignant mesenchymal component · high-grade metaplastic carcinoma, not a conventional sarcoma"
+   }
+  ]
+ }
+]

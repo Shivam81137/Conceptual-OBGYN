@@ -1,0 +1,100 @@
+[
+ {
+  "title": "How sphincter injury produces OASIS symptoms",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Links second-stage stretch and instrumental force to external and internal sphincter disruption and the distinct symptoms each produces.",
+  "source": "Module 18 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Head distends pelvic floor",
+    "detail": "Descent, rotation and crowning stretch the perineal body and sphincter complex"
+   },
+   {
+    "label": "Excessive or rapid stretch",
+    "detail": "Instrumental traction, malposition or a midline incision directs force posteriorly toward the sphincter"
+   },
+   {
+    "label": "External sphincter disrupted",
+    "detail": "Voluntary squeeze impaired: urgency or urge incontinence may follow"
+   },
+   {
+    "label": "Internal sphincter disrupted",
+    "detail": "Resting anal tone impaired: passive leakage, soiling or flatal incontinence"
+   },
+   {
+    "label": "Anorectal mucosa torn",
+    "detail": "Communication with the anal canal defines fourth-degree injury"
+   }
+  ],
+  "edgeLabels": [
+   "stretch increases",
+   "sphincter injury",
+   "± internal sphincter injury",
+   "± mucosal injury"
+  ]
+ },
+ {
+  "title": "Sultan classification of perineal tears",
+  "kind": "classification",
+  "section": "08",
+  "caption": "Grades perineal trauma by the structures involved, with the 50 percent external sphincter thickness line separating 3a from 3b.",
+  "source": "Module 18 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "First degree",
+    "detail": "Perineal skin and/or vaginal mucosa only"
+   },
+   {
+    "label": "Second degree",
+    "detail": "Perineal muscles, not the anal sphincter"
+   },
+   {
+    "label": "3a",
+    "detail": "Less than 50 percent of external anal sphincter thickness torn"
+   },
+   {
+    "label": "3b",
+    "detail": "More than 50 percent of external anal sphincter thickness torn; classify here if uncertain"
+   },
+   {
+    "label": "3c",
+    "detail": "External and internal anal sphincters torn, anorectal mucosa spared"
+   },
+   {
+    "label": "Fourth degree",
+    "detail": "External sphincter, internal sphincter and anorectal mucosa torn"
+   }
+  ]
+ },
+ {
+  "title": "Vacuum and forceps stopping rules",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Sets the abandonment thresholds for each instrument so a failing attempt stops early and the route of birth is reassessed.",
+  "source": "Module 18 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Instrument applied; reassess descent with every pull?",
+    "detail": "Agree the stop rule before the first pull; sequential instruments are not routine"
+   },
+   {
+    "label": "Vacuum: descent progressing?",
+    "detail": "Stop after three pulls without descent, two cup detachments, or twenty minutes of application"
+   },
+   {
+    "label": "Forceps: progressive descent with each pull?",
+    "detail": "Stop with no progressive descent, or after three pulls without descent and birth not imminent"
+   },
+   {
+    "label": "Stop and reassess route of birth",
+    "detail": "Abandon the attempt, obtain senior help and proceed to the safest alternative, usually caesarean"
+   }
+  ],
+  "edgeLabels": [
+   "apply stop rule",
+   "if not",
+   "if not"
+  ]
+ }
+]

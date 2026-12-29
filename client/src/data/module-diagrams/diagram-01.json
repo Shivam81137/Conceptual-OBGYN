@@ -1,0 +1,81 @@
+[
+ {
+  "title": "Paired IgM/IgG serology: the 2 x 2 matrix",
+  "kind": "classification",
+  "section": "02",
+  "caption": "The four paired-serology patterns and what each means; maternal serology proves maternal infection only, not fetal infection.",
+  "source": "Module 01 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "IgM+ / IgG-",
+    "detail": "Recent infection (< 10 days) · date infection, repeat/confirm, assess risk"
+   },
+   {
+    "label": "IgM+ / IgG+",
+    "detail": "Recent infection (> 10 days) · run IgG avidity to date it"
+   },
+   {
+    "label": "IgG+ / IgM-",
+    "detail": "Past infection / immunity · reassure; rubella vaccination postpartum if non-immune"
+   },
+   {
+    "label": "IgM- / IgG-",
+    "detail": "Infection excluded / susceptible · counselling; no immunity"
+   }
+  ]
+ },
+ {
+  "title": "Gestational timing: transmission rises, damage falls",
+  "kind": "timeline",
+  "section": "06",
+  "caption": "Why the same TORCH organism causes different disease at different gestational ages: early infection damages most, late infection transmits more.",
+  "source": "Module 01 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Preconception: maternal IgG present",
+    "detail": "Pre-existing IgG crosses placenta and protects; fetal infection very rare"
+   },
+   {
+    "label": "Embryogenesis 3-12 weeks",
+    "detail": "Organogenesis and neural-tube formation · most severe structural affection"
+   },
+   {
+    "label": "Fetal period, after organogenesis",
+    "detail": "Less severe structural affection · higher transmission as placental flow rises"
+   },
+   {
+    "label": "Amniotic-fluid PCR after 18-20 weeks",
+    "detail": "PCR positive only 6-8 weeks after maternal infection; fetal urination established by 18-20 weeks"
+   }
+  ]
+ },
+ {
+  "title": "Fetal and neonatal signatures by organism",
+  "kind": "comparison",
+  "section": "07",
+  "caption": "Pattern clues that point to a specific TORCH organism; no single ultrasound finding is pathognomonic.",
+  "source": "Module 01 · Section 07 (Clinical Features)",
+  "nodes": [
+   {
+    "label": "Toxoplasmosis",
+    "detail": "Intracranial calcifications · progressive ventricular dilatation · retinochoroiditis"
+   },
+   {
+    "label": "Cytomegalovirus (CMV)",
+    "detail": "SGA · microcephaly · hepatosplenomegaly · blueberry-muffin rash · late-onset SNHL"
+   },
+   {
+    "label": "Rubella (CRS triad)",
+    "detail": "Sensorineural hearing loss · cataracts · congenital heart disease (PDA, VSD)"
+   },
+   {
+    "label": "Parvovirus B19",
+    "detail": "Severe fetal anaemia · myocarditis · hydrops within 4-6 weeks · MCA-PSV > 1.5 MoM"
+   },
+   {
+    "label": "Congenital varicella syndrome",
+    "detail": "Limb hypoplasia · dermatomal cicatricial scarring · chorioretinitis · cortical atrophy"
+   }
+  ]
+ }
+]

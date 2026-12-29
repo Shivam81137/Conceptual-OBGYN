@@ -1,0 +1,87 @@
+[
+ {
+  "title": "Nociceptive, neuropathic and mixed pain",
+  "kind": "comparison",
+  "section": "06",
+  "caption": "Pain mechanism determines treatment: neuropathic pain responds poorly to opioids alone and usually needs an adjuvant, and mixed pain is classified by its neuropathic component.",
+  "source": "Module 11 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Nociceptive pain",
+    "detail": "Tissue injury/inflammation · somatic or visceral · paracetamol/NSAIDs and opioids effective"
+   },
+   {
+    "label": "Neuropathic pain",
+    "detail": "Nerve injury/compression · burning, shooting, allodynia · usually needs gabapentinoid, duloxetine or TCA"
+   },
+   {
+    "label": "Mixed pain",
+    "detail": "Both mechanisms coexist · in ECS-CP the neuropathic component determines classification"
+   },
+   {
+    "label": "Malignant psoas syndrome",
+    "detail": "Psoas infiltration plus lumbar plexus injury · deep pain, painful fixed hip flexion, often refractory"
+   }
+  ]
+ },
+ {
+  "title": "ESAS-r, POS/IPOS and ECS-CP compared",
+  "kind": "comparison",
+  "section": "08",
+  "caption": "The three tools measure different things and must not be confused: symptom intensity, multidimensional outcome, and pain complexity.",
+  "source": "Module 11 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "ESAS-r",
+    "detail": "Symptom intensity · 9 symptoms each rated 0-10 · patient self-report where possible"
+   },
+   {
+    "label": "POS",
+    "detail": "Multidimensional palliative outcome · 10 items scored 0-4 · total 0-40"
+   },
+   {
+    "label": "IPOS",
+    "detail": "Integrated palliative outcome · 10 questions / 17 scored items · total 0-68"
+   },
+   {
+    "label": "ECS-CP",
+    "detail": "Pain complexity, not intensity · N-I-P-A-C categorical profile · predicts difficulty achieving analgesia"
+   }
+  ]
+ },
+ {
+  "title": "Opioid-induced constipation escalation",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Prevent opioid-induced constipation from the start, exclude obstruction before escalating, and reserve PAMORAs for constipation persisting despite laxatives.",
+  "source": "Module 11 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Regular opioid started",
+    "detail": "Start preventive bowel regimen unless contraindicated; OIC persists throughout treatment"
+   },
+   {
+    "label": "First-line laxatives",
+    "detail": "Stimulant such as senna ± stool softener; osmotic agent such as polyethylene glycol may be added"
+   },
+   {
+    "label": "Obstruction suspected?",
+    "detail": "YES: distension, vomiting, no bowel movement — assess for MBO/ileus; PAMORAs contraindicated"
+   },
+   {
+    "label": "OIC persists despite laxatives?",
+    "detail": "YES: consider a PAMORA — methylnaltrexone, naloxegol or naldemedine; not interchangeable"
+   },
+   {
+    "label": "Reassess bowel function",
+    "detail": "Target soft, formed movements without straining; review adherence and response"
+   }
+  ],
+  "edgeLabels": [
+   "prevent",
+   "treat",
+   "exclude first",
+   "escalate"
+  ]
+ }
+]

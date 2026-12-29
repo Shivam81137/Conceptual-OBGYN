@@ -1,0 +1,83 @@
+[
+ {
+  "title": "IFCPC transformation-zone types 1 to 3",
+  "kind": "classification",
+  "section": "02",
+  "caption": "TZ type is defined by whether the upper limit of the TZ and SCJ can be seen, not simply by endocervical location.",
+  "source": "Module 07 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Type 1 TZ",
+    "detail": "Entirely ectocervical · whole TZ and SCJ visible · no endocervical component"
+   },
+   {
+    "label": "Type 2 TZ",
+    "detail": "Endocervical component, but entire TZ and SCJ fully visible"
+   },
+   {
+    "label": "Type 3 TZ",
+    "detail": "Endocervical component, upper limit not fully visible · disease may be unseen"
+   }
+  ]
+ },
+ {
+  "title": "Formation of the transformation zone",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Oestrogen eversion plus acid-driven reserve-cell metaplasia creates the TZ, the target of colposcopy and HPV neoplasia.",
+  "source": "Module 07 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Original SCJ (fetal life)",
+    "detail": "Stable junction of ectocervical squamous and endocervical columnar epithelium"
+   },
+   {
+    "label": "Ectropion",
+    "detail": "Oestrogen at puberty, pregnancy, oral contraceptives everts columnar epithelium"
+   },
+   {
+    "label": "Acid stress on reserve cells",
+    "detail": "Vaginal acidity triggers subcolumnar reserve-cell proliferation"
+   },
+   {
+    "label": "Squamous metaplasia, new SCJ",
+    "detail": "Reserve cells mature to stratified squamous epithelium at advancing edge"
+   },
+   {
+    "label": "Transformation zone",
+    "detail": "Tissue between original and new SCJ; most precancers arise here"
+   }
+  ],
+  "edgeLabels": [
+   "then",
+   "triggers",
+   "produces",
+   "forms"
+  ]
+ },
+ {
+  "title": "Immediate CIN3+ risk bands and action",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "ASCCP 2019 action is set by estimated immediate CIN3+ risk from current plus prior results, not by a cytology label alone.",
+  "source": "Module 07 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Immediate risk <4%",
+    "detail": "No colposcopy; use 5-year risk: >=0.55% 1-year, 0.15-<0.55% 3-year, <0.15% routine"
+   },
+   {
+    "label": "Immediate risk 4% to <25%",
+    "detail": "Colposcopy with directed biopsy of all acetowhite areas"
+   },
+   {
+    "label": "Immediate risk 25% to <60%",
+    "detail": "Expedited treatment or colposcopy/biopsy; selected non-pregnant patients aged >=25 years"
+   },
+   {
+    "label": "Immediate risk >=60%",
+    "detail": "Expedited treatment preferred after counselling; never in pregnancy"
+   }
+  ]
+ }
+]

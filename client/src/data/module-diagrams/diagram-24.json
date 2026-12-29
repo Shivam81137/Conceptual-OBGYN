@@ -1,0 +1,87 @@
+[
+ {
+  "title": "The premenstrual symptom cycle",
+  "kind": "cycle",
+  "section": "06",
+  "caption": "Maps symptoms across the menstrual cycle, from the symptom-free follicular interval through luteal symptoms to resolution with menses.",
+  "source": "Module 24 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Symptom-free interval",
+    "detail": "Clear or relatively symptom-free from end of menstruation until approximate ovulation"
+   },
+   {
+    "label": "Ovulation",
+    "detail": "Luteal phase follows, driven by the corpus luteum"
+   },
+   {
+    "label": "Luteal symptoms",
+    "detail": "Physical, affective and behavioural symptoms arise in the luteal phase"
+   },
+   {
+    "label": "Menstruation",
+    "detail": "Symptoms improve during or shortly after menstruation"
+   },
+   {
+    "label": "Recurrence",
+    "detail": "Pattern recurs in most menstrual cycles; sensitivity to normal hormonal changes, not hormone deficiency"
+   }
+  ]
+ },
+ {
+  "title": "PMS versus PMDD versus premenstrual exacerbation",
+  "kind": "comparison",
+  "section": "08",
+  "caption": "Distinguishes the broad PMS syndrome, severe affective PMDD and exacerbation of an underlying disorder by timing and criteria.",
+  "source": "Module 24 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "PMS",
+    "detail": "Broad physical, affective and behavioural luteal symptoms · cyclicity plus impairment · mild, moderate or severe"
+   },
+   {
+    "label": "PMDD",
+    "detail": "Severe, predominantly affective · at least 5 symptoms including at least 1 core mood symptom · prospective ratings over at least 2 cycles"
+   },
+   {
+    "label": "PME",
+    "detail": "Underlying disorder present all cycle, worse premenstrually · no clear symptom-free interval · treat the underlying condition"
+   }
+  ]
+ },
+ {
+  "title": "Stepwise escalation for premenstrual disorders",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Steps from foundation measures through drug options to specialist ovarian suppression, with mood-safety screening throughout.",
+  "source": "Module 24 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Foundation for all severities",
+    "detail": "Explanation, diary, activity, sleep, nutrition, stress reduction and CBT for distress and impairment"
+   },
+   {
+    "label": "Moderate-to-severe or affective symptoms?",
+    "detail": "SSRIs are among the best-supported options; screen for bipolar disorder and suicidality first"
+   },
+   {
+    "label": "Contraception also desired?",
+    "detail": "Combined oral contraceptive may help if ovulation suppression is appropriate; screen oestrogen contraindications"
+   },
+   {
+    "label": "Severe and refractory?",
+    "detail": "Re-check diagnosis prospectively, refer to a specialist; GnRH analogue trial with add-back and bone-health monitoring"
+   },
+   {
+    "label": "Red flag: severe depression or suicidality",
+    "detail": "Urgent clinical care and a safety plan; support resources are not emergency care"
+   }
+  ],
+  "edgeLabels": [
+   "step up if needed",
+   "consider pill",
+   "specialist care",
+   "act immediately if present"
+  ]
+ }
+]

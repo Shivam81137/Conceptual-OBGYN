@@ -1,0 +1,87 @@
+[
+ {
+  "title": "Simple versus complex cyst morphology",
+  "kind": "comparison",
+  "section": "02",
+  "caption": "Simple versus complex refers to morphology, not size: any departure from the strict simple definition moves the cyst into the complex or suspicious category.",
+  "source": "Module 13 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Simple cyst",
+    "detail": "Unilateral · unilocular · thin smooth wall · anechoic · no solid/papillary part, ascites or deposits"
+   },
+   {
+    "label": "Complex / suspicious cyst",
+    "detail": "Multilocular or irregular · solid areas or papillary projections · bilaterality, ascites or deposits"
+   },
+   {
+    "label": "Symptomatic cyst",
+    "detail": "Pain, distension, early satiety or bowel/bladder symptoms · symptoms override the size pathway"
+   }
+  ]
+ },
+ {
+  "title": "RMI I calculation and threshold",
+  "kind": "cascade",
+  "section": "08",
+  "caption": "RMI I multiplies the ultrasound score, menopausal score and CA-125; at or above the RCOG threshold it triggers CT and gynaecological oncology referral, without diagnosing cancer.",
+  "source": "Module 13 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Ultrasound score U",
+    "detail": "U = 0 no features · U = 1 one feature · U = 3 two or more of the five features"
+   },
+   {
+    "label": "Menopausal score M",
+    "detail": "M = 3 postmenopausal · M = 1 premenopausal"
+   },
+   {
+    "label": "Serum CA-125 (U/mL)",
+    "detail": "Only routine marker for primary evaluation and RMI I calculation"
+   },
+   {
+    "label": "RMI I = U × M × CA-125",
+    "detail": "Triage score, not histology; a low RMI does not override symptoms or suspicious morphology"
+   },
+   {
+    "label": "RMI I 200 or more",
+    "detail": "CT abdomen and pelvis plus gynaecological oncology MDT referral; avoid unplanned surgery"
+   }
+  ],
+  "edgeLabels": [
+   "score",
+   "score",
+   "measure",
+   "threshold"
+  ]
+ },
+ {
+  "title": "Conservative pathway for simple cysts",
+  "kind": "timeline",
+  "section": "10",
+  "caption": "Asymptomatic simple cysts follow a size-based pathway with defined review points, and any growth, morphology change or symptoms move the woman to specialist evaluation.",
+  "source": "Module 13 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "3 cm or less, asymptomatic simple",
+    "detail": "No routine follow-up required; safety-net advice"
+   },
+   {
+    "label": "Over 3 to 5 cm, normal CA-125",
+    "detail": "Conservative management may be considered"
+   },
+   {
+    "label": "4 to 6 months",
+    "detail": "Repeat CA-125 and transvaginal ultrasound"
+   },
+   {
+    "label": "One year, unchanged or smaller",
+    "detail": "Discharge from routine follow-up may be considered if CA-125 remains normal"
+   },
+   {
+    "label": "Growth, change or symptoms",
+    "detail": "Reassess and move to specialist/surgical evaluation at any point"
+   }
+  ]
+ }
+]

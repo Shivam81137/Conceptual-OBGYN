@@ -1,0 +1,83 @@
+[
+ {
+  "title": "From maternal carriage to early-onset GBS disease",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Shows how asymptomatic GBS carriage becomes neonatal invasive disease through intrapartum exposure, and where prophylaxis interrupts transmission without eradicating carriage.",
+  "source": "Module 17 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Maternal colonisation",
+    "detail": "Streptococcus agalactiae commensal of bowel and lower genital tract; about 20 to 40 percent of adults carry GBS"
+   },
+   {
+    "label": "Fluctuating carriage",
+    "detail": "Intermittent, transient or persistent; late-pregnancy swabs imperfectly predict carriage at delivery"
+   },
+   {
+    "label": "Intrapartum exposure",
+    "detail": "Vertical transmission during labour or after membrane rupture; fetus may aspirate or swallow contaminated fluid"
+   },
+   {
+    "label": "Neonatal invasion",
+    "detail": "Bacteria invade from colonised surfaces into blood and/or cerebrospinal fluid"
+   },
+   {
+    "label": "Early-onset disease",
+    "detail": "Sepsis, pneumonia or meningitis before 7 completed days; prematurity and maternal fever increase risk"
+   }
+  ],
+  "edgeLabels": [
+   "persists / recurs",
+   "labour / ruptured membranes",
+   "colonisation of skin and mucosa",
+   "invasive disease"
+  ]
+ },
+ {
+  "title": "RCOG risk-based versus ACOG culture-based strategy",
+  "kind": "comparison",
+  "section": "08",
+  "caption": "Contrasts the two national GBS prevention strategies, which must not be mixed into a hybrid protocol.",
+  "source": "Module 17 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "RCOG GTG 36 (UK)",
+    "detail": "No universal antenatal screening · risk-factor-based intrapartum prophylaxis · selective culture at 35 to 37 weeks after previous carriage"
+   },
+   {
+    "label": "ACOG Opinion No. 797 (US)",
+    "detail": "Universal vaginal-rectal culture at 36 0/7 to 37 6/7 weeks · prophylaxis for positive culture · risk factors guide care if status unknown"
+   },
+   {
+    "label": "Shared ground",
+    "detail": "Offer IAP if culture positive · no GBS-specific IAP for prelabour caesarean, intact membranes · surgical prophylaxis still needed"
+   }
+  ]
+ },
+ {
+  "title": "Maternal GBS states and what each one demands",
+  "kind": "classification",
+  "section": "02",
+  "caption": "Separates carriage, bacteriuria, significant urinary infection and suspected intra-amniotic infection, because each carries a different action.",
+  "source": "Module 17 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Asymptomatic carriage",
+    "detail": "GBS in bowel / lower genital tract without invasion or illness; not maternal sepsis"
+   },
+   {
+    "label": "GBS bacteriuria",
+    "detail": "GBS in urine at any concentration in current pregnancy: indication for IAP in labour"
+   },
+   {
+    "label": "Significant GBS UTI",
+    "detail": "Greater than 10^5 CFU/mL: treat at diagnosis and also give IAP in labour"
+   },
+   {
+    "label": "Suspected intra-amniotic infection",
+    "detail": "Clinical infection / sepsis: prompt broad-spectrum treatment with GBS cover, not prophylaxis only"
+   }
+  ]
+ }
+]

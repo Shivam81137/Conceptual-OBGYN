@@ -1,0 +1,84 @@
+[
+ {
+  "title": "miR-21, miR-34a and miR-29 roles",
+  "kind": "comparison",
+  "section": "06",
+  "caption": "The three exam miRNAs have opposing roles — one oncomiR and two tumour-suppressive — and all remain investigational biomarkers, not routine screening tests.",
+  "source": "Module 12 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "miR-21 (oncomiR)",
+    "detail": "Overexpressed · reduced tumour-suppressor signalling · proliferation, invasion, treatment resistance"
+   },
+   {
+    "label": "miR-34a (tumour suppressor)",
+    "detail": "p53-regulated · cell-cycle arrest and apoptosis · reduced expression in several malignancies"
+   },
+   {
+    "label": "miR-29 family (a/b/c)",
+    "detail": "Often tumour-suppressive · extracellular matrix/collagen and DNA methylation regulation"
+   }
+  ]
+ },
+ {
+  "title": "Nodal deposit size after ultrastaging",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "Ultrastaging classifies sentinel-node deposits by size from isolated tumour cells to macrometastasis; ITCs are not automatically equivalent to macrometastatic disease.",
+  "source": "Module 12 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Isolated tumour cells (ITCs)",
+    "detail": "Single cells or clusters up to 0.2 mm, or very low cell count · significance varies by tumour type/stage"
+   },
+   {
+    "label": "Micrometastasis",
+    "detail": "Deposit greater than 0.2 mm and up to 2 mm · low-volume metastasis detected by ultrastaging"
+   },
+   {
+    "label": "Macrometastasis",
+    "detail": "Deposit greater than 2 mm · conventional nodal metastasis"
+   }
+  ]
+ },
+ {
+  "title": "Sentinel node mapping and failed mapping",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "SLN mapping is algorithmic: remove mapped and suspicious nodes, assess each side separately, and follow the side-specific rule when mapping fails.",
+  "source": "Module 12 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Selected patient, disease-specific protocol",
+    "detail": "Endometrial apparent uterine-confined or selected early cervical cancer"
+   },
+   {
+    "label": "ICG mapping, near-infrared imaging",
+    "detail": "Follow lymphatic channels; bilateral mapping is the goal"
+   },
+   {
+    "label": "Suspicious node present?",
+    "detail": "YES: remove it regardless of mapping"
+   },
+   {
+    "label": "Mapping failed on one side?",
+    "detail": "YES: side-specific lymphadenectomy under the disease-specific algorithm"
+   },
+   {
+    "label": "Ultrastaging of sentinel nodes",
+    "detail": "Serial sections ± immunohistochemistry; classify ITCs, micrometastasis, macrometastasis"
+   },
+   {
+    "label": "Integrate and document",
+    "detail": "With histology, grade, LVSI, stage and molecular class; record laterality and sites"
+   }
+  ],
+  "edgeLabels": [
+   "map",
+   "inspect",
+   "side rule",
+   "pathology",
+   "stage"
+  ]
+ }
+]

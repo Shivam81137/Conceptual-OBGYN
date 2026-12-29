@@ -1,0 +1,91 @@
+[
+ {
+  "title": "Endometrial cancer risk factors by mechanism",
+  "kind": "classification",
+  "section": "05",
+  "caption": "Risk is grouped by mechanism: unopposed oestrogen and metabolic factors dominate, with Lynch syndrome the key hereditary route.",
+  "source": "Module 04 · Section 05 (Risk Factors)",
+  "nodes": [
+   {
+    "label": "Modifiable / metabolic",
+    "detail": "Obesity · diabetes/metabolic disease · unopposed HRT"
+   },
+   {
+    "label": "Hormonal / reproductive",
+    "detail": "Chronic anovulation/PCOS · early menarche, late menopause · nulliparity"
+   },
+   {
+    "label": "Iatrogenic",
+    "detail": "Tamoxifen (~2-3x relative risk) · unopposed oestrogen HRT"
+   },
+   {
+    "label": "Genetic / hereditary",
+    "detail": "Lynch syndrome (germline MMR mutation); MLH1 methylation is sporadic, not Lynch"
+   },
+   {
+    "label": "Protective associations",
+    "detail": "Multiparity · combined oral contraceptives · breastfeeding · healthy weight"
+   }
+  ]
+ },
+ {
+  "title": "Endometrioid pathway: oestrogen to carcinoma",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "The oestrogen-driven route from proliferation through atypical hyperplasia to endometrioid carcinoma, with its characteristic mutations.",
+  "source": "Module 04 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Prolonged unopposed oestrogen",
+    "detail": "Obesity, chronic anovulation and metabolic risk drive proliferation"
+   },
+   {
+    "label": "Endometrial hyperplasia",
+    "detail": "Atypical hyperplasia/EIN is the direct precursor of endometrioid carcinoma"
+   },
+   {
+    "label": "Sequential molecular alterations",
+    "detail": "PTEN, PIK3CA, KRAS, ARID1A, CTNNB1 and MMR pathway changes"
+   },
+   {
+    "label": "Endometrioid carcinoma",
+    "detail": "Often low/intermediate grade; depth of invasion and LVSI set nodal risk"
+   },
+   {
+    "label": "Spread: direct, lymphatic, peritoneal, blood",
+    "detail": "Lungs are the commonest extra-pelvic metastatic site"
+   }
+  ],
+  "edgeLabels": [
+   "drives",
+   "acquires",
+   "becomes",
+   "then"
+  ]
+ },
+ {
+  "title": "Four molecular groups of endometrial carcinoma",
+  "kind": "classification",
+  "section": "08",
+  "caption": "TCGA/ProMisE groups defined by POLE, MMR and p53 status; POLEmut takes precedence, then MMRd, when several apply.",
+  "source": "Module 04 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "POLEmut (~7%)",
+    "detail": "Pathogenic POLE exonuclease mutation · ultramutated · excellent early-stage prognosis"
+   },
+   {
+    "label": "MMRd (~28%)",
+    "detail": "MMR protein loss / MSI-high · hypermutated · raises Lynch screening question"
+   },
+   {
+    "label": "NSMP (~39%)",
+    "detail": "No specific molecular profile · heterogeneous · grade and ER refine risk"
+   },
+   {
+    "label": "p53abn (~26%)",
+    "detail": "Aberrant p53/TP53 · copy-number-high · generally poorest prognosis"
+   }
+  ]
+ }
+]

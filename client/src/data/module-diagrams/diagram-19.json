@@ -1,0 +1,96 @@
+[
+ {
+  "title": "Three windows of vertical HIV transmission",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Shows in-utero, intrapartum and postnatal transmission routes and the prevention lever that applies to each window.",
+  "source": "Module 19 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Maternal viraemia",
+    "detail": "Plasma HIV RNA reflects circulating virus and correlates with transmission risk"
+   },
+   {
+    "label": "In-utero transmission",
+    "detail": "Exposure across gestation; effective ART below 50 copies/mL reduces this risk"
+   },
+   {
+    "label": "Intrapartum transmission",
+    "detail": "Exposure to maternal blood and secretions in labour; very low risk below 50 copies/mL"
+   },
+   {
+    "label": "Postnatal transmission",
+    "detail": "Breastmilk exposure continues after birth; risk greatly reduced on ART but not zero"
+   },
+   {
+    "label": "Suppression maintained",
+    "detail": "Combination ART suppresses replication; poor adherence or resistance can prevent suppression"
+   }
+  ],
+  "edgeLabels": [
+   "throughout pregnancy",
+   "labour and delivery",
+   "after birth",
+   "lifelong ART"
+  ]
+ },
+ {
+  "title": "Infant HIV PCR testing timeline by risk",
+  "kind": "timeline",
+  "section": "08",
+  "caption": "Maps the PCR schedule for low-risk and high-risk infants, with prophylaxis never delayed for a laboratory result.",
+  "source": "Module 19 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Birth / within 24 hours: PCR for all infants",
+    "detail": "Start prophylaxis as soon as possible, no later than 4 hours; do not wait for results"
+   },
+   {
+    "label": "2 weeks: extra PCR if high risk",
+    "detail": "High-risk infants add testing at 2, 6 and 12 weeks"
+   },
+   {
+    "label": "4 to 6 weeks: repeat PCR if low risk",
+    "detail": "Low-risk infants repeat at 4 to 6 weeks and 10 to 12 weeks"
+   },
+   {
+    "label": "6 and 12 weeks: PCR if high risk",
+    "detail": "A positive PCR needs urgent specialist referral for confirmatory testing and full treatment"
+   },
+   {
+    "label": "24 months: serology",
+    "detail": "Antibody testing documents seroreversion; timing adapts for ongoing breast-feeding exposure"
+   }
+  ]
+ },
+ {
+  "title": "Low-risk versus high-risk neonatal prophylaxis",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Applies the four low-risk criteria to choose between zidovudine monotherapy and combination neonatal prophylaxis.",
+  "source": "Module 19 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Start prophylaxis within 4 hours of birth",
+    "detail": "As soon as possible; do not delay for laboratory results or out-of-hours services"
+   },
+   {
+    "label": "All four low-risk criteria met?",
+    "detail": "ART at least 10 weeks before delivery · good engagement · viral load in last 6 weeks · every load in last 10 weeks below 50 copies/mL"
+   },
+   {
+    "label": "Low risk: zidovudine alone for 2 weeks",
+    "detail": "Escalate urgently if delivery-day maternal viral load later returns above 50 copies/mL"
+   },
+   {
+    "label": "High risk: combination prophylaxis",
+    "detail": "Zidovudine plus lamivudine for 4 weeks, with nevirapine for 2 weeks then stopped"
+   }
+  ],
+  "edgeLabels": [
+   "assess criteria",
+   "YES",
+   "NO — any criterion fails"
+  ]
+ }
+]

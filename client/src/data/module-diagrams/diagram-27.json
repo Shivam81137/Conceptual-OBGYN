@@ -1,0 +1,91 @@
+[
+ {
+  "title": "BMI categories and continuous risk",
+  "kind": "threshold-scale",
+  "section": "02",
+  "caption": "Orders adult BMI categories from overweight to class III obesity, with risk rising continuously across the range.",
+  "source": "Module 27 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Overweight: BMI 25.0-29.9",
+    "detail": "Risk is continuous and modified by comorbidity and previous history"
+   },
+   {
+    "label": "Obesity class I: BMI 30.0-34.9",
+    "detail": "Obesity is BMI 30 or more; not a single uniform risk category"
+   },
+   {
+    "label": "Obesity class II: BMI 35.0-39.9",
+    "detail": "BMI at least 35 is cited for consultant-led-unit birth planning, not a stand-alone rule"
+   },
+   {
+    "label": "Obesity class III: BMI 40 or more",
+    "detail": "BMI around 40 or greater: consider early anaesthetic and moving/handling assessment"
+   }
+  ]
+ },
+ {
+  "title": "How excess adiposity multiplies pregnancy risk",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Traces metabolic, vascular and mechanical pathways from adiposity to maternal and fetal complications.",
+  "source": "Module 27 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Excess adiposity",
+    "detail": "Metabolically active tissue; larger maternal habitus"
+   },
+   {
+    "label": "Insulin resistance and inflammation",
+    "detail": "Pro-inflammatory, prothrombotic state develops"
+   },
+   {
+    "label": "GDM, hypertension and VTE",
+    "detail": "Gestational diabetes, hypertensive disorders including pre-eclampsia, venous thromboembolism"
+   },
+   {
+    "label": "Fetal and birth complications",
+    "detail": "LGA/macrosomia, shoulder dystocia, caesarean and stillbirth risk increase"
+   },
+   {
+    "label": "Mechanical care challenges",
+    "detail": "Difficult airway, regional anaesthesia, IV access, monitoring and wound healing"
+   }
+  ],
+  "edgeLabels": [
+   "drives",
+   "predisposes to",
+   "raises risk of",
+   "compounded by"
+  ]
+ },
+ {
+  "title": "Obesity care from preconception to postpartum",
+  "kind": "timeline",
+  "section": "10",
+  "caption": "Timeline of supplementation, risk-based prophylaxis, birth planning and postpartum reassessment.",
+  "source": "Module 27 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Before conception to 12 weeks",
+    "detail": "Folic acid 5 mg daily for BMI at least 30; optimise metabolic health, BP and medicines"
+   },
+   {
+    "label": "Booking",
+    "detail": "Record BMI and BP; diabetes/GDM screening, VTE and pre-eclampsia risk assessment"
+   },
+   {
+    "label": "From 12 weeks, ideally before 16 weeks",
+    "detail": "Aspirin 150 mg daily only when overall pre-eclampsia risk indicates; not for obesity alone"
+   },
+   {
+    "label": "Birth planning",
+    "detail": "Consultant-led planning from BMI at least 35; early anaesthetic review around BMI 40 or more"
+   },
+   {
+    "label": "Postpartum",
+    "detail": "Reassess VTE risk and LMWH need; monitor BP, glucose and wound healing; support mobilisation"
+   }
+  ]
+ }
+]

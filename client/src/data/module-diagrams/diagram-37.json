@@ -1,0 +1,87 @@
+[
+ {
+  "title": "Progressive fetal compromise before decompensation",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Uteroplacental insufficiency first redistributes fetal blood flow, then alters movement, heart-rate control and biophysical components. A single normal test does not exclude acute events such as abruption or cord accidents.",
+  "source": "Module 37 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Uteroplacental insufficiency develops",
+    "detail": "Or another cause of fetal hypoxaemia"
+   },
+   {
+    "label": "Blood flow redistributed to vital organs",
+    "detail": "Renal perfusion and urine output fall; amniotic fluid may decline"
+   },
+   {
+    "label": "Accelerations and variability diminish",
+    "detail": "Autonomic and neurological control of FHR and behaviour becomes abnormal"
+   },
+   {
+    "label": "Biophysical profile components lost",
+    "detail": "Movement, tone, breathing and fluid assessment deteriorate"
+   },
+   {
+    "label": "Acidaemia, asphyxia and stillbirth",
+    "detail": "If the insult persists without timely intervention"
+   }
+  ]
+ },
+ {
+  "title": "Basic, non-routine and safety components of surveillance",
+  "kind": "classification",
+  "section": "08",
+  "caption": "SOGC 441 separates routine risk-based care from non-routine testing reserved for a clear indication. Communication and escalation protocols are a formal component, not an optional extra.",
+  "source": "Module 37 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Basic / routine surveillance",
+    "detail": "Risk review updated each visit · fetal heart tones and uterine size · SFH · movement monitoring from 26 weeks"
+   },
+   {
+    "label": "Non-routine / advanced surveillance",
+    "detail": "NST, BPP/mBPP, amniotic fluid, EFW and Doppler only with clear hypoxaemia risk"
+   },
+   {
+    "label": "Process and safety component",
+    "detail": "Defined terminology · documented fetal-status changes · local escalation and transfer protocols"
+   }
+  ]
+ },
+ {
+  "title": "Reduced fetal movements escalation pathway",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Reduced movements require immediate presentation regardless of counting technique, followed by trained assessment in the whole clinical picture. Abnormal or concerning findings escalate to transfer or delivery decisions.",
+  "source": "Module 37 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Movements reduced from 26 weeks?",
+    "detail": "Advise regular monitoring from 26 weeks; do not wait until the next day"
+   },
+   {
+    "label": "Present immediately for assessment",
+    "detail": "To the care provider or obstetrical unit, regardless of counting technique"
+   },
+   {
+    "label": "NST and/or sonography by trained staff",
+    "detail": "Interpret with the whole clinical picture; BPP fluid SDP at least 2 cm x 1 cm"
+   },
+   {
+    "label": "Abnormal finding or ongoing concern?",
+    "detail": "YES = escalate per local protocol; communicate and document clearly"
+   },
+   {
+    "label": "Decide further testing, transfer or delivery",
+    "detail": "Shared decision-making; a prior normal test does not exclude deterioration"
+   }
+  ],
+  "edgeLabels": [
+   "YES",
+   "assess",
+   "then",
+   "YES"
+  ]
+ }
+]

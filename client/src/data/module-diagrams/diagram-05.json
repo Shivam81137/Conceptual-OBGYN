@@ -1,0 +1,82 @@
+[
+ {
+  "title": "Oestrogen-driven hyperplasia to carcinoma",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "The two hyperplasia categories sit at very different points on the road to endometrioid carcinoma.",
+  "source": "Module 05 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Prolonged unopposed oestrogen",
+    "detail": "Obesity, anovulation, unopposed HRT, tamoxifen, oestrogen-secreting tumours"
+   },
+   {
+    "label": "Hyperplasia without atypia",
+    "detail": "Diffuse/polyclonal, polarity preserved · progresses in <5% over 20 years"
+   },
+   {
+    "label": "Atypical hyperplasia / EIN",
+    "detail": "Monoclonal, cytological atypia, loss of polarity · direct precursor"
+   },
+   {
+    "label": "Endometrioid carcinoma",
+    "detail": "Concurrent carcinoma in up to 43% of atypical-hyperplasia hysterectomies"
+   }
+  ],
+  "edgeLabels": [
+   "causes",
+   "may progress to",
+   "precedes"
+  ]
+ },
+ {
+  "title": "Hyperplasia without atypia, atypical EH, carcinoma",
+  "kind": "comparison",
+  "section": "08",
+  "caption": "WHO 2014 splits hyperplasia by cytological atypia alone; that single feature changes cancer risk, treatment and surveillance intensity.",
+  "source": "Module 05 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Hyperplasia without atypia",
+    "detail": "<5% progression over 20 years · LNG-IUS first-line · minimum 6 months therapy"
+   },
+   {
+    "label": "Atypical hyperplasia / EIN",
+    "detail": "Concurrent EC up to 43% · hysterectomy if fertility not required · exclude occult cancer"
+   },
+   {
+    "label": "Invasive carcinoma",
+    "detail": "Dysplastic glands penetrate basement membrane into stroma · histology confirms"
+   }
+  ]
+ },
+ {
+  "title": "Adjuvant therapy escalation by ESGO risk group",
+  "kind": "threshold-scale",
+  "section": "10",
+  "caption": "Postoperative adjuvant treatment escalates with recurrence risk, from observation alone to combined chemoradiation; uncertain categories go to MDT.",
+  "source": "Module 05 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Low risk: no adjuvant therapy",
+    "detail": "Surgery alone adequate; de-escalation only within defined low-risk categories"
+   },
+   {
+    "label": "Intermediate: consider VBT",
+    "detail": "Vaginal brachytherapy cuts vault recurrence; observation an option in selected patients"
+   },
+   {
+    "label": "High-intermediate: EBRT recommended",
+    "detail": "Pelvic control; VBT alternative especially after pN0 nodal staging"
+   },
+   {
+    "label": "High: EBRT + chemotherapy",
+    "detail": "Concurrent/adjuvant or sequential chemotherapy + RT; treats occult distant disease"
+   },
+   {
+    "label": "Uncertain risk: individualised MDT",
+    "detail": "Evidence limited, e.g. advanced-stage POLEmut; no automatic rule"
+   }
+  ]
+ }
+]

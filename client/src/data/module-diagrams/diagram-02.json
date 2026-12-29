@@ -1,0 +1,92 @@
+[
+ {
+  "title": "Constitutional SGA versus early- and late-onset FGR",
+  "kind": "comparison",
+  "section": "02",
+  "caption": "Being small is not the same as being growth-restricted: the Delphi/SOGC criteria separate constitutional smallness from pathological FGR by gestation.",
+  "source": "Module 02 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Constitutional SGA",
+    "detail": "EFW/AC 3rd-9th centile · normal growth velocity, anatomy, Dopplers and PlGF"
+   },
+   {
+    "label": "Early-onset FGR (< 32+0 weeks)",
+    "detail": "Solitary: EFW/AC < 3rd centile or UA AEDF · or < 10th plus UtA-PI/UA-PI > 95th"
+   },
+   {
+    "label": "Late-onset FGR (>= 32+0 weeks)",
+    "detail": "Solitary: EFW/AC < 3rd · or 2 of 3: < 10th, crossing > 2 quartiles, CPR < 5th or UA-PI > 95th"
+   }
+  ]
+ },
+ {
+  "title": "Chronological sequence of hypoxic deterioration",
+  "kind": "cascade",
+  "section": "06",
+  "caption": "The ordered Doppler and biophysical cascade of worsening placental insufficiency in early FGR, ending in stillbirth if undelivered.",
+  "source": "Module 02 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "UtA-PI / UA-PI > 95th centile",
+    "detail": "Raised uteroplacental resistance from failed spiral-artery remodelling"
+   },
+   {
+    "label": "MCA-PI < 5th and CPR < 5th",
+    "detail": "Brain-sparing cerebral vasodilation redistributes flow to brain, heart, adrenals"
+   },
+   {
+    "label": "Umbilical artery AEDF, then REDF",
+    "detail": "AEDF at 50-70% villous obliteration · REDF at > 70%, impending acidemia"
+   },
+   {
+    "label": "DV-PI > 95th, absent/reversed a-wave",
+    "detail": "Right-heart decompensation; demise within 48-72 hours (up to 7 days) if undelivered"
+   },
+   {
+    "label": "Reduced cCTG STV, lost tone/movements",
+    "detail": "Preterminal decompensation with late decelerations"
+   },
+   {
+    "label": "Stillbirth",
+    "detail": "End of the untreated hypoxic sequence"
+   }
+  ],
+  "edgeLabels": [
+   "then",
+   "then",
+   "then",
+   "then",
+   "then"
+  ]
+ },
+ {
+  "title": "FGR stage ladder: surveillance and delivery window",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "Severity bands from constitutional SGA to preterminal decompensation, with the delivery window each stage carries.",
+  "source": "Module 02 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Constitutional SGA",
+    "detail": "3rd-10th centile, normal Dopplers/PlGF · deliver 38+0 to 39+0 weeks, vaginal"
+   },
+   {
+    "label": "Stage I: severe smallness / redistribution",
+    "detail": "EFW/AC < 3rd: 37+0 · UA-PI > 95th or CPR < 5th: 36+0 to 37+0 weeks"
+   },
+   {
+    "label": "Stage II: umbilical artery AEDF",
+    "detail": "Normal ductus venosus · deliver 33+0 to 34+0 weeks, planned caesarean"
+   },
+   {
+    "label": "Stage III: umbilical artery REDF",
+    "detail": "Positive DV a-wave · deliver 30+0 to 32+0 weeks, planned caesarean"
+   },
+   {
+    "label": "Stage IV: preterminal decompensation",
+    "detail": "Absent/reversed DV a-wave or BPP <= 4/10 · immediate caesarean from >= 26+0 weeks"
+   }
+  ]
+ }
+]

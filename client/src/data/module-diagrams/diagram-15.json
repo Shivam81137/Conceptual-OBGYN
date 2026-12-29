@@ -1,0 +1,98 @@
+[
+ {
+  "title": "Presentation, occult and overt prolapse",
+  "kind": "classification",
+  "section": "02",
+  "caption": "Membrane status and cord position distinguish the three entities; occult prolapse may show only a fetal heart rate abnormality.",
+  "source": "Module 15 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Cord presentation",
+    "detail": "Cord between presenting part and cervix · membranes may be intact · not prolapse"
+   },
+   {
+    "label": "Occult prolapse",
+    "detail": "Cord alongside presenting part after membrane rupture · may be invisible; abnormal FHR the only clue"
+   },
+   {
+    "label": "Overt prolapse",
+    "detail": "Cord past the presenting part after membrane rupture · may be visible at the introitus"
+   }
+  ]
+ },
+ {
+  "title": "Cord compression to fetal acidosis",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Compression between presenting part and pelvis obstructs umbilical flow — venous first, then arterial — producing the CTG change and, if prolonged, hypoxic injury.",
+  "source": "Module 15 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Membranes rupture, cord descends",
+    "detail": "High or mobile presenting part leaves space for cord descent"
+   },
+   {
+    "label": "Cord compressed against pelvis",
+    "detail": "Between presenting part and maternal pelvis; handling can add vasospasm"
+   },
+   {
+    "label": "Venous flow impaired first",
+    "detail": "Then arterial flow; umbilical perfusion falls abruptly"
+   },
+   {
+    "label": "Bradycardia / variable decelerations",
+    "detail": "Sudden fetal bradycardia or recurrent variable decelerations on CTG"
+   },
+   {
+    "label": "Hypoxia and acidosis",
+    "detail": "Prolonged compression risks hypoxic-ischaemic injury or death"
+   }
+  ],
+  "edgeLabels": [
+   "descent",
+   "occlusion",
+   "sequence",
+   "CTG sign"
+  ]
+ },
+ {
+  "title": "Decompression adjuncts while preparing birth",
+  "kind": "cascade",
+  "section": "10",
+  "caption": "Decompression measures are simultaneous adjuncts to the fastest safe birth, never a substitute for it, and the cord is never replaced.",
+  "source": "Module 15 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Call for help, continuous CTG",
+    "detail": "Obstetric, midwifery, anaesthetic, theatre and neonatal help; declare the emergency"
+   },
+   {
+    "label": "Elevate presenting part manually",
+    "detail": "Maintain continuously until birth or a sustainable manoeuvre; avoid excessive displacement"
+   },
+   {
+    "label": "Knee-chest or head-down lateral",
+    "detail": "Exaggerated left lateral/Sims with pillow under hip; must not delay birth"
+   },
+   {
+    "label": "Bladder fill 500 to 750 mL",
+    "detail": "Foley catheter, instil sterile fluid and clamp; empty immediately before birth"
+   },
+   {
+    "label": "Never replace or handle the cord",
+    "detail": "Replacement not recommended; repeated handling provokes vasospasm"
+   },
+   {
+    "label": "Fastest safe birth",
+    "detail": "Category 1 caesarean aim within 30 minutes or less if FHR suspicious/pathological"
+   }
+  ],
+  "edgeLabels": [
+   "simultaneous",
+   "decompress",
+   "position",
+   "temporise",
+   "deliver"
+  ]
+ }
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "title": "CIN grades mapped to LAST two-tier terminology",
+  "kind": "classification",
+  "section": "02",
+  "caption": "Richart CIN 1-3 grades by epithelial thickness map onto LSIL/HSIL; the basement membrane stays intact in all precancer.",
+  "source": "Module 06 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "CIN 1 = LSIL",
+    "detail": "Atypia in lower one-third · koilocytosis above · productive HPV infection"
+   },
+   {
+    "label": "CIN 2 = HSIL (CIN 2)",
+    "detail": "Atypia into middle two-thirds · heterogeneous, poor reproducibility · p16 adjudicates"
+   },
+   {
+    "label": "CIN 3 = HSIL (CIN 3)",
+    "detail": "Atypia > two-thirds to full thickness · basement membrane intact · true precursor"
+   }
+  ]
+ },
+ {
+  "title": "Stepwise HPV cervical carcinogenesis",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "From basal-cell entry through productive infection to persistent transforming infection and, after years, stromal invasion.",
+  "source": "Module 06 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "HPV entry via microabrasions",
+    "detail": "Transformation zone exposes dividing basal/reserve cells"
+   },
+   {
+    "label": "Productive infection: LSIL/CIN 1",
+    "detail": "Replication in maturing cells · ~90% clear spontaneously within 2 years"
+   },
+   {
+    "label": "Persistence beyond 6-12 months",
+    "detail": "High-risk HPV (especially 16/18) persists; E6/E7 expression rises"
+   },
+   {
+    "label": "E6 degrades p53, E7 inactivates pRB",
+    "detail": "Apoptosis and cell-cycle checkpoints lost · HSIL/CIN 2-3"
+   },
+   {
+    "label": "Genetic/epigenetic accumulation, invasion",
+    "detail": "Promoter hypermethylation silences tumour suppressors · ~10-12 years to invasion"
+   }
+  ],
+  "edgeLabels": [
+   "then",
+   "if persistent",
+   "drives",
+   "then"
+  ]
+ },
+ {
+  "title": "When tissue p16 IHC should adjudicate",
+  "kind": "algorithm",
+  "section": "08",
+  "caption": "p16 block positivity supports HSIL only with compatible H&E morphology; it never upgrades unequivocal CIN 1 on its own.",
+  "source": "Module 06 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Equivocal CIN 2 or HSIL mimic on H&E?",
+    "detail": "Indications: equivocal CIN 2, mimics, pathologist disagreement, prior high-risk cytology"
+   },
+   {
+    "label": "Strong diffuse block-positive p16?",
+    "detail": "Nuclear and cytoplasmic, basal layer into lower one-third to one-half"
+   },
+   {
+    "label": "Supports HSIL (CIN 2/3)",
+    "detail": "Only if H&E morphology is compatible with CIN 2 or CIN 3"
+   },
+   {
+    "label": "Unequivocal CIN 1 morphology?",
+    "detail": "Never upgrade to HSIL on p16 alone; p16 does not establish stromal invasion"
+   }
+  ],
+  "edgeLabels": [
+   "YES: stain",
+   "YES",
+   "NO / not indicated"
+  ]
+ }
+]

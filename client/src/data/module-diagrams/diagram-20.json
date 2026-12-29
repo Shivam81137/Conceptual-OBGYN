@@ -1,0 +1,87 @@
+[
+ {
+  "title": "Why high maternal HBV DNA defeats immunoprophylaxis",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Explains how rising maternal viral load reduces neonatal immunoprophylaxis success and why perinatal infection so often becomes chronic.",
+  "source": "Module 20 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "High maternal HBV DNA",
+    "detail": "Strongest predictor of immunoprophylaxis failure; effectiveness falls as viral load rises"
+   },
+   {
+    "label": "Perinatal exposure",
+    "detail": "Transmission in utero, during labour and delivery, and after birth through close contact"
+   },
+   {
+    "label": "Neonatal immunoprophylaxis",
+    "detail": "HBIG gives passive anti-HBs and vaccine induces active immunity; both within 12 hours of birth"
+   },
+   {
+    "label": "Chronic infection if prophylaxis fails",
+    "detail": "Up to 90 percent of perinatally infected infants may develop chronic HBV without immunoprophylaxis"
+   },
+   {
+    "label": "Long-term liver disease",
+    "detail": "Chronic HBV can progress to cirrhosis, portal hypertension and hepatocellular carcinoma"
+   }
+  ],
+  "edgeLabels": [
+   "exposure at birth",
+   "passive + active protection",
+   "immature immune clearance",
+   "over decades"
+  ]
+ },
+ {
+  "title": "Interpreting the hepatitis B triple panel",
+  "kind": "classification",
+  "section": "08",
+  "caption": "Classifies the five HBsAg, anti-HBs and total anti-HBc patterns and the action each pattern requires.",
+  "source": "Module 20 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "All three negative",
+    "detail": "Susceptible: offer vaccination if no documented complete vaccine history"
+   },
+   {
+    "label": "HBsAg + / anti-HBs − / anti-HBc +",
+    "detail": "Current infection: assess treatment need and refer to hepatology"
+   },
+   {
+    "label": "HBsAg − / anti-HBs + / anti-HBc +",
+    "detail": "Immunity after previous natural infection"
+   },
+   {
+    "label": "HBsAg − / anti-HBs + / anti-HBc −",
+    "detail": "Immunity from vaccination; anti-HBc is never produced by vaccination"
+   },
+   {
+    "label": "Isolated anti-HBc positive",
+    "detail": "Indeterminate: refer for specialist interpretation, not automatically immune or susceptible"
+   }
+  ]
+ },
+ {
+  "title": "HBV DNA thresholds: treating mother versus protecting baby",
+  "kind": "threshold-scale",
+  "section": "02",
+  "caption": "Orders the separate HBV DNA thresholds for maternal-health treatment and perinatal prophylaxis, which must not be confused.",
+  "source": "Module 20 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Above 2,000 IU/mL",
+    "detail": "HBeAg-negative maternal treatment threshold, with ALT above 2 times the upper limit of normal"
+   },
+   {
+    "label": "Above 20,000 IU/mL",
+    "detail": "HBeAg-positive maternal treatment threshold, with ALT above 2 times the upper limit of normal"
+   },
+   {
+    "label": "Above 200,000 IU/mL",
+    "detail": "Perinatal prophylaxis threshold: add tenofovir from 28 to 32 weeks as an adjunct to neonatal immunoprophylaxis"
+   }
+  ]
+ }
+]

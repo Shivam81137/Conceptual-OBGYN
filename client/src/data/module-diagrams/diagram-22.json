@@ -1,0 +1,91 @@
+[
+ {
+  "title": "Carboplatin dosing by target AUC and renal clearance",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Shows why carboplatin dose follows renal clearance and target exposure rather than body surface area alone.",
+  "source": "Module 22 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Renal clearance",
+    "detail": "Carboplatin exposure is strongly related to renal clearance and myelosuppression"
+   },
+   {
+    "label": "Target AUC chosen",
+    "detail": "AUC is systemic exposure over time, not peak concentration (Cmax)"
+   },
+   {
+    "label": "Calvert formula applied",
+    "detail": "Dose (mg) = target AUC x (GFR + 25); the 25 represents non-renal clearance"
+   },
+   {
+    "label": "Different milligram doses",
+    "detail": "Same target AUC gives different doses when renal clearances differ"
+   },
+   {
+    "label": "Myelosuppression risk",
+    "detail": "Exposure-driven toxicity; use the accepted GFR method and institutional dose rules"
+   }
+  ],
+  "edgeLabels": [
+   "determines exposure",
+   "dose calculated",
+   "individualised dose",
+   "monitor toxicity"
+  ]
+ },
+ {
+  "title": "Glasgow Prognostic Score bands",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "Bands the inflammation-based GPS and modified GPS by CRP and albumin, highlighting where the two scores disagree.",
+  "source": "Module 22 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Score 0",
+    "detail": "GPS: CRP 10 mg/L or lower and albumin at least 35 g/L · mGPS: CRP 10 mg/L or lower, irrespective of albumin"
+   },
+   {
+    "label": "Score 1",
+    "detail": "GPS: one abnormality present · mGPS: CRP above 10 mg/L and albumin at least 35 g/L"
+   },
+   {
+    "label": "Score 2",
+    "detail": "Both scores: CRP above 10 mg/L and albumin below 35 g/L"
+   }
+  ]
+ },
+ {
+  "title": "Modern radiotherapy techniques at a glance",
+  "kind": "classification",
+  "section": "02",
+  "caption": "Classifies contemporary radiotherapy approaches by the problem each technique is designed to solve.",
+  "source": "Module 22 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "IMRT",
+    "detail": "Beamlets of varying intensity shape dose around the target, reducing organ-at-risk dose"
+   },
+   {
+    "label": "SIB",
+    "detail": "Higher dose per fraction to a subvolume within the same fractions, not a sequential boost"
+   },
+   {
+    "label": "IGRT",
+    "detail": "Imaging at or near each session verifies setup and target position"
+   },
+   {
+    "label": "Adaptive RT",
+    "detail": "Re-planning when anatomy changes, online during or offline between sessions"
+   },
+   {
+    "label": "SBRT / SABR",
+    "detail": "High dose per fraction in few fractions with high geometric precision"
+   },
+   {
+    "label": "MR-Linac",
+    "detail": "MRI integrated with a linear accelerator for soft-tissue guidance and online adaptation"
+   }
+  ]
+ }
+]

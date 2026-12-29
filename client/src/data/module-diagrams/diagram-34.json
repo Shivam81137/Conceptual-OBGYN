@@ -1,0 +1,81 @@
+[
+ {
+  "title": "Preterm birth categories by gestation",
+  "kind": "threshold-scale",
+  "section": "02",
+  "caption": "Gestational-age categories used for preterm birth risk estimates, ordered from earliest to latest birth. Spontaneous and iatrogenic preterm birth are separate causal categories.",
+  "source": "Module 34 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Extremely preterm: before 28 weeks",
+    "detail": "Used for obesity, homelessness and IPV-related risk estimates"
+   },
+   {
+    "label": "Early preterm: before 32 weeks",
+    "detail": "Used for ART, short interpregnancy interval and heavy smoking estimates"
+   },
+   {
+    "label": "Preterm birth: before 37 weeks",
+    "detail": "Birth before 37 completed weeks of gestation"
+   }
+  ]
+ },
+ {
+  "title": "Infection and inflammation pathway to preterm birth",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Ascending or systemic infection activates inflammatory mediators that ripen the cervix, remodel membranes and contract the myometrium. This is one of several preterm birth pathways.",
+  "source": "Module 34 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Ascending genital or systemic infection",
+    "detail": "Trichomonas, Ureaplasma, BV, STIs, periodontal or systemic infection"
+   },
+   {
+    "label": "Cytokines and prostaglandins released",
+    "detail": "Including TNF-alpha, IL-1 and interleukins via pattern-recognition receptors"
+   },
+   {
+    "label": "Cervical ripening and membrane remodelling",
+    "detail": "Barrier failure permits further ascending infection and chorioamnionitis"
+   },
+   {
+    "label": "PPROM and myometrial contraction",
+    "detail": "Membranes rupture before 37 weeks and before labour, or labour starts"
+   },
+   {
+    "label": "Spontaneous preterm birth",
+    "detail": "Previous spontaneous preterm birth recurrence is about 20%"
+   }
+  ]
+ },
+ {
+  "title": "Next-pregnancy surveillance after cervical risk",
+  "kind": "cascade",
+  "section": "10",
+  "caption": "A history of preterm birth, PPROM or cervical surgery is converted before conception into a documented surveillance plan for the next pregnancy. Specialist referral is part of the pathway, not an afterthought.",
+  "source": "Module 34 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Identify prior preterm birth, PPROM or cervical surgery",
+    "detail": "Document procedure and cone length after LLETZ or cold-knife conization"
+   },
+   {
+    "label": "Counsel on recurrence and modifiable risks",
+    "detail": "Previous PPROM: OR 20.6 for PPROM in the next pregnancy"
+   },
+   {
+    "label": "Early and mid-pregnancy cervical length",
+    "detail": "Transvaginal assessment in the next pregnancy"
+   },
+   {
+    "label": "Consider progesterone or cerclage",
+    "detail": "Specialist decision based on history and cervical length"
+   },
+   {
+    "label": "Refer to maternal-fetal medicine",
+    "detail": "For significant excision, previous preterm birth or additional risk"
+   }
+  ]
+ }
+]

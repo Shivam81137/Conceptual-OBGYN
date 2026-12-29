@@ -1,0 +1,93 @@
+[
+ {
+  "title": "From shoulder impaction to fetal hypoxia",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Shows how impaction after head delivery prolongs the head-to-body interval and threatens fetal oxygenation.",
+  "source": "Module 25 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Fetal head delivers",
+    "detail": "Shoulders must rotate and descend through the pelvis"
+   },
+   {
+    "label": "Anterior shoulder impacts",
+    "detail": "Behind the symphysis pubis; posterior impaction at the sacral promontory is less common"
+   },
+   {
+    "label": "Restitution absent; turtle sign",
+    "detail": "Head retracts tightly against the perineum — a warning sign, not the diagnosis"
+   },
+   {
+    "label": "Head-to-body interval prolongs",
+    "detail": "Chest compression and cord compression impair ventilation and oxygenation"
+   },
+   {
+    "label": "Hypoxaemia and acidosis",
+    "detail": "Severe cases risk hypoxic-ischaemic injury, seizures or death"
+   }
+  ],
+  "edgeLabels": [
+   "gentle traction fails",
+   "descent blocked",
+   "interval lengthens",
+   "oxygenation falls"
+  ]
+ },
+ {
+  "title": "Estimated fetal weight thresholds in context",
+  "kind": "threshold-scale",
+  "section": "05",
+  "caption": "Places the current individualised-discussion trigger alongside historical figures that are not automatic caesarean rules.",
+  "source": "Module 25 · Section 05 (Risk Factors)",
+  "nodes": [
+   {
+    "label": "EFW above about 4,000 g from 36 weeks",
+    "detail": "Individualised discussion of expectant management, induction and planned caesarean"
+   },
+   {
+    "label": "Historical: above 4.5 kg with diabetes",
+    "detail": "Older notes quoted considering planned caesarean; not a universal automatic rule"
+   },
+   {
+    "label": "Historical: above 5.0 kg without diabetes",
+    "detail": "Context only — ultrasound EFW has meaningful error, especially at high weights"
+   }
+  ]
+ },
+ {
+  "title": "After delivery: mother, baby and the record",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Post-event pathway complementing the manoeuvre sequence: assess both patients, document contemporaneously and debrief.",
+  "source": "Module 25 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Assess the neonate",
+    "detail": "Arm movement and asymmetry, clavicle/humeral fracture, respiratory and neurological status"
+   },
+   {
+    "label": "Examine the mother",
+    "detail": "Blood loss and PPH; genital tract trauma including OASIS assessment"
+   },
+   {
+    "label": "Brachial plexus injury or fracture suspected?",
+    "detail": "YES: arrange paediatric assessment and follow-up; injury alone does not prove excessive traction"
+   },
+   {
+    "label": "Document contemporaneously",
+    "detail": "Head-to-body interval, manoeuvres and their order, traction, episiotomy, Apgar scores and cord gases"
+   },
+   {
+    "label": "Debrief and counsel",
+    "detail": "Clear, non-blaming explanation; recurrence risk — prior dystocia does not mandate caesarean"
+   }
+  ],
+  "edgeLabels": [
+   "then",
+   "then",
+   "then",
+   "then"
+  ]
+ }
+]

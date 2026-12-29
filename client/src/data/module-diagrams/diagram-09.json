@@ -1,0 +1,102 @@
+[
+ {
+  "title": "Transforming HPV infection to CIN3",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Persistent high-risk HPV, not transient productive infection, drives transforming HSIL through E6/E7 effects on p53 and Rb.",
+  "source": "Module 09 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "HPV infects basal cells",
+    "detail": "Transformation zone: squamous–columnar junction"
+   },
+   {
+    "label": "Persistent high-risk HPV",
+    "detail": "Most infections are transient and cleared; persistence over years drives precancer"
+   },
+   {
+    "label": "E6 degrades p53; E7 inactivates Rb",
+    "detail": "Viral integration and E6/E7 overexpression in transforming infection"
+   },
+   {
+    "label": "Cell-cycle progression",
+    "detail": "Genomic instability and loss of differentiation; p16 block-positivity reflects Rb inactivation"
+   },
+   {
+    "label": "HSIL / CIN2–3",
+    "detail": "CIN2 is heterogeneous; CIN3 is the direct precursor of squamous cell carcinoma"
+   }
+  ],
+  "edgeLabels": [
+   "persistence",
+   "oncoproteins",
+   "dysregulation",
+   "precancer"
+  ]
+ },
+ {
+  "title": "WHO 2026 HPV genotype risk groups",
+  "kind": "threshold-scale",
+  "section": "09",
+  "caption": "Extended genotyping ranks carcinogenic HPV types from lower relative risk (1d) to the highest-priority group (1a) to guide treat-versus-triage decisions.",
+  "source": "Module 09 · Section 09 (Laboratory Investigations and Imaging)",
+  "nodes": [
+   {
+    "label": "1d: HPV39/51/56/59",
+    "detail": "Lower relative risk among specified types · triage or, in some options, routine screening"
+   },
+   {
+    "label": "1c: HPV31/33/35/52/58",
+    "detail": "Intermediate-risk group · triage or treat depending on programme capacity"
+   },
+   {
+    "label": "1b: HPV18/45",
+    "detail": "High-risk group · treat or triage; HPV18 most associated with AIS"
+   },
+   {
+    "label": "1a: HPV16",
+    "detail": "Highest-priority genotype · colposcopy even if cytology is NILM"
+   }
+  ]
+ },
+ {
+  "title": "AGC and AIS glandular pathway",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "AGC follows a separate, more aggressive glandular pathway: colposcopy regardless of HPV result, with diagnostic excision for AIS to exclude invasion.",
+  "source": "Module 09 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "AGC on cytology",
+    "detail": "Colposcopy regardless of HPV result; a negative HPV test is not reassuring"
+   },
+   {
+    "label": "Endocervical sampling?",
+    "detail": "YES: in all non-pregnant patients being evaluated for glandular abnormality"
+   },
+   {
+    "label": "Age 35 or older?",
+    "detail": "YES: add endometrial sampling; also if younger with bleeding, chronic anovulation or obesity"
+   },
+   {
+    "label": "AIS or AGC-favour neoplasia?",
+    "detail": "YES: intact diagnostic excision, even if hysterectomy is planned; never ablate AIS"
+   },
+   {
+    "label": "Margins positive?",
+    "detail": "YES: repeat excision preferred if feasible; otherwise gynaecologic oncology discussion"
+   },
+   {
+    "label": "Definitive plan",
+    "detail": "Simple hysterectomy after childbearing once invasion excluded; fertility-sparing only if margins and sampling negative"
+   }
+  ],
+  "edgeLabels": [
+   "always",
+   "sample canal",
+   "sample endometrium",
+   "excise intact",
+   "escalate"
+  ]
+ }
+]

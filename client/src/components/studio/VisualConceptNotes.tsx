@@ -5,6 +5,9 @@ import { fetchFinalModule } from '@/lib/finalModule';
 import type { StudioModule } from '@/data/studio/types';
 import { MODULE_FLOWCHARTS } from '@/data/studio/moduleFlowcharts';
 import { ModuleFlowchart } from '@/components/studio/ModuleFlowchart';
+import type { ModuleDiagram as ModuleDiagramData } from '@/data/studio/moduleDiagrams';
+import { fetchModuleDiagrams } from '@/data/studio/moduleDiagrams';
+import { ModuleDiagram } from '@/components/studio/ModuleDiagram';
 import { cn } from '@/lib/utils';
 
 const scrollToId = (id: string) => {
@@ -179,6 +182,7 @@ interface VisualConceptNotesProps {
 export function VisualConceptNotes({ module, number, focusSection }: VisualConceptNotesProps) {
   const moduleNum = Number.parseInt(String(number), 10);
   const [data, setData] = useState<FinalModule | null | undefined>(undefined);
+  const [diagrams, setDiagrams] = useState<ModuleDiagramData[]>([]);
   const [reloadKey, setReloadKey] = useState(0);
   const roots = useRef(new Map<string, HTMLElement | null>());
 
@@ -187,6 +191,9 @@ export function VisualConceptNotes({ module, number, focusSection }: VisualConce
     setData(undefined);
     void fetchFinalModule(moduleNum).then((d) => {
       if (alive) setData(d);
+    });
+    void fetchModuleDiagrams(moduleNum).then((d) => {
+      if (alive) setDiagrams(d);
     });
     return () => {
       alive = false;
@@ -237,6 +244,12 @@ export function VisualConceptNotes({ module, number, focusSection }: VisualConce
   // by the canonical finalized text above; legacy SVG diagrams are no longer
   // rendered in the student-facing notes).
   const flowcharts = MODULE_FLOWCHARTS[String(moduleNum).padStart(2, '0')] ?? [];
+  const diagramsBySection = new Map<string, ModuleDiagramData[]>();
+  for (const d of diagrams) {
+    const list = diagramsBySection.get(d.section) ?? [];
+    list.push(d);
+    diagramsBySection.set(d.section, list);
+  }
 
   const pearls = [...new Set(module.notes.flatMap((n) => [...(n.pearls ?? [])]))];
   const trapMap = new Map<string, { title: string; body?: string }>();
@@ -299,7 +312,17 @@ export function VisualConceptNotes({ module, number, focusSection }: VisualConce
               Not established in the reviewed sources.
             </p>
           ) : (
-            sec.blocks.map((b, i) => <BlockView key={i} block={b} />)
+            <>
+              {sec.blocks.slice(0, 1).map((b, i) => (
+                <BlockView key={i} block={b} />
+              ))}
+              {(diagramsBySection.get(sec.num) ?? []).map((d) => (
+                <ModuleDiagram key={d.title} diagram={d} />
+              ))}
+              {sec.blocks.slice(1).map((b, i) => (
+                <BlockView key={i + 1} block={b} />
+              ))}
+            </>
           )}
         </section>
       ))}

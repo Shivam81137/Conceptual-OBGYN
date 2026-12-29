@@ -1,0 +1,87 @@
+[
+ {
+  "title": "ACS, surfactant and lung maturation",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Antenatal corticosteroids cross the placenta and accelerate surfactant production and structural lung maturation, reducing RDS and other prematurity morbidity.",
+  "source": "Module 16 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Preterm birth anticipated",
+    "detail": "Birth before adequate surfactant production causes neonatal RDS"
+   },
+   {
+    "label": "ACS crosses the placenta",
+    "detail": "Short systemic corticosteroid course given to the mother to benefit the fetus"
+   },
+   {
+    "label": "Type II pneumocytes mature",
+    "detail": "Accelerated structural lung maturation and surfactant production"
+   },
+   {
+    "label": "Less RDS and respiratory support",
+    "detail": "Also reduced IVH; reduced perinatal/neonatal death when birth is before 34 weeks"
+   },
+   {
+    "label": "Time-limited effect",
+    "detail": "Greatest benefit when birth is between 24 hours and 7 days after treatment"
+   }
+  ],
+  "edgeLabels": [
+   "risk",
+   "exposure",
+   "maturation",
+   "benefit"
+  ]
+ },
+ {
+  "title": "Gestational windows for ACS decisions",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "The recommendation changes with gestation: offer in the standard window, individualise late preterm, and discuss rather than routinely give before early-term planned caesarean.",
+  "source": "Module 16 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "24+0 to 34+6 weeks",
+    "detail": "Offer ACS when preterm birth is anticipated and likely within 7 days"
+   },
+   {
+    "label": "35+0 to 36+6 weeks (late preterm)",
+    "detail": "Individualise · uncertain respiratory benefit weighed against neonatal hypoglycaemia"
+   },
+   {
+    "label": "37+0 to 38+6 weeks planned caesarean",
+    "detail": "Informed discussion of risks and benefits · not routine ACS"
+   }
+  ]
+ },
+ {
+  "title": "Benefit window after the first dose",
+  "kind": "timeline",
+  "section": "10",
+  "caption": "Benefit develops over hours to days and is time-limited, so a partial course may still help and indicated birth is never delayed to complete it.",
+  "source": "Module 16 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "First dose given",
+    "detail": "Betamethasone 12 mg IM or dexamethasone 6 mg IM; do not double for twins"
+   },
+   {
+    "label": "Birth within hours",
+    "detail": "Partial course may still provide benefit; never delay clinically indicated birth"
+   },
+   {
+    "label": "24 hours to 7 days",
+    "detail": "Greatest benefit window; aim to complete the course at least 24 hours before birth where possible"
+   },
+   {
+    "label": "Beyond 7 days",
+    "detail": "Effect wears off; reassess rather than automatically repeating — routine repeat courses not recommended"
+   },
+   {
+    "label": "Rescue exception",
+    "detail": "Single course only if initial course was before 26+0 weeks, new imminent-birth indication, senior review"
+   }
+  ]
+ }
+]

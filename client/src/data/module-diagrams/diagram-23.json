@@ -1,0 +1,97 @@
+[
+ {
+  "title": "Central sensitisation: pain outliving its trigger",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Explains how altered central processing maintains and amplifies pelvic pain after the original tissue trigger resolves.",
+  "source": "Module 23 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Original tissue trigger",
+    "detail": "A pelvic insult initiates pain through visceral, somatic or neuropathic mechanisms"
+   },
+   {
+    "label": "Nervous-system sensitisation",
+    "detail": "Altered central processing amplifies pain signals"
+   },
+   {
+    "label": "Trigger resolves, pain persists",
+    "detail": "Persistence beyond the original tissue insult is the hallmark of nociplastic pain"
+   },
+   {
+    "label": "Overlapping syndromes",
+    "detail": "Associated with IBS, migraine, fibromyalgia, bladder pain syndrome, sleep disturbance and fatigue"
+   },
+   {
+    "label": "Peripheral surgery may fail",
+    "detail": "Normal scans or laparoscopy do not invalidate pain; centrally maintained pain may not respond to surgery"
+   }
+  ],
+  "edgeLabels": [
+   "sensitisation",
+   "amplification",
+   "widespread symptoms",
+   "needs multidisciplinary care"
+  ]
+ },
+ {
+  "title": "Four pain mechanisms and their clinical clues",
+  "kind": "comparison",
+  "section": "08",
+  "caption": "Compares visceral, somatic, neuropathic and nociplastic pain by description and the clue that identifies each mechanism.",
+  "source": "Module 23 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Visceral",
+    "detail": "Deep, cramping, poorly localised · associated autonomic symptoms · treat the organ cause"
+   },
+   {
+    "label": "Somatic / musculoskeletal",
+    "detail": "Movement- or posture-related · reproduced by palpation or contraction · pelvic floor physiotherapy"
+   },
+   {
+    "label": "Neuropathic",
+    "detail": "Burning, electric, shooting · allodynia, numbness, prior surgery · nerve block and neuropathic agents may be considered"
+   },
+   {
+    "label": "Nociplastic / central",
+    "detail": "Amplified, widespread, persistent · overlapping IBS, migraine, fibromyalgia, poor sleep · CBT, graded activity, sleep care"
+   }
+  ]
+ },
+ {
+  "title": "Hormonal trial for cyclical pelvic pain",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Sequences a time-limited hormonal trial before laparoscopy, with red-flag escalation and honest interpretation of the response.",
+  "source": "Module 23 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Cyclical pain, suspected endometriosis?",
+    "detail": "Consider a hormonal trial before diagnostic laparoscopy when appropriate"
+   },
+   {
+    "label": "Any red flag present?",
+    "detail": "Acute severe pain, pregnancy possibility, fever/sepsis, mass, postmenopausal bleeding, weight loss or bleeding: urgent pathway"
+   },
+   {
+    "label": "3-6 month hormonal trial",
+    "detail": "Combined hormonal contraception or progestogen, chosen by contraindications and preference; keep a symptom diary"
+   },
+   {
+    "label": "Reassess at 3-6 months",
+    "detail": "Response does not prove endometriosis and lack of response does not exclude it"
+   },
+   {
+    "label": "Escalate or refer if needed",
+    "detail": "Laparoscopy only if clearly indicated; refer complex, refractory or functionally disabling pain to the multidisciplinary team"
+   }
+  ],
+  "edgeLabels": [
+   "screen first",
+   "NO",
+   "trial with diary",
+   "interpret cautiously"
+  ]
+ }
+]

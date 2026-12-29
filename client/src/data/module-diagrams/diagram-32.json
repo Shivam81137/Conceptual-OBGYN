@@ -1,0 +1,95 @@
+[
+ {
+  "title": "Cardiac output rise across pregnancy and labour",
+  "kind": "timeline",
+  "section": "06",
+  "caption": "Quantifies the cardiac output rise by trimester, its labour peak and postpartum normalisation.",
+  "source": "Module 32 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "First trimester",
+    "detail": "Cardiac output rises 5-10%; plasma volume increases 40-50% overall"
+   },
+   {
+    "label": "Second and third trimesters",
+    "detail": "Cardiac output approximately 30-45% above baseline"
+   },
+   {
+    "label": "Labour and immediately postpartum",
+    "detail": "Cardiac output up to 60-80%; autotransfusion of ~500 mL after delivery"
+   },
+   {
+    "label": "Days 3-6 postpartum",
+    "detail": "Blood pressure may rise again due to fluid shifts"
+   },
+   {
+    "label": "6 weeks to 3-6 months",
+    "detail": "Haemodynamics return to prepregnancy values over roughly this period"
+   }
+  ]
+ },
+ {
+  "title": "mWHO classes and cardiac event rates",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "Orders mWHO classes by quoted cardiac event rate, with class IV labelled pregnancy contraindicated in this framework.",
+  "source": "Module 32 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Class I: 2.5-5%",
+    "detail": "No detectable increased mortality · follow-up 1-2 times in pregnancy"
+   },
+   {
+    "label": "Class II: 6-10%",
+    "detail": "Small increased mortality risk · cardiology follow-up every trimester"
+   },
+   {
+    "label": "Class II-III: 11-19%",
+    "detail": "Intermediate risk · mild LV impairment EF >45%, HCM, Marfan without aortic dilation"
+   },
+   {
+    "label": "Class III: 20-27%",
+    "detail": "Significantly increased risk · EF 30-45%, mechanical valve, uncomplicated Fontan"
+   },
+   {
+    "label": "Class IV: >27%",
+    "detail": "Pregnancy contraindicated in this framework · PAH, EF <30% or NYHA III-IV, severe stenosis"
+   }
+  ]
+ },
+ {
+  "title": "Maternal cardiac arrest response",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Escalation pathway for maternal cardiac arrest, including uterine displacement and resuscitative hysterotomy.",
+  "source": "Module 32 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Start resuscitation",
+    "detail": "Bag-mask ventilation with 100% O2; compressions 100-120/min on a backboard"
+   },
+   {
+    "label": "Uterus >=20 weeks?",
+    "detail": "YES: manual left uterine displacement; keep her supine, do not tilt the whole patient"
+   },
+   {
+    "label": "Prepare for fetal delivery",
+    "detail": "Prepare in the first minute; remove fetal monitors and defibrillate normally"
+   },
+   {
+    "label": "No response to resuscitation?",
+    "detail": "YES: resuscitative hysterotomy at the site of arrest, vertical incision"
+   },
+   {
+    "label": "Aim delivery within 45 minutes",
+    "detail": "No obvious threshold at 4 minutes, but injury-free survival falls progressively"
+   }
+  ],
+  "edgeLabels": [
+   "assess",
+   "then",
+   "assess",
+   "then"
+  ]
+ }
+]

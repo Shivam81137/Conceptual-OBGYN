@@ -1,0 +1,87 @@
+[
+ {
+  "title": "Risk-based folic acid doses compared",
+  "kind": "comparison",
+  "section": "02",
+  "caption": "Folic acid dose depends on risk group and timing, and the SSGO thresholds should not be mixed with other guidelines. High-risk dosing is time-limited around conception and early pregnancy.",
+  "source": "Module 35 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Standard risk: 400 micrograms daily",
+    "detail": "Start at least 1 month before conception"
+   },
+   {
+    "label": "After bariatric surgery: 800 micrograms daily",
+    "detail": "Delay pregnancy at least 12 months after bariatric surgery"
+   },
+   {
+    "label": "High risk: 5 mg daily",
+    "detail": "From 3 months before conception to week 12; prior NTD, antiepileptics, diabetes, BMI >35 or MTHFR mutation"
+   }
+  ]
+ },
+ {
+  "title": "Obesity metabolic pathway to pregnancy complications",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Obesity disturbs the metabolic and endometrial environment before conception, raising risks that track into pregnancy. Weight optimisation therefore needs lead time before conception.",
+  "source": "Module 35 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Obesity: BMI >30",
+    "detail": "Screen HbA1c; normal is <5.7%"
+   },
+   {
+    "label": "Insulin resistance and chronic inflammation",
+    "detail": "Hyperinsulinaemia, oxidative stress and endometrial dysfunction"
+   },
+   {
+    "label": "Infertility and miscarriage risk rise",
+    "detail": "Also nutritional deficiency and contraceptive failure"
+   },
+   {
+    "label": "GDM, pre-eclampsia and macrosomia",
+    "detail": "A 10% BMI reduction lowers these and fetal demise by 10%"
+   },
+   {
+    "label": "Preterm birth and fetal demise risk",
+    "detail": "Optimise weight, glycaemia and nutrition before conception"
+   }
+  ]
+ },
+ {
+  "title": "Recurrent pregnancy loss work-up pathway",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Recurrent loss is investigated for anatomical, chromosomal, thyroid and antiphospholipid causes, without routine thrombophilia testing. APS treatment requires persistent laboratory confirmation.",
+  "source": "Module 35 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Confirm recurrent pregnancy loss history",
+    "detail": "WHO 1977: >=3 consecutive miscarriages before 20 weeks; later definitions use 2 losses"
+   },
+   {
+    "label": "Karyotype, uterine anatomy, thyroid, PCO",
+    "detail": "Balanced chromosomal abnormality in 2-5% of couples; no routine thrombophilia testing"
+   },
+   {
+    "label": "APS criteria met on two tests 12 weeks apart?",
+    "detail": "YES = clinical criteria plus persistent antiphospholipid antibodies"
+   },
+   {
+    "label": "Aspirin plus LMWH for APS",
+    "detail": "Aspirin or heparin alone is not recommended for idiopathic recurrent loss"
+   },
+   {
+    "label": "Plan next pregnancy and refer",
+    "detail": "Genetic counselling and interdisciplinary care as indicated"
+   }
+  ],
+  "edgeLabels": [
+   "assess",
+   "test for APS",
+   "YES",
+   "document"
+  ]
+ }
+]

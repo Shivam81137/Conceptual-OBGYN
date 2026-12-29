@@ -1,0 +1,77 @@
+[
+ {
+  "title": "HPV vaccine products compared by type coverage",
+  "kind": "comparison",
+  "section": "02",
+  "caption": "All are L1 virus-like-particle, prophylactic-only vaccines; they differ in which HPV types they cover, not in treating existing infection.",
+  "source": "Module 08 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "Cervarix (bivalent)",
+    "detail": "HPV 16 and 18 · no wart coverage (6/11 not included)"
+   },
+   {
+    "label": "Gardasil (quadrivalent)",
+    "detail": "HPV 6, 11, 16, 18 · adds prevention of most anogenital warts"
+   },
+   {
+    "label": "Gardasil 9 (nonavalent)",
+    "detail": "HPV 6, 11, 16, 18, 31, 33, 45, 52, 58 · nine types, not nine doses"
+   }
+  ]
+ },
+ {
+  "title": "HPV infection cycle in basal epithelium",
+  "kind": "cycle",
+  "section": "06",
+  "caption": "The differentiation-dependent life cycle: most infections clear, a minority persist with deregulated E6/E7.",
+  "source": "Module 08 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Exposure",
+    "detail": "Intimate skin-to-skin or mucosal contact delivers virions"
+   },
+   {
+    "label": "Microabrasion",
+    "detail": "Epithelial breaches expose basal keratinocytes"
+   },
+   {
+    "label": "Basal infection",
+    "detail": "Circular dsDNA genome kept as low-copy episome in dividing basal cells"
+   },
+   {
+    "label": "Differentiation-dependent replication",
+    "detail": "E6/E7 drive proliferation; E1/E2/E4 replicate and package genome above"
+   },
+   {
+    "label": "Clearance or persistence",
+    "detail": "~90% clear within 2 years; persistence risks transforming infection"
+   }
+  ]
+ },
+ {
+  "title": "HPV gene functions: early, late and oncoproteins",
+  "kind": "classification",
+  "section": "08",
+  "caption": "E6 and E7 are the transforming oncoproteins; E2 restrains them and L1 is the vaccine antigen.",
+  "source": "Module 08 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "E1 / E2: replication and restraint",
+    "detail": "E1 helicase initiates replication · E2 restrains E6/E7; loss derepresses them"
+   },
+   {
+    "label": "E6: targets p53",
+    "detail": "E6AP-mediated p53 degradation · hTERT activation · telomerase"
+   },
+   {
+    "label": "E7: targets pRB",
+    "detail": "pRB inactivation releases E2F · drives G1-to-S progression · p16 rises"
+   },
+   {
+    "label": "L1 / L2: capsid proteins",
+    "detail": "L1 major capsid, self-assembles into VLPs · L2 minor, assists packaging/entry"
+   }
+  ]
+ }
+]

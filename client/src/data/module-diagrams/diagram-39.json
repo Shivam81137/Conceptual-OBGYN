@@ -1,0 +1,87 @@
+[
+ {
+  "title": "KNDy pulse generator and the MKRN3 brake",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Puberty begins when central braking falls and KNDy neurons drive pulsatile GnRH release. Loss of the MKRN3 brake permits premature activation of the same pathway.",
+  "source": "Module 39 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "MKRN3 brake falls at puberty",
+    "detail": "Loss-of-function causes familial central precocious puberty"
+   },
+   {
+    "label": "KNDy neurons generate GnRH pulses",
+    "detail": "Kisspeptin and neurokinin B stimulate; dynorphin is inhibitory"
+   },
+   {
+    "label": "Pulsatile GnRH reaches the pituitary",
+    "detail": "Each GnRH pulse stimulates an LH pulse"
+   },
+   {
+    "label": "LH and FSH rise",
+    "detail": "LH drives gonadal steroid production; FSH supports gametogenesis and aromatase"
+   },
+   {
+    "label": "Sex steroids produce pubertal changes",
+    "detail": "Oestrogen: breast and uterine growth · testosterone: penile enlargement"
+   }
+  ]
+ },
+ {
+  "title": "Benign variants versus central precocious puberty",
+  "kind": "comparison",
+  "section": "07",
+  "caption": "Isolated breast or pubic-hair development without growth acceleration differs from progressive, normally sequenced central precocious puberty. Bone age and gonadotropins separate the patterns.",
+  "source": "Module 39 · Section 07 (Clinical Features)",
+  "nodes": [
+   {
+    "label": "Premature thelarche",
+    "detail": "12-24 months · isolated breast development · normal growth · no pubic hair · bone age not advanced"
+   },
+   {
+    "label": "Premature adrenarche",
+    "detail": "Before 8 years in girls or 9 years in boys · pubic hair, odour, acne · no breast or testicular enlargement"
+   },
+   {
+    "label": "Central precocious puberty",
+    "detail": "Before 8 years in girls or 9 years in boys · sequenced development · accelerated growth · advanced bone age · pubertal LH/FSH"
+   }
+  ]
+ },
+ {
+  "title": "Evaluating precocious puberty by gonadotropins",
+  "kind": "algorithm",
+  "section": "08",
+  "caption": "Basal and stimulated LH separate central activation from peripheral sex-steroid excess and benign variants. Very early onset, male sex or neurological red flags prompt imaging and specialist escalation.",
+  "source": "Module 39 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Secondary sexual characteristics early?",
+    "detail": "Before 8 years in girls or before 9 years in boys; assess growth, Tanner stage and bone age"
+   },
+   {
+    "label": "Basal LH above 0.3-0.5 mIU/mL?",
+    "detail": "Morning ultrasensitive assay; interpret cautiously under 2 years because of mini-puberty"
+   },
+   {
+    "label": "Stimulated peak LH above 3.3-5 mIU/mL?",
+    "detail": "YES supports central precocious puberty; suppressed LH/FSH suggests peripheral cause"
+   },
+   {
+    "label": "MRI indicated?",
+    "detail": "All boys with CPP and girls with onset before 6 years; urgent review for gelastic seizures or visual change"
+   },
+   {
+    "label": "Treat cause or start GnRH analogue",
+    "detail": "Clearly beneficial before 7 years; shared decision-making at 7-9 years; observe non-progressive CPP"
+   }
+  ],
+  "edgeLabels": [
+   "YES",
+   "confirm",
+   "then",
+   "plan"
+  ]
+ }
+]
