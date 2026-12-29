@@ -179,13 +179,13 @@ export function BioluminescentTypewriter({
   return (
     <div className={cn('relative flex w-full flex-col items-center justify-center px-1 text-center sm:px-2', className)}>
       {/* Headline — height reserved for one row at every width. */}
-      <h1 className="flex min-h-[1.16em] w-full max-w-full flex-wrap items-center justify-center text-center font-display text-[clamp(1.95rem,6.4vw,4.15rem)] font-semibold leading-[1.04] tracking-[-0.045em]">
+      <h1 className="flex min-h-[1.2em] w-full max-w-full flex-wrap items-center justify-center text-center font-display text-[clamp(1.15rem,6.8vw,4.15rem)] font-semibold leading-[1.18] tracking-[-0.045em]">
         <span className="sr-only">{fullHeadline}</span>
-        <span aria-hidden="true" className="inline-flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-2.5">
+        <span aria-hidden="true" className="inline-flex flex-wrap content-center items-baseline justify-center gap-x-2 gap-y-[0.16em] sm:gap-x-2.5">
           <span className="text-slate-900 dark:text-slate-50">{prefixText}</span>
           <span
             className={cn(
-              'bg-gradient-to-r bg-clip-text pr-[0.04em] font-serif text-[1.08em] font-normal italic leading-[0.95] tracking-[-0.015em] text-transparent',
+              'bg-gradient-to-r bg-clip-text pb-[0.16em] pr-[0.04em] pt-[0.04em] font-serif text-[1.08em] font-normal italic leading-[1.14] tracking-[-0.015em] text-transparent',
               active.gradient,
             )}
           >
