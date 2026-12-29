@@ -10,8 +10,8 @@ import type { ObgynTopic } from './obgynAiKnowledge.js';
  * guideline thresholds, exact doses, standard nomenclature, no invented facts.
  */
 
-const CORE = '🧠 **Core Clinical Concept / Summary**';
-const TRAP = '⚡ **Rapid Recall & Exam Trap**';
+const CORE = '## Core concept';
+const TRAP = '## Exam trap';
 
 /* =====================================================================
    7 · ECTOPIC PREGNANCY

@@ -29,7 +29,7 @@ import {
  */
 
 /** Bumped whenever the system instruction or evidence contract changes. */
-export const PROMPT_VERSION = 'medical-v4.2026-12';
+export const PROMPT_VERSION = 'medical-v5.2026-12';
 
 /**
  * Real, mainstream sources only. A generated citation must start with one of
@@ -373,7 +373,6 @@ export const buildEvidencePack = (
         .join('\n')}`,
       'FACULTY-CURATED FACTS (reuse these exact values):',
       topic.body[track],
-      `EXAM PEARL: ${topic.pearl[track]}`,
       `CURATED SOURCE LINE: ${topic.sourceTag[track]}`,
     ].join('\n\n'),
   };

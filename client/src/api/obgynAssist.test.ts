@@ -1,12 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import {
+  buildMcqAskPrefill,
   buildObgynAssistBody,
   buildObgynAssistFormData,
+  normalizeMcqContext,
   MAX_HISTORY_CHARS,
   MAX_HISTORY_TURNS,
   obgynAssistPayloadSchema,
   toObgynAssistMode,
   truncateHistoryForRequest,
+  type McqContext,
   type ObgynAssistHistoryTurn,
 } from './obgynAssist';
 
@@ -159,5 +162,89 @@ describe('obgynAssistPayloadSchema', () => {
     });
     expect(parsed.meta.track).toBe('UG');
     expect(parsed.references).toEqual([]);
+  });
+});
+
+describe('mcqContext hand-off contract', () => {
+  const mcqContext: McqContext = {
+    question: 'A 28-week primigravida has BP 160/110 and proteinuria. First-line antihypertensive?',
+    options: ['Methyldopa', 'Labetalol', 'Atenolol', 'ACE inhibitor'],
+    chosenIndex: 0,
+    correctIndex: 1,
+    moduleId: 'pg-hypertension',
+    moduleTitle: 'Hypertensive disorders of pregnancy',
+    explanation: 'Labetalol is first-line for acute severe hypertension.',
+  };
+
+  it('includes mcqContext in the JSON body alongside the concise prompt', () => {
+    const body = buildObgynAssistBody({
+      prompt: 'I chose “Methyldopa”. Why is “Labetalol” correct?',
+      mode: 'ask',
+      track: 'NEET_PG',
+      mcqContext,
+    });
+    expect(body.mcqContext).toEqual(mcqContext);
+  });
+
+  it('sends mcqContext as a JSON string field in multipart', () => {
+    const file = new File(['notes'], 'notes.txt', { type: 'text/plain' });
+    const form = buildObgynAssistFormData({
+      prompt: 'Why is this answer correct?',
+      mode: 'ask',
+      track: 'NEET_PG',
+      mcqContext,
+      file,
+    });
+    expect(JSON.parse(form.get('mcqContext') as string)).toEqual(mcqContext);
+  });
+
+  it('omits mcqContext when absent, null or unusable (plain prefill compat)', () => {
+    const base = { prompt: 'Explain PPH', mode: 'ask' as const, track: 'NEET_UG' as const };
+    expect(buildObgynAssistBody(base)).not.toHaveProperty('mcqContext');
+    expect(buildObgynAssistBody({ ...base, mcqContext: null })).not.toHaveProperty('mcqContext');
+    expect(
+      buildObgynAssistBody({ ...base, mcqContext: { question: '  ', options: ['Only one'] } }),
+    ).not.toHaveProperty('mcqContext');
+    const file = new File(['notes'], 'notes.txt', { type: 'text/plain' });
+    expect(buildObgynAssistFormData({ ...base, mode: 'summarize_pdf', file }).get('mcqContext')).toBeNull();
+  });
+
+  it('normalizes: trims, drops blank optionals, nulls out-of-range indices', () => {
+    expect(
+      normalizeMcqContext({
+        question: '  Stem? ',
+        options: [' A ', 'B', ''],
+        chosenIndex: 9,
+        correctIndex: 1,
+        moduleId: ' ',
+        explanation: '  Why. ',
+      }),
+    ).toEqual({ question: 'Stem?', options: ['A', 'B'], chosenIndex: null, correctIndex: 1, explanation: 'Why.' });
+    expect(normalizeMcqContext(undefined)).toBeNull();
+  });
+
+  it('buildMcqAskPrefill keeps the display prompt short and carries full context', () => {
+    const { query, mcqContext: context } = buildMcqAskPrefill({
+      stem: mcqContext.question,
+      options: mcqContext.options,
+      chosenIndex: 0,
+      correctIndex: 1,
+      moduleId: mcqContext.moduleId,
+      moduleTitle: mcqContext.moduleTitle,
+      explanation: mcqContext.explanation,
+    });
+    expect(query).toBe(
+      `I chose “Methyldopa”. Why is “Labetalol” correct?\n\n${mcqContext.question}`,
+    );
+    expect(query).not.toContain('Atenolol');
+    expect(context).toEqual(mcqContext);
+  });
+
+  it('buildMcqAskPrefill handles correct/unanswered picks', () => {
+    const correct = buildMcqAskPrefill({ stem: 'Stem?', options: ['A', 'B'], chosenIndex: 1, correctIndex: 1 });
+    expect(correct.query).toBe('Why is “B” correct?\n\nStem?');
+    const unanswered = buildMcqAskPrefill({ stem: 'Stem?', options: ['A', 'B'] });
+    expect(unanswered.query).toBe('Why is this answer correct?\n\nStem?');
+    expect(unanswered.mcqContext).toMatchObject({ chosenIndex: null, correctIndex: null });
   });
 });

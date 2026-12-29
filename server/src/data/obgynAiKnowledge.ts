@@ -8,7 +8,7 @@
  *
  * Content rules mirror the system instruction: depth is split by track (UG =
  * MBBS foundations + Dutta core; PG = Williams/Shaw + FOGSI/RCOG/ACOG/FIGO), sections are
- * 🎯 pearl / 🧠 core / ⚡ trap, and every number that examiners love is bolded.
+ * clean markdown headings (no emoji), and every number that examiners love is bolded.
  */
 
 export type ObgynTrack = 'UG' | 'PG';
@@ -48,8 +48,8 @@ export interface ObgynTopic {
 
 /* ------------------------------------------------------------ shared copy --- */
 
-const SECTION_CORE = '🧠 **Core Clinical Concept / Summary**';
-const SECTION_TRAP = '⚡ **Rapid Recall & Exam Trap**';
+const SECTION_CORE = '## Core concept';
+const SECTION_TRAP = '## Exam trap';
 
 /* =====================================================================
    1 · PARTOGRAPH

@@ -960,6 +960,290 @@ const deriveModuleReferences = (module: ObgynCorpusModule): string[] => {
 
 export const getModuleReferences = (module: ObgynCorpusModule): string[] => deriveModuleReferences(module);
 
+
+/* ============================================================================
+   Keyword-relevant excerpt selection
+   ---------------------------------------------------------------------------
+   Specific questions must be answered from the paragraphs/bullets/table rows
+   that actually address them, not from a whole-module definition/overview
+   dump. Units are scored by IDF-weighted query-token overlap (so a rare
+   term such as "amniotic" or "pcr" outweighs a ubiquitous one such as
+   "infection"), exact-phrase bonuses, heading matches and section-intent
+   boosts (management questions prefer section 10, diagnosis 08/09, ...).
+   ========================================================================== */
+
+export interface ModuleExcerpt {
+  text: string;
+  sectionNum: string;
+  heading: string | null;
+  score: number;
+  /** Distinct query content tokens matched by this unit. */
+  matchedTokens: string[];
+  isTrap: boolean;
+  isTableRow: boolean;
+}
+
+const QUERY_META_WORDS = new Set([
+  'explain', 'correct', 'wrong', 'incorrect', 'chose', 'chosen', 'option', 'options', 'statement',
+  'trap', 'unpack', 'answer', 'question', 'mcq', 'please', 'tell', 'describe', 'define', 'discuss',
+  'give', 'write', 'note', 'notes', 'summary', 'overview', 'student', 'prompt',
+  /* Intent words steer section boosts; they must not dominate token scoring
+     (a unit merely containing the word "management" is not an answer). */
+  'management', 'treatment', 'diagnosis', 'diagnostic', 'managed', 'manage', 'managing',
+]);
+
+const stem = (token: string): string =>
+  token.length > 4 && token.endsWith('ies')
+    ? `${token.slice(0, -3)}y`
+    : token.length > 3 && token.endsWith('s') && !token.endsWith('ss')
+      ? token.slice(0, -1)
+      : token;
+
+const queryContentTokens = (query: string): string[] => [
+  ...new Set(
+    tokenise(query, CONTENT_STOPWORDS)
+      .map(stem)
+      .filter((token) => token.length >= 2 && !QUERY_META_WORDS.has(token)),
+  ),
+];
+
+interface RawUnit {
+  text: string;
+  sectionNum: string;
+  heading: string | null;
+  isTrap: boolean;
+  isTableRow: boolean;
+  order: number;
+}
+
+const splitSentences = (text: string): string[] =>
+  text
+    .replace(/\s+/g, ' ')
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9(])/)
+    .map((sentence) => sentence.trim())
+    .filter((sentence) => sentence.length > 0);
+
+const moduleUnits = (module: ObgynCorpusModule): RawUnit[] => {
+  const units: RawUnit[] = [];
+  let order = 0;
+  const add = (text: string, sectionNum: string, heading: string | null, isTrap: boolean, isTableRow = false): void => {
+    const clean = stripMarkdownNoise(text).replace(/^TRAP:\s*(?:examiner trap\s*[-–—:]\s*)?/i, '').trim();
+    if (clean.length < 25) return;
+    units.push({ text: truncate(clean, 460), sectionNum, heading, isTrap, isTableRow, order: order++ });
+  };
+
+  for (const section of module.sections) {
+    let heading: string | null = null;
+    let metaHeading = false;
+    for (const block of section.blocks) {
+      if (block.type === 'heading') {
+        heading = cleanHeading(block.text);
+        metaHeading = META_HEADING_RE.test(heading) || /golden rules|master numbers/i.test(heading);
+        continue;
+      }
+      const trapContext = metaHeading && /trap|confused/i.test(heading ?? '');
+      if (block.type === 'paragraph' || block.type === 'subheading' || block.type === 'pre') {
+        const isTrap = trapContext || /^TRAP:/i.test(block.text);
+        for (const sentence of splitSentences(block.text)) add(sentence, section.num, heading, isTrap);
+      } else if (block.type === 'bullets' || block.type === 'numbered') {
+        for (const item of block.items) add(item, section.num, heading, trapContext);
+      } else if (block.type === 'table') {
+        for (const row of block.rows.slice(1)) {
+          add(row.map((cell) => stripMarkdownNoise(cell)).filter(Boolean).join(' — '), section.num, heading, trapContext, true);
+        }
+      } else if (block.type === 'alert') {
+        for (const sentence of splitSentences(block.text)) add(sentence, section.num, heading, trapContext);
+      }
+    }
+  }
+  return units;
+};
+
+const sectionIntentBoost = (sectionNum: string, heading: string | null, query: string): number => {
+  const meta = heading !== null && (META_HEADING_RE.test(heading) || /golden rules|master numbers/i.test(heading));
+  let boost = 0;
+  if (/manag|treat|therap|protocol|regimen|dose|drug|prevent|prophylax|deliver|next step|first[-\s]?line/i.test(query)) {
+    if (sectionNum === '10' && !meta) boost += 2.2;
+  }
+  if (/diagnos|investigat|criteria|classif|staging|test|screen|interpret|score|threshold/i.test(query)) {
+    if (sectionNum === '08' || sectionNum === '09') boost += 2.2;
+    if (sectionNum === '02') boost += 0.6;
+  }
+  if (/mechanism|pathophys|how does|why does/i.test(query) && sectionNum === '06') boost += 2.2;
+  if (/clinical feature|presentation|sign|symptom/i.test(query) && sectionNum === '07') boost += 2.2;
+  if (/risk factor|aetiolog|etiology|cause/i.test(query) && sectionNum === '05') boost += 2.2;
+  if (/defin/i.test(query) && sectionNum === '02') boost += 2.2;
+  if (/trap|confused|mcq|option|correct|wrong/i.test(query) && meta) boost += 1.2;
+  if (meta && !/trap|confused|mcq|option|correct|wrong|pearl|recall/i.test(query)) boost -= 0.8;
+  return boost;
+};
+
+/** Scores every unit in a module against a query; exported for MCQ composition. */
+export const scoreModuleExcerpts = (module: ObgynCorpusModule, query: string): ModuleExcerpt[] => {
+  const units = moduleUnits(module);
+  const tokens = queryContentTokens(query);
+  if (tokens.length === 0 || units.length === 0) return [];
+
+  const unitTokenSets = units.map((unit) => new Set(tokenise(unit.text, CONTENT_STOPWORDS).map(stem)));
+  const documentFrequency = new Map<string, number>();
+  for (const token of tokens) {
+    documentFrequency.set(token, unitTokenSets.filter((set) => set.has(token)).length);
+  }
+  const idf = (token: string): number => Math.log(1 + units.length / Math.max(1, documentFrequency.get(token) ?? 0));
+
+  /* Adjacent query bigrams ("amniotic fluid", "fetal infection") are strong
+     evidence a unit addresses the exact point asked about. */
+  const normalisedQuery = normalise(query);
+  const queryWords = normalisedQuery.split(' ').filter((word) => word.length >= 3 && !QUERY_META_WORDS.has(word));
+  const bigrams: string[] = [];
+  for (let index = 0; index + 1 < queryWords.length; index += 1) {
+    bigrams.push(`${queryWords[index]} ${queryWords[index + 1]}`);
+  }
+
+  return units
+    .map((unit, index) => {
+      const matchedTokens = tokens.filter((token) => unitTokenSets[index].has(token));
+      let score = matchedTokens.reduce((sum, token) => sum + idf(token), 0);
+      const headingLower = (unit.heading ?? '').toLowerCase();
+      for (const token of tokens) {
+        if (headingLower.includes(token)) score += 0.9;
+      }
+      const unitNormalised = normalise(unit.text);
+      for (const bigram of new Set(bigrams)) {
+        if (unitNormalised.includes(bigram)) score += 2.4;
+      }
+      const boost = sectionIntentBoost(unit.sectionNum, unit.heading, query);
+      score += boost;
+      if (unit.heading && boost >= 2.2) {
+        const priorityRe = /diagnos|investigat|criteria|classif|staging/i.test(query)
+          ? DIAGNOSIS_PRIORITY_RE
+          : MANAGEMENT_PRIORITY_RE;
+        if (priorityRe.test(unit.heading)) score += 1.6;
+      }
+      if (unit.isTableRow && /compar|difference|versus|\bvs\b|classif|staging/i.test(query)) score += 1.2;
+      /* Mild length penalty: a focused sentence beats a wall of text. */
+      if (unit.text.length > 340) score -= 0.5;
+      /* Fragments and "not applicable" filler never answer a question. */
+      if (/^not (?:applicable|relevant|indicated)\b/i.test(unit.text)) score -= 6;
+      if (unit.text.length < 45 && !unit.isTableRow) score -= 1.2;
+      if (unit.text.length < 80 && !/[.!?]$/.test(unit.text) && !unit.isTableRow) score -= 0.8;
+      /* Imperative checklist fragments make poor direct answers. */
+      if (/^(?:check|explain|counsel|obtain|ensure|document|ask|offer)\b/i.test(unit.text)) score -= 1.0;
+      if (/\b(?:stratified by|general principles|first[-‑]?line|mainstay|cornerstone)\b/i.test(unit.text)) score += 0.8;
+      return {
+        text: unit.text,
+        sectionNum: unit.sectionNum,
+        heading: unit.heading,
+        score,
+        matchedTokens,
+        isTrap: unit.isTrap,
+        isTableRow: unit.isTableRow,
+        order: unit.order,
+      };
+    })
+    .filter(
+      (excerpt) =>
+        excerpt.score > 0 &&
+        (excerpt.matchedTokens.length > 0 ||
+          sectionIntentBoost(excerpt.sectionNum, excerpt.heading, query) >= 2.2),
+    )
+    .sort((a, b) => b.score - a.score || a.order - b.order)
+    .map(({ order: _order, ...excerpt }) => excerpt);
+};
+
+const tokenOverlapRatio = (a: string, b: string): number => {
+  const setA = new Set(tokenise(a, CONTENT_STOPWORDS).map(stem));
+  const setB = new Set(tokenise(b, CONTENT_STOPWORDS).map(stem));
+  if (setA.size === 0 || setB.size === 0) return 0;
+  const shared = [...setA].filter((token) => setB.has(token)).length;
+  return shared / Math.min(setA.size, setB.size);
+};
+
+/**
+ * Selects the most relevant, non-duplicated excerpts for a query, with a
+ * per-heading cap so one subsection cannot crowd out the rest of the answer.
+ */
+export const selectModuleExcerpts = (
+  match: ObgynModuleMatch,
+  query: string,
+  maxUnits = 8,
+): ModuleExcerpt[] => {
+  const scored = scoreModuleExcerpts(match.module, query);
+  if (scored.length === 0) return [];
+  const topScore = scored[0].score;
+  const selected: ModuleExcerpt[] = [];
+  const perHeading = new Map<string, number>();
+
+  /* Two passes: one unit per heading first (breadth across subsections,
+     e.g. outpatient → fluids → paracentesis → thromboprophylaxis), then
+     fill remaining slots with second units from the best headings. */
+  for (const headingCap of [1, 2]) {
+    for (const excerpt of scored) {
+      if (selected.length >= maxUnits) break;
+      if (selected.some((picked) => picked.text === excerpt.text)) continue;
+      /* Drop weak tail matches once we have a solid core. */
+      if (selected.length >= 3 && excerpt.score < topScore * 0.32) continue;
+      const headingKey = `${excerpt.sectionNum}:${excerpt.heading ?? ''}`;
+      if ((perHeading.get(headingKey) ?? 0) >= headingCap) continue;
+      if (selected.some((picked) => tokenOverlapRatio(picked.text, excerpt.text) > 0.78)) continue;
+      selected.push(excerpt);
+      perHeading.set(headingKey, (perHeading.get(headingKey) ?? 0) + 1);
+    }
+  }
+  /* Keep the strongest excerpt first (direct answer), rest in score order. */
+  return selected.sort((a, b) => b.score - a.score);
+};
+
+/** Trap/confusion items from the module, ranked by relevance to the query. */
+export const selectModuleTrapItems = (
+  match: ObgynModuleMatch,
+  query: string,
+  maxItems = 3,
+): string[] => {
+  const tokens = queryContentTokens(query);
+  const ranked = extractTrapItems(match.module)
+    .map((item, index) => {
+      const itemTokens = new Set(tokenise(item.text, CONTENT_STOPWORDS).map(stem));
+      const matched = tokens.filter((token) => itemTokens.has(token)).length;
+      return { item, index, matched, score: matched * 2 + (item.trap ? 1 : 0) };
+    })
+    .filter((entry) => entry.matched >= 2)
+    .sort((a, b) => b.score - a.score || a.index - b.index);
+
+  const selected: string[] = [];
+  for (const entry of ranked) {
+    if (selected.length >= maxItems) break;
+    const text = truncate(entry.item.text, 300);
+    if (selected.some((picked) => tokenOverlapRatio(picked, text) > 0.78)) continue;
+    selected.push(text);
+  }
+  return selected;
+};
+
+/** Resolves a client-supplied moduleId/moduleTitle to a corpus module. */
+export const retrieveModuleByIdOrTitle = (
+  moduleId?: string | null,
+  moduleTitle?: string | null,
+): ObgynModuleMatch | null => {
+  if (moduleId) {
+    const numeric = moduleId.trim().match(/^(?:module\s*)?0*(\d{1,2})$/i);
+    if (numeric) {
+      const num = numeric[1].padStart(2, '0');
+      const found = INDEX.find(({ indexed }) => indexed.module.num === num);
+      if (found) return { module: found.indexed.module, score: 100, matchedAliases: ['module-id'] };
+    }
+    const byIdTitle = retrieveObgynModule(moduleId.replace(/[-_]+/g, ' '));
+    if (byIdTitle) return byIdTitle;
+  }
+  if (moduleTitle) {
+    const normalisedTitle = normalise(moduleTitle);
+    const exact = INDEX.find(({ indexed }) => normalise(indexed.module.title) === normalisedTitle);
+    if (exact) return { module: exact.indexed.module, score: 100, matchedAliases: ['module-title'] };
+    return retrieveObgynModule(moduleTitle);
+  }
+  return null;
+};
+
 /* ============================================================================
    Answer synthesis
    ========================================================================== */
@@ -1059,30 +1343,6 @@ const buildCoreContent = (module: ObgynCorpusModule, query: string, track: Obgyn
   return parts.join('\n\n');
 };
 
-const pickPearl = (module: ObgynCorpusModule, trapItems: readonly TrapItem[]): string => {
-  const positive = trapItems.find((item) => !item.trap && item.text.length >= 30);
-  if (positive) return truncate(positive.text, 220);
-
-  /* No positive rapid-recall list in this module: use the opening clinical
-     principle from management (never an "examiner trap" sentence). */
-  const section = sectionByNum(module, '10');
-  for (const group of groupSection(section)) {
-    if (group.heading !== null && META_HEADING_RE.test(group.heading)) continue;
-    for (const block of group.blocks) {
-      if (block.type === 'paragraph' && block.text.length >= 30 && !/^TRAP:/i.test(block.text)) {
-        return truncate(block.text, 220);
-      }
-      if (block.type === 'bullets' || block.type === 'numbered') {
-        const item = block.items.find((candidate) => candidate.length >= 30);
-        if (item) return truncate(item, 220);
-      }
-    }
-  }
-
-  const definition = extractDefinition(module, 260);
-  return truncate(definition || module.title, 220);
-};
-
 const shortTitle = (module: ObgynCorpusModule): string => splitTitle(module.title);
 
 const buildFollowUps = (module: ObgynCorpusModule): string[] => {
@@ -1094,11 +1354,138 @@ const buildFollowUps = (module: ObgynCorpusModule): string[] => {
   ];
 };
 
+const BROAD_SPECIFIC_MARKER_RE =
+  /\b(?:dose|dosage|regimen|why|which|when|compare|comparison|versus|vs|difference|criteria|management|treat|protocol|trap|correct|wrong|positive|negative|timing|threshold|cutoff|cut-off|indication|contraindication|complication|antidote|toxicity|monitoring|next step|first[-\s]?line|mechanism|pathophysiology|causes?|features?|diagnos\w*|investigat\w*|staging|classification|components?)\b/i;
+
+const isBroadModuleQuery = (query: string): boolean => {
+  const trimmed = query.trim();
+  if (!trimmed) return true;
+  if (BROAD_SPECIFIC_MARKER_RE.test(trimmed)) return false;
+  const words = normalise(trimmed).split(' ').filter(Boolean);
+  if (/^(?:explain|describe|discuss|overview|tell me about|what is|what are|define)\b/i.test(trimmed)) {
+    return words.length <= 9;
+  }
+  return words.length <= 6 && !trimmed.includes('?');
+};
+
+/**
+ * Picks a pearl only when it is topically relevant to the query and not
+ * already repeated in the answer body (the UI shows it as a banner).
+ * Broad overview queries may keep the module's headline pearl; specific
+ * questions get a relevant excerpt or an empty string — never a generic
+ * first-listed pearl about a different subtopic.
+ */
+const pickRelevantPearl = (
+  module: ObgynCorpusModule,
+  query: string,
+  answerBody: string,
+  broad: boolean,
+): string => {
+  const trapItems = extractTrapItems(module);
+  const candidates = [
+    ...trapItems.filter((item) => !item.trap).map((item) => truncate(item.text, 240)),
+    ...selectModuleExcerpts({ module, score: 0, matchedAliases: [] }, query, 12).map((excerpt) => excerpt.text),
+  ];
+  const tokens = queryContentTokens(query);
+  for (const candidate of candidates) {
+    if (candidate.length < 30) continue;
+    if (/^(?:full topic|source:|module \d)/i.test(candidate)) continue;
+    if (
+      /manag|treat|protocol|regimen/i.test(query) &&
+      !/manag|treat|deliver|surveillance|first[-‑]?line|admission|outpatient|prophylax|antiretroviral|dose|mg\b/i.test(candidate)
+    ) {
+      continue;
+    }
+    if (tokenOverlapRatio(candidate, answerBody) > 0.85) continue;
+    if (answerBody.toLowerCase().includes(candidate.slice(0, 60).toLowerCase())) continue;
+    if (broad) return candidate;
+    const candidateTokens = new Set(tokenise(candidate, CONTENT_STOPWORDS).map(stem));
+    const matched = tokens.filter((token) => candidateTokens.has(token));
+    if (matched.length >= 2 || matched.some((token) => /\d/.test(token)) || (tokens.length <= 1 && matched.length === 1)) return candidate;
+  }
+  return '';
+};
+
 const composeAskAnswer = (module: ObgynCorpusModule, track: ObgynTrack, query: string): ModuleAnswerDraft => {
+  const broad = isBroadModuleQuery(query);
+  const trapItems = extractTrapItems(module);
+  const match: ObgynModuleMatch = { module, score: 0, matchedAliases: [] };
+
+  /* Topic + intent only ("management of OHSS", "HIV in pregnancy
+     management"): direct principle first, then the focused intent section
+     groups — not a definition dump, and not random excerpts either. */
+  const titleTokens = new Set(tokenise(module.title, CONTENT_STOPWORDS).map(stem));
+  const aliasTokens = new Set(
+    (MODULE_ALIASES[module.num]?.aliases ?? []).flatMap((alias) => tokenise(alias, CONTENT_STOPWORDS).map(stem)),
+  );
+  const specificTokens = queryContentTokens(query).filter(
+    (token) => !titleTokens.has(token) && !aliasTokens.has(token),
+  );
+  if (!broad && specificTokens.length === 0) {
+    const coreFull = buildCoreContent(module, query, track);
+    const corePrinciple = splitSentences(stripMarkdownNoise(coreFull))[0] ?? '';
+    const directCandidates = [
+      ...(/\bmanagement is\b|\bstratified by\b|\bgeneral principles\b/i.test(corePrinciple) ? [corePrinciple] : []),
+      ...selectModuleExcerpts(match, query, 4).map((excerpt) => excerpt.text),
+      corePrinciple,
+      splitSentences(stripMarkdownNoise(extractDefinition(module, 400)))[0] ?? '',
+    ];
+    const direct =
+      directCandidates.find((candidate) => candidate.length >= 70 && /[.!?]$/.test(candidate)) ??
+      directCandidates.find((candidate) => candidate.length > 0) ??
+      `**${shortTitle(module)}**`;
+    const core = coreFull.includes(direct) ? coreFull.replace(direct, '').replace(/\n{3,}/g, '\n\n').trim() : coreFull;
+    const namedDirect = direct.toLowerCase().includes(shortTitle(module).toLowerCase().slice(0, 18))
+      ? direct
+      : `**${shortTitle(module)}:** ${direct}`;
+    const traps = selectModuleTrapItems(match, query, track === 'UG' ? 2 : 3);
+    const trapText = traps.length > 0
+      ? traps.map((trap) => `- ${trap}`).join('\n')
+      : trapItems.slice(0, track === 'UG' ? 2 : 3).map((item) => `- ${item.trap ? '**Trap to avoid:** ' : ''}${truncate(item.text, 220)}`).join('\n');
+    const answer = [namedDirect, core ? `## Key points\n\n${core}` : '', trapText ? `## Exam trap\n\n${trapText}` : '']
+      .filter((part) => part.length > 0)
+      .join('\n\n');
+    return {
+      answer,
+      highYieldPearl: pickRelevantPearl(module, query, answer, false),
+      followUpQuestions: buildFollowUps(module),
+      sourceTag: `Grounded in Module ${module.num}: ${shortTitle(module)} • ${track} framing`,
+      references: deriveModuleReferences(module),
+    };
+  }
+
+  if (!broad) {
+    const excerpts = selectModuleExcerpts(match, query, track === 'UG' ? 6 : 9);
+    if (excerpts.length > 0) {
+      const [direct, ...rest] = excerpts;
+      const traps = selectModuleTrapItems(match, query, track === 'UG' ? 2 : 3).filter(
+        (trap) => !excerpts.some((excerpt) => tokenOverlapRatio(trap, excerpt.text) > 0.78),
+      );
+      const parts = [direct.text];
+      if (rest.length > 0) {
+        parts.push(`## Key points\n\n${rest.map((excerpt) => `- ${excerpt.text}`).join('\n')}`);
+      }
+      if (traps.length > 0) {
+        parts.push(`## Exam trap\n\n${traps.map((trap) => `- ${trap}`).join('\n')}`);
+      }
+      const answer = parts.join('\n\n');
+      return {
+        answer,
+        highYieldPearl: pickRelevantPearl(module, query, answer, false),
+        followUpQuestions: buildFollowUps(module),
+        sourceTag: `Grounded in Module ${module.num}: ${shortTitle(module)} • ${track} framing`,
+        references: deriveModuleReferences(module),
+      };
+    }
+  }
+
+  /* Broad overview: definition first, then the structured core content. */
   const definition = extractDefinition(module, track === 'UG' ? 450 : 750);
   const core = buildCoreContent(module, query, track);
-  const trapItems = extractTrapItems(module);
-  const pearl = pickPearl(module, trapItems);
+  const directLine = definition ? splitSentences(stripMarkdownNoise(definition))[0] ?? '' : '';
+  const overview = directLine && definition.includes(directLine)
+    ? definition.replace(directLine, '').trim()
+    : definition;
   const trapText =
     trapItems.length > 0
       ? trapItems
@@ -1107,19 +1494,18 @@ const composeAskAnswer = (module: ObgynCorpusModule, track: ObgynTrack, query: s
           .join('\n')
       : `- Focus on the exact thresholds and first-line steps above — they are the highest-yield facts in this module.`;
 
-  const overviewParts = [definition].filter((part) => part.length > 0);
-  const body = [
-    '🧠 **Core Clinical Concept / Summary**',
-    `**${shortTitle(module)} — grounded in Module ${module.num}**`,
-    ...(overviewParts.length > 0 ? [`**Definition / overview**\n${overviewParts[0]}`] : []),
-    core,
+  const answer = [
+    directLine || `**${shortTitle(module)}**`,
+    overview ? `## Overview\n\n${overview}` : '',
+    core ? `## Key points\n\n${core}` : '',
+    `## Exam trap\n\n${trapText}`,
   ]
     .filter((part) => part.length > 0)
     .join('\n\n');
 
   return {
-    answer: `🎯 **High-Yield Exam Pearl:** ${pearl}\n\n${body}\n\n⚡ **Rapid Recall & Exam Trap**\n\n${trapText}`,
-    highYieldPearl: pearl,
+    answer,
+    highYieldPearl: pickRelevantPearl(module, query, answer, true),
     followUpQuestions: buildFollowUps(module),
     sourceTag: `Grounded in Module ${module.num}: ${shortTitle(module)} • ${track} framing`,
     references: deriveModuleReferences(module),
@@ -1164,18 +1550,16 @@ const buildModuleFlashcards = (module: ObgynCorpusModule, track: ObgynTrack): Mo
   const traps = extractTrapItems(module).slice(0, 2);
 
   return {
-    answer: `🧠 **Core Clinical Concept / Summary**
-
-**Rapid Deck · ${shortTitle(module)} (${track})** — cover the reveal column, answer aloud, then check.
+    answer: `**Rapid Deck · ${shortTitle(module)} (${track})** — cover the reveal column, answer aloud, then check.
 
 | # | Rapid-fire question | Reveal |
 | --- | --- | --- |
 ${table}
 
-⚡ **Rapid Recall & Exam Trap**
+## Exam trap
 
 ${traps.length > 0 ? traps.map((item) => `- ${item.trap ? '**Trap to avoid:** ' : ''}${truncate(item.text, 220)}`).join('\n') : '- Recall the key numbers and first-line steps before re-reading the module.'}`,
-    highYieldPearl: pickPearl(module, traps),
+    highYieldPearl: pickRelevantPearl(module, shortTitle(module), table, true),
     followUpQuestions: buildFollowUps(module),
     sourceTag: `Grounded in Module ${module.num}: ${shortTitle(module)} • ${track} framing`,
     references: deriveModuleReferences(module),
@@ -1198,19 +1582,27 @@ export const buildModuleEvidenceMarkdown = (
   query = '',
 ): string => {
   const { module } = match;
-  const definition = extractDefinition(module, track === 'UG' ? 600 : 900);
-  const core = buildCoreContent(module, query, track);
-  const traps = extractTrapItems(module)
-    .slice(0, 4)
-    .map((item) => `- ${item.trap ? 'Trap to avoid: ' : ''}${truncate(item.text, 260)}`)
+  const broad = isBroadModuleQuery(query);
+  const excerpts = broad ? [] : selectModuleExcerpts(match, query, track === 'UG' ? 8 : 12);
+  const definition = broad ? extractDefinition(module, track === 'UG' ? 600 : 900) : '';
+  const core = broad || excerpts.length === 0 ? buildCoreContent(module, query, track) : '';
+  const relevantTraps = selectModuleTrapItems(match, query, 4);
+  const traps = (relevantTraps.length > 0
+    ? relevantTraps
+    : extractTrapItems(module).slice(0, 4).map((item) => truncate(item.text, 260))
+  )
+    .map((trap) => `- ${trap}`)
     .join('\n');
   const refs = deriveModuleReferences(module);
 
   return [
     `MODULE SOURCE (highest authority): Conceptual OBGYN Module ${module.num} — ${module.title}`,
     module.sourceTag ? `ORIGINAL SOURCE TAG: ${module.sourceTag}` : 'ORIGINAL SOURCE TAG: finalized course module',
-    `DEFINITION / OVERVIEW:\n${definition}`,
-    `CLINICAL CONTENT (reuse these exact facts, doses, thresholds and steps):\n${core}`,
+    excerpts.length > 0
+      ? `RELEVANT MODULE EXCERPTS (answer from these first; reuse exact facts, doses and thresholds):\n${excerpts.map((excerpt) => `- ${excerpt.text}`).join('\n')}`
+      : '',
+    definition ? `DEFINITION / OVERVIEW:\n${definition}` : '',
+    core ? `CLINICAL CONTENT (reuse these exact facts, doses, thresholds and steps):\n${core}` : '',
     traps ? `EXAM TRAPS:\n${traps}` : '',
     `ADMISSIBLE REFERENCES FOR THIS MODULE:\n${refs.map((ref) => `- ${ref}`).join('\n')}`,
     `Track: ${track}. Do not add facts that are absent from this evidence block unless they come from an approved named source.`,

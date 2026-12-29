@@ -81,7 +81,8 @@ describe('curated clinical vault accuracy', () => {
     expect(result.answer.toLowerCase()).toContain('letrozole');
     expect(result.answer).toMatch(/2\.5\s*[-–—]\s*5\s*mg|2\.5 mg|5 mg/i);
     expect(result.answer).not.toMatch(/Structure .*the examiner/i);
-    expect(result.answer).toContain('🧠 **Core Clinical Concept / Summary**');
+    expect(result.answer).not.toMatch(/[🎯🧠⚡🧬]/);
+    expect(result.answer.toLowerCase()).toContain('letrozole');
   });
 
   it('uses the full FIGO 2023 endometrial staging subcategories', async () => {
@@ -242,7 +243,7 @@ describe('every finalized module is grounded across all 40 modules', () => {
       /* Module 25 also has a dedicated curated shoulder-dystocia topic. */
       if (expected !== '25') expect(result.sourceTag, query).toMatch(new RegExp(`Module ${expected}`));
       expect(result.answer.length, query).toBeGreaterThan(600);
-      expect(result.answer, query).toContain('🧠 **Core Clinical Concept / Summary**');
+      expect(result.answer, query).not.toMatch(/[🎯🧠⚡🧬]/);
       expect(result.answer, query).not.toMatch(/Structure .*the examiner/i);
       expect(result.references.length, query).toBeGreaterThan(0);
     }

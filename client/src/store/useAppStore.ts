@@ -1,12 +1,16 @@
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import type { TrackId } from '@/types/tracks';
+import type { McqContext } from '@/lib/mcqContext';
 
 export type ThemeMode = 'light' | 'dark';
 
 export interface AiStudioPrefill {
+  /** Concise human prompt shown in the composer/transcript. */
   query: string;
   track: TrackId;
+  /** Structured MCQ hand-off context, when the prefill came from a drill. */
+  mcqContext?: McqContext | null;
   /** Bumped on every hand-off so repeat clicks re-focus the composer. */
   nonce: number;
 }
@@ -25,7 +29,7 @@ export interface AppState {
   toggleTheme: () => void;
   setSpotlightTrack: (track: TrackId | null) => void;
   setCommandOpen: (open: boolean) => void;
-  prefillAiStudio: (query: string, track: TrackId) => void;
+  prefillAiStudio: (query: string, track: TrackId, mcqContext?: McqContext | null) => void;
   consumeAiPrefill: () => void;
 }
 
@@ -48,11 +52,11 @@ export const useAppStore = create<AppState>()(
       setSpotlightTrack: (track) =>
         set((state) => ({ spotlightTrack: track, spotlightNonce: state.spotlightNonce + 1 })),
       setCommandOpen: (open) => set({ commandOpen: open }),
-      prefillAiStudio: (query, track) =>
+      prefillAiStudio: (query, track, mcqContext) =>
         set((state) => ({
           spotlightTrack: track,
           spotlightNonce: state.spotlightNonce + 1,
-          aiPrefill: { query, track, nonce: state.spotlightNonce + 1 },
+          aiPrefill: { query, track, mcqContext: mcqContext ?? null, nonce: state.spotlightNonce + 1 },
         })),
       consumeAiPrefill: () => set({ aiPrefill: null }),
     }),

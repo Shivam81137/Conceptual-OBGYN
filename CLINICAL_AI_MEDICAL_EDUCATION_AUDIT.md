@@ -111,3 +111,19 @@ Capability status summary: general medical Q&A — implemented, live quality **n
 ## Deployment readiness
 
 Ready to deploy behind existing Vercel (client) + Render (API) setup once `GEMINI_API_KEY` and/or `GROQ_API_KEY` are set on Render and the commit is pushed (this work is uncommitted on top of `cc475cb`, itself 1 commit ahead of `origin/main`). No new dependencies, no schema migration, request/response changes are backward-compatible (new fields optional). Recommended pre-deploy manual checks: UG cardiac-cycle question, PG MgSO4/FIGO questions, MCQ tab, PDF upload summary, follow-up "explain simpler", dark mode + mobile landing layout.
+
+## Premium minimal UI + question-intent answering pass (2026-12-29)
+
+Trigger: user screenshot of "Ask AI Why" on a TORCH MCQ ("positive amniotic-fluid TORCH PCR... I chose 'It confirms fetal infection but not necessarily fetal disease severity'. Explain why... unpack the trap") returning an irrelevant IgM pearl + generic Module 01 definition dump. Reproduced via API probe before the fix (curated/module, IgM pearl, emoji headings, definition/overview first).
+
+Root cause: module-grounded composer ignored question specificity (always definition/overview first, first rapid-recall item as pearl); no MCQ-explanation intent; McqRail hand-off was plain text without options/chosen/correct indices.
+
+Changes:
+- Structured `mcqContext` contract end-to-end (McqRail → aiPrefill → card → API JSON/multipart → server validation/sanitisation): stem, all options, chosen/correct indices, module id/title, drill explanation. Plain-text MCQ-explanation prompts also detected.
+- MCQ-explanation answers: verdict first, why correct option is right (source-grounded excerpts), per-option trap analysis for provided options (explicit no-invention note when options not provided), one-line takeaway, empty pearl.
+- Specific questions: direct answer first, keyword-relevant excerpt selection instead of module overview dump; broad overviews unchanged. Pearl only when topically relevant, never duplicated in body; generic fallback pearl removed. Emoji headings removed from curated/fallback templates, live instructions, and client markdown rendering.
+- UI: meta pills → one quiet line; pearl banner → slim brass-rule note; lighter user bubble; unboxed assistant answers with hairline dividers; refined header/composer/tabs/segmented UG-PG; quiet actions/loading; aria-live, focus rings, reduced motion, dark mode, mobile containment retained. Evidence & references section NOT re-added (user removed it earlier).
+
+Probe after fix (exact screenshot prompt): "**Verdict: you chose correctly.** The correct option is 'It confirms fetal infection but not necessarily fetal disease severity'. ## Why the correct option is right - Interpretation: a positive PCR confirms fetal infection (but not necessarily fetal disease); a negative PCR does not exclude infection..." pearl empty, grounding module. Structured mcqContext probe with wrong choice: verdict incorrect + grounded trap analysis for options B/C/D. Controls: heyy general; MgSO4 vault opens with Pritchard/Zuspan regimen table + relevant toxicity pearl; cardiac cycle/nephritic honestly uncovered, emoji-free, empty pearl.
+
+Verification: typecheck pass; 342/342 tests (24 files, incl. 25 new answering tests + client contract tests); build pass, index chunk 1,617.76 kB, precache 150 entries; dev landing/PG/API 200. Limitations unchanged: no live provider keys here (live behaviour mock-tested), no screenshot verification in this environment, excerpt selection heuristic, multi-miss review hand-off remains plain text.

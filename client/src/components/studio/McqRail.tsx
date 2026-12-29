@@ -3,6 +3,7 @@ import { ArrowUpRight, Check, RotateCcw, Target, X } from 'lucide-react';
 import { navigate } from '@/lib/router';
 import { useAppStore } from '@/store/useAppStore';
 import { useStudioStore } from '@/store/useStudioStore';
+import { buildMcqAskPrefill } from '@/lib/mcqContext';
 import { cn } from '@/lib/utils';
 import { studioModuleKey } from '@/data/studio';
 import { useEditor } from '@/components/studio/editor/EditorContext';
@@ -43,9 +44,18 @@ export function McqRail({ module, theme, variant = 'rail' }: McqRailProps): JSX.
   const allAnswered = answered.length === module.mcqs.length;
 
   const askWhy = (mcq: StudioMcq, selectedIndex: number | undefined): void => {
-    const chosen = selectedIndex !== undefined ? mcq.options[selectedIndex] : null;
-    const prompt = `${module.title}: ${mcq.stem}${chosen ? ` I chose “${chosen}”.` : ''} Explain why “${mcq.options[mcq.answerIndex]}” is correct and unpack the trap in the other options.`;
-    prefillAiStudio(prompt, module.track);
+    /* Short human prompt for the transcript; stem, options, chosen/correct
+       indices, module and the drill explanation travel as typed context. */
+    const { query, mcqContext } = buildMcqAskPrefill({
+      stem: mcq.stem,
+      options: mcq.options,
+      chosenIndex: selectedIndex ?? null,
+      correctIndex: mcq.answerIndex,
+      moduleId: module.id,
+      moduleTitle: module.title,
+      explanation: mcq.explanation,
+    });
+    prefillAiStudio(query, module.track, mcqContext);
     navigate('/');
   };
 
@@ -206,7 +216,16 @@ export function McqRail({ module, theme, variant = 'rail' }: McqRailProps): JSX.
               <button
                 type="button"
                 onClick={() => {
-                  const missPrompt = `${module.title}. I missed these rapid-drill concepts: ${missed.map((mcq) => mcq.stem).join(' | ')}. Explain the underlying mechanism and the exam trap for each.`;
+                  if (missed.length === 1) {
+                    /* One miss = one typed mcqContext hand-off. */
+                    askWhy(missed[0], mcqAnswers[studioModuleKey(module.id, missed[0].id)]);
+                    return;
+                  }
+                  /* Several misses cannot share one mcqContext — keep the
+                     plain-text review prompt listing each stem. */
+                  const missPrompt = `${module.title}. I missed these rapid-drill concepts:\n${missed
+                    .map((mcq, index) => `${index + 1}. ${mcq.stem}`)
+                    .join('\n')}\nExplain the underlying mechanism and the exam trap for each.`;
                   prefillAiStudio(missPrompt, module.track);
                   navigate('/');
                 }}

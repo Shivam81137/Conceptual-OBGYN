@@ -1,13 +1,19 @@
 import { z } from 'zod';
 import { apiRequest } from '@/api/client';
 import { apiEnvelopeSchema } from '@/types/tracks';
+import { normalizeMcqContext, type McqContext } from '@/lib/mcqContext';
+
+export { buildMcqAskPrefill, normalizeMcqContext, type McqContext } from '@/lib/mcqContext';
 
 /**
  * Client contract for POST /api/v1/ai/obgyn-assist.
  *
- * Request:  { prompt, mode, track, subject?, history? } as JSON, or the same
- *           fields as multipart FormData when a document is attached
- *           (history travels as a JSON string in multipart).
+ * Request:  { prompt, mode, track, subject?, history?, mcqContext? } as JSON,
+ *           or the same fields as multipart FormData when a document is
+ *           attached (history and mcqContext travel as JSON strings there).
+ *           mcqContext is the structured hand-off from a studio MCQ
+ *           (“Ask AI Why”): the visible prompt stays short and human while
+ *           the stem, options and chosen/correct indices travel typed.
  * Response: { answer, highYieldPearl, followUpQuestions, sourceTag,
  *             references, meta } — meta carries provenance (engine, model,
  *             track, mode, document, duration, subject, grounding,
@@ -120,6 +126,8 @@ export interface ObgynAssistInput {
   subject?: string;
   /** Prior conversation turns; truncated again here before sending. */
   history?: readonly ObgynAssistHistoryTurn[];
+  /** Structured MCQ hand-off context; omitted when absent or unusable. */
+  mcqContext?: McqContext | null;
   /** PDF or .txt only — images are not OCR'd and never leave the browser. */
   file?: File | null;
   signal?: AbortSignal;
@@ -128,24 +136,28 @@ export interface ObgynAssistInput {
 /** JSON request body for POST /ai/obgyn-assist (exported for tests). */
 export function buildObgynAssistBody(input: ObgynAssistInput): Record<string, unknown> {
   const history = truncateHistoryForRequest(input.history ?? []);
+  const mcqContext = normalizeMcqContext(input.mcqContext);
   return {
     prompt: input.prompt,
     mode: input.mode,
     track: input.track,
     ...(input.subject ? { subject: input.subject } : {}),
     ...(history.length > 0 ? { history } : {}),
+    ...(mcqContext ? { mcqContext } : {}),
   };
 }
 
 /** Multipart request body for POST /ai/obgyn-assist (exported for tests). */
 export function buildObgynAssistFormData(input: ObgynAssistInput & { file: File }): FormData {
   const history = truncateHistoryForRequest(input.history ?? []);
+  const mcqContext = normalizeMcqContext(input.mcqContext);
   const form = new FormData();
   form.append('prompt', input.prompt);
   form.append('mode', input.mode);
   form.append('track', input.track);
   if (input.subject) form.append('subject', input.subject);
   if (history.length > 0) form.append('history', JSON.stringify(history));
+  if (mcqContext) form.append('mcqContext', JSON.stringify(mcqContext));
   form.append('file', input.file, input.file.name);
   return form;
 }

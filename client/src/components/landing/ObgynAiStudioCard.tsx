@@ -7,14 +7,12 @@ import {
   ArrowUpRight,
   Bookmark,
   BookmarkCheck,
-  BookOpen,
   Check,
   ChevronDown,
   Copy,
   CornerDownLeft,
   FileText,
   FileUp,
-  GraduationCap,
   ListChecks,
   Loader2,
   MessageCircle,
@@ -22,7 +20,6 @@ import {
   Plus,
   RotateCcw,
   ShieldCheck,
-  Sparkles,
   Square,
   Stethoscope,
   WifiOff,
@@ -42,6 +39,7 @@ import {
   type ObgynAssistPayload,
 } from '@/api/obgynAssist';
 import { StudioMarkdown } from '@/components/landing/StudioMarkdown';
+import type { McqContext } from '@/lib/mcqContext';
 import {
   resolveStudioAnswer,
   STUDIO_STARTER_PROMPTS,
@@ -158,6 +156,8 @@ type StudioResult =
 interface ConversationTurn {
   id: number;
   request: StudioQuery;
+  /** Structured MCQ context sent with this turn (kept for Retry/history). */
+  mcqContext: McqContext | null;
   /** Document sent with this turn, kept only so Retry can resend it. */
   file: File | null;
   /** Null while the answer is being prepared. */
@@ -298,11 +298,18 @@ const stripRepeatedPearl = (markdown: string): string => {
   return markdown.slice(match.index).trimStart();
 };
 
-const apiPayloadToPlainText = (request: StudioQuery, payload: ObgynAssistPayload): string => {
+const apiPayloadToPlainText = (request: StudioQuery, payload: ObgynAssistPayload, mcqContext?: McqContext | null): string => {
   const lines: string[] = [
     `Clinical AI Studio · ${payload.meta.subject ? `${payload.meta.subject} · ` : ''}${trackDepthLabel(payload.meta.track)} · ${modeLabelFor(request.mode)}`,
   ];
   if (request.query) lines.push(`Q: ${request.query}`);
+  if (mcqContext) {
+    mcqContext.options.forEach((option, index) => {
+      const marker =
+        index === mcqContext.correctIndex ? ' (correct)' : index === mcqContext.chosenIndex ? ' (your answer)' : '';
+      lines.push(`${String.fromCharCode(65 + index)}. ${option}${marker}`);
+    });
+  }
   if (payload.meta.document) lines.push(`Source: ${payload.meta.document.name}`);
   if (payload.highYieldPearl.trim().length > 0) lines.push('', `High-Yield Pearl: ${payload.highYieldPearl}`);
   lines.push('', stripRepeatedPearl(payload.answer), '');
@@ -342,6 +349,16 @@ const turnAssistantText = (turn: ConversationTurn): string | null => {
   }
 };
 
+/** User-side history text; MCQ turns keep their options for follow-ups. */
+const historyUserText = (turn: ConversationTurn): string => {
+  const prompt = buildApiPrompt(turn.request);
+  if (!turn.mcqContext) return prompt;
+  const options = turn.mcqContext.options
+    .map((option, index) => `${String.fromCharCode(65 + index)}. ${option}`)
+    .join(' · ');
+  return `${prompt}\nOptions: ${options}`;
+};
+
 /** Prior turns → wire history (truncation happens in the API helper). */
 const historyFromTurns = (turns: readonly ConversationTurn[]): ObgynAssistHistoryTurn[] => {
   const history: ObgynAssistHistoryTurn[] = [];
@@ -349,7 +366,7 @@ const historyFromTurns = (turns: readonly ConversationTurn[]): ObgynAssistHistor
     const assistant = turnAssistantText(turn);
     if (assistant === null) continue;
     if (!turn.request.query && !turn.request.attachment) continue;
-    history.push({ role: 'user', content: buildApiPrompt(turn.request) });
+    history.push({ role: 'user', content: historyUserText(turn) });
     history.push({ role: 'assistant', content: assistant });
   }
   return truncateHistoryForRequest(history);
@@ -377,17 +394,12 @@ const pearlOfTurn = (turn: ConversationTurn): { text: string; sourceTag: string 
 /* ------------------------------------------------------- answer rendering */
 
 function BlockTitle({ children }: { children: ReactNode }): JSX.Element {
-  return (
-    <div className="mb-2.5 flex items-center gap-2">
-      <span aria-hidden="true" className="h-1 w-4 shrink-0 rounded-full bg-gradient-to-r from-[#141b34] to-[#b08d4f] dark:from-[#a5b4fc] dark:to-[#d6bc8a]" />
-      <h4 className="text-xs font-semibold tracking-wide text-slate-800 dark:text-slate-100">{children}</h4>
-    </div>
-  );
+  return <h4 className="mb-2 text-[13px] font-semibold tracking-tight text-slate-900 dark:text-slate-50">{children}</h4>;
 }
 
 function AnswerTable({ block }: { block: AnswerTableBlock }): JSX.Element {
   return (
-    <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white dark:border-white/10 dark:bg-white/[0.03]">
+    <div className="overflow-x-auto rounded-xl border border-slate-900/[0.08] dark:border-white/10">
       <table className="w-full min-w-[560px] border-collapse text-left text-[12.5px]">
         <thead>
           <tr className="border-b border-slate-200 dark:border-white/10">
@@ -430,7 +442,7 @@ function AnswerFlashcards({ block }: { block: AnswerFlashcardsBlock }): JSX.Elem
       {block.items.map((card, index) => (
         <div
           key={card.q}
-          className="rounded-xl border border-slate-200 bg-white p-3 shadow-sm dark:border-white/10 dark:bg-white/[0.05]"
+          className="rounded-xl border border-slate-900/[0.08] p-3.5 dark:border-white/10 dark:bg-white/[0.03]"
         >
           <div className="flex items-start gap-2">
             <span className="mt-0.5 grid h-5 min-w-[26px] shrink-0 place-items-center rounded-md bg-[#141b34] px-1 font-mono text-[9px] font-bold text-[#f8f7f2] dark:bg-[#2e3a63]">
@@ -458,7 +470,7 @@ function AnswerBlockView({ block }: { block: AnswerBlock }): JSX.Element {
           <BlockTitle>{block.title}</BlockTitle>
           <ul className="space-y-2">
             {block.items.map((item) => (
-              <li key={item} className="flex gap-2.5 text-[13px] leading-relaxed text-slate-700 dark:text-slate-300">
+              <li key={item} className="flex gap-2.5 text-[13.5px] leading-[1.7] text-slate-700 dark:text-slate-200">
                 <span aria-hidden="true" className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#b08d4f]" />
                 <span>{item}</span>
               </li>
@@ -472,7 +484,7 @@ function AnswerBlockView({ block }: { block: AnswerBlock }): JSX.Element {
           <BlockTitle>{block.title}</BlockTitle>
           <ol className="space-y-2.5">
             {block.items.map((item, index) => (
-              <li key={item} className="flex gap-2.5 text-[13px] leading-relaxed text-slate-700 dark:text-slate-300">
+              <li key={item} className="flex gap-2.5 text-[13.5px] leading-[1.7] text-slate-700 dark:text-slate-200">
                 <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#141b34] font-mono text-[10px] font-bold text-[#f8f7f2] dark:bg-[#2e3a63]">
                   {index + 1}
                 </span>
@@ -519,24 +531,31 @@ function ThinkingPanel({ onStop }: { onStop: () => void }): JSX.Element {
   const stage = [...THINKING_STAGES].reverse().find((entry) => elapsed >= entry.afterSeconds) ?? THINKING_STAGES[0];
 
   return (
-    <div className="flex flex-wrap items-center gap-3 py-1.5">
-      <div role="status" aria-live="polite" className="flex min-w-0 items-center gap-2.5">
-        <Loader2 className="h-4 w-4 shrink-0 animate-spin text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
-        <p className="text-[12.5px] font-medium text-slate-700 dark:text-slate-200">
-          {stage.text} <span className="tabular-nums text-slate-500 dark:text-slate-400">({elapsed}s)</span>
-        </p>
+    <div className="py-1">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+        <div role="status" aria-live="polite" className="flex min-w-0 items-center gap-2">
+          <Loader2 className="h-3.5 w-3.5 shrink-0 animate-spin text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
+          <p className="text-[12.5px] text-slate-600 dark:text-slate-300">
+            {stage.text} <span className="tabular-nums text-slate-500 dark:text-slate-400">({elapsed}s)</span>
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={onStop}
+          className={cn(
+            'inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-2.5 text-[12px] font-medium text-slate-600 transition-colors hover:text-slate-900 dark:text-slate-300 dark:hover:text-white',
+            FOCUS_RING,
+          )}
+        >
+          <Square className="h-3 w-3" strokeWidth={2.2} aria-hidden="true" />
+          Stop
+        </button>
       </div>
-      <button
-        type="button"
-        onClick={onStop}
-        className={cn(
-          'ai-chip inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[12px] font-semibold transition-colors',
-          FOCUS_RING,
-        )}
-      >
-        <Square className="h-3 w-3" strokeWidth={2.2} aria-hidden="true" />
-        Stop
-      </button>
+      {/* Quiet skeleton — the answer is not streaming, this only marks space. */}
+      <div aria-hidden="true" className="mt-2 space-y-2">
+        <div className="h-2.5 w-11/12 animate-pulse rounded-full bg-slate-900/[0.06] dark:bg-white/[0.07]" />
+        <div className="h-2.5 w-3/5 animate-pulse rounded-full bg-slate-900/[0.06] dark:bg-white/[0.07]" />
+      </div>
     </div>
   );
 }
@@ -556,20 +575,15 @@ function renderInlineBold(text: string): ReactNode[] {
   );
 }
 
-function PearlBanner({ text, label = 'High-Yield Exam Pearl' }: { text: string; label?: string }): JSX.Element {
+function PearlBanner({ text, label = 'Exam pearl' }: { text: string; label?: string }): JSX.Element {
   return (
-    <div role="note" className="ai-pearl relative mt-3.5 overflow-hidden rounded-2xl px-3.5 py-3 sm:px-4">
-      <div className="flex items-start gap-3">
-        <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={1.9} aria-hidden="true" />
-        <div className="min-w-0">
-          <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8a6d35] dark:text-[#d6bc8a]">
-            {label}
-          </p>
-          <p className="mt-1 text-[13.5px] font-medium leading-relaxed text-slate-800 sm:text-[13px] dark:text-slate-100">
-            {renderInlineBold(text)}
-          </p>
-        </div>
-      </div>
+    <div role="note" className="ai-pearl mt-4 py-0.5 pl-3.5 pr-1">
+      <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8a6d35] dark:text-[#d6bc8a]">
+        {label}
+      </p>
+      <p className="mt-1 text-[13px] leading-relaxed text-slate-800 dark:text-slate-100">
+        {renderInlineBold(text)}
+      </p>
     </div>
   );
 }
@@ -583,9 +597,9 @@ function FollowUpChips({
 }): JSX.Element | null {
   if (questions.length === 0) return null;
   return (
-    <div className="mt-4 border-t border-dashed border-slate-200 pt-3 dark:border-white/10">
-      <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
-        Keep exploring
+    <div className="mt-5">
+      <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
+        Follow up
       </span>
       <div className="mt-2 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
         {questions.map((question) => (
@@ -624,9 +638,8 @@ function FallbackBanner({
   return (
     <div
       role="note"
-      className="mt-3.5 flex flex-wrap items-center gap-x-3 gap-y-2 rounded-xl border border-amber-600/35 bg-amber-50 px-3.5 py-2.5 dark:border-amber-300/25 dark:bg-amber-400/10"
+      className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 border-l-2 border-amber-500/70 py-0.5 pl-3.5 pr-1 dark:border-amber-300/50"
     >
-      <AlertTriangle className="h-4 w-4 shrink-0 text-amber-700 dark:text-amber-300" strokeWidth={2} aria-hidden="true" />
       <p className="min-w-0 flex-1 text-[12.5px] font-medium leading-relaxed text-amber-900 dark:text-amber-100">
         {headline}
         {detail ? <span className="block text-[11.5px] font-normal text-amber-800 dark:text-amber-200">{detail}</span> : null}
@@ -636,7 +649,7 @@ function FallbackBanner({
           type="button"
           onClick={onRetry}
           className={cn(
-            'inline-flex min-h-[40px] shrink-0 touch-manipulation items-center gap-1.5 rounded-full border border-amber-700/40 bg-white px-3.5 text-[12px] font-semibold text-amber-900 transition-colors hover:bg-amber-100 dark:bg-transparent dark:text-amber-100 dark:hover:bg-amber-400/15',
+            'inline-flex min-h-[40px] shrink-0 touch-manipulation items-center gap-1.5 rounded-full px-2.5 text-[12px] font-semibold text-amber-900 underline decoration-amber-600/50 underline-offset-4 transition-colors hover:decoration-amber-700 dark:text-amber-100',
             FOCUS_RING,
           )}
         >
@@ -648,8 +661,8 @@ function FallbackBanner({
   );
 }
 
-const CHIP_CLASS =
-  'inline-flex items-center gap-1.5 rounded-full border border-slate-300/80 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-600 dark:border-white/15 dark:bg-white/[0.05] dark:text-slate-300';
+const QUIET_ACTION_CLASS =
+  'inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-2.5 text-[12px] font-medium text-slate-600 transition-colors hover:text-slate-900 dark:text-slate-300 dark:hover:text-white';
 
 interface TurnPanelProps {
   turn: ConversationTurn;
@@ -685,28 +698,42 @@ function TurnPanel({
   const pearl = pearlOfTurn(turn);
 
   return (
-    <div className="space-y-2.5">
-      {/* User bubble */}
+    <div className="space-y-3">
+      {/* User bubble — soft tint, never a heavy block */}
       {userText ? (
         <div className="flex justify-end">
-          <div className="ai-user-bubble max-w-[88%] rounded-2xl rounded-br-md px-3.5 py-2.5 sm:max-w-[78%]">
+          <div className="ai-user-bubble max-w-[88%] rounded-2xl rounded-br-md px-3.5 py-2.5 sm:max-w-[72%]">
             <p className="whitespace-pre-wrap break-words text-[13px] leading-relaxed">{userText}</p>
-            <p className="mt-1 text-[10.5px] font-medium uppercase tracking-[0.08em] opacity-70">
-              {modeLabelFor(request.mode)} · {trackDepthLabel(request.track)}
-              {request.attachment && request.query ? ` · ${request.attachment.name}` : ''}
-            </p>
+            {turn.mcqContext ? (
+              <ul aria-label="MCQ options" className="mt-2 space-y-1 border-t border-slate-900/[0.07] pt-2 dark:border-white/10">
+                {turn.mcqContext.options.map((option, index) => {
+                  const isCorrect = index === turn.mcqContext?.correctIndex;
+                  const isChosen = index === turn.mcqContext?.chosenIndex;
+                  return (
+                    <li key={index} className="flex items-start gap-1.5 text-[12px] leading-snug">
+                      <span aria-hidden="true" className="font-semibold text-slate-500 dark:text-slate-400">
+                        {String.fromCharCode(65 + index)}.
+                      </span>
+                      <span className={cn('min-w-0 break-words', isCorrect ? 'font-semibold' : 'text-slate-600 dark:text-slate-300')}>
+                        {option}
+                        {isCorrect ? <span className="font-medium text-emerald-700 dark:text-emerald-300"> · correct</span> : null}
+                        {isChosen && !isCorrect ? <span className="font-medium text-rose-700 dark:text-rose-300"> · your answer</span> : null}
+                        {isChosen && isCorrect ? <span className="font-medium text-emerald-700 dark:text-emerald-300"> · your answer</span> : null}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            ) : null}
+            {request.attachment && request.query ? (
+              <p className="mt-1.5 truncate text-[11px] text-slate-500 dark:text-slate-400">{request.attachment.name}</p>
+            ) : null}
           </div>
         </div>
       ) : null}
 
-      {/* Assistant panel */}
-      <div
-        aria-live={isLatest ? 'polite' : undefined}
-        className={cn(
-          'rounded-2xl border bg-white p-3.5 sm:p-4 dark:bg-white/[0.03]',
-          isLatest ? 'border-slate-300/90 shadow-sm dark:border-white/15' : 'border-slate-200 dark:border-white/10',
-        )}
-      >
+      {/* Assistant answer — unboxed, typography carries it */}
+      <div aria-live={isLatest ? 'polite' : undefined} className="min-w-0 px-0.5">
         {result === null ? (
           <ThinkingPanel onStop={onStop} />
         ) : result.source === 'error' ? (
@@ -731,37 +758,35 @@ function TurnPanel({
           </div>
         ) : (
           <>
-            {/* Meta chips: subject + depth + grounding */}
-            <div className="flex flex-wrap items-center gap-1.5">
-              {result.source === 'api' && result.payload.meta.subject ? (
-                <span className={cn(CHIP_CLASS, 'border-[#b08d4f]/50 bg-[#fdf9ef] font-semibold text-[#8a6d35] dark:bg-[#b08d4f]/10 dark:text-[#d6bc8a]')}>
-                  {result.payload.meta.subject}
-                </span>
-              ) : null}
-              <span className={CHIP_CLASS}>
-                {request.track === 'NEET_UG' ? (
-                  <GraduationCap className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
-                ) : (
-                  <Stethoscope className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
-                )}
+            {/* Meta — one quiet line, not a row of pills */}
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+              <p className="min-w-0 text-[11px] leading-relaxed text-slate-600 dark:text-slate-400">
+                {result.source === 'api' && result.payload.meta.subject ? (
+                  <>
+                    <span className="font-semibold text-[#8a6d35] dark:text-[#d6bc8a]">{result.payload.meta.subject}</span>
+                    <span aria-hidden="true"> · </span>
+                  </>
+                ) : null}
                 {trackDepthLabel(result.source === 'api' ? result.payload.meta.track : request.track)}
-              </span>
-              <span className={CHIP_CLASS}>
+                <span aria-hidden="true"> · </span>
                 {result.source === 'recall'
                   ? 'Saved pearl'
                   : result.source === 'api'
                     ? groundingLabelFor(result.payload)
                     : 'Curated vault (offline)'}
-              </span>
+                {turn.mcqContext?.moduleTitle ? (
+                  <>
+                    <span aria-hidden="true"> · </span>
+                    {turn.mcqContext.moduleTitle}
+                  </>
+                ) : null}
+              </p>
               {!isLatest ? (
                 <button
                   type="button"
                   aria-expanded={expanded}
                   onClick={onToggleExpand}
-                  className={cn(
-                    'ai-chip ml-auto inline-flex min-h-[40px] touch-manipulation items-center gap-1 rounded-full px-3 text-[11.5px] font-semibold transition-colors',
-                    FOCUS_RING,
-                  )}
+                  className={cn(QUIET_ACTION_CLASS, 'ml-auto', FOCUS_RING)}
                 >
                   {expanded ? 'Collapse' : 'Show full answer'}
                   <ChevronDown
@@ -796,7 +821,7 @@ function TurnPanel({
             {pearl ? (
               <PearlBanner
                 text={pearl.text}
-                label={result.source === 'recall' ? 'Saved in Offline Vault' : 'High-Yield Exam Pearl'}
+                label={result.source === 'recall' ? 'Saved in Offline Vault' : 'Exam pearl'}
               />
             ) : null}
 
@@ -809,7 +834,7 @@ function TurnPanel({
                     </div>
                   </>
                 ) : result.source === 'local' ? (
-                  <div className="mt-4 space-y-5">
+                  <div className="mt-4 space-y-6">
                     {result.answer.blocks.map((block, index) => (
                       <AnswerBlockView key={index} block={block} />
                     ))}
@@ -821,78 +846,61 @@ function TurnPanel({
                   </p>
                 )}
 
-                {/* Provenance */}
-                <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1.5 border-t border-slate-200 pt-3 text-[11px] leading-relaxed text-slate-600 dark:border-white/10 dark:text-slate-300">
-                  <span className="inline-flex items-center gap-1 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
-                    <BookOpen className="h-3 w-3" aria-hidden="true" />
-                    Sources
-                  </span>
+                {/* Provenance — one quiet line */}
+                <p className="mt-5 border-t border-slate-900/[0.06] pt-3 text-[11px] leading-relaxed text-slate-600 dark:border-white/[0.08] dark:text-slate-400">
+                  <span className="font-semibold uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400">Sources</span>
+                  {' · '}
                   {result.source === 'api' ? (
                     <>
-                      <span className={CHIP_CLASS}>{result.payload.sourceTag}</span>
-                      <span>
-                        {engineLabelFor(result.payload.meta.engine)}
-                        {result.payload.meta.model ? ` · ${result.payload.meta.model}` : ''} ·{' '}
-                        {(result.payload.meta.durationMs / 1000).toFixed(1)}s ·{' '}
-                        {formatGeneratedAt(result.payload.meta.generatedAtISO)}
-                      </span>
+                      {result.payload.sourceTag}
+                      {' · '}
+                      {engineLabelFor(result.payload.meta.engine)}
+                      {result.payload.meta.model ? ` · ${result.payload.meta.model}` : ''} ·{' '}
+                      {(result.payload.meta.durationMs / 1000).toFixed(1)}s ·{' '}
+                      {formatGeneratedAt(result.payload.meta.generatedAtISO)}
                       {result.payload.meta.document ? (
-                        <span>
+                        <>
+                          {' · '}
                           {result.payload.meta.document.name}
                           {result.payload.meta.document.pages ? ` · ${result.payload.meta.document.pages} pages` : ''} ·{' '}
                           {result.payload.meta.document.characters.toLocaleString()} characters parsed
                           {result.payload.meta.document.truncated
                             ? ' · document was truncated — only part of it was read'
                             : ''}
-                        </span>
+                        </>
                       ) : null}
                     </>
                   ) : result.source === 'local' ? (
-                    result.answer.sources.map((source) => (
-                      <span key={source} className={CHIP_CLASS}>
-                        {source}
-                      </span>
-                    ))
-                  ) : result.pearl.sourceTag ? (
-                    <span className={CHIP_CLASS}>{result.pearl.sourceTag}</span>
-                  ) : null}
-                </div>
+                    result.answer.sources.join(' · ')
+                  ) : (
+                    (result.pearl.sourceTag ?? 'Offline vault')
+                  )}
+                </p>
               </>
             ) : null}
 
             {/* Actions: save / copy per turn */}
-            <div className="mt-3.5 flex flex-wrap items-center gap-2">
+            <div className="mt-2 flex flex-wrap items-center gap-x-1 gap-y-0">
               <button
                 type="button"
                 aria-pressed={saved}
                 onClick={onToggleSave}
-                className={cn(
-                  'ai-chip inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[11.5px] font-semibold transition-colors',
-                  saved && 'border-[#b08d4f]/60 text-[#8a6d35] dark:text-[#d6bc8a]',
-                  FOCUS_RING,
-                )}
+                className={cn(QUIET_ACTION_CLASS, saved && 'text-[#8a6d35] dark:text-[#d6bc8a]', FOCUS_RING)}
               >
                 {saved ? (
                   <BookmarkCheck className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
                 ) : (
                   <Bookmark className="h-3.5 w-3.5" strokeWidth={1.8} aria-hidden="true" />
                 )}
-                {saved ? 'Saved to Vault' : 'Save pearl to Vault'}
+                {saved ? 'Saved' : 'Save pearl'}
               </button>
-              <button
-                type="button"
-                onClick={onCopy}
-                className={cn(
-                  'ai-chip inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[11.5px] font-semibold transition-colors',
-                  FOCUS_RING,
-                )}
-              >
+              <button type="button" onClick={onCopy} className={cn(QUIET_ACTION_CLASS, FOCUS_RING)}>
                 {copied ? (
                   <Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" strokeWidth={2.2} aria-hidden="true" />
                 ) : (
                   <Copy className="h-3.5 w-3.5" strokeWidth={1.8} aria-hidden="true" />
                 )}
-                {copied ? 'Copied' : 'Copy answer'}
+                {copied ? 'Copied' : 'Copy'}
               </button>
               <span aria-live="polite" className="text-[11.5px] font-medium text-slate-600 dark:text-slate-300">
                 {copied ? 'Answer copied to clipboard.' : copyFailed ? 'Copy failed — select the text manually.' : ''}
@@ -908,25 +916,25 @@ function TurnPanel({
                 {/* Quick actions act on a clinical answer — hide them on
                     small-talk/clarification ("general") replies. */}
                 {result.source === 'api' && result.payload.meta.grounding === 'general' ? null : (
-                <div className="mt-3 flex flex-wrap gap-2">
+                <div className="mt-1 flex flex-wrap items-center gap-x-1">
                   <button
                     type="button"
                     onClick={() => onFollowUp('Explain that more simply, step by step.', 'ask')}
-                    className={cn('ai-chip inline-flex min-h-[40px] touch-manipulation items-center rounded-full px-3.5 text-[12px] font-medium transition-colors', FOCUS_RING)}
+                    className={cn(QUIET_ACTION_CLASS, FOCUS_RING)}
                   >
                     Explain simpler
                   </button>
                   <button
                     type="button"
                     onClick={() => onFollowUp('Convert the previous answer into exam flashcards.', 'flashcards')}
-                    className={cn('ai-chip inline-flex min-h-[40px] touch-manipulation items-center rounded-full px-3.5 text-[12px] font-medium transition-colors', FOCUS_RING)}
+                    className={cn(QUIET_ACTION_CLASS, FOCUS_RING)}
                   >
                     Convert to flashcards
                   </button>
                   <button
                     type="button"
                     onClick={() => onFollowUp('Generate MCQs with explanations from the previous answer.', 'mcq')}
-                    className={cn('ai-chip inline-flex min-h-[40px] touch-manipulation items-center rounded-full px-3.5 text-[12px] font-medium transition-colors', FOCUS_RING)}
+                    className={cn(QUIET_ACTION_CLASS, FOCUS_RING)}
                   >
                     Generate MCQs on this
                   </button>
@@ -934,7 +942,7 @@ function TurnPanel({
                     <button
                       type="button"
                       onClick={() => onFollowUp(result.pearl.query, 'ask')}
-                      className={cn('ai-chip inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[12px] font-semibold transition-colors', FOCUS_RING)}
+                      className={cn(QUIET_ACTION_CLASS, 'font-semibold', FOCUS_RING)}
                     >
                       Ask the full question
                       <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
@@ -942,10 +950,7 @@ function TurnPanel({
                   ) : null}
                 </div>
                 )}
-                <p className="mt-3.5 flex items-start gap-1.5 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
-                  <ShieldCheck className="mt-px h-3.5 w-3.5 shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
-                  {DISCLAIMER}
-                </p>
+                {/* Disclaimer lives once, under the composer. */}
               </>
             ) : null}
           </>
@@ -997,6 +1002,8 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
   const [turns, setTurns] = useState<ConversationTurn[]>([]);
   const [expandedTurnIds, setExpandedTurnIds] = useState<ReadonlySet<number>>(new Set());
   const [copiedTurnId, setCopiedTurnId] = useState<number | null>(null);
+  /** MCQ context handed off from a drill, sent with the next Ask then cleared. */
+  const [pendingMcqContext, setPendingMcqContext] = useState<McqContext | null>(null);
   const [copyFailedTurnId, setCopyFailedTurnId] = useState<number | null>(null);
 
   const dragDepthRef = useRef(0);
@@ -1030,6 +1037,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
     setMode('ask');
     setTrack(aiPrefill.track);
     setQuery(aiPrefill.query);
+    setPendingMcqContext(aiPrefill.mcqContext ?? null);
     const timer = window.setTimeout(() => {
       sectionRef.current?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
       textareaRef.current?.focus({ preventScroll: true });
@@ -1048,6 +1056,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
       {
         id,
         request: { query: revealPearl.query, mode: 'ask', track: revealPearl.track, attachment: null, attachmentText: null },
+        mcqContext: null,
         file: null,
         result: { source: 'recall', pearl: revealPearl },
       },
@@ -1100,6 +1109,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
     history: ObgynAssistHistoryTurn[],
     runId: number,
     signal: AbortSignal,
+    mcqContext: McqContext | null = null,
   ): Promise<void> => {
     const apiEligible = request.query.length > 0 || file !== null;
     let outcome: StudioResult;
@@ -1111,6 +1121,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
           mode: toObgynAssistMode(request.mode),
           track: request.track,
           history,
+          mcqContext,
           file,
           signal,
         });
@@ -1120,7 +1131,18 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
         if (signal.aborted) {
           outcome = { source: 'error', message: 'Request stopped. Retry when you are ready.' };
         } else {
-          const local = resolveStudioAnswer(request);
+          /* The visible prompt is concise; give the offline resolver the
+             module + correct option so vault matching keeps its signal. */
+          const local = resolveStudioAnswer(
+            mcqContext
+              ? {
+                  ...request,
+                  query: `${mcqContext.moduleTitle ?? ''} ${mcqContext.question} ${
+                    mcqContext.correctIndex != null ? mcqContext.options[mcqContext.correctIndex] : ''
+                  }`.trim(),
+                }
+              : request,
+          );
           const offline = typeof navigator !== 'undefined' && !navigator.onLine;
           const status = (error as { status?: number }).status;
           const reason = offline
@@ -1151,7 +1173,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
   };
 
   /** Append a turn and run it, with history from the turns before it. */
-  const runRequest = (request: StudioQuery, file: File | null, priorTurns: readonly ConversationTurn[]): void => {
+  const runRequest = (request: StudioQuery, file: File | null, priorTurns: readonly ConversationTurn[], mcqContext: McqContext | null = null): void => {
     turnSeqRef.current += 1;
     const turnId = turnSeqRef.current;
     const runId = runIdRef.current + 1;
@@ -1160,11 +1182,11 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
     const controller = new AbortController();
     abortRef.current = controller;
 
-    setTurns((prev) => [...prev.filter((turn) => turn.result !== null), { id: turnId, request, file, result: null }]);
+    setTurns((prev) => [...prev.filter((turn) => turn.result !== null), { id: turnId, request, mcqContext, file, result: null }]);
     setExpandedTurnIds(new Set([turnId]));
     setCopiedTurnId(null);
     setCopyFailedTurnId(null);
-    void executeTurn(turnId, request, file, historyFromTurns(priorTurns), runId, controller.signal);
+    void executeTurn(turnId, request, file, historyFromTurns(priorTurns), runId, controller.signal, mcqContext);
   };
 
   const runStudio = (
@@ -1187,14 +1209,18 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
     };
     /* PDFs and .txt notes travel to the API; images never get this far. */
     const file = activeAttachment && activeAttachment.kind !== 'image' ? attachmentFileRef.current : null;
+    /* Pending MCQ context rides the next Ask-mode send, then clears — it
+       never silently attaches to later turns or other modes. */
+    const mcqContext = requestMode === 'ask' ? pendingMcqContext : null;
+    if (pendingMcqContext) setPendingMcqContext(null);
     setQuery('');
-    runRequest(request, file, turns);
+    runRequest(request, file, turns, mcqContext);
   };
 
   const retryTurn = (turn: ConversationTurn): void => {
     const priorTurns = turns.filter((entry) => entry.id < turn.id);
     setTurns((prev) => prev.filter((entry) => entry.id !== turn.id));
-    runRequest(turn.request, turn.file, priorTurns);
+    runRequest(turn.request, turn.file, priorTurns, turn.mcqContext);
   };
 
   const stopThinking = (): void => {
@@ -1206,6 +1232,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
     abortRef.current?.abort();
     setTurns([]);
     setExpandedTurnIds(new Set());
+    setPendingMcqContext(null);
     setQuery('');
     clearAttachment();
     setAttachError(null);
@@ -1279,7 +1306,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
     if (!turn.result || turn.result.source === 'error') return;
     const text =
       turn.result.source === 'api'
-        ? apiPayloadToPlainText(turn.request, turn.result.payload)
+        ? apiPayloadToPlainText(turn.request, turn.result.payload, turn.mcqContext)
         : turn.result.source === 'local'
           ? answerToPlainText(turn.request, turn.result.answer)
           : recallPearlToPlainText(turn.result.pearl);
@@ -1343,29 +1370,29 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
       className={cn('relative', className)}
     >
       <div className="ai-studio-card relative overflow-hidden rounded-[24px] sm:rounded-[28px]">
-        <div aria-hidden="true" className="ai-studio-hairline h-[3px] w-full" />
-        <div className="p-4 sm:p-5 md:p-6">
+        <div aria-hidden="true" className="ai-studio-hairline h-[2px] w-full" />
+        <div className="p-4 sm:p-6 md:p-7">
           {/* ─── Header ─────────────────────────────────────────────────────── */}
-          <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+          <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
             <div className="flex min-w-0 items-start gap-3">
               <span
-                className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#141b34] text-[#d6bc8a] dark:bg-[#2e3a63]"
+                className="grid h-10 w-10 shrink-0 place-items-center rounded-[10px] bg-[#141b34] text-[#d6bc8a] dark:bg-[#2e3a63]"
                 aria-hidden="true"
               >
-                <Stethoscope className="h-[19px] w-[19px]" strokeWidth={1.8} />
+                <Stethoscope className="h-[18px] w-[18px]" strokeWidth={1.7} />
               </span>
               <div className="min-w-0">
                 <p className="ai-studio-eyebrow">Medical education assistant</p>
                 <div className="mt-0.5 flex flex-wrap items-center gap-2">
-                  <h2 className="font-serif text-[22px] leading-tight tracking-[-0.01em] text-slate-900 sm:text-2xl dark:text-white">
+                  <h2 className="font-serif text-[21px] leading-tight tracking-[-0.01em] text-slate-900 sm:text-[22px] dark:text-white">
                     Clinical AI Studio
                   </h2>
                   <span
                     className={cn(
-                      'inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-[10.5px] font-semibold',
+                      'inline-flex items-center gap-1.5 text-[11px] font-medium',
                       online
-                        ? 'border-emerald-700/25 bg-emerald-50 text-emerald-800 dark:border-emerald-300/25 dark:bg-emerald-400/10 dark:text-emerald-200'
-                        : 'border-amber-700/30 bg-amber-50 text-amber-800 dark:border-amber-300/25 dark:bg-amber-400/10 dark:text-amber-200',
+                        ? 'text-emerald-700 dark:text-emerald-300'
+                        : 'text-amber-700 dark:text-amber-300',
                     )}
                   >
                     {online ? (
@@ -1376,9 +1403,9 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                     {online ? 'Online' : 'Offline · curated vault'}
                   </span>
                 </div>
-                <p className="mt-1 max-w-md text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                  For MBBS, NEET-PG, INI-CET and MD/MS revision — ask doubts in any subject, summarise
-                  PDF notes, or generate flashcards and MCQs with an exam pearl.
+                <p className="mt-1 max-w-md text-[12.5px] leading-relaxed text-slate-600 dark:text-slate-300">
+                  Ask doubts in any subject, summarise PDF notes, or generate flashcards and MCQs —
+                  tuned for MBBS, NEET-PG, INI-CET and MD/MS revision.
                 </p>
               </div>
             </div>
@@ -1388,19 +1415,16 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                 <button
                   type="button"
                   onClick={newConversation}
-                  className={cn(
-                    'ai-chip inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[12px] font-semibold transition-colors',
-                    FOCUS_RING,
-                  )}
+                  className={cn(QUIET_ACTION_CLASS, FOCUS_RING)}
                 >
-                  <Plus className="h-3.5 w-3.5" strokeWidth={2.2} aria-hidden="true" />
+                  <Plus className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
                   New conversation
                 </button>
               ) : null}
               <div
                 role="radiogroup"
                 aria-label="Answer depth"
-                className="flex items-center gap-1 rounded-full border border-slate-300/80 bg-white p-1 dark:border-white/15 dark:bg-white/[0.05]"
+                className="flex items-center gap-0.5 rounded-full bg-slate-900/[0.05] p-1 dark:bg-white/[0.07]"
               >
                 {TRACK_OPTIONS.map((option) => (
                   <button
@@ -1412,7 +1436,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                     title={option.hint}
                     onClick={() => setTrack(option.id)}
                     className={cn(
-                      'inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[12px] font-semibold transition-colors',
+                      'inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[12px] font-semibold transition-colors motion-reduce:transition-none',
                       FOCUS_RING,
                       track === option.id
                         ? 'bg-[#141b34] text-[#f8f7f2] dark:bg-[#d6bc8a] dark:text-[#141b34]'
@@ -1434,7 +1458,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
             <div
               ref={transcriptRef}
               aria-label="Conversation"
-              className="ai-transcript mb-4 max-h-[560px] space-y-4 overflow-y-auto overscroll-contain rounded-2xl border border-slate-200 bg-[#fbfaf7] p-3 sm:p-4 dark:border-white/10 dark:bg-black/20"
+              className="ai-transcript mb-5 max-h-[560px] space-y-6 overflow-y-auto overscroll-contain px-0.5 py-1 [&>*+*]:border-t [&>*+*]:border-slate-900/[0.06] [&>*+*]:pt-6 dark:[&>*+*]:border-white/[0.08]"
             >
               {turns.map((turn) => {
                 const pearl = pearlOfTurn(turn);
@@ -1476,17 +1500,17 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
               if (canSubmit) runStudio(query);
             }}
             className={cn(
-              'relative rounded-2xl border bg-white px-3.5 pb-3 pt-2.5 shadow-sm transition-colors focus-within:border-[#b08d4f]/70 sm:px-4 dark:bg-[#0e1322]',
+              'relative rounded-[18px] border bg-white px-3.5 pb-2.5 pt-1.5 shadow-[0_1px_2px_rgba(20,27,52,0.04)] transition-[border-color,box-shadow] focus-within:border-[#b08d4f]/60 focus-within:ring-4 focus-within:ring-[#b08d4f]/10 motion-reduce:transition-none sm:px-4 dark:bg-[#0e1322] dark:focus-within:ring-[#d6bc8a]/10',
               summarizeHint && !attachment
                 ? 'border-[#b08d4f]'
-                : 'border-slate-300/80 dark:border-white/15',
+                : 'border-slate-900/[0.12] dark:border-white/[0.14]',
             )}
           >
             <div
               role="tablist"
               aria-label="Assistant mode"
               onKeyDown={handleTabKeyDown}
-              className="flex w-full gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+              className="flex w-full gap-1 overflow-x-auto border-b border-slate-900/[0.07] [scrollbar-width:none] dark:border-white/[0.08] [&::-webkit-scrollbar]:hidden"
             >
               {STUDIO_MODES.map((entry, index) => {
                 const isActive = mode === entry.id;
@@ -1505,11 +1529,11 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                     tabIndex={isActive ? 0 : -1}
                     onClick={() => selectMode(entry.id)}
                     className={cn(
-                      'inline-flex min-h-[40px] shrink-0 touch-manipulation items-center gap-1.5 rounded-lg px-3 text-[12.5px] font-medium transition-colors',
+                      'relative inline-flex min-h-[40px] shrink-0 touch-manipulation items-center gap-1.5 px-2.5 text-[12.5px] transition-colors motion-reduce:transition-none',
                       FOCUS_RING,
                       isActive
-                        ? 'bg-[#141b34] text-[#f8f7f2] dark:bg-[#d6bc8a] dark:text-[#141b34]'
-                        : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-white',
+                        ? 'font-semibold text-slate-900 after:absolute after:inset-x-2 after:-bottom-px after:h-[2px] after:rounded-full after:bg-[#b08d4f] dark:text-white dark:after:bg-[#d6bc8a]'
+                        : 'font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white',
                     )}
                   >
                     <Icon className="h-3.5 w-3.5" strokeWidth={1.9} aria-hidden="true" />
@@ -1521,6 +1545,29 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
             </div>
 
             <div role="tabpanel" id={panelId} aria-labelledby={tabIdFor(mode)}>
+              {/* MCQ hand-off context waiting to ride the next Ask */}
+              {pendingMcqContext ? (
+                <div className="mt-2.5 flex items-center gap-2 border-l-2 border-[#b08d4f]/70 py-0.5 pl-3 pr-1">
+                  <p className="min-w-0 flex-1 text-[11.5px] leading-relaxed text-slate-600 dark:text-slate-300">
+                    <span className="font-semibold text-slate-800 dark:text-slate-100">MCQ context attached</span>
+                    {pendingMcqContext.moduleTitle ? ` · ${pendingMcqContext.moduleTitle}` : ''}
+                    {mode === 'ask'
+                      ? ' — options and your answer are sent with this question.'
+                      : ' — switch to Ask to send it with your question.'}
+                  </p>
+                  <button
+                    type="button"
+                    aria-label="Remove MCQ context"
+                    onClick={() => setPendingMcqContext(null)}
+                    className={cn(
+                      'grid h-10 w-10 shrink-0 touch-manipulation place-items-center rounded-full text-slate-500 transition-colors hover:bg-slate-900/5 hover:text-slate-800 dark:hover:bg-white/10 dark:hover:text-white',
+                      FOCUS_RING,
+                    )}
+                  >
+                    <X className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
+                  </button>
+                </div>
+              ) : null}
               {/* Attachment preview chip */}
               <AnimatePresence initial={false}>
                 {attachment && attachmentBadge ? (
@@ -1566,16 +1613,16 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                 onKeyDown={handleComposerKeyDown}
                 placeholder={turns.length > 0 ? 'Ask a follow-up…' : activeMode.placeholder}
                 aria-label={turns.length > 0 ? 'Ask a follow-up question' : activeMode.label}
-                className="mt-2 max-h-[152px] min-h-[52px] w-full resize-none bg-transparent px-1 text-base leading-relaxed text-slate-800 outline-none placeholder:text-slate-500 sm:text-sm dark:text-slate-100 dark:placeholder:text-slate-400"
+                className="mt-2.5 max-h-[152px] min-h-[52px] w-full resize-none bg-transparent px-1 text-base leading-relaxed text-slate-800 outline-none placeholder:text-slate-500 sm:text-[14px] dark:text-slate-100 dark:placeholder:text-slate-400"
               />
 
-              <div className="mt-2 flex items-center gap-2 border-t border-slate-200 pt-2.5 dark:border-white/10">
+              <div className="mt-1.5 flex items-center gap-1 border-t border-slate-900/[0.06] pt-2 dark:border-white/[0.08]">
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
                   title="Attach a PDF or .txt (max 10 MB). Image OCR is not available yet."
                   className={cn(
-                    'inline-flex min-h-[40px] shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full px-3 text-xs font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:text-slate-200 dark:hover:bg-white/10 dark:hover:text-white',
+                    'inline-flex min-h-[40px] shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full px-2.5 text-xs font-medium text-slate-600 transition-colors hover:text-slate-900 dark:text-slate-300 dark:hover:text-white',
                     FOCUS_RING,
                   )}
                 >
@@ -1596,7 +1643,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                   type="submit"
                   disabled={!canSubmit}
                   className={cn(
-                    'ml-auto inline-flex min-h-[40px] shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full bg-[#141b34] px-4 text-xs font-semibold text-[#f8f7f2] transition-colors hover:bg-[#2e3a63] disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500 md:ml-2 dark:bg-[#d6bc8a] dark:text-[#141b34] dark:hover:bg-[#e3cf9f] dark:disabled:bg-white/15 dark:disabled:text-slate-500',
+                    'ml-auto inline-flex min-h-[40px] shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full bg-[#141b34] px-5 text-xs font-semibold text-[#f8f7f2] transition-colors hover:bg-[#2e3a63] disabled:cursor-not-allowed disabled:bg-slate-900/[0.08] disabled:text-slate-500 md:ml-2 dark:bg-[#d6bc8a] dark:text-[#141b34] dark:hover:bg-[#e3cf9f] dark:disabled:bg-white/10 dark:disabled:text-slate-500',
                     FOCUS_RING,
                   )}
                 >
@@ -1639,7 +1686,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
               </p>
             ) : (
               <div className="-mx-1 mt-3 flex snap-x items-center gap-2 overflow-x-auto px-1 pb-1 no-scrollbar">
-                <span className="shrink-0 text-[11px] font-medium text-slate-500 dark:text-slate-400">Try</span>
+                <span className="shrink-0 text-[11px] text-slate-500 dark:text-slate-400">Try</span>
                 {starterPrompts.map((prompt) => (
                   <button
                     key={prompt.id}
@@ -1665,7 +1712,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
             )
           ) : null}
 
-          <p className="mt-3 flex items-start gap-1.5 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
+          <p className="mt-3.5 flex items-start gap-1.5 text-[11px] leading-relaxed text-slate-600 dark:text-slate-400">
             <ShieldCheck className="mt-px h-3.5 w-3.5 shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
             {DISCLAIMER}
           </p>
