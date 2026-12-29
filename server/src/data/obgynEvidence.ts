@@ -3,6 +3,11 @@ import {
   type ObgynTrack,
   detectObgynTopic,
 } from './obgynAiKnowledge.js';
+import {
+  buildModuleEvidenceMarkdown,
+  getModuleReferences,
+  retrieveObgynModule,
+} from './obgynModuleRetrieval.js';
 
 /**
  * Evidence-grounded answer layer for the AI studio.
@@ -24,7 +29,7 @@ import {
  */
 
 /** Bumped whenever the system instruction or evidence contract changes. */
-export const PROMPT_VERSION = 'grounded-v2.2026-11';
+export const PROMPT_VERSION = 'grounded-v3.2026-12';
 
 /**
  * Real, mainstream sources only. A generated citation must start with one of
@@ -51,6 +56,15 @@ export const APPROVED_REFERENCE_PREFIXES = [
   'ncert',
   'unicef',
   'eshre',
+  'sogc',
+  'bhiva',
+  'esgo',
+  'smfm',
+  'esc',
+  'ispmd',
+  'asccp',
+  'endotext',
+  'statpearls',
 ] as const;
 
 const TOPIC_REFERENCES: Record<ObgynTopic['id'], readonly string[]> = {
@@ -77,6 +91,14 @@ const TOPIC_REFERENCES: Record<ObgynTopic['id'], readonly string[]> = {
   pcos: ['ESHRE guideline', 'Williams Obstetrics', "Shaw's Textbook of Gynaecology"],
   fibroid: ['FIGO fibroid classification', 'RCOG guideline', 'Williams Obstetrics'],
   gdm: ['WHO recommendations on gestational diabetes', 'FIGO guideline', "Dutta's Textbook of Obstetrics"],
+  ovarianTorsion: ['Williams Obstetrics', "Shaw's Textbook of Gynaecology", "Dutta's Textbook of Obstetrics and Gynaecology"],
+  medicalAbortion: ['WHO Abortion care guideline', 'FIGO guideline', "Dutta's Textbook of Obstetrics and Gynaecology"],
+  secondaryAmenorrhoea: [
+    "Speroff's Clinical Gynecologic Endocrinology and Infertility",
+    "Shaw's Textbook of Gynaecology",
+    'Williams Obstetrics',
+  ],
+  apgar: ['Williams Obstetrics', "Dutta's Textbook of Obstetrics", 'WHO recommendations on newborn health'],
 };
 
 const TRACK_REFERENCES: Record<ObgynTrack, readonly string[]> = {
@@ -109,7 +131,7 @@ const FACT_LOCKS: Record<ObgynTopic['id'], readonly string[]> = {
     'Abruption: painful dark bleeding, woody-hard tender uterus, DIC risk; a normal scan does not exclude it.',
   ],
   figo: [
-    'FIGO 2023: IA < 50% myometrial invasion, IB ≥ 50%, IC aggressive histology confined to uterus, IIA cervical stroma, IIB substantial LVSI, IIIC1 pelvic nodes, IIIC2 para-aortic nodes.',
+    'FIGO 2023: IA1 no myometrial invasion; IA2 < 50%; IA3 uterus + one ovary strict criteria; IB ≥ 50%; IC aggressive histology confined; IIA cervical stroma; IIB substantial LVSI; IIC aggressive + myometrial invasion; IIIA1 adnexa (unless IA3); IIIA2 serosa; IIIB1 vagina/parametrium; IIIB2 pelvic peritoneum; IIIC1 pelvic nodes; IIIC2 para-aortic nodes; IVA bladder/bowel mucosa; IVB extrapelvic peritoneal; IVC distant.',
     'Molecular classes: POLEmut, MMRd, NSMP, p53abn; the molecular stage can override the anatomical stage.',
   ],
   axis: [
@@ -125,7 +147,7 @@ const FACT_LOCKS: Record<ObgynTopic['id'], readonly string[]> = {
   ],
   pcos: [
     'Rotterdam = 2 of 3: oligo/anovulation, hyperandrogenism, polycystic ovarian morphology.',
-    'First-line ovulation induction is LETROZOLE (superior live birth to clomiphene). Clomiphene is an alternative, NOT first-line.',
+    'First-line ovulation induction is LETROZOLE 2.5-5 mg orally once daily for 5 days, starting day 2-5 of the cycle (superior live birth to clomiphene). Clomiphene is an alternative, NOT first-line.',
     'PCOM (ESHRE 2023) = ≥ 20 follicles per ovary or ovarian volume ≥ 10 mL.',
     'Anovulatory PCOS needs endometrial protection (unopposed oestrogen → hyperplasia/cancer).',
   ],
@@ -136,6 +158,26 @@ const FACT_LOCKS: Record<ObgynTopic['id'], readonly string[]> = {
   gdm: [
     'Screen at 24-28 weeks with a 75 g OGTT; IADPSG/WHO: fasting ≥ 92, 1 h ≥ 180, 2 h ≥ 153 mg/dL — any ONE diagnoses GDM.',
     'Targets: fasting < 95, 1 h < 140, 2 h < 120 mg/dL.',
+  ],
+  ovarianTorsion: [
+    'Sudden severe unilateral pelvic pain ± vomiting; torsion is a surgical emergency.',
+    'Doppler flow does NOT reliably exclude torsion — present flow does not rule it out.',
+    'Urgent laparoscopy with detorsion is first-line, even for a dusky/black ovary; oophorectomy only if clearly necrotic.',
+  ],
+  medicalAbortion: [
+    'First-trimester medical abortion: mifepristone 200 mg orally, then misoprostol 800 µg (buccal/sublingual/vaginal) 24-48 h later.',
+    'Misoprostol-only alternative: 800 µg sublingual/vaginal every 3-12 h, up to 3 doses.',
+    'Exclude ectopic pregnancy first; confirm complete abortion at follow-up.',
+  ],
+  secondaryAmenorrhoea: [
+    'Exclude pregnancy (β-hCG) first — it is the commonest cause of secondary amenorrhoea.',
+    'Initial screen: prolactin and TSH, then FSH/LH and oestradiol; testosterone if hyperandrogenic; progesterone challenge if indicated.',
+    'Common causes: PCOS, functional hypothalamic amenorrhoea, hyperprolactinaemia, premature ovarian insufficiency, thyroid disease, Asherman syndrome/outflow obstruction.',
+  ],
+  apgar: [
+    'Apgar components (each 0-2, total 0-10): Appearance, Pulse, Grimace, Activity, Respiration — recorded at 1 and 5 minutes.',
+    'Pulse: 0 absent, 1 < 100/min, 2 ≥ 100/min.',
+    'A low Apgar score does NOT diagnose birth asphyxia by itself; if the 5-minute score is < 7, repeat every 5 minutes up to 20 minutes.',
   ],
 };
 
@@ -189,6 +231,15 @@ const ORGANISATION_SOURCES: ReadonlyArray<readonly [RegExp, string]> = [
   [/^icmr\b/i, 'ICMR'],
   [/^ncert\b/i, 'NCERT'],
   [/^unicef\b/i, 'UNICEF'],
+  [/^sogc\b/i, 'SOGC'],
+  [/^bhiva\b/i, 'BHIVA'],
+  [/^esgo\b/i, 'ESGO'],
+  [/^smfm\b/i, 'SMFM'],
+  [/^esc\b/i, 'ESC'],
+  [/^ispmd\b/i, 'ISPMD'],
+  [/^asccp\b/i, 'ASCCP'],
+  [/^endotext\b/i, 'Endotext'],
+  [/^statpearls\b/i, 'StatPearls'],
 ];
 
 const EDITION_RE = /\b(\d{1,2}(?:st|nd|rd|th)?\s*(?:ed|edition)|20\d{2})\b/i;
@@ -273,6 +324,16 @@ export const buildEvidencePack = (
   const topic = detectObgynTopic(prompt) ?? (hint ? detectObgynTopic(hint) : null);
 
   if (!topic) {
+    const moduleMatch = retrieveObgynModule(prompt) ?? (hint ? retrieveObgynModule(hint) : null);
+    if (moduleMatch) {
+      return {
+        topic: null,
+        label: moduleMatch.module.title,
+        markdown: buildModuleEvidenceMarkdown(moduleMatch, track, prompt),
+        references: getModuleReferences(moduleMatch.module),
+        sourceTag: `Grounded in Module ${moduleMatch.module.num}: ${moduleMatch.module.title}`,
+      };
+    }
     return {
       topic: null,
       label: null,

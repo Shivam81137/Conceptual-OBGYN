@@ -91,12 +91,28 @@ export const STUDIO_STARTER_PROMPTS: readonly StarterPrompt[] = [
 
 /* --------------------------------------------------------------- topic kits */
 
-type TopicId = 'aph' | 'axis' | 'pph' | 'figo';
+type TopicId = 'aph' | 'axis' | 'pph' | 'figo' | 'torsion' | 'abortion' | 'amenorrhoea' | 'apgar';
 
 const TOPIC_MATCHERS: ReadonlyArray<{ id: TopicId; terms: readonly string[] }> = [
   {
     id: 'aph',
     terms: ['placenta previa', 'placenta praevia', 'previa', 'abruptio', 'abruption', 'antepartum h', 'aph'],
+  },
+  {
+    id: 'torsion',
+    terms: ['ovarian torsion', 'adnexal torsion', 'torsion of ovary', 'torsion ovary', 'twisted ovary', 'oophoropexy'],
+  },
+  {
+    id: 'abortion',
+    terms: ['medical abortion', 'medical termination', 'abortion pill', 'misoprostol', 'mifepristone', 'termination of pregnancy', 'mtp'],
+  },
+  {
+    id: 'amenorrhoea',
+    terms: ['secondary amenorrhoea', 'secondary amenorrhea', 'amenorrhoea', 'amenorrhea', 'absent periods', 'no periods', 'missed periods'],
+  },
+  {
+    id: 'apgar',
+    terms: ['apgar'],
   },
   {
     id: 'axis',
@@ -108,7 +124,7 @@ const TOPIC_MATCHERS: ReadonlyArray<{ id: TopicId; terms: readonly string[] }> =
   },
   {
     id: 'figo',
-    terms: ['figo', 'endometrial', 'endometrium'],
+    terms: ['figo', 'endometrial staging', 'endometrial cancer staging', 'endometrium cancer staging', 'endometrial carcinoma staging'],
   },
 ];
 
@@ -286,23 +302,31 @@ const buildPphAnswer = (track: StudioTrack): StudioAnswer => ({
 const buildFigoAnswer = (track: StudioTrack): StudioAnswer => ({
   pearl:
     track === 'NEET_UG'
-      ? 'Skeleton first: I = confined to the uterus (IA/IB by myometrial invasion), II = cervix or substantial LVSI, III = local spread or nodes, IV = bladder/bowel or distant spread.'
-      : 'FIGO 2023 pairs anatomy with molecular class — substantial LVSI alone upgrades to IIB, while POLEmut behaves like low-risk disease and p53abn is the most aggressive.',
+      ? 'FIGO 2023 basics: I = confined to the corpus (IA1 no myometrial invasion → IB ≥ 50% invasion); II = cervical stroma, substantial LVSI or aggressive histology with myometrial invasion; III = local spread or nodes; IV = bladder/bowel mucosa, peritoneal or distant spread.'
+      : 'FIGO 2023 pairs anatomy with histology and molecular class — IA1–IA3/IB are low-grade endometrioid, IC/IIC are aggressive histology, IIB is substantial LVSI alone, and molecular staging can override the anatomical stage.',
   blocks: [
     {
       kind: 'table',
       title: 'FIGO 2023 · Endometrial Cancer Staging',
-      columns: ['Stage', 'Extent'],
+      columns: ['Stage', 'Definition'],
       rows: [
-        ['IA', 'Non-aggressive histology, < 50% myometrial invasion (or endometrium only)'],
-        ['IB', 'Non-aggressive histology, ≥ 50% myometrial invasion'],
-        ['IC', 'Aggressive histology (p53abn, serous, clear cell) confined to the uterus'],
-        ['IIA', 'Invasion of the cervical stroma'],
-        ['IIB', 'Substantial lymphovascular space invasion (LVSI)'],
-        ['IIIA', 'Serosa and/or adnexal involvement'],
-        ['IIIB', 'Vaginal and/or parametrial involvement'],
-        ['IIIC1 / IIIC2', 'Pelvic lymph nodes / para-aortic lymph nodes'],
-        ['IVA / IVB', 'Bladder or bowel mucosa / distant metastasis (includes inguinal nodes)'],
+        ['IA1', 'Low-grade endometrioid carcinoma confined to a polyp or endometrium (no myometrial invasion)'],
+        ['IA2', 'Low-grade endometrioid, < 50% myometrial invasion, no or focal LVSI'],
+        ['IA3', 'Selected low-grade endometrioid involving uterus and one ovary under strict favourable criteria'],
+        ['IB', 'Low-grade endometrioid, ≥ 50% myometrial invasion, no or focal LVSI'],
+        ['IC', 'Aggressive histological type confined to a polyp or endometrium (no myometrial invasion)'],
+        ['IIA', 'Low-grade endometrioid with cervical stromal invasion'],
+        ['IIB', 'Low-grade endometrioid with substantial LVSI'],
+        ['IIC', 'Aggressive histological type with myometrial invasion'],
+        ['IIIA1', 'Spread to ovary or fallopian tube (unless IA3 criteria met)'],
+        ['IIIA2', 'Uterine subserosal involvement or spread through the serosa'],
+        ['IIIB1', 'Vagina and/or parametrium metastasis or direct spread'],
+        ['IIIB2', 'Pelvic peritoneal metastasis'],
+        ['IIIC1', 'Pelvic lymph-node metastasis (micrometastasis i / macrometastasis ii)'],
+        ['IIIC2', 'Para-aortic nodal metastasis up to renal vessels (i micro / ii macro)'],
+        ['IVA', 'Bladder and/or intestinal mucosal invasion'],
+        ['IVB', 'Peritoneal metastasis beyond the pelvis'],
+        ['IVC', 'Distant metastasis'],
       ],
     },
     {
@@ -333,6 +357,199 @@ const buildFigoAnswer = (track: StudioTrack): StudioAnswer => ({
     track,
     ['NCERT-aligned core', 'Dutta (Basic) · Oncology chapter'],
     ['FIGO 2023 (Berek et al.)', 'Shaw 18e · Endometrial carcinoma'],
+  ),
+});
+
+/* ---------------------------------------------- 5 · ovarian torsion -------- */
+
+const buildTorsionAnswer = (track: StudioTrack): StudioAnswer => ({
+  pearl:
+    'Ovarian torsion is a surgical emergency: sudden severe unilateral pelvic pain ± vomiting — normal Doppler flow does **not** exclude it. Proceed to urgent laparoscopy and detorsion.',
+  blocks: [
+    {
+      kind: 'bullets',
+      title: 'Diagnosis · What Not to Miss',
+      items: [
+        'Sudden severe unilateral pelvic pain with nausea/vomiting; risk factors include an ovarian cyst or mass 5–10 cm, pregnancy and fertility treatment.',
+        'Ultrasound ± Doppler: enlarged oedematous ovary, peripherally displaced follicles, free fluid, twisted pedicle ("whirlpool sign").',
+        'Present or normal Doppler flow does not exclude torsion; absence of flow is not required to diagnose it.',
+        'Check β-hCG to exclude ectopic pregnancy; cross-match and take to theatre on clinical suspicion.',
+      ],
+    },
+    {
+      kind: 'steps',
+      title: 'Management · Surgical Emergency',
+      items: [
+        'Urgent laparoscopy with detorsion — do not delay surgery for imaging in a classic presentation.',
+        'Detorse even a dusky or black ovary; most recover function. Oophorectomy only for a frankly necrotic, non-viable ovary.',
+        'Address the underlying cyst (e.g. cystectomy for a dermoid).',
+        'Consider oophoropexy for recurrent torsion or torsion of a normal adnexa.',
+      ],
+    },
+    ...(track === 'NEET_PG'
+      ? [
+          {
+            kind: 'bullets' as const,
+            title: 'PG Depth · Viva Points',
+            items: [
+              'Torsion of a normal-sized ovary occurs in children and adolescents — normal ovary size does not exclude it.',
+              'Doppler has limited sensitivity because the ovary has dual blood supply and torsion may be intermittent.',
+              'Recurrent torsion after detorsion is the main reason to consider oophoropexy.',
+            ],
+          },
+        ]
+      : []),
+  ],
+  sources: trackSources(
+    track,
+    ['Dutta (Basic) · Gynaecological emergencies', 'NCERT-aligned core'],
+    ['Williams Obstetrics', "Shaw's Textbook of Gynaecology", 'Gynaecological emergency guidance'],
+  ),
+});
+
+/* ------------------------------------------- 6 · medical abortion --------- */
+
+const buildAbortionAnswer = (track: StudioTrack): StudioAnswer => ({
+  pearl:
+    'WHO first-trimester medical abortion: mifepristone 200 mg orally, then misoprostol 800 µg 24–48 hours later. Confirm an intrauterine pregnancy first and arrange follow-up to confirm completion.',
+  blocks: [
+    {
+      kind: 'steps',
+      title: 'Regimen · First Trimester',
+      items: [
+        'Confirm intrauterine pregnancy and gestational age; exclude ectopic pregnancy and check blood group/Rh status.',
+        'Mifepristone 200 mg orally on day 1.',
+        'Misoprostol 800 µg sublingual, buccal or vaginal 24–48 hours later.',
+        'If no bleeding/abortion after 24 h: repeat misoprostol 400–800 µg as per local protocol.',
+        'If mifepristone is unavailable: misoprostol 800 µg sublingually/vaginally every 3–12 hours for up to 3 doses.',
+      ],
+    },
+    {
+      kind: 'bullets',
+      title: 'Safety-Netting & Follow-Up',
+      items: [
+        'Expect cramping and bleeding heavier than a period; give analgesia and antiemetics as needed.',
+        'Return urgently for soaking > 2 pads/hour for 2 hours, fainting, fever, offensive discharge or severe persistent pain.',
+        'Confirm complete abortion with clinical review and a pregnancy test/ultrasound at follow-up.',
+        'Give anti-D immunoglobulin if Rh-negative according to local protocol; discuss contraception.',
+      ],
+    },
+    ...(track === 'NEET_PG'
+      ? [
+          {
+            kind: 'bullets' as const,
+            title: 'PG Depth · Cautions',
+            items: [
+              'Medical abortion is not a treatment for ectopic pregnancy or an unstable patient — surgical management is needed.',
+              'Remove an intrauterine device before starting; caution with misoprostol in uncontrolled asthma.',
+              'Complications: incomplete abortion, heavy bleeding, infection, ongoing pregnancy (rare), uterine rupture (rare, previous scar).',
+            ],
+          },
+        ]
+      : []),
+  ],
+  sources: trackSources(
+    track,
+    ['Dutta (Basic) · MTP chapter', 'NCERT-aligned core'],
+    ['WHO Abortion Care Guideline', 'FIGO guidance', "Shaw's Textbook of Gynaecology"],
+  ),
+});
+
+/* --------------------------------------- 7 · secondary amenorrhoea -------- */
+
+const buildAmenorrhoeaAnswer = (track: StudioTrack): StudioAnswer => ({
+  pearl:
+    'In secondary amenorrhoea always exclude pregnancy first (β-hCG), then screen with prolactin and TSH — common causes are PCOS, functional hypothalamic amenorrhoea, hyperprolactinaemia, thyroid disease and Asherman syndrome.',
+  blocks: [
+    {
+      kind: 'bullets',
+      title: 'Causes · Think by Level',
+      items: [
+        'Pregnancy — always exclude first.',
+        'Outflow tract: Asherman syndrome (intrauterine adhesions after curettage/infection), cervical stenosis.',
+        'Ovary: PCOS (commonest), premature ovarian insufficiency, endometriosis.',
+        'Hypothalamus/pituitary: functional hypothalamic amenorrhoea (stress, weight loss, exercise), hyperprolactinaemia/prolactinoma, Sheehan syndrome.',
+        'Endocrine/other: thyroid dysfunction, Cushing syndrome, late-onset CAH, antipsychotics/opioids/progestins.',
+      ],
+    },
+    {
+      kind: 'steps',
+      title: 'Initial Work-Up',
+      items: [
+        'β-hCG — mandatory first test.',
+        'Prolactin and TSH; then FSH/LH and oestradiol (high FSH + low oestradiol = premature ovarian insufficiency).',
+        'Testosterone/DHEAS if hyperandrogenic or virilised; pelvic ultrasound for PCOS or outflow obstruction.',
+        'Progesterone challenge (e.g. MPA 10 mg daily × 5–10 days): bleed confirms oestrogen priming and patent outflow; no bleed suggests hypo-oestrogenism or outflow obstruction.',
+        'Treat the cause: weight restoration, cabergoline for prolactinoma, levothyroxine, oestrogen/progestin for POI, hysteroscopic adhesiolysis for Asherman.',
+      ],
+    },
+    ...(track === 'NEET_PG'
+      ? [
+          {
+            kind: 'bullets' as const,
+            title: 'PG Depth · Interpretation Traps',
+            items: [
+              'High prolactin → check TSH as well; hypothyroidism can raise prolactin.',
+              'High FSH with low oestradiol and vasomotor symptoms = premature ovarian insufficiency, not PCOS.',
+              'Suspect Asherman after uterine instrumentation with a positive progesterone challenge but no withdrawal bleed.',
+            ],
+          },
+        ]
+      : []),
+  ],
+  sources: trackSources(
+    track,
+    ['Dutta (Basic) · Amenorrhoea chapter', 'NCERT-aligned core'],
+    ["Speroff's Clinical Gynecologic Endocrinology and Infertility", "Shaw's Textbook of Gynaecology"],
+  ),
+});
+
+/* -------------------------------------------------- 8 · Apgar score ------ */
+
+const buildApgarAnswer = (track: StudioTrack): StudioAnswer => ({
+  pearl:
+    'Apgar = Appearance, Pulse, Grimace, Activity, Respiration — each scored 0–2 at 1 and 5 minutes. A low score does not diagnose birth asphyxia, and resuscitation never waits for the score.',
+  blocks: [
+    {
+      kind: 'table',
+      title: 'Apgar Score · Components and 0–2 Anchors',
+      columns: ['Component', '0', '1', '2'],
+      rows: [
+        ['Appearance (colour)', 'Pale or blue all over', 'Pink body, blue extremities', 'Pink all over'],
+        ['Pulse (heart rate)', 'Absent', '< 100/min', '≥ 100/min'],
+        ['Grimace (reflex)', 'No response', 'Grimace only', 'Cry, cough or sneeze'],
+        ['Activity (tone)', 'Flaccid', 'Some flexion', 'Active motion, flexed'],
+        ['Respiration', 'Apnoeic', 'Slow, irregular or weak cry', 'Good cry, regular breathing'],
+      ],
+    },
+    {
+      kind: 'bullets',
+      title: 'Interpretation',
+      items: [
+        'Total 7–10 reassuring; 4–6 moderately depressed; 0–3 severely depressed.',
+        'Record at 1 minute (condition at birth) and 5 minutes (response to resuscitation).',
+        'If the 5-minute score is < 7, repeat every 5 minutes up to 20 minutes.',
+        'The Apgar score is not a diagnostic test for birth asphyxia or a reliable predictor of long-term neurological outcome.',
+      ],
+    },
+    ...(track === 'NEET_PG'
+      ? [
+          {
+            kind: 'bullets' as const,
+            title: 'PG Depth · Caveats',
+            items: [
+              'Prematurity, congenital anomalies, maternal sedation and resuscitation itself alter the score.',
+              'Heart rate (Pulse) is the most sensitive indicator of effective neonatal ventilation and response to resuscitation.',
+              'Use cord gases, neuroimaging and the clinical course — not Apgar alone — when assessing asphyxia.',
+            ],
+          },
+        ]
+      : []),
+  ],
+  sources: trackSources(
+    track,
+    ['Dutta (Basic) · Newborn assessment', 'NCERT-aligned core'],
+    ['Williams Obstetrics', 'ACOG & WHO newborn guidance'],
   ),
 });
 
@@ -412,20 +629,48 @@ const FLASHCARDS: Record<TopicId, ReadonlyArray<{ q: string; a: string }>> = {
     },
     {
       q: 'What defines Stage IC?',
-      a: 'Aggressive histology (p53abn, serous, clear cell) confined to the uterus.',
+      a: 'Aggressive histology confined to a polyp or endometrium with no myometrial invasion.',
     },
     {
       q: 'Split of Stage IIIC?',
-      a: 'IIIC1 pelvic nodes; IIIC2 para-aortic nodes.',
+      a: 'IIIC1 pelvic nodes; IIIC2 para-aortic nodes (each subdivided into i micro / ii macro).',
     },
     {
-      q: 'What is new in Stage IVB?',
-      a: 'Distant metastasis — explicitly including inguinal nodes.',
+      q: 'What is Stage IVC?',
+      a: 'Distant metastasis (IVB is peritoneal metastasis beyond the pelvis).',
     },
     {
       q: 'Best and worst molecular classes?',
       a: 'POLEmut best; p53abn worst.',
     },
+  ],
+  torsion: [
+    { q: 'Does normal Doppler flow exclude ovarian torsion?', a: 'No — torsion is a clinical/surgical diagnosis; do not delay surgery for imaging.' },
+    { q: 'First-line management of ovarian torsion?', a: 'Urgent laparoscopy with detorsion.' },
+    { q: 'Should a dusky or black ovary be removed?', a: 'No — detorse it; most ovaries recover function. Remove only if frankly necrotic.' },
+    { q: 'When is oophoropexy considered?', a: 'Recurrent torsion or torsion of a normal adnexa.' },
+    { q: 'Cardinal symptom of ovarian torsion?', a: 'Sudden severe unilateral pelvic pain, often with nausea and vomiting.' },
+  ],
+  abortion: [
+    { q: 'First-trimester medical abortion regimen?', a: 'Mifepristone 200 mg orally, then misoprostol 800 µg 24–48 h later.' },
+    { q: 'Misoprostol-only regimen?', a: '800 µg sublingual/vaginal every 3–12 h for up to 3 doses.' },
+    { q: 'What must be excluded before medical abortion?', a: 'Ectopic pregnancy — confirm an intrauterine pregnancy first.' },
+    { q: 'Warning signs after medical abortion?', a: 'Soaking > 2 pads/h for 2 h, fainting, fever, offensive discharge or severe pain.' },
+    { q: 'How is complete abortion confirmed?', a: 'Clinical review plus pregnancy test and/or ultrasound at follow-up.' },
+  ],
+  amenorrhoea: [
+    { q: 'First test in secondary amenorrhoea?', a: 'β-hCG to exclude pregnancy.' },
+    { q: 'Two mandatory initial endocrine screens?', a: 'Prolactin and TSH.' },
+    { q: 'Commonest ovarian cause?', a: 'Polycystic ovary syndrome (PCOS).' },
+    { q: 'Intrauterine adhesions after curettage?', a: 'Asherman syndrome — suspect with a positive progesterone challenge but no bleed.' },
+    { q: 'High FSH + low oestradiol + vasomotor symptoms?', a: 'Premature ovarian insufficiency.' },
+  ],
+  apgar: [
+    { q: 'What does APGAR stand for?', a: 'Appearance, Pulse, Grimace, Activity, Respiration.' },
+    { q: 'Heart-rate scoring in Apgar?', a: '0 absent; 1 < 100/min; 2 ≥ 100/min.' },
+    { q: 'When is Apgar recorded?', a: 'At 1 minute and 5 minutes after birth.' },
+    { q: '5-minute Apgar < 7 — next step?', a: 'Repeat every 5 minutes up to 20 minutes.' },
+    { q: 'Does a low Apgar diagnose birth asphyxia?', a: 'No — it is not a diagnostic test for asphyxia.' },
   ],
 };
 
@@ -433,7 +678,11 @@ const FLASHCARD_PEARLS: Record<TopicId, string> = {
   aph: 'Bleeding-in-pregnancy stems hinge on pain plus uterine tone — decide previa vs abruption in two lines before management.',
   axis: 'Remember: LH surge 36 h → ovulation 14 days before menses. Everything else is feedback loops.',
   pph: 'The examiner wants ordered thinking: call for help → uterotonics → TXA → tamponade → surgery.',
-  figo: 'FIGO 2023 = anatomy + molecular class; substantial LVSI alone = IIB.',
+  figo: 'FIGO 2023 = anatomy + histology + molecular class; substantial LVSI alone = IIB and IVC is distant metastasis.',
+  torsion: 'Torsion is a clinical diagnosis — normal Doppler does not exclude it; detorse early, even a black ovary.',
+  abortion: 'Mifepristone 200 mg, then misoprostol 800 µg after 24–48 h — exclude ectopic pregnancy first.',
+  amenorrhoea: 'Pregnancy first, then prolactin + TSH; PCOS is commonest, Asherman is the outflow trap.',
+  apgar: 'Five signs each 0–2 at 1 and 5 minutes — Apgar documents transition and guides resuscitation, it does not diagnose asphyxia.',
 };
 
 const buildFlashcardAnswer = (topic: TopicId, track: StudioTrack): StudioAnswer => {
@@ -643,7 +892,7 @@ const buildClozeAnswer = (request: StudioQuery): StudioAnswer | null => {
 /* ----------------------------------------------------------- scaffold ---- */
 
 const buildScaffoldAnswer = (request: StudioQuery): StudioAnswer => {
-  const topic = request.query.trim() || 'the topic';
+  const topic = request.query.trim().replace(/\s+/g, ' ').slice(0, 140) || 'this topic';
   const blocks: AnswerBlock[] = [];
 
   if (request.attachment) {
@@ -657,43 +906,22 @@ const buildScaffoldAnswer = (request: StudioQuery): StudioAnswer => {
     });
   }
 
-  blocks.push(
-    {
-      kind: 'bullets',
-      title: `Structure “${topic}” the Examiner’s Way`,
-      items: [
-        'Definition: one line, with the threshold that defines it (age, weeks, cut-off).',
-        'Classification: reproduce the exam-relevant system as a two-column table.',
-        'Classical sign: name the single most specific finding and its closest differential.',
-        'Management: first-line → escalate → definitive, always with doses and timings.',
-      ],
-    },
-    {
-      kind: 'bullets',
-      title: 'Curated Vault · High-Yield Coverage',
-      items: [
-        'Partograph · preeclampsia & MgSO4 · PPH protocol.',
-        'Placenta previa vs abruptio · FIGO 2023 endometrial staging.',
-        'Menstrual hormonal axis · PCOS · uterine fibroids.',
-        'Ectopic pregnancy · shoulder dystocia · gestational diabetes.',
-      ],
-    },
-    {
-      kind: 'steps',
-      title: 'Next Moves in the Studio',
-      items: [
-        'Ask the same question after flipping the track toggle to compare NCERT vs Williams depth.',
-        'Switch to Generate Rapid Flashcards to self-test the topic.',
-        'Drop your lecture PDF in Summarize mode to merge your notes with this answer.',
-      ],
-    },
-  );
+  blocks.push({
+    kind: 'bullets',
+    title: 'This Topic Is Not Covered in the On-Device Vault',
+    items: [
+      `The studio could not reach the live clinical AI and no verified on-device source covers “${topic}”.`,
+      'Rather than guess a dose, threshold or staging detail, it has stopped short.',
+      'Try again when online, or upload your notes in Summarize mode.',
+      'Covered on-device: previa vs abruptio, PPH protocol, menstrual axis, FIGO 2023 endometrial staging, ovarian torsion, medical abortion, secondary amenorrhoea and the Apgar score.',
+    ],
+  });
 
   const trackLabel = request.track === 'NEET_UG' ? 'UG' : 'PG';
   return {
-    pearl: `Frame “${topic}” the clinical way: definition → classification → classical sign → first-line management — in that order, every time.`,
+    pearl: 'An ungrounded guess is a wrong answer waiting to happen — confirm unfamiliar topics against a named guideline or textbook.',
     blocks,
-    sources: [`Conceptual OBGYN · revision framework (${trackLabel})`],
+    sources: [`Not covered in the on-device vault (${trackLabel})`],
   };
 };
 
@@ -729,6 +957,14 @@ export function resolveStudioAnswer(request: StudioQuery): StudioAnswer {
         return buildPphAnswer(request.track);
       case 'figo':
         return buildFigoAnswer(request.track);
+      case 'torsion':
+        return buildTorsionAnswer(request.track);
+      case 'abortion':
+        return buildAbortionAnswer(request.track);
+      case 'amenorrhoea':
+        return buildAmenorrhoeaAnswer(request.track);
+      case 'apgar':
+        return buildApgarAnswer(request.track);
     }
   }
 

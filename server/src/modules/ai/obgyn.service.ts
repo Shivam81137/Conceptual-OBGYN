@@ -8,9 +8,7 @@ import {
   DOC_SENTENCE_SPLIT,
   DOC_STOPWORDS,
   OBGYN_SCAFFOLD_FOLLOW_UPS,
-  OBGYN_SCAFFOLD_PEARL,
   OBGYN_VAULT_LABELS,
-  buildObgynScaffoldBody,
   detectObgynTopic,
   type ObgynTopic,
   type ObgynTrack,
@@ -22,8 +20,12 @@ import {
   contradictsFactLock,
   getTopicReferences,
   normaliseAnswerText,
-  sanitiseReferences,
 } from '../../data/obgynEvidence.js';
+import {
+  composeModuleAnswer as buildGroundedModuleAnswer,
+  retrieveObgynModule,
+  type ObgynModuleMatch,
+} from '../../data/obgynModuleRetrieval.js';
 
 /**
  * OBGYN AI Studio engine for POST /api/v1/ai/obgyn-assist.
@@ -548,14 +550,21 @@ export class ObgynAiService {
     let engine: ObgynAssistAnswer['meta']['engine'] = 'curated';
     let model: string | null = null;
 
-    /* Speed + accuracy fast lane: the six core topics are already vetted in the
-       curated vault, so answer them instantly instead of waiting on a live model.
-       Uploaded documents and open-ended questions still use the provider chain. */
+    /* Speed + accuracy fast lane: questions matched by the curated vault or one
+       of the 40 finalized course modules are answered deterministically from that
+       verified text, instead of waiting on a live model or falling through to a
+       generic scaffold. Uploaded documents and genuinely uncovered questions
+       still use the provider chain. */
     const vaultTopic =
       !attachment && request.mode !== 'summarize_pdf' ? detectObgynTopic(request.prompt) : null;
+    const moduleMatch =
+      !attachment && request.mode !== 'summarize_pdf' && !vaultTopic
+        ? retrieveObgynModule(request.prompt)
+        : null;
 
     /* Summarize mode without a readable document never wastes a model call. */
-    const liveEligible = !(request.mode === 'summarize_pdf' && !document) && !vaultTopic;
+    const liveEligible =
+      !(request.mode === 'summarize_pdf' && !document) && !vaultTopic && !moduleMatch;
 
     interface ProviderAttempt {
       engine: Exclude<ObgynAssistAnswer['meta']['engine'], 'curated'>;
@@ -942,12 +951,19 @@ export class ObgynAiService {
     const promptTopic = detectObgynTopic(request.prompt);
     const hintTopic = attachment ? detectObgynTopic(attachment.name) : null;
     const topic = promptTopic ?? hintTopic;
+    const moduleMatch =
+      !topic && !document
+        ? retrieveObgynModule(request.prompt) ?? (attachment ? retrieveObgynModule(attachment.name) : null)
+        : null;
 
     let assembled: CuratedAnswer;
 
     if (request.mode === 'flashcards') {
-      const deck = topic ? this.composeTopicFlashcards(topic, request.track) : document ? this.buildDocumentFlashcards(document, request.track) : null;
-      assembled = deck ?? this.composeScaffold(request.prompt, request.track);
+      const deck =
+        (topic ? this.composeTopicFlashcards(topic, request.track) : null) ??
+        (document ? this.buildDocumentFlashcards(document, request.track) : null) ??
+        (moduleMatch ? this.composeGroundedModule(moduleMatch, request, 'flashcards') : null);
+      assembled = deck ?? this.composeUncoveredFallback(request.prompt, request.track);
     } else if (request.mode === 'summarize_pdf' || (attachment && !promptTopic)) {
       const summary = document ? this.buildDocumentSummary(document, request.track) : null;
       if (summary) {
@@ -958,15 +974,19 @@ export class ObgynAiService {
           request.track,
           attachment ? `no selectable text layer could be read from "${attachment.name}" — the studio answered from its curated vault instead` : null,
         );
+      } else if (moduleMatch && !attachment) {
+        assembled = this.composeGroundedModule(moduleMatch, request, 'ask');
       } else {
         assembled = this.composeUploadScaffold(attachment, request.track);
       }
     } else if (topic) {
       assembled = this.composeTopicAnswer(topic, request.track, null);
+    } else if (moduleMatch) {
+      assembled = this.composeGroundedModule(moduleMatch, request, 'ask');
     } else if (document) {
-      assembled = this.buildDocumentSummary(document, request.track) ?? this.composeScaffold(request.prompt, request.track);
+      assembled = this.buildDocumentSummary(document, request.track) ?? this.composeUncoveredFallback(request.prompt, request.track);
     } else {
-      assembled = this.composeScaffold(request.prompt, request.track);
+      assembled = this.composeUncoveredFallback(request.prompt, request.track);
     }
 
     logger.info('obgyn assist served by curated vault', {
@@ -974,10 +994,30 @@ export class ObgynAiService {
       mode: request.mode,
       track: request.track,
       topic: topic?.id ?? null,
+      module: moduleMatch?.module.num ?? null,
       document: document ? { name: document.name, characters: document.characters } : null,
     });
 
     return assembled;
+  }
+
+  private composeGroundedModule(
+    match: ObgynModuleMatch,
+    request: ObgynAssistRequest,
+    mode: 'ask' | 'flashcards',
+  ): CuratedAnswer {
+    const draft = buildGroundedModuleAnswer(match, {
+      mode,
+      track: request.track,
+      query: request.prompt,
+    });
+    return {
+      answer: draft.answer,
+      highYieldPearl: draft.highYieldPearl,
+      followUpQuestions: draft.followUpQuestions,
+      sourceTag: draft.sourceTag,
+      references: draft.references,
+    };
   }
 
   private composeTopicAnswer(topic: ObgynTopic, track: ObgynTrack, orphanNote: string | null): CuratedAnswer {
@@ -1156,12 +1196,26 @@ ${lines}
     };
   }
 
-  private composeScaffold(prompt: string, track: ObgynTrack): CuratedAnswer {
+  private composeUncoveredFallback(prompt: string, track: ObgynTrack): CuratedAnswer {
+    const subject = prompt.trim().replace(/\s+/g, ' ').slice(0, 140);
+
     return {
-      answer: buildObgynScaffoldBody(prompt, track),
-      highYieldPearl: OBGYN_SCAFFOLD_PEARL,
+      answer: `🧠 **Core Clinical Concept / Summary**
+
+**This topic is not covered in the verified module corpus or clinical vault.**
+
+- The studio could not reach a live clinical model and no verified source in this build covers "${subject}".
+- Rather than guess a dose, threshold or staging detail, it has stopped short.
+- Ask about one of the 40 finalized modules (for example OHSS, fetal growth restriction, TORCH, cord prolapse, HIV in pregnancy or normal labour) or upload your notes in Summarize mode.
+
+⚡ **Rapid Recall & Exam Trap**
+
+- An ungrounded guess is a wrong answer waiting to happen — confirm unfamiliar topics against a named guideline or textbook.`,
+      highYieldPearl:
+        'An ungrounded guess is a wrong answer waiting to happen — confirm unfamiliar topics against a named guideline or textbook.',
       followUpQuestions: OBGYN_SCAFFOLD_FOLLOW_UPS[track],
-      sourceTag: `Conceptual OBGYN framework • ${TRACK_LABELS[track]}`,
+      sourceTag: `Not covered in verified corpus • ${TRACK_LABELS[track]}`,
+      references: [],
     };
   }
 
@@ -1196,12 +1250,25 @@ ${lines}
       return null;
     }
 
+    /* Citations must come from the verified evidence pack (or the uploaded
+       document itself). Model-proposed references are never trusted: a live
+       model asked about an uncovered topic can otherwise invent a plausible
+       guideline name that merely starts with an approved publisher prefix. */
+    let references: string[];
+    if (documentGrounded && attachment) {
+      references = [attachment.name];
+    } else if (pack.markdown.length > 0) {
+      references = [...new Set(pack.references)].slice(0, 5);
+    } else {
+      references = [];
+    }
+
     return {
       answer: normaliseAnswerText(payload.answer),
       highYieldPearl: normaliseAnswerText(payload.highYieldPearl),
       followUpQuestions: this.ensureFollowUps(payload.followUpQuestions, request.track).map(normaliseAnswerText),
       sourceTag: normaliseAnswerText(payload.sourceTag),
-      references: sanitiseReferences(payload.references ?? [], pack.references),
+      references,
     };
   }
 

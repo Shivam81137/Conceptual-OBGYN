@@ -26,7 +26,11 @@ export type ObgynTopicId =
   | 'shoulder'
   | 'pcos'
   | 'fibroid'
-  | 'gdm';
+  | 'gdm'
+  | 'ovarianTorsion'
+  | 'medicalAbortion'
+  | 'secondaryAmenorrhoea'
+  | 'apgar';
 
 export interface ObgynTopic {
   id: ObgynTopicId;
@@ -175,7 +179,7 @@ const pphBody = (track: ObgynTrack): string =>
 export const PPH = {
   id: 'pph',
   label: 'Postpartum haemorrhage — stepwise management',
-  matchers: ['pph', 'postpartum haemorrhage', 'postpartum hemorrhage', 'atonic', 'uterine atony', 'third stage of labour', 'third-stage', 'tranexamic', 'txa'],
+  matchers: ['pph', 'postpartum haemorrhage', 'postpartum hemorrhage', 'atonic', 'uterine atony', 'tranexamic', 'txa'],
 } as const;
 
 /* =====================================================================
@@ -213,24 +217,32 @@ ${SECTION_TRAP}\n\n${
 export const APH = {
   id: 'aph',
   label: 'Placenta previa vs abruptio placentae — comparison table',
-  matchers: ['placenta previa', 'placenta praevia', 'previa', 'abruptio', 'abruption', 'antepartum haemorrhage', 'antepartum hemorrhage', 'aph'],
+  matchers: ['abruptio', 'abruption', 'antepartum haemorrhage', 'antepartum hemorrhage', 'aph'],
 } as const;
 
 /* =====================================================================
    5 · FIGO 2023 ENDOMETRIAL STAGING
    ===================================================================== */
 
-const figoTable = `| Stage | Extent |
+const figoTable = `| Stage | FIGO 2023 definition / subcategory |
 | --- | --- |
-| **IA** | Non-aggressive histology, < 50% myometrial invasion (or endometrium only) |
-| **IB** | Non-aggressive histology, ≥ 50% myometrial invasion |
-| **IC** | Aggressive histology (p53abn, serous, clear cell) confined to the uterus |
-| **IIA** | Invasion of the cervical stroma |
-| **IIB** | **Substantial lymphovascular space invasion (LVSI)** |
-| **IIIA** | Serosa and/or adnexal involvement |
-| **IIIB** | Vaginal and/or parametrial involvement |
-| **IIIC1 / IIIC2** | Pelvic lymph nodes / para-aortic lymph nodes |
-| **IVA / IVB** | Bladder or bowel mucosa / distant metastasis (includes inguinal nodes) |`;
+| **IA1** | Low-grade endometrioid carcinoma confined to a polyp or endometrium, no myometrial invasion |
+| **IA2** | Low-grade endometrioid carcinoma, < 50% myometrial invasion, no or focal LVSI |
+| **IA3** | Selected low-grade endometrioid involving uterus and one ovary under strict favourable criteria |
+| **IB** | Low-grade endometrioid carcinoma, ≥ 50% myometrial invasion, no or focal LVSI |
+| **IC** | Aggressive histological type confined to a polyp or endometrium, no myometrial invasion |
+| **IIA** | Low-grade endometrioid carcinoma with cervical stromal invasion |
+| **IIB** | Low-grade endometrioid carcinoma with substantial LVSI |
+| **IIC** | Aggressive histological type with myometrial invasion |
+| **IIIA1** | Spread to ovary or fallopian tube unless strict IA3 criteria met |
+| **IIIA2** | Uterine subserosal involvement or spread through the serosa |
+| **IIIB1** | Vagina and/or parametrium metastasis or direct spread |
+| **IIIB2** | Pelvic peritoneal metastasis |
+| **IIIC1** | Pelvic lymph-node metastasis (micrometastasis IIIC1i / macrometastasis IIIC1ii) |
+| **IIIC2** | Para-aortic nodal metastasis up to renal vessels (IIIC2i micro / IIIC2ii macro) |
+| **IVA** | Bladder and/or intestinal mucosal invasion |
+| **IVB** | Peritoneal metastasis beyond the pelvis |
+| **IVC** | Distant metastasis |`;
 
 const figoMolecular = `**Molecular classes — POLE → MMRd → NSMP → p53abn**
 
@@ -254,7 +266,7 @@ const figoBody = (track: ObgynTrack): string =>
 export const FIGO = {
   id: 'figo',
   label: 'FIGO 2023 endometrial cancer staging',
-  matchers: ['figo', 'endometrial', 'endometrium'],
+  matchers: ['figo staging', 'figo 2023', 'endometrial staging', 'endometrial cancer staging', 'endometrium cancer staging', 'endometrial carcinoma staging'],
 } as const;
 
 /* =====================================================================
@@ -291,7 +303,7 @@ ${SECTION_TRAP}\n\n${
 export const AXIS = {
   id: 'axis',
   label: 'Menstrual hormonal axis — HPO loop & phases',
-  matchers: ['menstrual', 'hormonal axis', 'hpo axis', 'ovulation', 'lh surge', 'menstruation', 'gametogenesis', 'oogenesis', 'menstrual cycle'],
+  matchers: ['menstrual cycle', 'menstrual hormonal', 'hormonal axis', 'hpo axis', 'ovulation', 'lh surge', 'menstruation', 'gametogenesis', 'oogenesis'],
 } as const;
 
 /* =====================================================================
@@ -464,10 +476,14 @@ export const OBGYN_TOPICS: readonly ObgynTopic[] = [...CORE_OBGYN_TOPICS, ...EXT
    MATCHING & SCAFFOLDING
    ===================================================================== */
 
-const matches = (haystack: string, matcher: string): boolean => {
-  if (matcher.length <= 4) return new RegExp(`(^|[^a-z])${matcher}([^a-z]|$)`).test(haystack);
-  return haystack.includes(matcher);
-};
+const escapeMatcher = (matcher: string): string => matcher.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/**
+ * Whole-word/phrase matching: "menstrual" must not match "premenstrual" and
+ * "figo" must not hijack an unrelated module query that merely cites FIGO.
+ */
+const matches = (haystack: string, matcher: string): boolean =>
+  new RegExp(`(^|[^a-z0-9])${escapeMatcher(matcher)}(?:s|es)?($|[^a-z0-9])`).test(haystack);
 
 /** Best topic for the (lowercased) haystack, weighting the primary matcher highest. */
 export const detectObgynTopic = (haystack: string): ObgynTopic | null => {
@@ -475,7 +491,12 @@ export const detectObgynTopic = (haystack: string): ObgynTopic | null => {
   let best: ObgynTopic | null = null;
   let bestScore = 0;
 
+  /* "Prevention of PPH" is the FIGO anaemia/PPH-prevention module (Module 33),
+     not the acute PPH management topic. Let module retrieval own that query. */
+  const preventionQuery = /\bprevent(?:ion|ing)?\s+(?:of\s+)?(?:pph|postpartum h)|\b(?:pph|postpartum h)\s+prevention\b/.test(text);
+
   for (const topic of OBGYN_TOPICS) {
+    if (topic.id === 'pph' && preventionQuery) continue;
     let score = 0;
     topic.matchers.forEach((matcher, index) => {
       if (!matches(text, matcher)) return;
