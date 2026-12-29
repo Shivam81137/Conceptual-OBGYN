@@ -15,7 +15,6 @@ import {
   FileText,
   FileUp,
   GraduationCap,
-  Library,
   ListChecks,
   Loader2,
   MessageCircle,
@@ -612,27 +611,6 @@ function FollowUpChips({
   );
 }
 
-/** Real guideline / textbook citations returned alongside the answer. */
-function ReferencesRow({ references }: { references: readonly string[] }): JSX.Element | null {
-  if (references.length === 0) return null;
-  return (
-    <div className="mt-4 rounded-xl border border-slate-200 bg-[#fbfaf7] px-3 py-3 sm:px-3.5 dark:border-white/10 dark:bg-white/[0.03]">
-      <span className="inline-flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
-        <Library className="h-3 w-3" aria-hidden="true" />
-        Evidence &amp; references
-      </span>
-      <ul className="mt-2 space-y-1.5">
-        {references.map((reference) => (
-          <li key={reference} className="flex items-start gap-2 text-[12px] leading-relaxed text-slate-700 dark:text-slate-300">
-            <span aria-hidden="true" className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-[#b08d4f]" />
-            <span className="min-w-0 break-words">{reference}</span>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-}
-
 /** Fallback honesty banner: why this is not a live answer, plus Retry. */
 function FallbackBanner({
   headline,
@@ -829,7 +807,6 @@ function TurnPanel({
                     <div className="mt-4">
                       <StudioMarkdown markdown={stripRepeatedPearl(result.payload.answer)} />
                     </div>
-                    <ReferencesRow references={result.payload.references} />
                   </>
                 ) : result.source === 'local' ? (
                   <div className="mt-4 space-y-5">
@@ -1401,7 +1378,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                 </div>
                 <p className="mt-1 max-w-md text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                   For MBBS, NEET-PG, INI-CET and MD/MS revision — ask doubts in any subject, summarise
-                  PDF notes, or generate flashcards and MCQs with an exam pearl and references.
+                  PDF notes, or generate flashcards and MCQs with an exam pearl.
                 </p>
               </div>
             </div>
