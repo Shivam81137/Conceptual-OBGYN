@@ -13,6 +13,7 @@ interface AtlasThumb {
   label: string;
   /** Base pose + fan-out pose applied on group hover. */
   fan: string;
+  tint: string;
   glyph: JSX.Element;
 }
 
@@ -20,6 +21,7 @@ const THUMBS: readonly AtlasThumb[] = [
   {
     label: 'Fetal skull diameters',
     fan: '-rotate-6 group-hover:-translate-x-3 group-hover:-translate-y-1 group-hover:-rotate-12',
+    tint: 'from-sky-50/95 to-white/90 dark:from-sky-400/15 dark:to-white/[0.04]',
     glyph: (
       <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5" aria-hidden="true">
         <circle cx="12" cy="12" r="7.4" stroke="currentColor" strokeWidth="1.4" />
@@ -36,6 +38,7 @@ const THUMBS: readonly AtlasThumb[] = [
   {
     label: 'Pelvic planes',
     fan: 'z-10 group-hover:-translate-y-1.5',
+    tint: 'from-teal-50/95 to-white/95 dark:from-teal-400/15 dark:to-white/[0.04]',
     glyph: (
       <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5" aria-hidden="true">
         <ellipse cx="12" cy="6.6" rx="8" ry="2.6" stroke="currentColor" strokeWidth="1.3" />
@@ -47,6 +50,7 @@ const THUMBS: readonly AtlasThumb[] = [
   {
     label: 'Partograph 4-hour rule',
     fan: 'rotate-6 group-hover:translate-x-3 group-hover:-translate-y-1 group-hover:rotate-12',
+    tint: 'from-indigo-50/95 to-white/90 dark:from-indigo-400/15 dark:to-white/[0.04]',
     glyph: (
       <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5" aria-hidden="true">
         <path d="M4.5 19.5V4.5M4.5 19.5h15" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
@@ -76,32 +80,41 @@ export function VisualAtlasCard({ className }: { className?: string }): JSX.Elem
 
   return (
     <>
-      <GlassCard className={cn('flex h-40 flex-col', className)}>
+      <GlassCard className={cn('flex h-full min-h-[176px] flex-col overflow-hidden', className)}>
+        {/* Cool teal wash — mirrors the atlas plates. */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(80%_100%_at_100%_0%,rgba(0,137,123,0.13),transparent_62%),radial-gradient(65%_80%_at_0%_100%,rgba(66,133,244,0.07),transparent_60%)] dark:bg-[radial-gradient(80%_100%_at_100%_0%,rgba(45,212,191,0.14),transparent_62%),radial-gradient(65%_80%_at_0%_100%,rgba(66,133,244,0.07),transparent_60%)]"
+        />
         <button
           type="button"
           onClick={openAtlas}
           aria-haspopup="dialog"
           aria-label={`Open the visual atlas — ${ATLAS_PLATE_COUNT} high-yield OBGYN schematics`}
-          className="flex h-full w-full flex-col rounded-3xl p-5 text-left transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#00897B]/50"
+          className="group relative flex h-full w-full flex-col rounded-3xl p-5 text-left transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#00897B]/50"
         >
           <div className="flex items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-[0.16em] text-[#00796B] dark:text-[#80CBC4]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#00897B]" aria-hidden="true" />
+            <span className="inline-flex items-center gap-2 font-mono text-[10px] font-semibold tracking-[0.17em] text-[#00796B] dark:text-[#80CBC4]">
+              <span className="relative flex h-2 w-2" aria-hidden="true">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#00897B]/45 motion-reduce:animate-none" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#00897B]" />
+              </span>
               VISUAL ATLAS
             </span>
-            <span className="inline-flex shrink-0 items-center rounded-full border border-[#00897B]/20 bg-[#00897B]/10 px-2 py-0.5 font-mono text-[9px] tracking-[0.12em] text-[#00796B] dark:border-[#80CBC4]/20 dark:text-[#80CBC4]">
+            <span className="inline-flex shrink-0 items-center rounded-full border border-[#00897B]/18 bg-white/60 px-2.5 py-1 font-mono text-[9px] font-semibold uppercase tracking-[0.12em] text-[#00796B] backdrop-blur-sm dark:border-[#80CBC4]/20 dark:bg-white/[0.05] dark:text-[#80CBC4]">
               {ATLAS_PLATE_COUNT} Schematics
             </span>
           </div>
 
-          <div className="flex flex-1 items-center justify-center text-slate-500 dark:text-slate-300" aria-hidden="true">
+          <div className="flex flex-1 items-center justify-center py-2 text-slate-500 dark:text-slate-300" aria-hidden="true">
             {THUMBS.map((thumb, index) => (
               <div
                 key={thumb.label}
                 title={thumb.label}
                 className={cn(
-                  'grid h-16 w-12 place-items-center rounded-xl border border-slate-200/80 bg-white/75 shadow-sm transition-transform duration-300 ease-out-expo hover:border-[#4285F4]/40 hover:bg-white dark:border-white/10 dark:bg-white/[0.08]',
-                  index > 0 && '-ml-4',
+                  'grid h-[4.35rem] w-[3.15rem] place-items-center rounded-2xl border border-white/85 bg-gradient-to-br shadow-[0_12px_26px_-18px_rgba(15,23,42,0.55),inset_0_1px_0_rgba(255,255,255,0.9)] backdrop-blur-sm transition-all duration-300 ease-out-expo group-hover:shadow-[0_16px_30px_-18px_rgba(15,23,42,0.5)] motion-reduce:transition-none dark:border-white/10 dark:shadow-[0_12px_26px_-18px_rgba(0,0,0,0.7),inset_0_1px_0_rgba(255,255,255,0.06)]',
+                  thumb.tint,
+                  index > 0 && '-ml-3.5',
                   thumb.fan,
                 )}
               >
@@ -110,14 +123,20 @@ export function VisualAtlasCard({ className }: { className?: string }): JSX.Elem
             ))}
           </div>
 
-          <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center justify-between gap-3">
             <span className="min-w-0 truncate text-xs font-medium text-slate-500 dark:text-slate-400">
-              <span className="font-mono text-[9px] tracking-[0.12em] text-[#00796B] dark:text-[#80CBC4]">TODAY</span>{' '}
+              <span className="mr-1.5 font-mono text-[9px] font-semibold tracking-[0.14em] text-[#00796B] dark:text-[#80CBC4]">
+                TODAY
+              </span>
               {today.title}
             </span>
-            <span className="inline-flex shrink-0 items-center gap-0.5 text-[10px] font-semibold text-[#00796B] dark:text-[#80CBC4]">
+            <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-[#00897B]/18 bg-white/65 px-2.5 py-1 text-[10px] font-semibold text-[#00796B] shadow-[0_6px_14px_-10px_rgba(0,137,123,0.55)] backdrop-blur-sm transition-all duration-200 group-hover:border-[#00897B]/35 group-hover:bg-white dark:border-[#80CBC4]/20 dark:bg-white/[0.06] dark:text-[#80CBC4] dark:group-hover:bg-white/10">
               Open
-              <ArrowUpRight className="h-3 w-3" strokeWidth={2.4} aria-hidden="true" />
+              <ArrowUpRight
+                className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none"
+                strokeWidth={2.4}
+                aria-hidden="true"
+              />
             </span>
           </div>
         </button>

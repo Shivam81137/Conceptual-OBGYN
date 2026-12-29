@@ -1,7 +1,7 @@
 import { useMemo, useRef } from 'react';
 import type { CSSProperties, PointerEvent as ReactPointerEvent } from 'react';
 import { motion, useMotionTemplate, useMotionValue, useSpring } from 'framer-motion';
-import { ArrowRight, GraduationCap, Layers, Stethoscope, type LucideIcon } from 'lucide-react';
+import { ArrowRight, Clock3, GraduationCap, Layers, Stethoscope, type LucideIcon } from 'lucide-react';
 import { SheenSweep } from '@/components/ui/GlassCard';
 import { HormonalPulseWidget, PartographWidget } from '@/components/landing/TrackWidgets';
 import { modulesForTrack } from '@/data/studio';
@@ -142,6 +142,12 @@ export function TrackPortalCard({ data }: TrackPortalCardProps): JSX.Element {
     >
       <SheenSweep />
 
+      {/* ─── Top specular catch-light ───────────────────────────────────── */}
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-white/90 to-transparent dark:via-white/15"
+      />
+
       {/* ─── Atmosphere ─────────────────────────────────────────────────── */}
       <div
         aria-hidden="true"
@@ -199,10 +205,10 @@ export function TrackPortalCard({ data }: TrackPortalCardProps): JSX.Element {
       <div className="relative z-10 flex h-full flex-col">
         <div className="flex items-start justify-between gap-3">
           <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
-            <span className="track-card-icon grid h-9 w-9 shrink-0 place-items-center rounded-2xl sm:h-10 sm:w-10">
+            <span className="track-card-icon grid h-10 w-10 shrink-0 place-items-center rounded-2xl sm:h-11 sm:w-11">
               <TrackIcon className="h-[18px] w-[18px] sm:h-5 sm:w-5" strokeWidth={1.8} aria-hidden="true" />
             </span>
-            <span className="track-eyebrow inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-2.5 py-1 font-mono text-[9.5px] font-semibold tracking-[0.16em] sm:px-3 sm:text-[10.5px]">
+            <span className="track-eyebrow inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-2.5 py-1 font-mono text-[9.5px] font-semibold tracking-[0.16em] sm:px-3 sm:py-1.5 sm:text-[10.5px]">
               <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
                 <span className="track-badge-ping absolute inline-flex h-full w-full animate-ping rounded-full opacity-70 motion-reduce:animate-none" />
                 <span className="track-badge-dot relative inline-flex h-1.5 w-1.5 rounded-full" />
@@ -217,7 +223,7 @@ export function TrackPortalCard({ data }: TrackPortalCardProps): JSX.Element {
         </div>
 
         {/* Title block */}
-        <div className="mt-6 sm:mt-7">
+        <div className="mt-5 sm:mt-6">
           <div className="flex items-center gap-2.5">
             <span className="track-index inline-flex h-5 items-center rounded-md px-1.5 font-mono text-[9.5px] font-semibold tracking-[0.14em]">
               {data.index}
@@ -230,13 +236,13 @@ export function TrackPortalCard({ data }: TrackPortalCardProps): JSX.Element {
 
           <h2
             className={cn(
-              'mt-3 font-display text-[clamp(2.5rem,6.5vw,3.25rem)] font-bold leading-[0.88] tracking-[-0.05em]',
+              'mt-3 font-display text-[clamp(2.6rem,6.5vw,3.45rem)] font-bold leading-[0.88] tracking-[-0.055em]',
               data.titleGradient,
             )}
           >
             {data.title}
           </h2>
-          <p className="mt-2.5 max-w-[32ch] text-[13px] leading-relaxed text-slate-600 sm:text-sm dark:text-slate-300">
+          <p className="mt-2.5 max-w-[34ch] text-[13px] leading-relaxed text-slate-600 sm:text-sm dark:text-slate-300">
             {data.scope}
           </p>
         </div>
@@ -265,17 +271,21 @@ export function TrackPortalCard({ data }: TrackPortalCardProps): JSX.Element {
         <div className="flex-1" aria-hidden="true" />
 
         {/* Footer */}
-        <div className="relative mt-6 border-t border-slate-900/[0.07] pt-4 dark:border-white/[0.09]">
+        <div className="relative mt-6 border-t border-slate-900/[0.06] pt-4 dark:border-white/[0.08]">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <span className="track-stat inline-flex shrink-0 items-center gap-2.5 rounded-2xl px-2.5 py-2">
               <span className="track-stat-icon grid h-8 w-8 place-items-center rounded-xl">
-                <Layers className="h-4 w-4" strokeWidth={1.8} aria-hidden="true" />
+                {moduleCount === 0 ? (
+                  <Clock3 className="h-4 w-4" strokeWidth={1.8} aria-hidden="true" />
+                ) : (
+                  <Layers className="h-4 w-4" strokeWidth={1.8} aria-hidden="true" />
+                )}
               </span>
               <span className="flex flex-col leading-none">
                 {moduleCount === 0 ? (
                   <>
                     <span className="text-[11.5px] font-semibold text-slate-700 dark:text-slate-200">
-                      No modules yet
+                      In curation
                     </span>
                     <span className="mt-1 font-mono text-[8.5px] font-semibold uppercase tracking-[0.16em] text-slate-400 dark:text-slate-500">
                       Catalogue expanding
@@ -283,11 +293,11 @@ export function TrackPortalCard({ data }: TrackPortalCardProps): JSX.Element {
                   </>
                 ) : (
                   <>
-                    <span className="font-display text-[16px] font-bold leading-none tabular-nums text-slate-900 dark:text-white">
+                    <span className="font-display text-[17px] font-bold leading-none tabular-nums text-slate-900 dark:text-white">
                       {moduleCount}
                     </span>
                     <span className="mt-1 font-mono text-[8.5px] font-semibold uppercase tracking-[0.16em] text-slate-500 dark:text-slate-400">
-                      {moduleCount === 1 ? 'Module' : 'Modules'}
+                      {moduleCount === 1 ? 'Curated module' : 'Curated modules'}
                     </span>
                   </>
                 )}

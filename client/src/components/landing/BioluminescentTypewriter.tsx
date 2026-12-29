@@ -179,17 +179,22 @@ export function BioluminescentTypewriter({
   return (
     <div className={cn('relative flex w-full flex-col items-center justify-center px-1 text-center sm:px-2', className)}>
       {/* Headline — height reserved for one row at every width. */}
-      <h1 className="flex min-h-[1.2em] w-full max-w-full flex-wrap items-center justify-center text-center font-display text-[clamp(1.35rem,6.2vw,3.5rem)] font-bold leading-[1.14] tracking-tight">
+      <h1 className="flex min-h-[1.16em] w-full max-w-full flex-wrap items-center justify-center text-center font-display text-[clamp(1.95rem,6.4vw,4.15rem)] font-semibold leading-[1.04] tracking-[-0.045em]">
         <span className="sr-only">{fullHeadline}</span>
-        <span aria-hidden="true" className="inline-flex flex-wrap items-baseline justify-center gap-x-1.5 sm:gap-x-2">
-          <span className="text-slate-900 dark:text-slate-100">{prefixText}</span>
-          <span className={cn('bg-gradient-to-r bg-clip-text text-transparent', active.gradient)}>
+        <span aria-hidden="true" className="inline-flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-2.5">
+          <span className="text-slate-900 dark:text-slate-50">{prefixText}</span>
+          <span
+            className={cn(
+              'bg-gradient-to-r bg-clip-text pr-[0.04em] font-serif text-[1.08em] font-normal italic leading-[0.95] tracking-[-0.015em] text-transparent',
+              active.gradient,
+            )}
+          >
             {phraseText}
           </span>
           <span
             aria-hidden="true"
             className={cn(
-              'inline-block h-[0.78em] w-[2px] shrink-0 self-center rounded-full sm:w-[3px]',
+              'inline-block h-[0.7em] w-[2px] shrink-0 self-center rounded-full sm:w-[2.5px]',
               isHolding && 'caret-blink',
               !caretVisible && 'opacity-0',
             )}
@@ -209,7 +214,7 @@ export function BioluminescentTypewriter({
           <p
             key={index}
             className={cn(
-              'text-[clamp(0.8rem,2.4vw,1.05rem)] font-normal leading-relaxed text-slate-600 dark:text-slate-300',
+              'max-w-2xl text-[clamp(0.82rem,2.3vw,1.02rem)] font-normal leading-relaxed tracking-[-0.005em] text-slate-500 dark:text-slate-400',
               !reduceMotion && 'subtitle-reveal',
             )}
           >

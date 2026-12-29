@@ -1116,50 +1116,68 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
       <motion.div
         aria-hidden="true"
         initial={false}
-        animate={{ opacity: isThinking && !reduceMotion ? [0.55, 1, 0.55] : auraActive ? 1 : 0.5 }}
+        animate={{ opacity: isThinking && !reduceMotion ? [0.55, 1, 0.55] : auraActive ? 1 : 0.45 }}
         transition={
           isThinking && !reduceMotion
             ? { duration: 2.4, repeat: Infinity, ease: 'easeInOut' }
             : { duration: 0.45, ease: 'easeOut' }
         }
-        className="pointer-events-none absolute -inset-2 rounded-[40px] bg-gradient-to-r from-blue-500/25 via-teal-400/25 to-indigo-500/25 blur-2xl"
+        className="pointer-events-none absolute -inset-3 rounded-[46px] bg-gradient-to-r from-sky-500/20 via-teal-400/20 to-indigo-500/20 blur-3xl"
       />
 
       {/* ─── Animated gradient hairline that wraps the glass card ─────────────── */}
-      <div className="relative rounded-[26px] bg-gradient-to-r from-blue-500/20 via-teal-400/20 to-indigo-500/20 p-[1.5px] sm:rounded-[34px]">
-        <div className="relative rounded-[24px] border border-white/80 bg-white/65 p-4 shadow-[0_20px_60px_-15px_rgba(15,23,42,0.07),inset_0_1px_1px_rgba(255,255,255,0.95)] backdrop-blur-2xl backdrop-saturate-[190%] transition-all duration-500 sm:rounded-[32px] sm:p-5 md:p-6 dark:border-white/10 dark:bg-[#0F1423]/70 dark:shadow-[0_20px_60px_-15px_rgba(0,0,0,0.45),inset_0_1px_1px_rgba(255,255,255,0.06)]">
+      <div className="relative rounded-[28px] bg-gradient-to-br from-[#4285F4]/35 via-[#14B8A6]/30 to-[#6366F1]/35 p-px sm:rounded-[36px]">
+        <div
+          className="relative overflow-hidden rounded-[27px] border border-white/70 bg-white/75 p-4 shadow-[0_30px_80px_-40px_rgba(30,64,175,0.4),0_10px_28px_-20px_rgba(15,23,42,0.18),inset_0_1px_0_rgba(255,255,255,0.95)] backdrop-blur-2xl backdrop-saturate-[190%] transition-all duration-500 sm:rounded-[35px] sm:p-5 md:p-6 dark:border-white/10 dark:bg-[#0F1423]/75 dark:shadow-[0_30px_80px_-34px_rgba(0,0,0,0.55),inset_0_1px_0_rgba(255,255,255,0.06)]"
+          style={{
+            backgroundImage:
+              'radial-gradient(95% 85% at 0% 0%, rgba(66,133,244,0.09), transparent 55%), radial-gradient(90% 85% at 100% 0%, rgba(20,184,166,0.1), transparent 52%), radial-gradient(90% 80% at 50% 100%, rgba(99,102,241,0.06), transparent 58%)',
+          }}
+        >
           {/* ─── Header ─────────────────────────────────────────────────────────── */}
-          <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+          <div className="relative mb-4 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
             <div className="flex min-w-0 items-start gap-3">
-              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-teal-500 to-blue-600 text-white shadow-sm" aria-hidden="true">
-                <Sparkles className="h-5 w-5" strokeWidth={1.8} />
+              <span
+                className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-[#1A73E8] via-[#2563EB] to-[#0D9488] text-white shadow-[0_12px_24px_-12px_rgba(37,99,235,0.75),inset_0_1px_0_rgba(255,255,255,0.35)]"
+                aria-hidden="true"
+              >
+                <Sparkles className="h-[19px] w-[19px]" strokeWidth={1.8} />
               </span>
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
-                  <h2 className="text-base font-semibold tracking-tight text-slate-900 sm:text-lg dark:text-white">Clinical AI Studio</h2>
+                  <h2 className="font-display text-[17px] font-bold tracking-[-0.025em] text-slate-900 sm:text-xl dark:text-white">
+                    Clinical AI Studio
+                  </h2>
                   <span
                     className={cn(
-                      'inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold',
+                      'inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-[10px] font-semibold',
                       online
-                        ? 'bg-emerald-500/10 text-emerald-700 dark:bg-emerald-400/15 dark:text-emerald-300'
-                        : 'bg-amber-500/10 text-amber-700 dark:bg-amber-400/15 dark:text-amber-300',
+                        ? 'border-emerald-500/20 bg-emerald-50/80 text-emerald-700 dark:border-emerald-400/20 dark:bg-emerald-400/10 dark:text-emerald-300'
+                        : 'border-amber-500/20 bg-amber-50/80 text-amber-700 dark:border-amber-400/20 dark:bg-amber-400/10 dark:text-amber-300',
                     )}
                   >
                     {online ? (
-                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true" />
+                      <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
+                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-50 motion-reduce:animate-none" />
+                        <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                      </span>
                     ) : (
                       <WifiOff className="h-3 w-3" aria-hidden="true" />
                     )}
                     {online ? 'Online' : 'Offline · curated vault'}
                   </span>
                 </div>
-                <p className="mt-0.5 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+                <p className="mt-1 max-w-md text-xs leading-relaxed text-slate-500 dark:text-slate-400">
                   Ask clinical questions, summarise lecture PDFs or generate flashcards — answers include an exam pearl and references.
                 </p>
               </div>
             </div>
 
-            <div role="radiogroup" aria-label="Answer depth" className="flex shrink-0 items-center gap-1 self-start rounded-full border border-slate-200/80 bg-white/70 p-1 dark:border-white/10 dark:bg-white/[0.06]">
+            <div
+              role="radiogroup"
+              aria-label="Answer depth"
+              className="flex shrink-0 items-center gap-1 self-start rounded-full border border-slate-200/80 bg-white/70 p-1 shadow-[inset_0_1px_2px_rgba(15,23,42,0.04)] backdrop-blur-sm dark:border-white/10 dark:bg-white/[0.06]"
+            >
               {TRACK_OPTIONS.map((option) => (
                 <button
                   key={option.id}
@@ -1169,9 +1187,9 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                   title={option.hint}
                   onClick={() => setTrack(option.id)}
                   className={cn(
-                    'h-7 rounded-full px-3 text-[11px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40',
+                    'h-7 rounded-full px-3 text-[11px] font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40',
                     track === option.id
-                      ? 'bg-slate-900 text-white shadow-sm dark:bg-white dark:text-slate-900'
+                      ? 'bg-slate-900 text-white shadow-[0_6px_14px_-8px_rgba(15,23,42,0.6)] dark:bg-white dark:text-slate-900'
                       : 'text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white',
                   )}
                 >
@@ -1191,9 +1209,9 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
             onFocus={() => setComposerFocused(true)}
             onBlur={handleComposerBlur}
             className={cn(
-              'relative rounded-2xl border border-slate-200/80 bg-white/90 px-3.5 pb-3 pt-2.5 shadow-[0_4px_24px_-4px_rgba(15,23,42,0.05),inset_0_1px_0_rgba(255,255,255,1)] backdrop-blur-xl transition-all duration-300 focus-within:border-teal-500/50 focus-within:shadow-[0_8px_30px_-4px_rgba(13,148,136,0.12)] sm:px-4',
-              'dark:border-white/10 dark:bg-[#0F1423]/90',
-              summarizeHint && !attachment && 'border-teal-500 shadow-[0_8px_30px_-4px_rgba(13,148,136,0.12)]',
+              'relative rounded-[20px] border border-slate-200/70 bg-white/90 px-3.5 pb-3 pt-2.5 shadow-[0_12px_36px_-26px_rgba(15,23,42,0.35),inset_0_1px_0_rgba(255,255,255,1)] backdrop-blur-xl transition-all duration-300 focus-within:border-teal-500/45 focus-within:shadow-[0_18px_44px_-24px_rgba(13,148,136,0.3),0_0_0_3px_rgba(20,184,166,0.08)] sm:px-4',
+              'dark:border-white/10 dark:bg-[#0E1322]/90 dark:focus-within:shadow-[0_18px_44px_-24px_rgba(20,184,166,0.35),0_0_0_3px_rgba(45,212,191,0.08)]',
+              summarizeHint && !attachment && 'border-teal-500 shadow-[0_18px_44px_-24px_rgba(13,148,136,0.3),0_0_0_3px_rgba(20,184,166,0.08)]',
             )}
           >
             {/* Mode switch — what the studio should do with the input */}
@@ -1209,9 +1227,9 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                     aria-selected={isActive}
                     onClick={() => selectMode(entry.id)}
                     className={cn(
-                      'inline-flex h-8 shrink-0 touch-manipulation items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40',
+                      'inline-flex h-8 shrink-0 touch-manipulation items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40',
                       isActive
-                        ? 'bg-teal-500/10 text-teal-800 dark:bg-teal-400/15 dark:text-teal-200'
+                        ? 'bg-gradient-to-r from-teal-500/15 via-sky-500/10 to-blue-500/10 text-teal-800 ring-1 ring-inset ring-teal-500/15 dark:from-teal-400/15 dark:via-sky-400/10 dark:to-blue-400/10 dark:text-teal-200 dark:ring-teal-300/15'
                         : 'text-slate-500 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/5 dark:hover:text-white',
                     )}
                   >
@@ -1290,7 +1308,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
               <button
                 type="submit"
                 disabled={!canSubmit}
-                className="ml-auto inline-flex h-9 shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full bg-slate-900 px-4 text-xs font-semibold text-white shadow-sm transition-all duration-200 hover:bg-teal-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/50 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:shadow-none md:ml-2 dark:bg-white dark:text-slate-900 dark:hover:bg-teal-500 dark:hover:text-white dark:disabled:bg-white/15 dark:disabled:text-slate-500"
+                className="ml-auto inline-flex h-9 shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full bg-gradient-to-r from-[#1A73E8] to-[#0D9488] px-4 text-xs font-semibold text-white shadow-[0_10px_20px_-10px_rgba(13,148,136,0.65),inset_0_1px_0_rgba(255,255,255,0.25)] transition-all duration-200 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/50 disabled:cursor-not-allowed disabled:bg-none disabled:bg-slate-300 disabled:shadow-none md:ml-2 dark:disabled:bg-white/15 dark:disabled:text-slate-500"
               >
                 {isThinking ? (
                   <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={2} aria-hidden="true" />
@@ -1330,7 +1348,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                   key={prompt.id}
                   type="button"
                   onClick={() => runStudio(prompt.query, { track: prompt.track, useAttachment: false, mode: prompt.mode })}
-                  className="inline-flex h-8 shrink-0 touch-manipulation snap-start items-center gap-1.5 whitespace-nowrap rounded-full border border-slate-200/70 bg-white/60 px-3 text-[11.5px] font-medium text-slate-600 transition-all hover:border-teal-500/30 hover:bg-white hover:text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-300 dark:hover:bg-white/10 dark:hover:text-white"
+                  className="inline-flex h-8 shrink-0 touch-manipulation snap-start items-center gap-1.5 whitespace-nowrap rounded-full border border-slate-200/70 bg-white/70 px-3 text-[11.5px] font-medium text-slate-600 shadow-[0_1px_0_rgba(255,255,255,0.8)] transition-all hover:border-teal-500/30 hover:bg-white hover:text-slate-900 hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-300 dark:shadow-none dark:hover:bg-white/10 dark:hover:text-white"
                 >
                   {mode === 'flashcards' ? (
                     <Zap className="h-3 w-3 text-amber-500" strokeWidth={2} aria-hidden="true" />
@@ -1365,7 +1383,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                 className="overflow-hidden"
               >
                 <div ref={drawerRef} className="pt-4 sm:pt-5">
-                  <div className="rounded-2xl border border-white/70 bg-white/55 p-3.5 shadow-inner backdrop-blur-xl sm:p-4 md:p-5 dark:border-white/10 dark:bg-white/[0.04]">
+                  <div className="rounded-[20px] border border-white/70 bg-white/65 p-3.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.8)] backdrop-blur-xl sm:p-4 md:p-5 dark:border-white/10 dark:bg-white/[0.04]">
                     {isThinking ? (
                       <ThinkingPanel />
                     ) : result && pending ? (

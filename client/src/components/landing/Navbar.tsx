@@ -158,11 +158,11 @@ export function Navbar(): JSX.Element {
               type="button"
               onClick={() => setCommandOpen(true)}
               aria-label="Open search across all modules"
-              className="flex h-9 items-center gap-2 rounded-full border border-slate-200/80 bg-white/70 px-2.5 text-[12px] text-slate-500 shadow-sm transition-all duration-150 hover:border-[#4285F4]/30 hover:bg-white hover:text-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285F4]/40 sm:px-3 dark:border-white/[0.10] dark:bg-white/[0.06] dark:text-slate-400 dark:hover:border-white/20 dark:hover:bg-white/[0.10] dark:hover:text-white"
+              className="flex h-9 items-center gap-2 rounded-full border border-slate-200/70 bg-white/65 px-2.5 text-[12px] text-slate-500 shadow-[inset_0_1px_0_rgba(255,255,255,0.85)] transition-all duration-150 hover:border-[#4285F4]/30 hover:bg-white hover:text-slate-800 hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285F4]/40 sm:px-3 dark:border-white/[0.10] dark:bg-white/[0.06] dark:text-slate-400 dark:shadow-none dark:hover:border-white/20 dark:hover:bg-white/[0.10] dark:hover:text-white"
             >
               <Search className="h-3.5 w-3.5 shrink-0 text-[#4285F4]" strokeWidth={2} aria-hidden="true" />
               <span className="hidden font-medium sm:inline">Search</span>
-              <kbd className="hidden h-5 items-center rounded border border-slate-200 bg-slate-50 px-1.5 font-mono text-[10px] font-medium text-slate-400 lg:inline-flex dark:border-white/10 dark:bg-white/[0.06] dark:text-slate-500">
+              <kbd className="hidden h-5 items-center rounded-md border border-slate-200/80 bg-white/80 px-1.5 font-mono text-[10px] font-medium text-slate-400 lg:inline-flex dark:border-white/10 dark:bg-white/[0.06] dark:text-slate-500">
                 ⌘K
               </kbd>
             </button>
@@ -171,7 +171,7 @@ export function Navbar(): JSX.Element {
               type="button"
               onClick={toggleTheme}
               aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
-              className="grid h-9 w-9 place-items-center rounded-full text-slate-500 transition-all duration-150 hover:bg-slate-900/[0.06] hover:text-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285F4]/40 dark:text-slate-400 dark:hover:bg-white/[0.10] dark:hover:text-white"
+              className="grid h-9 w-9 place-items-center rounded-full border border-slate-200/70 bg-white/55 text-slate-500 shadow-[inset_0_1px_0_rgba(255,255,255,0.8)] transition-all duration-150 hover:border-slate-300/80 hover:bg-white hover:text-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285F4]/40 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-400 dark:shadow-none dark:hover:bg-white/[0.10] dark:hover:text-white"
             >
               <AnimatePresence mode="wait" initial={false}>
                 <motion.span

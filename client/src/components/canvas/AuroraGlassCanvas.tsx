@@ -36,8 +36,8 @@ interface OrbSpec {
 const ORBS: readonly OrbSpec[] = [
   {
     key: 'google-blue',
-    color: '#C5D8FC',
-    className: '-left-[12%] -top-[26%] h-[68vmax] w-[68vmax] blur-[110px] opacity-95 dark:opacity-[0.32]',
+    color: '#B9D2FF',
+    className: '-left-[14%] -top-[28%] h-[68vmax] w-[68vmax] blur-[110px] opacity-95 dark:opacity-[0.3]',
     ampX: 64,
     ampY: 42,
     phase: 0,
@@ -45,17 +45,26 @@ const ORBS: readonly OrbSpec[] = [
   },
   {
     key: 'google-teal',
-    color: '#B2DDD9',
-    className: 'right-[-14%] top-[2%] h-[60vmax] w-[60vmax] blur-[115px] opacity-90 dark:opacity-[0.28]',
+    color: '#A7DFD6',
+    className: 'right-[-16%] top-[-2%] h-[60vmax] w-[60vmax] blur-[115px] opacity-90 dark:opacity-[0.26]',
     ampX: 54,
     ampY: 58,
     phase: 2.1,
     depth: 0.7,
   },
   {
+    key: 'soft-rose',
+    color: '#F4D3E2',
+    className: 'right-[4%] bottom-[-30%] h-[54vmax] w-[54vmax] blur-[120px] opacity-80 dark:opacity-[0.2]',
+    ampX: 46,
+    ampY: 52,
+    phase: 3.1,
+    depth: 0.85,
+  },
+  {
     key: 'google-green',
-    color: '#C8E6C9',
-    className: 'bottom-[-28%] left-[16%] h-[64vmax] w-[64vmax] blur-[120px] opacity-85 dark:opacity-[0.26]',
+    color: '#D4EAC4',
+    className: 'bottom-[-30%] left-[8%] h-[62vmax] w-[62vmax] blur-[120px] opacity-85 dark:opacity-[0.24]',
     ampX: 72,
     ampY: 40,
     phase: 4.2,
@@ -127,17 +136,42 @@ export function AuroraGlassCanvas(): JSX.Element {
         />
       ))}
 
-      {/* Frosted refractive veil — Google daylight wash */}
-      <div className="absolute inset-0 bg-gradient-to-b from-white/35 via-transparent to-white/50 dark:from-[#0B0F17]/55 dark:via-transparent dark:to-[#0B0F17]/65" />
+      {/* Frosted refractive veil — soft alabaster daylight wash */}
+      <div className="absolute inset-0 bg-gradient-to-b from-white/25 via-white/5 to-white/55 dark:from-[#070B14]/45 dark:via-[#070B14]/25 dark:to-[#070B14]/70" />
+
+      {/* Editorial top spotlight + subtle vignette framing the content */}
+      <div
+        className="absolute inset-0"
+        style={{
+          backgroundImage:
+            'radial-gradient(60% 42% at 50% 0%, rgba(255,255,255,0.85), transparent 70%), radial-gradient(120% 90% at 50% 110%, rgba(15,23,42,0.06), transparent 60%)',
+        }}
+      />
+      <div
+        className="absolute inset-0 hidden dark:block"
+        style={{
+          backgroundImage:
+            'radial-gradient(60% 42% at 50% 0%, rgba(66,133,244,0.12), transparent 70%), radial-gradient(120% 90% at 50% 110%, rgba(0,0,0,0.45), transparent 60%)',
+        }}
+      />
 
       {/* Architectural dot matrix: cards visibly blur these dots behind them. */}
       <div
-        className="absolute inset-0 opacity-[0.18] dark:opacity-[0.10]"
+        className="absolute inset-0 opacity-[0.14] dark:opacity-[0.09]"
         style={{
-          backgroundImage: 'radial-gradient(#94a3b8 1px, transparent 1px)',
-          backgroundSize: '28px 28px',
-          maskImage: 'radial-gradient(ellipse at center, black 40%, transparent 80%)',
-          WebkitMaskImage: 'radial-gradient(ellipse at center, black 40%, transparent 80%)',
+          backgroundImage: 'radial-gradient(#64748b 0.8px, transparent 0.8px)',
+          backgroundSize: '24px 24px',
+          maskImage: 'radial-gradient(ellipse at 50% 32%, black 28%, transparent 76%)',
+          WebkitMaskImage: 'radial-gradient(ellipse at 50% 32%, black 28%, transparent 76%)',
+        }}
+      />
+
+      {/* Fine paper grain keeps the glass surfaces tactile rather than flat. */}
+      <div
+        className="absolute inset-0 opacity-[0.04] mix-blend-multiply dark:opacity-[0.07] dark:mix-blend-screen"
+        style={{
+          backgroundImage:
+            "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E\")",
         }}
       />
     </div>
