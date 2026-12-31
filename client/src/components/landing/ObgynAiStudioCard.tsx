@@ -1346,17 +1346,15 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
       onDrop={handleDrop}
       className={cn('relative', className)}
     >
-      <div className="ai-studio-card relative overflow-hidden rounded-[20px]">
-        <div className="p-4 sm:p-5">
+      <div className="ai-studio-card relative overflow-hidden">
+        <div className="ai-studio-inner relative z-[1]">
           {/* ─── Header: title + depth toggle, nothing else ─────────────────── */}
-          <div className="mb-3.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
-            <div className="flex min-w-0 items-center gap-2">
-              <Stethoscope
-                className="h-[18px] w-[18px] shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]"
-                strokeWidth={1.8}
-                aria-hidden="true"
-              />
-              <h2 className="font-serif text-[19px] leading-tight tracking-[-0.01em] text-slate-900 dark:text-white">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2.5">
+            <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
+              <span className="ai-studio-mark" aria-hidden="true">
+                <Stethoscope className="h-[18px] w-[18px]" strokeWidth={1.8} />
+              </span>
+              <h2 className="font-serif text-[20px] sm:text-[23px] leading-none tracking-[-0.015em] text-[#121830] dark:text-white">
                 Clinical AI Studio
               </h2>
               {!online ? (
@@ -1378,11 +1376,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                   New conversation
                 </button>
               ) : null}
-              <div
-                role="radiogroup"
-                aria-label="Answer depth"
-                className="flex items-center gap-0.5 rounded-full bg-slate-900/[0.05] p-0.5 dark:bg-white/[0.07]"
-              >
+              <div role="radiogroup" aria-label="Answer depth" className="ai-depth-toggle">
                 {TRACK_OPTIONS.map((option) => (
                   <button
                     key={option.id}
@@ -1392,13 +1386,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                     aria-label={`${option.label} — ${option.hint}`}
                     title={option.hint}
                     onClick={() => setTrack(option.id)}
-                    className={cn(
-                      'inline-flex min-h-[32px] min-w-[44px] touch-manipulation items-center justify-center rounded-full px-3 text-[12px] font-semibold transition-colors motion-reduce:transition-none',
-                      FOCUS_RING,
-                      track === option.id
-                        ? 'bg-[#141b34] text-[#f8f7f2] dark:bg-[#d6bc8a] dark:text-[#141b34]'
-                        : 'text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white',
-                    )}
+                    className={cn('ai-depth-option', FOCUS_RING, track === option.id && 'is-active')}
                   >
                     {option.label}
                   </button>
@@ -1451,7 +1439,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
             role="tablist"
             aria-label="Assistant mode"
             onKeyDown={handleTabKeyDown}
-            className="no-scrollbar mb-2.5 inline-flex max-w-full gap-0.5 overflow-x-auto rounded-full bg-slate-900/[0.04] p-0.5 dark:bg-white/[0.06]"
+            className="ai-mode-track mb-3"
           >
             {STUDIO_MODES.map((entry, index) => {
               const isActive = mode === entry.id;
@@ -1468,13 +1456,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                   aria-controls={panelId}
                   tabIndex={isActive ? 0 : -1}
                   onClick={() => selectMode(entry.id)}
-                  className={cn(
-                    'inline-flex min-h-[32px] shrink-0 touch-manipulation items-center rounded-full px-3.5 text-[12.5px] transition-colors motion-reduce:transition-none',
-                    FOCUS_RING,
-                    isActive
-                      ? 'bg-white font-semibold text-slate-900 shadow-[0_1px_3px_rgba(20,27,52,0.12)] dark:bg-[#2e3a63] dark:text-white dark:shadow-none'
-                      : 'font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white',
-                  )}
+                  className={cn('ai-mode-tab', FOCUS_RING, isActive && 'is-active')}
                 >
                   {entry.label}
                 </button>
@@ -1489,12 +1471,12 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
               event.preventDefault();
               if (canSubmit) runStudio(query);
             }}
-            className="relative rounded-[16px] border border-slate-900/[0.1] bg-white px-3 pb-1.5 pt-1.5 shadow-[0_1px_2px_rgba(20,27,52,0.04)] transition-[border-color,box-shadow] focus-within:border-[#b08d4f]/60 focus-within:ring-4 focus-within:ring-[#b08d4f]/10 motion-reduce:transition-none dark:border-white/[0.12] dark:bg-[#0e1322] dark:focus-within:ring-[#d6bc8a]/10"
+            className="ai-composer"
           >
             <div role="tabpanel" id={panelId} aria-labelledby={tabIdFor(mode)}>
               {/* MCQ hand-off context waiting to ride the next Ask */}
               {pendingMcqContext ? (
-                <div className="mt-2 flex items-center gap-2 border-l-2 border-[#b08d4f]/70 py-0.5 pl-3 pr-1">
+                <div className="mx-2 mb-1.5 mt-1.5 flex items-center gap-2 border-l-2 border-[#b08d4f]/70 py-0.5 pl-3 pr-1">
                   <p className="min-w-0 flex-1 text-[11.5px] leading-relaxed text-slate-600 dark:text-slate-300">
                     <span className="font-semibold text-slate-800 dark:text-slate-100">MCQ context attached</span>
                     {pendingMcqContext.moduleTitle ? ` · ${pendingMcqContext.moduleTitle}` : ''}
@@ -1525,7 +1507,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                     exit={{ opacity: 0, y: -4 }}
                     transition={{ duration: reduceMotion ? 0 : 0.18, ease: 'easeOut' }}
                     title="Sent with your next message only, then cleared."
-                    className="mt-2 flex w-fit max-w-full flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-slate-300/80 bg-[#fbfaf7] py-1 pl-2.5 pr-1 dark:border-white/15 dark:bg-white/[0.05]"
+                    className="mb-1.5 ml-1.5 mt-1.5 flex w-fit max-w-full flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-slate-300/80 bg-[#fbfaf7] py-1 pl-2.5 pr-1 dark:border-white/15 dark:bg-white/[0.05]"
                   >
                     <span className={cn('grid h-6 w-7 shrink-0 place-items-center rounded-md font-mono text-[8px] font-bold tracking-wide text-white', attachmentBadge.className)}>
                       {attachmentBadge.label}
@@ -1549,34 +1531,31 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                 ) : null}
               </AnimatePresence>
 
-              <textarea
-                ref={textareaRef}
-                value={query}
-                rows={1}
-                maxLength={MAX_QUERY_CHARS}
-                onChange={(event) => setQuery(event.target.value)}
-                onKeyDown={handleComposerKeyDown}
-                placeholder={turns.length > 0 ? 'Ask a follow-up…' : activeMode.placeholder}
-                aria-label={turns.length > 0 ? 'Ask a follow-up question' : activeMode.ariaLabel}
-                className="max-h-[152px] min-h-[34px] w-full resize-none bg-transparent px-1 py-1.5 text-base leading-relaxed text-slate-800 outline-none placeholder:text-slate-400 sm:text-[14px] dark:text-slate-100 dark:placeholder:text-slate-500"
-              />
-
-              <div className="flex items-center gap-1">
+              <div className="flex items-end gap-1">
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
                   aria-label="Attach a PDF or .txt file"
                   title="Attach a PDF or .txt (max 10 MB). Image OCR is not available yet."
-                  className={cn(
-                    'grid h-9 w-9 shrink-0 touch-manipulation place-items-center rounded-full text-slate-500 transition-colors hover:bg-slate-900/[0.05] hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/[0.08] dark:hover:text-white',
-                    FOCUS_RING,
-                  )}
+                  className={cn('ai-attach', FOCUS_RING)}
                 >
                   <Paperclip className="h-[18px] w-[18px]" strokeWidth={1.8} aria-hidden="true" />
                 </button>
 
+                <textarea
+                  ref={textareaRef}
+                  value={query}
+                  rows={1}
+                  maxLength={MAX_QUERY_CHARS}
+                  onChange={(event) => setQuery(event.target.value)}
+                  onKeyDown={handleComposerKeyDown}
+                  placeholder={turns.length > 0 ? 'Ask a follow-up…' : activeMode.placeholder}
+                  aria-label={turns.length > 0 ? 'Ask a follow-up question' : activeMode.ariaLabel}
+                  className="ai-composer-input min-w-0 flex-1"
+                />
+
                 {query.length > MAX_QUERY_CHARS * 0.8 ? (
-                  <span className="font-mono text-[10.5px] tabular-nums text-slate-500">
+                  <span className="shrink-0 self-center font-mono text-[10.5px] tabular-nums text-slate-500">
                     {query.length}/{MAX_QUERY_CHARS}
                   </span>
                 ) : null}
@@ -1586,21 +1565,18 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                   disabled={!canSubmit}
                   aria-label={isThinking ? 'Working…' : activeMode.submitLabel}
                   title={isThinking ? 'Working…' : activeMode.submitLabel}
-                  className={cn(
-                    'ml-auto grid h-9 w-9 shrink-0 touch-manipulation place-items-center rounded-full bg-[#141b34] text-[#f8f7f2] transition-[background-color,opacity,transform] hover:bg-[#2e3a63] active:scale-95 disabled:cursor-not-allowed disabled:bg-slate-900/[0.07] disabled:text-slate-400 disabled:active:scale-100 motion-reduce:transition-none dark:bg-[#d6bc8a] dark:text-[#141b34] dark:hover:bg-[#e3cf9f] dark:disabled:bg-white/[0.08] dark:disabled:text-slate-500',
-                    FOCUS_RING,
-                  )}
+                  className={cn('ai-send', FOCUS_RING)}
                 >
                   {isThinking ? (
                     <Loader2 className="h-4 w-4 animate-spin" strokeWidth={2} aria-hidden="true" />
                   ) : (
-                    <ArrowUp className="h-4 w-4" strokeWidth={2.2} aria-hidden="true" />
+                    <ArrowUp className="h-[18px] w-[18px]" strokeWidth={2.2} aria-hidden="true" />
                   )}
                 </button>
               </div>
 
               {attachError ? (
-                <p role="alert" className="mt-2 text-[11.5px] font-medium leading-relaxed text-rose-700 dark:text-rose-300">
+                <p role="alert" className="mx-2 mb-1.5 mt-2 text-[11.5px] font-medium leading-relaxed text-rose-700 dark:text-rose-300">
                   {attachError}
                 </p>
               ) : null}
@@ -1619,9 +1595,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
             onChange={handleFileInput}
           />
 
-          <p className="mt-2.5 text-[10.5px] leading-relaxed text-slate-400 dark:text-slate-500">
-            For exam revision — verify doses and guidelines.
-          </p>
+          <p className="ai-disclaimer">For exam revision — verify doses and guidelines.</p>
         </div>
 
         {/* ─── Full-card dropzone overlay ─────────────────────────────────── */}
