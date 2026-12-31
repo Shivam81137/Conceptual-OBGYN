@@ -1,0 +1,302 @@
+{
+ "module": "42",
+ "flashcards": [
+  {
+   "id": "pg42-xf01",
+   "front": "Why assess estrogen status in women with leakage?",
+   "back": "Atrophy and genitourinary syndrome of menopause can aggravate symptoms and vaginal estrogen may help selected women.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg42-xf02",
+   "front": "What defines uncomplicated stress incontinence?",
+   "back": "No previous incontinence surgery, extensive pelvic surgery, radiation, neurogenic dysfunction, bothersome prolapse, voiding symptoms or relevant medical condition.",
+   "sourceSection": "02"
+  },
+  {
+   "id": "pg42-xf03",
+   "front": "What does overflow incontinence imply?",
+   "back": "Leakage with an excessively full bladder from incomplete emptying, needing residual volume assessment.",
+   "sourceSection": "02"
+  },
+  {
+   "id": "pg42-xf04",
+   "front": "Why is continuous leakage a red flag?",
+   "back": "It suggests fistula, ectopic drainage or severe sphincter failure rather than routine stress leakage.",
+   "sourceSection": "07"
+  },
+  {
+   "id": "pg42-xf05",
+   "front": "What is the role of a validated questionnaire?",
+   "back": "Standardised baseline and follow-up assessment of symptoms, bother and quality of life alongside consultation.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg42-xf06",
+   "front": "When is imaging indicated in incontinence?",
+   "back": "For complicating features such as haematuria, recurrent infection, mass, retention or suspected fistula, not routinely.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg42-xf07",
+   "front": "How should fluid intake be advised?",
+   "back": "Review type, amount and timing; avoid excess and poorly timed intake without dehydrating the patient.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xf08",
+   "front": "What exercise advice accompanies pelvic floor training?",
+   "back": "Encourage physical activity that does not repeatedly provoke leakage while rehabilitation proceeds, alongside weight management.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xf09",
+   "front": "What if an antimuscarinic is ineffective?",
+   "back": "Consider dose escalation, alternative formulation, mirabegron alone or combination therapy with early review.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xf10",
+   "front": "Why prefer extended-release antimuscarinics?",
+   "back": "EAU recommends considering extended-release formulations whenever possible for tolerability and adherence.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xf11",
+   "front": "When is vaginal estrogen offered?",
+   "back": "Postmenopausal stress incontinence with vulvovaginal atrophy, or lower urinary symptoms with genitourinary syndrome of menopause.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xf12",
+   "front": "What caution accompanies desmopressin?",
+   "back": "Hyponatraemia risk, sodium monitoring in elderly patients and avoidance if baseline sodium is below normal.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xf13",
+   "front": "What must be warned before botulinum toxin injection?",
+   "back": "Limited duration, urinary infection, increased residual volume and possible prolonged self-catheterisation.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xf14",
+   "front": "How do retropubic and transobturator slings differ?",
+   "back": "Retropubic has better long-term cure but more bladder perforation and voiding dysfunction; transobturator has more groin pain.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xf15",
+   "front": "When should complicated stress incontinence be treated?",
+   "back": "Only in centres with appropriate experience, after careful evaluation and selective cystoscopy or urodynamics.",
+   "sourceSection": "10"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "pg42-xq01",
+   "stem": "Woman with urgency, frequency, nocturia and leakage before reaching toilet, no infection. Syndrome?",
+   "options": [
+    "Overactive bladder with urgency incontinence",
+    "Stress incontinence alone",
+    "Overflow incontinence",
+    "Continuous incontinence"
+   ],
+   "answerIndex": 0,
+   "explanation": "Urgency with frequency and nocturia, with urgency leakage and no infection, fits overactive bladder.",
+   "sourceSection": "02",
+   "caseBased": true
+  },
+  {
+   "id": "pg42-xq02",
+   "stem": "Woman leaks constantly day and night after difficult delivery. Most important next step?",
+   "options": [
+    "Bladder training alone",
+    "Specialist referral for suspected fistula or sphincter injury",
+    "Caffeine reduction alone",
+    "Bulking injection in clinic"
+   ],
+   "answerIndex": 1,
+   "explanation": "Continuous leakage is complicated and needs specialist evaluation.",
+   "sourceSection": "07",
+   "caseBased": true
+  },
+  {
+   "id": "pg42-xq03",
+   "stem": "Woman with mixed leakage says urgency bother dominates. EAU principle?",
+   "options": [
+    "Operate on stress component first always",
+    "Ignore urgency component",
+    "Treat the most bothersome component first",
+    "Use imaging routinely"
+   ],
+   "answerIndex": 2,
+   "explanation": "Mixed incontinence management targets the most bothersome symptom first.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg42-xq04",
+   "stem": "Postmenopausal woman with stress leakage and vaginal atrophy. Adjunct therapy?",
+   "options": [
+    "Oral conjugated estrogen to cure leakage",
+    "Desmopressin",
+    "Antimuscarinic for stress cure",
+    "Vaginal estrogen"
+   ],
+   "answerIndex": 3,
+   "explanation": "Vaginal estrogen is offered with atrophy; oral conjugated estrogen may worsen stress leakage.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg42-xq05",
+   "stem": "Nocturia from nocturnal polyuria in an elderly woman, desmopressin considered. Key safety check?",
+   "options": [
+    "Serum sodium monitoring and hyponatraemia counselling",
+    "Urethral pressure profilometry",
+    "Pad test grading",
+    "Routine urodynamics"
+   ],
+   "answerIndex": 0,
+   "explanation": "Desmopressin requires sodium caution, especially in elderly patients.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg42-xq06",
+   "stem": "Refractory urgency leakage, woman accepts repeat treatment but fears device surveillance. Option to discuss?",
+   "options": [
+    "Augmentation cystoplasty first",
+    "Botulinum toxin bladder-wall injection",
+    "Urinary diversion first",
+    "Vaginal laser outside trial"
+   ],
+   "answerIndex": 1,
+   "explanation": "Botulinum toxin is repeatable but needs catheterisation warning; augmentation is last resort.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg42-xq07",
+   "stem": "Which statement about urodynamics is correct?",
+   "options": [
+    "Perform it routinely in uncomplicated stress leakage",
+    "It grades severity by leak point pressure",
+    "Perform it if findings may change invasive treatment choice",
+    "It replaces history and diary"
+   ],
+   "answerIndex": 2,
+   "explanation": "Selective urodynamics is for uncertainty or invasive decision-making.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg42-xq08",
+   "stem": "Which surgical option has lower efficacy and likely repeat injections?",
+   "options": [
+    "Autologous fascial sling",
+    "Colposuspension",
+    "Retropubic mid-urethral sling",
+    "Urethral bulking agent"
+   ],
+   "answerIndex": 3,
+   "explanation": "Bulking suits low-risk preference with lower efficacy and repeat injections.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xq09",
+   "stem": "Woman with stress leakage failed pelvic floor training and wants surgery. Correct counselling?",
+   "options": [
+    "Offer choice of procedures with balanced risks and benefits",
+    "Promise cure with one mandated operation",
+    "Offer laser outside research",
+    "Avoid discussing mesh"
+   ],
+   "answerIndex": 0,
+   "explanation": "EAU supports a counselled choice among sling, colposuspension, fascial sling and bulking.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg42-xq10",
+   "stem": "Cognitively impaired adult with urgency leakage. Behavioural option?",
+   "options": [
+    "Routine urodynamics",
+    "Prompted or timed voiding",
+    "Long-term antimuscarinic without review",
+    "Desmopressin for leakage"
+   ],
+   "answerIndex": 1,
+   "explanation": "Prompted voiding is offered to cognitively impaired adults.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg42-xq11",
+   "stem": "Which follow-up is required after sacral nerve stimulation?",
+   "options": [
+    "No follow-up",
+    "Sodium monitoring only",
+    "Lifelong surveillance for lead, malfunction and battery issues",
+    "Repeat pad test grading only"
+   ],
+   "answerIndex": 2,
+   "explanation": "Sacral stimulation implants need lifelong surveillance.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xq12",
+   "stem": "Augmentation cystoplasty counselling must include what?",
+   "options": [
+    "Guaranteed dryness",
+    "No surveillance needed",
+    "First-line status",
+    "Small malignancy risk, catheterisation risk and lifelong surveillance"
+   ],
+   "answerIndex": 3,
+   "explanation": "Augmentation follows failure of all other options with lifelong surveillance.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xq13",
+   "stem": "Woman with voiding difficulty and leakage, residual volume needed. Best method?",
+   "options": [
+    "Urethral pressure profilometry",
+    "Ultrasound measurement of post-void residual",
+    "Routine upper tract imaging",
+    "Leak point pressure grading"
+   ],
+   "answerIndex": 1,
+   "explanation": "Ultrasound is preferred for residual volume measurement.",
+   "sourceSection": "08",
+   "caseBased": true
+  },
+  {
+   "id": "pg42-xq14",
+   "stem": "Which drug is a beta-3 agonist?",
+   "options": [
+    "Duloxetine",
+    "Desmopressin",
+    "Mirabegron",
+    "Oxybutynin"
+   ],
+   "answerIndex": 2,
+   "explanation": "Mirabegron is the beta-3 agonist alternative to antimuscarinics.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg42-xq15",
+   "stem": "Recurrent stress leakage after previous surgery. Correct setting?",
+   "options": [
+    "Routine empirical drug therapy only",
+    "Laser clinic outside trial",
+    "No referral needed",
+    "Centre with appropriate experience after careful evaluation"
+   ],
+   "answerIndex": 3,
+   "explanation": "Complicated or recurrent stress incontinence belongs in experienced centres.",
+   "sourceSection": "10",
+   "caseBased": true
+  }
+ ]
+}

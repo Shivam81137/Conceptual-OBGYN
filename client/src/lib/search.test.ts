@@ -52,13 +52,13 @@ describe('module search index', () => {
     });
   });
 
-  it('indexes all 41 modules, their 11 sections and their active-recall content', () => {
-    expect(pgModules).toHaveLength(41);
-    expect(entries.filter((entry) => entry.kind === 'module')).toHaveLength(41);
-    expect(entries.filter((entry) => entry.kind === 'section')).toHaveLength(41 * 11);
+  it('indexes all 45 modules, their 11 sections and their active-recall content', () => {
+    expect(pgModules).toHaveLength(45);
+    expect(entries.filter((entry) => entry.kind === 'module')).toHaveLength(45);
+    expect(entries.filter((entry) => entry.kind === 'section')).toHaveLength(45 * 11);
     expect(entries.filter((entry) => entry.kind === 'flashcard').length).toBeGreaterThan(0);
     expect(entries.filter((entry) => entry.kind === 'mcq').length).toBeGreaterThan(0);
-    expect(entries.filter((entry) => entry.kind === 'pearls').length).toBe(41);
+    expect(entries.filter((entry) => entry.kind === 'pearls').length).toBe(45);
   });
 
   it('finds every module from its title and returns the matching module overview first', () => {
@@ -70,7 +70,7 @@ describe('module search index', () => {
     }
   });
 
-  it('finds note content in every one of the 41 modules', () => {
+  it('finds note content in every one of the 45 modules', () => {
     const sectionEntries = entries.filter((entry) => entry.kind === 'section');
     const tokensByModule = new Map<string, Set<string>>();
     const moduleFrequency = new Map<string, number>();

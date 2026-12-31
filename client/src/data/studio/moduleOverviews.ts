@@ -1,5 +1,5 @@
 /**
- * Hand-edited module overviews for the 41 PG modules.
+ * Hand-edited module overviews for the 45 PG modules.
  *
  * These are the only text shown in the study-page overview card. They are kept
  * separate from the long search/editor summary and sourceTag fields so the
@@ -506,6 +506,26 @@ export const MODULE_OVERVIEWS: Readonly<Record<string, ModuleOverview>> = {
       "Mesh complications and follow-up",
     ],
     guideline: "NICE Guideline NG123 (2019)",
+  },
+  "pg-mod-42-urinary-incontinence-eau-pocket-guidelines-2020": {
+    description: "EAU urinary incontinence guidance converts leakage classification into a strength-rated stepped pathway, from standardised assessment and conservative therapy to matched drugs and counselled invasive treatment. It is especially useful for do-not-do testing rules and mixed incontinence decisions.",
+    learningAreas: ["Classification and assessment", "Conservative and drug therapy", "Invasive urgency treatment", "Stress incontinence surgery", "Follow-up and referral"],
+    guideline: "EAU Pocket Guidelines on Urinary Incontinence 2020",
+  },
+  "pg-mod-43-uncomplicated-stress-ui-acog-committee-opinion-603": {
+    description: "Learn to separate uncomplicated from complicated stress urinary incontinence before primary sling surgery. Master the six-step basic evaluation, key thresholds, and when selective urodynamics or referral is needed instead of routine testing for every woman before surgery.",
+    learningAreas: ["Six-step basic evaluation", "Uncomplicated versus complicated criteria", "Cough stress test technique", "Urodynamics evidence and referral"],
+    guideline: "ACOG Committee Opinion 603, joint with AUGS (2014)",
+  },
+  "pg-mod-44-mtp-amendment-act-2021-comprehensive-abortion-care-india": {
+    description: "Indian abortion law widened in 2021, yet unsafe abortion persists where awareness, providers, affordability and contraception lag. This module links the gestational legal pathway to comprehensive abortion care, confidentiality, referral, counselling and postabortion family planning for PG revision.",
+    learningAreas: ["Legal timeline and 2021 thresholds", "Comprehensive abortion care and safety categories", "Unsafe-abortion burden and barriers", "Eligibility, Medical Board and confidentiality", "Counselling and postabortion contraception"],
+    guideline: "Kumari & Kishore, IJCM 2021; MTP Amendment Act and Rules 2021",
+  },
+  "pg-mod-45-female-sui-surgery-minimum-data-set-sufu-augs-ics-2024": {
+    description: "A research-methods module on the 2024 SUFU, AUGS and ICS minimum data set for female SUI surgery. It converts 33 standards across 4 areas into a practical checklist for appraising papers, counselling with comparable evidence and designing credible studies.",
+    learningAreas: ["Why SUI literature was incomparable", "42 items and 33 standards", "Appraising a surgical paper", "Designing a minimum-data-set study"],
+    guideline: "SUFU/AUGS/ICS 2024 minimum data set",
   },
 };
 

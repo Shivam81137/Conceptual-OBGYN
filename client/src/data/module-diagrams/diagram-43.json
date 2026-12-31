@@ -1,0 +1,77 @@
+[
+ {
+  "title": "From hypermobility to stress leakage",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "How loss of urethral support produces leakage at the moment of cough or exertion.",
+  "source": "Module 43 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Reduced bladder neck support",
+    "detail": "Urethra descends and rotates with strain"
+   },
+   {
+    "label": "Unequal pressure transmission",
+    "detail": "Bladder pressure rises more than urethral closure"
+   },
+   {
+    "label": "Leakage simultaneous with cough",
+    "detail": "Classic stress pattern on history and test"
+   },
+   {
+    "label": "Mobile urethra on examination",
+    "detail": "Displacement 30 degrees or more"
+   }
+  ]
+ },
+ {
+  "title": "Uncomplicated versus complicated features",
+  "kind": "comparison",
+  "section": "07",
+  "caption": "Contrasting the concordant uncomplicated picture with features that divert to further testing.",
+  "source": "Module 43 · Section 07 (Clinical Features)",
+  "nodes": [
+   {
+    "label": "Stress-predominant leakage",
+    "detail": "No predominant urgency or voiding symptoms"
+   },
+   {
+    "label": "Normal urinalysis and residual",
+    "detail": "Residual below 150 mL"
+   },
+   {
+    "label": "Prolapse beyond hymen",
+    "detail": "Complicated; may mask or obstruct"
+   },
+   {
+    "label": "Continuous leakage or retention",
+    "detail": "Complicated; seek fistula or emptying disorder"
+   }
+  ]
+ },
+ {
+  "title": "Preoperative decision algorithm",
+  "kind": "algorithm",
+  "section": "08",
+  "caption": "Basic evaluation first, then a single gatekeeping question before primary sling surgery.",
+  "source": "Module 43 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Complete basic 6-step evaluation",
+    "detail": "History to residual measurement"
+   },
+   {
+    "label": "All uncomplicated criteria met?",
+    "detail": "Includes cough test, mobility, prolapse and urinalysis"
+   },
+   {
+    "label": "Proceed to sling counselling",
+    "detail": "No routine multichannel urodynamics"
+   },
+   {
+    "label": "Selective testing or referral",
+    "detail": "Urodynamics and treat confounders first"
+   }
+  ]
+ }
+]

@@ -1,0 +1,85 @@
+[
+ {
+  "title": "Indian abortion law timeline",
+  "kind": "timeline",
+  "section": "01",
+  "caption": "From legalisation in 1971 to the wider 2021 gestational and confidentiality framework.",
+  "source": "Module 44 · Section 01 (Topic / Clinical Overview)",
+  "nodes": [
+   {
+    "label": "1964: Shanti Lal Shah Committee",
+    "detail": "Committee constituted to investigate rising abortion cases and recommend reform."
+   },
+   {
+    "label": "1971: MTP legalised",
+    "detail": "Act passed in August 1971 against a large unsafe-abortion burden."
+   },
+   {
+    "label": "2000: CAC introduced by IPAS",
+    "detail": "Comprehensive abortion care framed from conception to postabortion care."
+   },
+   {
+    "label": "2002 and 2003: medication amendments",
+    "detail": "Medication abortion to 7 weeks, then certified prescribing outside a facility with emergency backup."
+   },
+   {
+    "label": "2021: amendment framework",
+    "detail": "One opinion to 20 weeks, two opinions to 24 weeks for categories, Medical Board beyond 24 weeks."
+   }
+  ]
+ },
+ {
+  "title": "Drivers of unsafe abortion cascade",
+  "kind": "cascade",
+  "section": "06",
+  "caption": "How contraceptive gaps, stigma, distance and unsupervised pills combine to produce harm.",
+  "source": "Module 44 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Unintended pregnancy",
+    "detail": "Contraception unavailable, unknown or failed, especially for unmarried and teenaged women."
+   },
+   {
+    "label": "Stigma and low awareness",
+    "detail": "Disclosure is feared and legal conditions are poorly understood, delaying care."
+   },
+   {
+    "label": "Distance, cost, provider shortage",
+    "detail": "Registered services are hard to reach from rural and remote areas."
+   },
+   {
+    "label": "Unsupervised pills or informal methods",
+    "detail": "Over-the-counter pills, herbal methods, massage or sharp-object insertion replace supervised care."
+   },
+   {
+    "label": "Complications and delayed presentation",
+    "detail": "Bleeding, infection, perforation or incomplete abortion presents late as a complicated abortion."
+   }
+  ]
+ },
+ {
+  "title": "Gestational threshold scale 2021",
+  "kind": "threshold-scale",
+  "section": "08",
+  "caption": "Opinion requirements rise with gestation, ending in the Medical Board route beyond 24 weeks.",
+  "source": "Module 44 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "Up to 20 weeks: one opinion",
+    "detail": "One registered medical practitioner opinion on statutory grounds, including contraceptive failure."
+   },
+   {
+    "label": "20 to 24 weeks: two opinions",
+    "detail": "Two registered medical practitioner opinions for the 7 prescribed categories only."
+   },
+   {
+    "label": "Beyond 24 weeks: Medical Board",
+    "detail": "State Medical Board decides where substantial fetal abnormalities are diagnosed."
+   },
+   {
+    "label": "At every gestation: confidentiality",
+    "detail": "Name and particulars are not revealed except to a person authorised by law."
+   }
+  ]
+ }
+]

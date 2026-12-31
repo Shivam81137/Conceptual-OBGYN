@@ -40,7 +40,7 @@ export interface PracticeBank {
  */
 export const EXTRA_PRACTICE_COUNTS: Record<string, { flashcards: number; mcqs: number }> =
   Object.fromEntries(
-    Array.from({ length: 41 }, (_, i) => [
+    Array.from({ length: 45 }, (_, i) => [
       String(i + 1).padStart(2, '0'),
       { flashcards: 15, mcqs: 15 },
     ]),

@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { MODULE_FLOWCHARTS } from './moduleFlowcharts';
 
-const MODULE_IDS = Array.from({ length: 41 }, (_, i) => String(i + 1).padStart(2, '0'));
+const MODULE_IDS = Array.from({ length: 45 }, (_, i) => String(i + 1).padStart(2, '0'));
 const KINDS = new Set(['start', 'assess', 'decision', 'action', 'emergency', 'endpoint']);
 
 describe('moduleFlowcharts', () => {
-  it('provides at least one flowchart for every module 01-41', () => {
+  it('provides at least one flowchart for every module 01-45', () => {
     for (const id of MODULE_IDS) {
       expect(MODULE_FLOWCHARTS[id]?.length, `module ${id}`).toBeGreaterThanOrEqual(1);
     }

@@ -10,7 +10,7 @@ describe('module overviews', () => {
   it('covers every PG module and nothing else', () => {
     const ids = pgModules.map((module) => module.id).sort();
     expect(Object.keys(MODULE_OVERVIEWS).sort()).toEqual(ids);
-    expect(pgModules).toHaveLength(41);
+    expect(pgModules).toHaveLength(45);
   });
 
   it.each(pgModules.map((module) => [module.id, module.shortTitle] as const))(

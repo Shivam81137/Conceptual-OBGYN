@@ -41,6 +41,10 @@ import { ANTENATAL_FETAL_SURVEILLANCE_STATPEARLS_MODULE } from '@/data/studio/mo
 import { NORMAL_ABNORMAL_PUBERTY_ENDOTEXT_MODULE } from '@/data/studio/modules/pg/39-normal-abnormal-puberty-endotext';
 import { PHYSIOLOGY_OF_PUBERTY_STATPEARLS_MODULE } from '@/data/studio/modules/pg/40-physiology-of-puberty-statpearls';
 import { URINARY_INCONTINENCE_PELVIC_ORGAN_PROLAPSE_NICE_NG123_MODULE } from '@/data/studio/modules/pg/41-urinary-incontinence-pelvic-organ-prolapse-nice-ng123';
+import { URINARY_INCONTINENCE_EAU_POCKET_GUIDELINES_2020_MODULE } from '@/data/studio/modules/pg/42-urinary-incontinence-eau-pocket-guidelines-2020';
+import { UNCOMPLICATED_STRESS_UI_ACOG_COMMITTEE_OPINION_603_MODULE } from '@/data/studio/modules/pg/43-uncomplicated-stress-ui-acog-committee-opinion-603';
+import { MTP_AMENDMENT_ACT_2021_COMPREHENSIVE_ABORTION_CARE_INDIA_MODULE } from '@/data/studio/modules/pg/44-mtp-amendment-act-2021-comprehensive-abortion-care-india';
+import { FEMALE_SUI_SURGERY_MINIMUM_DATA_SET_SUFU_AUGS_ICS_2024_MODULE } from '@/data/studio/modules/pg/45-female-sui-surgery-minimum-data-set-sufu-augs-ics-2024';
 
 /**
  * Revision Studio registry.
@@ -311,6 +315,30 @@ export const STUDIO_MODULES: readonly StudioModule[] = [
   /* Source: NICE Guideline NG123 (2019)                                    */
   /* ====================================================================== */
   URINARY_INCONTINENCE_PELVIC_ORGAN_PROLAPSE_NICE_NG123_MODULE,
+
+  /* ====================================================================== */
+  /* PG — 42. Urinary Incontinence: EAU Pocket Guidelines 2020 */
+  /* Source: EAU Pocket 2020 */
+  /* ====================================================================== */
+  URINARY_INCONTINENCE_EAU_POCKET_GUIDELINES_2020_MODULE,
+
+  /* ====================================================================== */
+  /* PG — 43. Uncomplicated Stress UI Before Surgery: ACOG Committee Opinion 603 */
+  /* Source: ACOG 603 (2014) */
+  /* ====================================================================== */
+  UNCOMPLICATED_STRESS_UI_ACOG_COMMITTEE_OPINION_603_MODULE,
+
+  /* ====================================================================== */
+  /* PG — 44. MTP (Amendment) Act 2021 & Comprehensive Abortion Care in India */
+  /* Source: Kumari & Kishore, IJCM 2021 */
+  /* ====================================================================== */
+  MTP_AMENDMENT_ACT_2021_COMPREHENSIVE_ABORTION_CARE_INDIA_MODULE,
+
+  /* ====================================================================== */
+  /* PG — 45. Female SUI Surgery Minimum Data Set: SUFU/AUGS/ICS 2024 */
+  /* Source: Rovner et al. 2024 SUFU/AUGS/ICS */
+  /* ====================================================================== */
+  FEMALE_SUI_SURGERY_MINIMUM_DATA_SET_SUFU_AUGS_ICS_2024_MODULE,
 ] as const;
 
 export const modulesForTrack = (track: TrackId): readonly StudioModule[] =>

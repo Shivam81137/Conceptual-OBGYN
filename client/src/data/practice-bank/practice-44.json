@@ -1,0 +1,301 @@
+{
+ "module": "44",
+ "flashcards": [
+  {
+   "id": "pg44-xf01",
+   "front": "Which committee preceded the 1971 Act, and when was it constituted?",
+   "back": "The Shanti Lal Shah Committee, constituted in 1964; it recommended the Bill in 1970.",
+   "sourceSection": "01"
+  },
+  {
+   "id": "pg44-xf02",
+   "front": "What three tiers replaced the safe-unsafe dichotomy described until 2017?",
+   "back": "Safe, less-safe and least-safe abortion, judged by provider, method, information and support.",
+   "sourceSection": "02"
+  },
+  {
+   "id": "pg44-xf03",
+   "front": "Define safe abortion in the three-tier classification.",
+   "back": "Abortion provided by health-care workers using methods recommended by the World Health Organization.",
+   "sourceSection": "02"
+  },
+  {
+   "id": "pg44-xf04",
+   "front": "Which method-and-place combination accounted for 73% of abortions in the 2015 estimates?",
+   "back": "11.5 million, or 73%, were medication abortions done outside health facilities.",
+   "sourceSection": "03"
+  },
+  {
+   "id": "pg44-xf05",
+   "front": "What share of all 2015 abortions were medication abortions overall?",
+   "back": "12.7 million, or 81%, were medication abortions; 2.2 million, or 14%, were surgical.",
+   "sourceSection": "03"
+  },
+  {
+   "id": "pg44-xf06",
+   "front": "What doctor ratio and rural share expose maldistribution in the article?",
+   "back": "1.34 doctors per 1000 citizens in 2017, while 68.8% of the population lived in villages with few doctors.",
+   "sourceSection": "04"
+  },
+  {
+   "id": "pg44-xf07",
+   "front": "Which age group does the article target for early pregnancy-testing education?",
+   "back": "Adolescents aged 10 to 19 years, educated on urine pregnancy kits and access to comprehensive abortion care.",
+   "sourceSection": "05"
+  },
+  {
+   "id": "pg44-xf08",
+   "front": "Why do women treat medical abortion as spacing, and why is that a risk?",
+   "back": "Easy over-the-counter access encourages repeated unsupervised use instead of contraception, without dosage, interval or side-effect knowledge.",
+   "sourceSection": "05"
+  },
+  {
+   "id": "pg44-xf09",
+   "front": "Name informal methods the article describes in rural areas.",
+   "back": "Herbal preparations, abdominal massage and insertion of a stick or sharp object, alongside faith-healer practices.",
+   "sourceSection": "06"
+  },
+  {
+   "id": "pg44-xf10",
+   "front": "What hospital presentation follows unsupervised pill use in the article?",
+   "back": "Many women report as complicated abortions after taking pills without instructions on dosage, interval and side-effects.",
+   "sourceSection": "07"
+  },
+  {
+   "id": "pg44-xf11",
+   "front": "List the 7 prescribed categories for 20 to 24 weeks in brief.",
+   "back": "Sexual assault, rape or incest survivors; minors; marital-status change; major disability; mental illness; fetal malformation; humanitarian or disaster settings.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg44-xf12",
+   "front": "What was the pre-2021 opinion split that examiners use as a trap?",
+   "back": "One opinion up to 12 weeks and two opinions from 12 to 20 weeks, before the 2021 change to one opinion up to 20 weeks.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg44-xf13",
+   "front": "Within what time must the Medical Board opine, and allowed termination occur?",
+   "back": "Board opinion within 3 days of the request; where allowed, termination with counselling within 5 days of the request.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg44-xf14",
+   "front": "What roles does the article propose for ASHA and anganwadi workers?",
+   "back": "Know pill dosage, interval and side-effects, spread awareness, support follow-up, and be incentivised for completion of comprehensive abortion care.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg44-xf15",
+   "front": "What must every flowchart exit include besides the procedure decision?",
+   "back": "Confidentiality, counselling, postabortion care, contraception and follow-up, with referral where the pathway or facility requires it.",
+   "sourceSection": "11"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "pg44-xq01",
+   "stem": "A woman at 18 weeks with contraceptive failure seeks termination. How many opinions are needed?",
+   "options": [
+    "One registered medical practitioner opinion",
+    "Two opinions plus Board approval",
+    "Board approval only",
+    "No opinion is recorded"
+   ],
+   "answerIndex": 0,
+   "explanation": "At 18 weeks she is within the 20-week band, where one opinion suffices and contraceptive failure is covered.",
+   "sourceSection": "08",
+   "caseBased": true
+  },
+  {
+   "id": "pg44-xq02",
+   "stem": "A survivor of rape presents for termination care at 22 weeks; what does the framework require?",
+   "options": [
+    "One opinion only",
+    "Two opinions, prescribed category",
+    "Board decision in all such cases",
+    "Refusal because 20 weeks has passed"
+   ],
+   "answerIndex": 1,
+   "explanation": "Rape survivors are a prescribed category for 20 to 24 weeks, requiring two opinions.",
+   "sourceSection": "08",
+   "caseBased": true
+  },
+  {
+   "id": "pg44-xq03",
+   "stem": "At 24 weeks exactly, a woman with major disability seeks termination. Which band applies?",
+   "options": [
+    "Up to 20 weeks band",
+    "Beyond 24 weeks Board band",
+    "Over 20 and up to 24 weeks band",
+    "Emergency band only"
+   ],
+   "answerIndex": 2,
+   "explanation": "24 weeks is the upper end of the two-opinion prescribed-category band; major disability is a prescribed category.",
+   "sourceSection": "08",
+   "caseBased": true
+  },
+  {
+   "id": "pg44-xq04",
+   "stem": "A woman at 6 weeks wants pills from a pharmacy with no prescription or advice. What is the safest counsel?",
+   "options": [
+    "Take them without instructions",
+    "Use herbal methods instead",
+    "Wait until symptoms force hospital care",
+    "Seek prescription, eligibility assessment, information and emergency backup"
+   ],
+   "answerIndex": 3,
+   "explanation": "Pills should follow prescription and supervision with information and backup; unsupervised use is less-safe and risks complications.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg44-xq05",
+   "stem": "After self-administered pills, a woman presents with heavy bleeding and fever. What is the priority?",
+   "options": [
+    "Emergency assessment, stabilisation and complication care with referral as needed",
+    "Confidentiality paperwork before treatment",
+    "Contraception counselling only",
+    "Discharge without examination"
+   ],
+   "answerIndex": 0,
+   "explanation": "Haemorrhage and infection after unsafe abortion are emergencies; stabilise and treat, protecting confidentiality throughout.",
+   "sourceSection": "07",
+   "caseBased": true
+  },
+  {
+   "id": "pg44-xq06",
+   "stem": "Which statement about CAC is correct?",
+   "options": [
+    "It covers only the procedure day",
+    "It spans conception to postabortion care",
+    "It excludes pain management",
+    "It began in India in 2021"
+   ],
+   "answerIndex": 1,
+   "explanation": "CAC, introduced by IPAS in 2000, spans conception to postabortion care and includes pain management.",
+   "sourceSection": "02"
+  },
+  {
+   "id": "pg44-xq07",
+   "stem": "A trainee says medication abortion was allowed to 7 weeks in 2002, so that must be today's limit. What is the error?",
+   "options": [
+    "No error",
+    "Medication abortion was never allowed",
+    "The 7-week figure is historical; later Rules address medical methods to 9 weeks",
+    "The limit is 24 weeks for pills"
+   ],
+   "answerIndex": 2,
+   "explanation": "The article reports the 2002 position; the later framework addresses medical methods up to 9 weeks for eligible providers.",
+   "sourceSection": "02",
+   "caseBased": true
+  },
+  {
+   "id": "pg44-xq08",
+   "stem": "Which 2015 figure represents abortions in health facilities?",
+   "options": [
+    "11.5 million, or 73%",
+    "12.7 million, or 81%",
+    "15.6 million, or 56%",
+    "3.4 million, or 22%"
+   ],
+   "answerIndex": 3,
+   "explanation": "3.4 million abortions, or 22%, were carried out in health facilities in the 2015 estimates.",
+   "sourceSection": "03"
+  },
+  {
+   "id": "pg44-xq09",
+   "stem": "A district reports 1.34 doctors per 1000 citizens yet rural women cannot reach care. What explains this?",
+   "options": [
+    "Maldistribution: 68.8% lived in villages where few doctors work",
+    "The ratio guarantees rural access",
+    "Abortion is illegal in villages",
+    "Contraception removes all need"
+   ],
+   "answerIndex": 0,
+   "explanation": "National ratios conceal rural scarcity where most of the population lived.",
+   "sourceSection": "04",
+   "caseBased": true
+  },
+  {
+   "id": "pg44-xq10",
+   "stem": "Which factor most directly pushes a stigmatised unmarried teenager towards unsafe care?",
+   "options": [
+    "Excess contraceptive supply",
+    "Stigma plus poor contraceptive and legal awareness",
+    "Too many rural providers",
+    "Mandatory follow-up"
+   ],
+   "answerIndex": 1,
+   "explanation": "Stigma, low awareness and poor contraceptive access are the article's key risks for unmarried and teenaged women.",
+   "sourceSection": "05"
+  },
+  {
+   "id": "pg44-xq11",
+   "stem": "Sharp-object insertion followed by fever and abdominal pain most suggests which complication set?",
+   "options": [
+    "Successful complete abortion",
+    "Contraceptive failure only",
+    "Perforation and infection",
+    "Normal recovery"
+   ],
+   "answerIndex": 2,
+   "explanation": "Dangerous invasive methods risk uterine perforation, haemorrhage and sepsis, requiring emergency care.",
+   "sourceSection": "06",
+   "caseBased": true
+  },
+  {
+   "id": "pg44-xq12",
+   "stem": "Who must constitute Medical Boards, and who sits on them?",
+   "options": [
+    "Each clinic; any two staff",
+    "Pharmacies; pharmacists only",
+    "Courts; judges only",
+    "State or Union Territory; gynaecologist, paediatrician, radiologist or sonologist, plus notified members"
+   ],
+   "answerIndex": 3,
+   "explanation": "Every State and Union Territory constitutes a Board with the specified specialists and notified members.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg44-xq13",
+   "stem": "A Board allows termination beyond 24 weeks. Within what period should it be carried out with counselling?",
+   "options": [
+    "Within 20 weeks",
+    "Within 5 days of the request",
+    "Only after delivery",
+    "No timeframe is described"
+   ],
+   "answerIndex": 1,
+   "explanation": "Under the Rules framework, Board opinion is within 3 days and allowed termination within 5 days of the request.",
+   "sourceSection": "09",
+   "caseBased": true
+  },
+  {
+   "id": "pg44-xq14",
+   "stem": "Which follow-up package completes CAC after termination?",
+   "options": [
+    "No follow-up if bleeding stops",
+    "Only a repeat pregnancy test months later",
+    "Completion check, warning signs, contraception offer and follow-up plan",
+    "Disclosure to family for supervision"
+   ],
+   "answerIndex": 2,
+   "explanation": "Postabortion care confirms completion, safety-nets complications and offers contraception before fertility returns, confidentially.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg44-xq15",
+   "stem": "Which claim about provider expansion is accurate?",
+   "options": [
+    "The 2014 expansion was a draft proposal; enacted care centres on eligible registered medical practitioners",
+    "Nurses were authorised nationally in 2014",
+    "AYUSH practitioners need no training limits",
+    "Provider norms do not vary by gestation"
+   ],
+   "answerIndex": 0,
+   "explanation": "Studies support task-sharing, but the 2014 expansion remained a draft; enacted eligibility is gestation and method specific for registered medical practitioners.",
+   "sourceSection": "10"
+  }
+ ]
+}

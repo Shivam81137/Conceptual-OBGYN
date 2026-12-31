@@ -1,0 +1,89 @@
+[
+ {
+  "title": "Tier classification of 42 evaluated items",
+  "kind": "classification",
+  "section": "02",
+  "caption": "Cumulative tiers from the 2024 Delphi process, with 33 standards mandatory in every study.",
+  "source": "Module 45 · Section 02 (Definition)",
+  "nodes": [
+   {
+    "label": "42 items evaluated",
+    "detail": "Hundreds considered, then narrowed by Delphi balancing value against burden."
+   },
+   {
+    "label": "STANDARD: 33 must include",
+    "detail": "Minimum data set across 4 areas for every SUI surgery publication."
+   },
+   {
+    "label": "ADDITIONAL: specific study",
+    "detail": "Includes standards; examples parity, diary, urodynamics, anaesthesia."
+   },
+   {
+    "label": "OPTIMAL: comprehensive study",
+    "detail": "Includes standard and additional; 48 months follow-up is optimal."
+   },
+   {
+    "label": "UNNECESSARY or LEGACY",
+    "detail": "Not relevant to minimum set; pad testing is the clear example."
+   }
+  ]
+ },
+ {
+  "title": "Four-area cascade for comparable SUI evidence",
+  "kind": "cascade",
+  "section": "08",
+  "caption": "Appraisal moves through design, population, operation and post-treatment outcomes in order.",
+  "source": "Module 45 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "1 Study design",
+    "detail": "Design, eligibility, SUI definition, success criteria, accounting, statistics."
+   },
+   {
+    "label": "2 Pretreatment population",
+    "detail": "Demographics, history, objective SUI, POP-Q, PVR, questionnaire."
+   },
+   {
+    "label": "3 Intraoperative events",
+    "detail": "Procedure, concomitant surgery, cystoscopy, intraoperative complications."
+   },
+   {
+    "label": "4 Post-treatment evaluation",
+    "detail": "Follow-up, examination, PVR, questionnaire, harms, reoperations."
+   },
+   {
+    "label": "Comparable evidence",
+    "detail": "Like-with-like comparison, meta-analysis and counselling become credible."
+   }
+  ]
+ },
+ {
+  "title": "Appraisal algorithm for an SUI surgery paper",
+  "kind": "algorithm",
+  "section": "10",
+  "caption": "Decision sequence for journal club using the 33 standards before accepting cure or safety claims.",
+  "source": "Module 45 · Section 10 (Management)",
+  "nodes": [
+   {
+    "label": "Were success criteria predefined?",
+    "detail": "Objective and subjective success, failure and improved defined in advance."
+   },
+   {
+    "label": "Are all patients accounted for?",
+    "detail": "Eligible, enrolled, lost, excluded and analysed with reasons."
+   },
+   {
+    "label": "Is follow-up at least 6 months for all?",
+    "detail": "Mean or median over 12 months; 48 months or more optimal."
+   },
+   {
+    "label": "Were harms and reoperations sought?",
+    "detail": "Complications by timing and reoperation reason stated explicitly."
+   },
+   {
+    "label": "Compare cautiously or downgrade claim",
+    "detail": "Missing standards that could change conclusion limit comparability."
+   }
+  ]
+ }
+]

@@ -1,0 +1,300 @@
+{
+ "module": "43",
+ "flashcards": [
+  {
+   "id": "pg43-xf01",
+   "front": "Why start counselling with conservative options even when surgery is requested?",
+   "back": "Guideline counselling begins conservatively; sling pathway applies after conservative failure and patient desire for surgery.",
+   "sourceSection": "01"
+  },
+  {
+   "id": "pg43-xf02",
+   "front": "What prevalence of stress incontinence does the opinion estimate?",
+   "back": "15.7% of adult women.",
+   "sourceSection": "04"
+  },
+  {
+   "id": "pg43-xf03",
+   "front": "What proportion of affected women report bother?",
+   "back": "77.5% report bother, and 28.8% of that group report moderate to extreme bother.",
+   "sourceSection": "04"
+  },
+  {
+   "id": "pg43-xf04",
+   "front": "Does the opinion give an incidence rate?",
+   "back": "No. Incidence is not stated and should not be invented or relabelled from prevalence.",
+   "sourceSection": "03"
+  },
+  {
+   "id": "pg43-xf05",
+   "front": "Name drug groups that can affect lower urinary tract function.",
+   "back": "Diuretics, anticholinergics, antihistamines, psychotropics, alpha blockers or agonists, calcium-channel blockers, narcotics, caffeine and alcohol.",
+   "sourceSection": "05"
+  },
+  {
+   "id": "pg43-xf06",
+   "front": "Which examination findings suggest extraurethral leakage?",
+   "back": "Fistula or ectopic ureter; urethral diverticulum can cause dribbling and discharge can mimic urine.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg43-xf07",
+   "front": "Which compartments should be assessed for prolapse?",
+   "back": "Anterior, posterior and apical compartments.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg43-xf08",
+   "front": "How can urethral mobility be assessed besides cotton swab test?",
+   "back": "Point Aa, visualisation, palpation or ultrasonography.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg43-xf09",
+   "front": "What should an elevated residual without prolapse trigger?",
+   "back": "Evaluation of bladder emptying, usually pressure-flow urodynamic study.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg43-xf10",
+   "front": "Which surgical options are named in the opinion?",
+   "back": "Retropubic urethropexies, autologous fascial slings, urethral bulking agents and synthetic midurethral slings.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg43-xf11",
+   "front": "What storage symptoms should history cover?",
+   "back": "Frequency, nocturia, urgency and incontinence.",
+   "sourceSection": "07"
+  },
+  {
+   "id": "pg43-xf12",
+   "front": "What emptying symptoms should history cover?",
+   "back": "Hesitancy, slow stream, intermittency, straining, spraying, incomplete emptying, revoiding, postmicturition leakage, position-dependent voiding and dysuria.",
+   "sourceSection": "07"
+  },
+  {
+   "id": "pg43-xf13",
+   "front": "Why can prolapse both obstruct and mask leakage?",
+   "back": "Prolapse beyond hymen can kink the urethra, impair emptying and hide stress leakage until reduced.",
+   "sourceSection": "06"
+  },
+  {
+   "id": "pg43-xf14",
+   "front": "When is referral advised in this pathway?",
+   "back": "When clinical judgement suggests complicated disease needing specialist female pelvic medicine assessment.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg43-xf15",
+   "front": "What is the flowchart gatekeeping question?",
+   "back": "Whether every uncomplicated criterion is met after the basic 6-step evaluation.",
+   "sourceSection": "11"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "pg43-xq01",
+   "stem": "A woman leaks with running, has urgency-predominant mixed symptoms and cannot reach the toilet. Classification?",
+   "options": [
+    "Uncomplicated",
+    "Complicated",
+    "Occult only",
+    "Normal"
+   ],
+   "answerIndex": 1,
+   "explanation": "Predominant urgency indicates urge component and complicated disease.",
+   "sourceSection": "07",
+   "caseBased": true
+  },
+  {
+   "id": "pg43-xq02",
+   "stem": "A woman has positive cough test but residual 150 mL or more. Best plan?",
+   "options": [
+    "Direct sling without testing",
+    "Evaluate emptying, consider pressure-flow study",
+    "Ignore residual",
+    "Repeat cough test only"
+   ],
+   "answerIndex": 1,
+   "explanation": "Elevated residual is complicated and needs emptying evaluation.",
+   "sourceSection": "09",
+   "caseBased": true
+  },
+  {
+   "id": "pg43-xq03",
+   "stem": "A woman has prolapse beyond hymen and no leakage until prolapse is reduced. Term?",
+   "options": [
+    "Continuous leakage",
+    "Detrusor overactivity",
+    "Occult stress incontinence",
+    "Fistula"
+   ],
+   "answerIndex": 2,
+   "explanation": "Reduction revealing leakage is occult, masked or hidden stress incontinence.",
+   "sourceSection": "08",
+   "caseBased": true
+  },
+  {
+   "id": "pg43-xq04",
+   "stem": "Which is NOT part of the basic 6-step evaluation?",
+   "options": [
+    "History",
+    "Urinalysis",
+    "Routine multichannel urodynamics",
+    "Postvoid residual"
+   ],
+   "answerIndex": 2,
+   "explanation": "Routine urodynamics is selective, not a basic step.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg43-xq05",
+   "stem": "A woman had prior anti-incontinence surgery and leaks again with cough. Pathway?",
+   "options": [
+    "Uncomplicated primary pathway",
+    "No evaluation needed",
+    "Conservative care forbidden",
+    "Complicated; further evaluation or referral"
+   ],
+   "answerIndex": 3,
+   "explanation": "Prior anti-incontinence surgery complicates assessment.",
+   "sourceSection": "07",
+   "caseBased": true
+  },
+  {
+   "id": "pg43-xq06",
+   "stem": "Haematuria on urinalysis in a surgical candidate should lead to what?",
+   "options": [
+    "Own evaluation; not uncomplicated pathway",
+    "Ignore if cough test positive",
+    "Immediate sling",
+    "Bulking agent"
+   ],
+   "answerIndex": 0,
+   "explanation": "Urinalysis must be negative for infection or haematuria.",
+   "sourceSection": "09",
+   "caseBased": true
+  },
+  {
+   "id": "pg43-xq07",
+   "stem": "A woman with neurologic disease leaks with exertion. Classification?",
+   "options": [
+    "Uncomplicated",
+    "Complicated",
+    "Occult",
+    "Functional only"
+   ],
+   "answerIndex": 1,
+   "explanation": "Neurologic disease can affect lower urinary tract function.",
+   "sourceSection": "05",
+   "caseBased": true
+  },
+  {
+   "id": "pg43-xq08",
+   "stem": "What volume anchor is used for standing cough test sensitivity?",
+   "options": [
+    "150 mL",
+    "30 mL",
+    "300 mL",
+    "6 mL"
+   ],
+   "answerIndex": 2,
+   "explanation": "Minimum bladder volume is 300 mL if not full.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg43-xq09",
+   "stem": "Which questionnaire domain helps separate stress from urge contribution?",
+   "options": [
+    "Bother and relative symptom contribution",
+    "Residual volume",
+    "Urethral angle",
+    "Prolapse stage only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Validated questionnaires assess bother, severity and stress versus urge contribution.",
+   "sourceSection": "07"
+  },
+  {
+   "id": "pg43-xq10",
+   "stem": "A woman desires sling surgery but conservative care has not been tried. First counselling step?",
+   "options": [
+    "Book sling immediately",
+    "Order urodynamics routinely",
+    "Measure mobility only",
+    "Begin with conservative options"
+   ],
+   "answerIndex": 3,
+   "explanation": "Counselling should begin with conservative options.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg43-xq11",
+   "stem": "Delayed leakage after cough with urgency suggests which mechanism?",
+   "options": [
+    "Hypermobility only",
+    "Fistula",
+    "Detrusor overactivity",
+    "Retention"
+   ],
+   "answerIndex": 2,
+   "explanation": "Delayed loss suggests cough-induced detrusor overactivity.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg43-xq12",
+   "stem": "Which factor predicts higher sling failure?",
+   "options": [
+    "Mobile urethra",
+    "Immobile urethra",
+    "Negative urinalysis",
+    "Residual below 150 mL"
+   ],
+   "answerIndex": 1,
+   "explanation": "Immobile urethra carries 1.9-fold higher failure.",
+   "sourceSection": "06"
+  },
+  {
+   "id": "pg43-xq13",
+   "stem": "A woman has recurrent infections meeting 2 in 6 months. Effect on pathway?",
+   "options": [
+    "Complicated feature",
+    "Still automatically uncomplicated",
+    "Irrelevant",
+    "Positive cough test"
+   ],
+   "answerIndex": 0,
+   "explanation": "Recurrent infection is a complicating feature.",
+   "sourceSection": "07",
+   "caseBased": true
+  },
+  {
+   "id": "pg43-xq14",
+   "stem": "What outcome timing showed no benefit from routine urodynamics?",
+   "options": [
+    "Before conservative care",
+    "During cough test",
+    "At residual measurement",
+    "1 year after sling surgery"
+   ],
+   "answerIndex": 3,
+   "explanation": "Outcomes at 1 year were the same in uncomplicated disease.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg43-xq15",
+   "stem": "Shared decision-making should explain what?",
+   "options": [
+    "Only operation date",
+    "That urgency always resolves",
+    "Why urodynamics is or is not added and what surgery cannot fix",
+    "That testing is never useful"
+   ],
+   "answerIndex": 2,
+   "explanation": "Explain rationale, limits and separate problems needing treatment.",
+   "sourceSection": "10"
+  }
+ ]
+}

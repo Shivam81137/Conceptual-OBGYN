@@ -1,0 +1,89 @@
+[
+ {
+  "title": "Mechanisms of leakage by type",
+  "kind": "classification",
+  "section": "07",
+  "caption": "Stress, urgency, mixed, overflow and continuous leakage arise by different mechanisms and need different first steps.",
+  "source": "Module 42 · Section 07 (Clinical Features)",
+  "nodes": [
+   {
+    "label": "Stress leakage",
+    "detail": "Urethral support or sphincter failure lets exertion overcome closure pressure."
+   },
+   {
+    "label": "Urgency leakage",
+    "detail": "Detrusor overactivity or afferent hypersensitivity creates undeferrable urgency."
+   },
+   {
+    "label": "Mixed leakage",
+    "detail": "Both mechanisms coexist; treat the most bothersome component first."
+   },
+   {
+    "label": "Overflow leakage",
+    "detail": "Incomplete emptying leaves an overfull bladder that leaks."
+   },
+   {
+    "label": "Continuous leakage",
+    "detail": "Constant leakage suggests fistula or profound sphincter failure."
+   }
+  ]
+ },
+ {
+  "title": "From pelvic floor failure to stress leakage",
+  "kind": "causal-chain",
+  "section": "06",
+  "caption": "Support failure and sphincter weakness convert a cough into leakage when closure pressure is overcome.",
+  "source": "Module 42 · Section 06 (Pathophysiology)",
+  "nodes": [
+   {
+    "label": "Pelvic floor injury",
+    "detail": "Delivery, ageing, obesity and straining weaken support."
+   },
+   {
+    "label": "Loss of urethral support",
+    "detail": "The urethra is less well compressed during exertion."
+   },
+   {
+    "label": "Pressure rise on coughing",
+    "detail": "Abdominal pressure is transmitted to the bladder."
+   },
+   {
+    "label": "Closure pressure exceeded",
+    "detail": "Bladder pressure transiently exceeds urethral closure."
+   },
+   {
+    "label": "Stress leakage",
+    "detail": "Small-volume leakage occurs synchronously with effort."
+   }
+  ]
+ },
+ {
+  "title": "Selective testing decision pathway",
+  "kind": "algorithm",
+  "section": "08",
+  "caption": "Standardised assessment first, with urodynamics and imaging reserved for cases where results change management.",
+  "source": "Module 42 · Section 08 (Diagnosis)",
+  "nodes": [
+   {
+    "label": "History, examination, diary, urinalysis",
+    "detail": "Classify leakage and judge complexity in every patient."
+   },
+   {
+    "label": "Is disease complicated or uncertain?",
+    "detail": "Previous surgery, prolapse, retention, haematuria or neurological signs change the pathway."
+   },
+   {
+    "label": "Conservative therapy first",
+    "detail": "Lifestyle, pelvic floor training and bladder training by mechanism."
+   },
+   {
+    "label": "Will urodynamics change invasive choice?",
+    "detail": "Selective urodynamics only when the answer alters treatment."
+   },
+   {
+    "label": "Counselled drug or invasive therapy",
+    "detail": "Match treatment to predominant mechanism and patient goal."
+   }
+  ]
+ }
+]

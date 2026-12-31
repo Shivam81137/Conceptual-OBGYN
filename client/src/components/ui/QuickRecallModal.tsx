@@ -98,7 +98,7 @@ function HighlightedText({ text, tokens }: { text: string; tokens: readonly stri
  * ---------------------------------------------------------------------------
  * Google Spotlight-style ⌘K palette. Opens from the navbar pill, the landing
  * hero search bar, or Cmd/Ctrl + K. It searches the complete Revision Studio
- * corpus — all 41 PG modules, their 11 finalized note sections (tables,
+ * corpus — all 45 PG modules, their 11 finalized note sections (tables,
  * alerts and flowcharts included), golden rules/traps, flashcards, MCQs — plus
  * every pearl saved in the Offline Vault. Selecting a result deep-links to the
  * module and, when applicable, scrolls to the matched section or opens the
@@ -374,7 +374,7 @@ export function QuickRecallModal(): JSX.Element {
         selectableItems.length === 1 ? '' : 's'
       }${loadingNotes ? ' · loading notes…' : indexStatus === 'partial' ? ' · some notes unavailable' : ''}`
     : loadingNotes
-      ? 'Indexing all 41 modules…'
+      ? 'Indexing all 45 modules…'
       : indexStatus === 'partial'
         ? `${sectionCount} sections · ${pearls.length} saved · some notes unavailable`
         : sectionCount > 0
@@ -611,10 +611,10 @@ export function QuickRecallModal(): JSX.Element {
                   {loadingNotes ? (
                     <span className="inline-flex items-center gap-2">
                       <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />
-                      Loading all 41 module notes…
+                      Loading all 45 module notes…
                     </span>
                   ) : (
-                    'No exact or close match across all 41 modules — try another term.'
+                    'No exact or close match across all 45 modules — try another term.'
                   )}
                 </li>
               ) : null}

@@ -1,0 +1,300 @@
+{
+ "module": "45",
+ "flashcards": [
+  {
+   "id": "pg45-xf01",
+   "front": "In journal club, first question on cure rate?",
+   "back": "Were objective and subjective success criteria predefined?",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg45-xf02",
+   "front": "What year was the first AUA minimum data set?",
+   "back": "1997, when the American Urological Association published the first minimum data set for female stress incontinence surgery reporting.",
+   "sourceSection": "01"
+  },
+  {
+   "id": "pg45-xf03",
+   "front": "What year is the SUFU AUGS ICS consensus?",
+   "back": "2024, when the SUFU, AUGS and ICS working group published the common standard minimum data set.",
+   "sourceSection": "01"
+  },
+  {
+   "id": "pg45-xf04",
+   "front": "Delphi balanced what two forces?",
+   "back": "Comprehensiveness and burden of adoption.",
+   "sourceSection": "02"
+  },
+  {
+   "id": "pg45-xf05",
+   "front": "Name 3 STANDARD demographics.",
+   "back": "Age, body mass index, race or ethnicity.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg45-xf06",
+   "front": "POP-Q is used for what baseline standard?",
+   "back": "Staging associated pelvic organ prolapse.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg45-xf07",
+   "front": "PVR method examples?",
+   "back": "Catheterisation or ultrasound; method must be specified.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg45-xf08",
+   "front": "UDI-6 and IIQ-7 are examples of what?",
+   "back": "Short validated patient-reported outcome questionnaires.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg45-xf09",
+   "front": "ICIQ-SF role in this framework?",
+   "back": "An example validated questionnaire; no single preferred questionnaire was mandated.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg45-xf10",
+   "front": "Concomitant prolapse repair: report or ignore?",
+   "back": "Report and account for it; state explicitly if none was done.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg45-xf11",
+   "front": "Bladder perforation during sling surgery: report?",
+   "back": "Yes, as intraoperative complication or adverse event.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg45-xf12",
+   "front": "Complications timing example?",
+   "back": "Within 6 weeks or between 6 weeks and 12 months.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg45-xf13",
+   "front": "De novo urgency claim needs what baseline?",
+   "back": "Baseline urgency or mixed incontinence status.",
+   "sourceSection": "05"
+  },
+  {
+   "id": "pg45-xf14",
+   "front": "Optimal follow-up threshold?",
+   "back": "Mean or median 48 months or more.",
+   "sourceSection": "06"
+  },
+  {
+   "id": "pg45-xf15",
+   "front": "Minimum list limitation in authors words paraphrased?",
+   "back": "It is a minimum and may not be perfect; implementation may be challenging.",
+   "sourceSection": "10"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "pg45-xq01",
+   "stem": "A woman is dry after a second sling for recurrent SUI. Index outcome?",
+   "options": [
+    "Success",
+    "Failure",
+    "Improved only",
+    "Excluded"
+   ],
+   "answerIndex": 1,
+   "explanation": "Reintervention for recurrent SUI is index failure.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg45-xq02",
+   "stem": "Thesis protocol: which follow-up plan meets STANDARD?",
+   "options": [
+    "Mean 12 months, some 1 month",
+    "All 6 weeks",
+    "All at least 6 months, mean over 12 months",
+    "No follow-up stated"
+   ],
+   "answerIndex": 2,
+   "explanation": "Both minimum for all and mean or median threshold apply.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg45-xq03",
+   "stem": "Paper omits prior mesh history in reoperated women. Main risk?",
+   "options": [
+    "Confounding by prior treatment",
+    "Pad test error",
+    "Anaesthesia bias only",
+    "No risk"
+   ],
+   "answerIndex": 0,
+   "explanation": "Prior SUI or POP intervention and mesh separate naive from reoperated cases.",
+   "sourceSection": "05",
+   "caseBased": true
+  },
+  {
+   "id": "pg45-xq04",
+   "stem": "Which baseline set is complete?",
+   "options": [
+    "Age only",
+    "Urodynamics only",
+    "Pad test only",
+    "Age, BMI, race or ethnicity, POP-Q, PVR, questionnaire"
+   ],
+   "answerIndex": 3,
+   "explanation": "These are pretreatment standards.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg45-xq05",
+   "stem": "New bulking agent study uses telephone satisfaction only. Weakness?",
+   "options": [
+    "No objective outcome or examination",
+    "Too much follow-up",
+    "CONSORT used",
+    "Questionnaire validated"
+   ],
+   "answerIndex": 0,
+   "explanation": "Objective and subjective outcomes, examination, PVR and harms are expected.",
+   "sourceSection": "07",
+   "caseBased": true
+  },
+  {
+   "id": "pg45-xq06",
+   "stem": "How many areas contain the 33 standards?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "42"
+   ],
+   "answerIndex": 2,
+   "explanation": "Design, pretreatment, intraoperative, post-treatment.",
+   "sourceSection": "01"
+  },
+  {
+   "id": "pg45-xq07",
+   "stem": "ADDITIONAL tier is best described as:",
+   "options": [
+    "Replaces standards",
+    "Mandatory pad testing",
+    "Legacy items",
+    "Specific-study items inclusive of standards"
+   ],
+   "answerIndex": 3,
+   "explanation": "Additional items build on the standard minimum set when feasible, but they are not part of the must-include core.",
+   "sourceSection": "02"
+  },
+  {
+   "id": "pg45-xq08",
+   "stem": "Patient develops retention after sling. Reporting needs:",
+   "options": [
+    "Definition, timing and management",
+    "No mention if resolved",
+    "Only satisfaction",
+    "Pad weight"
+   ],
+   "answerIndex": 0,
+   "explanation": "Retention definition, acute or chronic status and management are in complication accounting.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg45-xq09",
+   "stem": "Study calls 6 months long-term. Correct response?",
+   "options": [
+    "Accept label",
+    "Call it optimal",
+    "Replace with exact time and note 48 months is optimal",
+    "Exclude study automatically"
+   ],
+   "answerIndex": 2,
+   "explanation": "Vague labels should be avoided.",
+   "sourceSection": "06",
+   "caseBased": true
+  },
+  {
+   "id": "pg45-xq10",
+   "stem": "Which is UNNECESSARY or LEGACY?",
+   "options": [
+    "Cough stress test",
+    "Pad testing",
+    "PVR",
+    "Questionnaire"
+   ],
+   "answerIndex": 1,
+   "explanation": "Pad testing was judged unnecessary.",
+   "sourceSection": "02"
+  },
+  {
+   "id": "pg45-xq11",
+   "stem": "Observational study accounting should follow which approach?",
+   "options": [
+    "STROBE",
+    "CONSORT only",
+    "POP-Q",
+    "ICIQ-SF"
+   ],
+   "answerIndex": 0,
+   "explanation": "STROBE for observational, CONSORT for trials.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg45-xq12",
+   "stem": "Mesh exposure found at examination but woman is dry. Interpretation?",
+   "options": [
+    "Ignore if dry",
+    "Remove from analysis",
+    "Success only",
+    "Report harm alongside objective and subjective outcome"
+   ],
+   "answerIndex": 3,
+   "explanation": "Harms and cure are reported together.",
+   "sourceSection": "09",
+   "caseBased": true
+  },
+  {
+   "id": "pg45-xq13",
+   "stem": "Adherence of 62 percent refers to what?",
+   "options": [
+    "Post-2024 adoption",
+    "Cure rate",
+    "380 articles from 2005 to 2016 in cited review",
+    "Follow-up rate"
+   ],
+   "answerIndex": 2,
+   "explanation": "Earlier cited compliance sample.",
+   "sourceSection": "03"
+  },
+  {
+   "id": "pg45-xq14",
+   "stem": "Designing protocol, concomitant hysterectomy plan should be:",
+   "options": [
+    "Hidden",
+    "Characterised and accounted for",
+    "Always exclusion",
+    "Additional only"
+   ],
+   "answerIndex": 1,
+   "explanation": "Concomitant surgery is a standard intraoperative item.",
+   "sourceSection": "08",
+   "caseBased": true
+  },
+  {
+   "id": "pg45-xq15",
+   "stem": "Authors limitation of the data set is:",
+   "options": [
+    "It is perfect",
+    "No Delphi used",
+    "Too few areas",
+    "Minimum, may not be perfect, implementation challenging"
+   ],
+   "answerIndex": 3,
+   "explanation": "Minimum framework with implementation burden acknowledged.",
+   "sourceSection": "10"
+  }
+ ]
+}
