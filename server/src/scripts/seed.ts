@@ -92,6 +92,7 @@ const seed = async (): Promise<void> => {
         displayName: 'Demo Aspirant',
         role: 'student',
         trackFocus: 'NEET_PG',
+        emailVerified: true,
         passwordHash: digest.passwordHash,
         passwordSalt: digest.passwordSalt,
         preferences: { theme: 'obsidian', ambientMotion: true, reduceMotion: false, dailyGoalMinutes: 45 },

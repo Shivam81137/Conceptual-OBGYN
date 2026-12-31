@@ -8,7 +8,12 @@ const envelope = apiEnvelopeSchema(historyPayloadSchema);
 const authHeader = (token: string) => ({ Authorization: `Bearer ${token}` });
 
 export const fetchHistory = async (token: string, limit = 30): Promise<HistoryPayload> =>
-  (await apiRequest(`/history?limit=${limit}`, envelope, { headers: authHeader(token) })).data;
+  (
+    await apiRequest(`/history?limit=${limit}`, envelope, {
+      headers: authHeader(token),
+      credentials: 'include',
+    })
+  ).data;
 
 export const syncHistory = async (
   token: string,
@@ -20,6 +25,7 @@ export const syncHistory = async (
       method: 'POST',
       body: JSON.stringify({ mode, state }),
       headers: authHeader(token),
+      credentials: 'include',
       timeoutMs: 20_000,
     })
   ).data;

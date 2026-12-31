@@ -49,7 +49,10 @@ export const createApp = (): Application => {
     methods: ['GET', 'POST', 'PATCH', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization', 'X-Request-Id'],
     exposedHeaders: ['X-Request-Id', 'RateLimit-Remaining', 'RateLimit-Reset'],
-    credentials: false,
+    /* Credentialed for the HttpOnly refresh cookie. Safe because origin is
+       reflected only from the exact allowlist above (wildcards are rejected
+       in production by validateProductionEnv). */
+    credentials: true,
     maxAge: 86_400,
   };
 
@@ -91,9 +94,12 @@ export const createApp = (): Application => {
         service: 'Conceptual OBGYN intelligence API',
         apiPrefix: env.API_PREFIX,
         endpoints: [
+          `${env.API_PREFIX}/auth/config`,
           `${env.API_PREFIX}/auth/signup`,
           `${env.API_PREFIX}/auth/login`,
+          `${env.API_PREFIX}/auth/refresh`,
           `${env.API_PREFIX}/auth/me`,
+          `${env.API_PREFIX}/auth/google`,
           `${env.API_PREFIX}/history`,
           `${env.API_PREFIX}/tracks/summary`,
           `${env.API_PREFIX}/tracks/health`,

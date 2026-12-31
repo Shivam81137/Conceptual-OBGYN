@@ -36,7 +36,14 @@ export const errorHandler = (): ErrorRequestHandler => (error, req, res, _next) 
     requestId,
     error: {
       code: httpError.code,
-      message: httpError.status >= 500 && env.isProduction ? 'The revision service encountered an internal error.' : httpError.message,
+      /* Mask unexpected 5xx detail in production, but keep our own safe
+         operational messages (e.g. auth DATABASE_UNAVAILABLE 503s) readable. */
+      message:
+        httpError.status >= 500 &&
+        env.isProduction &&
+        (httpError.code === 'INTERNAL_ERROR' || httpError.code === 'AI_PIPELINE_ERROR')
+          ? 'The revision service encountered an internal error.'
+          : httpError.message,
       ...(httpError.details ? { details: httpError.details } : {}),
     },
   };

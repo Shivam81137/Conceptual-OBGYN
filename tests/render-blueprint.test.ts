@@ -31,6 +31,21 @@ describe('Render blueprint provisioning', () => {
     expect(yaml).toMatch(/startCommand:.*@conceptual-obgyn\/server/);
   });
 
+  it('render.yaml declares the auth dashboard vars as sync: false', () => {
+    for (const key of [
+      'APP_URL',
+      'RESEND_API_KEY',
+      'AUTH_EMAIL_FROM',
+      'GOOGLE_CLIENT_ID',
+      'GOOGLE_CLIENT_SECRET',
+      'GOOGLE_REDIRECT_URI',
+    ]) {
+      const block = yaml.match(new RegExp(`-\\s*key:\\s*${key}\\b([\\s\\S]*?)(?=\\n\\s*-\\s*key:|\\n\\s*$)`));
+      expect(block, `${key} env var declared in render.yaml`).not.toBeNull();
+      expect(block![1]).toMatch(/sync:\s*false/);
+    }
+  });
+
   it('render.yaml build runs the blueprint verification first', () => {
     expect(yaml).toContain('node scripts/verify-render-blueprint.mjs');
   });

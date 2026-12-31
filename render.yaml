@@ -24,6 +24,21 @@ services:
         sync: false
       - key: MONGODB_URI
         sync: false
+      # Auth (see AUTHENTICATION.md). APP_URL + CORS_ORIGINS must be the exact
+      # https client origin; MONGODB_URI is required in production or auth
+      # returns 503. Resend/Google vars are optional but must be complete sets.
+      - key: APP_URL
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: AUTH_EMAIL_FROM
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REDIRECT_URI
+        sync: false
       - key: GEMINI_API_KEY
         sync: false
       - key: GROQ_API_KEY

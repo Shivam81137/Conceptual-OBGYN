@@ -52,6 +52,11 @@ export interface RequestOptions {
   method?: 'GET' | 'POST';
   body?: BodyInit | null;
   headers?: Record<string, string>;
+  /**
+   * Cookie behaviour. Defaults to 'omit' so public APIs stay credential-free;
+   * auth/history calls pass 'include' so the HttpOnly refresh cookie flows.
+   */
+  credentials?: RequestCredentials;
 }
 
 /**
@@ -63,7 +68,7 @@ export async function apiRequest<TSchema extends z.ZodTypeAny>(
   schema: TSchema,
   options: RequestOptions = {},
 ): Promise<z.infer<TSchema>> {
-  const { signal, timeoutMs = REQUEST_TIMEOUT_MS, method = 'GET', body = null, headers } = options;
+  const { signal, timeoutMs = REQUEST_TIMEOUT_MS, method = 'GET', body = null, headers, credentials = 'omit' } = options;
   const controller = new AbortController();
   const timeout = window.setTimeout(() => controller.abort('timeout'), timeoutMs);
 
@@ -89,7 +94,7 @@ export async function apiRequest<TSchema extends z.ZodTypeAny>(
         ...(typeof body === 'string' ? { 'Content-Type': 'application/json' } : {}),
         ...headers,
       },
-      credentials: 'omit',
+      credentials,
       mode: 'cors',
     });
 

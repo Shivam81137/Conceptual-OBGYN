@@ -66,9 +66,10 @@ export default function App(): JSX.Element {
   useTheme();
   useHistorySync();
 
-  /* Re-validate a stored student session once on startup. */
+  /* Restore the session from the refresh cookie and handle auth email/Google
+     link params once on startup. */
   useEffect(() => {
-    void useAuthStore.getState().refresh();
+    void useAuthStore.getState().initialize();
   }, []);
 
   const legacyTarget = LEGACY_ROUTES[pathname];

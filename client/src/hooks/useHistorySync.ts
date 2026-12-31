@@ -11,6 +11,8 @@ const DEBOUNCE_MS = 1500;
 
 /** True once this tab has held a session — so a later sign-out knows to wipe the device copy. */
 let hadSession = false;
+/** Whose study data is currently on the device, so an account switch wipes it first. */
+let deviceUserId: string | null = null;
 
 const snapshot = (): StudyStatePayload => {
   const studio = useStudioStore.getState();
@@ -46,26 +48,34 @@ const clearLocalStudy = (): void => {
 
 /**
  * Keeps the signed-in student's study history in the database.
- *  1. On sign-in (or app start with a stored session): one `merge` sync — device
+ *  1. On sign-in (or app start with a restored session): one `merge` sync — device
  *     work done before signing up is kept, account history is restored.
  *  2. Afterwards: any change to the study stores is pushed (debounced) as `replace`.
  *  3. On sign-out: the local copy is cleared (it lives safely in the account).
  * Offline failures never interrupt studying; the next change retries.
+ *
+ * The effect keys on the user id, not the access token: tokens rotate on every
+ * refresh and must not re-run the merge. Each push fetches a fresh token via
+ * `ensureFreshToken`, and a 401 forces one refresh + one retry before giving
+ * up — the student is only signed out when the refresh itself is rejected.
  */
 export function useHistorySync(): void {
-  const token = useAuthStore((state) => state.token);
+  const userId = useAuthStore((state) => state.user?.id ?? null);
 
   useEffect(() => {
     const { setSnapshot, setStatus, clear } = useHistoryStore.getState();
 
-    if (!token) {
+    if (!userId) {
       if (hadSession) {
         hadSession = false;
+        deviceUserId = null;
         clearLocalStudy();
         clear();
       }
       return undefined;
     }
+    if (deviceUserId && deviceUserId !== userId) clearLocalStudy();
+    deviceUserId = userId;
     hadSession = true;
 
     let cancelled = false;
@@ -75,7 +85,28 @@ export function useHistorySync(): void {
     const push = async (mode: 'merge' | 'replace'): Promise<void> => {
       setStatus('syncing');
       try {
-        const payload = await syncHistory(token, mode, snapshot());
+        let token = await useAuthStore.getState().ensureFreshToken();
+        if (cancelled) return;
+        if (!token) {
+          /* No usable token (offline refresh, or session ended and was cleared). */
+          if (useAuthStore.getState().user) setStatus('offline');
+          return;
+        }
+
+        let payload;
+        try {
+          payload = await syncHistory(token, mode, snapshot());
+        } catch (error) {
+          if (!(error instanceof ApiError) || error.status !== 401) throw error;
+          /* Access token rejected — force one refresh and retry exactly once. */
+          token = await useAuthStore.getState().ensureFreshToken(true);
+          if (cancelled) return;
+          if (!token) {
+            if (useAuthStore.getState().user) setStatus('offline');
+            return;
+          }
+          payload = await syncHistory(token, mode, snapshot());
+        }
         if (cancelled) return;
         if (mode === 'merge') applyToStores(payload.state);
         setSnapshot(payload.stats, payload.recentEvents);
@@ -84,7 +115,8 @@ export function useHistorySync(): void {
       } catch (error) {
         if (cancelled) return;
         if (error instanceof ApiError && error.status === 401) {
-          useAuthStore.getState().signOut();
+          /* Still rejected after a forced refresh — the session is truly over. */
+          void useAuthStore.getState().signOut();
           return;
         }
         setStatus('offline');
@@ -109,5 +141,5 @@ export function useHistorySync(): void {
       unsubscribeStudio();
       unsubscribeRecall();
     };
-  }, [token]);
+  }, [userId]);
 }

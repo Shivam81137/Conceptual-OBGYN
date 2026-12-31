@@ -6,8 +6,9 @@ import { TRACK_IDS } from '../modules/tracks/tracks.schema.js';
  * User — the study profile.
  * Authentication material is stored as scrypt(salt, hash) using Node's built-in
  * crypto, so the scaffold has production-grade password handling without pulling
- * a native bcrypt dependency. Swap in an OAuth provider later without touching
- * the study-progress fields.
+ * a native bcrypt dependency. Google-only accounts have no password digest
+ * (null hash/salt) and sign in through OAuth; they can add a password later via
+ * the password-reset flow.
  */
 const preferenceSchema = new Schema(
   {
@@ -32,8 +33,32 @@ const userSchema = new Schema(
     displayName: { type: String, required: true, trim: true, minlength: 2, maxlength: 80 },
     role: { type: String, enum: ['student', 'mentor', 'admin'], default: 'student', index: true },
     trackFocus: { type: String, required: true, enum: TRACK_IDS, default: 'NEET_PG', index: true },
-    passwordHash: { type: String, required: true, select: false },
-    passwordSalt: { type: String, required: true, select: false },
+    /*
+     * Defaults to false for new accounts. Legacy documents created before this
+     * field existed have no value; the repository maps a missing value to
+     * `true` (those accounts predate verification — see AUTHENTICATION.md).
+     */
+    emailVerified: { type: Boolean, default: false },
+    /*
+     * Google `sub` claim, unique among accounts that have one. A partial index
+     * (not `sparse`) because sparse indexes still index explicit `null` values,
+     * which would make the second password-only account collide.
+     */
+    googleId: {
+      type: String,
+      default: null,
+      select: false,
+      index: { unique: true, partialFilterExpression: { googleId: { $type: 'string' } } },
+    },
+    /** Null for Google-only accounts. */
+    passwordHash: { type: String, default: null, select: false },
+    passwordSalt: { type: String, default: null, select: false },
+    /*
+     * Bumped on password reset/change and logout-everywhere. Access JWTs carry
+     * the version they were issued with, so bumping revokes outstanding access
+     * tokens immediately instead of waiting for their 15-minute expiry.
+     */
+    tokenVersion: { type: Number, default: 0, min: 0 },
     targetExamDate: { type: Date, default: null },
     studyStreakDays: { type: Number, default: 0, min: 0 },
     revisionXp: { type: Number, default: 0, min: 0 },

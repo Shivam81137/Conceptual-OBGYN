@@ -3,6 +3,9 @@ import { createApp } from './app.js';
 import { env } from './config/env.js';
 import { connectDatabase, disconnectDatabase, getDatabaseStatus } from './config/database.js';
 import { logger } from './utils/logger.js';
+import { AuthActionTokenModel } from './models/AuthActionToken.js';
+import { AuthSessionModel } from './models/AuthSession.js';
+import { UserModel } from './models/User.js';
 
 /**
  * Process lifecycle: connect → listen → graceful shutdown.
@@ -14,6 +17,19 @@ const bootstrap = async (): Promise<void> => {
 
   if (!database.ready) {
     logger.warn('starting in seed mode', { reason: database.reason ?? 'database not connected' });
+  } else {
+    /*
+     * autoIndex is off in production, but auth correctness depends on its
+     * indexes (unique email/googleId/token hashes, TTL cleanup). Ensure them
+     * explicitly; createIndexes only adds missing indexes, never drops.
+     */
+    try {
+      await Promise.all([UserModel.createIndexes(), AuthSessionModel.createIndexes(), AuthActionTokenModel.createIndexes()]);
+    } catch (error) {
+      logger.error('failed to ensure auth indexes', {
+        error: error instanceof Error ? error.message : String(error),
+      });
+    }
   }
 
   const app = createApp();

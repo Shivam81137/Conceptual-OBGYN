@@ -207,11 +207,23 @@ export function Navbar(): JSX.Element {
               <>
                 <button
                   type="button"
-                  className="action-quiet h-9 max-w-[9rem] truncate px-3 text-[12.5px]"
+                  className="action-quiet relative h-9 max-w-[9rem] px-3 text-[12.5px]"
                   aria-expanded={noteOpen}
+                  aria-label={
+                    user.emailVerified
+                      ? `Account menu for ${user.displayName}`
+                      : `Account menu for ${user.displayName} — email not verified`
+                  }
                   onClick={() => setNoteOpen((open) => !open)}
                 >
-                  {user.displayName.split(' ')[0]}
+                  <span className="truncate">{user.displayName.split(' ')[0]}</span>
+                  {!user.emailVerified ? (
+                    <span
+                      aria-hidden="true"
+                      title="Email not verified"
+                      className="absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-amber-400"
+                    />
+                  ) : null}
                 </button>
                 <AnimatePresence>
                   {noteOpen ? (
@@ -225,13 +237,29 @@ export function Navbar(): JSX.Element {
                     >
                       <p className="truncate text-sm font-semibold text-slate-800 dark:text-slate-100">{user.displayName}</p>
                       <p className="truncate">{user.email}</p>
+                      {!user.emailVerified ? (
+                        <p className="mt-1 inline-flex items-center gap-1.5 font-medium text-amber-600 dark:text-amber-300">
+                          <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-amber-400" />
+                          Email not verified
+                        </p>
+                      ) : null}
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setNoteOpen(false);
+                          openAuth('account');
+                        }}
+                        className="mt-3 block font-medium text-[#4285F4] hover:underline"
+                      >
+                        Account settings
+                      </button>
                       <button
                         type="button"
                         onClick={() => {
                           setNoteOpen(false);
                           openHistory(true);
                         }}
-                        className="mt-3 block font-medium text-[#4285F4] hover:underline"
+                        className="mt-2 block font-medium text-[#4285F4] hover:underline"
                       >
                         My study history
                       </button>
@@ -239,7 +267,7 @@ export function Navbar(): JSX.Element {
                         type="button"
                         onClick={() => {
                           setNoteOpen(false);
-                          signOut();
+                          void signOut();
                         }}
                         className="mt-2 inline-flex items-center gap-1.5 font-medium text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
                       >

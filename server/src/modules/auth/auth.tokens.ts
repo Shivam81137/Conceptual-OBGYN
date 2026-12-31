@@ -1,4 +1,4 @@
-import { createHmac, randomUUID, timingSafeEqual } from 'node:crypto';
+import { createHash, createHmac, randomBytes, randomUUID, timingSafeEqual } from 'node:crypto';
 import { env } from '../../config/env.js';
 
 /**
@@ -6,6 +6,13 @@ import { env } from '../../config/env.js';
  * auth layer needs no extra dependency. Tokens are `header.payload.signature`
  * (base64url). Verification is constant-time, pins the algorithm (no `alg:none`
  * or algorithm confusion), and checks issuer, audience and expiry.
+ *
+ * Access tokens are deliberately short-lived (15 minutes by default). The
+ * `tv` claim carries the user's tokenVersion at issue time; password
+ * reset/change and logout-everywhere bump that version, which revokes
+ * outstanding access tokens immediately. Tokens without `tv` (issued by the
+ * old 7-day scheme) are rejected, so deploying this forces one fresh sign-in
+ * instead of honouring week-long tokens.
  */
 
 const ISSUER = 'conceptual-obgyn-api';
@@ -20,8 +27,10 @@ export interface TokenPayload {
   sub: string;
   iss: string;
   aud: string;
-  /** Unique token id (enables a future revocation list). */
+  /** Unique token id. */
   jti: string;
+  /** User tokenVersion at issue time (revocation epoch). */
+  tv: number;
   /** Issued-at / expiry, seconds since epoch. */
   iat: number;
   exp: number;
@@ -32,13 +41,34 @@ const HEADER = b64url(JSON.stringify({ alg: 'HS256', typ: 'JWT' }));
 
 const sign = (data: string): string => createHmac('sha256', env.AUTH_JWT_SECRET).update(data).digest('base64url');
 
-export const issueToken = (userId: string): { token: string; expiresAtISO: string } => {
+export interface IssueTokenOptions {
+  /** User tokenVersion to embed. Defaults to 0 (new accounts). */
+  tokenVersion?: number;
+  /** Override lifetime in seconds (tests use this to mint expired tokens). */
+  ttlSeconds?: number;
+}
+
+export const issueToken = (
+  userId: string,
+  options: IssueTokenOptions = {},
+): { token: string; expiresAtISO: string } => {
   const iat = Math.floor(Date.now() / 1000);
-  const exp = iat + env.AUTH_TOKEN_TTL_HOURS * 3600;
-  const payload: TokenPayload = { sub: userId, iss: ISSUER, aud: AUDIENCE, jti: randomUUID(), iat, exp };
+  const exp = iat + (options.ttlSeconds ?? env.AUTH_ACCESS_TOKEN_TTL_MINUTES * 60);
+  const payload: TokenPayload = {
+    sub: userId,
+    iss: ISSUER,
+    aud: AUDIENCE,
+    jti: randomUUID(),
+    tv: options.tokenVersion ?? 0,
+    iat,
+    exp,
+  };
   const unsigned = `${HEADER}.${b64url(JSON.stringify(payload))}`;
   return { token: `${unsigned}.${sign(unsigned)}`, expiresAtISO: new Date(exp * 1000).toISOString() };
 };
+
+/** Access-token alias: `issueToken` is kept for existing call sites. */
+export const issueAccessToken = issueToken;
 
 /** Returns the payload for a valid, unexpired token; otherwise null. */
 export const verifyToken = (token: string): TokenPayload | null => {
@@ -57,6 +87,7 @@ export const verifyToken = (token: string): TokenPayload | null => {
     const now = Math.floor(Date.now() / 1000);
     if (typeof payload.sub !== 'string' || payload.sub.length === 0 || payload.sub.length > 64) return null;
     if (payload.iss !== ISSUER || payload.aud !== AUDIENCE) return null;
+    if (typeof payload.tv !== 'number' || !Number.isInteger(payload.tv) || payload.tv < 0) return null;
     if (typeof payload.exp !== 'number' || payload.exp <= now) return null;
     if (typeof payload.iat !== 'number' || payload.iat > now + CLOCK_SKEW_S) return null;
     return payload as TokenPayload;
@@ -64,3 +95,13 @@ export const verifyToken = (token: string): TokenPayload | null => {
     return null;
   }
 };
+
+/* ---------------------------------------------------------- opaque tokens --- */
+
+/**
+ * Refresh and emailed action tokens are opaque: 32 random bytes, base64url.
+ * Only the SHA-256 hash is ever persisted, so storage leaks are not usable.
+ */
+export const createOpaqueToken = (): string => randomBytes(32).toString('base64url');
+
+export const hashOpaqueToken = (token: string): string => createHash('sha256').update(token).digest('hex');

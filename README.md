@@ -98,7 +98,8 @@ npm start          # run the compiled API on :5000
 
 **Environment variables (Render, `sync: false` — set in dashboard, never commit):**
 
-- `MONGODB_URI`, `CORS_ORIGINS`, `GEMINI_API_KEY`, `GROQ_API_KEY`
+- `MONGODB_URI` (required in production), `CORS_ORIGINS` (exact client origin, no wildcards), `APP_URL` (exact https client URL), `GEMINI_API_KEY`, `GROQ_API_KEY`
+- Auth email/Google (optional, complete sets only): `RESEND_API_KEY` + `AUTH_EMAIL_FROM`; `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` + `GOOGLE_REDIRECT_URI` — see [AUTHENTICATION.md](AUTHENTICATION.md)
 - `GROQ_MODEL` defaults to `openai/gpt-oss-120b`
 
 **API routing:** The client calls the Render API directly; `vercel.json` rewrites `/api/v1/:path*` to Render so older cached bundles and direct links keep working. Override with `VITE_API_BASE_URL` if the API moves.
@@ -153,8 +154,14 @@ Edits are stored as overrides and merged over the bundled modules. This version 
 | `PORT` | `5000` | HTTP port |
 | `API_PREFIX` | `/api/v1` | Route prefix |
 | `LOG_LEVEL` | `info` | `debug` \| `info` \| `warn` \| `error` \| `silent` |
-| `MONGODB_URI` | *(empty = seed mode)* | Mongo connection string |
-| `CORS_ORIGINS` | `http://localhost:5173,http://localhost:4173,https://*.vercel.app` | Comma-separated allowlist |
+| `MONGODB_URI` | *(empty = seed mode)* | Mongo connection string (required in production) |
+| `CORS_ORIGINS` | `http://localhost:5173,http://localhost:4173` | Exact-origin allowlist (credentialed CORS; wildcards rejected in production) |
+| `APP_URL` | `http://localhost:5173` | Public client URL for auth email links + Google redirects (https in production) |
+| `AUTH_JWT_SECRET` | dev placeholder | Access-token signing key (≥32 chars in production; Render generates it) |
+| `AUTH_ACCESS_TOKEN_TTL_MINUTES` / `AUTH_REFRESH_TOKEN_TTL_DAYS` | `15` / `30` | Access JWT / rotating refresh-cookie lifetimes |
+| `AUTH_COOKIE_NAME` / `AUTH_COOKIE_SAME_SITE` / `AUTH_COOKIE_SECURE` | `obgyn_refresh` / `auto` / `auto` | Refresh cookie; `auto` = Lax+insecure locally, None+Secure in production |
+| `RESEND_API_KEY` / `AUTH_EMAIL_FROM` | — | Transactional auth email via Resend (both or neither) |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` / `GOOGLE_REDIRECT_URI` | — | Google sign-in (all three or none) |
 | `RATE_LIMIT_WINDOW_MS` / `RATE_LIMIT_MAX` | `60000` / `180` | Global read limiter |
 | `GEMINI_API_KEY` / `GEMINI_MODEL` / `GEMINI_TIMEOUT_MS` | — / `gemini-3.8-flash` / `30000` | Lead provider for AI Studio |
 | `GROQ_API_KEY` / `GROQ_MODEL` / `GROQ_TIMEOUT_MS` | — / `openai/gpt-oss-120b` / `30000` | Groq GPT-OSS hop |
@@ -165,10 +172,31 @@ Every AI hop is optional — a missing or failing provider is parked by a circui
 
 ---
 
+## Authentication
+
+Email/password accounts (scrypt, per-account lockout), email verification,
+password reset, optional Google sign-in (authorization code + PKCE), 15-minute
+access JWTs held in memory, and rotating HttpOnly refresh-token cookies with
+reuse/theft detection. Unverified users may sign in (`emailVerified` is a
+prompt flag). Full contract, env table, security decisions and the
+Atlas/Resend/Google/Render/Vercel production checklist:
+**[AUTHENTICATION.md](AUTHENTICATION.md)**.
+
+---
+
 ## API surface (`/api/v1`)
 
 | Method | Route | Purpose |
 |--------|-------|---------|
+| `GET` | `/auth/config` | `{ googleEnabled }` |
+| `POST` | `/auth/signup` · `/auth/login` | `AuthSession` (15-min access JWT) + HttpOnly refresh cookie |
+| `POST` | `/auth/refresh` · `/auth/logout` | Rotate / revoke the refresh-cookie session |
+| `POST` | `/auth/logout-all` | Revoke every session (Bearer) |
+| `GET` | `/auth/me` | Current user (Bearer) |
+| `POST` | `/auth/verify-email` · `/auth/resend-verification` | Email verification (resend always `{ok:true}`) |
+| `POST` | `/auth/forgot-password` · `/auth/reset-password` | Password reset (forgot always `{ok:true}`) |
+| `POST` | `/auth/change-password` | Change password (Bearer; revokes all sessions) |
+| `GET` | `/auth/google` · `/auth/google/callback` | Google OAuth (PKCE), redirects back to `APP_URL` |
 | `GET` | `/tracks/summary` | Both track summaries: metadata, concept nodes, metrics, counts, daily pearl |
 | `GET` | `/tracks/health` | Track-data liveness + repository kind |
 | `GET` | `/tracks/:track` | Single track (`NEET_UG` \| `NEET_PG`) |
@@ -226,7 +254,7 @@ conceptual-obgyn/
 - **Offline-first** — both Studio workspaces ship the full curated corpus for instant first paint; Workbox caches API responses; `offline.html` covers cold offline starts.
 - **Persistence** — flashcard ratings, MCQ answers, and resume points live in `localStorage` (`conceptual-obgyn:studio-v1`); ⌘K recall vault in `conceptual-obgyn:recall-v1`.
 - **Reduced motion** — all entrances are skipped when `prefers-reduced-motion: reduce` is set.
-- **Security** — helmet CSP, strict CORS allowlist, tiered rate limits, `node:crypto` scrypt password hashing, zod-validated env/inputs.
+- **Security** — helmet CSP, exact-origin credentialed CORS, tiered rate limits, scrypt password hashing, rotating hashed refresh tokens with family revocation on reuse, zod-validated env/inputs (see [AUTHENTICATION.md](AUTHENTICATION.md)).
 
 ---
 

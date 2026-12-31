@@ -10,9 +10,18 @@ import { createTracksRouter } from '../modules/tracks/tracks.routes.js';
 /**
  * API surface (mounted at env.API_PREFIX, default /api/v1):
  *
- *   POST /auth/signup               → create a student account (returns session token)
- *   POST /auth/login                → sign in (returns session token)
- *   GET  /auth/me                   → current student (Bearer token)
+ *   GET  /auth/config               → { googleEnabled }
+ *   POST /auth/signup|login         → AuthSession (15-min access JWT) + refresh cookie
+ *   POST /auth/refresh|logout       → rotate / revoke the refresh-cookie session
+ *   POST /auth/logout-all           → revoke every session (Bearer)
+ *   GET  /auth/me                   → current student (Bearer access token)
+ *   POST /auth/verify-email         → consume emailed verification token
+ *   POST /auth/resend-verification  → { ok } always (no enumeration)
+ *   POST /auth/forgot-password      → { ok } always (no enumeration)
+ *   POST /auth/reset-password       → consume emailed reset token, revoke all
+ *   POST /auth/change-password      → change password (Bearer), revoke all
+ *   GET  /auth/google               → 302 to Google OAuth (PKCE)
+ *   GET  /auth/google/callback      → 302 back to APP_URL with refresh cookie
  *   GET  /history                  → student's study snapshot, stats and recent activity (auth)
  *   POST /history/sync              → merge/replace the student's study state (auth)
  *   GET  /tracks/summary            → dual-track landing payload (SWR cached)
@@ -28,9 +37,9 @@ import { createTracksRouter } from '../modules/tracks/tracks.routes.js';
  */
 export const createApiRouter = (): Router => {
   const router = Router();
-  const { read, ai, auth } = createRateLimiters();
+  const { read, ai, auth, authRefresh } = createRateLimiters();
 
-  router.use('/auth', createAuthRouter(auth));
+  router.use('/auth', createAuthRouter({ credential: auth, refresh: authRefresh, read }));
   router.use('/history', createHistoryRouter(read));
   router.use('/tracks', createTracksRouter(read));
   router.use('/revision', createRevisionRouter(read));
