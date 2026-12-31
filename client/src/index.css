@@ -700,37 +700,18 @@
   }
 
   /* ---- Clinical AI Studio (.ai-*) ------------------------------------------
-     Professional medical surface in the PG redesign language: solid ivory,
-     ink-navy text and a restrained brass accent. No aurora, no heavy blur,
-     no rainbow badges. Scoped to the studio card only. */
+     One calm surface: white / ink-navy, hairline border, restrained brass
+     accent. Scoped to the studio card only. */
   .ai-studio-card {
-    background-image: linear-gradient(180deg, #ffffff 0%, #fbfaf7 100%);
-    border: 1px solid rgba(20, 27, 52, 0.12);
-    box-shadow:
-      0 1px 2px rgba(20, 27, 52, 0.04),
-      0 20px 44px -32px rgba(20, 27, 52, 0.28);
+    background: #ffffff;
+    border: 1px solid rgba(20, 27, 52, 0.09);
+    box-shadow: 0 12px 32px -24px rgba(20, 27, 52, 0.25);
   }
   .dark .ai-studio-card {
-    background-image: linear-gradient(180deg, rgba(23, 27, 46, 0.98) 0%, rgba(15, 18, 34, 0.98) 100%);
-    border-color: rgba(199, 210, 254, 0.16);
-    box-shadow:
-      0 1px 2px rgba(0, 0, 0, 0.4),
-      0 24px 48px -32px rgba(0, 0, 0, 0.8);
+    background: rgba(17, 21, 38, 0.98);
+    border-color: rgba(199, 210, 254, 0.14);
+    box-shadow: 0 16px 36px -24px rgba(0, 0, 0, 0.7);
   }
-  .ai-studio-hairline {
-    background: linear-gradient(90deg, #141b34 0%, #2e3a63 42%, #b08d4f 78%, #d6bc8a 100%);
-  }
-  .dark .ai-studio-hairline {
-    background: linear-gradient(90deg, #6366f1 0%, #a5b4fc 45%, #c9a45c 80%, #e3cf9f 100%);
-  }
-  .ai-studio-eyebrow {
-    font-size: 10.5px;
-    font-weight: 600;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: #8a6d35;
-  }
-  .dark .ai-studio-eyebrow { color: #d6bc8a; }
   /* Quiet suggestion / follow-up chips: hairline border, no fill. */
   .ai-chip {
     border: 1px solid rgba(20, 27, 52, 0.13);

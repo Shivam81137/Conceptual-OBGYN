@@ -69,35 +69,6 @@ export interface StudioQuery {
   attachmentText: string | null;
 }
 
-export interface StarterPrompt {
-  id: string;
-  label: string;
-  query: string;
-  /** Which composer mode the suggestion belongs to. */
-  mode: AiStudioMode;
-  /** @deprecated Chips run in the currently selected track; kept for shape compatibility. */
-  track?: StudioTrack;
-}
-
-/** Suggestions shown under the composer, per mode. Labels are plain text (icons come from the UI). */
-export const STUDIO_STARTER_PROMPTS: readonly StarterPrompt[] = [
-  { id: 'ask-preeclampsia', mode: 'ask', label: 'Preeclampsia management', query: 'Explain preeclampsia management' },
-  { id: 'ask-aph', mode: 'ask', label: 'Praevia vs abruption', query: 'Differentiate placenta praevia and abruption' },
-  { id: 'ask-cardiac-cycle', mode: 'ask', label: 'The cardiac cycle', query: 'Explain the cardiac cycle' },
-  { id: 'ask-nephritic', mode: 'ask', label: 'Nephritic vs nephrotic', query: 'Compare nephritic and nephrotic syndrome' },
-  { id: 'ask-figo', mode: 'ask', label: 'FIGO endometrial staging', query: 'FIGO endometrial cancer staging' },
-  { id: 'ask-mgso4', mode: 'ask', label: 'MgSO4 in eclampsia', query: 'MgSO4 regimen in eclampsia' },
-  { id: 'ask-brachial', mode: 'ask', label: 'Brachial plexus lesions', query: 'Brachial plexus lesions in anatomy' },
-  { id: 'fc-pph', mode: 'flashcards', label: 'Postpartum haemorrhage', query: 'Postpartum haemorrhage' },
-  { id: 'fc-figo', mode: 'flashcards', label: 'FIGO staging', query: 'FIGO endometrial cancer staging' },
-  { id: 'fc-axis', mode: 'flashcards', label: 'Menstrual cycle', query: 'Menstrual hormonal axis' },
-  { id: 'fc-aph', mode: 'flashcards', label: 'Antepartum haemorrhage', query: 'Placenta praevia vs abruptio placentae' },
-  { id: 'mcq-pharma', mode: 'mcq', label: 'NEET-PG pharmacology MCQs', query: 'Generate NEET-PG MCQs on pharmacology' },
-  { id: 'mcq-preeclampsia', mode: 'mcq', label: 'Preeclampsia MCQs', query: '10 NEET-PG MCQs on preeclampsia' },
-  { id: 'mcq-aph', mode: 'mcq', label: 'APH MCQs', query: 'MCQs on placenta praevia vs abruptio placentae' },
-  { id: 'mcq-figo', mode: 'mcq', label: 'FIGO staging MCQs', query: 'MCQs on FIGO endometrial cancer staging' },
-];
-
 /* --------------------------------------------------------------- topic kits */
 
 type TopicId = 'aph' | 'axis' | 'pph' | 'figo' | 'torsion' | 'abortion' | 'amenorrhoea' | 'apgar';

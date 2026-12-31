@@ -10,22 +10,15 @@ import {
   Check,
   ChevronDown,
   Copy,
-  CornerDownLeft,
-  FileText,
   FileUp,
-  ListChecks,
   Loader2,
-  MessageCircle,
   Paperclip,
   Plus,
   RotateCcw,
-  ShieldCheck,
   Square,
   Stethoscope,
   WifiOff,
   X,
-  Zap,
-  type LucideIcon,
 } from 'lucide-react';
 import { useAppStore } from '@/store/useAppStore';
 import { useRecallStore, type SavedPearl } from '@/store/useRecallStore';
@@ -42,7 +35,6 @@ import { StudioMarkdown } from '@/components/landing/StudioMarkdown';
 import type { McqContext } from '@/lib/mcqContext';
 import {
   resolveStudioAnswer,
-  STUDIO_STARTER_PROMPTS,
   type AiStudioMode,
   type AnswerBlock,
   type AnswerFlashcardsBlock,
@@ -59,44 +51,39 @@ import {
 interface ModeConfig {
   id: AiStudioMode;
   label: string;
-  mobileLabel: string;
-  icon: LucideIcon;
   placeholder: string;
   submitLabel: string;
+  ariaLabel: string;
 }
 
 const STUDIO_MODES: readonly ModeConfig[] = [
   {
     id: 'ask',
-    label: 'Ask a doubt',
-    mobileLabel: 'Ask',
-    icon: MessageCircle,
-    placeholder: 'Ask a medical question — e.g. “MgSO4 regimen in eclampsia” or “Explain the cardiac cycle”',
+    label: 'Ask',
+    placeholder: 'Ask a medical question…',
     submitLabel: 'Ask',
+    ariaLabel: 'Ask a medical question',
   },
   {
     id: 'summarize',
-    label: 'Summarise PDF / notes',
-    mobileLabel: 'Summarise',
-    icon: FileText,
-    placeholder: 'Attach a lecture PDF or .txt notes, then ask for the high-yield summary',
+    label: 'Summarise',
+    placeholder: 'Attach a PDF or notes, or type a topic…',
     submitLabel: 'Summarise',
+    ariaLabel: 'Summarise a PDF, notes or topic',
   },
   {
     id: 'flashcards',
     label: 'Flashcards',
-    mobileLabel: 'Flashcards',
-    icon: Zap,
-    placeholder: 'Enter a topic — e.g. “Postpartum haemorrhage” — to get exam-ready flashcards',
+    placeholder: 'Topic for flashcards…',
     submitLabel: 'Generate flashcards',
+    ariaLabel: 'Topic to generate flashcards for',
   },
   {
     id: 'mcq',
     label: 'MCQs',
-    mobileLabel: 'MCQs',
-    icon: ListChecks,
-    placeholder: 'Topic for MCQs — e.g. 10 NEET-PG MCQs on preeclampsia',
+    placeholder: 'Topic for MCQs…',
     submitLabel: 'Generate MCQs',
+    ariaLabel: 'Topic to generate MCQs for',
   },
 ];
 
@@ -220,7 +207,7 @@ const trackDepthLabel = (track: StudioTrack | 'UG' | 'PG'): string =>
   track === 'NEET_UG' || track === 'UG' ? 'UG · MBBS depth' : 'PG · NEET-PG / PG depth';
 
 const modeLabelFor = (mode: AiStudioMode): string =>
-  STUDIO_MODES.find((entry) => entry.id === mode)?.label ?? 'Ask a doubt';
+  STUDIO_MODES.find((entry) => entry.id === mode)?.label ?? 'Ask';
 
 /** Human grounding label for the provenance chip. */
 const groundingLabelFor = (payload: ObgynAssistPayload): string => {
@@ -998,7 +985,6 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
   const [attachmentText, setAttachmentText] = useState<string | null>(null);
   const [attachError, setAttachError] = useState<string | null>(null);
   const [isDragging, setIsDragging] = useState(false);
-  const [summarizeHint, setSummarizeHint] = useState(false);
   const [turns, setTurns] = useState<ConversationTurn[]>([]);
   const [expandedTurnIds, setExpandedTurnIds] = useState<ReadonlySet<number>>(new Set());
   const [copiedTurnId, setCopiedTurnId] = useState<number | null>(null);
@@ -1022,7 +1008,6 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
      acronym topics ("PPH") are real questions — the API intent gate routes. */
   const canSubmit = (query.trim().length >= 1 || attachment !== null) && !isThinking;
   const activeMode = STUDIO_MODES.find((entry) => entry.id === mode) ?? STUDIO_MODES[0];
-  const starterPrompts = STUDIO_STARTER_PROMPTS.filter((prompt) => prompt.mode === mode);
 
   /* The portal spotlight steers the studio's depth (portal → AI only); the
      nonce re-announces repeat clicks on the already-spotlit portal. */
@@ -1081,13 +1066,6 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
     element.style.height = 'auto';
     element.style.height = `${Math.min(element.scrollHeight, 152)}px`;
   }, [query]);
-
-  /* The transient dropzone highlight after picking Summarise mode. */
-  useEffect(() => {
-    if (!summarizeHint) return undefined;
-    const timer = window.setTimeout(() => setSummarizeHint(false), 2600);
-    return () => window.clearTimeout(timer);
-  }, [summarizeHint]);
 
   /* Keep the newest turn in view inside the transcript's own scroll area. */
   useEffect(() => {
@@ -1268,7 +1246,6 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
 
   const selectMode = (nextMode: AiStudioMode): void => {
     setMode(nextMode);
-    if (nextMode === 'summarize' && !attachment) setSummarizeHint(true);
   };
 
   /* Arrow-key navigation across the mode tabs (roving tabindex). */
@@ -1369,48 +1346,28 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
       onDrop={handleDrop}
       className={cn('relative', className)}
     >
-      <div className="ai-studio-card relative overflow-hidden rounded-[24px] sm:rounded-[28px]">
-        <div aria-hidden="true" className="ai-studio-hairline h-[2px] w-full" />
-        <div className="p-4 sm:p-6 md:p-7">
-          {/* ─── Header ─────────────────────────────────────────────────────── */}
-          <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
-            <div className="flex min-w-0 items-start gap-3">
-              <span
-                className="grid h-10 w-10 shrink-0 place-items-center rounded-[10px] bg-[#141b34] text-[#d6bc8a] dark:bg-[#2e3a63]"
+      <div className="ai-studio-card relative overflow-hidden rounded-[20px]">
+        <div className="p-4 sm:p-5">
+          {/* ─── Header: title + depth toggle, nothing else ─────────────────── */}
+          <div className="mb-3.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+            <div className="flex min-w-0 items-center gap-2">
+              <Stethoscope
+                className="h-[18px] w-[18px] shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]"
+                strokeWidth={1.8}
                 aria-hidden="true"
-              >
-                <Stethoscope className="h-[18px] w-[18px]" strokeWidth={1.7} />
-              </span>
-              <div className="min-w-0">
-                <p className="ai-studio-eyebrow">Medical education assistant</p>
-                <div className="mt-0.5 flex flex-wrap items-center gap-2">
-                  <h2 className="font-serif text-[21px] leading-tight tracking-[-0.01em] text-slate-900 sm:text-[22px] dark:text-white">
-                    Clinical AI Studio
-                  </h2>
-                  <span
-                    className={cn(
-                      'inline-flex items-center gap-1.5 text-[11px] font-medium',
-                      online
-                        ? 'text-emerald-700 dark:text-emerald-300'
-                        : 'text-amber-700 dark:text-amber-300',
-                    )}
-                  >
-                    {online ? (
-                      <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-emerald-600 dark:bg-emerald-300" />
-                    ) : (
-                      <WifiOff className="h-3 w-3" aria-hidden="true" />
-                    )}
-                    {online ? 'Online' : 'Offline · curated vault'}
-                  </span>
-                </div>
-                <p className="mt-1 max-w-md text-[12.5px] leading-relaxed text-slate-600 dark:text-slate-300">
-                  Ask doubts in any subject, summarise PDF notes, or generate flashcards and MCQs —
-                  tuned for MBBS, NEET-PG, INI-CET and MD/MS revision.
-                </p>
-              </div>
+              />
+              <h2 className="font-serif text-[19px] leading-tight tracking-[-0.01em] text-slate-900 dark:text-white">
+                Clinical AI Studio
+              </h2>
+              {!online ? (
+                <span className="inline-flex items-center gap-1 text-[11px] font-medium text-amber-700 dark:text-amber-300">
+                  <WifiOff className="h-3 w-3" aria-hidden="true" />
+                  Offline · curated vault
+                </span>
+              ) : null}
             </div>
 
-            <div className="flex shrink-0 flex-wrap items-center gap-2 self-start">
+            <div className="flex shrink-0 items-center gap-1">
               {turns.length > 0 ? (
                 <button
                   type="button"
@@ -1424,7 +1381,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
               <div
                 role="radiogroup"
                 aria-label="Answer depth"
-                className="flex items-center gap-0.5 rounded-full bg-slate-900/[0.05] p-1 dark:bg-white/[0.07]"
+                className="flex items-center gap-0.5 rounded-full bg-slate-900/[0.05] p-0.5 dark:bg-white/[0.07]"
               >
                 {TRACK_OPTIONS.map((option) => (
                   <button
@@ -1436,17 +1393,14 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                     title={option.hint}
                     onClick={() => setTrack(option.id)}
                     className={cn(
-                      'inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3.5 text-[12px] font-semibold transition-colors motion-reduce:transition-none',
+                      'inline-flex min-h-[32px] min-w-[44px] touch-manipulation items-center justify-center rounded-full px-3 text-[12px] font-semibold transition-colors motion-reduce:transition-none',
                       FOCUS_RING,
                       track === option.id
                         ? 'bg-[#141b34] text-[#f8f7f2] dark:bg-[#d6bc8a] dark:text-[#141b34]'
-                        : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white',
+                        : 'text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white',
                     )}
                   >
                     {option.label}
-                    <span className={cn('hidden text-[10.5px] font-medium lg:inline', track === option.id ? 'opacity-75' : 'text-slate-500 dark:text-slate-400')}>
-                      {option.hint}
-                    </span>
                   </button>
                 ))}
               </div>
@@ -1458,7 +1412,7 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
             <div
               ref={transcriptRef}
               aria-label="Conversation"
-              className="ai-transcript mb-5 max-h-[560px] space-y-6 overflow-y-auto overscroll-contain px-0.5 py-1 [&>*+*]:border-t [&>*+*]:border-slate-900/[0.06] [&>*+*]:pt-6 dark:[&>*+*]:border-white/[0.08]"
+              className="ai-transcript mb-4 max-h-[560px] space-y-5 overflow-y-auto overscroll-contain px-0.5 py-1 [&>*+*]:border-t [&>*+*]:border-slate-900/[0.06] [&>*+*]:pt-6 dark:[&>*+*]:border-white/[0.08]"
             >
               {turns.map((turn) => {
                 const pearl = pearlOfTurn(turn);
@@ -1492,6 +1446,42 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
             </div>
           ) : null}
 
+          {/* ─── Mode tabs ──────────────────────────────────────────────────── */}
+          <div
+            role="tablist"
+            aria-label="Assistant mode"
+            onKeyDown={handleTabKeyDown}
+            className="no-scrollbar mb-2.5 inline-flex max-w-full gap-0.5 overflow-x-auto rounded-full bg-slate-900/[0.04] p-0.5 dark:bg-white/[0.06]"
+          >
+            {STUDIO_MODES.map((entry, index) => {
+              const isActive = mode === entry.id;
+              return (
+                <button
+                  key={entry.id}
+                  ref={(element) => {
+                    tabRefs.current[index] = element;
+                  }}
+                  id={tabIdFor(entry.id)}
+                  role="tab"
+                  type="button"
+                  aria-selected={isActive}
+                  aria-controls={panelId}
+                  tabIndex={isActive ? 0 : -1}
+                  onClick={() => selectMode(entry.id)}
+                  className={cn(
+                    'inline-flex min-h-[32px] shrink-0 touch-manipulation items-center rounded-full px-3.5 text-[12.5px] transition-colors motion-reduce:transition-none',
+                    FOCUS_RING,
+                    isActive
+                      ? 'bg-white font-semibold text-slate-900 shadow-[0_1px_3px_rgba(20,27,52,0.12)] dark:bg-[#2e3a63] dark:text-white dark:shadow-none'
+                      : 'font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white',
+                  )}
+                >
+                  {entry.label}
+                </button>
+              );
+            })}
+          </div>
+
           {/* ─── Composer ───────────────────────────────────────────────────── */}
           <form
             noValidate
@@ -1499,55 +1489,12 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
               event.preventDefault();
               if (canSubmit) runStudio(query);
             }}
-            className={cn(
-              'relative rounded-[18px] border bg-white px-3.5 pb-2.5 pt-1.5 shadow-[0_1px_2px_rgba(20,27,52,0.04)] transition-[border-color,box-shadow] focus-within:border-[#b08d4f]/60 focus-within:ring-4 focus-within:ring-[#b08d4f]/10 motion-reduce:transition-none sm:px-4 dark:bg-[#0e1322] dark:focus-within:ring-[#d6bc8a]/10',
-              summarizeHint && !attachment
-                ? 'border-[#b08d4f]'
-                : 'border-slate-900/[0.12] dark:border-white/[0.14]',
-            )}
+            className="relative rounded-[16px] border border-slate-900/[0.1] bg-white px-3 pb-1.5 pt-1.5 shadow-[0_1px_2px_rgba(20,27,52,0.04)] transition-[border-color,box-shadow] focus-within:border-[#b08d4f]/60 focus-within:ring-4 focus-within:ring-[#b08d4f]/10 motion-reduce:transition-none dark:border-white/[0.12] dark:bg-[#0e1322] dark:focus-within:ring-[#d6bc8a]/10"
           >
-            <div
-              role="tablist"
-              aria-label="Assistant mode"
-              onKeyDown={handleTabKeyDown}
-              className="flex w-full gap-1 overflow-x-auto border-b border-slate-900/[0.07] [scrollbar-width:none] dark:border-white/[0.08] [&::-webkit-scrollbar]:hidden"
-            >
-              {STUDIO_MODES.map((entry, index) => {
-                const isActive = mode === entry.id;
-                const Icon = entry.icon;
-                return (
-                  <button
-                    key={entry.id}
-                    ref={(element) => {
-                      tabRefs.current[index] = element;
-                    }}
-                    id={tabIdFor(entry.id)}
-                    role="tab"
-                    type="button"
-                    aria-selected={isActive}
-                    aria-controls={panelId}
-                    tabIndex={isActive ? 0 : -1}
-                    onClick={() => selectMode(entry.id)}
-                    className={cn(
-                      'relative inline-flex min-h-[40px] shrink-0 touch-manipulation items-center gap-1.5 px-2.5 text-[12.5px] transition-colors motion-reduce:transition-none',
-                      FOCUS_RING,
-                      isActive
-                        ? 'font-semibold text-slate-900 after:absolute after:inset-x-2 after:-bottom-px after:h-[2px] after:rounded-full after:bg-[#b08d4f] dark:text-white dark:after:bg-[#d6bc8a]'
-                        : 'font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white',
-                    )}
-                  >
-                    <Icon className="h-3.5 w-3.5" strokeWidth={1.9} aria-hidden="true" />
-                    <span className="sm:hidden">{entry.mobileLabel}</span>
-                    <span className="hidden sm:inline">{entry.label}</span>
-                  </button>
-                );
-              })}
-            </div>
-
             <div role="tabpanel" id={panelId} aria-labelledby={tabIdFor(mode)}>
               {/* MCQ hand-off context waiting to ride the next Ask */}
               {pendingMcqContext ? (
-                <div className="mt-2.5 flex items-center gap-2 border-l-2 border-[#b08d4f]/70 py-0.5 pl-3 pr-1">
+                <div className="mt-2 flex items-center gap-2 border-l-2 border-[#b08d4f]/70 py-0.5 pl-3 pr-1">
                   <p className="min-w-0 flex-1 text-[11.5px] leading-relaxed text-slate-600 dark:text-slate-300">
                     <span className="font-semibold text-slate-800 dark:text-slate-100">MCQ context attached</span>
                     {pendingMcqContext.moduleTitle ? ` · ${pendingMcqContext.moduleTitle}` : ''}
@@ -1577,7 +1524,8 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -4 }}
                     transition={{ duration: reduceMotion ? 0 : 0.18, ease: 'easeOut' }}
-                    className="mt-2.5 flex w-fit max-w-full flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-slate-300/80 bg-[#fbfaf7] py-1 pl-2.5 pr-1 dark:border-white/15 dark:bg-white/[0.05]"
+                    title="Sent with your next message only, then cleared."
+                    className="mt-2 flex w-fit max-w-full flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-slate-300/80 bg-[#fbfaf7] py-1 pl-2.5 pr-1 dark:border-white/15 dark:bg-white/[0.05]"
                   >
                     <span className={cn('grid h-6 w-7 shrink-0 place-items-center rounded-md font-mono text-[8px] font-bold tracking-wide text-white', attachmentBadge.className)}>
                       {attachmentBadge.label}
@@ -1585,9 +1533,6 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                     <span className="min-w-0 truncate text-xs font-medium text-slate-800 dark:text-slate-100">{attachment.name}</span>
                     <span className="shrink-0 font-mono text-[10.5px] tabular-nums text-slate-500 dark:text-slate-400">
                       {formatBytes(attachment.sizeBytes)}
-                    </span>
-                    <span className="text-[11px] text-slate-500 dark:text-slate-400">
-                      Sent with your next message only, then cleared.
                     </span>
                     <button
                       type="button"
@@ -1607,32 +1552,29 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
               <textarea
                 ref={textareaRef}
                 value={query}
-                rows={2}
+                rows={1}
                 maxLength={MAX_QUERY_CHARS}
                 onChange={(event) => setQuery(event.target.value)}
                 onKeyDown={handleComposerKeyDown}
                 placeholder={turns.length > 0 ? 'Ask a follow-up…' : activeMode.placeholder}
-                aria-label={turns.length > 0 ? 'Ask a follow-up question' : activeMode.label}
-                className="mt-2.5 max-h-[152px] min-h-[52px] w-full resize-none bg-transparent px-1 text-base leading-relaxed text-slate-800 outline-none placeholder:text-slate-500 sm:text-[14px] dark:text-slate-100 dark:placeholder:text-slate-400"
+                aria-label={turns.length > 0 ? 'Ask a follow-up question' : activeMode.ariaLabel}
+                className="max-h-[152px] min-h-[34px] w-full resize-none bg-transparent px-1 py-1.5 text-base leading-relaxed text-slate-800 outline-none placeholder:text-slate-400 sm:text-[14px] dark:text-slate-100 dark:placeholder:text-slate-500"
               />
 
-              <div className="mt-1.5 flex items-center gap-1 border-t border-slate-900/[0.06] pt-2 dark:border-white/[0.08]">
+              <div className="flex items-center gap-1">
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
+                  aria-label="Attach a PDF or .txt file"
                   title="Attach a PDF or .txt (max 10 MB). Image OCR is not available yet."
                   className={cn(
-                    'inline-flex min-h-[40px] shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full px-2.5 text-xs font-medium text-slate-600 transition-colors hover:text-slate-900 dark:text-slate-300 dark:hover:text-white',
+                    'grid h-9 w-9 shrink-0 touch-manipulation place-items-center rounded-full text-slate-500 transition-colors hover:bg-slate-900/[0.05] hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/[0.08] dark:hover:text-white',
                     FOCUS_RING,
                   )}
                 >
-                  <Paperclip className="h-4 w-4 sm:h-3.5 sm:w-3.5" strokeWidth={1.8} aria-hidden="true" />
-                  <span>Attach</span>
+                  <Paperclip className="h-[18px] w-[18px]" strokeWidth={1.8} aria-hidden="true" />
                 </button>
 
-                <span className="ml-auto hidden items-center gap-1 text-[11px] text-slate-500 md:inline-flex dark:text-slate-400">
-                  <CornerDownLeft className="h-3 w-3" aria-hidden="true" /> Enter to send · Shift + Enter for a new line
-                </span>
                 {query.length > MAX_QUERY_CHARS * 0.8 ? (
                   <span className="font-mono text-[10.5px] tabular-nums text-slate-500">
                     {query.length}/{MAX_QUERY_CHARS}
@@ -1642,17 +1584,18 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
                 <button
                   type="submit"
                   disabled={!canSubmit}
+                  aria-label={isThinking ? 'Working…' : activeMode.submitLabel}
+                  title={isThinking ? 'Working…' : activeMode.submitLabel}
                   className={cn(
-                    'ml-auto inline-flex min-h-[40px] shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-full bg-[#141b34] px-5 text-xs font-semibold text-[#f8f7f2] transition-colors hover:bg-[#2e3a63] disabled:cursor-not-allowed disabled:bg-slate-900/[0.08] disabled:text-slate-500 md:ml-2 dark:bg-[#d6bc8a] dark:text-[#141b34] dark:hover:bg-[#e3cf9f] dark:disabled:bg-white/10 dark:disabled:text-slate-500',
+                    'ml-auto grid h-9 w-9 shrink-0 touch-manipulation place-items-center rounded-full bg-[#141b34] text-[#f8f7f2] transition-[background-color,opacity,transform] hover:bg-[#2e3a63] active:scale-95 disabled:cursor-not-allowed disabled:bg-slate-900/[0.07] disabled:text-slate-400 disabled:active:scale-100 motion-reduce:transition-none dark:bg-[#d6bc8a] dark:text-[#141b34] dark:hover:bg-[#e3cf9f] dark:disabled:bg-white/[0.08] dark:disabled:text-slate-500',
                     FOCUS_RING,
                   )}
                 >
                   {isThinking ? (
-                    <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={2} aria-hidden="true" />
+                    <Loader2 className="h-4 w-4 animate-spin" strokeWidth={2} aria-hidden="true" />
                   ) : (
-                    <ArrowUp className="h-3.5 w-3.5" strokeWidth={2.2} aria-hidden="true" />
+                    <ArrowUp className="h-4 w-4" strokeWidth={2.2} aria-hidden="true" />
                   )}
-                  <span>{isThinking ? 'Working…' : activeMode.submitLabel}</span>
                 </button>
               </div>
 
@@ -1676,45 +1619,8 @@ export function ObgynAiStudioCard({ className }: { className?: string }): JSX.El
             onChange={handleFileInput}
           />
 
-          {/* ─── Suggestions (per mode, before the first turn) ──────────────── */}
-          {turns.length === 0 ? (
-            mode === 'summarize' ? (
-              <p className="mt-3 flex items-center gap-1.5 text-[11.5px] text-slate-600 dark:text-slate-300">
-                <FileUp className="h-3.5 w-3.5 shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]" aria-hidden="true" />
-                Drag a PDF or .txt anywhere onto this card, or use Attach (max 10 MB). Image OCR is not
-                available yet — attach notes as PDF/TXT.
-              </p>
-            ) : (
-              <div className="-mx-1 mt-3 flex snap-x items-center gap-2 overflow-x-auto px-1 pb-1 no-scrollbar">
-                <span className="shrink-0 text-[11px] text-slate-500 dark:text-slate-400">Try</span>
-                {starterPrompts.map((prompt) => (
-                  <button
-                    key={prompt.id}
-                    type="button"
-                    disabled={isThinking}
-                    onClick={() => runStudio(prompt.query, { useAttachment: false, mode: prompt.mode })}
-                    className={cn(
-                      'ai-chip inline-flex min-h-[40px] shrink-0 touch-manipulation snap-start items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 text-[11.5px] font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-60',
-                      FOCUS_RING,
-                    )}
-                  >
-                    {mode === 'flashcards' ? (
-                      <Zap className="h-3 w-3 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
-                    ) : mode === 'mcq' ? (
-                      <ListChecks className="h-3 w-3 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
-                    ) : (
-                      <Stethoscope className="h-3 w-3 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
-                    )}
-                    <span>{prompt.label}</span>
-                  </button>
-                ))}
-              </div>
-            )
-          ) : null}
-
-          <p className="mt-3.5 flex items-start gap-1.5 text-[11px] leading-relaxed text-slate-600 dark:text-slate-400">
-            <ShieldCheck className="mt-px h-3.5 w-3.5 shrink-0 text-[#8a6d35] dark:text-[#d6bc8a]" strokeWidth={2} aria-hidden="true" />
-            {DISCLAIMER}
+          <p className="mt-2.5 text-[10.5px] leading-relaxed text-slate-400 dark:text-slate-500">
+            For exam revision — verify doses and guidelines.
           </p>
         </div>
 
