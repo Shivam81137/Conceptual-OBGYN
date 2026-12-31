@@ -1,5 +1,5 @@
 /**
- * Hand-edited module overviews for the 40 PG modules.
+ * Hand-edited module overviews for the 41 PG modules.
  *
  * These are the only text shown in the study-page overview card. They are kept
  * separate from the long search/editor summary and sourceTag fields so the
@@ -494,6 +494,18 @@ export const MODULE_OVERVIEWS: Readonly<Record<string, ModuleOverview>> = {
       "Pubertal disorders",
     ],
     guideline: "StatPearls: Physiology of Puberty (NBK534827)",
+  },
+  "pg-mod-41-urinary-incontinence-pelvic-organ-prolapse-nice-ng123": {
+    description:
+      "Learn how to assess and manage urinary incontinence and pelvic organ prolapse as one pelvic floor problem. This module covers stress, urgency and mixed leakage, POP-Q staging, conservative training, pessaries, medicines, surgery choices and mesh safeguards.",
+    learningAreas: [
+      "Stress, urgency and mixed incontinence",
+      "POP-Q compartment assessment",
+      "Training, pessary and medicines",
+      "Incontinence and prolapse surgery",
+      "Mesh complications and follow-up",
+    ],
+    guideline: "NICE Guideline NG123 (2019)",
   },
 };
 

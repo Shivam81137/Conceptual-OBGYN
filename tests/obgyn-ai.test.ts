@@ -16,15 +16,15 @@ afterEach(() => {
 });
 
 describe('grounded OBGYN module corpus', () => {
-  it('ships all 40 finalized modules with their titles in sync with the app content', () => {
+  it('ships all 41 finalized modules with their titles in sync with the app content', () => {
     const root = process.cwd();
     const index = JSON.parse(readFileSync(join(root, 'client', 'src', 'data', 'final-modules', 'index.json'), 'utf8')) as Array<{
       num: string;
       title: string;
     }>;
 
-    expect(OBGYN_MODULE_CORPUS).toHaveLength(40);
-    expect(index).toHaveLength(40);
+    expect(OBGYN_MODULE_CORPUS).toHaveLength(41);
+    expect(index).toHaveLength(41);
     for (const entry of index) {
       const module = OBGYN_MODULE_CORPUS.find((candidate) => candidate.num === entry.num);
       expect(module, `module ${entry.num}`).toBeDefined();
@@ -184,7 +184,7 @@ describe('grounded module answers replace the generic scaffold', () => {
   });
 });
 
-describe('every finalized module is grounded across all 40 modules', () => {
+describe('every finalized module is grounded across all 41 modules', () => {
   const probes: Array<[string, string]> = [
     ['TORCH infections in pregnancy', '01'],
     ['fetal growth restriction management', '02'],
@@ -226,10 +226,11 @@ describe('every finalized module is grounded across all 40 modules', () => {
     ['antenatal fetal surveillance StatPearls', '38'],
     ['precocious puberty', '39'],
     ['physiology of puberty', '40'],
+    ['urinary incontinence pelvic organ prolapse NICE NG123', '41'],
   ];
 
-  it('retrieves the intended module for a representative query for all 40 modules', () => {
-    expect(probes).toHaveLength(40);
+  it('retrieves the intended module for a representative query for all 41 modules', () => {
+    expect(probes).toHaveLength(41);
     for (const [query, expected] of probes) {
       expect(retrieveObgynModule(query)?.module.num, query).toBe(expected);
     }

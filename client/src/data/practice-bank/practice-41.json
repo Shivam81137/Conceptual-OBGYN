@@ -1,0 +1,300 @@
+{
+ "module": "41",
+ "flashcards": [
+  {
+   "id": "pg41-xf01",
+   "front": "Why does NG123 combine incontinence and prolapse in one pathway?",
+   "back": "They often coexist and affect urinary, vaginal, bowel and sexual function. Categorising leakage, staging prolapse, starting conservative care and using multidisciplinary review for invasive treatment prevents treating one symptom while missing the most bothersome problem.",
+   "sourceSection": "01"
+  },
+  {
+   "id": "pg41-xf02",
+   "front": "How do anterior, apical and posterior prolapse differ?",
+   "back": "Anterior prolapse is descent of the anterior vaginal wall, apical prolapse is descent of the uterus and cervix or vaginal vault, and posterior prolapse is descent of the posterior vaginal wall. POP-Q records each compartment.",
+   "sourceSection": "02"
+  },
+  {
+   "id": "pg41-xf03",
+   "front": "What incidence figure should be quoted from NG123?",
+   "back": "None. NG123 is a management guideline and does not report a single incidence rate for urinary incontinence or prolapse, so the module states that limitation rather than inventing a statistic.",
+   "sourceSection": "03"
+  },
+  {
+   "id": "pg41-xf04",
+   "front": "Why is one prevalence percentage misleading here?",
+   "back": "Estimates vary by symptom definition, examination finding, age, parity and setting. Anatomical prolapse is not always symptomatic, and occasional leakage is not always bothersome incontinence.",
+   "sourceSection": "04"
+  },
+  {
+   "id": "pg41-xf05",
+   "front": "Which modifiable factors should be addressed in clinic?",
+   "back": "Weight loss when BMI is greater than 30, caffeine reduction in overactive bladder, fluid modification, constipation treatment, cough control and minimising heavy lifting for prolapse.",
+   "sourceSection": "05"
+  },
+  {
+   "id": "pg41-xf06",
+   "front": "How does levator injury lead to both leakage and prolapse?",
+   "back": "Levator injury widens the genital hiatus and removes the muscular shelf, transferring load to fascia and ligaments. The urethra loses support during exertion and vaginal compartments descend under pressure.",
+   "sourceSection": "06"
+  },
+  {
+   "id": "pg41-xf07",
+   "front": "Which four symptom domains must be asked about?",
+   "back": "Vaginal, urinary, bowel and sexual domains, together with effect on daily life and the outcome that matters most to the woman.",
+   "sourceSection": "07"
+  },
+  {
+   "id": "pg41-xf08",
+   "front": "When is cystometry indicated before stress surgery?",
+   "back": "When incontinence is urge-predominant or unclear, voiding dysfunction is suspected, anterior or apical prolapse is present, or there has been previous stress incontinence surgery.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg41-xf09",
+   "front": "What are the urine culture rules without infection symptoms?",
+   "back": "If leucocytes and nitrites are both positive without symptoms, do not give antibiotics without culture. If either is negative without symptoms, do not send culture because infection is unlikely.",
+   "sourceSection": "09"
+  },
+  {
+   "id": "pg41-xf10",
+   "front": "What counselling is essential before a pessary?",
+   "back": "More than 1 fitting may be needed, intercourse may be affected, discharge, bleeding, expulsion and removal difficulty can occur, atrophy may need oestrogen, and removal is needed at least every 6 months.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg41-xf11",
+   "front": "How is desmopressin restricted in NG123?",
+   "back": "It may be considered specifically for troublesome nocturia, with caution in cystic fibrosis and avoidance in women over 65 years with cardiovascular disease or hypertension.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg41-xf12",
+   "front": "What happens after inadequate botulinum toxin response?",
+   "back": "Review within 12 weeks. If relief is inadequate, consider increasing subsequent doses from 100 units to 200 units; if there is no effect, discuss with the local multidisciplinary team.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg41-xf13",
+   "front": "What mesh counselling is required for a retropubic sling?",
+   "back": "Explain permanence and possible incomplete removal, long-term uncertainty, multidisciplinary review, written implant details, registry recording and follow-up examination for exposure.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg41-xf14",
+   "front": "Which uterine prolapse options preserve the uterus?",
+   "back": "Vaginal sacrospinous hysteropexy with sutures, Manchester repair unless future children may be wished for, and sacro-hysteropexy with mesh safeguards.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg41-xf15",
+   "front": "How is a small vaginal mesh exposure managed first?",
+   "back": "A single exposure smaller than 1 cm2 with no other symptoms may be discussed for topical oestrogen cream, with follow-up within 3 months and removal considered if it persists or worsens.",
+   "sourceSection": "10"
+  }
+ ],
+ "mcqs": [
+  {
+   "id": "pg41-xq01",
+   "stem": "A woman leaks mainly with coughing, has no urgency, and leakage is demonstrated. She wants primary stress surgery after training fails. Which test is not required first?",
+   "options": [
+    "Bladder diary",
+    "Urine dipstick",
+    "Pelvic floor assessment",
+    "Multichannel cystometry"
+   ],
+   "answerIndex": 3,
+   "explanation": "Clear stress incontinence diagnosed by history and demonstrated leakage does not need cystometry before primary surgery.",
+   "sourceSection": "08",
+   "caseBased": true
+  },
+  {
+   "id": "pg41-xq02",
+   "stem": "A woman reports a vaginal bulge, incomplete bowel emptying and needing to splint the perineum. Which compartment is most likely involved?",
+   "options": [
+    "Posterior compartment",
+    "Anterior compartment only",
+    "Apical compartment only",
+    "No compartment assessment needed"
+   ],
+   "answerIndex": 0,
+   "explanation": "Obstructed defaecation and perineal splinting point to posterior vaginal wall prolapse, although all compartments still need POP-Q assessment.",
+   "sourceSection": "07",
+   "caseBased": true
+  },
+  {
+   "id": "pg41-xq03",
+   "stem": "Which investigation is routine in every woman presenting with urinary incontinence?",
+   "options": [
+    "Pad test",
+    "Cystoscopy",
+    "Urine dipstick",
+    "MRI pelvis"
+   ],
+   "answerIndex": 2,
+   "explanation": "Dipstick for blood, glucose, protein, leucocytes and nitrites is undertaken in all women presenting with urinary incontinence.",
+   "sourceSection": "08"
+  },
+  {
+   "id": "pg41-xq04",
+   "stem": "A woman has recurrent urinary tract infection and incomplete emptying. What is the preferred residual test?",
+   "options": [
+    "Bladder scan",
+    "Catheterisation first",
+    "Q-tip test",
+    "Pad test"
+   ],
+   "answerIndex": 0,
+   "explanation": "Post-void residual is measured for voiding dysfunction or recurrent infection, with bladder scan preferred over catheterisation.",
+   "sourceSection": "09",
+   "caseBased": true
+  },
+  {
+   "id": "pg41-xq05",
+   "stem": "Which lifestyle advice matches NG123 for overactive bladder?",
+   "options": [
+    "Increase caffeine",
+    "Trial caffeine reduction",
+    "Ignore fluid intake",
+    "Weight loss only if BMI is below 30"
+   ],
+   "answerIndex": 1,
+   "explanation": "Recommend a trial of caffeine reduction, modify high or low fluid intake, and advise weight loss when BMI is greater than 30.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg41-xq06",
+   "stem": "A postmenopausal woman has urgency, frequency and vaginal atrophy. Which local treatment should be offered?",
+   "options": [
+    "Systemic hormone therapy for incontinence",
+    "Imipramine",
+    "Flavoxate",
+    "Intravaginal oestrogen"
+   ],
+   "answerIndex": 3,
+   "explanation": "Offer intravaginal oestrogens for overactive bladder symptoms in postmenopausal women with vaginal atrophy.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg41-xq07",
+   "stem": "Long-term overactive bladder medicine review is every 12 months, or how often over 75 years?",
+   "options": [
+    "Every 6 months",
+    "Every 4 weeks forever",
+    "Every 5 years",
+    "No review"
+   ],
+   "answerIndex": 0,
+   "explanation": "Review long-term treatment every 12 months, or every 6 months if aged over 75 years.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg41-xq08",
+   "stem": "A woman cannot tolerate oral overactive bladder medicines. What route should be offered?",
+   "options": [
+    "Complementary therapy",
+    "Immediate-release oxybutynin regardless of risk",
+    "Propantheline",
+    "Transdermal treatment"
+   ],
+   "answerIndex": 3,
+   "explanation": "Offer transdermal overactive bladder treatment to women unable to tolerate oral medicines.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg41-xq09",
+   "stem": "Which statement about urethral bulking is correct?",
+   "options": [
+    "It is more effective than colposuspension",
+    "Repeat injections may be needed and effects wear off",
+    "It is removed easily in every case",
+    "No written information is needed"
+   ],
+   "answerIndex": 1,
+   "explanation": "Bulking material is permanent, repeat injections may be needed, effectiveness is lower than main surgery and effects wear off over time.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg41-xq10",
+   "stem": "A woman chooses a retropubic mesh sling. Which mesh type should be used?",
+   "options": [
+    "Type 1 macroporous polypropylene",
+    "Porcine dermis",
+    "Single-incision short mesh routinely",
+    "Top-down mesh routinely"
+   ],
+   "answerIndex": 0,
+   "explanation": "Use type 1 macroporous polypropylene, consider high-visibility mesh, and avoid top-down or single-incision approaches outside trials.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg41-xq11",
+   "stem": "Vault prolapse surgery choices in NG123 are sacrospinous fixation or:",
+   "options": [
+    "Anterior colporrhaphy for stress leakage",
+    "Sacrocolpopexy with mesh safeguards",
+    "Needle suspension",
+    "Marshall-Marchetti-Krantz procedure"
+   ],
+   "answerIndex": 1,
+   "explanation": "Offer vaginal sacrospinous fixation with sutures or sacrocolpopexy with mesh and the required mesh safeguards.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg41-xq12",
+   "stem": "A woman with recurrent anterior prolapse asks about mesh. What must happen first?",
+   "options": [
+    "Regional multidisciplinary review and mesh risk discussion",
+    "Routine insertion without registry",
+    "Preventive continence surgery",
+    "No discussion of recurrence"
+   ],
+   "answerIndex": 0,
+   "explanation": "Mesh for recurrent anterior prolapse is considered only after regional review and risk discussion, with adequate apical support or contraindicated abdominal approach.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg41-xq13",
+   "stem": "Colpocleisis is considered when a woman:",
+   "options": [
+    "Wishes penetrative vaginal sex",
+    "Does not intend penetrative vaginal sex and has increased operative risk",
+    "Has clear stress incontinence only",
+    "Requests a pessary"
+   ],
+   "answerIndex": 1,
+   "explanation": "Consider colpocleisis for vault or uterine prolapse when penetrative vaginal sex is not intended and operative risk is increased.",
+   "sourceSection": "10"
+  },
+  {
+   "id": "pg41-xq14",
+   "stem": "After mesh surgery a woman develops vaginal bleeding, discharge and dyspareunia. What is the correct pathway?",
+   "options": [
+    "Reassure without examination",
+    "Specialist assessment for possible mesh complication",
+    "Offer flavoxate",
+    "Routine pad test"
+   ],
+   "answerIndex": 1,
+   "explanation": "New vaginal symptoms after mesh may indicate exposure or extrusion and need specialist assessment, with regional referral for confirmed complications.",
+   "sourceSection": "10",
+   "caseBased": true
+  },
+  {
+   "id": "pg41-xq15",
+   "stem": "Registry follow-up after stress incontinence or prolapse surgery collects outcomes for at least:",
+   "options": [
+    "6 months",
+    "1 year",
+    "5 years",
+    "12 weeks"
+   ],
+   "answerIndex": 2,
+   "explanation": "The national registry collects short- and long-term outcomes for at least 5 years, including pain and mesh complications.",
+   "sourceSection": "10"
+  }
+ ]
+}

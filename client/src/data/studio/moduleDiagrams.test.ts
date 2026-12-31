@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import type { ModuleDiagram } from './moduleDiagrams';
 
 const root = join(__dirname, '..', '..', '..', '..');
-const MODULE_IDS = Array.from({ length: 40 }, (_, i) => String(i + 1).padStart(2, '0'));
+const MODULE_IDS = Array.from({ length: 41 }, (_, i) => String(i + 1).padStart(2, '0'));
 const KINDS = new Set([
   'causal-chain',
   'cascade',
@@ -34,7 +34,7 @@ function loadDiagrams(num: string): ModuleDiagram[] {
 }
 
 describe('moduleDiagrams', () => {
-  it('provides at least two diagrams for every module 01-40', () => {
+  it('provides at least two diagrams for every module 01-41', () => {
     let total = 0;
     for (const id of MODULE_IDS) {
       const diagrams = loadDiagrams(id);

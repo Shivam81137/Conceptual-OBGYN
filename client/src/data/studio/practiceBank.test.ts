@@ -5,7 +5,7 @@ import { EXTRA_PRACTICE_COUNTS, type PracticeBank } from './practiceBank';
 import { modulesForTrack } from './registry';
 
 const root = join(__dirname, '..', '..', '..', '..');
-const MODULE_IDS = Array.from({ length: 40 }, (_, i) => String(i + 1).padStart(2, '0'));
+const MODULE_IDS = Array.from({ length: 41 }, (_, i) => String(i + 1).padStart(2, '0'));
 const pgModules = modulesForTrack('NEET_PG');
 
 function loadBank(num: string): PracticeBank {
@@ -33,7 +33,7 @@ function jaccard(a: string, b: string): number {
 
 describe('practiceBank', () => {
   it('adds at least 15 flashcards and 15 MCQs to every PG module (merged >=30 / >=25)', () => {
-    expect(pgModules.length).toBe(40);
+    expect(pgModules.length).toBe(41);
     let totalCards = 0;
     let totalMcqs = 0;
     MODULE_IDS.forEach((num, index) => {
@@ -51,8 +51,8 @@ describe('practiceBank', () => {
       totalCards += module.flashcards.length + bank.flashcards.length;
       totalMcqs += module.mcqs.length + bank.mcqs.length;
     });
-    expect(totalCards).toBeGreaterThanOrEqual(1200);
-    expect(totalMcqs).toBeGreaterThanOrEqual(1000);
+    expect(totalCards).toBeGreaterThanOrEqual(1230);
+    expect(totalMcqs).toBeGreaterThanOrEqual(1025);
   });
 
   it('has schema-valid items with unique ids and valid source sections', () => {

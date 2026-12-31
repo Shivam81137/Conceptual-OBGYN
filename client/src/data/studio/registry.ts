@@ -40,6 +40,7 @@ import { ANTENATAL_FHS_SOGC_441_MODULE } from '@/data/studio/modules/pg/37-anten
 import { ANTENATAL_FETAL_SURVEILLANCE_STATPEARLS_MODULE } from '@/data/studio/modules/pg/38-antenatal-fetal-surveillance-statpearls';
 import { NORMAL_ABNORMAL_PUBERTY_ENDOTEXT_MODULE } from '@/data/studio/modules/pg/39-normal-abnormal-puberty-endotext';
 import { PHYSIOLOGY_OF_PUBERTY_STATPEARLS_MODULE } from '@/data/studio/modules/pg/40-physiology-of-puberty-statpearls';
+import { URINARY_INCONTINENCE_PELVIC_ORGAN_PROLAPSE_NICE_NG123_MODULE } from '@/data/studio/modules/pg/41-urinary-incontinence-pelvic-organ-prolapse-nice-ng123';
 
 /**
  * Revision Studio registry.
@@ -304,6 +305,12 @@ export const STUDIO_MODULES: readonly StudioModule[] = [
   /* Source: StatPearls NBK534827                                        */
   /* ====================================================================== */
   PHYSIOLOGY_OF_PUBERTY_STATPEARLS_MODULE,
+
+  /* ====================================================================== */
+  /* PG — 41. Urinary Incontinence & Pelvic Organ Prolapse: NICE NG123      */
+  /* Source: NICE Guideline NG123 (2019)                                    */
+  /* ====================================================================== */
+  URINARY_INCONTINENCE_PELVIC_ORGAN_PROLAPSE_NICE_NG123_MODULE,
 ] as const;
 
 export const modulesForTrack = (track: TrackId): readonly StudioModule[] =>
