@@ -19,9 +19,15 @@ import type { PublicUser } from './auth.schema.js';
  */
 export const assertAuthStoreAvailable = (): void => {
   if (!isDatabaseReady() && env.isProduction) {
+    if (!env.mongoConfigured) {
+      throw new HttpError(
+        'AUTH_NOT_CONFIGURED',
+        'Sign-in is not configured on the server yet. Please try again later.',
+      );
+    }
     throw new HttpError(
       'DATABASE_UNAVAILABLE',
-      'Sign-in is temporarily unavailable. Please try again in a few minutes.',
+      'Sign-in is temporarily unavailable because the server database is unreachable. Please try again in a few minutes.',
     );
   }
 };
@@ -63,6 +69,14 @@ export interface UsersRepository {
   linkGoogle(id: string, googleId: string): Promise<StoredUser | null>;
   /** Bumps tokenVersion without touching the password (logout-everywhere). */
   incrementTokenVersion(id: string): Promise<StoredUser | null>;
+  /** Updates the student's own profile fields (display name / track focus). */
+  updateProfile(id: string, input: ProfileUpdate): Promise<StoredUser | null>;
+}
+
+/** The only profile fields a student may change about themselves. */
+export interface ProfileUpdate {
+  displayName?: string;
+  trackFocus?: PublicUser['trackFocus'];
 }
 
 /* ------------------------------------------------------------------- mongo --- */
@@ -149,7 +163,7 @@ class MongoUsersRepository implements UsersRepository {
   private async update(id: string, update: Record<string, unknown>): Promise<StoredUser | null> {
     if (!/^[a-f\d]{24}$/i.test(id)) return null;
     try {
-      const doc = await UserModel.findByIdAndUpdate(id, update, { new: true })
+      const doc = await UserModel.findByIdAndUpdate(id, update, { new: true, runValidators: true })
         .select(SELECT_SECRETS)
         .lean<MongoDoc>();
       return doc ? fromMongo(doc) : null;
@@ -175,6 +189,13 @@ class MongoUsersRepository implements UsersRepository {
 
   public incrementTokenVersion(id: string): Promise<StoredUser | null> {
     return this.update(id, { $inc: { tokenVersion: 1 } });
+  }
+
+  public updateProfile(id: string, input: ProfileUpdate): Promise<StoredUser | null> {
+    const set: Record<string, unknown> = {};
+    if (input.displayName !== undefined) set.displayName = input.displayName;
+    if (input.trackFocus !== undefined) set.trackFocus = input.trackFocus;
+    return this.update(id, { $set: set });
   }
 }
 
@@ -274,6 +295,13 @@ class FileUsersRepository implements UsersRepository {
   public incrementTokenVersion(id: string): Promise<StoredUser | null> {
     return this.update(id, (user) => {
       user.tokenVersion += 1;
+    });
+  }
+
+  public updateProfile(id: string, input: ProfileUpdate): Promise<StoredUser | null> {
+    return this.update(id, (user) => {
+      if (input.displayName !== undefined) user.displayName = input.displayName;
+      if (input.trackFocus !== undefined) user.trackFocus = input.trackFocus;
     });
   }
 }

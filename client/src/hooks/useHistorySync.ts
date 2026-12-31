@@ -1,6 +1,14 @@
 import { useEffect } from 'react';
 import { syncHistory } from '@/api/history';
 import { ApiError } from '@/api/client';
+import {
+  GUEST_OWNER,
+  decideLocalDataAction,
+  mergeStudyStates,
+  readStudyOwner,
+  studyStateAddsData,
+  writeStudyOwner,
+} from '@/lib/studyMerge';
 import { useAuthStore } from '@/store/useAuthStore';
 import { useHistoryStore } from '@/store/useHistoryStore';
 import { useRecallStore } from '@/store/useRecallStore';
@@ -8,6 +16,8 @@ import { useStudioStore } from '@/store/useStudioStore';
 import type { StudyStatePayload } from '@/types/history';
 
 const DEBOUNCE_MS = 1500;
+/** A failed first merge (offline / API waking) retries on this cadence. */
+const MERGE_RETRY_MS = 15_000;
 
 /** True once this tab has held a session — so a later sign-out knows to wipe the device copy. */
 let hadSession = false;
@@ -20,6 +30,7 @@ const snapshot = (): StudyStatePayload => {
   return {
     cardRatings: studio.cardRatings,
     mcqAnswers: studio.mcqAnswers,
+    mcqCorrect: studio.mcqCorrect,
     openedModules: studio.openedModules,
     lastModuleByTrack: studio.lastModuleByTrack,
     savedPearls: recall.pearls.map((pearl) => ({
@@ -34,6 +45,7 @@ const applyToStores = (state: StudyStatePayload): void => {
   useStudioStore.setState({
     cardRatings: state.cardRatings,
     mcqAnswers: state.mcqAnswers,
+    mcqCorrect: state.mcqCorrect ?? {},
     openedModules: state.openedModules,
     lastModuleByTrack: state.lastModuleByTrack,
   });
@@ -42,17 +54,27 @@ const applyToStores = (state: StudyStatePayload): void => {
 
 /** Wipes the device copy so the next account on a shared device never inherits it. */
 const clearLocalStudy = (): void => {
-  useStudioStore.setState({ cardRatings: {}, mcqAnswers: {}, openedModules: {}, lastModuleByTrack: {} });
+  useStudioStore.setState({ cardRatings: {}, mcqAnswers: {}, mcqCorrect: {}, openedModules: {}, lastModuleByTrack: {} });
   useRecallStore.setState({ pearls: [] });
 };
 
 /**
  * Keeps the signed-in student's study history in the database.
- *  1. On sign-in (or app start with a restored session): one `merge` sync — device
- *     work done before signing up is kept, account history is restored.
- *  2. Afterwards: any change to the study stores is pushed (debounced) as `replace`.
- *  3. On sign-out: the local copy is cleared (it lives safely in the account).
- * Offline failures never interrupt studying; the next change retries.
+ *  1. On sign-in (or app start with a restored session): one `merge` sync —
+ *     guest work done before signing up is unioned into the account (never
+ *     overwritten), and account history is restored. The device-ownership
+ *     marker (see `lib/studyMerge`) makes that guest merge happen exactly
+ *     once, into the first account only: if the local copy belongs to a
+ *     different account (shared browser, tab closed while signed in), it is
+ *     wiped before syncing instead of leaking into the new account.
+ *  2. Afterwards: any change to the study stores is pushed (debounced) as
+ *     `replace`. Changes made while the first merge is in flight are unioned
+ *     back in locally and pushed right after, so they are never clobbered.
+ *  3. On sign-out: the local copy is cleared and ownership resets to guest
+ *     (the data lives safely in the account; new guest work starts clean).
+ * Offline failures never interrupt studying; a failed merge retries every
+ * 15s and on reconnect, and `replace` pushes are held until the merge has
+ * succeeded so a guest-only snapshot can never overwrite account history.
  *
  * The effect keys on the user id, not the access token: tokens rotate on every
  * refresh and must not re-run the merge. Each push fetches a fresh token via
@@ -70,26 +92,46 @@ export function useHistorySync(): void {
         hadSession = false;
         deviceUserId = null;
         clearLocalStudy();
+        writeStudyOwner(GUEST_OWNER);
         clear();
       }
       return undefined;
     }
-    if (deviceUserId && deviceUserId !== userId) clearLocalStudy();
+    if ((deviceUserId && deviceUserId !== userId) || decideLocalDataAction(readStudyOwner(), userId) === 'clear-other') {
+      clearLocalStudy();
+    }
     deviceUserId = userId;
     hadSession = true;
 
     let cancelled = false;
     let timer: number | undefined;
+    let retryTimer: number | undefined;
     let ready = false;
+    let pushing = false;
+    let dirtyWhilePushing = false;
+
+    const schedule = (): void => {
+      if (!ready) return;
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => void push('replace'), DEBOUNCE_MS);
+    };
 
     const push = async (mode: 'merge' | 'replace'): Promise<void> => {
+      if (pushing) {
+        dirtyWhilePushing = true;
+        return;
+      }
+      pushing = true;
       setStatus('syncing');
       try {
         let token = await useAuthStore.getState().ensureFreshToken();
         if (cancelled) return;
         if (!token) {
           /* No usable token (offline refresh, or session ended and was cleared). */
-          if (useAuthStore.getState().user) setStatus('offline');
+          if (useAuthStore.getState().user) {
+            setStatus('offline');
+            if (mode === 'merge') scheduleMergeRetry();
+          }
           return;
         }
 
@@ -102,16 +144,27 @@ export function useHistorySync(): void {
           token = await useAuthStore.getState().ensureFreshToken(true);
           if (cancelled) return;
           if (!token) {
-            if (useAuthStore.getState().user) setStatus('offline');
+            if (useAuthStore.getState().user) {
+              setStatus('offline');
+              if (mode === 'merge') scheduleMergeRetry();
+            }
             return;
           }
           payload = await syncHistory(token, mode, snapshot());
         }
         if (cancelled) return;
-        if (mode === 'merge') applyToStores(payload.state);
+        if (mode === 'merge') {
+          /* Union in anything recorded while the merge was in flight, then
+             push it — applying the server state verbatim would clobber it. */
+          const localNow = snapshot();
+          applyToStores(mergeStudyStates(localNow, payload.state));
+          /* Guest work has now merged into this account exactly once. */
+          writeStudyOwner(userId);
+          ready = true;
+          if (studyStateAddsData(localNow, payload.state)) schedule();
+        }
         setSnapshot(payload.stats, payload.recentEvents);
         setStatus('synced');
-        ready = true;
       } catch (error) {
         if (cancelled) return;
         if (error instanceof ApiError && error.status === 401) {
@@ -120,16 +173,31 @@ export function useHistorySync(): void {
           return;
         }
         setStatus('offline');
+        if (mode === 'merge') scheduleMergeRetry();
+      } finally {
+        pushing = false;
+        if (!cancelled && dirtyWhilePushing) {
+          dirtyWhilePushing = false;
+          schedule();
+        }
       }
     };
 
+    const scheduleMergeRetry = (): void => {
+      window.clearTimeout(retryTimer);
+      retryTimer = window.setTimeout(() => {
+        if (!cancelled && !ready) void push('merge');
+      }, MERGE_RETRY_MS);
+    };
+
+    const onOnline = (): void => {
+      if (!ready) void push('merge');
+      else schedule();
+    };
+    window.addEventListener('online', onOnline);
+
     void push('merge');
 
-    const schedule = (): void => {
-      if (!ready) return;
-      window.clearTimeout(timer);
-      timer = window.setTimeout(() => void push('replace'), DEBOUNCE_MS);
-    };
     const unsubscribeStudio = useStudioStore.subscribe(schedule);
     const unsubscribeRecall = useRecallStore.subscribe((state, previous) => {
       if (state.pearls !== previous.pearls) schedule();
@@ -138,6 +206,8 @@ export function useHistorySync(): void {
     return () => {
       cancelled = true;
       window.clearTimeout(timer);
+      window.clearTimeout(retryTimer);
+      window.removeEventListener('online', onOnline);
       unsubscribeStudio();
       unsubscribeRecall();
     };

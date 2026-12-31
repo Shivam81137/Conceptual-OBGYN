@@ -260,7 +260,7 @@ describe('change password', () => {
 
 describe('google (unconfigured)', () => {
   it('reports disabled and refuses to start the flow', () => {
-    expect(service.config()).toEqual({ googleEnabled: false });
+    expect(service.config()).toMatchObject({ googleEnabled: false, authConfigured: true, authReady: true });
     try {
       service.beginGoogle();
       throw new Error('expected beginGoogle to throw');

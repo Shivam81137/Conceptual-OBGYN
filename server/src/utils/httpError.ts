@@ -8,6 +8,8 @@ export type HttpErrorCode =
   | 'CONFLICT'
   | 'RATE_LIMITED'
   | 'DATABASE_UNAVAILABLE'
+  /** Auth cannot operate because server configuration is missing/invalid. */
+  | 'AUTH_NOT_CONFIGURED'
   | 'AI_PIPELINE_ERROR'
   | 'INTERNAL_ERROR';
 
@@ -19,6 +21,7 @@ const STATUS_BY_CODE: Record<HttpErrorCode, number> = {
   CONFLICT: 409,
   RATE_LIMITED: 429,
   DATABASE_UNAVAILABLE: 503,
+  AUTH_NOT_CONFIGURED: 503,
   AI_PIPELINE_ERROR: 502,
   INTERNAL_ERROR: 500,
 };
@@ -76,6 +79,22 @@ export const toHttpError = (error: unknown): HttpError => {
   }
   if (typeof parserError.status === 'number' && parserError.status >= 400 && parserError.status < 500) {
     return new HttpError('VALIDATION_ERROR', 'The request could not be processed.', { status: parserError.status });
+  }
+
+  /* MongoDB unreachable mid-request (dropped connection, server selection
+     timeout, buffering while disconnected) is a clear, retryable 503 — not a
+     500. The auth/history store guards catch the not-connected case up front;
+     this covers the race where the database drops during an operation. */
+  const errorName = error instanceof Error ? error.name : '';
+  const errorMessage = error instanceof Error ? error.message : '';
+  if (
+    errorName.startsWith('Mongo') ||
+    /buffering timed out|connection.*(closed|timed out)|server selection/i.test(errorMessage)
+  ) {
+    return new HttpError(
+      'DATABASE_UNAVAILABLE',
+      'The server database is temporarily unreachable. Please try again in a few minutes.',
+    );
   }
 
   const message = error instanceof Error ? error.message : 'Unexpected server error.';

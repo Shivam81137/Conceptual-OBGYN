@@ -5,12 +5,37 @@ import { env } from '../../config/env.js';
 import { isDatabaseReady } from '../../config/database.js';
 import { StudyEventModel, StudyStateModel } from '../../models/StudyHistory.js';
 import { logger } from '../../utils/logger.js';
+import { assertAuthStoreAvailable } from '../auth/auth.repository.js';
 import { emptyStudyState, type StudyEvent, type StudyState } from './history.schema.js';
 
 /**
  * Persistence for study history. MongoDB when connected, otherwise a JSON file
- * (local development) — both behind one contract, mirroring the auth module.
+ * (local development only) — both behind one contract, mirroring the auth
+ * module. Production without MongoDB answers 503 (AUTH_NOT_CONFIGURED /
+ * DATABASE_UNAVAILABLE) instead of silently writing a student's history to
+ * ephemeral local files.
  */
+
+/**
+ * Dedupe identity for a timeline event. MCQ/module/pearl events happen once
+ * per item, so a retried or concurrent sync must not duplicate them (their
+ * timestamps differ per attempt); card ratings repeat legitimately, so they
+ * dedupe on the exact review instant.
+ */
+export const studyEventKey = (event: StudyEvent): string =>
+  event.type === 'card_rated'
+    ? `${event.type}:${event.itemId ?? ''}:${event.atISO}`
+    : `${event.type}:${event.moduleId ?? ''}:${event.itemId ?? ''}`;
+
+const dedupeBatch = (events: StudyEvent[], known: ReadonlySet<string>): StudyEvent[] => {
+  const seen = new Set(known);
+  return events.filter((event) => {
+    const key = studyEventKey(event);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+};
 
 export interface HistoryRepository {
   readonly kind: 'mongo' | 'file';
@@ -37,6 +62,7 @@ class MongoHistoryRepository implements HistoryRepository {
     return {
       cardRatings: (doc.cardRatings ?? {}) as StudyState['cardRatings'],
       mcqAnswers: (doc.mcqAnswers ?? {}) as StudyState['mcqAnswers'],
+      mcqCorrect: (doc.mcqCorrect ?? {}) as StudyState['mcqCorrect'],
       openedModules: (doc.openedModules ?? {}) as StudyState['openedModules'],
       lastModuleByTrack: (doc.lastModuleByTrack ?? {}) as StudyState['lastModuleByTrack'],
       savedPearls: (doc.savedPearls ?? []) as StudyState['savedPearls'],
@@ -49,8 +75,32 @@ class MongoHistoryRepository implements HistoryRepository {
 
   public async appendEvents(userId: string, events: StudyEvent[]): Promise<void> {
     if (events.length === 0) return;
+    /* Drop events this user already has (retried/concurrent syncs). */
+    const existing = await StudyEventModel.find({
+      user: userId,
+      $or: events.map((event) =>
+        event.type === 'card_rated'
+          ? { type: event.type, itemId: event.itemId, at: new Date(event.atISO) }
+          : { type: event.type, moduleId: event.moduleId, itemId: event.itemId },
+      ),
+    })
+      .select('type moduleId itemId at')
+      .lean();
+    const known = new Set(
+      existing.map((doc) =>
+        studyEventKey({
+          type: doc.type,
+          moduleId: doc.moduleId ?? null,
+          itemId: doc.itemId ?? null,
+          detail: null,
+          atISO: doc.at.toISOString(),
+        }),
+      ),
+    );
+    const fresh = dedupeBatch(events, known);
+    if (fresh.length === 0) return;
     await StudyEventModel.insertMany(
-      events.map((event) => ({
+      fresh.map((event) => ({
         user: userId,
         type: event.type,
         moduleId: event.moduleId,
@@ -126,7 +176,10 @@ class FileHistoryRepository implements HistoryRepository {
   }
 
   public async getState(userId: string): Promise<StudyState> {
-    return (await this.load()).users[userId]?.state ?? emptyStudyState();
+    const state = (await this.load()).users[userId]?.state;
+    if (!state) return emptyStudyState();
+    /* Normalise legacy rows written before newer fields existed. */
+    return { ...emptyStudyState(), ...state, mcqCorrect: state.mcqCorrect ?? {} };
   }
 
   public saveState(userId: string, state: StudyState): Promise<void> {
@@ -141,7 +194,8 @@ class FileHistoryRepository implements HistoryRepository {
     if (events.length === 0) return Promise.resolve();
     return this.write((data) => {
       const entry = data.users[userId] ?? { state: emptyStudyState(), events: [] };
-      entry.events = [...entry.events, ...events].slice(-MAX_FILE_EVENTS);
+      const fresh = dedupeBatch(events, new Set(entry.events.map(studyEventKey)));
+      entry.events = [...entry.events, ...fresh].slice(-MAX_FILE_EVENTS);
       data.users[userId] = entry;
     });
   }
@@ -159,4 +213,7 @@ class FileHistoryRepository implements HistoryRepository {
 
 const mongoRepo = new MongoHistoryRepository();
 const fileRepo = new FileHistoryRepository();
-export const getHistoryRepository = (): HistoryRepository => (isDatabaseReady() ? mongoRepo : fileRepo);
+export const getHistoryRepository = (): HistoryRepository => {
+  assertAuthStoreAvailable();
+  return isDatabaseReady() ? mongoRepo : fileRepo;
+};

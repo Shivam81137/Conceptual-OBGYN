@@ -1,35 +1,64 @@
 import type { Server } from 'node:http';
 import { createApp } from './app.js';
-import { env } from './config/env.js';
+import { env, getAuthReadiness } from './config/env.js';
 import { connectDatabase, disconnectDatabase, getDatabaseStatus } from './config/database.js';
 import { logger } from './utils/logger.js';
 import { AuthActionTokenModel } from './models/AuthActionToken.js';
 import { AuthSessionModel } from './models/AuthSession.js';
 import { UserModel } from './models/User.js';
+import { StudyEventModel, StudyStateModel } from './models/StudyHistory.js';
 
 /**
- * Process lifecycle: connect → listen → graceful shutdown.
- * The API intentionally starts even without MongoDB (the tracks repository
- * degrades to the curated seed snapshot), so a fresh clone always boots.
+ * Process lifecycle: listen first → connect in the background → graceful
+ * shutdown.
+ *
+ * Listening must never wait on MongoDB: with an unreachable database the old
+ * connect-then-listen order spent tens of seconds in connection retries
+ * before binding the port, so the platform health check failed and the deploy
+ * looked dead. Now /health answers immediately (reporting auth readiness),
+ * content serves from the seed snapshot, and auth/history answer a clear 503
+ * until the database is connected. A fresh clone always boots.
  */
-const bootstrap = async (): Promise<void> => {
+const connectInBackground = async (): Promise<void> => {
   const database = await connectDatabase();
 
   if (!database.ready) {
     logger.warn('starting in seed mode', { reason: database.reason ?? 'database not connected' });
-  } else {
-    /*
-     * autoIndex is off in production, but auth correctness depends on its
-     * indexes (unique email/googleId/token hashes, TTL cleanup). Ensure them
-     * explicitly; createIndexes only adds missing indexes, never drops.
-     */
-    try {
-      await Promise.all([UserModel.createIndexes(), AuthSessionModel.createIndexes(), AuthActionTokenModel.createIndexes()]);
-    } catch (error) {
-      logger.error('failed to ensure auth indexes', {
-        error: error instanceof Error ? error.message : String(error),
+    if (env.isProduction) {
+      logger.error('auth/history unavailable until MongoDB connects', {
+        auth: getAuthReadiness(false),
       });
     }
+    return;
+  }
+
+  /*
+   * autoIndex is off in production, but auth correctness depends on its
+   * indexes (unique email/googleId/token hashes, TTL cleanup) and history
+   * lookups on theirs. Ensure them explicitly; createIndexes only adds
+   * missing indexes, never drops.
+   */
+  try {
+    await Promise.all([
+      UserModel.createIndexes(),
+      AuthSessionModel.createIndexes(),
+      AuthActionTokenModel.createIndexes(),
+      StudyStateModel.createIndexes(),
+      StudyEventModel.createIndexes(),
+    ]);
+  } catch (error) {
+    logger.error('failed to ensure auth/history indexes', {
+      error: error instanceof Error ? error.message : String(error),
+    });
+  }
+  logger.info('database ready', { auth: getAuthReadiness(true) });
+};
+
+const bootstrap = (): void => {
+  if (env.productionIssues.length > 0) {
+    logger.error('production configuration issues (API booting degraded)', {
+      issues: env.productionIssues.map((issue) => issue.code),
+    });
   }
 
   const app = createApp();
@@ -38,13 +67,19 @@ const bootstrap = async (): Promise<void> => {
       port: env.PORT,
       environment: env.NODE_ENV,
       apiPrefix: env.API_PREFIX,
-      repository: database.ready ? 'mongo' : 'memory',
+      auth: getAuthReadiness(getDatabaseStatus().ready),
       url: `http://localhost:${env.PORT}${env.API_PREFIX}/tracks/summary`,
     });
   });
 
   server.keepAliveTimeout = 65_000;
   server.headersTimeout = 70_000;
+
+  void connectInBackground().catch((error: unknown) => {
+    logger.error('database connection failed', {
+      message: error instanceof Error ? error.message : String(error),
+    });
+  });
 
   let shuttingDown = false;
 
@@ -76,7 +111,9 @@ const bootstrap = async (): Promise<void> => {
   });
 };
 
-void bootstrap().catch((error: unknown) => {
+try {
+  bootstrap();
+} catch (error) {
   logger.error('fatal boot error', { message: error instanceof Error ? error.message : String(error) });
   process.exit(1);
-});
+}

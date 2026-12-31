@@ -48,8 +48,15 @@ const newPasswordField = z
   .min(8, 'Use at least 8 characters.')
   .refine((value) => /[A-Za-z]/.test(value) && /\d/.test(value), 'Include a letter and a number.');
 
+export const displayNameField = z
+  .string()
+  .trim()
+  .min(2, 'Enter your name.')
+  .max(80, 'Keep your name under 80 characters.')
+  .refine((value) => /[A-Za-z]/.test(value), 'Enter your name.');
+
 export const signupFormSchema = z.object({
-  displayName: z.string().trim().min(2, 'Enter your name.').max(80),
+  displayName: displayNameField,
   email: emailField,
   password: newPasswordField,
   trackFocus: trackIdSchema,
@@ -91,3 +98,14 @@ export const changePasswordFormSchema = z
     path: ['newPassword'],
   });
 export type ChangePasswordForm = z.infer<typeof changePasswordFormSchema>;
+
+/** Editable profile fields (`PATCH /auth/me`). */
+export const profileFormSchema = z.object({
+  displayName: displayNameField,
+  trackFocus: trackIdSchema,
+});
+export type ProfileForm = z.infer<typeof profileFormSchema>;
+
+/** First name for greetings ("Saved to your account, Asha"). */
+export const firstNameOf = (displayName: string): string =>
+  displayName.trim().split(/\s+/)[0] ?? displayName;

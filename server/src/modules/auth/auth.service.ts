@@ -1,5 +1,6 @@
 import { randomUUID } from 'node:crypto';
-import { env } from '../../config/env.js';
+import { env, getAuthReadiness, type ProductionConfigIssueCode } from '../../config/env.js';
+import { isDatabaseReady } from '../../config/database.js';
 import { DUMMY_DIGEST, hashPassword, verifyPassword, type PasswordDigest } from '../../models/User.js';
 import { HttpError } from '../../utils/httpError.js';
 import { logger } from '../../utils/logger.js';
@@ -27,6 +28,7 @@ import type {
   PublicUser,
   ResetPasswordBody,
   SignupBody,
+  UpdateProfileBody,
 } from './auth.schema.js';
 import { getSessionsRepository, type SessionsRepository } from './auth.session.repository.js';
 import { createOpaqueToken, hashOpaqueToken, issueToken, verifyToken } from './auth.tokens.js';
@@ -149,8 +151,24 @@ export class AuthService {
     this.googleClient = deps.googleClient ?? defaultGoogleOAuthClient;
   }
 
-  public config(): { googleEnabled: boolean } {
-    return { googleEnabled: isGoogleEnabled() };
+  /**
+   * Public auth capabilities/readiness. Always answerable (even when auth is
+   * degraded) so the client can tell "server up, sign-in not configured"
+   * apart from "server unreachable". Issue codes only — no secret values.
+   */
+  public config(): {
+    googleEnabled: boolean;
+    authConfigured: boolean;
+    authReady: boolean;
+    authIssues: ProductionConfigIssueCode[];
+  } {
+    const readiness = getAuthReadiness(isDatabaseReady());
+    return {
+      googleEnabled: isGoogleEnabled(),
+      authConfigured: readiness.configured,
+      authReady: readiness.ready,
+      authIssues: readiness.issues,
+    };
   }
 
   /* ------------------------------------------------------------ sessions --- */
@@ -258,16 +276,35 @@ export class AuthService {
     return issued;
   }
 
-  /** Revokes the presented refresh session (idempotent). */
+  /**
+   * Revokes the presented refresh session (idempotent). Best-effort when the
+   * auth store is unavailable: signing out must still clear the cookie and
+   * succeed locally instead of trapping the student in a session.
+   */
   public async logout(refreshToken: string | undefined): Promise<{ ok: true }> {
     if (refreshToken) {
-      const sessions = this.sessions();
-      const record = await sessions.findByTokenHash(hashOpaqueToken(refreshToken));
-      if (record && record.revokedAtISO === null) {
-        await sessions.revokeIfActive(record.id, null);
+      try {
+        const sessions = this.sessions();
+        const record = await sessions.findByTokenHash(hashOpaqueToken(refreshToken));
+        if (record && record.revokedAtISO === null) {
+          await sessions.revokeIfActive(record.id, null);
+        }
+      } catch (error) {
+        if (error instanceof HttpError && error.status === 503) {
+          logger.warn('logout could not revoke the server session (auth store unavailable)');
+        } else {
+          throw error;
+        }
       }
     }
     return { ok: true };
+  }
+
+  /** Updates the signed-in student's display name and/or track focus. */
+  public async updateProfile(userId: string, input: UpdateProfileBody): Promise<PublicUser> {
+    const user = await this.users().updateProfile(userId, input);
+    if (!user) throw new HttpError('UNAUTHORIZED', 'Your session is no longer valid. Please sign in again.');
+    return toPublic(user);
   }
 
   /** Revokes every session and outstanding access tokens for the user. */

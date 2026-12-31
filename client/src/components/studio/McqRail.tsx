@@ -130,7 +130,7 @@ export function McqRail({ module, theme, variant = 'rail' }: McqRailProps): JSX.
                       key={option}
                       type="button"
                       disabled={isAnswered}
-                      onClick={() => answerMcq(key, optionIndex)}
+                      onClick={() => answerMcq(key, optionIndex, optionIndex === mcq.answerIndex)}
                       aria-pressed={isChosen}
                       className={cn(
                         'flex w-full items-start gap-1.5 rounded-xl border px-2 py-1.5 text-left transition-all duration-150',

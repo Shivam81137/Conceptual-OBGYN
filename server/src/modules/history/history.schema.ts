@@ -41,6 +41,14 @@ const record = <T extends z.ZodTypeAny>(value: T) =>
 export const studyStateSchema = z.object({
   cardRatings: record(cardRatingSchema),
   mcqAnswers: record(z.number().int().min(0).max(3)),
+  /*
+   * Whether each answered MCQ was correct, keyed exactly like mcqAnswers.
+   * The server holds no answer keys (they live in the client bundle), so
+   * correctness is client-reported alongside the locked first answer; this
+   * is what makes a durable per-user mcqsCorrect stat possible. Optional on
+   * the wire for older clients — defaults to {}.
+   */
+  mcqCorrect: record(z.boolean()).default({}),
   openedModules: record(isoString),
   lastModuleByTrack: z.record(z.enum(TRACK_IDS), z.string().max(120)),
   savedPearls: z.array(savedPearlSchema).max(200),
@@ -50,6 +58,7 @@ export type StudyState = z.infer<typeof studyStateSchema>;
 export const emptyStudyState = (): StudyState => ({
   cardRatings: {},
   mcqAnswers: {},
+  mcqCorrect: {},
   openedModules: {},
   lastModuleByTrack: {},
   savedPearls: [],
@@ -57,7 +66,12 @@ export const emptyStudyState = (): StudyState => ({
 
 /**
  * `merge`  — first sync after sign-in: combine device and account (never loses data).
- * `replace`— later syncs: the device is the source of truth, so resets/removals stick.
+ * `replace`— later syncs: the device is the source of truth for saved pearls
+ *            (deletions stick), but the monotonic study collections
+ *            (cardRatings, mcqAnswers, mcqCorrect, openedModules) are still
+ *            union-merged server-side, so a stale second device can never
+ *            wipe counts earned on another device. Trade-off: clearing local
+ *            progress does not clear the account's counts.
  */
 export const syncBodySchema = z.object({
   mode: z.enum(['merge', 'replace']),
@@ -81,7 +95,11 @@ export interface StudyEvent {
 
 export interface StudyStats {
   cardsRated: number;
+  /** Alias of cardsRated (flashcards reviewed), for newer clients. */
+  flashcardsReviewed: number;
   mcqsAnswered: number;
+  /** Answered MCQs reported correct (see mcqCorrect in StudyState). */
+  mcqsCorrect: number;
   modulesOpened: number;
   pearlsSaved: number;
   activeDays: number;

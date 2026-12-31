@@ -22,6 +22,8 @@ export const savedPearlSchema = z.object({
 export const studyStateSchema = z.object({
   cardRatings: z.record(cardRatingSchema),
   mcqAnswers: z.record(z.number()),
+  /** `${moduleId}:${mcqId}` → whether the locked answer was correct. */
+  mcqCorrect: z.record(z.boolean()).default({}),
   openedModules: z.record(z.string()),
   lastModuleByTrack: z.record(trackIdSchema, z.string()),
   savedPearls: z.array(savedPearlSchema),
@@ -40,6 +42,8 @@ export type StudyEvent = z.infer<typeof studyEventSchema>;
 export const studyStatsSchema = z.object({
   cardsRated: z.number(),
   mcqsAnswered: z.number(),
+  mcqsCorrect: z.number().default(0),
+  flashcardsReviewed: z.number().optional(),
   modulesOpened: z.number(),
   pearlsSaved: z.number(),
   activeDays: z.number(),

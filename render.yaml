@@ -5,8 +5,11 @@ services:
     plan: free
     # NOTE: services MUST be Blueprint-managed (or have AUTH_JWT_SECRET set by
     # hand in Dashboard -> Environment). Render defaults NODE_ENV=production,
-    # and the server crash-loops at boot without AUTH_JWT_SECRET. Manually
-    # created duplicate services do NOT receive generateValue vars.
+    # and a weak/missing AUTH_JWT_SECRET is the ONE config that refuses boot.
+    # Manually created duplicate services do NOT receive generateValue vars.
+    # Every other missing var below boots degraded: /health reports
+    # auth.issues codes and auth answers 503 AUTH_NOT_CONFIGURED (see
+    # AUTHENTICATION.md "Boot resilience").
     buildCommand: node scripts/verify-render-blueprint.mjs && npm install --include=dev && npm run build --workspace @conceptual-obgyn/server
     startCommand: npm run start --workspace @conceptual-obgyn/server
     healthCheckPath: /health
@@ -24,9 +27,10 @@ services:
         sync: false
       - key: MONGODB_URI
         sync: false
-      # Auth (see AUTHENTICATION.md). APP_URL + CORS_ORIGINS must be the exact
-      # https client origin; MONGODB_URI is required in production or auth
-      # returns 503. Resend/Google vars are optional but must be complete sets.
+      # Auth (see AUTHENTICATION.md). Set APP_URL + CORS_ORIGINS to the exact
+      # https client origin and MONGODB_URI to the Atlas URI — without them
+      # sign-in returns 503 (the API itself still boots and serves content).
+      # Resend/Google vars are optional; incomplete sets disable that feature.
       - key: APP_URL
         sync: false
       - key: RESEND_API_KEY

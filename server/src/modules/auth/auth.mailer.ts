@@ -81,7 +81,7 @@ class ConsoleMailer implements AuthMailer {
 class UnconfiguredProductionMailer implements AuthMailer {
   private warn(kind: string): void {
     logger.error(
-      `auth email not sent (${kind}): RESEND_API_KEY/AUTH_EMAIL_FROM are not configured in production`,
+      `auth email not sent (${kind}): transactional email is disabled in production — set RESEND_API_KEY + AUTH_EMAIL_FROM and an https APP_URL (see /health auth issues)`,
     );
   }
 

@@ -112,7 +112,7 @@ afterEach(() => {
 
 describe('google oauth flow', () => {
   it('builds a PKCE authorization URL and reports enabled', () => {
-    expect(service.config()).toEqual({ googleEnabled: true });
+    expect(service.config()).toMatchObject({ googleEnabled: true, authConfigured: true, authReady: true });
     const flow = service.beginGoogle();
     const url = new URL(flow.url);
     expect(url.origin + url.pathname).toBe('https://accounts.google.com/o/oauth2/v2/auth');

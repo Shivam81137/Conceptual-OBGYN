@@ -2,7 +2,23 @@ import type { RequestHandler } from 'express';
 import { asyncHandler } from '../../middleware/asyncHandler.js';
 import { HttpError } from '../../utils/httpError.js';
 import type { UserRole } from './auth.schema.js';
+import { assertAuthStoreAvailable } from './auth.repository.js';
 import { authService } from './auth.service.js';
+
+/**
+ * Fails auth endpoints fast with a clear 503 (AUTH_NOT_CONFIGURED /
+ * DATABASE_UNAVAILABLE) when the auth store cannot safely operate in
+ * production — instead of each handler discovering it differently, or the
+ * request looking like a network failure to the client.
+ */
+export const requireAuthStore: RequestHandler = (_req, _res, next) => {
+  try {
+    assertAuthStoreAvailable();
+    next();
+  } catch (error) {
+    next(error);
+  }
+};
 
 /**
  * Protects a route: requires `Authorization: Bearer <access token>` and

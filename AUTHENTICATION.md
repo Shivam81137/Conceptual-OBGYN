@@ -29,7 +29,7 @@ email link ──── APP_URL/?verify_token=… ───▶ POST /auth/verify
 | Passwords | scrypt (N=2¹⁵) with per-user salt, constant-time verify, dummy-digest timing equalisation for unknown/Google-only accounts, per-account lockout (5 failures → 15 min) on top of per-IP rate limits. |
 | Emailed tokens | Single-use, hashed at rest (`AuthActionToken`), verify = 24 h, reset = 1 h. Issuing a new one invalidates previous unused ones; consumption is atomic. |
 | Google | Authorization code + **PKCE S256**, signed HttpOnly state cookie (10 min, `SameSite=Lax`), code exchange at `oauth2.googleapis.com/token`, profile from OIDC userinfo, **verified email required**. |
-| Storage | MongoDB when connected; JSON file stores in local dev only. **Production without MongoDB fails auth with 503** — it never falls back to ephemeral files. |
+| Storage | MongoDB when connected; JSON file stores in local dev only. **Production without MongoDB: the API still boots** (content + `/health` up), auth/history answer 503 `AUTH_NOT_CONFIGURED` — never a silent fallback to ephemeral files. |
 | Email | Resend HTTP API when configured; dev console transport logs links locally; production without Resend logs an error and sends nothing (endpoints still answer `{ok:true}`). Tokens are never logged in production. |
 
 Key files: `server/src/modules/auth/` (`auth.service.ts`, `auth.controller.ts`,
@@ -39,7 +39,9 @@ Key files: `server/src/modules/auth/` (`auth.service.ts`, `auth.controller.ts`,
 `auth.file-store.ts`, `auth.schema.ts`), models in `server/src/models/`
 (`User.ts`, `AuthSession.ts`, `AuthActionToken.ts`), env contract in
 `server/src/config/env.ts`. Tests: `tests/auth.test.ts`,
-`tests/auth-google.test.ts` (no Mongo, no network — fetch is stubbed).
+`tests/auth-google.test.ts`, `tests/production-resilience.test.ts`
+(no Mongo, no network — fetch is stubbed; the resilience suite also boots
+the real server as a subprocess with broken production env).
 
 ## API contract
 
@@ -54,13 +56,14 @@ access JWT. The refresh token is **only** in the `Set-Cookie` header.
 
 | Method | Route | Auth | Result |
 |---|---|---|---|
-| GET | `/config` | — | `{ googleEnabled }` |
+| GET | `/config` | — | `{ googleEnabled, authConfigured, authReady, authIssues[] }` — always 200, even when auth is degraded |
 | POST | `/signup` | — | 201 `AuthSession` + refresh cookie; sends verification email |
 | POST | `/login` | — | `AuthSession` + refresh cookie |
 | POST | `/refresh` | cookie | rotated `AuthSession` + rotated cookie |
 | POST | `/logout` | cookie | `{ ok: true }`, revokes that session, clears cookie |
 | POST | `/logout-all` | Bearer | `{ ok: true }`, revokes all sessions + access tokens, clears cookie |
 | GET | `/me` | Bearer | `{ user }` |
+| PATCH | `/me` `{displayName?, trackFocus?}` | Bearer | `{ user }` — at least one field; name trimmed, 2–80 chars; email/role cannot change here |
 | POST | `/verify-email` `{token}` | — | `{ ok: true, emailVerified: true, user }` |
 | POST | `/resend-verification` `{email}` | — | `{ ok: true }` **always** (no account enumeration) |
 | POST | `/forgot-password` `{email}` | — | `{ ok: true }` **always** |
@@ -115,6 +118,26 @@ refresh again shortly before `expiresAtISO` or on a 401. After
   IPs, so refresh must not share the credential budget); config/me/Google
   start use the read limiter. Limits are skipped under `NODE_ENV=test`.
 
+## Study-history persistence (`/history`, Bearer)
+
+Per-user snapshot + append-only events, Mongo in production (503 like auth
+when unavailable; file store in dev only). `stats` includes `mcqsAnswered`,
+`mcqsCorrect`, `cardsRated`/`flashcardsReviewed`, `modulesOpened`,
+`pearlsSaved`, `activeDays`, `streakDays`, `lastActiveISO`.
+
+- The server holds no MCQ answer keys, so correctness is client-reported:
+  send `state.mcqCorrect: Record<key, boolean>` keyed exactly like
+  `mcqAnswers` (optional for older clients; defaults to `{}`). Without it,
+  `mcqsCorrect` stays 0.
+- Sync never loses counts: `merge` unions device + account, and `replace`
+  also union-merges the monotonic collections (`cardRatings`, `mcqAnswers`,
+  `mcqCorrect`, `openedModules`) so a stale second device cannot wipe
+  progress. Only `savedPearls` follows replace semantics (deletions stick);
+  clearing local progress does not clear account counts.
+- Timeline events dedupe per user (once-per-item for MCQ/module/pearl,
+  exact-instant for card ratings), so retried/concurrent syncs do not
+  duplicate history or inflate streaks.
+
 ## Environment variables
 
 | Variable | Default | Purpose |
@@ -124,29 +147,55 @@ refresh again shortly before `expiresAtISO` or on a 401. After
 | `AUTH_REFRESH_TOKEN_TTL_DAYS` | `30` | Refresh cookie/session lifetime (slides on rotation). |
 | `AUTH_COOKIE_NAME` | `obgyn_refresh` | Refresh cookie name. |
 | `AUTH_COOKIE_SAME_SITE` | `auto` | `auto` = Lax locally, **None in production** (cross-site client/API). Or `lax`/`none`/`strict`. |
-| `AUTH_COOKIE_SECURE` | `auto` | `auto` = Secure in production and whenever SameSite=None. Or `true`/`false`. |
-| `APP_URL` | `http://localhost:5173` | Public client origin for email links + Google redirects. **Must be https in production.** |
-| `CORS_ORIGINS` | localhost only | Exact client origins, comma-separated. **Wildcards rejected in production** (credentialed CORS). |
-| `MONGODB_URI` | — | **Required in production** (boot fails without it; auth 503s if the DB drops). |
-| `RESEND_API_KEY` + `AUTH_EMAIL_FROM` | — | Resend transactional email. Both or neither. `AUTH_EMAIL_FROM` e.g. `Conceptual OBGYN <auth@yourdomain>`. |
-| `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` + `GOOGLE_REDIRECT_URI` | — | Google OAuth. All three or none. Redirect URI must match the console exactly. |
+| `AUTH_COOKIE_SECURE` | `auto` | `auto` = Secure in production. SameSite=None **always** forces Secure (browsers reject insecure None cookies); an explicit `false` with `none` is overridden and reported. |
+| `APP_URL` | `http://localhost:5173` | Public client origin for email links + Google redirects. In production it should be https: otherwise email links are disabled (reset tokens never go to a plaintext origin) and the issue is reported. An https `APP_URL` origin is always added to the CORS allowlist. |
+| `CORS_ORIGINS` | localhost only | Exact client origins, comma-separated. In production wildcard/invalid entries are **dropped, never reflected with credentials**, and reported; the https `APP_URL` origin is allowed automatically. |
+| `MONGODB_URI` | — | **Required for auth in production** — without it (or with a malformed URI) the API still boots but auth/history answer 503 `AUTH_NOT_CONFIGURED`; a configured-but-unreachable DB answers 503 `DATABASE_UNAVAILABLE`. |
+| `RESEND_API_KEY` + `AUTH_EMAIL_FROM` | — | Resend transactional email. Set both: an incomplete set disables email (loud log + health issue), it does not crash boot. `AUTH_EMAIL_FROM` e.g. `Conceptual OBGYN <auth@yourdomain>`. |
+| `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` + `GOOGLE_REDIRECT_URI` | — | Google OAuth. Set all three: an incomplete set disables Google sign-in (loud log + health issue), it does not crash boot. Redirect URI must match the console exactly. |
 | `AUTH_FILE_STORE_PATH` | `.data/users.json` | Dev-only file fallback (users). |
 | `AUTH_SESSION_FILE_STORE_PATH` | `.data/sessions.json` | Dev-only file fallback (sessions). |
 | `AUTH_ACTION_TOKEN_FILE_STORE_PATH` | `.data/auth-tokens.json` | Dev-only file fallback (emailed tokens). |
 | `AUTH_TOKEN_TTL_HOURS` | — | **Deprecated/unused** (old 7-day tokens). Still accepted so a stale Render value cannot crash boot; remove it from dashboards. |
 
-Production boot guards (`validateProductionEnv` in `env.ts`, unit-tested):
-JWT secret strength, `MONGODB_URI` present, no CORS wildcards, `APP_URL`
-https, complete-or-absent Resend and Google config, `SameSite=None` never
-paired with an insecure cookie.
+### Boot resilience (why login once said "Could not reach the server")
+
+Production configuration is assessed by `assessProductionEnv` in `env.ts`
+(unit-tested). **Only a weak/default `AUTH_JWT_SECRET` refuses boot** —
+signing tokens with a known key is the one truly unsafe state. Every other
+problem (missing/malformed `MONGODB_URI`, non-https or invalid `APP_URL`,
+wildcard/missing `CORS_ORIGINS`, incomplete Resend/Google sets,
+`SameSite=None` + insecure cookie, typo'd numbers/enums) degrades exactly
+one feature while the process boots and serves:
+
+- `GET /health` stays 200 and reports
+  `auth: { configured, ready, issues: [<codes>], googleEnabled, emailEnabled }`
+  (codes only, no secrets). Issue codes: `MONGODB_URI_MISSING`,
+  `MONGODB_URI_INVALID`, `CORS_ORIGINS_WILDCARD`, `CORS_ORIGINS_INVALID`,
+  `CORS_ORIGINS_MISSING_EXACT_ORIGIN`, `APP_URL_INVALID`,
+  `APP_URL_NOT_HTTPS`, `RESEND_INCOMPLETE`, `GOOGLE_INCOMPLETE`,
+  `GOOGLE_REDIRECT_URI_INVALID`, `AUTH_COOKIE_SAMESITE_SECURE_MISMATCH`,
+  `NODE_ENV_INVALID`. The same codes are logged loudly at boot.
+- `GET /auth/config` always answers, with `authConfigured`/`authReady`/
+  `authIssues`, so the client can distinguish "server up, sign-in not
+  configured" from "server unreachable".
+- Auth/history endpoints answer 503 JSON — `AUTH_NOT_CONFIGURED` when the
+  database is not configured, `DATABASE_UNAVAILABLE` when it is configured
+  but unreachable — instead of looking like a network failure. Logout stays
+  best-effort (clears the cookie). The server listens before connecting to
+  MongoDB, so a slow/unreachable database never delays the health check.
+
+Previously these guards threw at boot: a deploy missing one dashboard
+variable crash-looped, the previous version kept serving (no `/auth/config`,
+no credentialed CORS), and the login banner blamed the network.
 
 ## Production checklist
 
 1. **MongoDB Atlas** — create a cluster + database user; allow Render egress
    (Atlas network access; `0.0.0.0/0` only with a strong password, or use
    Render static IPs if available). Set `MONGODB_URI` on Render. The server
-   runs `createIndexes()` for the three auth models at boot when MongoDB is
-   connected (unique email, partial-unique `googleId`, token-hash uniques,
+   runs `createIndexes()` for the auth and history models once MongoDB
+   connects (unique email, partial-unique `googleId`, token-hash uniques,
    session/action-token TTLs), since `autoIndex` is off in production.
 2. **Resend** — add and verify your sending domain (SPF/DKIM DNS records),
    create an API key, set `RESEND_API_KEY` and `AUTH_EMAIL_FROM` on Render.
@@ -171,7 +220,8 @@ paired with an insecure cookie.
    top-level GET callback). If the client and API later share a registrable
    domain (e.g. `app.example.com` + `api.example.com`), you may set
    `AUTH_COOKIE_SAME_SITE=lax` for stronger CSRF posture.
-6. **Smoke test** — sign up (verification email arrives, link verifies),
+6. **Smoke test** — `GET /health` shows `auth: { configured: true, ready:
+   true, issues: [] }`; sign up (verification email arrives, link verifies),
    refresh rotation in devtools (cookie value changes), logout, forgot/reset,
    Google sign-in + account linking, and `GET /auth/config`.
 

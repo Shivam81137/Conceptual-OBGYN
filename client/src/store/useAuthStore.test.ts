@@ -170,3 +170,22 @@ describe('initialize URL params', () => {
     vi.unstubAllGlobals();
   });
 });
+
+describe('updateUser (profile edit)', () => {
+  it('applies the edited name/track immediately for the same user', () => {
+    useAuthStore.getState().setSession(session('current', 10 * 60_000));
+    const current = useAuthStore.getState().user;
+    if (!current) throw new Error('expected a signed-in user');
+    useAuthStore.getState().updateUser({ ...current, displayName: 'Asha R.', trackFocus: 'NEET_UG' });
+    expect(useAuthStore.getState().user?.displayName).toBe('Asha R.');
+    expect(useAuthStore.getState().user?.trackFocus).toBe('NEET_UG');
+  });
+
+  it('ignores a profile payload for a different user', () => {
+    useAuthStore.getState().setSession(session('current', 10 * 60_000));
+    const current = useAuthStore.getState().user;
+    if (!current) throw new Error('expected a signed-in user');
+    useAuthStore.getState().updateUser({ ...current, id: 'someone-else', displayName: 'Nope' });
+    expect(useAuthStore.getState().user?.displayName).toBe('Asha Rao');
+  });
+});

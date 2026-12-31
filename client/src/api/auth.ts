@@ -1,4 +1,4 @@
-import { API_BASE_URL, apiRequest, type RequestOptions } from '@/api/client';
+import { API_BASE_URL, AUTH_REQUEST_TIMEOUT_MS, apiRequest, type RequestOptions } from '@/api/client';
 import {
   authConfigSchema,
   authSessionSchema,
@@ -7,6 +7,7 @@ import {
   type AuthConfig,
   type AuthSession,
   type LoginForm,
+  type ProfileForm,
   type PublicUser,
   type SignupForm,
 } from '@/types/auth';
@@ -31,13 +32,18 @@ const post = (body: unknown, headers?: Record<string, string>): RequestOptions =
   body: JSON.stringify(body),
   headers,
   credentials: 'include',
-  timeoutMs: 15_000,
+  timeoutMs: AUTH_REQUEST_TIMEOUT_MS,
 });
 
 const bearer = (token: string): Record<string, string> => ({ Authorization: `Bearer ${token}` });
 
 export const fetchAuthConfig = async (): Promise<AuthConfig> =>
-  (await apiRequest('/auth/config', configEnvelope, { credentials: 'include' })).data;
+  (
+    await apiRequest('/auth/config', configEnvelope, {
+      credentials: 'include',
+      timeoutMs: AUTH_REQUEST_TIMEOUT_MS,
+    })
+  ).data;
 
 export const signup = async (form: SignupForm): Promise<AuthSession> =>
   (await apiRequest('/auth/signup', sessionEnvelope, post(form))).data;
@@ -61,7 +67,23 @@ export const logoutAll = async (token: string): Promise<void> => {
 
 export const fetchMe = async (token: string): Promise<PublicUser> =>
   (
-    await apiRequest('/auth/me', meEnvelope, { headers: bearer(token), credentials: 'include' })
+    await apiRequest('/auth/me', meEnvelope, {
+      headers: bearer(token),
+      credentials: 'include',
+      timeoutMs: AUTH_REQUEST_TIMEOUT_MS,
+    })
+  ).data.user;
+
+/** Updates display name / track focus (`PATCH /auth/me`); returns the fresh profile. */
+export const updateProfile = async (token: string, form: ProfileForm): Promise<PublicUser> =>
+  (
+    await apiRequest('/auth/me', meEnvelope, {
+      method: 'PATCH',
+      body: JSON.stringify(form),
+      headers: bearer(token),
+      credentials: 'include',
+      timeoutMs: AUTH_REQUEST_TIMEOUT_MS,
+    })
   ).data.user;
 
 export const verifyEmail = async (token: string): Promise<void> => {

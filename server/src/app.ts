@@ -2,13 +2,14 @@ import compression from 'compression';
 import cors, { type CorsOptions } from 'cors';
 import express, { type Application, type Request, type Response } from 'express';
 import helmet from 'helmet';
-import { env, isOriginAllowed } from './config/env.js';
+import { env, getAuthReadiness, isOriginAllowed } from './config/env.js';
 import { getDatabaseStatus } from './config/database.js';
 import { errorHandler, notFoundHandler } from './middleware/errorHandler.js';
 import { requestContext } from './middleware/requestContext.js';
 import { createApiRouter } from './routes/index.js';
 import { tracksService } from './modules/tracks/tracks.service.js';
 import { HttpError } from './utils/httpError.js';
+import { logger } from './utils/logger.js';
 
 /**
  * Builds the Express application.
@@ -41,6 +42,13 @@ export const createApp = (): Application => {
     origin: (origin, callback) => {
       if (!origin) return callback(null, true); // same-origin / server-to-server / curl
       if (isOriginAllowed(origin)) return callback(null, true);
+      /* Loud server-side: a missing CORS_ORIGINS entry looks exactly like
+         "could not reach the server" in the browser, so name the origin the
+         operator needs to allow. Never reflect it back with credentials. */
+      logger.warn('cors origin denied', {
+        origin: origin.slice(0, 200),
+        hint: 'add this exact origin to CORS_ORIGINS (or set APP_URL to it) on the server',
+      });
       /* A proper HttpError (403) instead of a generic Error: the previous
          behaviour surfaced CORS denials as 500 INTERNAL_ERROR envelopes and
          logged them as >=500 failures. */
@@ -50,8 +58,8 @@ export const createApp = (): Application => {
     allowedHeaders: ['Content-Type', 'Authorization', 'X-Request-Id'],
     exposedHeaders: ['X-Request-Id', 'RateLimit-Remaining', 'RateLimit-Reset'],
     /* Credentialed for the HttpOnly refresh cookie. Safe because origin is
-       reflected only from the exact allowlist above (wildcards are rejected
-       in production by validateProductionEnv). */
+       reflected only from the exact allowlist above (production drops
+       wildcard/invalid CORS_ORIGINS entries — see config/env.ts). */
     credentials: true,
     maxAge: 86_400,
   };
@@ -68,9 +76,21 @@ export const createApp = (): Application => {
   app.get('/health', (_req: Request, res: Response) => {
     const database = getDatabaseStatus();
     res.setHeader('Cache-Control', 'no-store');
-    /* Production health stays minimal: no environment, uptime or database error text. */
+    /*
+     * Health is 200 whenever the process is up — even when auth is degraded
+     * by missing configuration — so the platform keeps this deploy serving
+     * instead of crash-looping behind a stale version. `auth` reports
+     * readiness + issue codes only (no secrets, no database error text), so
+     * "login cannot reach the server" is diagnosable from this one response.
+     */
+    const auth = getAuthReadiness(database.ready);
     if (env.isProduction) {
-      res.status(200).json({ success: true, service: 'conceptual-obgyn-api', database: { ready: database.ready } });
+      res.status(200).json({
+        success: true,
+        service: 'conceptual-obgyn-api',
+        database: { ready: database.ready },
+        auth,
+      });
       return;
     }
     res.status(200).json({
@@ -80,6 +100,7 @@ export const createApp = (): Application => {
       uptimeSeconds: Number(process.uptime().toFixed(2)),
       environment: env.NODE_ENV,
       database,
+      auth,
       revisionRepository: tracksService.repositoryKind,
     });
   });

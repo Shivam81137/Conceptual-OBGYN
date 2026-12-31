@@ -16,13 +16,35 @@ const password = z
 /** Opaque emailed token (base64url, 32 random bytes → 43 chars). */
 const actionToken = z.string().trim().min(10, 'This link is invalid.').max(512);
 
+/** Display name is required at signup and validated identically on profile update. */
+const displayName = z
+  .string()
+  .trim()
+  .min(2, 'Enter your name.')
+  .max(80, 'Name must be at most 80 characters.');
+
 export const signupBodySchema = z.object({
-  displayName: z.string().trim().min(2, 'Enter your name.').max(80),
+  displayName,
   email,
   password,
   trackFocus: z.enum(TRACK_IDS).default('NEET_PG'),
 });
 export type SignupBody = z.infer<typeof signupBodySchema>;
+
+/**
+ * PATCH /auth/me — a student edits their own display name and/or track focus.
+ * At least one field is required; unknown fields (email, role, …) are stripped
+ * by zod and can never be changed through this endpoint.
+ */
+export const updateProfileBodySchema = z
+  .object({
+    displayName: displayName.optional(),
+    trackFocus: z.enum(TRACK_IDS).optional(),
+  })
+  .refine((body) => body.displayName !== undefined || body.trackFocus !== undefined, {
+    message: 'Nothing to update: send displayName and/or trackFocus.',
+  });
+export type UpdateProfileBody = z.infer<typeof updateProfileBodySchema>;
 
 export const loginBodySchema = z.object({
   email,

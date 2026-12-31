@@ -1,11 +1,20 @@
 import { useEffect, useMemo } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { BookOpen, Bookmark, CheckCircle2, Flame, Layers, X } from 'lucide-react';
-import { STUDIO_MODULES, findStudioModule } from '@/data/studio';
+import { BookOpen, Bookmark, CheckCircle2, Flame, Layers, Target, X } from 'lucide-react';
+import { STUDIO_MODULES, findStudioModule, studioModuleKey } from '@/data/studio';
 import { useAuthStore } from '@/store/useAuthStore';
 import { useHistoryStore } from '@/store/useHistoryStore';
+import { useStudioStore } from '@/store/useStudioStore';
+import { firstNameOf } from '@/types/auth';
 import type { StudyEvent } from '@/types/history';
 import { withFilterTween } from '@/lib/motion';
+
+/** `${moduleId}:${mcqId}` → correct option index, built once from the studio registry. */
+const MCQ_ANSWER_KEY = new Map<string, number>(
+  STUDIO_MODULES.flatMap((module) =>
+    module.mcqs.map((mcq) => [studioModuleKey(module.id, mcq.id), mcq.answerIndex] as const),
+  ),
+);
 
 /** card id → module title, built once from the studio registry. */
 const CARD_TO_MODULE = new Map<string, string>(
@@ -48,6 +57,14 @@ export function HistoryDialog(): JSX.Element {
   const events = useHistoryStore((state) => state.events);
   const status = useHistoryStore((state) => state.status);
   const user = useAuthStore((state) => state.user);
+  const mcqAnswers = useStudioStore((state) => state.mcqAnswers);
+  /* Correct count is derived from the persisted answers + bundled answer key;
+     the server stats carry the solved total. */
+  const mcqsCorrect = useMemo(
+    () =>
+      Object.entries(mcqAnswers).filter(([key, option]) => MCQ_ANSWER_KEY.get(key) === option).length,
+    [mcqAnswers],
+  );
 
   useEffect(() => {
     if (!open) return undefined;
@@ -71,13 +88,14 @@ export function HistoryDialog(): JSX.Element {
       stats
         ? [
             { icon: Flame, label: 'Day streak', value: stats.streakDays },
-            { icon: Layers, label: 'Cards rated', value: stats.cardsRated },
-            { icon: CheckCircle2, label: 'Questions answered', value: stats.mcqsAnswered },
+            { icon: CheckCircle2, label: 'MCQs solved', value: stats.mcqsAnswered },
+            { icon: Target, label: 'MCQs correct', value: Math.max(stats.mcqsCorrect ?? 0, mcqsCorrect) },
+            { icon: Layers, label: 'Flashcards reviewed', value: stats.cardsRated },
             { icon: BookOpen, label: 'Modules opened', value: stats.modulesOpened },
             { icon: Bookmark, label: 'Pearls saved', value: stats.pearlsSaved },
           ]
         : [],
-    [stats],
+    [stats, mcqsCorrect],
   );
 
   return (
@@ -112,7 +130,7 @@ export function HistoryDialog(): JSX.Element {
 
             <h2 className="text-xl font-semibold tracking-tight text-slate-900 dark:text-white">Your study history</h2>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              Saved to your account, {user.displayName.split(' ')[0]}
+              Saved to your account, {firstNameOf(user.displayName)}
               {status === 'offline' ? ' · offline — will sync when you reconnect' : status === 'syncing' ? ' · syncing…' : ''}
             </p>
 

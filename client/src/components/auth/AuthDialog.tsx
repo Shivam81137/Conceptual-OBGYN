@@ -10,17 +10,21 @@ import {
   resendVerification,
   resetPassword,
   signup,
+  updateProfile,
   verifyEmail,
 } from '@/api/auth';
-import { ApiError } from '@/api/client';
+import { ApiError, describeApiError, type ApiErrorContext } from '@/api/client';
 import { useAuthStore, type AuthDialogMode, type AuthNoticeTone } from '@/store/useAuthStore';
 import {
   changePasswordFormSchema,
+  firstNameOf,
   forgotPasswordFormSchema,
   loginFormSchema,
+  profileFormSchema,
   resetPasswordFormSchema,
   signupFormSchema,
 } from '@/types/auth';
+import { useHistoryStore } from '@/store/useHistoryStore';
 import { TRACK_IDS, type TrackId } from '@/types/tracks';
 import { withFilterTween } from '@/lib/motion';
 import { cn } from '@/lib/utils';
@@ -52,13 +56,20 @@ const labelClass = 'mb-1.5 block text-xs font-medium text-slate-600 dark:text-sl
 const linkClass =
   'font-medium text-[#4285F4] hover:underline focus-visible:outline-none focus-visible:underline disabled:opacity-60';
 
-const friendlyError = (error: unknown, fallback = 'Something went wrong. Please try again.'): string => {
-  if (error instanceof ApiError) {
-    return error.status === 0 || error.code === 'TIMEOUT'
-      ? 'Could not reach the server. Check your connection and try again.'
-      : error.message;
+const friendlyError = (error: unknown, context: ApiErrorContext = 'auth'): string =>
+  describeApiError(error, context);
+
+/** Maps server field-level validation details onto the form when present. */
+const serverFieldErrors = (error: unknown): FieldErrors | null => {
+  if (!(error instanceof ApiError) || error.fieldErrors.length === 0) return null;
+  const next: FieldErrors = {};
+  for (const detail of error.fieldErrors) {
+    const key = detail.path.split('.').pop() ?? '';
+    if ((FIELD_NAMES as string[]).includes(key) && !next[key as FieldName]) {
+      next[key as FieldName] = detail.message;
+    }
   }
-  return fallback;
+  return Object.keys(next).length > 0 ? next : null;
 };
 
 function Banner({ tone, children }: { tone: AuthNoticeTone; children: string }): JSX.Element {
@@ -127,6 +138,41 @@ function GoogleMark(): JSX.Element {
   );
 }
 
+function TrackPicker({
+  value,
+  onChange,
+  legend,
+}: {
+  value: TrackId;
+  onChange: (track: TrackId) => void;
+  legend: string;
+}): JSX.Element {
+  return (
+    <fieldset>
+      <legend className="mb-1.5 text-xs font-medium text-slate-600 dark:text-slate-300">{legend}</legend>
+      <div className="grid grid-cols-2 gap-2">
+        {TRACK_IDS.map((track) => (
+          <button
+            key={track}
+            type="button"
+            onClick={() => onChange(track)}
+            aria-pressed={value === track}
+            className={cn(
+              'rounded-xl border px-3 py-2 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285F4]/40',
+              value === track
+                ? 'border-[#4285F4]/60 bg-[#4285F4]/10 text-slate-900 dark:text-white'
+                : 'border-slate-200/90 bg-white/60 text-slate-600 hover:border-slate-300 dark:border-white/[0.12] dark:bg-white/[0.05] dark:text-slate-300',
+            )}
+          >
+            <span className="block text-sm font-semibold">{TRACK_LABELS[track].title}</span>
+            <span className="block text-[11px] leading-snug opacity-70">{TRACK_LABELS[track].hint}</span>
+          </button>
+        ))}
+      </div>
+    </fieldset>
+  );
+}
+
 /** Cached across opens so the Google button does not flicker in and out. */
 let googleEnabledCache: boolean | null = null;
 
@@ -146,6 +192,7 @@ export function AuthDialog(): JSX.Element {
   const openDialog = useAuthStore((state) => state.openDialog);
   const closeDialog = useAuthStore((state) => state.closeDialog);
   const setSession = useAuthStore((state) => state.setSession);
+  const updateUser = useAuthStore((state) => state.updateUser);
   const ids = {
     name: useId(),
     email: useId(),
@@ -164,6 +211,10 @@ export function AuthDialog(): JSX.Element {
   const [currentPassword, setCurrentPassword] = useState('');
   const [newPassword, setNewPassword] = useState('');
   const [trackFocus, setTrackFocus] = useState<TrackId>('NEET_PG');
+  const [profileName, setProfileName] = useState('');
+  const [profileTrack, setProfileTrack] = useState<TrackId>('NEET_PG');
+  const [wakingHint, setWakingHint] = useState(false);
+  const historyStats = useHistoryStore((state) => state.stats);
   const [errors, setErrors] = useState<FieldErrors>({});
   const [success, setSuccess] = useState<string | null>(null);
   const [busyAction, setBusyAction] = useState<string | null>(null);
@@ -241,6 +292,24 @@ export function AuthDialog(): JSX.Element {
     };
   }, [open, effectiveMode]);
 
+  /* Prefill the editable profile whenever the account view shows a user. */
+  useEffect(() => {
+    if (open && effectiveMode === 'account' && user) {
+      setProfileName(user.displayName);
+      setProfileTrack(user.trackFocus);
+    }
+  }, [open, effectiveMode, user?.id]); // eslint-disable-line react-hooks/exhaustive-deps -- prefill per account open
+
+  /* Cold-start reassurance: if a request runs long, say why instead of spinning silently. */
+  useEffect(() => {
+    if (!busyAction) {
+      setWakingHint(false);
+      return undefined;
+    }
+    const timer = window.setTimeout(() => setWakingHint(true), 4000);
+    return () => window.clearTimeout(timer);
+  }, [busyAction]);
+
   /* Email-link verification runs automatically, exactly once per token. */
   useEffect(() => {
     if (!open || effectiveMode !== 'verify' || !pendingToken) return;
@@ -256,7 +325,7 @@ export function AuthDialog(): JSX.Element {
         if (useAuthStore.getState().user) void useAuthStore.getState().refresh();
       } catch (error) {
         setVerifyState('error');
-        setVerifyError(friendlyError(error, 'This verification link is invalid or has expired.'));
+        setVerifyError(friendlyError(error));
       }
     })();
   }, [open, effectiveMode, pendingToken]);
@@ -295,7 +364,7 @@ export function AuthDialog(): JSX.Element {
           });
         }
       } catch (error) {
-        setErrors({ form: friendlyError(error) });
+        setErrors(serverFieldErrors(error) ?? { form: friendlyError(error, 'signup') });
       } finally {
         setBusyAction(null);
       }
@@ -310,7 +379,7 @@ export function AuthDialog(): JSX.Element {
       setPassword('');
       setSession(session);
     } catch (error) {
-      setErrors({ form: friendlyError(error) });
+      setErrors(serverFieldErrors(error) ?? { form: friendlyError(error, 'login') });
     } finally {
       setBusyAction(null);
     }
@@ -350,7 +419,7 @@ export function AuthDialog(): JSX.Element {
       setConfirmPassword('');
       openDialog('login', { notice: 'Password reset. Sign in with your new password.', noticeTone: 'success' });
     } catch (error) {
-      setErrors({ form: friendlyError(error, 'This reset link is invalid or has expired. Request a new one below.') });
+      setErrors(serverFieldErrors(error) ?? { form: friendlyError(error) });
     } finally {
       setBusyAction(null);
     }
@@ -412,6 +481,36 @@ export function AuthDialog(): JSX.Element {
       openDialog('login', { notice: 'Password changed. Sign in again with your new password.', noticeTone: 'success' });
     } catch (error) {
       setErrors({ form: friendlyError(error) });
+    } finally {
+      setBusyAction(null);
+    }
+  };
+
+  const onProfileSubmit = async (event: FormEvent): Promise<void> => {
+    event.preventDefault();
+    if (busy || !user) return;
+    setErrors({});
+    setSuccess(null);
+    const parsed = profileFormSchema.safeParse({ displayName: profileName, trackFocus: profileTrack });
+    if (!parsed.success) return applyFieldErrors(parsed.error.issues);
+    if (parsed.data.displayName === user.displayName && parsed.data.trackFocus === user.trackFocus) {
+      setSuccess('Nothing to change — your profile is already saved.');
+      return;
+    }
+    setBusyAction('profile');
+    try {
+      const token = await useAuthStore.getState().ensureFreshToken();
+      if (!token) {
+        openDialog('login', { notice: 'Your session has expired. Sign in again to edit your profile.', noticeTone: 'error' });
+        return;
+      }
+      const updated = await updateProfile(token, parsed.data);
+      updateUser(updated);
+      setProfileName(updated.displayName);
+      setProfileTrack(updated.trackFocus);
+      setSuccess(`Saved, ${firstNameOf(updated.displayName)}. Your name and track are updated everywhere.`);
+    } catch (error) {
+      setErrors(serverFieldErrors(error) ?? { form: friendlyError(error) });
     } finally {
       setBusyAction(null);
     }
@@ -507,6 +606,12 @@ export function AuthDialog(): JSX.Element {
               {notice ? <Banner tone={noticeTone}>{notice}</Banner> : null}
               {success ? <Banner tone="success">{success}</Banner> : null}
               {errors.form ? <Banner tone="error">{errors.form}</Banner> : null}
+              {wakingHint && busy ? (
+                <Banner tone="info">
+                  Still working — the server may be waking up from sleep. The first request can take up to ~30
+                  seconds; hang tight.
+                </Banner>
+              ) : null}
 
               {effectiveMode === 'login' || effectiveMode === 'signup' ? (
                 <>
@@ -556,28 +661,7 @@ export function AuthDialog(): JSX.Element {
                       ) : null}
                     </div>
                     {effectiveMode === 'signup' ? (
-                      <fieldset>
-                        <legend className="mb-1.5 text-xs font-medium text-slate-600 dark:text-slate-300">I am preparing for</legend>
-                        <div className="grid grid-cols-2 gap-2">
-                          {TRACK_IDS.map((track) => (
-                            <button
-                              key={track}
-                              type="button"
-                              onClick={() => setTrackFocus(track)}
-                              aria-pressed={trackFocus === track}
-                              className={cn(
-                                'rounded-xl border px-3 py-2 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4285F4]/40',
-                                trackFocus === track
-                                  ? 'border-[#4285F4]/60 bg-[#4285F4]/10 text-slate-900 dark:text-white'
-                                  : 'border-slate-200/90 bg-white/60 text-slate-600 hover:border-slate-300 dark:border-white/[0.12] dark:bg-white/[0.05] dark:text-slate-300',
-                              )}
-                            >
-                              <span className="block text-sm font-semibold">{TRACK_LABELS[track].title}</span>
-                              <span className="block text-[11px] leading-snug opacity-70">{TRACK_LABELS[track].hint}</span>
-                            </button>
-                          ))}
-                        </div>
-                      </fieldset>
+                      <TrackPicker value={trackFocus} onChange={setTrackFocus} legend="I am preparing for" />
                     ) : null}
                     {submitButton(effectiveMode === 'signup' ? 'Create account' : 'Sign in')}
                     {effectiveMode === 'signup' ? (
@@ -760,6 +844,31 @@ export function AuthDialog(): JSX.Element {
                       </button>
                     ) : null}
                   </div>
+
+                  <p className="text-sm text-slate-500 dark:text-slate-400">
+                    Saved to your account, {firstNameOf(user.displayName)}
+                    {historyStats
+                      ? ` · ${historyStats.mcqsAnswered} MCQs solved · ${historyStats.cardsRated} flashcards reviewed · ${historyStats.streakDays}-day streak · ${historyStats.modulesOpened} modules opened`
+                      : ''}
+                  </p>
+
+                  <form onSubmit={(event) => void onProfileSubmit(event)} noValidate className="space-y-4">
+                    <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                      Your name &amp; track
+                    </h3>
+                    <TextField
+                      id={ids.name}
+                      label="Full name"
+                      value={profileName}
+                      onChange={setProfileName}
+                      autoComplete="name"
+                      maxLength={80}
+                      placeholder="Dr. Asha Rao"
+                      error={errors.displayName}
+                    />
+                    <TrackPicker value={profileTrack} onChange={setProfileTrack} legend="I am preparing for" />
+                    {submitButton('Save profile', 'profile')}
+                  </form>
 
                   <form onSubmit={(event) => void onChangePasswordSubmit(event)} noValidate className="space-y-4">
                     <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">

@@ -143,7 +143,7 @@ Edits are stored as overrides and merged over the bundled modules. This version 
 
 | Variable | Default | Purpose |
 |----------|---------|---------|
-| `VITE_API_BASE_URL` | `/api/v1` | Base path for API calls |
+| `VITE_API_BASE_URL` | *(empty)* | Leave empty: localhost uses the Vite proxy (`/api/v1`), deployed builds call the Render API directly. Only set an absolute `https://…` URL for staging/self-hosting — never copy `/api/v1` into Vercel |
 | `VITE_ENABLE_SW_IN_DEV` | `false` | Register service worker under `vite dev` |
 
 ### Server (`server/.env.example`)

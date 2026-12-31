@@ -15,6 +15,7 @@ import { createTracksRouter } from '../modules/tracks/tracks.routes.js';
  *   POST /auth/refresh|logout       → rotate / revoke the refresh-cookie session
  *   POST /auth/logout-all           → revoke every session (Bearer)
  *   GET  /auth/me                   → current student (Bearer access token)
+ *   PATCH /auth/me                  → update displayName/trackFocus (Bearer)
  *   POST /auth/verify-email         → consume emailed verification token
  *   POST /auth/resend-verification  → { ok } always (no enumeration)
  *   POST /auth/forgot-password      → { ok } always (no enumeration)

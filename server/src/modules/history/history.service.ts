@@ -17,6 +17,17 @@ export const mergeStates = (server: StudyState, client: StudyState): StudyState 
   /* MCQ answers lock on first answer, so the account's answer wins. */
   const mcqAnswers: StudyState['mcqAnswers'] = { ...client.mcqAnswers, ...server.mcqAnswers };
 
+  /*
+   * Correctness follows the winning answer: on a conflict the account's
+   * verdict wins with its answer; a device-only verdict is kept. Entries
+   * without a corresponding answer are pruned so a stray flag can never
+   * inflate mcqsCorrect later.
+   */
+  const mcqCorrect: StudyState['mcqCorrect'] = {};
+  for (const [key, correct] of Object.entries({ ...(client.mcqCorrect ?? {}), ...(server.mcqCorrect ?? {}) })) {
+    if (mcqAnswers[key] !== undefined) mcqCorrect[key] = correct;
+  }
+
   const openedModules: StudyState['openedModules'] = { ...server.openedModules };
   for (const [id, at] of Object.entries(client.openedModules)) {
     openedModules[id] = openedModules[id] ? earlier(openedModules[id] as string, at) : at;
@@ -32,6 +43,7 @@ export const mergeStates = (server: StudyState, client: StudyState): StudyState 
   return {
     cardRatings,
     mcqAnswers,
+    mcqCorrect,
     openedModules,
     lastModuleByTrack: { ...server.lastModuleByTrack, ...client.lastModuleByTrack },
     savedPearls,
@@ -87,9 +99,14 @@ export class HistoryService {
   private async build(userId: string, state: StudyState, limit: number): Promise<HistoryPayload> {
     const repository = getHistoryRepository();
     const [recentEvents, days] = await Promise.all([repository.recentEvents(userId, limit), repository.activityDays(userId)]);
+    const cardsRated = Object.keys(state.cardRatings).length;
     const stats: StudyStats = {
-      cardsRated: Object.keys(state.cardRatings).length,
+      cardsRated,
+      flashcardsReviewed: cardsRated,
       mcqsAnswered: Object.keys(state.mcqAnswers).length,
+      mcqsCorrect: Object.entries(state.mcqCorrect ?? {}).filter(
+        ([key, correct]) => correct && state.mcqAnswers[key] !== undefined,
+      ).length,
       modulesOpened: Object.keys(state.openedModules).length,
       pearlsSaved: state.savedPearls.length,
       activeDays: days.length,
@@ -106,7 +123,15 @@ export class HistoryService {
   public async sync(userId: string, body: SyncBody, limit = 30): Promise<HistoryPayload> {
     const repository = getHistoryRepository();
     const before = await repository.getState(userId);
-    const after = body.mode === 'merge' ? mergeStates(before, body.state) : body.state;
+    /*
+     * Union-merge the monotonic collections in BOTH modes: a `replace` from
+     * a stale second device must not erase answers/ratings/modules earned
+     * elsewhere. Only saved pearls follow replace semantics (deletions
+     * stick); see history.schema.ts.
+     */
+    const merged = mergeStates(before, body.state);
+    const after: StudyState =
+      body.mode === 'merge' ? merged : { ...merged, savedPearls: body.state.savedPearls };
     await repository.saveState(userId, after);
     await repository.appendEvents(userId, diffEvents(before, after));
     return this.build(userId, after, limit);

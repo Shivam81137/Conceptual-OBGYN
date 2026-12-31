@@ -1,5 +1,5 @@
 import mongoose, { type ConnectOptions } from 'mongoose';
-import { env } from './env.js';
+import { env, isValidMongoUri } from './env.js';
 import { logger } from '../utils/logger.js';
 
 export interface DatabaseStatus {
@@ -10,6 +10,13 @@ export interface DatabaseStatus {
 }
 
 let reason: string | null = null;
+
+/*
+ * Fail fast instead of buffering operations for ~10s when disconnected: the
+ * auth/history guards already answer 503 before touching Mongo, and anything
+ * that races a dropped connection should surface that 503 immediately.
+ */
+mongoose.set('bufferCommands', false);
 
 const STATE_LABELS: Record<number, DatabaseStatus['state']> = {
   0: 'disconnected',
@@ -37,6 +44,11 @@ export async function connectDatabase(): Promise<DatabaseStatus> {
   if (!env.MONGODB_URI) {
     reason = 'MONGODB_URI not configured — using the in-memory seed repository';
     logger.warn(reason);
+    return getDatabaseStatus();
+  }
+  if (!isValidMongoUri(env.MONGODB_URI)) {
+    reason = 'MONGODB_URI is not a valid mongodb:// or mongodb+srv:// URI — auth/history will answer 503';
+    logger.error(reason);
     return getDatabaseStatus();
   }
 

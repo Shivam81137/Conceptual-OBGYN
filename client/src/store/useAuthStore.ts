@@ -69,6 +69,8 @@ interface AuthState {
   openDialog: (mode?: AuthDialogMode, options?: OpenDialogOptions) => void;
   closeDialog: () => void;
   setSession: (session: AuthSession, options?: { closeDialog?: boolean }) => void;
+  /** Applies a profile edit (name/track) immediately; ignored for a different user. */
+  updateUser: (user: PublicUser) => void;
   /** Clears the local session only (server sessions already revoked, e.g. after a password change). */
   clearSession: () => void;
   /** Revokes the refresh cookie server-side; always clears the local session. */
@@ -151,6 +153,10 @@ export const useAuthStore = create<AuthState>()((set, get) => {
         user: session.user,
         ...(options?.closeDialog === false ? {} : { dialogOpen: false, pendingToken: null, notice: null }),
       }),
+
+    updateUser: (user) => {
+      if (get().user?.id === user.id) set({ user });
+    },
 
     clearSession: () => clearSessionFields(),
 

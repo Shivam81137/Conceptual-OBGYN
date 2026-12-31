@@ -19,6 +19,7 @@ import type {
   LoginBody,
   ResetPasswordBody,
   SignupBody,
+  UpdateProfileBody,
   VerifyEmailBody,
 } from './auth.schema.js';
 
@@ -78,6 +79,12 @@ export class AuthController {
     res.status(200).json(envelope(req.requestId, { user: req.user }));
   });
 
+  /** PATCH /auth/me → { user } with the persisted profile. */
+  public readonly updateMe: RequestHandler = asyncHandler(async (req: Request, res: Response) => {
+    const user = await this.service.updateProfile(req.user?.id as string, req.body as UpdateProfileBody);
+    res.status(200).json(envelope(req.requestId, { user }));
+  });
+
   public readonly verifyEmail: RequestHandler = asyncHandler(async (req: Request, res: Response) => {
     const result = await this.service.verifyEmail((req.body as VerifyEmailBody).token);
     res.status(200).json(envelope(req.requestId, result));
@@ -118,7 +125,7 @@ export class AuthController {
         res.status(503).json({
           success: false as const,
           requestId: req.requestId,
-          error: { code: 'DATABASE_UNAVAILABLE', message: 'Google sign-in is not configured.' },
+          error: { code: 'AUTH_NOT_CONFIGURED', message: 'Google sign-in is not configured.' },
         });
         return;
       }

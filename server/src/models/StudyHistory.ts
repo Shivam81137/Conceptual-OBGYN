@@ -14,6 +14,7 @@ const studyStateSchema = new Schema(
     user: { type: Schema.Types.ObjectId, ref: 'User', required: true, unique: true },
     cardRatings: { type: Schema.Types.Mixed, default: () => ({}) },
     mcqAnswers: { type: Schema.Types.Mixed, default: () => ({}) },
+    mcqCorrect: { type: Schema.Types.Mixed, default: () => ({}) },
     openedModules: { type: Schema.Types.Mixed, default: () => ({}) },
     lastModuleByTrack: { type: Schema.Types.Mixed, default: () => ({}) },
     savedPearls: { type: [Schema.Types.Mixed], default: () => [] },

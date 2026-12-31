@@ -22,12 +22,14 @@ export interface StudioState {
   cardRatings: Record<string, CardRatingRecord>;
   /** `${moduleId}:${mcqId}` → chosen option index (locked once answered). */
   mcqAnswers: Record<string, number>;
+  /** `${moduleId}:${mcqId}` → correctness of the locked answer (for account stats). */
+  mcqCorrect: Record<string, boolean>;
   /** moduleId → first-open ISO timestamp. */
   openedModules: Record<string, string>;
   /** Resume point for each track. */
   lastModuleByTrack: Partial<Record<TrackId, string>>;
   rateCard: (cardId: string, rating: FlashcardRating) => void;
-  answerMcq: (key: string, optionIndex: number) => void;
+  answerMcq: (key: string, optionIndex: number, correct?: boolean) => void;
   openModule: (moduleId: string, track: TrackId) => void;
   resetCards: (cardIds: readonly string[]) => void;
   resetMcqs: (keys: readonly string[]) => void;
@@ -38,6 +40,7 @@ export const useStudioStore = create<StudioState>()(
     (set) => ({
       cardRatings: {},
       mcqAnswers: {},
+      mcqCorrect: {},
       openedModules: {},
       lastModuleByTrack: {},
       rateCard: (cardId, rating) =>
@@ -47,10 +50,14 @@ export const useStudioStore = create<StudioState>()(
             [cardId]: { rating, reviewedAtISO: new Date().toISOString() },
           },
         })),
-      answerMcq: (key, optionIndex) =>
+      answerMcq: (key, optionIndex, correct) =>
         set((state) => {
           if (state.mcqAnswers[key] !== undefined) return state;
-          return { mcqAnswers: { ...state.mcqAnswers, [key]: optionIndex } };
+          return {
+            mcqAnswers: { ...state.mcqAnswers, [key]: optionIndex },
+            mcqCorrect:
+              correct === undefined ? state.mcqCorrect : { ...state.mcqCorrect, [key]: correct },
+          };
         }),
       openModule: (moduleId, track) =>
         set((state) => {
@@ -75,8 +82,12 @@ export const useStudioStore = create<StudioState>()(
       resetMcqs: (keys) =>
         set((state) => {
           const next = { ...state.mcqAnswers };
-          keys.forEach((key) => delete next[key]);
-          return { mcqAnswers: next };
+          const nextCorrect = { ...state.mcqCorrect };
+          keys.forEach((key) => {
+            delete next[key];
+            delete nextCorrect[key];
+          });
+          return { mcqAnswers: next, mcqCorrect: nextCorrect };
         }),
     }),
     {
@@ -86,6 +97,7 @@ export const useStudioStore = create<StudioState>()(
       partialize: (state) => ({
         cardRatings: state.cardRatings,
         mcqAnswers: state.mcqAnswers,
+        mcqCorrect: state.mcqCorrect,
         openedModules: state.openedModules,
         lastModuleByTrack: state.lastModuleByTrack,
       }),

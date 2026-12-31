@@ -1,4 +1,4 @@
-import { apiRequest } from '@/api/client';
+import { AUTH_REQUEST_TIMEOUT_MS, apiRequest } from '@/api/client';
 import { historyPayloadSchema, type HistoryPayload, type StudyStatePayload } from '@/types/history';
 import { apiEnvelopeSchema } from '@/types/tracks';
 
@@ -12,6 +12,7 @@ export const fetchHistory = async (token: string, limit = 30): Promise<HistoryPa
     await apiRequest(`/history?limit=${limit}`, envelope, {
       headers: authHeader(token),
       credentials: 'include',
+      timeoutMs: AUTH_REQUEST_TIMEOUT_MS,
     })
   ).data;
 
@@ -26,6 +27,6 @@ export const syncHistory = async (
       body: JSON.stringify({ mode, state }),
       headers: authHeader(token),
       credentials: 'include',
-      timeoutMs: 20_000,
+      timeoutMs: AUTH_REQUEST_TIMEOUT_MS,
     })
   ).data;
