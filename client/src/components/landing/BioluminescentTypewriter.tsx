@@ -104,9 +104,14 @@ interface BioluminescentTypewriterProps {
  * a blur-to-clear reveal at the very same beat, so both lines always describe
  * the same phrase.
  *
- * The hero reserves its height up front (headline + two subtitle rows), so the
- * cycle can never push the search bar or the cards below it around — the
- * effect stays lively, the page stays still.
+ * The hero reserves its exact height up front, so the cycle can never push
+ * the search bar or the cards below it around — the effect stays lively, the
+ * page stays still. Two details make the reserve exact rather than hopeful:
+ * the headline's min-height equals the serif phrase's full line box, and the
+ * phrase span always holds at least a zero-width space, so its line box (and
+ * the prefix baseline) exists even while only the prefix is typed or the line
+ * is fully erased. Without that, the headline shrank by ~16 px on desktop
+ * every cycle and everything below jumped up and down.
  */
 export function BioluminescentTypewriter({
   onPhraseChange,
@@ -178,8 +183,10 @@ export function BioluminescentTypewriter({
 
   return (
     <div className={cn('relative flex w-full flex-col items-center justify-center px-1 text-center sm:px-2', className)}>
-      {/* Headline — height reserved for one row at every width. */}
-      <h1 className="flex min-h-[1.2em] w-full max-w-full flex-wrap items-center justify-center text-center font-display text-[clamp(1.15rem,6.8vw,4.15rem)] font-semibold leading-[1.18] tracking-[-0.045em]">
+      {/* Headline — min-height is the serif phrase's exact line box:
+          1.08em font × 1.14 line-height + 0.2em vertical padding ≈ 1.45em.
+          Anything smaller lets the block grow when the phrase appears. */}
+      <h1 className="flex min-h-[1.45em] w-full max-w-full flex-wrap items-center justify-center text-center font-display text-[clamp(1.15rem,6.8vw,4.15rem)] font-semibold leading-[1.18] tracking-[-0.045em]">
         <span className="sr-only">{fullHeadline}</span>
         <span aria-hidden="true" className="inline-flex flex-wrap content-center items-baseline justify-center gap-x-2 gap-y-[0.16em] sm:gap-x-2.5">
           <span className="text-slate-900 dark:text-slate-50">{prefixText}</span>
@@ -189,7 +196,9 @@ export function BioluminescentTypewriter({
               active.gradient,
             )}
           >
-            {phraseText}
+            {/* Zero-width space while the phrase is untyped/erased: keeps the
+                serif line box at full height so nothing below ever moves. */}
+            {phraseText || '\u200B'}
           </span>
           <span
             aria-hidden="true"
