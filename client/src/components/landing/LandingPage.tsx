@@ -12,6 +12,7 @@ import {
 import { DailyPearlCard } from '@/components/landing/DailyPearlCard';
 import { VisualAtlasCard } from '@/components/landing/VisualAtlasCard';
 import { ObgynAiStudioCard } from '@/components/landing/ObgynAiStudioCard';
+import { FacultyFooter } from '@/components/landing/FacultyFooter';
 import { useAppStore } from '@/store/useAppStore';
 import { usePrefersReducedMotion } from '@/hooks/useEnvironment';
 import { withFilterTween } from '@/lib/motion';
@@ -271,9 +272,11 @@ export function LandingPage(): JSX.Element {
         initial={reduceMotion ? false : { opacity: 0, y: 6, filter: 'blur(4px)' }}
         animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
         transition={withFilterTween({ type: 'spring', stiffness: 260, damping: 24, delay: 0.44 })}
-        className="px-4 pb-[calc(1.5rem_+_env(safe-area-inset-bottom))] pt-2 text-center"
+        className="px-4 pb-[calc(1.5rem_+_env(safe-area-inset-bottom))] pt-2 sm:px-6"
       >
-        <div className="mx-auto flex w-fit max-w-full flex-wrap items-center justify-center gap-x-3 gap-y-1.5 rounded-full border border-white/70 bg-white/55 px-4 py-2 font-mono text-[9px] font-medium uppercase tracking-[0.14em] text-slate-400 shadow-[0_12px_30px_-22px_rgba(15,23,42,0.4)] backdrop-blur-xl sm:text-[9.5px] dark:border-white/[0.08] dark:bg-white/[0.04] dark:text-slate-500">
+        <FacultyFooter />
+
+        <div className="mx-auto mt-6 flex w-fit max-w-full flex-wrap items-center justify-center gap-x-3 gap-y-1.5 rounded-full border border-white/70 bg-white/55 px-4 py-2 font-mono text-[9px] font-medium uppercase tracking-[0.14em] text-slate-400 shadow-[0_12px_30px_-22px_rgba(15,23,42,0.4)] backdrop-blur-xl sm:mt-7 sm:text-[9.5px] dark:border-white/[0.08] dark:bg-white/[0.04] dark:text-slate-500">
           <span className="inline-flex items-center gap-1.5">
             <span className="h-1.5 w-1.5 rounded-full bg-[#34A853] shadow-[0_0_0_3px_rgba(52,168,83,0.14)]" aria-hidden="true" />
             Offline-ready PWA
