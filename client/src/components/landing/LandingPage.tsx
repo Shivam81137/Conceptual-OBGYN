@@ -275,26 +275,6 @@ export function LandingPage(): JSX.Element {
         className="px-4 pb-[calc(1.5rem_+_env(safe-area-inset-bottom))] pt-2 sm:px-6"
       >
         <FoundersSection />
-
-        <div className="mx-auto mt-6 flex w-fit max-w-full flex-wrap items-center justify-center gap-x-3 gap-y-1.5 rounded-full border border-white/70 bg-white/55 px-4 py-2 font-mono text-[9px] font-medium uppercase tracking-[0.14em] text-slate-400 shadow-[0_12px_30px_-22px_rgba(15,23,42,0.4)] backdrop-blur-xl sm:mt-7 sm:text-[9.5px] dark:border-white/[0.08] dark:bg-white/[0.04] dark:text-slate-500">
-          <span className="inline-flex items-center gap-1.5">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#34A853] shadow-[0_0_0_3px_rgba(52,168,83,0.14)]" aria-hidden="true" />
-            Offline-ready PWA
-          </span>
-          <span className="h-3 w-px bg-slate-300/70 dark:bg-white/10" aria-hidden="true" />
-          <span className="inline-flex items-center gap-1.5">
-            Press
-            <kbd className="inline-flex h-4 min-w-4 items-center justify-center rounded border border-slate-200/80 bg-white/80 px-1 text-[9px] font-semibold text-slate-500 dark:border-white/10 dark:bg-white/[0.06] dark:text-slate-400">
-              1
-            </kbd>
-            UG
-            <span className="text-slate-300 dark:text-slate-600" aria-hidden="true">·</span>
-            <kbd className="inline-flex h-4 min-w-4 items-center justify-center rounded border border-slate-200/80 bg-white/80 px-1 text-[9px] font-semibold text-slate-500 dark:border-white/10 dark:bg-white/[0.06] dark:text-slate-400">
-              2
-            </kbd>
-            PG
-          </span>
-        </div>
       </motion.footer>
     </div>
   );
