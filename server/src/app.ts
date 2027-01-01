@@ -84,12 +84,28 @@ export const createApp = (): Application => {
      * "login cannot reach the server" is diagnosable from this one response.
      */
     const auth = getAuthReadiness(database.ready);
+    /* AI readiness by env var NAME only (never values): a missing provider
+       key degrades the studio to its offline library, it must not look like
+       a broken deploy. */
+    const ai = {
+      liveProviderConfigured: Boolean(
+        env.OMNIROUTE_API_KEY || env.GEMINI_API_KEY || env.OPENROUTER_API_KEY || env.GROQ_API_KEY,
+      ),
+      pollinationsEnabled: env.POLLINATIONS_ENABLED,
+      missingLiveProviderKeys: [
+        ...(env.OMNIROUTE_API_KEY ? [] : ['OMNIROUTE_API_KEY']),
+        ...(env.GEMINI_API_KEY ? [] : ['GEMINI_API_KEY']),
+        ...(env.OPENROUTER_API_KEY ? [] : ['OPENROUTER_API_KEY']),
+        ...(env.GROQ_API_KEY ? [] : ['GROQ_API_KEY']),
+      ],
+    };
     if (env.isProduction) {
       res.status(200).json({
         success: true,
         service: 'conceptual-obgyn-api',
         database: { ready: database.ready },
         auth,
+        ai,
       });
       return;
     }
@@ -101,6 +117,7 @@ export const createApp = (): Application => {
       environment: env.NODE_ENV,
       database,
       auth,
+      ai,
       revisionRepository: tracksService.repositoryKind,
     });
   });

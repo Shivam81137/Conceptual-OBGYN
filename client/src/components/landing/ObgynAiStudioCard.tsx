@@ -225,7 +225,7 @@ const groundingLabelFor = (payload: ObgynAssistPayload): string => {
     case 'general':
       return 'General reply';
     case 'uncovered':
-      return 'Live model unavailable';
+      return 'Offline library';
     default:
       return payload.meta.engine === 'curated' ? 'Curated vault (offline)' : 'Live model';
   }
@@ -612,6 +612,27 @@ function FollowUpChips({
   );
 }
 
+/**
+ * Plain-words explanation for a server fallback reason. Raw codes such as
+ * "live-providers-unavailable" must never reach the student.
+ */
+const fallbackDetailLabel = (reason: string): string => {
+  switch (reason) {
+    case 'live-providers-unavailable':
+      return 'The live model did not respond, so this came from the built-in library.';
+    case 'no-live-provider-configured':
+      return 'No live model is set up yet, so this came from the built-in library.';
+    case 'provider-deadline-exceeded':
+      return 'The live model took too long, so this came from the built-in library.';
+    case 'document-unreadable':
+      return 'Your file had no readable text, so it could not be used.';
+    case 'no-document-attached':
+      return 'Attach a PDF or text file to summarise it.';
+    default:
+      return 'This came from the built-in library.';
+  }
+};
+
 /** Fallback honesty banner: why this is not a live answer, plus Retry. */
 function FallbackBanner({
   headline,
@@ -799,8 +820,12 @@ function TurnPanel({
             ) : null}
             {result.source === 'api' && result.payload.meta.fallbackReason ? (
               <FallbackBanner
-                headline="Live model unavailable — showing fallback answer."
-                detail={result.payload.meta.fallbackReason}
+                headline={
+                  result.payload.meta.grounding === 'uncovered'
+                    ? 'The live AI could not be reached just now.'
+                    : 'Answered from your offline library.'
+                }
+                detail={fallbackDetailLabel(result.payload.meta.fallbackReason)}
                 onRetry={isLatest ? onRetry : undefined}
               />
             ) : null}

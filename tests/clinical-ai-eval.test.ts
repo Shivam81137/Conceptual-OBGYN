@@ -154,7 +154,7 @@ describe('system instruction builder', () => {
     for (const subject of ['anatomy', 'physiology', 'biochemistry', 'pathology', 'pharmacology', 'microbiology', 'community medicine', 'general surgery', 'paediatrics', 'orthopaedics', 'dermatology', 'psychiatry', 'radiology', 'anaesthesia', 'cardiology', 'neurology', 'nephrology', 'oncology', 'neonatology']) {
       expect(ug.toLowerCase(), subject).toContain(subject);
     }
-    expect(ug).toContain('40 curated course modules');
+    expect(ug).toContain('45 curated course modules');
     expect(ug).toMatch(/never reject/i);
     expect(ug).toMatch(/never force an OB-GYN context/i);
     expect(ug).toMatch(/not a coding assistant/i);
@@ -338,7 +338,7 @@ describe('non-OB-GYN questions are answered, not rejected', () => {
     expect(result.answer.toLowerCase()).toContain('live model is unavailable');
     expect(result.answer.toLowerCase()).not.toContain('not covered');
     expect(result.answer.toLowerCase()).toMatch(/retry|attach your notes/);
-    expect(result.sourceTag).toBe('Live model unavailable · Physiology · UG');
+    expect(result.sourceTag).toBe('Offline library · Physiology · UG');
     expect(result.references).toEqual([]);
     /* Follow-ups stay in-subject instead of forcing OB-GYN topics. */
     expect(result.followUpQuestions.join(' ')).toContain('Physiology');
@@ -451,12 +451,12 @@ describe('MCQ mode', () => {
     expect(result.references).toEqual([]);
   });
 
-  it('falls back honestly without a live provider instead of fabricating MCQs', async () => {
+  it('falls back honestly for a non-library topic instead of fabricating MCQs', async () => {
     mockFetchFailure();
     const result = await ask('Give me MCQs on the cardiac cycle', { mode: 'mcq' });
     expect(result.meta.grounding).toBe('uncovered');
     expect(result.meta.fallbackReason).toBe('live-providers-unavailable');
-    expect(result.answer).toMatch(/Generated MCQs need a live model/);
+    expect(result.answer).toMatch(/could not generate MCQs on this topic offline/);
     expect(result.answer).not.toMatch(/\n- A\./);
   });
 
@@ -730,6 +730,88 @@ describe('provider deadline budget', () => {
     expect(remainingProviderBudgetMs(1_000, 1_000, 75_000)).toBe(75_000);
     expect(remainingProviderBudgetMs(1_000, 31_000, 75_000)).toBe(45_000);
     expect(remainingProviderBudgetMs(1_000, 200_000, 75_000)).toBe(0);
+  });
+});
+
+describe('reported case 2027-01-01: "torch infection" must answer offline', () => {
+  it('UG Ask returns a substantive MBBS-depth TORCH answer, not a refusal', async () => {
+    mockFetchFailure();
+    const result = await ask('torch infection', { track: 'UG', mode: 'ask' });
+    expect(result.meta.grounding).toBe('module');
+    expect(result.answer).toMatch(/Toxoplasma/i);
+    expect(result.answer).toMatch(/rubella/i);
+    expect(result.answer).toMatch(/cytomegalovirus/i);
+    expect(result.answer).toMatch(/Clinical features/);
+    expect(result.answer).toMatch(/Diagnosis/);
+    expect(result.answer).toMatch(/Management/);
+    expect(result.answer).not.toMatch(/live-providers-unavailable|can't be answered reliably|40 finalized/);
+    expect(result.sourceTag).toMatch(/Module 01/);
+  });
+
+  it('PG Ask returns the fuller PG-depth TORCH answer', async () => {
+    mockFetchFailure();
+    const ug = await ask('torch infection', { track: 'UG', mode: 'ask' });
+    const pg = await ask('torch infection', { track: 'PG', mode: 'ask' });
+    expect(pg.meta.grounding).toBe('module');
+    expect(pg.answer.length).toBeGreaterThan(ug.answer.length);
+    expect(pg.answer).not.toMatch(/live-providers-unavailable/);
+  });
+
+  it('UG MCQ mode builds practice MCQs from Module 01 instead of dead-ending', async () => {
+    const calls = mockFetchFailure();
+    const result = await ask('torch infection', { track: 'UG', mode: 'mcq' });
+    expect(calls.length).toBeGreaterThan(0); // live tried first, failed (402)
+    expect(result.meta.grounding).toBe('module');
+    expect(result.answer).toContain('**Q1.**');
+    expect(result.answer).toMatch(/- \*\*[A-D]\./);
+    expect(result.answer).toMatch(/Module 01/);
+    expect(result.answer).not.toMatch(/Generated MCQs need a live model|live-providers-unavailable|40 finalized/);
+  });
+
+  it('provider failure falls back to the corpus for other module topics', async () => {
+    mockFetchFailure();
+    const result = await ask('Give me MCQs on urinary incontinence', { track: 'PG', mode: 'mcq' });
+    expect(result.meta.grounding).toBe('module');
+    expect(result.answer).toContain('**Q1.**');
+  });
+
+  it('retrieves Modules 41-45 by their topic names', () => {
+    expect(retrieveObgynModule('pelvic organ prolapse')?.module.num).toBe('41');
+    expect(retrieveObgynModule('urinary incontinence')?.module.num).toBe('41');
+    expect(retrieveObgynModule('EAU urinary incontinence guidelines')?.module.num).toBe('42');
+    expect(retrieveObgynModule('ACOG committee opinion 603')?.module.num).toBe('43');
+    expect(retrieveObgynModule('MTP amendment act 2021')?.module.num).toBe('44');
+    expect(retrieveObgynModule('SUFU AUGS ICS minimum data set')?.module.num).toBe('45');
+  });
+
+  it('uncovered offline answers are friendly, current and code-free', async () => {
+    mockFetchFailure();
+    const result = await ask('Explain the cardiac cycle', { track: 'UG' });
+    expect(result.meta.grounding).toBe('uncovered');
+    expect(result.answer).toContain('45 OB-GYN modules');
+    expect(result.answer).not.toMatch(/live-providers-unavailable|40 finalized|can't be answered reliably/);
+  });
+
+  it('live prompt allows best-knowledge answers without guideline gating', async () => {
+    const calls = mockFetchSuccess();
+    await ask('Explain the cardiac cycle', { track: 'UG' });
+    const [system, user] = calls[0].body.messages;
+    expect(system.content).toContain('45 curated course modules');
+    expect(system.content).toMatch(/do not need to route the answer through a specific guideline/);
+    expect(user.content).toMatch(/best Physiology knowledge/);
+  });
+
+  it('greeting and MCQ-explanation controls still behave', async () => {
+    const greeting = await ask('hey', { track: 'UG' });
+    expect(greeting.answer.length).toBeGreaterThan(40);
+    expect(greeting.answer).not.toMatch(/live-providers-unavailable/);
+    mockFetchFailure();
+    const mcq = await ask(
+      'Baby with cataracts and deafness after maternal rash. A. Rubella B. CMV C. Toxoplasma D. HSV. Why is B wrong?',
+      { track: 'PG' },
+    );
+    expect(mcq.answer).toMatch(/rubella/i);
+    expect(mcq.answer).not.toMatch(/live-providers-unavailable/);
   });
 });
 

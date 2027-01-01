@@ -7,7 +7,7 @@ import {
 import type { ObgynTrack } from './obgynAiKnowledge.js';
 
 /**
- * Deterministic retrieval + synthesis over the 40 finalized OBGYN modules.
+ * Deterministic retrieval + synthesis over the 45 finalized OBGYN modules.
  * ---------------------------------------------------------------------------
  * The keyless studio (and the live-model evidence pack) must be able to ground
  * answers in the same course text students read. This module indexes every
@@ -29,6 +29,7 @@ const MODULE_ALIASES: Record<string, ModuleAliases> = {
   '01': {
     aliases: [
       'torch',
+      'torch infection',
       'torch infections',
       'torch complex',
       'toxoplasmosis',
@@ -46,6 +47,7 @@ const MODULE_ALIASES: Record<string, ModuleAliases> = {
       'syphilis in pregnancy',
       'varicella in pregnancy',
       'chickenpox in pregnancy',
+      'congenital infection',
       'congenital infections',
     ],
   },
@@ -517,6 +519,68 @@ const MODULE_ALIASES: Record<string, ModuleAliases> = {
       'puberty physiology',
       'puberty statpearls',
       'pubertal physiology',
+    ],
+  },
+  '41': {
+    aliases: [
+      'urinary incontinence and pelvic organ prolapse',
+      'urinary incontinence',
+      'pelvic organ prolapse',
+      'nice ng123',
+      'ng123',
+      'stress urinary incontinence',
+      'urgency urinary incontinence',
+      'overactive bladder',
+      'mixed urinary incontinence',
+      'pop q',
+      'vaginal pessary',
+      'pessary for prolapse',
+      'urogynaecology',
+      'urogynecology',
+    ],
+  },
+  '42': {
+    aliases: [
+      'eau urinary incontinence',
+      'eau pocket guidelines urinary incontinence',
+      'european association of urology incontinence',
+      'eau guidelines incontinence',
+      'duloxetine stress incontinence',
+    ],
+  },
+  '43': {
+    aliases: [
+      'acog committee opinion 603',
+      'committee opinion 603',
+      'acog 603',
+      'uncomplicated stress urinary incontinence',
+      'uncomplicated stress incontinence evaluation',
+      'urodynamics before stress incontinence surgery',
+      'value trial urodynamics',
+    ],
+  },
+  '44': {
+    aliases: [
+      'mtp amendment act',
+      'mtp amendment bill',
+      'medical termination of pregnancy act',
+      'mtp act 2021',
+      'comprehensive abortion care india',
+      'abortion law india',
+      'medical board abortion',
+      'termination of pregnancy india law',
+    ],
+  },
+  '45': {
+    aliases: [
+      'sufu augs ics',
+      'stress urinary incontinence minimum data set',
+      'minimum data set for female stress urinary incontinence',
+      'minimum data set',
+      'sui surgery minimum data set',
+      'female stress urinary incontinence surgical publication',
+      'stress incontinence surgery reporting standard',
+      'rovner minimum data set',
     ],
   },
 };
@@ -1343,6 +1407,41 @@ const buildCoreContent = (module: ObgynCorpusModule, query: string, track: Obgyn
   return parts.join('\n\n');
 };
 
+/**
+ * Broad-topic answers must teach the whole topic, not jump from the
+ * definition straight to management: pull a compact slice of the clinical
+ * features (07) and diagnosis/investigations (08/09) sections so a bare
+ * topic prompt ("torch infection") returns features and diagnostic
+ * principles at the selected track depth, before the management core.
+ */
+const buildBroadSectionSlice = (
+  module: ObgynCorpusModule,
+  sectionNums: readonly string[],
+  track: ObgynTrack,
+  budget: number,
+): string => {
+  const limits: RenderLimits =
+    track === 'UG'
+      ? { ...DEFAULT_LIMITS, maxItems: 3, maxItemChars: 200, maxTextChars: 300, maxTableRows: 4, maxCellChars: 110 }
+      : { ...DEFAULT_LIMITS, maxItems: 3, maxItemChars: 240, maxTextChars: 340, maxTableRows: 5, maxCellChars: 130 };
+  const parts: string[] = [];
+  let used = 0;
+  for (const num of sectionNums) {
+    const section = sectionByNum(module, num);
+    if (!section) continue;
+    for (const group of groupSection(section)) {
+      if (group.heading !== null && META_HEADING_RE.test(group.heading)) continue;
+      const rendered = renderGroup(group, limits);
+      if (!rendered || rendered.length < 40) continue;
+      if (parts.length > 0 && used + rendered.length > budget) return parts.join('\n\n');
+      parts.push(rendered);
+      used += rendered.length;
+      if (used >= budget) return parts.join('\n\n');
+    }
+  }
+  return parts.join('\n\n');
+};
+
 const shortTitle = (module: ObgynCorpusModule): string => splitTitle(module.title);
 
 const buildFollowUps = (module: ObgynCorpusModule): string[] => {
@@ -1494,10 +1593,15 @@ const composeAskAnswer = (module: ObgynCorpusModule, track: ObgynTrack, query: s
           .join('\n')
       : `- Focus on the exact thresholds and first-line steps above — they are the highest-yield facts in this module.`;
 
+  const features = buildBroadSectionSlice(module, ['07'], track, track === 'UG' ? 1100 : 1600);
+  const diagnosis = buildBroadSectionSlice(module, ['08', '09'], track, track === 'UG' ? 1300 : 1900);
+
   const answer = [
     directLine || `**${shortTitle(module)}**`,
     overview ? `## Overview\n\n${overview}` : '',
-    core ? `## Key points\n\n${core}` : '',
+    features ? `## Clinical features\n\n${features}` : '',
+    diagnosis ? `## Diagnosis\n\n${diagnosis}` : '',
+    core ? `## Management — key points\n\n${core}` : '',
     `## Exam trap\n\n${trapText}`,
   ]
     .filter((part) => part.length > 0)

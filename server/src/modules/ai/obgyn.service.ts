@@ -63,7 +63,7 @@ import {
  * ---------------------------------------------------------------------------
  * A broad medical-education assistant (all MBBS / NEET-PG / INI-CET / MD-MS
  * subjects) with an OB-GYN specialisation: OB-GYN questions are grounded in
- * the curated clinical vault and the 40 finalized course modules, other
+ * the curated clinical vault and the 45 finalized course modules, other
  * subjects are answered by the live model and never rejected or forced into
  * an OB-GYN frame.
  *
@@ -322,6 +322,10 @@ export interface ObgynAssistCapabilities {
   openrouterConfigured: boolean;
   groqConfigured: boolean;
   pollinationsEnabled: boolean;
+  /** True when at least one keyed live provider is configured. */
+  liveProviderConfigured: boolean;
+  /** Env var NAMES of keyed providers that are not configured (never values). */
+  missingLiveProviderKeys: string[];
   promptVersion: string;
   omnirouteModel: string;
   model: string;
@@ -463,6 +467,8 @@ const maxTokensFor = (
 /** A failed provider is parked for a cooldown so one dead endpoint can't stall every request. */
 const PROVIDER_COOLDOWN_MS = 3 * 60_000;
 const PROVIDER_RATE_LIMIT_COOLDOWN_MS = 30_000;
+/** 402 = free-tier quota exhausted (e.g. Pollinations daily cap): park for an hour instead of retrying every request. */
+const PROVIDER_QUOTA_COOLDOWN_MS = 60 * 60_000;
 const PROVIDER_TIMEOUT_COOLDOWN_MS = 10 * 60_000;
 /** Truncated/unparseable output is usually transient — retry the engine sooner. */
 const PROVIDER_PARSE_COOLDOWN_MS = 60_000;
@@ -668,7 +674,7 @@ const renderMcqOptions = (options: readonly McqOption[], seed: number): string =
     .join('\n');
 };
 
-const buildNumericMcq = (entry: ScoredSentence, questionNumber: number): string | null => {
+const buildNumericMcq = (entry: ScoredSentence, questionNumber: number, sourceLabel = 'your document'): string | null => {
   const match = entry.sentence.match(NUMERIC_TOKEN_RE);
   if (!match) return null;
 
@@ -689,16 +695,16 @@ const buildNumericMcq = (entry: ScoredSentence, questionNumber: number): string 
   const question = entry.sentence.replace(match[0], '________');
   const options: McqOption[] = [{ text: correct, correct: true }, ...distractors.map((text) => ({ text, correct: false }))];
 
-  return `**Q${questionNumber}.** According to your document — complete the statement:
+  return `**Q${questionNumber}.** According to ${sourceLabel} — complete the statement:
 
 > "${trimSentence(question, 260)}"
 
 ${renderMcqOptions(options, questionNumber)}
 
-**Why:** the document states: *"${trimSentence(entry.sentence, 280)}"*`;
+**Why:** ${sourceLabel} states: *"${trimSentence(entry.sentence, 280)}"*`;
 };
 
-const buildTermMcq = (entry: ScoredSentence, topTerms: readonly string[], questionNumber: number): string | null => {
+const buildTermMcq = (entry: ScoredSentence, topTerms: readonly string[], questionNumber: number, sourceLabel = 'your document'): string | null => {
   const candidateTerms = topTerms.filter((term) => term.length >= 6 && entry.sentence.toLowerCase().includes(term));
   const fallbackTerm = documentWords(entry.sentence).find((word) => word.length >= 7);
   const term = candidateTerms[0] ?? fallbackTerm;
@@ -721,13 +727,13 @@ const buildTermMcq = (entry: ScoredSentence, topTerms: readonly string[], questi
 
   const options: McqOption[] = [{ text: term, correct: true }, ...distractors.map((text) => ({ text, correct: false }))];
 
-  return `**Q${questionNumber}.** According to your document — complete the statement:
+  return `**Q${questionNumber}.** According to ${sourceLabel} — complete the statement:
 
 > "${trimSentence(question, 260)}"
 
 ${renderMcqOptions(options, questionNumber)}
 
-**Why:** the document states: *"${trimSentence(entry.sentence, 280)}"*`;
+**Why:** ${sourceLabel} states: *"${trimSentence(entry.sentence, 280)}"*`;
 };
 
 
@@ -944,6 +950,15 @@ export class ObgynAiService {
       openrouterConfigured: Boolean(env.OPENROUTER_API_KEY),
       groqConfigured: Boolean(env.GROQ_API_KEY),
       pollinationsEnabled: env.POLLINATIONS_ENABLED,
+      liveProviderConfigured: Boolean(
+        env.OMNIROUTE_API_KEY || env.GEMINI_API_KEY || env.OPENROUTER_API_KEY || env.GROQ_API_KEY,
+      ),
+      missingLiveProviderKeys: [
+        ...(env.OMNIROUTE_API_KEY ? [] : ['OMNIROUTE_API_KEY']),
+        ...(env.GEMINI_API_KEY ? [] : ['GEMINI_API_KEY']),
+        ...(env.OPENROUTER_API_KEY ? [] : ['OPENROUTER_API_KEY']),
+        ...(env.GROQ_API_KEY ? [] : ['GROQ_API_KEY']),
+      ],
       promptVersion: PROMPT_VERSION,
       omnirouteModel: env.OMNIROUTE_MODEL,
       model: env.GEMINI_MODEL,
@@ -1205,7 +1220,7 @@ export class ObgynAiService {
     } else if (intent.reason === 'acknowledgement') {
       answer = `Got it. Whenever you're ready, ask me a medical question — for example **“${examples[0]}”**, **“${examples[1]}”** or **“${examples[2]}”**.`;
     } else if (intent.reason === 'identity') {
-      answer = `I'm **Clinical AI Studio**, a medical-education assistant for MBBS students, NEET-PG/INI-CET aspirants and postgraduates. I teach across all medical subjects and specialise in Obstetrics & Gynaecology through a 40-module revision library. Ask me a doubt, attach lecture notes to summarise, or request flashcards/MCQs on a topic.`;
+      answer = `I'm **Clinical AI Studio**, a medical-education assistant for MBBS students, NEET-PG/INI-CET aspirants and postgraduates. I teach across all medical subjects and specialise in Obstetrics & Gynaecology through a 45-module revision library. Ask me a doubt, attach lecture notes to summarise, or request flashcards/MCQs on a topic.`;
     } else {
       answer = `Hey! I'm your medical study assistant — I teach across all MBBS/PG subjects, with OB-GYN as my specialisation.\n\nAsk me anything, for example **“${examples[0]}”**, **“${examples[1]}”** or **“${examples[2]}”**.`;
     }
@@ -1424,15 +1439,15 @@ export class ObgynAiService {
       );
     } else if (context.evidencePack.markdown) {
       lines.push(
-        `VERIFIED EVIDENCE — faculty-curated ground truth for this question. Reuse these exact values and do not contradict them:\n<verified_evidence>\n${context.evidencePack.markdown.replace(/<\/?verified_evidence/gi, '[verified_evidence')}\n</verified_evidence>`,
+        `VERIFIED EVIDENCE — curated course material for this question. Use it to ground the answer and reuse its exact values without contradicting them; you may supplement it with your best general medical knowledge where it helps the student:\n<verified_evidence>\n${context.evidencePack.markdown.replace(/<\/?verified_evidence/gi, '[verified_evidence')}\n</verified_evidence>`,
       );
     } else if (context.gatedNonObgyn) {
       lines.push(
-        `No OB-GYN vault evidence applies to this ${context.subject} question. Answer from ${context.subject} knowledge and subject-appropriate guidelines; do not force an obstetric/gynaecological frame.`,
+        `Answer from your best ${context.subject} knowledge, using guidelines or textbooks where they genuinely help — you do not need to route the answer through a specific guideline. Do not force an obstetric/gynaecological frame.`,
       );
     } else {
       lines.push(
-        'No curated evidence block covers this question. Answer from genuine approved sources only, keep every number conservative, and state genuine uncertainty explicitly.',
+        'No curated evidence block covers this question. Answer directly from your best medical knowledge for the situation asked — guidelines and textbooks are support, not a gate. Keep numbers accurate, and state genuine uncertainty in one line rather than refusing.',
       );
     }
 
@@ -1623,8 +1638,16 @@ export class ObgynAiService {
       });
 
       if (!response.ok) {
-        const rateLimited = response.status === 429 || response.status === 402;
-        this.markFailed(engine, rateLimited ? PROVIDER_RATE_LIMIT_COOLDOWN_MS : PROVIDER_COOLDOWN_MS);
+        const quotaExhausted = response.status === 402;
+        const rateLimited = response.status === 429;
+        this.markFailed(
+          engine,
+          quotaExhausted
+            ? PROVIDER_QUOTA_COOLDOWN_MS
+            : rateLimited
+              ? PROVIDER_RATE_LIMIT_COOLDOWN_MS
+              : PROVIDER_COOLDOWN_MS,
+        );
         /* Drain the body without logging it — provider errors can echo input. */
         await response.text().catch(() => '');
         logger.warn(`${engine} assist rejected — trying the next engine`, {
@@ -1779,13 +1802,28 @@ export class ObgynAiService {
         this.composeMcqExplanation(request, attachment, context, outcomeReason) ??
         this.composeUncoveredFallback(request, context, outcome, attachment);
     } else if (request.mode === 'mcq') {
-      /* Generated MCQs need a live model. The only honest offline path is
-         cloze MCQs built from a readable document; anything else would be
-         fabricating exam questions. */
+      /* Offline MCQs are cloze questions built only from verified text the
+         studio already holds: the attached document first, then the matched
+         course module, then the curated vault topic. A module topic such as
+         "torch infection" therefore always gets real practice questions
+         even when every live provider is down — never a dead-end refusal. */
+      const count = parseMcqCount(request.prompt);
       const documentMcqs = document
-        ? this.buildDocumentMcqs(document, request.track, parseMcqCount(request.prompt), outcomeReason)
+        ? this.buildDocumentMcqs(document, request.track, count, outcomeReason)
         : null;
-      assembled = documentMcqs ?? this.composeUncoveredFallback(request, context, outcome, attachment);
+      const moduleMcqs =
+        !documentMcqs && moduleMatch
+          ? this.buildModuleMcqs(moduleMatch, request.track, count, outcomeReason)
+          : null;
+      const vaultMcqs =
+        !documentMcqs && !moduleMcqs && topic
+          ? this.buildVaultMcqs(topic, request.track, count, outcomeReason)
+          : null;
+      assembled =
+        documentMcqs ??
+        moduleMcqs ??
+        vaultMcqs ??
+        this.composeUncoveredFallback(request, context, outcome, attachment);
     } else if (request.mode === 'flashcards') {
       const deck =
         (topic ? this.composeTopicFlashcards(topic, request.track, outcomeReason) : null) ??
@@ -2285,6 +2323,8 @@ ${rows}
     for (const entry of rankings) {
       if (mcqs.length >= count) break;
       if (usedIndices.has(entry.index)) continue;
+      /* Skip learning-objective / instruction sentences from module text. */
+      if (/^(explain|list|describe|discuss|enumerate|outline|summarise|summarize|state the|define the following)\b/i.test(entry.sentence)) continue;
       const mcq =
         buildNumericMcq(entry, mcqs.length + 1) ?? buildTermMcq(entry, topTerms, mcqs.length + 1);
       if (!mcq) continue;
@@ -2310,6 +2350,90 @@ ${mcqs.join('\n\n')}
       sourceTag: `From your document · ${document.name}`,
       references: [document.name],
       grounding: 'document',
+      fallbackReason,
+    };
+  }
+
+  /**
+   * Cloze MCQs from any verified text block (module corpus / vault body),
+   * reusing the document MCQ machinery. Every correct option is a fact
+   * lifted from that text; distractors are mutated values / neighbouring
+   * terms, and each explanation quotes the source sentence.
+   */
+  private buildTextMcqs(
+    text: string,
+    sourceLabel: string,
+    count: number,
+  ): string[] {
+    const sentences = splitDocumentSentences(text);
+    if (sentences.length === 0) return [];
+    const { rankings, topTerms } = rankDocument(sentences);
+    const mcqs: string[] = [];
+    const usedIndices = new Set<number>();
+    for (const entry of rankings) {
+      if (mcqs.length >= count) break;
+      if (usedIndices.has(entry.index)) continue;
+      /* Skip learning-objective / instruction sentences from module text. */
+      if (/^(explain|list|describe|discuss|enumerate|outline|summarise|summarize|state the|define the following)\b/i.test(entry.sentence)) continue;
+      const mcq =
+        buildNumericMcq(entry, mcqs.length + 1, sourceLabel) ??
+        buildTermMcq(entry, topTerms, mcqs.length + 1, sourceLabel);
+      if (!mcq) continue;
+      usedIndices.add(entry.index);
+      mcqs.push(mcq);
+    }
+    return mcqs;
+  }
+
+  /** Offline MCQs for a matched course module, from its own finalized text. */
+  private buildModuleMcqs(
+    match: ObgynModuleMatch,
+    track: ObgynTrack,
+    count: number,
+    fallbackReason: AssistFallbackReason,
+  ): AssembledAnswer | null {
+    const { module } = match;
+    const text = module.sections
+      .filter((section) => ['02', '06', '07', '08', '09', '10'].includes(section.num))
+      .flatMap((section) =>
+        section.blocks.flatMap((block) => {
+          if (block.type === 'paragraph' || block.type === 'subheading' || block.type === 'alert') return [block.text];
+          if (block.type === 'bullets' || block.type === 'numbered') return block.items;
+          return [];
+        }),
+      )
+      .join(' ');
+    const label = `Module ${module.num} (${module.title})`;
+    const mcqs = this.buildTextMcqs(text, label, count);
+    if (mcqs.length === 0) return null;
+    const draft = buildGroundedModuleAnswer(match, { mode: 'ask', track, query: module.title });
+    return {
+      answer: `**Practice MCQs — ${module.title} (${TRACK_LABELS[track]})**\n\n${mcqs.join('\n\n')}\n\n## Exam trap\n\n- Every correct option above is taken from Module ${module.num} itself — open the module and check the source line whenever one surprises you.`,
+      highYieldPearl: draft.highYieldPearl,
+      followUpQuestions: draft.followUpQuestions,
+      sourceTag: `Curated · Grounded in Module ${module.num}: ${module.title} • ${TRACK_LABELS[track]} framing`,
+      references: draft.references,
+      grounding: 'module',
+      fallbackReason,
+    };
+  }
+
+  /** Offline MCQs for a curated vault topic, from its verified body text. */
+  private buildVaultMcqs(
+    topic: ObgynTopic,
+    track: ObgynTrack,
+    count: number,
+    fallbackReason: AssistFallbackReason,
+  ): AssembledAnswer | null {
+    const mcqs = this.buildTextMcqs(topic.body[track], 'the curated vault', count);
+    if (mcqs.length === 0) return null;
+    return {
+      answer: `**Practice MCQs (${TRACK_LABELS[track]})**\n\n${mcqs.join('\n\n')}\n\n## Exam trap\n\n${topic.flashcardTrap}`,
+      highYieldPearl: topic.pearl[track],
+      followUpQuestions: topic.followUps[track],
+      sourceTag: `Curated vault · ${topic.sourceTag[track]}`,
+      references: getTopicReferences(topic, track),
+      grounding: 'vault',
       fallbackReason,
     };
   }
@@ -2363,46 +2487,27 @@ ${lines}
     const promptPreview = request.prompt.trim().replace(/\s+/g, ' ').slice(0, 140);
     const documentUnreadable = attachment !== null && attachment.text.length < MIN_USABLE_DOCUMENT_CHARS;
 
-    const availabilityLine =
-      outcome.kind === 'no-provider-configured'
-        ? 'No live model provider is configured in this deployment, so generated answers are unavailable right now.'
-        : outcome.kind === 'deadline-exceeded'
-          ? 'The live model providers did not answer within the time budget for this request.'
-          : 'The live model providers could not be reached or did not return a usable answer just now.';
-
+    /* Friendly, honest, short: say what happened in plain words, never show
+       a raw error code, and point at topics the offline library genuinely
+       answers (all 45 modules + the curated vault). */
     const modeLine =
       request.mode === 'mcq'
-        ? 'Generated MCQs need a live model — rather than fabricate exam questions, the studio has stopped short. Attach readable notes and MCQ mode can build cloze questions from your document offline.'
+        ? 'I could not generate MCQs on this topic offline. Try an OB-GYN module topic (for example TORCH, OHSS or preeclampsia) and I will build practice questions from the module itself, or attach readable notes and I will build them from your document.'
         : request.mode === 'flashcards'
-          ? 'A generated flashcard deck needs a live model — attach readable notes and flashcards can be built from your document offline.'
-          : `The curated OB-GYN vault and modules don't cover this ${subject === GENERAL_SUBJECT_LABEL ? '' : `${subject} `}question, and rather than guess a dose, threshold or staging detail, the studio has stopped short.`;
-
+          ? 'I could not build a flashcard deck on this topic offline. Try an OB-GYN module topic, or attach readable notes and I will build the deck from your document.'
+          : 'This one is outside the offline OB-GYN library, so I do not have a ready answer for it without the live model.';
     const historyLine = context.followUp
-      ? '\n- This offline fallback also cannot use your conversation history, so the follow-up could not be answered in context.'
+      ? '\n- I cannot use your conversation history offline, so try asking the full question in one message.'
       : '';
     const documentLine = documentUnreadable
-      ? `\n- Your upload "${attachment.name}" also had no extractable text layer (OCR is not available) — a text-based PDF or TXT would let the studio work from your notes.`
+      ? `\n- Your upload "${attachment.name}" had no readable text layer — a text-based PDF or TXT would let me work from your notes.`
       : '';
 
     return {
-      answer: `**The live model is unavailable right now, so this can't be answered reliably yet.**
-
-- ${availabilityLine}
-- ${modeLine}${historyLine}${documentLine}
-- Retry in a moment, attach your notes, or ask about one of the 40 finalized OB-GYN modules (for example OHSS, fetal growth restriction, TORCH, cord prolapse, HIV in pregnancy or normal labour), which the curated vault can answer offline.
-
-*Your question: "${promptPreview}"*
-
-## What to try instead
-
-- Retry in a moment, attach your notes as a text-based PDF/TXT, or rephrase with the specific dose, threshold or distinction you need.
-- Confirm unfamiliar topics against a named guideline or textbook rather than relying on an ungrounded guess.`,
+      answer: `Sorry — the live model is unavailable right now, and I could not answer "${promptPreview}" offline either.\n\n- ${modeLine}${historyLine}${documentLine}\n- Everything in the 45 OB-GYN modules still works offline: try TORCH, OHSS, fetal growth restriction, cord prolapse, HIV in pregnancy or normal labour.\n- Or tap Retry in a little while — the live model usually comes back on its own.`,
       highYieldPearl: '',
       followUpQuestions: this.subjectFollowUps(subject, track),
-      sourceTag:
-        outcome.kind === 'no-provider-configured'
-          ? `No live model configured · ${subject} · ${TRACK_LABELS[track]}`
-          : `Live model unavailable · ${subject} · ${TRACK_LABELS[track]}`,
+      sourceTag: `Offline library · ${subject} · ${TRACK_LABELS[track]}`,
       references: [],
       grounding: 'uncovered',
       fallbackReason: documentUnreadable && outcome.kind === 'not-attempted'
