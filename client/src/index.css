@@ -130,8 +130,8 @@
 
   /* ---- Track portal cards (PG / UG) -------------------------------------
      Each card carries its own RGB theme tokens (accent, accent-2, CTA stops)
-     set inline by TrackPortalCard, so the surface, icon tile, chips, stat,
-     monogram and primary action stay in one coherent clinical palette. */
+     set inline by TrackPortalCard, so the surface, art stage, icon tile
+     and primary action stay in one coherent clinical palette. */
   .track-card {
     isolation: isolate;
     background-color: rgba(255, 255, 255, 0.78);
@@ -239,96 +239,160 @@
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
   }
 
-  .track-eyebrow {
-    border: 1px solid rgb(var(--track-accent-rgb) / 0.22);
-    background: rgb(var(--track-accent-rgb) / 0.08);
-    color: rgb(var(--track-accent-rgb));
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  /* ---- Track card diagram art -------------------------------------------
+     Animated SVG artwork (partograph curve / cycle orrery) in a fixed-height
+     stage. Motion is transform/opacity/stroke only; under reduced motion the
+     animations stop and the fully-drawn diagram simply rests. */
+  .track-art-stage {
+    background-image:
+      radial-gradient(90% 110% at 100% 0%, rgb(var(--track-accent-rgb) / 0.16), transparent 62%),
+      radial-gradient(75% 95% at 0% 100%, rgb(var(--track-accent-2-rgb) / 0.12), transparent 64%),
+      linear-gradient(160deg, rgba(255, 255, 255, 0.72) 0%, rgb(var(--track-accent-rgb) / 0.05) 100%);
+    border: 1px solid rgb(var(--track-accent-rgb) / 0.14);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.85),
+      inset 0 -18px 32px -24px rgb(var(--track-accent-rgb) / 0.35);
   }
-  .dark .track-eyebrow {
-    border-color: rgb(var(--track-accent-bright-rgb) / 0.24);
-    background: rgb(var(--track-accent-bright-rgb) / 0.12);
-    color: rgb(var(--track-accent-bright-rgb));
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-  }
-
-  .track-badge-dot {
-    background: rgb(var(--track-accent-rgb));
-  }
-  .track-badge-ping {
-    background: rgb(var(--track-accent-rgb) / 0.6);
-  }
-  .dark .track-badge-dot {
-    background: rgb(var(--track-accent-bright-rgb));
-  }
-  .dark .track-badge-ping {
-    background: rgb(var(--track-accent-bright-rgb) / 0.6);
-  }
-
-  .track-index {
-    border: 1px solid rgb(var(--track-accent-rgb) / 0.2);
-    background: rgb(var(--track-accent-rgb) / 0.08);
-    color: rgb(var(--track-accent-rgb));
-  }
-  .dark .track-index {
-    border-color: rgb(var(--track-accent-bright-rgb) / 0.22);
-    background: rgb(var(--track-accent-bright-rgb) / 0.1);
-    color: rgb(var(--track-accent-bright-rgb));
+  .dark .track-art-stage {
+    background-image:
+      radial-gradient(90% 110% at 100% 0%, rgb(var(--track-accent-bright-rgb) / 0.2), transparent 62%),
+      radial-gradient(75% 95% at 0% 100%, rgb(var(--track-accent-2-rgb) / 0.14), transparent 64%),
+      linear-gradient(160deg, rgba(255, 255, 255, 0.05) 0%, rgb(var(--track-accent-rgb) / 0.1) 100%);
+    border-color: rgb(var(--track-accent-bright-rgb) / 0.2);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.08),
+      inset 0 -18px 32px -24px rgb(var(--track-accent-rgb) / 0.5);
   }
 
-  .track-chip {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
+  .track-art-svg {
+    transition: transform 900ms var(--ease-google), filter 900ms var(--ease-google);
+  }
+  .group:hover .track-art-svg {
+    transform: scale(1.025);
+    filter: saturate(1.12);
+  }
+
+  /* The trace draws itself, rests, fades, redraws (7s PG / 8s UG). */
+  .track-art-draw {
+    stroke-dashoffset: 0;
+    animation: track-art-draw 7s ease-in-out infinite;
+  }
+  .track-art-draw-slow {
+    animation-duration: 8s;
+  }
+  @keyframes track-art-draw {
+    0% { stroke-dashoffset: 100; opacity: 1; }
+    55% { stroke-dashoffset: 0; opacity: 1; }
+    82% { stroke-dashoffset: 0; opacity: 1; }
+    93% { stroke-dashoffset: 0; opacity: 0; }
+    100% { stroke-dashoffset: 100; opacity: 0; }
+  }
+
+  /* Glowing traveller riding the drawing trace. It is an HTML dot animated
+     on the same CSS clock as the stroke draw (SMIL runs on the document
+     timeline and would drift out of sync), following the curve in %. */
+  .track-art-dot {
+    position: absolute;
+    z-index: 5;
+    height: 10px;
+    width: 10px;
+    margin: -5px 0 0 -5px;
     border-radius: 9999px;
-    border: 1px solid rgb(var(--track-accent-rgb) / 0.14);
-    background: rgb(var(--track-accent-rgb) / 0.055);
-    padding: 0.34rem 0.7rem;
-    font-size: 11px;
-    font-weight: 500;
-    color: #334155;
+    background: #ffffff;
+    border: 2px solid rgb(var(--track-accent-rgb));
     box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.72),
-      0 1px 2px rgba(15, 23, 42, 0.03);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
+      0 0 0 6px rgb(var(--track-accent-rgb) / 0.18),
+      0 0 18px 4px rgb(var(--track-accent-rgb) / 0.45);
+    pointer-events: none;
   }
-  .dark .track-chip {
-    border-color: rgb(var(--track-accent-bright-rgb) / 0.18);
-    background: rgb(var(--track-accent-bright-rgb) / 0.08);
-    color: #CBD5E1;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  .track-art-dot-pg {
+    left: 4.3%;
+    top: 84.5%;
+    animation: track-art-dot-pg 7s ease-in-out infinite;
+  }
+  @keyframes track-art-dot-pg {
+    0% { left: 4.3%; top: 84.5%; opacity: 0; }
+    6% { opacity: 1; }
+    18% { left: 23%; top: 81%; }
+    32% { left: 40%; top: 63%; }
+    44% { left: 60%; top: 40%; }
+    55% { left: 95.7%; top: 19.1%; opacity: 1; }
+    82% { left: 95.7%; top: 19.1%; opacity: 1; }
+    93% { left: 95.7%; top: 19.1%; opacity: 0; }
+    100% { left: 4.3%; top: 84.5%; opacity: 0; }
+  }
+  .track-art-dot-ug {
+    left: 1%;
+    top: 89%;
+    animation: track-art-dot-ug 8s ease-in-out infinite;
+  }
+  @keyframes track-art-dot-ug {
+    0% { left: 1%; top: 89%; opacity: 0; }
+    6% { opacity: 1; }
+    20% { left: 22%; top: 72%; }
+    34% { left: 37.5%; top: 71%; }
+    46% { left: 58%; top: 82%; }
+    55% { left: 99%; top: 68%; opacity: 1; }
+    82% { left: 99%; top: 68%; opacity: 1; }
+    93% { left: 99%; top: 68%; opacity: 0; }
+    100% { left: 1%; top: 89%; opacity: 0; }
   }
 
-  .track-card-monogram {
-    color: rgb(var(--track-accent-rgb) / 0.06);
+  /* Alert/action guides drift almost imperceptibly. */
+  .track-art-guides {
+    animation: track-art-guides 9s linear infinite;
   }
-  .dark .track-card-monogram {
-    color: rgb(var(--track-accent-bright-rgb) / 0.075);
-  }
-
-  .track-stat {
-    border: 1px solid rgb(var(--track-accent-rgb) / 0.14);
-    background: rgba(255, 255, 255, 0.62);
-    box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.88),
-      0 4px 12px -8px rgba(15, 23, 42, 0.16);
-    -webkit-backdrop-filter: blur(12px);
-    backdrop-filter: blur(12px);
-  }
-  .dark .track-stat {
-    border-color: rgb(var(--track-accent-bright-rgb) / 0.18);
-    background: rgba(255, 255, 255, 0.055);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  @keyframes track-art-guides {
+    to { stroke-dashoffset: -52; }
   }
 
-  .track-stat-icon {
-    background: rgb(var(--track-accent-rgb) / 0.12);
-    color: rgb(var(--track-accent-rgb));
+  /* Dashed rings turn; orbit dots circle the cycle ring. */
+  .track-art-ring {
+    animation: track-art-spin 46s linear infinite;
   }
-  .dark .track-stat-icon {
-    background: rgb(var(--track-accent-bright-rgb) / 0.14);
-    color: rgb(var(--track-accent-bright-rgb));
+  .track-art-ring-reverse {
+    animation-direction: reverse;
+    animation-duration: 60s;
+  }
+  .track-art-orbit {
+    animation: track-art-spin 26s linear infinite;
+  }
+  @keyframes track-art-spin {
+    to { transform: rotate(360deg); }
+  }
+
+  /* Arrival / ovulation pulse expanding from its point. */
+  .track-art-pulse {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: track-art-pulse 3.2s ease-out infinite;
+  }
+  @keyframes track-art-pulse {
+    0% { transform: scale(0.55); opacity: 0.75; }
+    70% { transform: scale(2.1); opacity: 0; }
+    100% { transform: scale(2.1); opacity: 0; }
+  }
+
+  /* The follicle breathes. */
+  .track-art-follicle {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: track-art-follicle 4.6s ease-in-out infinite;
+  }
+  @keyframes track-art-follicle {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.14); }
+  }
+
+  /* Milestones and stars twinkle in sequence. */
+  .track-art-twinkle {
+    animation: track-art-twinkle 3.8s ease-in-out infinite;
+  }
+  .track-art-delay-1 { animation-delay: 1.2s; }
+  .track-art-delay-2 { animation-delay: 2.4s; }
+  @keyframes track-art-twinkle {
+    0%, 100% { opacity: 0.35; }
+    50% { opacity: 1; }
   }
 
   /* Primary track CTA: themed gradient capsule with a travelling specular
@@ -380,8 +444,22 @@
     .track-aurora-a,
     .track-aurora-b,
     .track-card-cta,
-    .track-card-cta::after {
+    .track-card-cta::after,
+    .track-art-svg {
       transition: none !important;
+    }
+    .track-art-draw,
+    .track-art-dot,
+    .track-art-guides,
+    .track-art-ring,
+    .track-art-orbit,
+    .track-art-pulse,
+    .track-art-follicle,
+    .track-art-twinkle {
+      animation: none !important;
+    }
+    .group:hover .track-art-svg {
+      transform: none;
     }
     .group:hover .track-aurora-a {
       transform: none;

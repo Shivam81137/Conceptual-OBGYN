@@ -22,14 +22,11 @@ import { modulesForTrack } from '@/data/studio';
 const TRACK_CARDS: readonly TrackCardData[] = [
   {
     id: 'NEET_PG',
-    index: '01',
-    eyebrow: 'PG CLINICAL',
     title: 'PG',
     scope: 'Clinical vignettes, labor & staging.',
     href: '/pg',
     icon: 'stethoscope',
-    widget: 'partograph',
-    topics: ['Partograph', 'High-Risk OB', 'Oncology'],
+    art: 'partograph',
     studioButtonText: 'Enter PG Studio',
     titleGradient:
       'bg-gradient-to-br from-slate-900 via-indigo-950 to-indigo-700 bg-clip-text text-transparent dark:from-white dark:via-indigo-100 dark:to-indigo-300',
@@ -45,14 +42,11 @@ const TRACK_CARDS: readonly TrackCardData[] = [
   },
   {
     id: 'NEET_UG',
-    index: '02',
-    eyebrow: 'UG CORE',
     title: 'UG',
     scope: 'NCERT physiology & core concepts.',
     href: '/ug',
     icon: 'graduation',
-    widget: 'hormonal',
-    topics: ['Menstrual Axis', 'Gametogenesis', 'Placenta'],
+    art: 'cycle',
     studioButtonText: 'Enter UG Studio',
     titleGradient:
       'bg-gradient-to-br from-slate-900 via-emerald-950 to-emerald-700 bg-clip-text text-transparent dark:from-white dark:via-emerald-100 dark:to-emerald-300',
@@ -123,8 +117,8 @@ function SectionRule({ index, label, meta }: SectionRuleProps): JSX.Element {
  * ---------------------------------------------------------------------------
  * One bento workspace: the capsule navbar, an editorial header, two track
  * portals (tier 2), and two revision utilities (tier 3). Text stays
- * minimal — the layered glass, mini-widgets and spring physics carry the
- * richness. Keyboard: 1 → /ug, 2 → /pg, ⌘K → quick recall.
+ * minimal — the layered glass, animated diagram art and spring physics
+ * carry the richness. Keyboard: 1 → /ug, 2 → /pg, ⌘K → quick recall.
  */
 export function LandingPage(): JSX.Element {
   const [activePhrase, setActivePhrase] = useState<TypewriterPhrase>(OBGYN_PHRASES[0]);
